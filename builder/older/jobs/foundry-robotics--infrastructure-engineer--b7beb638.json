@@ -1,0 +1,104 @@
+{
+ "job_id": "foundry-robotics--infrastructure-engineer--b7beb638",
+ "date_folder": "older",
+ "key": "ashby:4ca5b9db-68f6-4ed1-b888-69dd911f0ab3",
+ "company": "Foundry Robotics",
+ "title": "Infrastructure Engineer",
+ "url": "https://jobs.ashbyhq.com/foundry-robotics/4ca5b9db-68f6-4ed1-b888-69dd911f0ab3",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 76,
+ "priority_company": false,
+ "locations": [
+  "Emeryville, CA",
+  "Emeryville, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "backend",
+  "ci/cd",
+  "docker",
+  "embedded",
+  "gpu",
+  "kubernetes",
+  "linux",
+  "machine learning",
+  "networking",
+  "python",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [],
+ "salary": "$150K – $250K • Offers Equity",
+ "posted_at": "2026-09-04T20:28:55Z",
+ "first_seen": "2026-11-04T01:22:27Z",
+ "job_description": "ABOUT US\n\nFoundry Robotics is building an AI-native robotics manufacturing company focused on deploying advanced assembly and production capability for leading robotics companies and national-security-critical hardware. Basically, we’re building robots that build robots.\n\nFactory OS is building software that runs factories. Our platform spans cloud backends, on-prem services, and edge devices deployed on the factory floor. The operators, supervisors, and managers who use our tools need interfaces that are fast, reliable, and intuitive—even when network conditions aren’t perfect and the environment is demanding.\n\n\n\n\nTHE ROLE\n\nYou will work on the infrastructure that our services, our factory-floor software, and our ML training run on: AWS, Kubernetes, the network boundary between them, the deployment pipeline, GPU workload scheduling, and the monitoring that tells us when something is wrong.\n\nThis is a unique position with huge scope, spanning traditional containerized software platforms, as well as robotics, networking and AI infrastructure. Unlike an internet company, you will work on capabilities that support real hardware, and unlike traditional robotics, this platform also orchestrates the manufacturing process and the continued operation of the robots themselves.\n\nIt is a small team with a lot of surface area. Expect to move between infrastructure as code, cluster operations, GPU scheduling, and edge-device support in the same week.\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\nFounder mentality: We love people who build like it’s their own company. You move fast, take ownership, and find a way through when the path isn’t obvious. You have the drive to make big things happen and the judgment to take smart risks along the way. If you prefer a clearly defined lane, a predictable pace, and all the answers before you start, there’s nothing wrong with that—but Foundry might not be the right fit.\n\n - 3+ years running production infrastructure with hands-on Kubernetes.\n\n - Fluent in Terraform and GitOps. You have worked in infrastructure CI/CD where merge means apply and you know how to make that safe.\n\n -  Solid networking fundamentals: VPCs, routing, VPN, DNS, TLS, overlay networks, and the ability to debug a routing problem with a packet capture.\n\n - Comfortable in Go or Python for tooling and glue, and able to read production service code well enough to debug it.\n\n - Experience operating an observability stack and a track record of making alerts trustworthy.\n\n - Security-minded by default: least-privilege access, no public endpoints, secrets from config, and the reflexes to catch a committed credential.\n\n\nSTRONG PLUS\n\n - Experience running Kubernetes on-prem.\n\n - Edge or fleet experience: arm64 Linux devices, over-the-air rollout, offline-tolerant design.\n\n - WireGuard-based overlay networks at organization scale.\n\n - Time spent near robots or industrial hardware.\n\n - Experience in an ITAR or CMMC environment.\n   \n   \n\n\nWHY JOIN US?\n\nThis is one of the only places where world-class manufacturing operators, mechanical engineers, robotics researchers, and software engineers sit in the same room — building production systems together.\n\nWe are committed to being deeply embedded in the U.S. industrial base. Our focus is simple: build adaptive robotic assembly systems that make American manufacturing scalable, resilient, and competitive again.\n\nIf you want to run a mature, well-defined commercial org, this may not be the role.\n\nIf you want to build the commercial engine that brings AI-driven manufacturing to every industrial and energy customer in America — this is it.\n\nThe base salary range for this full-time position in the location of Emeryville is:\n\n$150,000—$250,000 USD\n\nCompensation packages at Foundry Robotics for eligible roles include base salary, equity, and benefits. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position, determined by work location and additional factors, including job-related skills, experience, interview performance, and relevant education or training. Foundry Robotics employees in eligible roles are also granted equity based compensation, subject to Board of Director approval. You'll also receive benefits including, but not limited to: Comprehensive health, dental and vision coverage, and generous PTO.\n\n\n\nFoundry Robotics is an equal opportunity employer. We evaluate all applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, veteran status, or any other protected characteristic.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/foundry-robotics/4ca5b9db-68f6-4ed1-b888-69dd911f0ab3/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you require sponsorship to work in the USA now or in the future?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-11-25T10:40:20Z"
+ },
+ "output_resume": "builder/older/resumes/foundry-robotics--infrastructure-engineer--b7beb638.docx",
+ "output_status": "builder/older/status/foundry-robotics--infrastructure-engineer--b7beb638.json",
+ "output_answers": "builder/older/answers/foundry-robotics--infrastructure-engineer--b7beb638.json",
+ "output_cover_letter": "builder/older/cover_letters/foundry-robotics--infrastructure-engineer--b7beb638.docx",
+ "job_link": "https://jobs.ashbyhq.com/foundry-robotics/4ca5b9db-68f6-4ed1-b888-69dd911f0ab3",
+ "apply_link": "https://jobs.ashbyhq.com/foundry-robotics/4ca5b9db-68f6-4ed1-b888-69dd911f0ab3/application",
+ "company_size": "small",
+ "company_size_basis": "27 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (27 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Do you require sponsorship to work in the USA now or in the future?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn"
+ ]
+}

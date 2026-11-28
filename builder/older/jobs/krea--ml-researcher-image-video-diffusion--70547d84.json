@@ -1,0 +1,127 @@
+{
+ "job_id": "krea--ml-researcher-image-video-diffusion--70547d84",
+ "date_folder": "older",
+ "key": "ashby:845dce21-e270-49a2-9229-5becd256b829",
+ "company": "Krea",
+ "title": "ML Researcher - Image / Video Diffusion",
+ "url": "https://jobs.ashbyhq.com/krea/845dce21-e270-49a2-9229-5becd256b829",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 71,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "data pipelines",
+  "diffusion",
+  "distributed training",
+  "evaluation",
+  "gpu",
+  "llm",
+  "machine learning",
+  "optimization",
+  "pytorch",
+  "reinforcement learning",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-09-01T17:33:41Z",
+ "first_seen": "2026-10-15T23:57:31Z",
+ "job_description": "ABOUT KREA\n\nAt Krea, we are building next-generation AI creative tools. \n\nWe're dedicated to making AI intuitive and controllable for creatives - our mission is to build tools that empower human creativity, not replace it. We believe AI is a new medium that allows us to express ourselves through various formats - text, images, video, sound, and even 3D. We're building better, smarter, and more controllable tools to harness this medium. We recently took this a step forward with the launch of Krea 2 https://www.krea.ai/blog/krea-2-image-model, our first foundation model, built completely from scratch for aesthetic diversity and stylistic control, and with Krea 3 https://www.krea.ai/blog/introducing-krea-3 - our new image editing model which recently landed at #4 on every benchmarking arena, only behind ChatGPT 2.5 models and above all Google models.\n\nWe've raised over $83M and are backed by world-class investors such as a16z, Bain Capital, and Abstract. We work full-time and in-person at our waterfront office in San Francisco. We care about creativity: our team includes musicians, designers, visual artists, and engineers.\n\n \n\nWe're looking for an experienced Researcher with engineering skills who can work on large-scale image and video models training experiments, with experience training image models at scale.\n\n\n\n\nOUR CULTURE\n\n - We work full-time and in-person at our North Beach office in San Francisco.\n\n - We believe that demonstrated interest in the creative space is key: our team includes musicians, designers, visual artists and more.\n\n - Fast iteration and execution speed. Bias towards action, agency, and independence.\n\n\n\n\nWHAT YOU'LL DO\n\n - Train diffusion models for image and video generation on large GPU clusters.\n\n - Fully optimize and profile large distributed training runs across model architectures, kernels, data loading, memory constraints, and communication.\n\n - Implement and improve various distributed training strategies including FSDP, CP, SP, TP, and EP.\n\n - Continuously improve model quality and reliability through data, model architecture, training pipeline, structuring experiments, and eval design.\n\n - Debug distributed training errors and implement fault tolerance solutions, identifying bad GPU, NVLink, Infiniband (IB) components as well as monitoring numerical errors and NCCL issues.\n\n - Ablate different architecture, attention, optimizer, data, and algorithmic choices to reliably improve efficiency and performance of our models.\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\n - Proven track record in working with image or video models at scale (publications or open-source contributions a plus).\n\n - Strong proficiency in PyTorch and understanding of its inner workings.\n\n - Strong background in distributed training paradigms such as FSDP, CP, SP, USP, TP, and EP. Knowing how different parallelism strategies work together and their tradeoffs.\n\n - Experience in profiling and debugging large distributed training. Being comfortable with analyzing traces to identify bottlenecks and look for improvements.\n\n - Good knowledge of low precision training / inference in FP8, NVFP4, and MXFP8.\n\n - Solid understanding of diffusion model training pipeline across pretraining, midtraining, preference optimization, and reinforcement learning.\n\n - Keeping up with the developments in related fields such as LLM, VLM, representation learning, and robotics research.\n\n - Being comfortable working in a goal-oriented research environment.\n\n - Having good judgement around when one should explore different training strategies and when it's time to commit to a specific strategy to scale compute and data.\n\n - Comfortable working with underspecified goals. We expect every technical member to take an ambiguous research goal and break it down into concrete requirements, plans, experiment plan, and execution items.\n\n - Good research taste — bias towards simplicity and methods that scale well with compute, data, and minimal human supervision.\n\n - Ability to iterate rapidly, and propose creative research directions.\n\n - Be comfortable getting your hands dirty with data and designing custom data pipelines to improve data quality.\n\n\nWHAT WE OFFER\n\n - Team: Work alongside a world-class team building the future of AI creative tooling\n\n - Impact: Significant scope and company-wide impact\n\n - Competitive compensation: generous salary & equity packages\n\n - Health & wellness: 100% health & 99% dental/vision insurance premiums covered for employees, health FSA accounts, & long-term disability coverage\n\n - Time off: Flexible PTO policy\n\n - Financial planning: 401k with a 4% company-sponsored match\n\n - Meals in the office: breakfast, lunch, dinner - you name it, we'll cover it\n\n - Transit: Ubers covered to & from the office\n\n - Sponsorship: We're open to sponsoring international visas where we can (e.g., STEM OPT, OPT, H-1B, O-1, E-3).\n\n - And more!\n\nPlease note the above benefits & perks are for full-time employees",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/krea/845dce21-e270-49a2-9229-5becd256b829/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you require visa sponsorship?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you available to work full-time in-person in SF?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about the most challenging project you worked on.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How does your background or future goals align with Krea?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Share relevant links from your work or portfolio.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-11-27T13:17:01Z"
+ },
+ "output_resume": "builder/older/resumes/krea--ml-researcher-image-video-diffusion--70547d84.docx",
+ "output_status": "builder/older/status/krea--ml-researcher-image-video-diffusion--70547d84.json",
+ "output_answers": "builder/older/answers/krea--ml-researcher-image-video-diffusion--70547d84.json",
+ "output_cover_letter": "builder/older/cover_letters/krea--ml-researcher-image-video-diffusion--70547d84.docx",
+ "job_link": "https://jobs.ashbyhq.com/krea/845dce21-e270-49a2-9229-5becd256b829",
+ "apply_link": "https://jobs.ashbyhq.com/krea/845dce21-e270-49a2-9229-5becd256b829/application",
+ "company_size": "small",
+ "company_size_basis": "14 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (14 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Do you require visa sponsorship?",
+  "[ANSWER, required] Are you available to work full-time in-person in SF?",
+  "[ANSWER, required] Tell us about the most challenging project you worked on.",
+  "[ANSWER, required] How does your background or future goals align with Krea?",
+  "[ANSWER, required] Share relevant links from your work or portfolio.",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

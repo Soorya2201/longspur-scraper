@@ -1,0 +1,160 @@
+{
+ "job_id": "fal--software-engineer-applied-machine-learning--d87adf02",
+ "date_folder": "2026-11-09",
+ "key": "ashby:c351a0de-1826-4968-a023-a5243aba2ec6",
+ "company": "Fal",
+ "title": "Software Engineer, Applied Machine Learning",
+ "url": "https://jobs.ashbyhq.com/fal-ai/c351a0de-1826-4968-a023-a5243aba2ec6",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "perience as an Applied ML Engineer, with at least 1–2 years focused on generative media or computer vision.",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "computer vision",
+  "diffusion",
+  "fine-tuning",
+  "gpu",
+  "hugging face",
+  "inference optimization",
+  "machine learning",
+  "optimization",
+  "python",
+  "pytorch",
+  "rest apis",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "$180K – $230K",
+ "posted_at": "2026-11-10T01:46:16Z",
+ "first_seen": "2026-10-15T23:57:31Z",
+ "job_description": "fal is the generative media ecosystem powering the next generation of AI products. We build the infrastructure, tools, and model access that teams need to move from idea to production, and do it at scale without compromise. For developers and enterprises, fal is the foundation that makes generative media not just possible, but practical: a unified platform where high-performance inference, orchestration, and observability come together to unlock new categories of AI-native products.\n\nAs generative media reshapes industries across a market projected to grow by hundreds of billions over the next decade, fal is becoming the ecosystem that ambitious teams build on.\n\n\n\n\nABOUT THIS ROLE:\n\nWe are seeking a hands-on, production-focused Applied Machine Learning Engineer to take technical ownership of the model layer powering our next-generation generative media platform. In this role, you will bridge the gap between cutting-edge generative research and scalable, consumer-facing products.\n\nYou will split your time between extending SOTA open-source models with additional capabilities and helping maintain our fleet of generative model APIs.\nWhat you’ll do:\n\n - Novel Model Pipelines: Work with our post-training team to extend SOTA image, video, audio, and 3D models with additional capabilities and modalities. Develop novel approaches to model conditioning, generation, and editing, including both training-free methods and model fine-tuning.\n\n - Fine-Tuning: Leverage our massive GPU fleet to fine-tune generative models for novel capabilities. Build and maintain fine-tuning APIs that allow customers to customize models for their specific needs.\n\n - Architecture & Abstraction: Identify common patterns across the models we serve and develop reusable components, abstractions, and building blocks that accelerate the development of new model capabilities and inference pipelines.\n\n - Inference Optimization: Work hand-in-hand with our ML Performance & Optimization team to apply state-of-the-art inference techniques and best practices, ensuring models run efficiently with low latency, high throughput, and optimal GPU utilization.\n\n - Production Deployment: Build, deploy, and maintain scalable, reliable generative model APIs. Anticipate and resolve production challenges to ensure our models serve customers reliably at scale.\n\n - Customer Collaboration: Work directly with customers, including some of the world's largest e-commerce retailers and film and TV production studios, to develop novel solutions to their generative media needs.\n\nQualifications/Nice-to-haves:\n\n - Experience: 3+ years of professional experience as an Applied ML Engineer, with at least 1–2 years focused on generative media or computer vision.\n\n - Core Frameworks: Expert-level proficiency in Python and PyTorch.\n\n - Generative Media: Deep practical understanding of diffusion and flow-based generative models.\n\n - Open-Source Tooling: Hands-on experience working with open-weight model ecosystems, including Hugging Face, Diffusers, and related tooling.\n\n - Engineering Rigor: Ability to anticipate and solve challenges that arise when deploying ML models to production. Strong engineering judgment in designing systems that are scalable, reliable, secure, safe, and performant.\n\n - Training-Free Model Extensions: Experience designing and implementing training-free extensions to image, video, audio, or 3D generative models, such as novel conditioning methods, inference-time modifications, or new model capabilities.\n\n - Model Post-Training: Experience developing and executing custom post-training or fine-tuning approaches to extend generative models with additional capabilities.\n\n - Startup Experience: Track record of working in fast-paced startup environments or digital media and entertainment industries.\n\n - Ability to Ship: Demonstrated ability to independently take ambitious ML ideas from concept to production.\n\nWhat we offer at fal:\n\n - Interesting and challenging work\n\n - A lot of learning and growth opportunities\n\n - Health, dental, and vision insurance (US)\n\n - Regular team events and offsites\n\n \n\n\n\nU.S. EQUAL EMPLOYMENT OPPORTUNITY INFORMATION:\n\nfal provides equal employment opportunities to applicants and employees without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, protected veteran status, disability, or any other classification protected by applicable law.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/fal-ai/c351a0de-1826-4968-a023-a5243aba2ec6/application",
+  "questions": [
+   {
+    "label": "Full Legal Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Preferred Name",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email Address",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you have at least 1 year professional production level experience supporting Diffusion or Computer Vision models In production? ",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "We are based in downtown San Francisco and require in-person attendance five days per week. Are you able to meet this requirement?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now or in the future require visa sponsorship to work in the United States? ",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why are you interested in working at fal? ",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Github Profile",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-24T14:36:38Z"
+ },
+ "output_resume": "builder/2026-11-09/resumes/fal--software-engineer-applied-machine-learning--d87adf02.docx",
+ "output_status": "builder/2026-11-09/status/fal--software-engineer-applied-machine-learning--d87adf02.json",
+ "output_answers": "builder/2026-11-09/answers/fal--software-engineer-applied-machine-learning--d87adf02.json",
+ "output_cover_letter": "builder/2026-11-09/cover_letters/fal--software-engineer-applied-machine-learning--d87adf02.docx",
+ "job_link": "https://jobs.ashbyhq.com/fal-ai/c351a0de-1826-4968-a023-a5243aba2ec6",
+ "apply_link": "https://jobs.ashbyhq.com/fal-ai/c351a0de-1826-4968-a023-a5243aba2ec6/application",
+ "company_size": "mid",
+ "company_size_basis": "51 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (51 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Full Legal Name",
+  "[ANSWER, required] Do you have at least 1 year professional production level experience supporting Diffusion or Computer Vision models In production?",
+  "[ANSWER, required] We are based in downtown San Francisco and require in-person attendance five days per week. Are you able to meet this requirement?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Do you now or in the future require visa sponsorship to work in the United States?",
+  "[ANSWER, required] Why are you interested in working at fal?",
+  "[PROFILE, optional] Preferred Name",
+  "[PROFILE, required] Email Address",
+  "[PROFILE, required] Current Location",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, required] Github Profile"
+ ]
+}

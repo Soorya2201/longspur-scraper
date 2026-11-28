@@ -1,0 +1,88 @@
+name: scan
+
+on:
+  # Public repo: GitHub-hosted Actions minutes are free, so scan every hour (GitHub may delay or drop a few
+  # scheduled runs). Hourly is enough: each Workday company refreshes once a day, Firecrawl is paced per day,
+  # and the job boards are public APIs we shouldn't hammer. concurrency below stops overlapping scans.
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["config/**", "resume/**", "longspur/**", ".github/workflows/scan.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Restore crawl cache (descriptions + seen state)
+        uses: actions/cache/restore@v4
+        with:
+          path: data/cache
+          key: longspur-cache-${{ github.run_id }}
+          restore-keys: longspur-cache-
+
+      - name: Scan
+        env:
+          LONGSPUR_WORKERS: "16"
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_PRIORITY_WEBHOOK_URL: ${{ secrets.DISCORD_PRIORITY_WEBHOOK_URL }}
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+        run: python -m longspur
+
+      - name: Save crawl cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data/cache
+          key: longspur-cache-${{ github.run_id }}
+
+      - name: Commit changes
+        run: |
+          git config user.name "longspur-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A README.md data/jobs.json data/new_jobs.json data/all_jobs.csv data/companies.csv data/skills data/boards lists builder docs/COVERAGE.md
+          if git diff --cached --quiet; then echo "No job changes."; exit 0; fi
+          git commit -m "Longspur scan $(date -u +'%Y-%m-%d %H:%M UTC')"
+          # The resume builder pushes edits to builder/<day>/jobs files that this scan may move to builder/older
+          # or delete; -X theirs can't settle those modify/delete (and rename/delete) conflicts, so the scan's side
+          # wins: its deletions are kept, its files added, and the rebase continues. Retried if main moves again.
+          for attempt in 1 2 3; do
+            if ! git pull --rebase -X theirs origin main; then
+              for step in 1 2 3 4 5 6 7 8 9 10; do
+                [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ] || break
+                # Every unmerged path, whatever the conflict (modify/delete, rename/delete, add/add, ...):
+                # deleted by the scan (UD/DD) -> delete; otherwise keep what is on disk, or delete if nothing is.
+                git status --porcelain=v1 | while IFS= read -r line; do
+                  code="${line:0:2}"; path="${line:3}"
+                  case "$code" in
+                    UD|DD) git rm -q --cached -- "$path" 2>/dev/null || true; rm -f -- "$path" ;;
+                    DU|AU|UA|UU|AA) if [ -e "$path" ]; then git add -- "$path" || true; else git rm -q --cached -- "$path" 2>/dev/null || true; fi ;;
+                  esac
+                done || true
+                GIT_EDITOR=true git rebase --continue || true
+              done
+              # Still stuck: drop this attempt cleanly so the next pull starts on the branch, not mid-rebase.
+              if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then git rebase --abort || true; sleep 10; continue; fi
+            fi
+            git push && exit 0
+            sleep 10
+          done
+          exit 1

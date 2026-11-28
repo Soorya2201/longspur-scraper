@@ -1,0 +1,126 @@
+{
+ "job_id": "krea--engineer-supercomputing-distributed-systems--22016026",
+ "date_folder": "older",
+ "key": "ashby:ebe94024-eef6-4306-a019-10072ad0f4c9",
+ "company": "Krea",
+ "title": "Engineer, Supercomputing & Distributed Systems",
+ "url": "https://jobs.ashbyhq.com/krea/ebe94024-eef6-4306-a019-10072ad0f4c9",
+ "job_status": "closed",
+ "section": "no_yoe",
+ "match_score": 71,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "data pipelines",
+  "databases",
+  "distributed systems",
+  "distributed training",
+  "docker",
+  "gpu",
+  "kafka",
+  "kubernetes",
+  "llm",
+  "machine learning",
+  "networking",
+  "numpy"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-04-03T00:43:11Z",
+ "first_seen": "2026-10-15T23:57:31Z",
+ "job_description": "ABOUT KREA\n\nAt Krea, we are building next-generation AI creative tools. \n\nWe're dedicated to making AI intuitive and controllable for creatives - our mission is to build tools that empower human creativity, not replace it. We believe AI is a new medium that allows us to express ourselves through various formats - text, images, video, sound, and even 3D. We're building better, smarter, and more controllable tools to harness this medium. We recently took this a step forward with the launch of Krea 2 https://www.krea.ai/blog/krea-2-image-model, our first foundation model, built completely from scratch for aesthetic diversity and stylistic control, and with Krea 3 https://www.krea.ai/blog/introducing-krea-3 - our new image editing model.\n\nWe've raised over $83M and are backed by world-class investors such as a16z, Bain Capital, and Abstract. We work full-time and in-person at our waterfront office in San Francisco. We care about creativity: our team includes musicians, designers, visual artists, and engineers.\n\n \n\n\nSUPERCOMPUTING / AI INFRA AT KREA\n\nWe build and operate the infrastructure for Krea's research and inference. Distributed training, 1000+ K8s GPU clusters, petabyte scale data pipelines, etc. We build a lot of this from scratch — custom distributed datastores, job orchestration systems, and streaming pipelines that replace tools like Kafka and Ray for modern AI workloads at scale.\n\n\n\n\nEXAMPLE PROJECTS:\n\n\nDISTRIBUTED DATA SYSTEMS\n\n - Design multi-stage pipelines that turn petabytes of raw data into clean, annotated datasets\n\n - Run classification models on billions of images\n\n - Deploy and combine LLMs to caption massive multimedia data\n\n\nGPU INFRASTRUCTURE\n\n - Manage distributed training and inference on 1000+ GPU Kubernetes clusters\n\n - Solve orchestration and scaling for large-scale GPU job processing\n\n - Scale workloads and research between clusters in multiple datacenters\n\n\nDISTRIBUTED TRAINING\n\n - Profile and optimize dataloaders streaming thousands of images per second\n\n - Profile and debug InfiniBand networking on huge training runs\n\n - Build fault tolerance systems for large-scale pretraining\n\n - Collaborate with researchers on evolving RL infrastructure\n\n\nAPPLIED ML PIPELINES\n\n - Find clean scenes in millions of videos using distributed shot-boundary detection\n\n - Customize and train models to filter billions of images for questions like \"is this a screenshot?\"\n\n - Build the systems that bridge raw cluster capacity and research output\n\n\n\n\nWHO WE'RE LOOKING FOR\n\nSystems people. If you've read a blog post about InfiniBand debugging or building a custom distributed database and thought \"I want to do that\" — this is that team.\n\nYou'll spend your time working heavily with Python, Kubernetes, Torch, and data tools like DuckDB, Arrow, etc. It's OK if you don't have K8s or ML experience — the main thing we hire for is an intuition for distributed systems, and a great mental model of how systems interact and function under different conditions.\n\n\n\n\nSTRONG CANDIDATES MAY HAVE EXPERIENCE WITH…\n\n - Python, PyArrow, DuckDB, SQL, massive relational databases, PyTorch, Pandas, NumPy…\n\n - Kubernetes\n\n - Designing and implementing large-scale ETL systems\n\n - Fundamental knowledge of containerization, operating systems, file-systems, and networking\n\n - Distributed systems design\n\n - Distributed training systems (NCCL, InfiniBand, RDMA)\n\n - Streaming and event processing systems (Kafka, Pulsar, or similar)\n\n - PyTorch internals, custom dataloaders, and training infrastructure\n\n\nWHAT WE OFFER\n\n - Team: Work alongside a world-class team building the future of AI creative tooling\n\n - Impact: Significant scope and company-wide impact\n\n - Competitive compensation: generous salary & equity packages\n\n - Health & wellness: 100% health & 99% dental/vision insurance premiums covered for employees, health FSA accounts, & long-term disability coverage\n\n - Time off: Flexible PTO policy\n\n - Financial planning: 401k with a 4% company-sponsored match\n\n - Meals in the office: breakfast, lunch, dinner - you name it, we'll cover it\n\n - Transit: Ubers covered to & from the office\n\n - Sponsorship: We're open to sponsoring international visas where we can (e.g., STEM OPT, OPT, H-1B, O-1, E-3).\n\n - And more!\n\nPlease note the above benefits & perks are for full-time employees",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/krea/ebe94024-eef6-4306-a019-10072ad0f4c9/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you require visa sponsorship?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you available to work full-time in-person in SF?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about the most challenging project you worked on.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How does your background or future goals align with Krea?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Share relevant links from your work or portfolio.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-11-06T07:01:37Z"
+ },
+ "output_resume": "builder/older/resumes/krea--engineer-supercomputing-distributed-systems--22016026.docx",
+ "output_status": "builder/older/status/krea--engineer-supercomputing-distributed-systems--22016026.json",
+ "output_answers": "builder/older/answers/krea--engineer-supercomputing-distributed-systems--22016026.json",
+ "output_cover_letter": "builder/older/cover_letters/krea--engineer-supercomputing-distributed-systems--22016026.docx",
+ "job_link": "https://jobs.ashbyhq.com/krea/ebe94024-eef6-4306-a019-10072ad0f4c9",
+ "apply_link": "https://jobs.ashbyhq.com/krea/ebe94024-eef6-4306-a019-10072ad0f4c9/application",
+ "company_size": "small",
+ "company_size_basis": "14 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (14 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Do you require visa sponsorship?",
+  "[ANSWER, optional] Are you available to work full-time in-person in SF?",
+  "[ANSWER, required] Tell us about the most challenging project you worked on.",
+  "[ANSWER, required] How does your background or future goals align with Krea?",
+  "[ANSWER, required] Share relevant links from your work or portfolio.",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

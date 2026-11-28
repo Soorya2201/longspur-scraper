@@ -1,0 +1,307 @@
+{
+ "job_id": "xai-spacex-ai--security-engineer-kubernetes--b4ba6874",
+ "date_folder": "2026-10-20",
+ "key": "greenhouse:5270340007",
+ "company": "xAI (SpaceX AI)",
+ "title": "Security Engineer, Kubernetes",
+ "url": "https://job-boards.greenhouse.io/xai/jobs/5270340007",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "Austin, TX; New York, NY; Palo Alto, CA; Washington, DC",
+  "Palo Alto, CA",
+  "Austin, TX",
+  "New York, NY",
+  "Washington, DC"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "docker",
+  "kubernetes",
+  "networking",
+  "python",
+  "rust",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-21T02:03:11Z",
+ "first_seen": "2026-10-21T07:44:27Z",
+ "job_description": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.\n\nSpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.\n\nSECURITY ENGINEER, KUBERNETES\n\nWe protect the platform that runs X and SpaceXSI. We don’t just report issues, we actively look for real risks and exploits in our Kubernetes environments and turn them into durable fixes and tooling. You will secure the platform behind X and SpaceXSI’s infrastructure, products, and workloads. If you know pod and platform security, think in attack paths, and want to build the defenses that make the platform safer at scale, we want to hear from you.\n\nWe value a understanding of how Kubernetes can actually be abused – not just how it is configured. We prioritize shipping practical controls and tooling over writing policy documents, applying least privilege and defense-in-depth at fleet scale, delivering clear findings and fixes that platform teams can act on, and conducting safe, constrained validation that does not put production at risk.\n\nRESPONSIBILITIES:\n\n• Secure the platform end to end: nodes, clusters, pods, roles, tokens, secrets, service-to-service communication, and the supply chain\n\n• Find and remediate overprivileged permissions, dangerous pod and workload settings, and escalation paths in operators, admission, networking, identity, and monitoring\n\n• Assess our own platform the way an adversary would, including container and pod breakout, privilege escalation, and movement across workloads, using safe and constrained validation, then fix what you find\n\n• Design and build security tooling and automation, including AI-assisted analysis, that catches risky configuration and overprivilege before or after it ships\n\n• Strengthen identity and secrets handling so workloads receive only the access they need\n\n• Improve supply-chain security through secure base images, continuous scanning, and related controls\n\n• Review changes that affect RBAC, operators, ServiceAccounts, network policies, and anything running with elevated privileges\n\n• Partner with platform and product teams as a security owner, taking problems from identification through rollout\n\n• Contribute to fleet-wide hardening, policy enforcement, and safer defaults\n\nBASIC QUALIFICATIONS:\n\n• 3+ years in platform security, Kubernetes security, or offensive security against production infrastructure\n\nPREFERRED SKILLS AND EXPERIENCE:\n\n• Deep knowledge of pod and workload security: privileged containers, capabilities, host namespaces, host path mounts, service accounts, RBAC, admission control, and network isolation\n\n• Working knowledge of identity, secrets, workload identity, service-to-service trust, supply chain, runtime, and cloud access\n\n• Able to think like an attacker, measure blast radius, and turn the path into a detection, control, or tool\n\n• Comfortable with operators, custom resources, Helm, and GitOps workflows\n\n• Able to build or modify security tooling in Go, Python, or Rust when a control needs automation\n\n• Bonus: Image scanning, SBOMs, secure base images, policy-as-code (Kyverno, OPA), multi-cluster environments, runtime detection, and security testing of customer-facing application\n\n• Experience developing AI-driven security tools or integrating AI into security workflows\n\n• Familiarity with Kubernetes-based environments and securing cloud-native infrastructure\n\n• Proven ability to drive technical decisions and influence security practices across teams\n\n• A passion for challenging the status quo and building transformative security solutions\n\n• Strong collaboration skills, with experience working in dynamic, cross-functional teams\n\n• A sense of humor and adaptability to thrive in a fast-paced, mission-driven environment\n\nADDITIONAL REQUIREMENTS:\n\n• Open to working out of one of our offices: Palo Alto, Austin, DC, or New York\n\nCOMPENSATION AND BENEFITS:\n\n$100,000 - $198,000 USD\n\nBase salary is just one part of our total rewards package at SpaceXSI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short & long-term disability insurance, life insurance, and various other discounts and perks.\n\nITAR REQUIREMENTS:\n\n• To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here.\n\nSpaceXSI is an equal opportunity employer. For details on data processing, view our Recruitment Privacy Notice.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/xai/jobs/5270340007",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Full Legal Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Full Legal Name in Native Language (e.g. Chinese Characters, Cyrillic, Farsi etc)",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "GitHub Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Google Scholar",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "X Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Your Location",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please select if you are a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or (v) eligible to obtain the required authorizations from the U.S. Department of State.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "U.S. citizen or national",
+     "U.S. lawful, permanent resident (aka green card holder),",
+     "Refugee under 8 U.S.C. § 1157",
+     "Asylee under 8 U.S.C. § 1158",
+     "Eligible to obtain the required authorizations from the U.S. Department of State",
+     "None of the above"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If working in the US, will you now, or in the future, require sponsorship for employment visa status (e.g., H-1B visa) to legally work in the US?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you worked with us before?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "I have never worked for SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter",
+     "I am a current or former SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter Intern",
+     "I am a current SpaceX employee",
+     "I am a current SpaceXAI employee",
+     "I am a current SpaceXSI employee",
+     "I am a former SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter employee",
+     "I am currently working or have worked at a SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter facility for another employer (i.e. contracted by a third-party employer)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What exceptional work have you done?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What makes you the ideal candidate for this position?",
+    "required": false,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Company careers page / website",
+     "LinkedIn",
+     "Indeed",
+     "Glassdoor",
+     "Google search (or other search engine)",
+     "Employee referral",
+     "Friend, family, or personal network",
+     "Recruiter or staffing agency",
+     "X (Twitter)",
+     "Other social media",
+     "University / school (career services, professor, Handshake, etc.)",
+     "Job fair, conference, or event",
+     "Previously employed with the company",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you are not currently residing near one of our office locations, are you willing to relocate to support full-time onsite work (5 days per week) in our office?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes ",
+     "No ",
+     "I currently live near an office location "
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you located in the US?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": false,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": false,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": false,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 14,
+  "fetched_at": "2026-11-26T04:04:37Z"
+ },
+ "output_resume": "builder/2026-10-20/resumes/xai-spacex-ai--security-engineer-kubernetes--b4ba6874.docx",
+ "output_status": "builder/2026-10-20/status/xai-spacex-ai--security-engineer-kubernetes--b4ba6874.json",
+ "output_answers": "builder/2026-10-20/answers/xai-spacex-ai--security-engineer-kubernetes--b4ba6874.json",
+ "output_cover_letter": "builder/2026-10-20/cover_letters/xai-spacex-ai--security-engineer-kubernetes--b4ba6874.docx",
+ "job_link": "https://job-boards.greenhouse.io/xai/jobs/5270340007",
+ "apply_link": "https://job-boards.greenhouse.io/xai/jobs/5270340007",
+ "company_size": "large",
+ "company_size_basis": "300 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (300 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Full Legal Name",
+  "[ANSWER, required] Full Legal Name in Native Language (e.g. Chinese Characters, Cyrillic, Farsi etc)",
+  "[ANSWER, optional] Google Scholar",
+  "[ANSWER, optional] X Profile",
+  "[ANSWER, required] Your Location",
+  "[ANSWER, required] Please select if you are a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or (v) eligible to obtain the required authorizations from the U.S. Department of State.  (options: U.S. citizen or national | U.S. lawful, permanent resident (aka green card holder), | Refugee under 8 U.S.C. § 1157 | Asylee under 8 U.S.C. § 1158 | Eligible to obtain the required authorizations from the U.S. Department of State | None of the above)",
+  "[ANSWER, required] If working in the US, will you now, or in the future, require sponsorship for employment visa status (e.g., H-1B visa) to legally work in the US?  (options: Yes | No)",
+  "[ANSWER, required] Have you worked with us before?  (options: I have never worked for SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter | I am a current or former SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter Intern | I am a current SpaceX employee | I am a current SpaceXAI employee | I am a current SpaceXSI employee | I am a former SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter employee | I am currently working or have worked at a SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter facility for another employer (i.e. contracted by a third-party employer))",
+  "[ANSWER, required] What exceptional work have you done?",
+  "[ANSWER, optional] What makes you the ideal candidate for this position?",
+  "[ANSWER, required] How did you hear about us?  (options: Company careers page / website | LinkedIn | Indeed | Glassdoor | Google search (or other search engine) | Employee referral | Friend, family, or personal network | Recruiter or staffing agency | X (Twitter) | Other social media | University / school (career services, professor, Handshake, etc.) | Job fair, conference, or event | Previously employed with the company | Other)",
+  "[ANSWER, required] If you are not currently residing near one of our office locations, are you willing to relocate to support full-time onsite work (5 days per week) in our office?  (options: Yes  | No  | I currently live near an office location )",
+  "[ANSWER, required] Are you located in the US?  (options: Yes | No)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] GitHub Profile",
+  "[PROFILE, optional] Website",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Longitude",
+  "[PROFILE, optional] Latitude",
+  "[PROFILE, optional] Location"
+ ]
+}

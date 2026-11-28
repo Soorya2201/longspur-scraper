@@ -1,0 +1,224 @@
+{
+ "job_id": "nuro--software-engineer-ai-platform-new-grad--b5c2b6a4",
+ "date_folder": "older",
+ "key": "greenhouse:7351066",
+ "company": "Nuro",
+ "title": "Software Engineer, AI Platform - New Grad",
+ "url": "https://nuro.ai/careersitem?gh_jid=7351066",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 87,
+ "priority_company": true,
+ "locations": [
+  "Mountain View, California (HQ)",
+  "Nuro HQ - Mountain View, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "algorithms",
+  "c++",
+  "ci/cd",
+  "distributed systems",
+  "embeddings",
+  "gpu",
+  "machine learning",
+  "mlops",
+  "optimization",
+  "perception",
+  "python",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2025-10-22T23:06:45Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "Who We Are\n\nNuro believes self-driving vehicles are the most immediate and profound opportunity for AI to drive positive change in the physical world. Safer streets, more time for what matters, and easier access to the world around us, that’s why we’re building a universal autonomy platform: self-driving for all roads and all rides.\n\nFounded in 2016, Nuro is a physical AI company developing Level 4 autonomous driving technology for a wide range of vehicles, use cases, and markets. Powered by the Nuro Driver™, our universal autonomy platform enables the global mobility ecosystem to deploy autonomy at scale, from robotaxis and logistics fleets to personal vehicles.\n\nWith years of real-world deployment experience and a flexible, partner-led business model, Nuro is working toward a future where millions of autonomous vehicles powered by our technology help make everyday life safer, easier, and more connected.\n\nNuro has raised over $2B in capital from Uber, NVIDIA, Google, Softbank, Fidelity, T. Rowe Price, and other leading investors.\n\nAbout the Role\n\nOur software team is growing, and we are looking for talented engineers who are graduating by December 2026 to join us and be instrumental to one of the following areas: Data Platform, Onboard Systems, ML Infrastructure, Simulation, or Technical Infrastructure teams.\n\nAbout the Work\n\nDepending on your skill set and areas of interest you will work on some or all of the following:\n\n• Data Platform: The Data Platform serves as a comprehensive management system for Nuro AI Driver's data, labels, and metrics, facilitating seamless access functionality. The team focuses on data annotation across various domains, including 2D/3D perception, mapping, behavior trajectory, and language/text. It also handles data ingestion and mining, employing methods such as heuristics and embedding search. Additionally, the platform supports the autonomy evaluation infrastructure by providing detailed introspection.\n\n• Onboard Systems: Our onboard system team’s software engineers provide a reliable and high-performance platform that allows our autonomy teams to integrate their autonomy software and algorithms that work across various self-driving platforms. This work requires close collaboration with our software teams, hardware teams, and systems/safety team to make sure new software and hardware work together safely and reliably and resolve onboard error and performance problems.\n\n• Technical Infrastructure: this group owns few fundamental services for entire engineering organizations: generic compute platform to host mission-critical workflows such as data processing and simulation, storage management service which manages hundreds of PB of data, cloud infrastructure serves as IaaC which provisions and maintains all cloud resources, engineering productivity provides tools such as build and CI/CD to make engineering work more efficient.\n\nAbout You\n\nYou have deep expertise and prior experience in some or many of the following areas:\n\n• You are a current Bachelor’s Degree or Master’s Degree candidate in Computer Science, Electrical Engineering, Robotics, or related field, graduating before or in June 2027.\n\n• You have experience in one or more of the following areas: large-scale distributed systems; data storage and processing systems; advanced algorithms using C++ and Python; machine learning, multithreading; x86 architecture; and software performance tuning and optimization, robotics software frameworks, different compute modalities (CPU, GPU, FPGA) etc.\n\n• You have strong problem-solving and programming skills.\n\nAt Nuro, your base pay is one part of your total compensation package. For this position, the reasonably expected base pay range is between $153,000 to $176,000 for the level at which this job has been scoped. Your base pay will depend on several factors, including your experience, qualifications, education, location, and skills. In the event that you are considered for a different level, a higher or lower pay range would apply. This position is also eligible for an annual performance bonus, equity, and a competitive benefits package\n\nAt Nuro, we celebrate differences and are committed to a diverse workplace that fosters inclusion and psychological safety for all employees. Nuro is proud to be an equal opportunity employer and expressly prohibits any form of workplace discrimination based on race, color, religion, gender, sexual orientation, gender identity or expression, national origin, age, genetic information, disability, veteran status, or any other legally protected characteristics.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://nuro.ai/careersitem?gh_jid=7351066",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you authorized to work in the country in which you are applying?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now, or will you in the future, require sponsorship for employment in the country which you are applying?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "This position is hybrid and requires 4 days a week in office, including Thursdays in our Mountain View, CA headquarters and the remaining 3 days in either Mountain View or our San Francisco, CA office. Are you able to meet this requirement?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-26T16:07:53Z"
+ },
+ "output_resume": "builder/older/resumes/nuro--software-engineer-ai-platform-new-grad--b5c2b6a4.docx",
+ "output_status": "builder/older/status/nuro--software-engineer-ai-platform-new-grad--b5c2b6a4.json",
+ "output_answers": "builder/older/answers/nuro--software-engineer-ai-platform-new-grad--b5c2b6a4.json",
+ "output_cover_letter": "builder/older/cover_letters/nuro--software-engineer-ai-platform-new-grad--b5c2b6a4.docx",
+ "job_link": "https://nuro.ai/careersitem?gh_jid=7351066",
+ "apply_link": "https://nuro.ai/careersitem?gh_jid=7351066",
+ "company_size": "mid",
+ "company_size_basis": "107 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (107 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Are you authorized to work in the country in which you are applying?  (options: Yes | No)",
+  "[ANSWER, required] Do you now, or will you in the future, require sponsorship for employment in the country which you are applying?  (options: Yes | No)",
+  "[ANSWER, required] This position is hybrid and requires 4 days a week in office, including Thursdays in our Mountain View, CA headquarters and the remaining 3 days in either Mountain View or our San Francisco, CA office. Are you able to meet this requirement?  (options: Yes | No)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "job_id": "xdof--member-of-technical-staff-embodied-capabilities--4ffa0e7a",
+ "date_folder": "2026-11-22",
+ "key": "ashby:2d7a5135-f77d-4123-8de8-1b842cc15bb1",
+ "company": "XDOF",
+ "title": "Member of Technical Staff, Embodied Capabilities",
+ "url": "https://jobs.ashbyhq.com/XDOF/2d7a5135-f77d-4123-8de8-1b842cc15bb1",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": true,
+ "locations": [
+  "San Mateo Hybrid",
+  "San Mateo, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "evaluation",
+  "fine-tuning",
+  "llm",
+  "python",
+  "robotics",
+  "statistics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$150K – $280K • Offers Equity",
+ "posted_at": "2026-11-22T12:10:11Z",
+ "first_seen": "2026-11-26T23:26:01Z",
+ "job_description": "At XDOF, we’re at an inflection point. Frontier labs are racing to build general-purpose robots, and high-quality training data is the bottleneck. We’re building the foundation behind the foundation models – the data collection systems, operational capability, exabyte-scale data warehouse, and model evaluation platform – to help our partners drive the field forward.\n\nWe’re looking for an Embodied Capabilities researcher to figure out what frontier models can actually do in the physical world, and where they fall short. You’ll design the tasks behind our benchmarks and RL environments, prove them out on our real robots, and use our data to decide what to build next. Examples of things you might work on: designing a benchmark suite that separates today’s best VLAs, finding the tasks where LLM agents break down, and turning data insights into new tasks and targeted data collections.\n\nWhat You’ll Do\n\nEmbodied Capabilities researchers own our tasks end to end: what we measure, how we grade it, and whether it’s a good measurement. Sample projects include:\n\n - designing tasks for LLMs, VLAs, and WAMs that isolate real robotics capabilities, from precise contact to long-horizon planning and recovery from mistakes\n\n - implementing tasks on our evaluation platform, including reward functions, verifiers, success criteria, and environment configs\n\n - validating tasks on real hardware with our operators to prove they’re possible, prevent reward hacking, and calibrate their difficulty\n\n - building the simulated versions of tasks for our RL environments, including measuring real-world variation, like the spread of starting positions\n\n - owning the task taxonomy that decides which capabilities each task tests and which environments it belongs in\n\n - analyzing evaluation results and our collected data to find capability gaps, unreliable tasks, and coverage gaps\n\n - publishing findings on where frontier models stand in the physical world\n\nYou might be a good fit if you have:\n\n - strong programming skills in Python\n\n - hands-on experience with robot manipulation, and an intuition for what makes a physical task hard\n\n - strong data analysis skills, including working with large episode datasets and video\n\n - a solid grasp of experimental design and statistics, and thought hard about what a score actually measures\n\n - a working knowledge of current VLAs and LLM agents, and what they can and can’t do\n\n - a creative, adversarial mindset: you enjoy designing challenges and finding ways around them\n\nBonus points if you have:\n\n - designed robotics competitions or benchmarks (e.g. RoboCup, BEHAVIOR, RoboArena, IROS or ICRA challenges)\n\n - experience with LLM-as-judge, reward modeling, or RL post-training\n\n - worked with simulation (MuJoCo, Isaac Sim, or similar) or real2sim pipelines\n\n - fine-tuned a VLA or run model baselines yourself\n\n - experience with CAD or 3D printing for fixtures and repeatable setups",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/XDOF/2d7a5135-f77d-4123-8de8-1b842cc15bb1/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you require visa sponsorship now or in the future? If so, which one?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Can you work onsite/hybrid at the required location",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us? And why are you interested in  applying?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Linkedin URL",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-26T23:26:36Z"
+ },
+ "output_resume": "builder/2026-11-22/resumes/xdof--member-of-technical-staff-embodied-capabilities--4ffa0e7a.docx",
+ "output_status": "builder/2026-11-22/status/xdof--member-of-technical-staff-embodied-capabilities--4ffa0e7a.json",
+ "output_answers": "builder/2026-11-22/answers/xdof--member-of-technical-staff-embodied-capabilities--4ffa0e7a.json",
+ "output_cover_letter": "builder/2026-11-22/cover_letters/xdof--member-of-technical-staff-embodied-capabilities--4ffa0e7a.docx",
+ "job_link": "https://jobs.ashbyhq.com/XDOF/2d7a5135-f77d-4123-8de8-1b842cc15bb1",
+ "apply_link": "https://jobs.ashbyhq.com/XDOF/2d7a5135-f77d-4123-8de8-1b842cc15bb1/application",
+ "company_size": "small",
+ "company_size_basis": "30 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (30 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Do you require visa sponsorship now or in the future? If so, which one?",
+  "[ANSWER, required] Can you work onsite/hybrid at the required location",
+  "[ANSWER, required] How did you hear about us? And why are you interested in  applying?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Linkedin URL"
+ ]
+}

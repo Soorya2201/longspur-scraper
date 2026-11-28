@@ -1,0 +1,139 @@
+{
+ "job_id": "thinking-machines--software-engineer-privacy-data-governance--125c917e",
+ "date_folder": "2026-10-27",
+ "key": "ashby:d6098644-7904-4423-9330-a1b7f5767fbc",
+ "company": "Thinking Machines",
+ "title": "Software Engineer, Privacy & Data Governance",
+ "url": "https://jobs.ashbyhq.com/ThinkingMachines/d6098644-7904-4423-9330-a1b7f5767fbc",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "data pipelines",
+  "fine-tuning",
+  "machine learning",
+  "mlops",
+  "python",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-27T18:52:00Z",
+ "first_seen": "2026-10-27T20:46:54Z",
+ "job_description": "ABOUT THINKING MACHINES\n\nThe mission of Thinking Machines is to build AI that extends human will and judgment. We are training frontier models with Inkling, developing Tinker to let people make models their own, and crafting interfaces that broaden human-AI communication. We believe the future worth building is human, and we're hiring people who want to build it.\n\n\n\n\nABOUT THE ROLE\n\nWe're looking for an engineer to help manage how data is handled across Thinking Machines: what we collect and acquire, where it is stored, who and what systems can access it, how long we keep it, and how it's used in training, evaluation, and products. You'll help build the systems that let us protect privacy and make definitive statements about our practices from data inventory and classification through access and purpose controls to retention, deletion, and audit. You'll also collaborate closely with researchers and product engineers to answer privacy questions that don’t have textbook answers.\n\nThis is a role for someone who knows privacy deeply and treats it as an engineering problem rather than a checklist. The questions we face are rarely settled by policy alone: what it means to honor a deletion request against a trained model; how customers' fine-tuning data on Tinker should be isolated, never commingled, and only used for the customer; when to deidentify data (and how) vs. apply differential privacy to it. We want someone who can weigh privacy against model quality, research velocity, and product usefulness, pick a defensible answer, and then build it.\n\n\n\n\nWHAT YOU'LL DO\n\n - Implement and enforce privacy and data governance across internal systems day to day by building systems like data classification tagging, retention jobs, deletion pipelines, and data classifiers and integrating them across systems at Thinking Machines.\n\n - Build the isolation guarantees that keep customer and user data separate and protected, including the training data customers bring to Tinker and the conversations people have with our interfaces.\n\n - Run privacy reviews and threat models on new data sources, training runs, and product features, and close them out by shipping the control, the check, or the tooling, not only a recommendation.\n\n - Translate legal and policy requirements (GDPR, CCPA, contractual commitments) into working code: policy-as-code, CI checks, and pipeline enforcement, built and maintained by you.\n\n - Maintain shared libraries and guardrails that make the private path the default, and fix them when they break or fall out of date.\n   \n   \n\n\nSKILLS AND QUALIFICATIONS\n\n\nMINIMUM QUALIFICATIONS\n\n - Built and shipped at least one production privacy or data governance system (retention/deletion pipeline, policy evaluation engine, data cataloging and/or lineage system, consent system, or similar) and owned it through to operation, not just design.\n\n - Written and operated production code in Python or a comparable language, evidenced by a system you can walk through in detail: what it does, how it fails, how you debugged it.\n\n - Direct experience with enforcing privacy or governing data in an AI/ML data pipeline (training data, fine-tuning, inference, or evaluation) and can describe a specific privacy risk you identified or mitigated in one of these systems.\n\n - Has chosen pragmatic controls over ideal ones on real systems, and can describe what was shipped as a result.\n\n - Has written a technical requirement or control directly from a legal or policy obligation (GDPR, CCPA, or similar), and can name the obligation and the control.\n\n\nPREFERRED QUALIFICATIONS\n\n - Experience at an AI lab or with ML infrastructure: training data curation, multi-tenant fine-tuning platforms, or inference systems that handle user data.\n\n - Has implemented a privacy-enhancing technique (deidentification, differential privacy, secure enclaves) in a real system, and can describe where it fell short.\n\n - Experience building data lineage, metadata, or policy-engine tooling, or large-scale deletion and retention systems.\n\n - Background in security engineering, or has worked directly with a security team on access control implementation.\n\n - Has been one of the first engineers building out a privacy function, and can point to the specific systems they personally built, not just the program they ran.\n\n\n\n\nLOGISTICS\n\n - Location: This role is based in San Francisco, California. \n\n - Compensation: Depending on background, skills and experience, the expected annual salary range for this position is $300,000 - $350,000 USD.\n\n - Visa sponsorship: We sponsor visas. While we can't guarantee success for every candidate or role, if you're the right fit, we're committed to working through the visa process together.\n\n - Benefits: Thinking Machines offers generous health, dental, and vision benefits, unlimited PTO, paid parental leave, and relocation support as needed.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/ThinkingMachines/d6098644-7904-4423-9330-a1b7f5767fbc/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Role Title",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current Company",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Candidate Confidentiality Acknowledgment",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I agree",
+     "I do not agree"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-25T10:40:15Z"
+ },
+ "output_resume": "builder/2026-10-27/resumes/thinking-machines--software-engineer-privacy-data-governance--125c917e.docx",
+ "output_status": "builder/2026-10-27/status/thinking-machines--software-engineer-privacy-data-governance--125c917e.json",
+ "output_answers": "builder/2026-10-27/answers/thinking-machines--software-engineer-privacy-data-governance--125c917e.json",
+ "output_cover_letter": "builder/2026-10-27/cover_letters/thinking-machines--software-engineer-privacy-data-governance--125c917e.docx",
+ "job_link": "https://jobs.ashbyhq.com/ThinkingMachines/d6098644-7904-4423-9330-a1b7f5767fbc",
+ "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/d6098644-7904-4423-9330-a1b7f5767fbc/application",
+ "company_size": "mid",
+ "company_size_basis": "60 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (60 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Current Role Title",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, required] Candidate Confidentiality Acknowledgment  (options: I agree | I do not agree)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Current Company",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Website"
+ ]
+}

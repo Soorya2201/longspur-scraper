@@ -1,0 +1,287 @@
+{
+ "job_id": "snorkel-ai--research-scientist-rl-training--e1f04105",
+ "date_folder": "older",
+ "key": "greenhouse:6009496004",
+ "company": "Snorkel AI",
+ "title": "Research Scientist - RL Training",
+ "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6009496004",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": true,
+ "locations": [
+  "New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote)",
+  "Palo Alto, California, United States",
+  "San Francisco"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "algorithms",
+  "aws",
+  "data pipelines",
+  "distributed training",
+  "evaluation",
+  "fine-tuning",
+  "gcp",
+  "hugging face",
+  "kubernetes",
+  "llm",
+  "machine learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-05-29T21:22:40Z",
+ "first_seen": "2026-11-09T20:24:40Z",
+ "job_description": "About Snorkel\n\nSnorkel AI is the frontier AI data lab, helping teams build the data and environments behind high-performing frontier and agentic AI. We combine technology with research-driven AI data development to create datasets, benchmarks, evals, and custom solutions for real-world AI systems. Founded out of the Stanford AI Lab in 2019, Snorkel works with leading AI labs and enterprises to move from better data to better outcomes.\n\nExcited to help us redefine how AI is built? Apply to be the newest Snorkeler!\n\nABOUT THE ROLE\n\nWe are looking for a Research Scientist to advance reinforcement learning for large language models. You will develop, implement, and run training methods that help models solve frontier-level challenging tasks, especially complex, multi-turn, long-horizon problems with different forms of feedback and interactions. By connecting RL research with Snorkel’s ability to build high-quality, domain-specific tasks, environments, and data—and using training and evaluation results to improve both—you will help push model capabilities forward and shape a distinctive research direction for Snorkel.\n\nYou will lead research and development on RL training for large language models. This includes designing algorithms and training recipes, implementing them in our scalable framework, and evaluating their impact across diverse tasks and environments. You will diagnose training behavior and model failures, then work with the data team to identify gaps in tasks, environments, or training signals and assess whether changes improve results. A key focus is extending RL to modern settings such as extremely complex, multi-turn, long-horizon tasks with various forms of feedback.\n\nMAIN RESPONSIBILITIES\n\n• Research and implement cutting-edge reinforcement learning algorithms and training recipes for large language models, adapting and extending methods such as GRPO for complex, multi-turn, and long-horizon tasks; evaluate their effects on learning, generalization, and performance across diverse environments.\n\n• Design and build data pipelines that generate high-quality training signals for RL workflows, including AI-assisted data annotation and curation data pipelines to improve model generalization to unseen benchmarks .\n\n• Prototype and iterate on end-to-end RL training recipes, using training and evaluation results to identify what improves performance and where tasks, environments, or training signals need to change.\n\n• Work with research scientists, ML engineers, data teams, and delivery teams to diagnose training results, turn findings into actionable improvements to data and environments, and validate those improvements in subsequent training runs.\n\n• Stay current with advances in large-scale distributed LLM training and scalable RL, and apply relevant methods to our training systems and challenging environments, including tool-use and other complex tasks.\n\n• Contribute to Snorkel's research publications and internal knowledge base in RL and model training.\n\nPREFERRED QUALIFICATIONS\n\n• Deep expertise in reinforcement learning for language models, including policy optimization, credit assignment, and learning from sparse or delayed rewards; experience designing or adapting methods for multi-turn and long-horizon tasks.\n\n• Experience training or fine-tuning 30B+ large language models at scale, including familiarity with distributed training infrastructure.\n\n• Strong proficiency in Python and ML frameworks, especially PyTorch and HuggingFace and hands-on experience with RL frameworks such as Verl.\n\n• Strong software engineering skills, with a track record of building research systems and training pipelines that others can run, extend, and maintain.\n\n• Familiarity with ML infrastructure and cloud platforms and tools (AWS, GCP, Kubernetes, Slurm, etc.); experience with large-scale RL training pipelines a strong plus.\n\n• Ability to analyze training behavior and evaluation results, identify likely causes of failures or regressions, and turn findings into concrete improvements to training methods, tasks, environments, or data.\n\n• Ph.D. in machine learning, reinforcement learning, or a related field strongly preferred; exceptional industry experience considered.\n\nActual compensation will be determined based on factors including skills, qualifications, experience, and geographic location.\n\nSalary range(s) for this role\n\n$200,000—$450,000 USD\n\nBe Your Best at Snorkel\n\nJoining Snorkel AI means becoming part of a company that has market proven solutions, robust funding, and is scaling rapidly—offering a unique combination of stability and the excitement of high growth. As a member of our team, you’ll have meaningful opportunities to shape priorities and initiatives, influence key strategic decisions, and directly impact our ongoing success. Whether you’re looking to deepen your technical expertise, explore leadership opportunities, or learn new skills across multiple functions, you’re fully supported in building your career in an environment designed for growth, learning, and shared success.\n\nSnorkel AI is proud to be an Equal Employment Opportunity employer and is committed to building a team that represents a variety of backgrounds, perspectives, and skills. Snorkel AI embraces diversity and provides equal employment opportunities to all employees and applicants for employment. Snorkel AI prohibits discrimination and harassment of any type on the basis of race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state, or local law. All employment is decided on the basis of qualifications, performance, merit, and business need.\n\nWe will ensure that individuals with disabilities are provided reasonable accommodation to participate in the job application or interview process, to perform essential job functions, and to receive other benefits and privileges of employment. Please contact us to request accommodation.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/snorkelai/jobs/6009496004",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub URL",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GDPR Disclosure",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Acknowledge/Confirm"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you require sponsorship or other assistance or support to be authorized to, or otherwise, work from the US?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Your authorization to work in the country where you live:",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "I am authorized to work in the US due to my nationality.",
+     "I am authorized to work in the US based on a valid work permit and do NOT need a company to sponsor my visa.",
+     "I am authorized to work in the US based on a valid work permit and require a company to sponsor my visa.",
+     "I am not authorized to work in the US and require visa support."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Where do you currently reside? (City, State)",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you open to relocating to either the SF Bay Area or New York and working in one of our office locations in a hybrid in-office arrangement?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Current Company",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Legal First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Legal Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 8,
+  "fetched_at": "2026-11-24T03:41:15Z"
+ },
+ "output_resume": "builder/older/resumes/snorkel-ai--research-scientist-rl-training--e1f04105.docx",
+ "output_status": "builder/older/status/snorkel-ai--research-scientist-rl-training--e1f04105.json",
+ "output_answers": "builder/older/answers/snorkel-ai--research-scientist-rl-training--e1f04105.json",
+ "output_cover_letter": "builder/older/cover_letters/snorkel-ai--research-scientist-rl-training--e1f04105.docx",
+ "job_link": "https://job-boards.greenhouse.io/snorkelai/jobs/6009496004",
+ "apply_link": "https://job-boards.greenhouse.io/snorkelai/jobs/6009496004",
+ "company_size": "small",
+ "company_size_basis": "39 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (39 open roles on its careers board); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] GDPR Disclosure  (options: Acknowledge/Confirm)",
+  "[ANSWER, required] Will you require sponsorship or other assistance or support to be authorized to, or otherwise, work from the US?  (options: Yes | No)",
+  "[ANSWER, required] Your authorization to work in the country where you live:  (options: I am authorized to work in the US due to my nationality. | I am authorized to work in the US based on a valid work permit and do NOT need a company to sponsor my visa. | I am authorized to work in the US based on a valid work permit and require a company to sponsor my visa. | I am not authorized to work in the US and require visa support.)",
+  "[ANSWER, required] Where do you currently reside? (City, State)",
+  "[ANSWER, required] Are you open to relocating to either the SF Bay Area or New York and working in one of our office locations in a hybrid in-office arrangement?  (options: Yes | No)",
+  "[ANSWER, required] Legal First Name",
+  "[ANSWER, required] Legal Last Name",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, optional] GitHub URL",
+  "[PROFILE, optional] Website",
+  "[PROFILE, required] Current Company",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

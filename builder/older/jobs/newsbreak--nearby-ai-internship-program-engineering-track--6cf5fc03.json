@@ -1,0 +1,175 @@
+{
+ "job_id": "newsbreak--nearby-ai-internship-program-engineering-track--6cf5fc03",
+ "date_folder": "older",
+ "key": "greenhouse:4712896006",
+ "company": "NewsBreak",
+ "title": "Nearby AI Internship Program - Engineering Track",
+ "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4712896006",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 72,
+ "priority_company": false,
+ "locations": [
+  "Mountain View, California, United States",
+  "Mountain View, California, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "algorithms",
+  "data pipelines",
+  "databases",
+  "embeddings",
+  "git",
+  "information retrieval",
+  "java",
+  "llm",
+  "machine learning",
+  "python",
+  "rag"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-09-11T22:37:28Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "About NewsBreak\n\nLocal life runs on local information. What happened down the street? Who can fix this? Where should we go tonight? NewsBreak started in 2015 to answer these questions, and today more than 40 million people a month rely on us to follow what’s going on in their zip code.\n\nThree platforms with one vision: powering local life. Led by founder and CEO Jeff Zheng, NewsBreak is our local life and news platform; Nearby AI connects people with local businesses; and NDot AI helps publishers and creators grow and earn.\n\nBuilding for the long term. A $115 million Series C made us a unicorn in 2021, and we keep investing in our people. We’re Great Place to Work® certified and named to Fast Company’s Best Workplaces for Innovators (2025) and Fortune’s Best Workplaces in the Bay Area™ (2026).\n\nEveryone makes an impact. Whether you write code, shape products, tell our story, or run the business, we want people who own projects end to end, stay curious, and speak up. Join us.\n\nLearn more at: NewsBreak, Nearby AI, NDot AI\n\nAbout Nearby AI\n\nNearby AI is a new company from NewsBreak building a trust-first marketplace for local home services. We help homeowners understand a problem, what it should reasonably cost, and whether to hire at all before they are connected to a provider, and we help service providers win work on fit and outcomes rather than on speed of contact.\n\nOur mission: give people clarity and control from the first sign of a problem to a job done right, and give good contractors work they are equipped to win.\n\nWe are a small founding team. We work from evidence, keep a written record of decisions, and hold a short set of product principles we do not trade for revenue: no pay-for-rank, no sharing of customer contact information beyond what the customer approved, and no quality claims we cannot substantiate.\n\nThe role\n\nHelp build the personalized provider-recommendation pipeline end to end: user understanding with LLMs, provider retrieval and ranking, backstage agent workflows, multi-source knowledge integration, and evaluation, working with engineers and product managers from design through launch.\n\n• User understanding and personalization: use LLMs to extract service requirements, preferences, and constraints from conversations, profiles, and context\n\n• Provider retrieval and ranking: combine semantic search, recommendation algorithms, and provider features (capabilities, coverage, transaction-backed reputation, user fit) to improve relevance and coverage\n\n• Agent workflows: build backstage pipelines connecting intent understanding, retrieval, provider comparison, and recommendation decisions, with explanations a user can check\n\n• Multi-source data and knowledge integration: entity matching across business information, reviews, credentials, and service coverage\n\n• Evaluation and delivery: build evaluation datasets, analyze failure cases and user feedback, improve quality, reliability, and latency; ship and iterate\n\nQualifications\n\nMinimum:\n\n• Pursuing a bachelor's degree or higher in Computer Science, AI, or a related field.\n\n• Proficient in Python or Java with solid data structures and algorithms.\n\n• Hands-on experience developing LLM applications or agents (RAG, agent workflows, evaluation harnesses).\n\n• Understanding of search, recommendation, or ML fundamentals.\n\n• Strong problem-solving and communication; initiative to own results.\n\nPreferred:\n\n• Embeddings, hybrid search, reranking, learning to rank, or personalized matching.\n\n• Elasticsearch, MongoDB, PostgreSQL, vector databases, or data pipelines.\n\n• Shipped products, open-source contributions, or independent projects showing individual impact.\n\n• Research and personal projects count; GitHub links and demos welcome.\n\nThe US base salary range for this full-time position is listed below. Pay may vary based on a number of factors including job-related skills, level, experience, geographic location and relevant education or training. At NewsBreak, we design our overall rewards package to attract top talents. Depending on the position, the role may also be eligible for discretionary bonus and options. Your recruiter can share more details during the hiring process.\n\nAnnual Base Pay Range\n\n$30—$70 USD\n\nCPRA Privacy Notice for California Candidates",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/newsbreak/jobs/4712896006",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 1,
+  "fetched_at": "2026-11-24T16:02:56Z"
+ },
+ "output_resume": "builder/older/resumes/newsbreak--nearby-ai-internship-program-engineering-track--6cf5fc03.docx",
+ "output_status": "builder/older/status/newsbreak--nearby-ai-internship-program-engineering-track--6cf5fc03.json",
+ "output_answers": "builder/older/answers/newsbreak--nearby-ai-internship-program-engineering-track--6cf5fc03.json",
+ "output_cover_letter": "builder/older/cover_letters/newsbreak--nearby-ai-internship-program-engineering-track--6cf5fc03.docx",
+ "job_link": "https://job-boards.greenhouse.io/newsbreak/jobs/4712896006",
+ "apply_link": "https://job-boards.greenhouse.io/newsbreak/jobs/4712896006",
+ "company_size": "mid",
+ "company_size_basis": "62 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (62 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, optional] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

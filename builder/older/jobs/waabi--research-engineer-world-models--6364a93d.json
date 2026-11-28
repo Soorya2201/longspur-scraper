@@ -1,0 +1,177 @@
+{
+ "job_id": "waabi--research-engineer-world-models--6364a93d",
+ "date_folder": "older",
+ "key": "lever:ef8b9a24-a010-4ef6-814c-3503e268e9a3",
+ "company": "Waabi",
+ "title": "Research Engineer, World Models",
+ "url": "https://jobs.lever.co/waabi/ef8b9a24-a010-4ef6-814c-3503e268e9a3",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA",
+  "Toronto, ON",
+  "Pittsburgh, PA",
+  "Remote US & Canada"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "algorithms",
+  "computer vision",
+  "data pipelines",
+  "diffusion",
+  "distributed systems",
+  "distributed training",
+  "generative ai",
+  "inference optimization",
+  "jax",
+  "llm",
+  "machine learning",
+  "mlops"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-04-02T15:36:53Z",
+ "first_seen": "2026-10-15T23:57:31Z",
+ "job_description": "Waabi, founded by AI visionary Raquel Urtasun, is the leader in Physical AI. With a world-class team, we're unlocking the next era of autonomous transportation with technology that's powering commercial autonomous trucks and robotaxis. Waabi is backed by and partners with world leaders in AI, automotive, logistics, and deep tech.\n \nWith offices in Toronto, San Francisco, Dallas, and Pittsburgh, Waabi is growing quickly and looking for diverse, innovative and collaborative candidates who want to impact the world in a positive way. To learn more visit: www.waabi.ai\n\n\nWaabi’s autonomous-driving stack is powered by Waabi World, which delivers realistic, scalable, controllable, and efficient simulation. As a Research Engineer in the World Models team, you will develop algorithms and productionize the next generation of World Models that can reason about complex, dynamic 4D environments.\nThis role focuses on large-scale world models for temporal reasoning and generation, including video models, multimodal generative models, LLM/VLM/VLA models, and predictive models of traffic participants and scenes. Your work will directly power Waabi World’s ability to model future evolution, synthesize realistic safety-critical scenarios, and provide rich generative priors for downstream planning, testing, and training.\nYou will…\nDesign, implement, and scale state-of-the-art generative and predictive world-modeling systems: \nVideo generation and prediction\nLatent diffusion / autoregressive / flow-matching models\nMultimodal foundation models for driving scenes\nLLM / VLM / VLA methods for scene understanding, reasoning, and control\nGenerative scenario modeling and controllable simulation\nModel distillation\nCollaborate closely with Research Scientists to translate cutting-edge model prototypes into robust, large-scale, distributed training and inference pipelines.\nOptimize model training and inference for efficiency, speed, and reliability on large-scale datasets.\nBuild large scale data pipelines to build high quality datasets for training\nEnsure the quality, stability, and maintainability of the world model codebase and infrastructure.\nStay on top of emerging advances in generative AI, distributed systems, and efficient model deployment in robotics.\n \nQualifications:\nStrong software engineering and implementation: You have very strong Python & PyTorch (or JAX) skills; strong software-engineering fundamentals, and extensive experience with distributed training and large-scale model deployment.\nDemonstrated technical impact: You have a Master's degree in Computer Vision, Machine Learning, Robotics, or a related field, or equivalent industry experience in model development and scaling.\nExpert domain knowledge: You have built and deployed generative or predictive models of the physical world, focusing on scale, efficiency, and robustness for real-world applications.\nTeam player: You have worked in a close-knit team of researchers and engineers and have strong communication to deliver successful projects in a fast-paced environment. \n \nBonus:\nExperience with infrastructure and tooling for large-scale ML training (e.g., cloud platforms, Kubeflow, Ray).\nExperience with efficient model serving and deployment (e.g., ONNX, TensorRT).\nPublications or research at top ML/CV/Robotics conference (e.g., CVPR, ECCV, NeurIPS)\n\nThe US yearly salary range for this role is: $155,000 - $269,000 USD in addition to competitive perks & benefits. Waabi US Inc.’s yearly salary ranges are determined based on several factors in accordance with the Company’s compensation practices. The salary base range is reflective of the minimum and maximum target for new hire salaries for the position across all US locations.  Note: The Company provides additional compensation for employees in this role, including equity incentive awards and an annual performance bonus.\n \n\n\nPerks/Benefits:\nCompetitive compensation and equity awards.\nHealth and Wellness benefits encompassing Medical, Dental and Vision coverage (for full-time employees only).\nUnlimited Vacation.\nFlexible hours and Work from Home support.\nDaily drinks, snacks and catered meals (when in office).\nRegularly scheduled team building activities and social events both on-site, off-site & virtually.\nAs we grow, this list continues to evolve! \n \nWaabi is a technology start-up building technologies to transform the way the world moves. Join our talented team to be a part of the future and to make an impact!\n \nWaabi is an equal opportunity employer. We celebrate diversity and are committed to creating a supportive, inclusive, and accessible workplace for all our employees. We seek applicants of all backgrounds and identities, across race, color, ethnicity, national origin or ancestry, age, citizenship, religion, sex, sexual orientation, gender identity or expression, military or veteran status, marital status, pregnancy or parental status, caregiver status, disability, or any other characteristic protected by law. We make workplace accommodations for qualified individuals with disabilities as required by applicable law. If reasonable accommodation is needed to participate in the job application or interview process please let our recruiting team know.\n",
+ "application": {
+  "status": "ok",
+  "source": "lever",
+  "apply_url": "https://jobs.lever.co/waabi/ef8b9a24-a010-4ef6-814c-3503e268e9a3/apply",
+  "questions": [
+   {
+    "label": "Which location are you applying for?",
+    "required": false,
+    "type": "select",
+    "options": [
+     "Toronto, ON",
+     "San Francisco, CA",
+     "Pittsburgh, PA",
+     "Remote US & Canada"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn profile",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "file",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Full name",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current location",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current company",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn or Personal Website  URL",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub URL",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Portfolio  URL",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Transcripts (if applying for Co-op/Internship) URL",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Other URL",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-27T13:17:11Z"
+ },
+ "output_resume": "builder/older/resumes/waabi--research-engineer-world-models--6364a93d.docx",
+ "output_status": "builder/older/status/waabi--research-engineer-world-models--6364a93d.json",
+ "output_answers": "builder/older/answers/waabi--research-engineer-world-models--6364a93d.json",
+ "output_cover_letter": "builder/older/cover_letters/waabi--research-engineer-world-models--6364a93d.docx",
+ "job_link": "https://jobs.lever.co/waabi/ef8b9a24-a010-4ef6-814c-3503e268e9a3",
+ "apply_link": "https://jobs.lever.co/waabi/ef8b9a24-a010-4ef6-814c-3503e268e9a3/apply",
+ "company_size": "mid",
+ "company_size_basis": "80 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (80 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Which location are you applying for?  (options: Toronto, ON | San Francisco, CA | Pittsburgh, PA | Remote US & Canada)",
+  "[ANSWER, optional] Transcripts (if applying for Co-op/Internship) URL",
+  "[ANSWER, optional] Other URL",
+  "[PROFILE, optional] LinkedIn profile",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] Full name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, optional] Current location",
+  "[PROFILE, required] Current company",
+  "[PROFILE, required] LinkedIn or Personal Website  URL",
+  "[PROFILE, optional] GitHub URL",
+  "[PROFILE, optional] Portfolio  URL"
+ ]
+}

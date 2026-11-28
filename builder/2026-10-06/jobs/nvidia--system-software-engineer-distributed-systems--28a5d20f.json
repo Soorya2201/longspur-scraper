@@ -1,0 +1,63 @@
+{
+ "job_id": "nvidia--system-software-engineer-distributed-systems--28a5d20f",
+ "date_folder": "2026-10-06",
+ "key": "workday:nvidia:JR2026726",
+ "company": "NVIDIA",
+ "title": "System Software Engineer, Distributed Systems",
+ "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer--Distributed-Systems_JR2026726-1",
+ "job_status": "no longer listed",
+ "section": "no_yoe",
+ "match_score": 71,
+ "priority_company": true,
+ "locations": [
+  "US, CA, Santa Clara"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "5+ years developing and operating production software in Go and/or Python, ide",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "ci/cd",
+  "docker",
+  "gpu",
+  "kubernetes",
+  "linux",
+  "llm",
+  "python",
+  "rest apis"
+ ],
+ "jd_skills_missing_from_resume": [
+  "distributed systems",
+  "go"
+ ],
+ "warnings": [
+  "prefers 5+ yrs"
+ ],
+ "salary": "",
+ "posted_at": "2026-10-06T00:00:00Z",
+ "first_seen": "2026-10-06T15:16:28Z",
+ "job_description": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in a diverse, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world.\n\nThe VLSI Productivity and Infrastructure team supports 1000+ chip design engineers by building tools and platforms that supercharge their everyday work. Our mission: make chip designers faster. We build and operate long shelf-life systems spanning build automation, observability, analytics, automated error detection/remediation, and codebase modernization—with a strong commitment to stability. Our core workflow infrastructure runs as userspace software on bare-metal Linux hosts (no sudo, no containers). We coordinate shared state and artifacts via NFS, launch long-running, compute-heavy workflows on IBM LSF, and provide adjacent services for APIs and observability. This is a high-ownership environment where you'll often be the expert on what you build. We are looking for a pragmatic and versatile systems engineer who enjoys working near the metal and building tools that empower other engineers. This is a generalist role with an emphasis on distributed systems and operational excellence in a “below containers” world: coordination, reliability, performance, and safe evolution of legacy systems (including incremental modernization of large codebases into Go). This isn't a CI/CD pipeline configuration role; you will be writing the userspace software that manages state, concurrency, and reliability at scale.\n\nWhat you will be doing:\n\n•\nDesign, build, and deliver core components of our next-generation productivity platforms\n\n•\nDevelop reliable userspace infrastructure for long-running engineering workflows at scale on bare-metal Linux hosts\n\n•\nBuild state coordination over NFS (atomicity, idempotency/dedup, partial-write recovery, without privileged ops)\n\n•\nBuild and improve orchestration around IBM LSF (submission/tracking, retries/cancel, log capture, fairness/backpressure)\n\n•\nConvert legacy codebases into modern powerhouses using incremental migration techniques (e.g., Perl to Go), with stage gates, parity strategies, and strong observability\n\n•\nDebug and improve performance and reliability across Linux and Kubernetes, including operational tooling\n\n•\nCollaborate with engineering users to turn ambiguous workflows into durable production systems\n\nWhat we need to see:\n\n•\nB.S. CS/EE (or equivalent experience)\n\n•\n5+ years developing and operating production software in Go and/or Python, ideally in large codebases\n\n•\nStrong Linux fundamentals: processes, filesystems, permissions, synchronization/locks, concurrency, and debugging\n\n•\nSolid distributed-systems thinking: failures, retries/timeouts, backoff, idempotency, and operational rigor\n\n•\nExperience building long-runtime automation or services on shared compute clusters (batch schedulers, build systems)\n\n•\nAbility to translate ambitious, high-level goals into a safe delivery plan (instrumentation, staged rollout, measurable outcomes)\n\nWays to stand out from the crowd:\n\n•\nHands-on experience with shared filesystems at scale (NFS), or coordination patterns on eventually-consistent storage\n\n•\nExperience with batch job scheduling, shared compute fleets, or build systems\n\n•\nTrack record of incremental modernization (tests, shadow runs, canaries, rollback plans)\n\n•\nExperience partitioning/optimizing metadata-heavy systems and reducing I/O or R/W hot spots\n\n•\nStrong incident/debug tactics: clear root-cause analysis, remediation, and guardrails as well as rapid comprehension and ownership of unfamiliar codebases in any language (including LLM-generated code) to implement high-leverage changes\n\nWith competitive salaries and a generous benefits package, we are widely considered to be one of the technology world’s most desirable employers. We have some of the most forward-thinking and hardworking people in the world working for us and, due to unprecedented growth, our exclusive engineering teams are rapidly growing. If you're a creative and autonomous engineer with a real passion for technology, we want to hear from you.\n\nYour base salary will be determined based on your location, experience, and the pay of employees in similar positions. The base salary range is 152,000 USD - 241,500 USD for Level 3, and 184,000 USD - 287,500 USD for Level 4.\n\nYou will also be eligible for equity and benefits.\n\nApplications for this job will be accepted at least until October 10, 2026.\n\nThis posting is for an existing vacancy.\n\nNVIDIA uses AI tools in its recruiting processes.\n\nNVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",
+ "application": {
+  "status": "unavailable",
+  "source": "workday",
+  "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer--Distributed-Systems_JR2026726-1",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "Workday shows its questions only after sign-in"
+ },
+ "output_resume": "builder/2026-10-06/resumes/nvidia--system-software-engineer-distributed-systems--28a5d20f.docx",
+ "output_status": "builder/2026-10-06/status/nvidia--system-software-engineer-distributed-systems--28a5d20f.json",
+ "output_answers": "builder/2026-10-06/answers/nvidia--system-software-engineer-distributed-systems--28a5d20f.json",
+ "output_cover_letter": "builder/2026-10-06/cover_letters/nvidia--system-software-engineer-distributed-systems--28a5d20f.docx",
+ "job_link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer--Distributed-Systems_JR2026726-1",
+ "apply_link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer--Distributed-Systems_JR2026726-1",
+ "company_size": "large",
+ "company_size_basis": "FAANG+",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (FAANG+)",
+ "application_questions": [
+  "Application form not available here (Workday shows its questions only after sign-in). Open apply_link to see the questions."
+ ],
+ "job_status_note": "Removed from the README (closed, or it no longer passes the filters). Kept here because the builder already worked on it."
+}

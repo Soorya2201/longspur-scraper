@@ -1,0 +1,122 @@
+{
+ "job_id": "roam--platform-engineer--b750af76",
+ "date_folder": "older",
+ "key": "ashby:f82daaf1-9f9e-42d5-bc07-249436ddda7e",
+ "company": "Roam",
+ "title": "Platform Engineer",
+ "url": "https://jobs.ashbyhq.com/tryroam/f82daaf1-9f9e-42d5-bc07-249436ddda7e",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 78,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "- 1+ year full time experience at a hypergrowth startup.",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "backend",
+  "databases",
+  "diffusion",
+  "embeddings",
+  "evaluation",
+  "fine-tuning",
+  "llm",
+  "python",
+  "robotics",
+  "sql"
+ ],
+ "jd_skills_missing_from_resume": [
+  "ios"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "$180K – $400K • 0.25% – 1%",
+ "posted_at": "2025-06-09T01:23:29Z",
+ "first_seen": "2026-10-12T00:52:49Z",
+ "job_description": "About Roam\n\nRoam is an Applied AI lab building World Models for highly retentive 3D environments. We're lifting models from the 2D plane of pixels into the full dimensionality of interactive worlds. Our work spans everything required to perceive, reason about, and create in 3D, with applications across simulation, design, and play.\n\nOur first focus is gaming: 3D environment generation and understanding for interactive entertainment, technology that enables millions of people to explore, create, and share highly engaging worlds together.\n\n\n\nSimilar to how TikTok turned everyone into a creator through easy-to-use tools, we will let everyone turn their ideas into games without needing any technical skills.\n\nSince founding earlier this year, we have:\n\n - Locked in 1,000+ gaming & livestream creators (100 K–10 M followers each) who will launch Roam games to an aggregate reach of 250 M+ fans.\n\n - Assembled a 12 person applied AI team spanning ByteDance Seed, Nous Research, NASA (multi-agent workflows, diffusion model training), second-time technical founders, engineers that made 100+ games for Voodoo and Supersonic and built mobile apps from 0–2M DAUs.\n\n - Raised an unannounced round from investors behind Google Deepmind, Bytedance, Anduril, Together AI and Polymarket, angels from OpenAI, Anthropic, xAI, Windsurf & large content creators.\n\n - Acquired a consumer product studio with 11.5M+ downloads.\n\n\n\nAbout the Role:\n\nYou’ll work at the intersection of applied AI and large-scale platform engineering. Your focus will be on building and owning the core infrastructure, platforms, and toolchains that power our AI-driven generation tools. Our current engineering focus spans:\n\n - Architect and automate self-serve developer platforms: build pipelines for LLM‑powered game generation, asset integration, and production-ready toolchains.\n\n - Design integrations across 3D engines, iOS/mobile, and cloud systems to speed up iteration and deployment.\n\n - Instrument automated testing and feedback systems that learn from both self-play and user behavior, accelerating bug detection and product polish.\n\n - Own new platform features end-to-end —from design to production, ensuring reliability, scalability, and developer usability.\n\n - Quickly assess and refine Roam’s existing architecture, enforce clear service contracts, and eliminate deployment friction in your first week.\n   \n   \n\nWe’re looking for engineers who have:\n\n - Scaled AWS (Lambda, SQS, S3, EC2, IAM, DynamoDB), and multiplier backend infra.\n\n - Deep fluency in sql, nosql, python.\n\n - Significant experience in software engineering and in applied AI.\n\n - Comfort with Vector DBs (Pinecone, OpenSearch) and semantic search systems.\n\n - 1+ year full time experience at a hypergrowth startup.\n\nStrong candidates may also have:\n\n - Training and finetuning diffusion and language models\n\n - Work in research and robotics\n\n - Experience with Game Development, 3D engines / Shaderlab\n\nCompensation:\n\n - Base salary of $180,000 – $400,000, and 0.25% - 1% equity.\n\n - Free housing, food, and transportation.\n\n - Visa Sponsorship & relocation support.\n\n\n\nGrowth Opportunity\n\nYou’ll join a mission-driven team working at the frontier of AI world generation. We're HQ'd in SF and currently work 7 days a week. In this role, you’ll have the opportunity to:\n\n - Own Roam’s infrastructure, devops and training setups.\n\n - Define new benchmarks for fun, retention, and interactive intelligence in 3D worlds using behavioral data across thousands of environments.\n\n - Ship alongside a team that has already built products for 13M+ users, with 1000+ large creators ready to deploy our technology.\n\n\n\nIf you're excited to move fast, build at the edge of what's possible, and help define how AI inhabits 3D worlds, let's talk.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/tryroam/f82daaf1-9f9e-42d5-bc07-249436ddda7e/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Github  & other links",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": " What products have you worked on?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work for Roam?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you authorized to work in the U.S. without current or future sponsorship?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-24T03:41:21Z"
+ },
+ "output_resume": "builder/older/resumes/roam--platform-engineer--b750af76.docx",
+ "output_status": "builder/older/status/roam--platform-engineer--b750af76.json",
+ "output_answers": "builder/older/answers/roam--platform-engineer--b750af76.json",
+ "output_cover_letter": "builder/older/cover_letters/roam--platform-engineer--b750af76.docx",
+ "job_link": "https://jobs.ashbyhq.com/tryroam/f82daaf1-9f9e-42d5-bc07-249436ddda7e",
+ "apply_link": "https://jobs.ashbyhq.com/tryroam/f82daaf1-9f9e-42d5-bc07-249436ddda7e/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] What products have you worked on?",
+  "[ANSWER, required] Why do you want to work for Roam?",
+  "[ANSWER, required] Are you authorized to work in the U.S. without current or future sponsorship?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Github  & other links"
+ ]
+}

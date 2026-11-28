@@ -1,0 +1,240 @@
+{
+ "job_id": "xai-spacex-ai--software-engineer-voice-model--2affddcf",
+ "date_folder": "older",
+ "key": "greenhouse:5051966007",
+ "company": "xAI (SpaceX AI)",
+ "title": "Software Engineer, Voice Model",
+ "url": "https://job-boards.greenhouse.io/xai/jobs/5051966007",
+ "job_status": "closed",
+ "section": "no_yoe",
+ "match_score": 84,
+ "priority_company": false,
+ "locations": [
+  " Palo Alto, CA",
+  " Palo Alto, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "data pipelines",
+  "distributed training",
+  "fine-tuning",
+  "jax",
+  "kubernetes",
+  "python",
+  "pytorch",
+  "reinforcement learning",
+  "spark"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-03-16T20:39:18Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.\n\nSpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.\n\nSOFTWARE ENGINEER, VOICE MODEL\n\nYou'll join the Grok Voice Model team as a software engineer. You'll design, build, and run the software systems behind Grok Voice, which delivers natural, low-latency, multilingual spoken interactions across devices and in real time. The team owns the full engineering stack behind the model, from large-scale data processing to distributed training to production deployment.\n\nRESPONSIBILITIES:\n\n• Design, build, and maintain large-scale distributed data pipelines that ingest, process, and annotate real-world and synthetic audio, so the training and evaluation systems get reliable, high-quality data\n\n• Build and optimize the distributed training infrastructure and software for speech-language models in JAX and PyTorch, including the systems that run supervised fine-tuning and reinforcement learning at scale\n\n• Build automated evaluation and testing systems that measure accuracy, audio quality, latency, and real-time performance, plus the experimentation infrastructure used to validate every model release\n\n• Integrate voice models into production applications and real-time services, write the technical specifications for spoken interactions, and own deployment from prototype to global scale with a focus on stability, low latency, and reliability\n\n• Profile and optimize system performance across training and inference, including throughput, latency, memory use, and compute efficiency\n\nBASIC QUALIFICATIONS:\n\n• Bachelor's degree in computer science, software engineering, computer engineering, electrical engineering, or another engineering discipline\n\n• Experience building and running large-scale distributed training and inference systems on Kubernetes\n\n• Experience implementing and optimizing model training and inference software in JAX or PyTorch\n\n• Experience building automated testing, evaluation, and A/B experimentation pipelines for production systems\n\nPREFERRED SKILLS AND EXPERIENCE:\n\n• Expert-level Python, writing clean, efficient, production-quality code for large-scale systems\n\n• Hands-on experience building distributed data processing systems with tools like Spark and Ray\n\n• A proactive, self-driven attitude and the ability to deliver in a fast-paced, high-caliber team\n\nCOMPENSATION AND BENEFITS:\n\n$150,000 - $450,000 USD\n\nBase salary is just one part of our total rewards package at SpaceXSI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short & long-term disability insurance, life insurance, and various other discounts and perks.\n\nSpaceXSI is an equal opportunity employer. For details on data processing, view our Recruitment Privacy Notice.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/xai/jobs/5051966007",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Full Legal Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Full Legal Name in Native Language (e.g. Chinese Characters, Cyrillic, Farsi etc)",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "GitHub Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "X Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your preferred coding language?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Your Location",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If working in the US, will you now, or in the future, require sponsorship for employment visa status (e.g., H-1B visa) to legally work in the US?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Please indicate your SpaceXSI employment history.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "I have never worked for SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter",
+     "I am a current or former SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter Intern",
+     "I am a current SpaceX employee",
+     "I am a current SpaceXAI employee",
+     "I am a current SpaceXSI employee",
+     "I am a former SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter employee",
+     "I am currently working or have worked at a SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter facility for another employer (i.e. contracted by a third-party employer)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What exceptional work have you done?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Company careers page / website",
+     "LinkedIn",
+     "Indeed",
+     "Glassdoor",
+     "Google search (or other search engine)",
+     "Employee referral",
+     "Friend, family, or personal network",
+     "Recruiter or staffing agency",
+     "X (Twitter)",
+     "Other social media",
+     "University / school (career services, professor, Handshake, etc.)",
+     "Job fair, conference, or event",
+     "Previously employed with the company",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 9,
+  "fetched_at": "2026-10-28T22:41:32Z"
+ },
+ "output_resume": "builder/older/resumes/xai-spacex-ai--software-engineer-voice-model--2affddcf.docx",
+ "output_status": "builder/older/status/xai-spacex-ai--software-engineer-voice-model--2affddcf.json",
+ "output_answers": "builder/older/answers/xai-spacex-ai--software-engineer-voice-model--2affddcf.json",
+ "output_cover_letter": "builder/older/cover_letters/xai-spacex-ai--software-engineer-voice-model--2affddcf.docx",
+ "job_link": "https://job-boards.greenhouse.io/xai/jobs/5051966007",
+ "apply_link": "https://job-boards.greenhouse.io/xai/jobs/5051966007",
+ "company_size": "large",
+ "company_size_basis": "300 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (300 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Full Legal Name",
+  "[ANSWER, required] Full Legal Name in Native Language (e.g. Chinese Characters, Cyrillic, Farsi etc)",
+  "[ANSWER, optional] X Profile",
+  "[ANSWER, required] What is your preferred coding language?",
+  "[ANSWER, required] Your Location",
+  "[ANSWER, required] If working in the US, will you now, or in the future, require sponsorship for employment visa status (e.g., H-1B visa) to legally work in the US?  (options: Yes | No)",
+  "[ANSWER, required] Please indicate your SpaceXSI employment history.  (options: I have never worked for SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter | I am a current or former SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter Intern | I am a current SpaceX employee | I am a current SpaceXAI employee | I am a current SpaceXSI employee | I am a former SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter employee | I am currently working or have worked at a SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter facility for another employer (i.e. contracted by a third-party employer))",
+  "[ANSWER, required] What exceptional work have you done?",
+  "[ANSWER, required] How did you hear about us?  (options: Company careers page / website | LinkedIn | Indeed | Glassdoor | Google search (or other search engine) | Employee referral | Friend, family, or personal network | Recruiter or staffing agency | X (Twitter) | Other social media | University / school (career services, professor, Handshake, etc.) | Job fair, conference, or event | Previously employed with the company | Other)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] GitHub Profile",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
+ ]
+}

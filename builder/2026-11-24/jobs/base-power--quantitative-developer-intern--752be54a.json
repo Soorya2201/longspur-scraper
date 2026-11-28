@@ -1,0 +1,218 @@
+{
+ "job_id": "base-power--quantitative-developer-intern--752be54a",
+ "date_folder": "2026-11-24",
+ "key": "ashby:b6b2332e-1226-4575-b2c9-9e5258f2540e",
+ "company": "Base Power",
+ "title": "Quantitative Developer Intern",
+ "url": "https://jobs.ashbyhq.com/base-power/b6b2332e-1226-4575-b2c9-9e5258f2540e",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 75,
+ "priority_company": false,
+ "locations": [
+  "Austin, TX",
+  "Austin, Texas"
+ ],
+ "location_tier": "tx",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "algorithms",
+  "ci/cd",
+  "machine learning",
+  "optimization",
+  "python",
+  "sql",
+  "statistics",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-25T02:16:01Z",
+ "first_seen": "2026-11-25T10:39:26Z",
+ "job_description": "ABOUT BASE\n\nBase is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system. We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time.\n\n\n\n\nABOUT THE ROLE\n\nWe’re looking for a highly motivated, intellectually curious, mission-driven software engineer to join our Markets team. As an intern, you’ll work on high-impact problems critical to Base’s success and deliver solutions alongside full-time team members.\n\n\n\n\nWHAT YOU'LL DO\n\nAlgorithms & Optimization: \n\nAt Base, we operate distributed energy resources that trade in real-time electricity and ancillary service markets. You’ll help design and implement sequential decision algorithms that determine when and how to trade. Responsibilities will include:\n\n - Designing algorithms for trading a fleet of energy storage resources in ERCOT.\n\n - Validating physics- and economics-based models in a simulation environment.\n\n - Implementing and deploying new algorithms to our production trading stack.\n\n\n\nRisk & Trading: \n\nBase also enters into financial contracts to hedge against volatility in electricity markets. You’ll help identify, evaluate, and automate new hedging strategies. Responsibilities will include:\n\n - Quantifying long-term financial risk under different operating strategies.\n\n - Identifying and assessing new products and contract structures.\n\n - Developing software to automate valuation and execution of trades.\n\n\n\n\nWHAT YOU'LL BRING\n\n - First-principles thinker with a strong problem-solving mindset.\n\n - Expertise in optimization techniques and sequential decision-making algorithms.\n\n - Proficiency in statistics, machine learning, and data-driven decision-making.\n\n - Strong software engineering skills, including test-driven development and CI/CD workflows.\n\n - Proficiency in Python and SQL; ability to write clean, maintainable, and scalable code.\n\n\n\n\nPREFERRED SKILLS\n\n - Knowledge of energy markets, energy systems, or wholesale power trading.\n\n - Experience in commodities, equities, or derivatives trading.\n\n\n\n\nABOUT THE TEAM\n\nThe Markets team at Base is tasked with ensuring the grid-support performance and profitability of Base’s distributed battery fleet. This encompasses device communications with balancing authorities, telemetry analysis, algorithms for fleet aggregation and economic dispatch, through to financial portfolio management in wholesale energy markets. Our team is made up of physicists, economists, computer scientists, and engineers; the best candidates will bring the day-over-day intensity of an operator with the foresight to drive the long term development of simpler, more performant automated control. Success looks like building the airplane as it falls out of the sky.\n\n\n\nPlease note: Base is a startup, which means priorities shift and evolve quickly. Your role may expand or change based on the needs of the business at any given time, so the responsibilities listed may not be exhaustive.\n\n\n\n\nOUR VALUES\n\n - First Principles Thinking: Question assumptions. Principles > rules.\n\n - Operate at Base Pace: Focus on what matters, act quickly, and learn by doing.\n\n - Give & Get Feedback: Be direct, be humble, and maintain a growth mindset.\n\n - Everyone’s an Owner: Follow through on commitments and own results.\n\n - Strong Opinions, Loosely Held: Drive clarity and make calls with imperfect information.\n\n - Committed to the Mission: Rebuilding the grid is a big challenge. We work hard because we care deeply about the impact we’re creating. We work in-person. It’s not a 9-to-5. We are all-in.\n\n - Fun & Optimism Coexist with Grit: Collaboration and celebration coincide with the intensity of building real things.\n   \n   \n\n\nDO THE BEST WORK OF YOUR LIFE AT BASE.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/base-power/b6b2332e-1226-4575-b2c9-9e5258f2540e/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Tell us why you're a good fit for this position.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This role is fully in-office, five days a week. Are you able to meet this requirement, and/or are you open to relocating to meet this requirement?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you require sponsorship for employment now or in the future?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I am a U.S. citizen or permanent resident (Green Card holder)",
+     "I currently hold an H-1B visa and would need a transfer to Base",
+     "I hold a TN visa and can work for Base with a new employer petition, or I am a Canadian Citizen eligible for a TN1A visa under the USCMA",
+     "I am an Australian citizen and eligible for an E-3 visa",
+     "I currently hold OPT and will require H-1B sponsorship in the future",
+     "I currently hold STEM OPT and will require H-1B sponsorship in the future",
+     "I am authorized to work in the U.S. under CPT (Curricular Practical Training) for the duration of my academic program",
+     "I require initial H-1B sponsorship to work for Base now",
+     "I require another type of visa sponsorship to work for Base now",
+     "I am not currently authorized to work in the U.S."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about Base Power Company?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Base Power Company website",
+     "LinkedIn",
+     "Job Board (e.g., Indeed, Built In, AngelList, Handshake, 12Twenty, etc.)",
+     "Base employee or recruiter",
+     "Referral (friend, peer, professor, etc.)",
+     "Career fair or on-campus event",
+     "Social media (e.g., Instagram, Twitter, TikTok)",
+     "News article, podcast, or media mention",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you were referred to Base, please share the name of your referrer.",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "University",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Degree",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Graduation Date",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Work Term Availability",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Spring 2027 (January 11th - April 30th, 2027)",
+     "Summer 2027 (May 10th - August 20th, 2027)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently a Freshman or Sophomore in an undergraduate  program?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 10,
+  "fetched_at": "2026-11-25T10:40:14Z"
+ },
+ "output_resume": "builder/2026-11-24/resumes/base-power--quantitative-developer-intern--752be54a.docx",
+ "output_status": "builder/2026-11-24/status/base-power--quantitative-developer-intern--752be54a.json",
+ "output_answers": "builder/2026-11-24/answers/base-power--quantitative-developer-intern--752be54a.json",
+ "output_cover_letter": "builder/2026-11-24/cover_letters/base-power--quantitative-developer-intern--752be54a.docx",
+ "job_link": "https://jobs.ashbyhq.com/base-power/b6b2332e-1226-4575-b2c9-9e5258f2540e",
+ "apply_link": "https://jobs.ashbyhq.com/base-power/b6b2332e-1226-4575-b2c9-9e5258f2540e/application",
+ "company_size": "mid",
+ "company_size_basis": "199 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (199 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Tell us why you're a good fit for this position.",
+  "[ANSWER, required] This role is fully in-office, five days a week. Are you able to meet this requirement, and/or are you open to relocating to meet this requirement?",
+  "[ANSWER, required] Will you require sponsorship for employment now or in the future?  (options: I am a U.S. citizen or permanent resident (Green Card holder) | I currently hold an H-1B visa and would need a transfer to Base | I hold a TN visa and can work for Base with a new employer petition, or I am a Canadian Citizen eligible for a TN1A visa under the USCMA | I am an Australian citizen and eligible for an E-3 visa | I currently hold OPT and will require H-1B sponsorship in the future | I currently hold STEM OPT and will require H-1B sponsorship in the future | I am authorized to work in the U.S. under CPT (Curricular Practical Training) for the duration of my academic program | I require initial H-1B sponsorship to work for Base now | I require another type of visa sponsorship to work for Base now | I am not currently authorized to work in the U.S.)",
+  "[ANSWER, required] How did you hear about Base Power Company?  (options: Base Power Company website | LinkedIn | Job Board (e.g., Indeed, Built In, AngelList, Handshake, 12Twenty, etc.) | Base employee or recruiter | Referral (friend, peer, professor, etc.) | Career fair or on-campus event | Social media (e.g., Instagram, Twitter, TikTok) | News article, podcast, or media mention | Other)",
+  "[ANSWER, optional] If you were referred to Base, please share the name of your referrer.",
+  "[ANSWER, required] University",
+  "[ANSWER, required] Degree",
+  "[ANSWER, required] Graduation Date",
+  "[ANSWER, required] Work Term Availability  (options: Spring 2027 (January 11th - April 30th, 2027) | Summer 2027 (May 10th - August 20th, 2027))",
+  "[ANSWER, required] Are you currently a Freshman or Sophomore in an undergraduate  program?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn Profile URL",
+  "[PROFILE, optional] Website",
+  "[PROFILE, required] Current Location"
+ ]
+}

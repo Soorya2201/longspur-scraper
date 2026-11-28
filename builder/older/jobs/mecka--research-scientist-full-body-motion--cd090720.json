@@ -1,0 +1,180 @@
+{
+ "job_id": "mecka--research-scientist-full-body-motion--cd090720",
+ "date_folder": "older",
+ "key": "ashby:afbd6329-dee5-4f66-a776-690563f08a34",
+ "company": "Mecka",
+ "title": "Research Scientist – Full Body Motion",
+ "url": "https://jobs.ashbyhq.com/mecka.ai/afbd6329-dee5-4f66-a776-690563f08a34",
+ "job_status": "closed",
+ "section": "no_yoe",
+ "match_score": 77,
+ "priority_company": false,
+ "locations": [
+  "Toronto GTA",
+  "New York",
+  "Richmond Hill, ON"
+ ],
+ "location_tier": "us_pay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "diffusion",
+  "evaluation",
+  "python",
+  "pytorch",
+  "reinforcement learning",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$140K – $200K",
+ "posted_at": "2026-10-01T20:45:27Z",
+ "first_seen": "2026-11-17T22:39:36Z",
+ "job_description": "ABOUT MECKA AI\n\nMecka AI is building the data infrastructure layer for robotics and embodied AI.\nWe design and operate global systems for data capture, data labeling, and hardware-enabled workflows used by leading AI labs and robotics companies to train and validate humanoid and embodied AI systems.\nWe work closely with frontier robotics teams to bridge real-world data, simulation, learning-based systems, and deployed hardware.\n\n\nTHE ROLE\n\nOur recording rigs are egocentric: a head-mounted stereo or mono camera, sometimes with body-worn sensors, plus a smaller multi-camera ego-exo volume that gives us triangulated ground truth. From the wearer's point of view the hands and forearms are almost always visible, the torso partly, the legs and feet rarely. Today our pipeline fits Meta's Momentum Human Rig (MHR) to the hands, the upper-body keypoints and the metric camera trajectory, and places the result in the world. The lower body is inferred, the feet are an ankle-plus-offset pushed onto an assumed flat floor, and contact is a check that removes frames rather than a property of the estimate.\n\nYou will build the model that replaces that. The evidence you can condition on: the metric camera trajectory, hand and wrist poses, upper-body keypoints, 2D detections of whatever leg is in frame, and, in the ego-exo volume, full-body ground truth. The output we need: a full-body pose per frame in one metric world frame, on MHR / SOMA-X, that stands on the floor it is standing on, does not slide or sink, kneels and lies down when the wearer does — floor yoga is a real case — and reports per-frame contact with calibrated confidence. Motion capture, IMU suits and the ego-exo volume are yours to commission when the benchmark needs them.\n\nWe think the answer lives where physics-based character control meets human motion generation: a learned full-body motion prior conditioned on partial evidence, and simulation-based tracking or a contact-aware solver that makes the result physically consistent. If you have a better answer, that is the job.\n\n\nWHAT YOU'LL DO\n\n - Full-body motion prior. Train generative motion models — diffusion, autoregressive or masked — on mocap-scale data and our own rig data, conditioned on the partial evidence an egocentric rig produces, so they produce the lower body and feet when nothing sees them.\n\n - Physical consistency. Physics-based tracking or imitation of the kinematic estimate in simulation, or contact-aware optimisation on the body model, so the output has ground contact, no penetration, no foot skate and plausible balance — including floor work, where the standing assumption fails.\n\n - Contact as an output. Per-frame foot and body contact and the ground plane, with calibrated confidence, delivered alongside the pose.\n\n - The body model. MHR / SOMA-X native output; pose priors and constraints the production solver can consume.\n\n - Measurement, with the audit team. Define the lower-body, feet and contact metrics and the cohort they run on (ego-exo, mocap, IMU suit); commission captures against named gaps.\n\n - Hand-off. Prototype → runnable model on the cohort in a repo we own → the pod's production owners integrate. Publish what you learn; we are generous on publication.\n\n\nWHAT WE'RE LOOKING FOR\n\n - A research record in physics-based character animation, human motion generation, or 3D human pose and shape — a PhD or an equivalent body of work, with publications at SIGGRAPH / SIGGRAPH Asia, CVPR / ICCV / ECCV, NeurIPS / ICLR or CoRL.\n\n - Generative motion models. You have trained diffusion, autoregressive or masked motion models on mocap-scale data and conditioned them on constraints — keyframes, end effectors, paths, text.\n\n - Physics-based control. Motion imitation and tracking for simulated humanoids in the DeepMimic / AMP / MaskedMimic lineage; comfortable in Isaac Gym / Isaac Lab or MuJoCo and with reinforcement learning at scale.\n\n - Body models and kinematics. SMPL-X, MHR or SOMA-X; retargeting; contact and collision modelling.\n\n - Engineering to match. Clean PyTorch research code, and the will to run on noisy, real, large-scale data rather than clean benchmarks.\n\n - Research taste. You can turn \"full body from a head camera\" into a sequence of measurable steps and make steady progress on it.\n\n\nSTRONG PLUS\n\n - Egocentric or partial-observation full-body estimation — head- and hand-tracking to body.\n\n - Human–scene interaction and contact: scene-aware motion synthesis, volumetric body models.\n\n - Motion cleanup or denoising of estimated or corrupted motion.\n\n - Reusable motion priors for control, generative controllers, or large-scale motion tokenisation.\n\n - Having shipped a research model into a product or a game engine; familiarity with Momentum / MHR tooling.\n\n\nTECH STACK\n\n - Python / PyTorch for model design and training; reinforcement learning at scale.\n\n - Isaac Lab / MuJoCo; ProtoMotions- or MimicKit-class frameworks for physics-based character control.\n\n - SMPL-X / MHR / SOMA-X body models; AMASS-class motion capture.\n\n - Our data: hundreds of hours of ego-exo multi-view ground truth, thousands of hours of egocentric recordings, mocap and IMU-suit sessions on request.\n\nThe exact stack matters less than depth in motion generation or physics-based control and the judgment to make progress on an open problem.\n\n\nWHAT SUCCESS LOOKS LIKE\n\n - Lower-body and feet pass rate on the body cohort, and the physical-violation rate — penetration, foot skate, ground-plane — are measured from your first quarter and fall every quarter after.\n\n - Floor work — kneeling, sitting, lying, yoga — no longer breaks the estimate.\n\n - The production body solver runs your prior and your contact terms; delivered feet stand on the floor they are on.\n\n - A result on our public benchmark, and a publication, within the first year.\n\n\n\n\n\nWHO THIS ROLE IS NOT FOR\n\n - Pose-estimation researchers with no generative-model or physics depth — the upper body is already estimated; the problem is what the camera cannot see.\n\n - Graphics researchers who want clean motion capture and no noisy real data.\n\n - Anyone who needs the problem fully specified before starting.\n\n\n\nIf you don't check every box above but believe you can do the job, we encourage you to apply — we're looking for capability and trajectory, not a perfect checklist match.\n\nWe strive to create an inclusive work environment for all; we welcome applicants from all backgrounds and are committed to providing equal opportunities. Should you require any accommodations during the recruitment process, we will partner with you to meet your needs.\n\nWe may use AI-assisted tools to help evaluate applications against the requirements of this role. These tools support our recruiting team in identifying qualified candidates but do not replace human judgment or limit which applications may be reviewed or considered.\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/mecka.ai/afbd6329-dee5-4f66-a776-690563f08a34/application",
+  "questions": [
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin ",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you have work authorization for the location the role is posted in?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are your compensation expectations within the posted range for this role?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When are you available to start a new role?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Immediate",
+     "1 weeks' notice",
+     "2 weeks' notice",
+     "More than 2 weeks notice"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Which of the following have you worked with hands-on?",
+    "required": false,
+    "type": "MultiValueSelect",
+    "options": [
+     "Physics-based character control",
+     "Humanoid motion imitation/tracking",
+     "Reinforcement learning for simulated humanoids",
+     "Contact-aware human motion optimization",
+     "Isaac Gym / Isaac Lab",
+     "MuJoCo",
+     "DeepMimic / AMP / MaskedMimic or related methods",
+     "Human pose estimation only",
+     "None of the above"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you designed and trained generative models for human motion using motion-capture or comparable human-motion data?",
+    "required": false,
+    "type": "ValueSelect",
+    "options": [
+     "Yes, independently designed and trained them",
+     "Yes, substantially contributed to their design and training",
+     "I have trained/fine-tuned existing human-motion models",
+     "I have generative-model experience, but not human motion",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Which best describes your research experience in human motion generation, physics-based character animation/control, or 3D human pose and shape?",
+    "required": false,
+    "type": "ValueSelect",
+    "options": [
+     "I have published research and personally developed methods/models in one or more of these areas",
+     "I have substantial research experience developing methods/models in these areas but limited/no publications",
+     "My research is primarily in adjacent areas such as general computer vision, robotics, graphics, or ML",
+     "I have primarily applied/engineering experience",
+     "No direct experience"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-17T22:40:05Z"
+ },
+ "output_resume": "builder/older/resumes/mecka--research-scientist-full-body-motion--cd090720.docx",
+ "output_status": "builder/older/status/mecka--research-scientist-full-body-motion--cd090720.json",
+ "output_answers": "builder/older/answers/mecka--research-scientist-full-body-motion--cd090720.json",
+ "output_cover_letter": "builder/older/cover_letters/mecka--research-scientist-full-body-motion--cd090720.docx",
+ "job_link": "https://jobs.ashbyhq.com/mecka.ai/afbd6329-dee5-4f66-a776-690563f08a34",
+ "apply_link": "https://jobs.ashbyhq.com/mecka.ai/afbd6329-dee5-4f66-a776-690563f08a34/application",
+ "company_size": "small",
+ "company_size_basis": "41 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (41 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Do you have work authorization for the location the role is posted in?",
+  "[ANSWER, required] Are your compensation expectations within the posted range for this role?",
+  "[ANSWER, required] When are you available to start a new role?  (options: Immediate | 1 weeks' notice | 2 weeks' notice | More than 2 weeks notice)",
+  "[ANSWER, optional] Which of the following have you worked with hands-on?  (options: Physics-based character control | Humanoid motion imitation/tracking | Reinforcement learning for simulated humanoids | Contact-aware human motion optimization | Isaac Gym / Isaac Lab | MuJoCo | DeepMimic / AMP / MaskedMimic or related methods | Human pose estimation only | None of the above)",
+  "[ANSWER, optional] Have you designed and trained generative models for human motion using motion-capture or comparable human-motion data?  (options: Yes, independently designed and trained them | Yes, substantially contributed to their design and training | I have trained/fine-tuned existing human-motion models | I have generative-model experience, but not human motion | No)",
+  "[ANSWER, optional] Which best describes your research experience in human motion generation, physics-based character animation/control, or 3D human pose and shape?  (options: I have published research and personally developed methods/models in one or more of these areas | I have substantial research experience developing methods/models in these areas but limited/no publications | My research is primarily in adjacent areas such as general computer vision, robotics, graphics, or ML | I have primarily applied/engineering experience | No direct experience)",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Linkedin",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Phone number"
+ ]
+}

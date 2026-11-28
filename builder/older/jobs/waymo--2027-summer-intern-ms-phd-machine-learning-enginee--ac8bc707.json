@@ -1,0 +1,282 @@
+{
+ "job_id": "waymo--2027-summer-intern-ms-phd-machine-learning-enginee--ac8bc707",
+ "date_folder": "older",
+ "key": "greenhouse:8223735",
+ "company": "Waymo",
+ "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
+ "url": "https://careers.withwaymo.com/jobs?gh_jid=8223735",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 83,
+ "priority_company": true,
+ "locations": [
+  "San Francisco, CA, USA",
+  "San Francisco, California, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "c++",
+  "computer vision",
+  "data pipelines",
+  "deep learning",
+  "distributed training",
+  "evaluation",
+  "fine-tuning",
+  "gpu",
+  "jax",
+  "machine learning",
+  "perception",
+  "python"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-09-22T20:22:25Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "Waymo is an autonomous driving technology company with the mission to be the world's most trusted driver. Since its start as the Google Self-Driving Car Project in 2009, Waymo has focused on building the Waymo Driver—The World's Most Experienced Driver™—to improve access to mobility while saving thousands of lives now lost to traffic crashes. The Waymo Driver powers Waymo’s fully autonomous ride-hail service and can also be applied to a range of vehicle platforms and product use cases. The Waymo Driver has provided over ten million rider-only trips, enabled by its experience autonomously driving over 100 million miles on public roads and tens of billions in simulation across 15+ U.S. states.\n\nSoftware Engineering builds the brains of Waymo's fully autonomous driving technology. Our software allows the Waymo Driver to perceive the world around it, make the right decision for every situation, and deliver people safely to their destinations. We think deeply and solve complex technical challenges in areas like robotics, perception, decision-making and deep learning, while collaborating with hardware and systems engineers. If you’re a software engineer or researcher who’s curious and passionate about Level 4 autonomous driving, we'd like to meet you.\n\nWaymo interns partner with leaders in the industry on projects that create impact to the company. We believe learning is a two-way street: applying your knowledge while providing you with opportunities to expand your skill-set. Interns are an important part of our culture and our recruiting pipeline. Join us at Waymo for a fun and rewarding internship!\n\nYou will:\n\n• Train and fine-tune a large multi-task transformer over driving-log sequences, in JAX/Flax on TPUs - iterating on fine-tuning strategies, training data mixtures, and losses to improve evaluation quality for the hillclimbing workflow\n\n• Design and run rigorous offline and end-to-end evaluations - PR-AUC, calibration quality, and metric sensitivity on real hillclimbing A/B runs - and build the dataset and evaluation pipelines needed to produce them\n\n• Land production-quality code in a shared, high-traffic codebase, and communicate results through a design doc, team deep dives, and a final intern presentation, partnering with UEM Core, Data Science, and release-eval stakeholders\n\nYou have:\n\n• Currently enrolled in an PhD or MS program in Computer Science, Machine Learning or a related field, returning to the program after the internship\n\n• Hands-on experience training and evaluating deep learning models in a modern framework (JAX, PyTorch or TensorFlow), including building data pipelines, choosing losses, and debugging training runs\n\n• Strong programming skills in C++/Python, plus a solid grounding in ML fundamentals: precision/recall trade-offs, class imbalance, evaluation metric selection, and rigorous experiment design\n\nWe prefer:\n\n• Authorship of published papers in top-tier AI/ML, data mining, or computer vision conferences (e.g., NeurIPS, ICML, ICLR, KDD, CVPR, CoRL, SIGMOD, VLDB, ACL)\n\n• Research or applied experience with transformer and sequence models, multi-task learning, transfer learning or domain adaptation, and parameter-efficient fine-tuning of large pretrained models\n\n• Experience with JAX/Flax, distributed training on TPUs or GPUs, and large-scale data processing (MapReduce-style pipelines, SQL) for building training and evaluation datasets\n\n• Familiarity with autonomous driving, robotics, or simulation; and/or with probability calibration, uncertainty quantification, importance sampling, active learning, or rare-event and imbalanced-data modeling\n\nNote: This will be a hybrid onsite internship position. We will accept resumes on a rolling basis until the role is filled. To be in consideration for multiple roles, you will need to apply to each one individually - please apply to the top 3 roles you are interested in.\n\nThe expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.\n\nHourly Masters Pay\n\n$70—$70 USD\n\nThe expected hourly rate for this full-time position is listed below. Interns are also eligible to participate in the Company’s generous benefits programs, subject to eligibility requirements.\n\nHourly PhD Pay\n\n$85—$85 USD",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8223735",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you hear about this opportunity?",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "A personal contact at Google/Alphabet told me about the opportunity",
+     "A personal contact at Waymo told me about the opportunity",
+     "Academic Contact (professor recommendation, classmate, etc.)",
+     "Agency Recruiter Outreach",
+     "Alphabet's Internal Job Board (Grow)",
+     "Glassdoor",
+     "Handshake",
+     "Indeed",
+     "LinkedIn",
+     "Media (blog post, news article, etc.)",
+     "Social Media (Facebook, Twitter, etc.)",
+     "University Event (info session, tech talk, luncheon, etc.)",
+     "University Job Board",
+     "Waymo Careers Page",
+     "Waymo Industry Event (conference, career fair, etc.)",
+     "Waymo Recruiter Outreach",
+     "Waymo Advertising",
+     "Word of Mouth",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you require work authorization?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No",
+     "Unknown"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If yes, what kind? (If you do not require work authorization sponsorship please select Not Applicable.)",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "CPT",
+     "OPT",
+     "TN (Applicable for citizens of Canada or Mexico)",
+     "J-1",
+     "Other",
+     "I don't know",
+     "Not applicable"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Would you require an export license under the circumstances described below?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No",
+     "I'm not sure"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you a current or former Alphabet employee, intern, vendor, contractor, or temp (including Google and other Alphabet subsidiaries)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Current Alphabet Employee or Intern",
+     "Former Alphabet Employee or Intern",
+     "Current or Former member of Alphabet extended workforce",
+     "Never worked at Alphabet"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If yes, please provide your LDAP.",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please review and acknowledge our Candidate Privacy Policy linked below:",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "I acknowledge that I have read and understood the terms of the Waymo Applicant and Candidate Privacy Policy."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Please provide your full legal name as it appears on your government ID",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "To ensure a fair and accurate assessment of each candidate's unique capabilities, Waymo prohibits the use of unauthorized outside assistance during the interview process. This includes, but is not limited to, artificial intelligence (AI) tools, generative software, or third-party resources, unless explicitly authorized by the hiring team. By submitting this application, you acknowledge and agree to adhere to these guidelines.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "I acknowledge the above policies"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Please provide the state/region in which you currently reside.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "New York",
+     "Illinois",
+     "Another State in the US",
+     "APAC",
+     "EMEA",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 11,
+  "fetched_at": "2026-11-24T16:02:54Z"
+ },
+ "output_resume": "builder/older/resumes/waymo--2027-summer-intern-ms-phd-machine-learning-enginee--ac8bc707.docx",
+ "output_status": "builder/older/status/waymo--2027-summer-intern-ms-phd-machine-learning-enginee--ac8bc707.json",
+ "output_answers": "builder/older/answers/waymo--2027-summer-intern-ms-phd-machine-learning-enginee--ac8bc707.json",
+ "output_cover_letter": "builder/older/cover_letters/waymo--2027-summer-intern-ms-phd-machine-learning-enginee--ac8bc707.docx",
+ "job_link": "https://careers.withwaymo.com/jobs?gh_jid=8223735",
+ "apply_link": "https://careers.withwaymo.com/jobs?gh_jid=8223735",
+ "company_size": "large",
+ "company_size_basis": "354 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (354 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, optional] How did you hear about this opportunity?  (options: A personal contact at Google/Alphabet told me about the opportunity | A personal contact at Waymo told me about the opportunity | Academic Contact (professor recommendation, classmate, etc.) | Agency Recruiter Outreach | Alphabet's Internal Job Board (Grow) | Glassdoor | Handshake | Indeed | LinkedIn | Media (blog post, news article, etc.) | Social Media (Facebook, Twitter, etc.) | University Event (info session, tech talk, luncheon, etc.) | University Job Board | Waymo Careers Page | Waymo Industry Event (conference, career fair, etc.) | Waymo Recruiter Outreach | Waymo Advertising | Word of Mouth | Other)",
+  "[ANSWER, required] Do you require work authorization?  (options: Yes | No | Unknown)",
+  "[ANSWER, required] If yes, what kind? (If you do not require work authorization sponsorship please select Not Applicable.)  (options: CPT | OPT | TN (Applicable for citizens of Canada or Mexico) | J-1 | Other | I don't know | Not applicable)",
+  "[ANSWER, required] Would you require an export license under the circumstances described below?  (options: Yes | No | I'm not sure)",
+  "[ANSWER, required] Are you a current or former Alphabet employee, intern, vendor, contractor, or temp (including Google and other Alphabet subsidiaries)?  (options: Current Alphabet Employee or Intern | Former Alphabet Employee or Intern | Current or Former member of Alphabet extended workforce | Never worked at Alphabet)",
+  "[ANSWER, optional] If yes, please provide your LDAP.",
+  "[ANSWER, required] Please review and acknowledge our Candidate Privacy Policy linked below:  (options: I acknowledge that I have read and understood the terms of the Waymo Applicant and Candidate Privacy Policy.)",
+  "[ANSWER, required] Please provide your full legal name as it appears on your government ID",
+  "[ANSWER, required] To ensure a fair and accurate assessment of each candidate's unique capabilities, Waymo prohibits the use of unauthorized outside assistance during the interview process. This includes, but is not limited to, artificial intelligence (AI) tools, generative software, or third-party resources, unless explicitly authorized by the hiring team. By submitting this application, you acknowledge and agree to adhere to these guidelines.  (options: I acknowledge the above policies)",
+  "[ANSWER, required] Please provide the state/region in which you currently reside.  (options: New York | Illinois | Another State in the US | APAC | EMEA | Other)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] Website",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
+ ]
+}

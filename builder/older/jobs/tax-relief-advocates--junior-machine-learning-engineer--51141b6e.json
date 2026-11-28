@@ -1,0 +1,295 @@
+{
+ "job_id": "tax-relief-advocates--junior-machine-learning-engineer--51141b6e",
+ "date_folder": "older",
+ "key": "greenhouse:4759563008",
+ "company": "Tax Relief Advocates",
+ "title": "Junior Machine Learning Engineer",
+ "url": "https://job-boards.greenhouse.io/taxreliefadvocates/jobs/4759563008",
+ "job_status": "closed",
+ "section": "grad",
+ "match_score": 88,
+ "priority_company": false,
+ "locations": [
+  "Irvine, CA"
+ ],
+ "location_tier": "ca",
+ "yoe_required_min": 0.0,
+ "yoe_evidence": "ducation & Experience: Recent graduate (0–2 years of experience, including internships) in AI, NLP, computer ",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "azure",
+  "docker",
+  "fastapi",
+  "fine-tuning",
+  "llm",
+  "machine learning",
+  "mlops",
+  "nlp",
+  "pandas",
+  "python",
+  "pytorch"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-07-27T22:20:49Z",
+ "first_seen": "2026-11-19T00:20:41Z",
+ "job_description": "Junior Machine Learning Engineer\n\nLocation: Irvine, CA | On-site || Department: Technology || Employment Type: Full-time\n\nAbout the Role\n\nAre you a recent grad or early-career tech enthusiast ready to dive into AI and machine learning? Join our innovative team in Irvine, CA, to build cutting-edge models that automate tax form population, classify documents, predict client outcomes, and power intelligent tools in our tax automation ecosystem. No extensive experience required – just a passion for learning, stellar communication skills, and big ideas for transforming tax processes!\n\nWhat You’ll Do\n\n• Assist in designing, building, and fine-tuning machine learning models for document classification, entity extraction, and outcome prediction using tools like scikit-learn, PyTorch, or TensorFlow.\n\n• Support internal departments by transforming legacy workflows through the integration of AI-powered tools.\n\n• Evaluate Performance: Help establish metrics like recall, precision, and accuracy to assess model performance, optimizing to reduce errors in tax form extraction and chatbot responses.\n\n• Deploy & Monitor: Support model deployment using tools like MLflow, FastAPI, or Streamlit, and assist in versioning, logging, and monitoring live systems.\n\n• Learn & Grow: Contribute to a dynamic team, gaining hands-on experience with real-world AI applications in tax automation.\n\nWhat You Bring\n\n• Education & Experience: Recent graduate (0–2 years of experience, including internships) in AI, NLP, computer science, or related fields.\n\n• Technical Skills:\n\n• Basic proficiency in Python and familiarity with libraries like scikit-learn, PyTorch, or TensorFlow; familiarity with pandas for document extraction, a PDF extraction library, and/or token estimation libraries is a plus.\n\n• Experience working with LLM APIs and their payload outputs (e.g., OpenAI, Azure AI), along with OCR/document intelligence tools (e.g., Azure Document Intelligence, Google Document AI).\n\n• Interest in working with structured/unstructured data, especially financial or tax documents.\n\n• Soft Skills:\n\n• Exceptional communication skills to bridge technical and non-technical teams.\n\n• Eager to learn, with a proactive approach to problem-solving.\n\n• Strong documentation habits and a team-oriented mindset.\n\n• Nice-to-Have\n\n• Solid understanding of containerization, with experience building custom Docker images.\n\n• Familiarity with security fundamentals like role-based access control or JWT-based authentication.\n\n• Interest in regulatory or IRS compliance for AI models.\n\n• Exposure to Azure Synapse, Power BI, or Snowflake.\n\n• Experience with serverless architectures (e.g., AWS Lambda, Azure Functions) is a plus.\n\nWhy You’ll Love Working Here\n\n• Impact - Help revolutionize tax resolution through innovative AI and automation.\n\n• Ownership - Play a central role in delivering client-first solutions at scale.\n\n• Challenging Work - Take on exciting technical problems alongside top talent.\n\n• Culture - A vibrant, energetic team that balances hard work with a meaningful mission.\n\nWe’re not just building smarter systems. We’re building a better experience for every person who turns to us for help.\n\nCompensation\n\nBase Salary: $85,000 – $100,000 per year.\n\nTotal Compensation: Where a candidate lands in the range depends on job-related factors such as skills, experience, and scope of responsibility.\n\nThe salary range represents the Company’s good-faith estimate of the base salary it reasonably expects to pay at the time of hire.\n\nApplication Process\n\nQualified applicants will be invited to complete a brief AI-facilitated interview designed to help us learn more about your experience and qualifications. After the AI interview, a member of our recruiting team will personally review your responses and follow up with next steps if you’re selected to move forward. This AI tool is used solely to support our recruiters in the initial screening process. All final hiring decisions are made by our talent acquisition team.\n\nWe are an equal opportunity employer and all qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity or expression, pregnancy, age, national origin, disability status, genetic information, protected veteran status, or any other characteristic protected by law. is an Equal Opportunity Employer. We value diversity and encourage all qualified individuals to apply.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/taxreliefadvocates/jobs/4759563008",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you worked for Tax Processing Solutions, Tax Relief Advocates or any related entities in the past?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "**If YES to the above question, please list the entity and dates of employment below. Do not include past compensation or benefits.",
+    "required": false,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have any relatives or friends currently working at the company?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "**If YES to the above question, what is the current employee's name?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you at least 18 years or older?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your available start date?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your desired salary?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "$37,000 - $45,000",
+     "$45,000 - $65,000",
+     "$65,000 - $80,000",
+     "$80,000 - $100,000",
+     "$100,000 - $120,000",
+     "120,000+"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "This position is based in our Irvine, CA office. Regular on-site attendance for all scheduled shifts is an essential function of the role, and there is no remote work option. Are you able to perform the essential functions of this position, including regular on-site attendance, with or without reasonable accommodation?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the US and can you provide proof if offered a position?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to undergo a background check, in accordance with local law/regulations?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you consent to receiving SMS from TRA at the number provided?\n\nMessage and data rates may apply. Messaging frequency may vary. \n\nYou can opt out at any time by texting STOP. For assistance, text HELP or visit our website at www.tra.com. Visit https://tra.com/cms/privacy-policy for privacy policy and www.tra.com for Terms of Service.",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require employer sponsorship for an employment visa (e.g., H-1B)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes, I will require sponsorship now or in the future",
+     "No, I will not require sponsorship"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Would you require relocation to Irvine, CA?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please briefly provide examples of educational or professional experience with Machine Learning and AI.",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 15,
+  "fetched_at": "2026-11-19T00:39:50Z"
+ },
+ "output_resume": "builder/older/resumes/tax-relief-advocates--junior-machine-learning-engineer--51141b6e.docx",
+ "output_status": "builder/older/status/tax-relief-advocates--junior-machine-learning-engineer--51141b6e.json",
+ "output_answers": "builder/older/answers/tax-relief-advocates--junior-machine-learning-engineer--51141b6e.json",
+ "output_cover_letter": "builder/older/cover_letters/tax-relief-advocates--junior-machine-learning-engineer--51141b6e.docx",
+ "job_link": "https://job-boards.greenhouse.io/taxreliefadvocates/jobs/4759563008",
+ "apply_link": "https://job-boards.greenhouse.io/taxreliefadvocates/jobs/4759563008",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Have you worked for Tax Processing Solutions, Tax Relief Advocates or any related entities in the past?  (options: Yes | No)",
+  "[ANSWER, optional] **If YES to the above question, please list the entity and dates of employment below. Do not include past compensation or benefits.",
+  "[ANSWER, required] Do you have any relatives or friends currently working at the company?  (options: Yes | No)",
+  "[ANSWER, optional] **If YES to the above question, what is the current employee's name?",
+  "[ANSWER, required] Are you at least 18 years or older?  (options: Yes | No)",
+  "[ANSWER, required] What is your available start date?",
+  "[ANSWER, required] What is your desired salary?  (options: $37,000 - $45,000 | $45,000 - $65,000 | $65,000 - $80,000 | $80,000 - $100,000 | $100,000 - $120,000 | 120,000+)",
+  "[ANSWER, required] This position is based in our Irvine, CA office. Regular on-site attendance for all scheduled shifts is an essential function of the role, and there is no remote work option. Are you able to perform the essential functions of this position, including regular on-site attendance, with or without reasonable accommodation?  (options: Yes | No)",
+  "[ANSWER, required] Are you legally authorized to work in the US and can you provide proof if offered a position?  (options: Yes | No)",
+  "[ANSWER, required] Are you willing to undergo a background check, in accordance with local law/regulations?  (options: Yes | No)",
+  "[ANSWER, optional] Do you consent to receiving SMS from TRA at the number provided?\n\nMessage and data rates may apply. Messaging frequency may vary. \n\nYou can opt out at any time by texting STOP. For assistance, text HELP or visit our website at www.tra.com. Visit https://tra.com/cms/privacy-policy for privacy policy and www.tra.com for Terms of Service.  (options: Yes | No)",
+  "[ANSWER, required] Will you now or in the future require employer sponsorship for an employment visa (e.g., H-1B)?  (options: Yes, I will require sponsorship now or in the future | No, I will not require sponsorship)",
+  "[ANSWER, required] Would you require relocation to Irvine, CA?  (options: Yes | No)",
+  "[ANSWER, required] Please briefly provide examples of educational or professional experience with Machine Learning and AI.",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
+ ]
+}

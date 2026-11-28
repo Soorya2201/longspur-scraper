@@ -1,0 +1,144 @@
+{
+ "job_id": "thinking-machines--site-reliability-engineer-production--0d8ac5ea",
+ "date_folder": "older",
+ "key": "ashby:c4cddfec-33de-4f67-9801-1308c2151952",
+ "company": "Thinking Machines",
+ "title": "Site Reliability Engineer, Production",
+ "url": "https://jobs.ashbyhq.com/ThinkingMachines/c4cddfec-33de-4f67-9801-1308c2151952",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 69,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California",
+  "New York"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "algorithms",
+  "ci/cd",
+  "distributed systems",
+  "distributed training",
+  "fine-tuning",
+  "gpu",
+  "kubernetes",
+  "rest apis"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-08-31T23:35:34Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "ABOUT THINKING MACHINES\n\nThe mission of Thinking Machines is to build AI that extends human will and judgment. We are training frontier models with Inkling, developing Tinker to let people make models their own, and crafting interfaces that broaden human-AI communication. We believe the future worth building is human, and we're hiring people who want to build it.\n\n\n\n\nABOUT THE ROLE\n\nWe're looking for a Site Reliability Engineer (SRE) to drive the reliability of Tinker end-to-end. You'll work alongside the engineers building the platform and research teams to make every layer of the system more robust and resilient. \n\n\n\n\nABOUT TINKER\n\nTinker https://thinkingmachines.ai/tinker/ is our fine-tuning API that empowers researchers and developers to customize frontier AI to their needs — opening access to capabilities that have previously been concentrated in a handful of labs. We manage the infrastructure while allowing Tinkerers full flexibility in training open weights models with their own data, algorithms, and for their own needs. Tinker is rapidly adding new customers, features, and novel use-cases. We’re hiring to grow the platform alongside the Tinker community.\n\n\n\n\nWHAT YOU’LL DO\n\n - Define and own end-to-end reliability, from CI/CD flows to production observability and incident response.\n\n - Develop appropriate Service Level Objectives for distributed training systems, balancing job completion reliability and scheduling latency with development velocity.\n\n - Design and implement monitoring and observability across the full training path.\n\n - Drive incident response for Tinker platform issues, ensuring rapid recovery, thorough incident reviews, and systematic improvements that prevent recurrence.\n\n - Harden multi-tenant isolation and resource scheduling so that LoRA-based workload co-scheduling maximizes utilization without compromising reliability or data separation\n\n - Collaborate with security teams to address production vulnerabilities\n   \n   \n\n\nSKILLS AND QUALIFICATIONS\n\n\nMINIMUM QUALIFICATIONS\n\n - Bachelor's degree or equivalent experience in computer science, engineering, or similar.\n\n - Experience in distributed systems, cloud infrastructure, or site reliability engineering.\n\n - Proficiency writing software to solve reliability problems, including building tooling and automation.\n\n - Experience with production incident response, postmortems, and systematic reliability improvement.\n\n - Strong communication skills and track record of coordination across engineering and research teams.\n\n\nPREFERRED QUALIFICATIONS\n\n - Deep experience operating production cloud services at scale (e.g., public cloud platforms, internal cloud services)\n\n - Background in distributed training frameworks and how infrastructure failures surface in training behavior.\n\n - Track record building checkpoint and recovery systems for long-running distributed jobs.\n\n - Expertise in Kubernetes at scale: deploying, operating, debugging, and tuning clusters handling heterogeneous GPU workloads.\n   \n   \n\n\nLOGISTICS\n\n - Location: This role is based in San Francisco, California.\n\n - Compensation: Depending on background, skills and experience, the expected annual salary range for this position is $300,000- $400,000 USD.\n\n - Visa sponsorship: We sponsor visas. While we can't guarantee success for every candidate or role, if you're the right fit, we're committed to working through the visa process together.\n\n - Benefits: Thinking Machines offers generous health, dental, and vision benefits, unlimited PTO, paid parental leave, and relocation support as needed.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/ThinkingMachines/c4cddfec-33de-4f67-9801-1308c2151952/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Role Title",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current Company",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Candidate Confidentiality Acknowledgment",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I agree",
+     "I do not agree"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-26T04:05:25Z"
+ },
+ "output_resume": "builder/older/resumes/thinking-machines--site-reliability-engineer-production--0d8ac5ea.docx",
+ "output_status": "builder/older/status/thinking-machines--site-reliability-engineer-production--0d8ac5ea.json",
+ "output_answers": "builder/older/answers/thinking-machines--site-reliability-engineer-production--0d8ac5ea.json",
+ "output_cover_letter": "builder/older/cover_letters/thinking-machines--site-reliability-engineer-production--0d8ac5ea.docx",
+ "job_link": "https://jobs.ashbyhq.com/ThinkingMachines/c4cddfec-33de-4f67-9801-1308c2151952",
+ "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/c4cddfec-33de-4f67-9801-1308c2151952/application",
+ "company_size": "mid",
+ "company_size_basis": "60 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (60 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Current Role Title",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, required] Candidate Confidentiality Acknowledgment  (options: I agree | I do not agree)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Current Company",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Website"
+ ]
+}

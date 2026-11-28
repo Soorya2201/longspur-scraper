@@ -1,0 +1,138 @@
+{
+ "job_id": "profound--member-of-technical-staff-post-training--6106c67f",
+ "date_folder": "2026-10-29",
+ "key": "ashby:8f2dc9c1-82c1-4f9b-93f0-ebeabf053cd8",
+ "company": "Profound",
+ "title": "Member of Technical Staff, Post Training",
+ "url": "https://jobs.ashbyhq.com/profound/8f2dc9c1-82c1-4f9b-93f0-ebeabf053cd8",
+ "job_status": "no longer listed",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, California",
+  "New York, New York",
+  "New York, New York"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "databases",
+  "distributed training",
+  "evaluation",
+  "jax",
+  "kubernetes",
+  "llm",
+  "optimization",
+  "python",
+  "pytorch",
+  "reinforcement learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-29T21:11:49Z",
+ "first_seen": "2026-10-30T00:00:02Z",
+ "job_description": "Profound is the fastest-growing AI marketing platform, used by 15% of the Fortune 500 including Comcast, Estée Lauder, and Walmart, and innovators like Ramp, MongoDB, and Figma. It is where marketing teams do the work: research, briefs, content, campaigns, reporting, all in one place, alongside agents that carry the load with them.  \n\nBuilt on 2B+ real user prompts and growing, Profound’s data shows you what people ask AI and what the models say back. Profound's AI Marketer joins that data with deep context about our customers to find the opportunities worth acting on, and then puts agents to work: automating reporting, drafting content, auditing pages for readability, running competitive research. It measures what works and gets better every day.\n\nAs a Post-Training Engineer, you will turn Profound’s proprietary answer-engine data into models that are measurably better at the work our customers rely on: analyzing AI visibility, attributing citations, classifying sentiment, verifying claims, using tools, and running long-horizon agentic workflows. Most post-training is measured against benchmarks. Ours is measured by whether a Fortune 500 marketing team gets the right answer. You’ll own the full loop, from dataset to reward design to training run to deployment, then watch how your model performs with real customers and feed that into the next cycle.\n\nWhat you’ll do\n\n - Turn Profound’s answer-engine data (prompts, responses, citations, query fanouts) into high-quality training datasets\n\n - Build and iterate on SFT, preference optimization, and RL pipelines\n\n - Design reward signals that reflect what customers actually value: reward models, LLM judges, and verifiable rewards\n\n - Train models for tool use and long-horizon agentic workflows with the teams building AI Marketer and our analytics products\n\n - Work with the Evals team to define what “better” means for each model, and hold every training run to it\n\n - Prototype new methods on our compute and data infrastructure, and take the ones that work to production\n\n - Ship what you train, own its performance in production, and turn regressions and customer behavior into the next training cycle\n\nWho you are\n\n - Exceptional software engineering skills in Python and PyTorch (JAX a plus)\n\n - Hands-on post-training experience (SFT, RLHF, DPO, GRPO, or similar RL methods)\n\n - Experience with distributed training (e.g. FSDP, DeepSpeed, Ray; Kubernetes or Slurm)\n\n - Strong instincts for evaluation, and the ability to notice when a metric is misleading\n\n - A track record of owning work end to end, from early experiment to shipped model\n\n - Strong opinions about how models behave, and you keep up with current research\n\n - You’d rather see your model in production than in a paper\n\n - Comfortable operating in a fast-paced startup environment with rapid iteration cycles\n\nNice to have (optional):\n\n - Experience with agentic or tool-use training, synthetic data, or reward model design\n\n - Experience with retrieval or search-grounded models\n\n - Publications at venues like NeurIPS, ICML, ICLR, MLSys, ACL, or EMNLP\n\nLocation\n\nThis is an on-site role based in our NYC or SF office, designed for builders who thrive on speed, iteration, and meaningful impact.\n\nFor this role, the expected base salary range is $230,000 to $325,000. Profound’s total compensation package is designed to be competitive and includes base salary, equity, and a full range of benefits and perks. Final compensation will depend on factors such as your skills, experience, qualifications, and location, and will be determined during the interview process. Our recruiting team will share more details about the full compensation package and benefits as you move through hiring.\n\n\n\n#LI-PRO\n\nNote: All official communication from Profound will come from a @tryprofound.com email address. If you're contacted by anyone using a different domain, please disregard and report it as spam.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/profound/8f2dc9c1-82c1-4f9b-93f0-ebeabf053cd8/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Which of our primary locations are you interested in?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "New York, NY",
+     "San Francisco, CA"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in  the primary location you selected above?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship to work in the primary location you selected  above?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work at Profound?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-10-30T00:00:36Z"
+ },
+ "output_resume": "builder/2026-10-29/resumes/profound--member-of-technical-staff-post-training--6106c67f.docx",
+ "output_status": "builder/2026-10-29/status/profound--member-of-technical-staff-post-training--6106c67f.json",
+ "output_answers": "builder/2026-10-29/answers/profound--member-of-technical-staff-post-training--6106c67f.json",
+ "output_cover_letter": "builder/2026-10-29/cover_letters/profound--member-of-technical-staff-post-training--6106c67f.docx",
+ "job_link": "https://jobs.ashbyhq.com/profound/8f2dc9c1-82c1-4f9b-93f0-ebeabf053cd8",
+ "apply_link": "https://jobs.ashbyhq.com/profound/8f2dc9c1-82c1-4f9b-93f0-ebeabf053cd8/application",
+ "company_size": "mid",
+ "company_size_basis": "83 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (83 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Which of our primary locations are you interested in?  (options: New York, NY | San Francisco, CA)",
+  "[ANSWER, required] Are you legally authorized to work in  the primary location you selected above?",
+  "[ANSWER, required] Will you now or in the future require visa sponsorship to work in the primary location you selected  above?",
+  "[ANSWER, required] Why do you want to work at Profound?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Resume"
+ ],
+ "job_status_note": "Removed from the README (closed, or it no longer passes the filters). Kept here because the builder already worked on it."
+}

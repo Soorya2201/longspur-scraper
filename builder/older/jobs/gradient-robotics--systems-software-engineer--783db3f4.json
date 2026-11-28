@@ -1,0 +1,160 @@
+{
+ "job_id": "gradient-robotics--systems-software-engineer--783db3f4",
+ "date_folder": "older",
+ "key": "ashby:7c995dbf-5434-46e8-81b4-d845734029b6",
+ "company": "Gradient Robotics",
+ "title": "Systems Software Engineer",
+ "url": "https://jobs.ashbyhq.com/gradientrobotics/7c995dbf-5434-46e8-81b4-d845734029b6",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 86,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "- 1+ years of software engineering experience building systems close to hardware",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c++",
+  "ci/cd",
+  "computer vision",
+  "embedded",
+  "full stack",
+  "gpu",
+  "linux",
+  "machine learning",
+  "perception",
+  "python",
+  "rust",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-07-22T00:43:41Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "ABOUT THE COMPANY\n\nThe datacenter buildout is the largest industrial project in human history. Gradient builds the autonomous robots that make it possible.\n\nPartnered with the world's largest AI infrastructure companies and backed by the industry's best investors, we move fast and build full-stack systems that matter.\n\n\nABOUT THE ROLE\n\nWe're looking for a Systems Software Engineer to help move data from AI models to actuators. You'll work close to the hardware, from kernel and firmware up through the controls and perception layers, contributing to real-time pipelines that move hundreds of megabytes at single-digit millisecond latency. Vision inference, control loops, and actuation all live on the same clock, and you'll help keep them there. The goal: bring visibility and determinism into the end-to-end inference pipeline so the ML model is the only stochastic component. We iterate fast (multiple robot generations in months, not years), so the code you ship lands on real machines doing real precision work almost immediately.\n\n\n\n\nRESPONSIBILITIES\n\n - Ship performance-critical code to real robots daily\n\n - Learn the full data flow: camera frames in, perception and planning in the middle, control commands and actuator feedback out, and the systems that carry them\n\n - Contribute to the real-time control loop: help keep high-rate control running deterministically alongside vision inference\n\n - Build pieces of the perception data path: move high-bandwidth camera streams into the CV and ML models with minimal latency and zero silent drops\n\n - Push down latency and tighten the stack to make the system faster, more deterministic, and more reliable\n\n - Bring visibility into the pipeline: build tooling and instrumentation that make real-time behavior across controls and vision observable and debuggable\n   \n   \n\n\nMINIMUM QUALIFICATIONS\n\n - 1+ years of software engineering experience building systems close to hardware (exceptional new grads with strong project or internship experience are welcome to apply)\n\n - Strong programming fundamentals in at least one of Rust, C++, or Python, with solid understanding of operating systems and multithreading\n\n - Experience building things: production systems, internal tools, student teams, or personal projects that worked\n\n - Debugged real timing, concurrency, or hardware issues, even in a project setting\n\n - Comfort with ambiguity and a strong learn-by-doing instinct\n\n - Able to work on-site in San Francisco 5 days/week (6 days/week if needed during crunch time), embedded in the team\n   \n   \n\n\nPREFERRED QUALIFICATIONS\n\n - Linux kernel or embedded systems experience\n\n - Exposure to build and test infrastructure: Bazel, Nix, HIL testing, or CI/CD\n\n - Experience with real-time control systems: motor control, high-rate control loops, or robot controllers\n\n - Computer vision pipeline experience: camera drivers, image transport, GPU inference, or sensor synchronization\n\n - Tracing and profiling experience: ftrace, flamegraphs, eBPF\n\n - Comfort using AI tools to multiply your own output",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/gradientrobotics/7c995dbf-5434-46e8-81b4-d845734029b6/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin URL",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Tell us a technical project you built and the hardest problem you hit building it",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Portfolio Link",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "What is your current U.S. work authorization status?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "U.S. citizen or lawful permanent resident (Green Card holder)",
+     "Temporary work authorization (H-1B, O-1, TN, E-3, OPT, etc.)",
+     "No current U.S. work authorization"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you selected temporary work authorization, what type do you hold?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work onsite in our San Francisco office 5 days per week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your earliest available start date, assuming you receive an offer?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Immediately",
+     "Within 2 weeks",
+     "Within 1 month",
+     "More than 1 month",
+     "Other (please specify in the next question)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you selected \"Other,\" please specify your expected start timeline.",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-26T11:16:07Z"
+ },
+ "output_resume": "builder/older/resumes/gradient-robotics--systems-software-engineer--783db3f4.docx",
+ "output_status": "builder/older/status/gradient-robotics--systems-software-engineer--783db3f4.json",
+ "output_answers": "builder/older/answers/gradient-robotics--systems-software-engineer--783db3f4.json",
+ "output_cover_letter": "builder/older/cover_letters/gradient-robotics--systems-software-engineer--783db3f4.docx",
+ "job_link": "https://jobs.ashbyhq.com/gradientrobotics/7c995dbf-5434-46e8-81b4-d845734029b6",
+ "apply_link": "https://jobs.ashbyhq.com/gradientrobotics/7c995dbf-5434-46e8-81b4-d845734029b6/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Tell us a technical project you built and the hardest problem you hit building it",
+  "[ANSWER, required] What is your current U.S. work authorization status?  (options: U.S. citizen or lawful permanent resident (Green Card holder) | Temporary work authorization (H-1B, O-1, TN, E-3, OPT, etc.) | No current U.S. work authorization)",
+  "[ANSWER, optional] If you selected temporary work authorization, what type do you hold?",
+  "[ANSWER, required] Are you able to work onsite in our San Francisco office 5 days per week?",
+  "[ANSWER, required] What is your earliest available start date, assuming you receive an offer?  (options: Immediately | Within 2 weeks | Within 1 month | More than 1 month | Other (please specify in the next question))",
+  "[ANSWER, optional] If you selected \"Other,\" please specify your expected start timeline.",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Linkedin URL",
+  "[PROFILE, optional] Portfolio Link",
+  "[PROFILE, required] Resume"
+ ]
+}

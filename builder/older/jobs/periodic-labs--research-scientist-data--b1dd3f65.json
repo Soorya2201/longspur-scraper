@@ -1,0 +1,160 @@
+{
+ "job_id": "periodic-labs--research-scientist-data--b1dd3f65",
+ "date_folder": "older",
+ "key": "ashby:d039ec58-a97d-47e1-b1e5-db003d772f77",
+ "company": "Periodic Labs",
+ "title": "Research Scientist, Data",
+ "url": "https://jobs.ashbyhq.com/periodic-labs/d039ec58-a97d-47e1-b1e5-db003d772f77",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": true,
+ "locations": [
+  "Menlo Park, CA",
+  "Menlo Park, California",
+  "Montreal, Canada"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "data pipelines",
+  "evaluation",
+  "llm",
+  "reinforcement learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-07-25T00:34:40Z",
+ "first_seen": "2026-10-15T23:57:31Z",
+ "job_description": "ABOUT PERIODIC LABS\n\nThe most important scientific discoveries of our time won’t happen in a traditional lab. We’re an AI and physical sciences company building state-of-the-art models to accelerate breakthroughs across materials, energy, and beyond. Backed by world-class investors and growing rapidly, we operate at the pace the frontier requires. Our team brings deep expertise, genuine ownership, and an insatiable drive to push the boundaries of what’s scientifically possible.\n\n\n\n\nABOUT THE ROLE\n\nYou will work on the most important aspect of Scientific AI creation: evaluations and data. This means constructing cutting-edge evaluations based on advanced scientific use cases, sourcing and procuring external datasets, integrating internally generated experimental data into the training stack, constructing training environments for RL. You’ll ensure that the team always has the right assets, in the right shape, to evaluate and improve AI models.\n\nYou will work with computational and experimental scientists to translate complex scientific workflows into rigorous evaluations and agentic benchmarks, and partner with pretraining, midtraining, and reinforcement learning researchers to identify the data models needed, then build the datasets, environments, and pipelines to deliver it. Your goal will be to create a tight feedback loop between scientific use cases, model evaluation, and training data.\n\n\n\n \n\n\nWHAT YOU’LL DO\n\n - Own the evaluation and data strategy across the training stack, identifying capability gaps and shaping the roadmap with leads of physical science and AI research\n\n - Work with domain experts to translate advanced scientific workflows into rigorous evals, benchmarks, and RL  environments\n\n - Source, evaluate, and procure external datasets across chemistry, physics, materials science, mathematics, simulations, and laboratory instrumentation\n\n - Build robust pipelines to ingest, clean, and transform for training large-scale datasets from heterogeneous sources\n\n - Build tooling and analysis workflows that help researchers inspect data, understand model failures, and determine which evaluations or datasets to develop next\n   \n   \n\n\nYOU WILL THRIVE IN THIS ROLE IF YOU HAVE\n\n - Designed evaluations, benchmarks, or RL environments for language models, agents, or scientific AI systems\n\n - Built large-scale data pipelines for LLM pretraining, midtraining, post-training, or evaluation\n\n - Strong judgment about dataset and evaluation quality, including scientific relevance, coverage, provenance, licensing, and contamination risks\n\n - Strong software and data engineering skills, including familiarity with data processing at scale, dataset versioning, lineage tracking\n\n - A research-oriented mindset: you form hypotheses about data, run controlled experiments, measure model outcomes, and iterate with rigor\n\n - Research experience in areas such as materials science, solid state chemistry, chemistry, computational physics, semiconductors\n\n\n\n\nMECHANICS\n\nMinimum education: Bachelor’s degree or similar experience\n\nLocation: Menlo Park, CA or Montreal, Canada\n\nCompensation: $250,000-350,000 + equity\n\nVisa sponsorship: Yes, we sponsor visas.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/periodic-labs/d039ec58-a97d-47e1-b1e5-db003d772f77/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Social Media profile (LinkedIn, X, etc.)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What excites you most about Periodic Labs?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you learn about Periodic Labs?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Social Media",
+     "News Article",
+     "Friends",
+     "At Work",
+     "Podcast"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Please name 1-3 examples of outstanding work you’ve done.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about a project you've worked on using LLMs or other AI tools.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please name 5 different mistakes generative AI has made in your interactions with it.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please provide concrete examples of how LLMs can accelerate science in your domain of scientific expertise. Be as specific as possible.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Can you work out of our office in Menlo Park, CA weekly? (We pay for your rideshare daily, and offer relocation assistance.)",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you - now or in the future - need sponsorship to work for any employer in the US?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 9,
+  "fetched_at": "2026-11-27T13:17:04Z"
+ },
+ "output_resume": "builder/older/resumes/periodic-labs--research-scientist-data--b1dd3f65.docx",
+ "output_status": "builder/older/status/periodic-labs--research-scientist-data--b1dd3f65.json",
+ "output_answers": "builder/older/answers/periodic-labs--research-scientist-data--b1dd3f65.json",
+ "output_cover_letter": "builder/older/cover_letters/periodic-labs--research-scientist-data--b1dd3f65.docx",
+ "job_link": "https://jobs.ashbyhq.com/periodic-labs/d039ec58-a97d-47e1-b1e5-db003d772f77",
+ "apply_link": "https://jobs.ashbyhq.com/periodic-labs/d039ec58-a97d-47e1-b1e5-db003d772f77/application",
+ "company_size": "small",
+ "company_size_basis": "28 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (28 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Social Media profile (LinkedIn, X, etc.)",
+  "[ANSWER, required] What excites you most about Periodic Labs?",
+  "[ANSWER, required] How did you learn about Periodic Labs?  (options: Social Media | News Article | Friends | At Work | Podcast)",
+  "[ANSWER, required] Please name 1-3 examples of outstanding work you’ve done.",
+  "[ANSWER, required] Tell us about a project you've worked on using LLMs or other AI tools.",
+  "[ANSWER, required] Please name 5 different mistakes generative AI has made in your interactions with it.",
+  "[ANSWER, required] Please provide concrete examples of how LLMs can accelerate science in your domain of scientific expertise. Be as specific as possible.",
+  "[ANSWER, required] Can you work out of our office in Menlo Park, CA weekly? (We pay for your rideshare daily, and offer relocation assistance.)",
+  "[ANSWER, required] Will you - now or in the future - need sponsorship to work for any employer in the US?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

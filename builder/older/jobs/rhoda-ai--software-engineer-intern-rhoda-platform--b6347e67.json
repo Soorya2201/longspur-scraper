@@ -1,0 +1,89 @@
+{
+ "job_id": "rhoda-ai--software-engineer-intern-rhoda-platform--b6347e67",
+ "date_folder": "older",
+ "key": "ashby:9a57c8ff-dd2b-4547-a46a-44658a699ba5",
+ "company": "Rhoda AI",
+ "title": "Software Engineer Intern, Rhoda Platform",
+ "url": "https://jobs.ashbyhq.com/rhoda-ai/9a57c8ff-dd2b-4547-a46a-44658a699ba5",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 74,
+ "priority_company": false,
+ "locations": [
+  "Sunnyvale, CA",
+  "Sunnyvale, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "algorithms",
+  "aws",
+  "c++",
+  "data pipelines",
+  "gcp",
+  "machine learning",
+  "networking",
+  "perception",
+  "python",
+  "robotics",
+  "rust",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [
+  "go",
+  "grpc"
+ ],
+ "warnings": [],
+ "salary": "$40 – $50 per hour",
+ "posted_at": "2026-10-21T02:10:51Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "At Rhoda AI, we’re building the next generation of generalist intelligent robots. We own the full robotics stack from high-performance hardware and robot systems to the infrastructure and state-of-the-art foundation world models that control our robots. Our robots are designed to be generalists capable of operating in complex, real-world environments and handling long-tail edge cases, made possible by our cutting edge research and end-to-end system design. We've raised over $450M and are investing aggressively in model research, infrastructure, hardware development, and manufacturing scale-up to make generalist robotics a reality.\n\n\nABOUT THE ROLE\n\nAs a Software Engineer Intern working on Rhoda Platform, you'll work on the software foundation that keeps our robots running. You'll own real projects on the software platform stack: ranging from on-robot software, networking and communication infrastructure, data collection pipelines, telemetry, teleoperation, inference infra, developer tooling etc., and see your impact run on physical robots by the end of your internship. You'll sit with the engineers who build our robots and ship code that the team depends on every day.\n\n\nWHAT YOU'LL DO\n\n - Contribute to the networking and communication infrastructure connecting onboard robot systems to each other, to the cloud, and to teleoperation and monitoring systems\n\n - Help build data collection pipelines that capture sensor, telemetry, and behavioral data from the robot and upload it reliably to cloud storage for model training\n\n - Work on telemetry and observability systems that give the team real-time visibility into robot health and field performance\n\n - Build internal tooling that accelerates robot software development: deployment pipelines, logging, debugging tools, and field testing utilities\n\n - Support bring-up and field testing on live hardware, debugging issues across the onboard software stack\n\n - Collaborate with ML, perception, and control engineers to keep onboard systems reliable and training data high quality\n\n - Automate internal workflows to improve execution efficiency of the Rhoda teams\n\n\nWHAT WE'RE LOOKING FOR\n\n - Currently pursuing an undergraduate or graduate degree in Computer Science, Robotics, Electrical Engineering, or a related field — or a recent graduate\n\n - Solid computer science foundation: data structures, algorithms, operating systems, and networking\n\n - Genuine passion for working on robots — coursework, research, personal projects, competition teams, or internships all count\n\n - Strong programming skills in C++, Python, Golang, or Rust\n\n - Curiosity and comfort working with physical hardware in a fast-moving, ambiguous environment\n\n - Ability to debug across layers, from driver-level issues up to application behavior\n\n - Open to learn new things and grow from knowing nothing to an expert on arbitrary technical topics\n\n\nNICE TO HAVE (BUT NOT REQUIRED)\n\n - Experience with bringing up & manipulating robots\n\n - Familiarity with networking, IPC, or communication protocols (e.g. gRPC, DDS, QUIC, WebSockets)\n\n - Exposure to cloud storage and data pipelines (AWS, GCP, S3, GCS)\n\n - Experience with perception pipelines, control systems, or learned models running on real-time robot stacks\n\n - Prior work on prototype or pre-production hardware\n\n\nWHY THIS ROLE\n\n - Your work is the connective tissue of the robot — the networking, data, and tooling infrastructure that determines how fast the team can develop and improve our humanoids in the field\n\n - Work across the full onboard stack alongside perception, control, and ML engineers & researchers on a platform pushing the frontier of humanoid robotics\n\n - Real ownership on a small team, with your code running on real robots — not a side project on the shelf",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/rhoda-ai/9a57c8ff-dd2b-4547-a46a-44658a699ba5/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-11-24T16:02:47Z"
+ },
+ "output_resume": "builder/older/resumes/rhoda-ai--software-engineer-intern-rhoda-platform--b6347e67.docx",
+ "output_status": "builder/older/status/rhoda-ai--software-engineer-intern-rhoda-platform--b6347e67.json",
+ "output_answers": "builder/older/answers/rhoda-ai--software-engineer-intern-rhoda-platform--b6347e67.json",
+ "output_cover_letter": "builder/older/cover_letters/rhoda-ai--software-engineer-intern-rhoda-platform--b6347e67.docx",
+ "job_link": "https://jobs.ashbyhq.com/rhoda-ai/9a57c8ff-dd2b-4547-a46a-44658a699ba5",
+ "apply_link": "https://jobs.ashbyhq.com/rhoda-ai/9a57c8ff-dd2b-4547-a46a-44658a699ba5/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

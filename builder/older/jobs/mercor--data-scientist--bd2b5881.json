@@ -1,0 +1,151 @@
+{
+ "job_id": "mercor--data-scientist--bd2b5881",
+ "date_folder": "older",
+ "key": "ashby:982a0751-e9eb-4b96-ac93-a1fd1d2f9152",
+ "company": "Mercor",
+ "title": "Data Scientist",
+ "url": "https://jobs.ashbyhq.com/mercor/982a0751-e9eb-4b96-ac93-a1fd1d2f9152",
+ "job_status": "closed",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 0.0,
+ "yoe_evidence": "- 0–10 years in data science/analytics or similar; BS/BA in a quantitative field (",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "agents",
+  "evaluation",
+  "information retrieval",
+  "llm",
+  "python",
+  "sql",
+  "statistics"
+ ],
+ "jd_skills_missing_from_resume": [
+  "dbt"
+ ],
+ "warnings": [],
+ "salary": "$160K – $500K • Offers Equity",
+ "posted_at": "2025-08-30T16:26:54Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "ABOUT MERCOR\n\n\n\nMercor's mission is to organize human intelligence to power the AI economy. We're a leading AI data company, building the layer between human expertise and frontier models. Millions of domain experts on the platform are paid over $4 million per day to train frontier AI models. Mercor's APEX benchmark family measures AI's real-world impact on professional work. Mercor Enterprise brings this same infrastructure to Fortune 500 companies: helping companies capture how their best people actually work, translating that expertise directly back into agents.\n\n \n\nMercor is creating a new category of work where expertise powers AI advancement. Achieving this requires an ambitious, fast-paced and deeply committed team. You’ll work alongside researchers, operators, and AI companies at the forefront of shaping the systems that are redefining society. Mercor is a profitable Series C company valued at $10 billion. We work in-person five days a week in our San Francisco, NYC, or London offices.\n\n\nWHAT YOU’LL DO\n\nIn your first year you’ll ship analyses and experiments that move core product metrics, match quality, time-to-hire, candidate experience, and revenue. You’ll:\n\n - Define north-star and feature-level metrics for our ranking, interview analytics, and payouts systems.\n\n - Design/run A/B tests and quasi-experiments; turn results into product decisions the same week.\n\n - Build source-of-truth dashboards and lightweight data models so teams can self-serve answers.\n\n - Instrument events with engineers; improve data quality and latency from ingestion to insight.\n\n - Prototype quick models (from baselines to gradient boosting) to improve matching and scoring.\n\n - Help evaluate LLM-powered agents: design rubrics, human-in-the-loop studies, and guardrail canaries.\n\n\n\n\nYOU’LL THRIVE HERE IF\n\nYou have solid fundamentals (statistics, SQL, Python) and projects you’re proud to demo. You iterate fast, frame the question, test, and ship in day, and care as much about clarity of communication as you do about p-values. Curiosity about LLM evaluation, retrieval, and ranking is a bonus; you’ll learn alongside folks who’ve shipped at Jane Street, Citadel, Databricks, and Stripe.\n\n\n\n\nQUALIFICATIONS\n\n - 0–10 years in data science/analytics or similar; BS/BA in a quantitative field (or equivalent work).\n\n - Strong SQL; Python for analysis; comfort with experiment design and causal thinking.\n\n - Communicates crisply with engineers, PMs, and leadership; turns analysis into action.\n\n - Nice-to-haves: dbt, dashboarding (Hex/Mode/Looker), marketplace or search/recommendation metrics, LLM/agent evaluation.\n\n\n\n\nBENEFITS\n\n - Bi-annual performance bonus structure\n\n - Generous equity grant vested over 4 years\n\n - Up to $15k Relocation bonus\n\n - $10K housing bonus (if you live within 0.5 miles of our office)\n\n - $1.5K monthly stipend for meals\n\n - Free Equinox membership\n\n - $200 monthly laundry reimbursement\n\n - $200 monthly personal wellness reimbursement\n\n - Health, Dental, Vision insurance",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/mercor/982a0751-e9eb-4b96-ac93-a1fd1d2f9152/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where are you currently located?",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you require work sponsorship now and/or in the future?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Mercor follows an on-site work culture. Are you willing to work in the office Monday-Friday?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your earliest potential start date?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you located in  San Francisco or NYC, and/or willing to relocate?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which office are you applying to? (Select both if appropriate)",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "San Francisco HQ - 181 Fremont Street",
+     "New York City - 1 World Trade"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-10-29T05:55:21Z"
+ },
+ "output_resume": "builder/older/resumes/mercor--data-scientist--bd2b5881.docx",
+ "output_status": "builder/older/status/mercor--data-scientist--bd2b5881.json",
+ "output_answers": "builder/older/answers/mercor--data-scientist--bd2b5881.json",
+ "output_cover_letter": "builder/older/cover_letters/mercor--data-scientist--bd2b5881.docx",
+ "job_link": "https://jobs.ashbyhq.com/mercor/982a0751-e9eb-4b96-ac93-a1fd1d2f9152",
+ "apply_link": "https://jobs.ashbyhq.com/mercor/982a0751-e9eb-4b96-ac93-a1fd1d2f9152/application",
+ "company_size": "mid",
+ "company_size_basis": "109 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (109 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Where are you currently located?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you require work sponsorship now and/or in the future?",
+  "[ANSWER, required] Mercor follows an on-site work culture. Are you willing to work in the office Monday-Friday?",
+  "[ANSWER, required] What is your earliest potential start date?",
+  "[ANSWER, required] Are you located in  San Francisco or NYC, and/or willing to relocate?",
+  "[ANSWER, required] Which office are you applying to? (Select both if appropriate)  (options: San Francisco HQ - 181 Fremont Street | New York City - 1 World Trade)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn URL"
+ ]
+}

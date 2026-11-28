@@ -1,0 +1,155 @@
+{
+ "job_id": "posthog--product-engineer--98ade399",
+ "date_folder": "2026-11-06",
+ "key": "ashby:20ab9628-20ff-4ae3-bd6a-46ae7e9dc6b8",
+ "company": "PostHog",
+ "title": "Product Engineer",
+ "url": "https://jobs.ashbyhq.com/PostHog/20ab9628-20ff-4ae3-bd6a-46ae7e9dc6b8",
+ "job_status": "closed",
+ "section": "no_yoe",
+ "match_score": 76,
+ "priority_company": false,
+ "locations": [
+  "Remote"
+ ],
+ "location_tier": "remote_us",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "django",
+  "evaluation",
+  "full stack",
+  "python",
+  "react",
+  "rest apis",
+  "spark",
+  "sql",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-06T15:26:39Z",
+ "first_seen": "2026-10-15T23:57:31Z",
+ "job_description": "ABOUT POSTHOG\n\nPostHog is your product’s context layer. It ingests and stores your analytics, errors, replays, and business data so you and your agents can query and act on it.\n\nWe launched out of Y Combinator's W20 cohort https://posthog.com/handbook/story. We've since shipped more than a dozen products, including:\n\n - A suite of analytics and observability tools, including product analytics https://posthog.com/product-analytics, replay vision https://posthog.com/replay-vision, AI observability https://posthog.com/ai-observability, and error tracking https://posthog.com/error-tracking\n\n - PostHog MCP https://posthog.com/mcp for users and their agents to query and act on their product and business data\n\n - Data warehouse https://posthog.com/context-warehouse/managed-warehouse so users can query product and customer data together using custom SQL insights.\n\nWe are:\n\n 1. Product-led. More than 500K organizations have installed PostHog, mostly driven by word-of-mouth. We have intensely strong product-market fit.\n\n 2. Default alive https://paulgraham.com/aord.html. Revenue is growing incredibly quickly, and we're very efficient. We raise money to push ambition and grow faster, not to keep the lights on.\n\n 3. Well-funded. We've raised more than $180m from some of the world's top investors. We're set up for a long, ambitious journey.\n\nWe're focused on building an awesome product for end users, hiring exceptional teammates, shipping fast, and being as weird as possible https://posthog.com/deskhog. \n\n \n\n\nTHINGS WE CARE ABOUT\n\n - Transparency: Everyone can read about our roadmap, how we pay (or even let go of) people, our strategy, and how we work, in our public company handbook https://posthog.com/handbook. Internally, we share revenue, notes and slides from board meetings, and fundraising plans, so everyone has the context they need to make good decisions.\n\n - Autonomy: We don’t tell anyone what to do. Everyone chooses what to work on next based on what's going to have the biggest impact on our customers, and what they find interesting and motivating to work on. Engineers lead product teams https://posthog.com/handbook/wide-company and make product decisions https://posthog.com/handbook/which-products. Teams are flexible and easy to change when needed.\n\n - Shipping fast: Why not now? https://posthog.com/handbook/values#why-not-now We want to build a lot of products; we can't do that shipping at a normal pace. We've built the company around small teams – autonomous, highly-efficient groups of cracked engineers https://posthog.com/founders/cracked-manifesto who can outship much larger companies because they own their products end-to-end.\n\n - Time for building: Nothing gets shipped in a meeting. We're a natively remote company. We default to async communication – PRs > Issues > Slack. Tuesdays and Thursdays are meeting-free days https://posthog.com/handbook/company/culture#were-on-the-makers-schedule, and we prioritize heads down building time over perfect coordination. This will be the most productive job you've ever had.\n\n - Being weird: Weird means redesigning an already world-class website for the 5th time. It means shipping literally every product that relates to customer data. It means building an objectively unnecessary developer toy https://posthog.com/deskhog with dubious shareholder value. Doing weird stuff is a competitive advantage. And it's fun.\n\n\nWHO WE'RE LOOKING FOR\n\nWe're hiring for a range of roles here. What you end up working on will depend on your exact skillset and preferences, so choose your own adventure.\n\nIn general we seek Product Engineers who are:\n\n - Enthusiastic drivers. We need proactive people that can fully own projects and get them done, and know to get help when needed. This is what being a product engineer https://posthog.com/blog/what-is-a-product-engineer is all about. \"Are we there yet?\" is the wrong question.\n\n - Optimistic problem solvers. Things get hard here sometimes – whether it's scaling, shipping complex products, handling a stream of support requests, or trying to ship something that touches multiple teams. We need people who won't get disheartened, and will collaborate, iterate, and ship their way out of anything.\n\n - Grown ups. We’re an international bunch of weirdos, but one thing unites us: everyone is kind, considerate, and professional towards each other. This isn't about age or experience https://posthog.com/handbook/company/grown-ups, it's about being low-ego, flexible, and respectful.\n\n - Genuine builders. PostHog is full of people who just love building stuff, people who would still be building software even if there wasn't a paycheck at the end. If this sounds like you, we should talk.\n\n\nWHAT YOU'LL BE DOING\n\n - Owning products and features from beginning to end. This means originating ideas based on your intuition, talking to users, and understanding our strategy and goals. It means testing MVPs in production with real users. It means iterating on their feedback https://posthog.com/handbook/engineering/product-engineering, owning pricing, and ensuring the ongoing success of your work.\n\n - Collaborating with design (when necessary). Product engineers at PostHog are full stack, so we expect you to ship and own the basic UX of your work using our design system https://storybook.dev.posthog.dev. From there, it's up to you to decide when to collaborate with our design team https://posthog.com/handbook/engineering/product-design to iterate and polish the experience.\n\n - Talking to users. Good product engineers read feedback from users and iterate quickly. Great product engineers have users they're friendly with, talk with them frequently, bounce ideas off them, and iterate with them when they ship new things.\n\n - Doing support. Every week, one person in each engineering team is designated the Support hero https://posthog.com/handbook/engineering/support-hero. Their job is to investigate and resolve issues reported by customers for their product. Giving users support from real engineers, and shipping fixes and improvements in real-time, is one of the best ways to spark joy in users. This role will also include some on-call time https://posthog.com/handbook/engineering/on-call-rotation, too.\n\n - Writing docs. We have a content team that will collaborate with you on reviewing, polishing, and improving your documentation, but the best person to document a new feature is the person who built it.\n\n\nREQUIREMENTS\n\n - You've built things agents actually use. More and more of what we ship is used by agents, not people, and building for them is genuinely different. We want someone who's done it and has the scars: an API an agent can drive, an MCP server, evals, docs written for a machine. Side projects count. \n\n - Full-stack experience with relevant technologies https://posthog.com/handbook/engineering/stack – e.g. Python or similar, React or similar, something to do with big data is a bonus.\n\n - Experience taking a project from 0 to 1. You might have led a project, been a founder previously, or built an impressive side project.\n\n - Strong writing skills. We document everything https://posthog.com/handbook/company/culture#we-write-everything-down, most of it publicly. The ability to communicate your ideas and make persuasive arguments is essential.\n\n\nNICE TO HAVE\n\n - Have worked at a high-growth SaaS company before.\n\n - Extensive knowledge of Django and/or TypeScript-based React.\n\n - Experience building AI-native products, or integrating AI into existing software.\n\nWe are committed to ensuring a fair and accessible interview process. If you need any accommodations or adjustments, please let us know\n\n#LI-DNI",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/posthog/20ab9628-20ff-4ae3-bd6a-46ae7e9dc6b8/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover letter",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Portfolio/Personal website",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you built anything agents use?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Where are you located? ",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you require sponsorship to work in your desired location?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Your preferred team(s)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-06T16:04:02Z"
+ },
+ "output_resume": "builder/2026-11-06/resumes/posthog--product-engineer--98ade399.docx",
+ "output_status": "builder/2026-11-06/status/posthog--product-engineer--98ade399.json",
+ "output_answers": "builder/2026-11-06/answers/posthog--product-engineer--98ade399.json",
+ "output_cover_letter": "builder/2026-11-06/cover_letters/posthog--product-engineer--98ade399.docx",
+ "job_link": "https://jobs.ashbyhq.com/PostHog/20ab9628-20ff-4ae3-bd6a-46ae7e9dc6b8",
+ "apply_link": "https://jobs.ashbyhq.com/posthog/20ab9628-20ff-4ae3-bd6a-46ae7e9dc6b8/application",
+ "company_size": "small",
+ "company_size_basis": "9 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (9 open roles on its careers board); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover letter",
+  "[ANSWER, optional] How did you hear about us?",
+  "[ANSWER, required] Have you built anything agents use?",
+  "[ANSWER, required] Where are you located?",
+  "[ANSWER, required] Do you require sponsorship to work in your desired location?",
+  "[ANSWER, optional] Your preferred team(s)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] GitHub",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Portfolio/Personal website"
+ ]
+}

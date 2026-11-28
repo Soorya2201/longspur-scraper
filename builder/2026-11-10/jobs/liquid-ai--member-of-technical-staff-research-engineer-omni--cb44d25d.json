@@ -1,0 +1,123 @@
+{
+ "job_id": "liquid-ai--member-of-technical-staff-research-engineer-omni--cb44d25d",
+ "date_folder": "2026-11-10",
+ "key": "ashby:d3522c8d-a2ec-498e-b8d7-02fdf5211f2c",
+ "company": "Liquid AI",
+ "title": "Member of Technical Staff - Research Engineer - Omni",
+ "url": "https://jobs.ashbyhq.com/liquid-ai/d3522c8d-a2ec-498e-b8d7-02fdf5211f2c/application?embed=true",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 72,
+ "priority_company": true,
+ "locations": [
+  "Boston, MA"
+ ],
+ "location_tier": "us_grad",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "evaluation",
+  "machine learning",
+  "mixture of experts"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-11T00:00:00Z",
+ "first_seen": "2026-11-19T00:20:41Z",
+ "job_description": "Role: Member of Technical Staff - Research Engineer, Omni\n\nTeam: Omni (Multimodal), Research & Engineering\n\nLocation: Boston\n\nLocation Type: Hybrid\n\nEmployment Type: Full-time\n\n\n\n\nABOUT LIQUID AI\n\nSpun out of MIT CSAIL, we build general-purpose AI systems that run efficiently across deployment targets, from data center accelerators to on-device hardware, ensuring low latency, minimal memory usage, privacy, and reliability. We partner with enterprises across consumer electronics, automotive, life sciences, and financial services. We are scaling rapidly and need exceptional people to help us get there.\n\n\n\n\nTHE OPPORTUNITY\n\nOmni is where Liquid's vision and audio work converges into a single multimodal model, and the next directions, multimodal MoE and token-efficient encoders, are open problems. This is an end-to-end model training role: you will run open research, data, pre- and post-training, evals, and the inference and deployment path for Omni, working directly with the Omni lead and the vision and audio teams, with our Chief Science Officer close to the research. The team is small and has just shipped a release, so there is no layer between you and the model, and the training infrastructure is being consolidated now rather than inherited.\n\nWe are open on level: experienced engineers and strong early-career candidates are both considered.\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\nWe need someone who:\n\n - Owns a task through to done: Takes a loosely defined problem, decides what good looks like, and finishes it well without being chased.\n\n - Research curiosity: Goes deep on why a method works and asks about directions the team has not taken yet.\n\n - Cares about infrastructure quality: Reviews and hardens code before it lands, including code an AI wrote, rather than treating that as someone else's job.\n   \n   \n\n\nTHE WORK\n\n - Run multimodal training experiments end to end, pre- and post-training, and fold the results into the next Omni release.\n\n - Contribute to open research directions such as multimodal MoE and token efficiency for multimodal encoders.\n\n - Share the multimodal data work: pipelines, curation, and the data decisions that feed each release.\n\n - Take research-grade experiment code and harden it into maintainable infrastructure in the team repo.\n\n - Help consolidate Omni's training infrastructure after the latest release: one codebase, one library, and distributed-training choices made and defended.\n\n - Own inference and deployment for Omni models, and work across the vision and audio teams on the connective tissue between data, infra, training, and evals.\n   \n   \n\n\nEXPERIENCE & CAPABILITIES\n\nWhat you'll need:\n\n - Hands-on experience training ML models in at least one non-text modality (vision is the most likely path; audio is rare and can be learned here).\n\n - A foundational understanding of how multimodal training actually works, below the research layer, and the ability to explain it from your own past work.\n\n - Comfortable sitting between research and engineering: you run experiments and harden the code behind them.\n\n - Able to take training infrastructure and inference from experiment code to something maintained and production-ready, and willing to own that path.\n\n - Where we would most like to see unusual strength: enjoying the infrastructure and inference side, having consolidated or rebuilt a training stack before, and arriving with your own opinions on libraries and distributed paradigms.\n   \n   \n\nHelpful, not required:\n\n - Audio modality and speech modeling experience.\n\n - Prior inference or deployment experience, including on-device inference.\n\n - Exposure to multimodal MoE or encoder token-efficiency research.\n\n - A publication record or academic research background; what matters is whether you understand what you built.\n   \n   \n\n\nWHAT SUCCESS LOOKS LIKE (YEAR ONE)\n\n - By the end of your first year, you run Omni model training end to end, including its infrastructure, inference, and half of its data work, and the team's research bandwidth has grown because of it.\n\n - You have driven a new capability, such as multimodal MoE, into a shipped release.\n\n - The post-release infrastructure consolidation is finished and trusted by both the vision and audio teams.\n   \n   \n\n\nWHAT WE OFFER\n\n - End-to-end ownership of a shipped multimodal model: Research, data, training, and deployment in one role, on a team small enough that your decisions land in the next release, with research time that grows as the stack stabilizes.\n\n - Compensation & Equity: Competitive base salary plus equity, so you share in what we build. Final offers reflect skills, experience, and location.\n\n - Time Off: Unlimited PTO, plus company-wide Refill Days, long weekends when the whole company rests together.\n\n - Health & Wellbeing: Comprehensive health coverage, with details varying by location.\n\n - Paid Leave: Paid leave for pregnancy, parenting, medical needs, and caring for family.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/liquid-ai/d3522c8d-a2ec-498e-b8d7-02fdf5211f2c/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where are you currently located?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "San Francisco / Bay area",
+     "Boston metro area",
+     "Other US location (open to relocation)",
+     "Other US location (remote only)",
+     "Outside the US (open to relocation)",
+     "Outside the US (remote only)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you hear about Liquid AI?",
+    "required": false,
+    "type": "MultiValueSelect",
+    "options": [
+     "LinkedIn",
+     "Twitter/X",
+     "Hugging Face ",
+     "Research Paper",
+     "Referral",
+     "Recruiter",
+     "Other"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-11-26T04:04:34Z"
+ },
+ "output_resume": "builder/2026-11-10/resumes/liquid-ai--member-of-technical-staff-research-engineer-omni--cb44d25d.docx",
+ "output_status": "builder/2026-11-10/status/liquid-ai--member-of-technical-staff-research-engineer-omni--cb44d25d.json",
+ "output_answers": "builder/2026-11-10/answers/liquid-ai--member-of-technical-staff-research-engineer-omni--cb44d25d.json",
+ "output_cover_letter": "builder/2026-11-10/cover_letters/liquid-ai--member-of-technical-staff-research-engineer-omni--cb44d25d.docx",
+ "job_link": "https://jobs.ashbyhq.com/liquid-ai/d3522c8d-a2ec-498e-b8d7-02fdf5211f2c/application?embed=true",
+ "apply_link": "https://jobs.ashbyhq.com/liquid-ai/d3522c8d-a2ec-498e-b8d7-02fdf5211f2c/application",
+ "company_size": "small",
+ "company_size_basis": "27 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (27 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Where are you currently located?  (options: San Francisco / Bay area | Boston metro area | Other US location (open to relocation) | Other US location (remote only) | Outside the US (open to relocation) | Outside the US (remote only))",
+  "[ANSWER, optional] How did you hear about Liquid AI?  (options: LinkedIn | Twitter/X | Hugging Face  | Research Paper | Referral | Recruiter | Other)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Resume"
+ ]
+}

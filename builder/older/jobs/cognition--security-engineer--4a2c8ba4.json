@@ -1,0 +1,117 @@
+{
+ "job_id": "cognition--security-engineer--4a2c8ba4",
+ "date_folder": "older",
+ "key": "ashby:71165bb4-9bc8-49df-9eca-49c4232f72ff",
+ "company": "Cognition",
+ "title": "Security Engineer",
+ "url": "https://jobs.ashbyhq.com/cognition/71165bb4-9bc8-49df-9eca-49c4232f72ff",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "azure",
+  "embedded",
+  "gcp",
+  "kubernetes",
+  "python",
+  "rust",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-08-06T18:19:30Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "WE ARE AN APPLIED AI LAB BUILDING END-TO-END SOFTWARE AGENTS.\n\nWe're the makers of Devin, the first AI software engineer. \n\nOur team is extremely talent-dense. Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI including Scale AI, Palantir, Cursor, Waymo, Tesla, Lunchclub, Modal, Google DeepMind, and Nuro.\n\nBuilding Devin is just the first step—our hardest challenges still lie ahead. If you’re excited to solve some of the world’s biggest problems and build AI that can reason on real-world tasks, apply to join us.\n\nAbout the Role\n\nSecurity Engineers at Cognition own one of the most interesting security surfaces in the industry. Devin executes arbitrary code on behalf of users across millions of sandboxed sessions. Windsurf operates inside developer environments at scale. Both products handle highly sensitive customer code, credentials, and infrastructure access. You will help define what security looks like for AI-native developer tools and build the controls, systems, and culture that let Cognition ship fast without compromising on safety. This is a role for engineers who want to do hands-on, high-leverage security work at the edge of what is being figured out for the first time.\n\n\n\nWhat You'll Accomplish\n\n - Secure the agent execution surface: Design and harden the sandboxing, isolation, and runtime controls that let Devin safely execute untrusted code and use tools across long-horizon tasks.\n\n - Own product and infrastructure security: Lead threat modeling, secure design reviews, and vulnerability management across Devin, Windsurf, and the underlying infrastructure they run on.\n\n - Build security tooling that engineers actually use: Create internal systems for secrets management, identity and access, dependency security, and detection that integrate naturally into how the team ships.\n\n - Lead incident response and detection: Build the detection pipeline, run incident response, and turn every event into systemic improvements.\n\n - Drive customer trust: Partner with go-to-market and legal teams to support compliance and customer trust initiatives. Build the controls that customers expect from a tool deeply embedded in their engineering workflow.\n\n\n\nExceptional Candidates Have Demonstrated\n\n - Deep security engineering: Hands-on experience across product security, infrastructure security, and detection and response.\n\n - Strong software engineering fundamentals: Security at Cognition means writing real code; proficiency in Python, Rust, Go, and comfort owning complex systems codebases.\n\n - Cloud security expertise: Practical experience securing Kubernetes, cloud platforms (AWS, GCP, or Azure), and multi-tenant compute environments.\n\n - Web security expertise: Hands-on experience hardening complex, modern web applications.\n\n - Threat modeling and adversarial thinking: You can look at a system and quickly identify how it breaks; you think like an attacker and design like a defender.\n\n - Incident response: Calm, methodical, and effective under pressure; experience leading incidents end to end and driving the fixes that follow.\n\n - Comfort with novel problem spaces: You are excited rather than intimidated by the security challenges unique to autonomous agents and AI-native developer tools.\n\n - Relevant industry experience: Prior experience at a frontier AI lab, applied AI company, or developer tools company. You know what good looks like in this category.\n\n - Degree from a top-tier university: BS, MS, or equivalent in Computer Science, Mathematics, Engineering, or a related technical discipline from a highly selective program.\n\n\n\nCompensation & Benefits\n\n - Base Salary: $260,000 - $300,000 + significant early-stage equity\n\n - Medical, Dental, Vision: Fully paid for you and your dependents\n\n - 401(k): Company match included\n\nPerks: Private chef, cozy slippers, endless snacks, and more\n\n\nOUR COMMITMENT\n\nEqual Opportunity. Cognition is an equal opportunity employer. We do not discriminate on the basis of any protected characteristic under applicable law. We are committed to providing reasonable accommodations for candidates with disabilities throughout the hiring process - please let us know if you need any. Cognition also considers applicants with criminal histories consistent with the SF Fair Chance Ordinance and similar local laws.\n\nData Privacy and Arbitration: By submitting your application, you agree to our Global Applicant and Job Candidate Privacy Notice https://cognition.com/documents/Cognition-Global-Applicant-and-Job-Candidate-Privacy-Notice.pdf. For US applicants, by submitting your application, you agree to the Applicant Arbitration Agreement https://cognition.com/documents/Cognition-Applicant-Arbitration-Agreement.pdf.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/cognition/71165bb4-9bc8-49df-9eca-49c4232f72ff/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred Name",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Linkedin profile",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Is there anything else you'd like to add in support of your application?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-11-26T11:16:13Z"
+ },
+ "output_resume": "builder/older/resumes/cognition--security-engineer--4a2c8ba4.docx",
+ "output_status": "builder/older/status/cognition--security-engineer--4a2c8ba4.json",
+ "output_answers": "builder/older/answers/cognition--security-engineer--4a2c8ba4.json",
+ "output_cover_letter": "builder/older/cover_letters/cognition--security-engineer--4a2c8ba4.docx",
+ "job_link": "https://jobs.ashbyhq.com/cognition/71165bb4-9bc8-49df-9eca-49c4232f72ff",
+ "apply_link": "https://jobs.ashbyhq.com/cognition/71165bb4-9bc8-49df-9eca-49c4232f72ff/application",
+ "company_size": "mid",
+ "company_size_basis": "120 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (120 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] How did you hear about us?",
+  "[ANSWER, optional] Is there anything else you'd like to add in support of your application?",
+  "[PROFILE, required] Name",
+  "[PROFILE, optional] Preferred Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Linkedin profile"
+ ]
+}

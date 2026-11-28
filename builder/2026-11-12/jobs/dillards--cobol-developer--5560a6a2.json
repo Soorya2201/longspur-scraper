@@ -1,0 +1,223 @@
+{
+ "job_id": "dillards--cobol-developer--5560a6a2",
+ "date_folder": "2026-11-12",
+ "key": "greenhouse:5293318007",
+ "company": "Dillards",
+ "title": "COBOL Developer",
+ "url": "https://job-boards.greenhouse.io/dillards/jobs/5293318007",
+ "job_status": "closed",
+ "section": "grad",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "Little Rock, AR"
+ ],
+ "location_tier": "us_grad",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c++",
+  "databases",
+  "java",
+  "python",
+  "sql"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-12T15:29:58Z",
+ "first_seen": "2026-11-19T00:20:41Z",
+ "job_description": "The Opportunity\n\nDillard’s is seeking passionate technical talent to join our Application Development team on-site at our corporate headquarters in Little Rock, Arkansas.\n\nWhether you are an experienced mainframe veteran ready to make an immediate impact, an entry-level computer science graduate who desires to learn COBOL, an experienced developer who is interesting in learning COBOL, or an internal Dillard’s team member looking to launch a high-impact technical career, we have a seat for you. Our COBOL infrastructure powers the financial systems behind almost 300 stores nationwide. We don't just maintain the past; we build the efficient, high-scale foundation for Dillard's future.\n\nPathways & Timelines\n\n• The Experienced Mainframe Expert : Bring your deep knowledge of enterprise systems to optimize, modernize, and architect high-volume data streams. You will mentor junior talent and solve complex architecture challenges starting as soon as you are hired.\n\n• The Entry-Level Innovator (January 2027 Start): You have a foundation in programming (Java, Python, C++, etc.) and a desire to learn the language that runs global commerce. You will join our structured Information Technology Training Program kicking off in January 2027.\n\n• The Internal Dillard’s Path (January 2027 Start): You already know our business, our culture, and our operations. If you have an analytical mindset and want to transition into corporate technology, we will train you through our Information Technology Training Program starting in January 2027.\n\nWhat You’ll Do\n\n• Design and Develop: Write, test, and refine robust COBOL code to support critical financial applications.\n\n• Optimize Systems: Analyze existing mainframe processes to improve performance, reduce execution time, and ensure 24/7 reliability.\n\n• Collaborate Cross-Functionally: Work closely with database administrators, business analysts, and modern web/cloud teams to integrate mainframe data with modern digital platforms.\n\n• Problem Solve: Troubleshoot production anomalies, debug complex logic, and implement long-term structural solutions.\n\nWhat We Look For\n\nFor Experienced Candidates:\n\n• Solid experience with COBOL, JCL, CICS, and DB2/VSAM or a willingness to learn a new language (COBOL).\n\n• Strong understanding of mainframe tools (e.g., TSO/ISPF, Changeman, or IBM Developer for z/OS).\n\n• Ability to research and document legacy code, debug issues, and modernize where needed.\n\nFor Entry-Level & Internal Candidates:\n\n• A degree in Computer Science, Information Systems, or a related field; OR equivalent analytical experience within Dillard's operations.\n\n• Basic understanding of relational databases (SQL) and core programming logic (loops, arrays, conditional statements).\n\n• Commitment to join and complete our comprehensive Information Technology Training Program beginning in January 2027 where we will teach you COBOL from the ground up. (No prior experience with the language is necessary)\n\nWhy Choose Dillard’s in Little Rock?\n\n• True Career Stability: Mainframe engineering is the ultimate career insurance. At Dillard's, your work directly impacts a multi-billion dollar enterprise every single day.\n\n• Structured Training Pipeline: Our formal training program bridges the gap between raw analytical potential and enterprise systems engineering.\n\n• Mentorship Culture: Work side-by-side with seasoned industry experts who are genuinely invested in passing down their knowledge.\n\n• The Little Rock Advantage: Enjoy a high quality of life, short commutes, and an incredibly affordable cost of living in Arkansas' vibrant capital city.\n\n• Full Benefits Suite: Vacation, health/dental/vision insurance, 401(k) matching, and a generous employee discount at Dillard’s stores.\n\nReady to build the backbone of retail technology?\n\n• Experienced Applicants: Apply now for immediate consideration.\n\n• Entry-Level & Internal Applicants: Apply now to secure your spot in our January 2027 training class.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/dillards/jobs/5293318007",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your salary expectation and is it negotiable?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "We're located in Little Rock, AR. Are you local? If not, are you willing to relocate?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "We do not currently have any remote positions. Are you okay with working onsite?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally eligible to work in the United States?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you currently have an employer-sponsored visa that will need to be transferred to Dillard's?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work for Dillard's on an ongoing indefinite basis?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require employment-based immigration sponsorship (ex. H-1B, TN, STEM OPT, etc.)",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you ever worked at Dillard's or another retailer?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "No, I have not worked for either",
+     "Yes, I've worked for Dillard's",
+     "Yes, I've worked for another retailer",
+     "Yes, I've worked for both Dillard's and another retailer"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have a family member currently employed at Dillard's and if so, where?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Portfolio Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Which best describes you?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Experienced mainframe veteran ready to make an immediate impact on a COBOL team",
+     "Entry-level computer science graduate who desires to learn COBOL",
+     "Experienced developer who is interesting in learning COBOL",
+     "Internal Dillard’s team member looking to launch a high-impact technical career"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 11,
+  "fetched_at": "2026-11-19T00:21:28Z"
+ },
+ "output_resume": "builder/2026-11-12/resumes/dillards--cobol-developer--5560a6a2.docx",
+ "output_status": "builder/2026-11-12/status/dillards--cobol-developer--5560a6a2.json",
+ "output_answers": "builder/2026-11-12/answers/dillards--cobol-developer--5560a6a2.json",
+ "output_cover_letter": "builder/2026-11-12/cover_letters/dillards--cobol-developer--5560a6a2.docx",
+ "job_link": "https://job-boards.greenhouse.io/dillards/jobs/5293318007",
+ "apply_link": "https://job-boards.greenhouse.io/dillards/jobs/5293318007",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] What is your salary expectation and is it negotiable?",
+  "[ANSWER, required] We're located in Little Rock, AR. Are you local? If not, are you willing to relocate?",
+  "[ANSWER, required] We do not currently have any remote positions. Are you okay with working onsite?  (options: Yes | No)",
+  "[ANSWER, required] Are you legally eligible to work in the United States?  (options: Yes | No)",
+  "[ANSWER, required] Do you currently have an employer-sponsored visa that will need to be transferred to Dillard's?  (options: Yes | No)",
+  "[ANSWER, required] Are you legally authorized to work for Dillard's on an ongoing indefinite basis?  (options: Yes | No)",
+  "[ANSWER, required] Will you now or in the future require employment-based immigration sponsorship (ex. H-1B, TN, STEM OPT, etc.)  (options: Yes | No)",
+  "[ANSWER, required] Have you ever worked at Dillard's or another retailer?  (options: No, I have not worked for either | Yes, I've worked for Dillard's | Yes, I've worked for another retailer | Yes, I've worked for both Dillard's and another retailer)",
+  "[ANSWER, required] Do you have a family member currently employed at Dillard's and if so, where?",
+  "[ANSWER, required] Which best describes you?  (options: Experienced mainframe veteran ready to make an immediate impact on a COBOL team | Entry-level computer science graduate who desires to learn COBOL | Experienced developer who is interesting in learning COBOL | Internal Dillard’s team member looking to launch a high-impact technical career)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Portfolio Website"
+ ]
+}

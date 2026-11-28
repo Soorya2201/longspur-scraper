@@ -1,0 +1,105 @@
+{
+ "job_id": "zettabyte--software-engineer-new-grad--a44145cd",
+ "date_folder": "older",
+ "key": "ashby:50a9c6dc-7225-4ff0-a914-69d1dd325d6a",
+ "company": "Zettabyte",
+ "title": "Software Engineer (New Grad)",
+ "url": "https://jobs.ashbyhq.com/zettabyte-space/50a9c6dc-7225-4ff0-a914-69d1dd325d6a",
+ "job_status": "closed",
+ "section": "grad",
+ "match_score": 84,
+ "priority_company": false,
+ "locations": [
+  "Palo Alto, California",
+  "United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 0.0,
+ "yoe_evidence": "- 0–2 years of experience — new grads welcome, what matters is what you",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "azure",
+  "backend",
+  "ci/cd",
+  "frontend",
+  "gcp",
+  "gpu",
+  "javascript",
+  "kafka",
+  "kubernetes",
+  "linux",
+  "llm"
+ ],
+ "jd_skills_missing_from_resume": [
+  "grpc",
+  "terraform"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-04-08T18:46:04Z",
+ "first_seen": "2026-10-12T00:52:49Z",
+ "job_description": "ABOUT US\n\nAt Zettabyte, we're building the software and systems that make large-scale AI infrastructure actually work. We help enterprises and sovereign nations deploy, manage, and optimize GPU clusters — from bare metal to cloud. Backed by the world's top hardware supply chain (Foxconn, Wistron, Pegatron), we're scaling AI compute globally.\n\n\nWHY THIS ROLE EXISTS\n\nWe're hiring new grad software engineers to work across the entire stack — from the frontend interfaces enterprises use to manage GPU clusters, to the backend services and infrastructure that power them, to the Kubernetes clusters where AI actually gets trained and served. You'll pick up whatever needs to be done: shipping product features, writing backend services in Go, operating infrastructure, and dogfooding our product relentlessly. We need builders who can move fast across boundaries.\n\n\nWHAT YOU'LL DO\n\n - Own features end-to-end — from scoping the problem with users, to writing frontend and backend code, to deploying and monitoring in production\n\n - Build fast, polished interfaces in Vue, Next.js, or React\n\n - Design and build backend services in Go\n\n - Own and operate Kubernetes infrastructure — deployments, scaling, monitoring, troubleshooting\n\n - Build and maintain CI/CD pipelines and infrastructure-as-code\n\n - Administer and harden Linux systems; own networking end-to-end (DNS, firewalls, load balancers, ingress, VPNs)\n\n - Set up monitoring, alerting, and runbooks. Run incident response and post-mortems\n\n - Dogfood our product relentlessly. Use it daily, break it on purpose, file detailed bugs, push the team to ship better software\n\n - Automate everything. If you're doing it manually more than once, script it\n\n - Operate cloud infrastructure (GCP, AWS, or Azure)\n\n - Use AI dev tools (Claude Code, Codex, Cursor, etc.) to move faster and ship more\n\n\nYOU'LL THRIVE HERE IF YOU\n\n - 0–2 years of experience — new grads welcome, what matters is what you can do\n\n - Strong in at least one of: frontend (JavaScript/TypeScript, Vue/React/Next.js), backend (Go, service design, APIs), or infrastructure (Linux, Kubernetes, networking)\n\n - Comfortable working across the stack — you don't need to be an expert in everything, but you're not afraid to jump in\n\n - Testing mindset — you enjoy breaking things and making sure code works\n\n - Product instincts — you think about the user first and notice when something feels off\n\n - High agency — when something is broken, you fix it; when something is missing, you build it\n\n - Ship fast, iterate, communicate clearly\n\n - Comfortable with ambiguity. Requirements change. Priorities shift. You thrive in that\n\n\nBONUS POINTS\n\n - Fluent in Chinese (Mandarin) — strong bonus\n\n - Deeper Kubernetes experience — RBAC, networking policies, operating clusters in production\n\n - Terraform, Pulumi, or other IaC tools\n\n - Observability stacks (Prometheus, Grafana, Datadog, ELK)\n\n - Service meshes, gRPC, or message queues (Kafka, NATS, RabbitMQ)\n\n - Design sensibility — Figma to pixel-perfect, or skip Figma entirely\n\n - Familiarity with AI/ML tools and integrating LLMs into products\n\n - Bare metal or on-prem experience\n\n - Security hardening or pen-testing background\n\n - Contributions to open source or notable side projects\n\n - A homelab you can tell us about in unreasonable detail\n\nDon't meet every requirement? Please still apply. We care more about what you can build and how you think than whether you check every box. If this role excites you, we want to hear from you.\n\n\nLOGISTICS & COMPENSATION\n\n - Competitive salary and equity based on experience\n\n - Hybrid — 3 days in office, 2 days WFH; must be located in Palo Alto\n\n - Applicants must be authorized to work in the United States without visa sponsorship",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/zettabyte-space/50a9c6dc-7225-4ff0-a914-69d1dd325d6a/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you need visa sponsorship now or in the future",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to commute to the office in Palo Alto 3 days a week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-10-26T08:00:02Z"
+ },
+ "output_resume": "builder/older/resumes/zettabyte--software-engineer-new-grad--a44145cd.docx",
+ "output_status": "builder/older/status/zettabyte--software-engineer-new-grad--a44145cd.json",
+ "output_answers": "builder/older/answers/zettabyte--software-engineer-new-grad--a44145cd.json",
+ "output_cover_letter": "builder/older/cover_letters/zettabyte--software-engineer-new-grad--a44145cd.docx",
+ "job_link": "https://jobs.ashbyhq.com/zettabyte-space/50a9c6dc-7225-4ff0-a914-69d1dd325d6a",
+ "apply_link": "https://jobs.ashbyhq.com/zettabyte-space/50a9c6dc-7225-4ff0-a914-69d1dd325d6a/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Do you need visa sponsorship now or in the future",
+  "[ANSWER, required] Are you able to commute to the office in Palo Alto 3 days a week?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

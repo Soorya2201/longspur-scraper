@@ -1,0 +1,126 @@
+{
+ "job_id": "etched--developer-experience-engineer--cffb1da0",
+ "date_folder": "older",
+ "key": "ashby:3f83fd5f-5e50-403a-9a03-7ddb56502f49",
+ "company": "Etched",
+ "title": "Developer Experience Engineer",
+ "url": "https://jobs.ashbyhq.com/Etched/3f83fd5f-5e50-403a-9a03-7ddb56502f49",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": true,
+ "locations": [
+  "San Jose",
+  "San Jose, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "airflow",
+  "aws",
+  "ci/cd",
+  "docker",
+  "gcp",
+  "git",
+  "gpu",
+  "kubernetes",
+  "machine learning",
+  "mlops",
+  "optimization",
+  "python"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [],
+ "salary": "$150K – $300K • Plus Significant Equity",
+ "posted_at": "2026-02-19T19:59:13Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "About Etched\n\nEtched is building hardware for frontier intelligence. We co-design chips, racks, software, and manufacturing to deliver best-in-class throughput and latency across both prefill and decode workloads. Our first products are heavily focused on inference. Backed by hundreds of millions from top-tier investors and staffed by leading engineers, Etched is redefining the infrastructure layer for the fastest growing industry in history.\n\n\n\nJob Summary\n\nWe are looking for a Developer Experience Engineer to enhance developer productivity, automation, and infrastructure across our hardware and software teams. You will work at the intersection of DevOps, software engineering, and high-performance computing (HPC), building systems that accelerate chip design, simulation, and AI model deployment in a cloud and on-prem hybrid environment.\n\n\n\nKey responsibilities\n\n - Develop and maintain automation tools to streamline development, testing, and deployment workflows.\n\n - Optimize and manage Slurm-based job scheduling for AI workloads, simulation, and chip design workflows.\n\n - Build observability solutions using Grafana, Prometheus, and OpenTelemetry for monitoring pipelines, infrastructure, and compute clusters.\n\n - Manage and optimize containerized environments using Docker and Kubernetes to enhance scalability and reproducibility.\n\n - Enhance build, test, and deployment pipelines with CI/CD tools like GitHub Actions, Jenkins, Buildkite, or Bazel.\n\n - Develop caching and artifact management systems to reduce build times and improve dependency resolution.\n\n - Integrate and manage cloud resources (AWS, GCP) for scaling compute, storage, and hybrid workloads.\n\n - Support security and compliance efforts including secrets management and access control.\n\n - Document and share best practices for efficient developer tooling and workflows.\n\n\n\nYou may be a good fit if you have\n\n - Strong Python skills for automation, scripting, and infrastructure development.\n\n - Experience with Slurm job scheduling in an HPC or hybrid environment.\n\n - Hands-on experience with observability and monitoring tools like Prometheus, Grafana, and OpenTelemetry.\n\n - Expertise with Docker and Kubernetes, including Helm charts and cluster management.\n\n - Proficiency in modern CI/CD pipeline management with tools like GitHub Actions, Jenkins, or Buildkite.\n\n - Experience with infrastructure-as-code tools like Terraform or Ansible.\n\n - Knowledge of cloud infrastructure, compute, and storage optimization on AWS or GCP.\n\n\n\nStrong candidates may also have experience with\n\n - Data pipelining for AI/ML workflows using Airflow, Prefect, or Dagster.\n\n - Build system expertise with Bazel, CMake, or distributed build systems.\n\n - Secrets management tools such as Vault, SOPS, AWS Secrets Manager, or GCP Secret Manager.\n\n - AI/ML model training workflows and monitoring GPU-accelerated workloads.\n\n - Exposure to FPGA or ASIC development environments and workflows.\n\n\n\nBenefits\n\n - Full medical, dental, and vision packages, with generous premium coverage\n\n - Housing subsidy of $2,500/month for those living within walking distance of the office\n\n - Daily lunch and dinner in our office\n\n - Relocation support for those moving to West San Jose\n\n - Unlimited compute budget subject to ROI justification\n\n\n\nHow we’re different\n\nEtched believes in the Bitter Lesson http://www.incompleteideas.net/IncIdeas/BitterLesson.html. We are the first inference-focused frontier AI system. Our addressable market is the entirety of inference, unlike many of our competitors.\n\n \n\nWe are a fully in-person team in San Jose (Santana Row), and greatly value engineering skills. We do not have boundaries between engineering and research, and we expect all of our technical staff to contribute to both and work across disciplines as needed.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Etched/3f83fd5f-5e50-403a-9a03-7ddb56502f49/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred  Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you hear about this role?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "YES: If you currently hold a valid work permit (such as OPT, CPT, or an existing H-1B transfer).",
+     "NO: If you do not have any active, legal authorization to work in the country right now."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require employer sponsorship for employment visa status (e.g., H-1B)?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "YES",
+     "NO"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-26T11:16:58Z"
+ },
+ "output_resume": "builder/older/resumes/etched--developer-experience-engineer--cffb1da0.docx",
+ "output_status": "builder/older/status/etched--developer-experience-engineer--cffb1da0.json",
+ "output_answers": "builder/older/answers/etched--developer-experience-engineer--cffb1da0.json",
+ "output_cover_letter": "builder/older/cover_letters/etched--developer-experience-engineer--cffb1da0.docx",
+ "job_link": "https://jobs.ashbyhq.com/Etched/3f83fd5f-5e50-403a-9a03-7ddb56502f49",
+ "apply_link": "https://jobs.ashbyhq.com/Etched/3f83fd5f-5e50-403a-9a03-7ddb56502f49/application",
+ "company_size": "mid",
+ "company_size_basis": "117 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (117 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Preferred  Name",
+  "[ANSWER, required] How did you hear about this role?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?  (options: YES: If you currently hold a valid work permit (such as OPT, CPT, or an existing H-1B transfer). | NO: If you do not have any active, legal authorization to work in the country right now.)",
+  "[ANSWER, required] Will you now or in the future require employer sponsorship for employment visa status (e.g., H-1B)?  (options: YES | NO)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

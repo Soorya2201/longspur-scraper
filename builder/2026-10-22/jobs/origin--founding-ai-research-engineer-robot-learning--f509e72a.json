@@ -1,0 +1,62 @@
+{
+ "job_id": "origin--founding-ai-research-engineer-robot-learning--f509e72a",
+ "date_folder": "2026-10-22",
+ "key": "workable:F140311046",
+ "company": "Origin",
+ "title": "Founding AI Research Engineer - Robot Learning",
+ "url": "https://apply.workable.com/j/F140311046",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, California, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "agents",
+  "algorithms",
+  "cuda",
+  "fine-tuning",
+  "gpu",
+  "machine learning",
+  "onnx",
+  "optimization",
+  "python",
+  "pytorch",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-23T00:00:00Z",
+ "first_seen": "2026-11-04T01:22:27Z",
+ "job_description": "About Origin\n\nOrigin is building Physical AI for the built world - starting with autonomous robots for Interior Construction. We are building Construction Action Models which allows our modular robots to learn, adapt and work in unstructured construction job site.\n\nOur robots are already deployed on live sites in New York City, helping accelerate schedules for large-scale commercial projects while improving safety and predictability on the job site. Backed by Tier-1 investors, Origin is working to close the gap between America’s surging demand for housing, data centers, and manufacturing infrastructure, and the construction industry’s growing labor shortage.\n\nThe Role\n\nOur system runs a Multi Agent Action Expert architecture: classical precision algorithms orchestrated alongside learned policies. The job is systematically expanding the learned components while keeping the system production-safe. You own the full lifecycle of learned components on OG-1: from data collection and model training through edge deployment on Jetson AGX Orin. Every research project will have a deployment milestone. This is not a lab position.\n\nWhat You Will Do\n\n• Train and deploy VLA models for contact-rich manipulation using our imitation learning infrastructure.\n\n• Build the data flywheel: teleoperation pipelines (GELLO, SpaceMouse, VR), DAgger-style online correction, demonstration curation.\n\n• Research and prototype world models for surface state prediction, spray dynamics, and anomaly detection.\n\n• Design offline evaluation metrics that predict real-world finishing quality before deployment.\n\n• Optimize models for edge: TensorRT compilation, latency profiling, memory budgeting on dual Jetson AGX Orin.\n\n• Design the interface where learned policies propose actions and deterministic safety layers enforce constraints.\n\nRequirements\n\n• BS/MS/PhD in CS, Robotics, ML, or equivalent experience shipping learned systems on physical robots.\n\n• Strong Python and PyTorch; comfort modifying research codebases (you'll work directly with open-source VLA implementations).\n\n• Experience in at least two of: imitation learning, RL, vision-language models, robot learning from demonstration, sim-to-real.\n\n• Track record deploying ML on real hardware: not just training to convergence, but debugging why the policy fails on the actual robot.\n\n• Working knowledge of ROS2 or equivalent robotics middleware.\n\n• Experience working with Simulation Systems like Isaac Sim.\n\n• GPU profiling and optimization (TensorRT, ONNX, CUDA); you understand why 200ms policy latency kills contact control.\n\nStrong Plus\n\n• Hands-on with VLA architectures (π0/π0.5, OpenVLA, RT-2, Octo) or foundation model fine-tuning for robotics.\n\n• Teleoperation data collection and DAgger/HG-DAgger pipelines.\n\n• World model architectures (DreamerV3, V-JEPA, latent dynamics models).\n\n• Construction, manufacturing, or contact-rich industrial domains.\n\n• Publications at CoRL, RSS, ICRA, NeurIPS: valued but equivalent shipped work counts.",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://apply.workable.com/j/F140311046",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/2026-10-22/resumes/origin--founding-ai-research-engineer-robot-learning--f509e72a.docx",
+ "output_status": "builder/2026-10-22/status/origin--founding-ai-research-engineer-robot-learning--f509e72a.json",
+ "output_answers": "builder/2026-10-22/answers/origin--founding-ai-research-engineer-robot-learning--f509e72a.json",
+ "output_cover_letter": "builder/2026-10-22/cover_letters/origin--founding-ai-research-engineer-robot-learning--f509e72a.docx",
+ "job_link": "https://apply.workable.com/j/F140311046",
+ "apply_link": "https://apply.workable.com/j/F140311046",
+ "company_size": "small",
+ "company_size_basis": "23 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (23 open roles on its careers board); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}

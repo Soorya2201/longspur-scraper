@@ -1,0 +1,146 @@
+{
+ "job_id": "sesame--ml-model-serving-engineer--64f130e7",
+ "date_folder": "2026-11-03",
+ "key": "ashby:35793528-2b5c-47b3-9422-eaced2b69f63",
+ "company": "Sesame",
+ "title": "ML Model Serving Engineer",
+ "url": "https://jobs.ashbyhq.com/sesame/35793528-2b5c-47b3-9422-eaced2b69f63",
+ "job_status": "closed",
+ "section": "no_yoe",
+ "match_score": 70,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California",
+  "New York ",
+  "Bellevue"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "azure",
+  "gcp",
+  "inference optimization",
+  "kubernetes",
+  "llm",
+  "machine learning",
+  "mlops",
+  "optimization",
+  "pytorch",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "$175K – $280K",
+ "posted_at": "2026-11-03T23:12:53Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "About Sesame\n\nSesame believes in a future where computers are lifelike - with the ability to see, hear, and collaborate with us in ways that feel natural and human. With this vision, we're designing a new kind of computer, focused on making voice agents part of our daily lives. Our team brings together founders from Oculus and Ubiquity6, alongside proven leaders from Meta, Google, and Apple, with deep expertise spanning hardware and software. Join us in shaping a future where computers truly come alive.\n\n\n\n\nRESPONSIBILITIES:\n\n - Turbocharge our serving layer, consisting of a variety of LLM, speech, and vision models.\n\n - Partner with ML infrastructure and training engineers to build a fast, cost-effective, accurate, and reliable serving layer to power a new consumer product category.\n\n - Modify and extend LLM serving frameworks like VLLM and SGLang to take advantage of the latest techniques in high-performance model serving.\n\n - Work with the training team to identify opportunities to produce faster models without sacrificing quality.\n\n - Use techniques like in-flight batching, caching, and custom kernels to speed up inference.\n\n - Find ways to reduce model initialization times without sacrificing quality.\n   \n   \n\n\nREQUIRED QUALIFICATIONS:\n\n - Expert in some differentiable array computing framework, preferably PyTorch.\n\n - Expert in optimizing machine learning models for serving reliably at high throughput, with low latency.\n\n - Significant systems programming experience; ex. Experience working on high-performance server systems—you’d be just as comfortable with the internals of VLLM as you would with a complex PyTorch codebase.\n\n - Significant performance engineering experience; ex. Bottleneck analysis in high-scale server systems or profiling low-level systems code.\n\n - Always up to date on the latest techniques for model serving optimization.\n\n\n\n\nPREFERRED QUALIFICATIONS:\n\n - Familiarity with high-performance LLM serving; ex. experience with VLLM, SGlang deployment, and internals.\n\n - Experience with a public cloud platform such as GCP, AWS, or Azure.\n\n - Experience deploying and scaling inference workloads in the cloud using Kubernetes, Ray, etc.\n\n - You like to ship and have a track record of leading complex multi-month projects without assistance.\n\n - You’re excited to learn new things and work in a multitude of roles.\n\n\n\nSesame is committed to a workplace where everyone feels valued, respected, and empowered. We welcome all qualified applicants, embracing diversity in race, gender, identity, orientation, ability, and more. We provide reasonable accommodations for applicants with disabilities. Contact careers@sesame.com for assistance.\n\n\n\nFull-time Employee Benefits: \n\n - 401 (k) max employer match: 3.5% of compensation\n\n - 100% employer-paid health, vision, and dental benefits for you and your dependents\n\n - Unlimited PTO and sick time\n\n - Flexible spending account with employer matching up to $1,650/year (medical FSA)\n\n - Guardian Employee Assistance Program (EAP)\n\n - Opportunity to share in the company's success with competitive stock options\n\nBenefits do not apply to contingent/contract workers.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/sesame/35793528-2b5c-47b3-9422-eaced2b69f63/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you willing to work from the required location?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please elaborate on your experience in optimizing machine learning models for serving reliably at high throughput, with low latency.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have Kubernetes and Ray experience?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why Sesame?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have 5 or more years of working full-time in a technical or product environment?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently employed as an intern or seeking an internship?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-05T06:22:24Z"
+ },
+ "output_resume": "builder/2026-11-03/resumes/sesame--ml-model-serving-engineer--64f130e7.docx",
+ "output_status": "builder/2026-11-03/status/sesame--ml-model-serving-engineer--64f130e7.json",
+ "output_answers": "builder/2026-11-03/answers/sesame--ml-model-serving-engineer--64f130e7.json",
+ "output_cover_letter": "builder/2026-11-03/cover_letters/sesame--ml-model-serving-engineer--64f130e7.docx",
+ "job_link": "https://jobs.ashbyhq.com/sesame/35793528-2b5c-47b3-9422-eaced2b69f63",
+ "apply_link": "https://jobs.ashbyhq.com/sesame/35793528-2b5c-47b3-9422-eaced2b69f63/application",
+ "company_size": "small",
+ "company_size_basis": "17 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (17 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you willing to work from the required location?",
+  "[ANSWER, required] Please elaborate on your experience in optimizing machine learning models for serving reliably at high throughput, with low latency.",
+  "[ANSWER, required] Do you have Kubernetes and Ray experience?",
+  "[ANSWER, required] Why Sesame?",
+  "[ANSWER, required] Do you have 5 or more years of working full-time in a technical or product environment?",
+  "[ANSWER, required] Are you currently employed as an intern or seeking an internship?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Phone"
+ ]
+}

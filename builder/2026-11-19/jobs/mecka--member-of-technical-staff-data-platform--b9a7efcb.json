@@ -1,0 +1,177 @@
+{
+ "job_id": "mecka--member-of-technical-staff-data-platform--b9a7efcb",
+ "date_folder": "2026-11-19",
+ "key": "ashby:2064b8a6-7a45-4cb4-9ae4-51d39265425a",
+ "company": "Mecka",
+ "title": "Member of Technical Staff, Data Platform",
+ "url": "https://jobs.ashbyhq.com/mecka.ai/2064b8a6-7a45-4cb4-9ae4-51d39265425a",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "New York",
+  "Toronto GTA",
+  "New York, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "backend",
+  "databases",
+  "frontend",
+  "gpu",
+  "inference optimization",
+  "machine learning",
+  "python",
+  "robotics",
+  "system design",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "CA$140K – CA$200K • Multiple Ranges",
+ "posted_at": "2026-11-19T22:46:43Z",
+ "first_seen": "2026-11-20T03:36:18Z",
+ "job_description": "ABOUT MECKA AI\n\nMecka AI is building the data infrastructure layer for robotics and embodied AI.\nWe design and operate global systems for data capture, data labeling, and hardware-enabled workflows used by leading AI labs and robotics companies to train and validate humanoid and embodied AI systems.\nWe work closely with frontier robotics teams to bridge real-world data, simulation, learning-based systems, and deployed hardware.\n\n\nTHE ROLE\n\nA capture is just the beginning. Before that footage becomes a dataset a robotics team can train on, it needs to be uploaded, processed, checked, labeled and packaged. You’ll build the systems that make that happen, along with the tools our operators, researchers and customers rely on every day.\n\nOur Data Platform—internally, the Data Engine—has work for software and machine learning engineers who like understanding how the pieces fit together. You’ll join as a generalist, starting in a pod that matches your strengths and company needs: capture, QA, text labels, delivery or infrastructure and platform. People move between pods as needs change, and you’ll own what you ship.\n\n\nWHAT YOU’LL DO\n\n - Build across the stack. You’ll take software from design through production, working across frontend, backend and data systems.\n\n - Make the tools people need. You’ll build clear, fast interfaces for the operators, researchers and customers using our platform every day.\n\n - Keep the data moving. You’ll scale the systems that ingest, process, store and serve very large volumes of video and sensor data.\n\n - Make quality part of the pipeline. You’ll run the systems that check, label and package data, including models working inside those pipelines, and keep bad data from reaching customers.\n\n - Own how it runs. You’ll take responsibility for reliability, performance and cost, replacing manual work and one-off scripts with durable systems.\n\n\nWHAT YOU’LL BRING\n\n - Strong software engineering fundamentals. You bring sound system design and hands-on experience with Python or TypeScript.\n\n - Experience beyond a single layer. You’ve worked across more than one layer of a production stack, or run models inside production pipelines.\n\n - Good judgment when systems are live. You’re comfortable monitoring, debugging and fixing production issues.\n\n - The ability to make sense of ambiguous requirements. You can work with researchers and non-technical users to turn an unclear need into reliable, usable software.\n\n - Ownership and speed. You scope work tightly, ship a useful first version quickly and follow through on what you build.\n\n\nNICE TO HAVE\n\nExperience in one or more of these areas would be valuable:\n\n - Capture: Capture applications and ingestion, device and sensor data, streaming and upload systems.\n\n - QA: Automated quality checks, model-based QA, review tools and dashboards.\n\n - Text labels: Captioning and annotation pipelines, labeling tools and language-model-assisted labeling.\n\n - Delivery: Turning customer specifications into reproducible datasets, release gates, packaging, privacy checks and delivery tracking.\n\n - Infrastructure and platform: Databases such as MongoDB and ClickHouse, distributed GPU compute, storage, observability, model serving and training infrastructure.\n\n\n\nIf you don't check every box above but believe you can do the job, we encourage you to apply — we're looking for capability and trajectory, not a perfect checklist match.\n\nWe strive to create an inclusive work environment for all; we welcome applicants from all backgrounds and are committed to providing equal opportunities. Should you require any accommodations during the recruitment process, we will partner with you to meet your needs.\n\nWe may use AI-assisted tools to help evaluate applications against the requirements of this role. These tools support our recruiting team in identifying qualified candidates but do not replace human judgment or limit which applications may be reviewed or considered.\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/mecka.ai/2064b8a6-7a45-4cb4-9ae4-51d39265425a/application",
+  "questions": [
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin ",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you authorized to work in the country you currently reside in?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now or in the future require sponsorship to work in the country you reside in?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to relocate for this role?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are your compensation expectations within the posted range for this role?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When are you available to start a new role?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Immediate",
+     "1 weeks' notice",
+     "2 weeks' notice",
+     "More than 2 weeks notice"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you regularly use AI tools as a core part of your day-to-day work to automate repetitive tasks, accelerate execution, improve the quality of your work, and increase your overall productivity?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which of these areas interest you most? Select all that apply.",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Capture",
+     "QA",
+     "Text labels",
+     "Delivery",
+     "Infrastructure and platform"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-11-27T04:35:09Z"
+ },
+ "output_resume": "builder/2026-11-19/resumes/mecka--member-of-technical-staff-data-platform--b9a7efcb.docx",
+ "output_status": "builder/2026-11-19/status/mecka--member-of-technical-staff-data-platform--b9a7efcb.json",
+ "output_answers": "builder/2026-11-19/answers/mecka--member-of-technical-staff-data-platform--b9a7efcb.json",
+ "output_cover_letter": "builder/2026-11-19/cover_letters/mecka--member-of-technical-staff-data-platform--b9a7efcb.docx",
+ "job_link": "https://jobs.ashbyhq.com/mecka.ai/2064b8a6-7a45-4cb4-9ae4-51d39265425a",
+ "apply_link": "https://jobs.ashbyhq.com/mecka.ai/2064b8a6-7a45-4cb4-9ae4-51d39265425a/application",
+ "company_size": "small",
+ "company_size_basis": "41 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (41 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you authorized to work in the country you currently reside in?",
+  "[ANSWER, required] Do you now or in the future require sponsorship to work in the country you reside in?",
+  "[ANSWER, optional] Are you willing to relocate for this role?",
+  "[ANSWER, required] Are your compensation expectations within the posted range for this role?",
+  "[ANSWER, required] When are you available to start a new role?  (options: Immediate | 1 weeks' notice | 2 weeks' notice | More than 2 weeks notice)",
+  "[ANSWER, required] Do you regularly use AI tools as a core part of your day-to-day work to automate repetitive tasks, accelerate execution, improve the quality of your work, and increase your overall productivity?",
+  "[ANSWER, required] Which of these areas interest you most? Select all that apply.  (options: Capture | QA | Text labels | Delivery | Infrastructure and platform)",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone number",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Linkedin"
+ ]
+}

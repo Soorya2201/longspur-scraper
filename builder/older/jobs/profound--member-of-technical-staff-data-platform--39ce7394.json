@@ -1,0 +1,120 @@
+{
+ "job_id": "profound--member-of-technical-staff-data-platform--39ce7394",
+ "date_folder": "older",
+ "key": "ashby:261793a4-1711-4c02-b58b-96b0f984b672",
+ "company": "Profound",
+ "title": "Member of Technical Staff, Data Platform",
+ "url": "https://jobs.ashbyhq.com/Profound/261793a4-1711-4c02-b58b-96b0f984b672",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 75,
+ "priority_company": false,
+ "locations": [
+  "New York, New York",
+  "New York, New York"
+ ],
+ "location_tier": "us_pay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "agents",
+  "aws",
+  "backend",
+  "databases",
+  "docker",
+  "embeddings",
+  "llm",
+  "machine learning",
+  "python",
+  "rest apis",
+  "snowflake"
+ ],
+ "jd_skills_missing_from_resume": [
+  "dbt"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-06-22T17:37:37Z",
+ "first_seen": "2026-10-23T22:59:28Z",
+ "job_description": "Profound is the fastest-growing AI marketing platform, used by 15% of the Fortune 500 including Comcast, Estée Lauder, and Walmart, and innovators like Ramp, MongoDB, and Figma. It is where marketing teams do the work: research, briefs, content, campaigns, reporting, all in one place, alongside agents that carry the load with them.  \n\nBuilt on 2B+ real user prompts and growing, Profound’s data shows you what people ask AI and what the models say back. Profound's AI Marketer joins that data with deep context about our customers to find the opportunities worth acting on, and then puts agents to work: automating reporting, drafting content, auditing pages for readability, running competitive research. It measures what works and gets better every day.\n\nYou will architect scalable platforms and develop tools, services, and frameworks that enable data scientists, analytics engineers, machine learning engineers, and software engineers, while building the foundation for analytics, experimentation, and AI-powered features. You’ll own core components of Profound’s data platform, from data ingestion and processing to the APIs and infrastructure that make that data useful.\n\nYour focus will be data, and your work will span backend engineering, cloud infrastructure, and production ML workflows. We value engineers who bring depth in an area and enjoy learning and working across others. You don’t need to be an expert in every part of our stack, but you should enjoy following a problem across systems and seeing it through to production.\n\nWhat you’ll do\n\n - Design and build platform infrastructure that supports engineering and data teams across the company and powers customer-facing features\n\n - Develop tools and frameworks for data ingestion, transformation, quality, and observability\n\n - Build backend services, APIs, and shared libraries that make data accessible, reliable, and easy for other engineers to use\n\n - Architect scalable, reliable data systems using technologies such as Snowflake, ClickHouse, dbt, and Dagster\n\n - Build and maintain the cloud infrastructure and deployment workflows behind these systems using AWS and infrastructure as code\n\n - Build governance, access control, and privacy protections into the platform as it scales\n\n - Work with data scientists and machine learning engineers to turn research workflows into reliable production systems, including retrieval, embeddings, and LLM processing\n\n - Own platform components from design through deployment and ongoing operation, improving reliability, performance, and cost\n\n - Drive technical decisions around platform architecture, tool selection, and data patterns, working closely with product, engineering, and data teams\n\nWho you are\n\n - Proven experience building data platforms or backend systems that support data-intensive products and workflows\n\n - Strong software engineering skills in Python and SQL, with experience writing maintainable, tested production code\n\n - Experience designing and operating distributed data systems, including pipelines, storage, and the services that use them\n\n - Experience with analytical databases and data processing technologies such as ClickHouse, Snowflake, or similar systems\n\n - Strong cloud experience with AWS or another major cloud provider, and familiarity with infrastructure as code, containers, and deployment automation\n\n - Experience with data governance, access control, and secure data operations\n\n - Comfortable investigating problems across application code, databases, and infrastructure, and taking responsibility for resolving them\n\n - Experience with or interest in supporting machine learning and LLM workflows in production\n\n - Excellent communication skills and the judgment to make practical tradeoffs across reliability, performance, cost, and delivery\n\n - Curious about unfamiliar parts of the stack and willing to learn what’s needed to solve a problem\n\n - Motivated by the opportunity to work responsibly with rare and interesting AI data based on real human interactions with large language models\n\n - Excited to own and shape Profound’s data platform, working on meaningful problems at the intersection of AI and marketing in a culture with autonomy, trust, and room to grow\n\n\nLOCATION\n\nThis is an on-site role based in our NYC office, designed for builders who thrive on speed, iteration, and meaningful impact. We are happy to support visa sponsorship for qualified international candidates.\n\nFor this role, the expected base salary range is $175,000 to $265,000 (NYC). Comp may vary by location. Profound’s total compensation package is designed to be competitive and includes base salary, equity, and a full range of benefits and perks. Final compensation will depend on factors such as your skills, experience, qualifications, and location, and will be determined during the interview process. Our recruiting team will share more details about the full compensation package and benefits as you move through hiring.\n\n\n\n#LI-PRO\n\nNote: All official communication from Profound will come from a @tryprofound.com email address. If you're contacted by anyone using a different domain, please disregard and report it as spam.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Profound/261793a4-1711-4c02-b58b-96b0f984b672/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work at Profound?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-11-21T07:49:06Z"
+ },
+ "output_resume": "builder/older/resumes/profound--member-of-technical-staff-data-platform--39ce7394.docx",
+ "output_status": "builder/older/status/profound--member-of-technical-staff-data-platform--39ce7394.json",
+ "output_answers": "builder/older/answers/profound--member-of-technical-staff-data-platform--39ce7394.json",
+ "output_cover_letter": "builder/older/cover_letters/profound--member-of-technical-staff-data-platform--39ce7394.docx",
+ "job_link": "https://jobs.ashbyhq.com/Profound/261793a4-1711-4c02-b58b-96b0f984b672",
+ "apply_link": "https://jobs.ashbyhq.com/Profound/261793a4-1711-4c02-b58b-96b0f984b672/application",
+ "company_size": "mid",
+ "company_size_basis": "90 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (90 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Will you now or in the future require visa sponsorship to work in the United States?",
+  "[ANSWER, required] Why do you want to work at Profound?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Resume"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "job_id": "tesla--software-engineer-backend-factory-software--58cbda06",
+ "date_folder": "2026-11-19",
+ "key": "firecrawl:https://www.tesla.com/careers/search/job/software-engineer-backend-factory-software-290092",
+ "company": "Tesla",
+ "title": "Software Engineer, Backend, Factory Software",
+ "url": "https://www.tesla.com/careers/search/job/software-engineer-backend-factory-software-290092",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 80,
+ "priority_company": true,
+ "locations": [
+  "Bay Area, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "c++",
+  "ci/cd",
+  "computer vision",
+  "data pipelines",
+  "databases",
+  "distributed systems",
+  "docker",
+  "evaluation",
+  "kafka",
+  "kubernetes"
+ ],
+ "jd_skills_missing_from_resume": [
+  "graphql",
+  "grpc"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": null,
+ "first_seen": "2026-11-19T14:59:23Z",
+ "job_description": "# Build your Career at Tesla\n\n![Tesla Careers Hero](https://digitalassets.tesla.com/inside-tesla/image/upload/v1742235844/careers-search-hero-high_brwmo4.avif)\n\n[Go to search](https://www.tesla.com/careers/search/)\n\n# Software Engineer, Backend, Factory Software\n\n| Job Category | Engineering & Information Technology |\n| Location | Fremont, California |\n| Req. ID | 290092 |\n| Job Type | Full-time |\n\n**What to Expect**\n\nTesla uniquely builds foundational Super Intelligence that moves beyond pixels and through the physical world. Making that happen at scale means running factories at a speed and consistency traditional manufacturing has never been able to pull off. Factory Software is the digital nervous system holding this operation together - their code manages inventory across automated warehouses, orchestrates every step of assembly across thousands of real-time station controllers, and tracks every bolt & build along the way. Beyond keeping lines moving, they build the foundation that keeps them healthy; the team leverages data pipelines, computer vision, maintenance systems, and SI agents to catch defects early, troubleshoot issues, and stand up new lines faster. Because a single outage can stop production cold, you'll be designing fault-tolerant, low-latency backend systems that scale as our factories evolve. Without Factory Software, Cybercabs and Optimus wouldn't make it out the door with the precision and reliability our world demands.\n\nThe role is open to any Gigafactory site (Fremont, Austin, Reno, Buffalo).\n\n**What You’ll Do**\n\n- Own end-to-end backend development of production-critical services, taking features from stakeholder requirements and system architecture through testing, deployment, and production support\n- Architect event-driven systems and high-throughput ingestion pipelines using Kafka, Redis, WebSockets, and IoT streams to process live telemetry and computer vision data from factory equipment, automated warehouses, and thousands of station controllers\n- Design, scale & optimize data platforms and storage architecture across ClickHouse, PostgreSQL, MySQL, Elasticsearch, and MongoDB, owning schema design, partitioning, replication, and query performance to maintain an immutable source of truth for every build\n- Build & maintain low-latency APIs and data access layers (REST, gRPC, GraphQL, SDKs, and materialized views) that integrate seamlessly with manufacturing hardware, maintenance workflows, ERP systems, and downstream analytical or SI workloads\n- Develop, evaluate & ship production SI agents and LLM-based automation workflows by building tool definitions, retrieval harnesses, guardrails, and automated eval graders to eliminate manual processes and help engineers troubleshoot issues on the floor\n- Deploy & operate fault-tolerant services on Kubernetes with full CI/CD ownership, capacity planning, and deep observability (logging, metrics, tracing, query latency, and ingestion lag), including participating in an on-call rotation no more than once every two months\n- Partner directly with cross-functional teams across Operations, Manufacturing Engineering, Controls, Supply Chain, Material Flow, and Quality to scope real-world bottlenecks and rapidly iterate on solutions as our Gigafactories evolve\n- Uphold high engineering standards and drive platform adoption through mentorship, code reviews, design docs, internal tooling, and evaluating upstream ecosystem advancements to keep our systems simple, reliable, and ahead of production scale\n\n**What You’ll Bring**\n\n- Bachelor's degree in Computer Science, Computer Engineering, Electrical Engineering, or a related field, or equivalent practical experience\n- Proficiency in at least one modern backend or systems language such as Go, Rust, C++, or Python, with the ability to pick up new languages quickly\n- Strong understanding of distributed systems fundamentals, API design, networking, security, fault tolerance, and backpressure under live traffic\n- Solid database experience across relational, columnar, and NoSQL stores (such as PostgreSQL, MySQL, ClickHouse, Elasticsearch, and MongoDB), including schema design, indexing, query optimization, and cluster troubleshooting\n- Experience building event-driven architectures and low-latency streaming pipelines using technologies like Kafka, Kinesis, or Redis Streams is a plus\n- Proficiency in cloud-native deployment and rigorous engineering practices, including Docker, Kubernetes, CI/CD pipelines, observability (metrics, logging, tracing), code reviews, and technical design documentation is a plus\n- Experience building computer vision or agentic SI workflows, including RAG pipelines, tool-use harnesses, prompt engineering, and automated evaluation using frameworks like LangGraph or Google ADK is a plus\n- High-autonomy communicator with the curiosity to uncover authoritative data sources and lead technical initiatives end to end alongside cross-functional engineering and operations teams\n\n**Compensation and Benefits**\n\nBenefits\n\nAlong with competitive pay, as a full-time Tesla employee, you are eligible for the following benefits at day 1 of hire:\n\n- Medical plans > plan options with $0 payroll deduction\n- Family-building, fertility, adoption and surrogacy benefits\n- Dental (including orthodontic coverage) and vision plans, both have options with a $0 paycheck contribution\n- Company Paid (Health Savings Accounts) HSA Contribution when enrolled in the High-Deductible medical plan with HSA\n- Healthcare and Dependent Care Flexible Spending Accounts (FSA)\n- 401(k) with employer match, Employee Stock Purchase Plans, and other financial benefits\n- Company paid Basic Life, AD&D\n- Short-term and long-term disability insurance (90 day waiting period)\n- Employee Assistance Program\n- Sick and Vacation time (Flex time for salary positions, Accrued hours for Hourly positions), and Paid Holidays\n- Back-up childcare and parenting support resources\n- Voluntary benefits to include: critical illness, hospital indemnity, accident insurance, theft & legal services, and pet insurance\n- Weight Loss and Tobacco Cessation Programs\n- Tesla Babies program\n- Commuter benefits\n- Employee discounts and perks program\n- Earned Wage Access: Real-time pay access paid daily, subject to eligibility and schedule (applicable for below Sr. Managers levels)\n\nExpected Compensation\n\n$140,000 - $252,000/annual salary + cash and stock awards + benefits\n\nPay offered may vary depending on multiple individualized factors, including market location, job-related knowledge, skills, and experience. The total compensation package for this position may also include other elements dependent on the position offered. Details of participation in these benefit plans will be provided if an employee receives an offer of employment.\n\nTesla is an Equal Opportunity employer. All qualified applicants will receive consideration for employment without regard to any factor, including veteran status and disability status, protected by applicable federal, state or local laws.\n\nTesla is also committed to working with and providing reasonable accommodations to individuals with disabilities. Please let your recruiter know if you need an accommodation at any point during the interview process.\n\nFor quick access to screen reading technology compatible with this site [click here to download a free compatible screen reader](https://chrome.google.com/webstore/detail/chromevox/kgejglhpjiefppelpmljglcjbhoiplfn) (free step by step [tutorial can be found here](http://www.chromevox.com/tutorial)). Please contact [ADA@tesla.com](mailto:ADA@tesla.com) for ADA related questions or to request ADA accommodations.\n\nPrivacy is a top priority for Tesla. We build it into our products and view it as an essential part of our business. To understand more about the data we collect and process as part of your application, please view our [Tesla Talent Privacy Notice](https://digitalassets.tesla.com/tesla-contents/image/upload/Tesla-Talent-Privacy-Notice-%28Global%29).",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://www.tesla.com/careers/search/job/software-engineer-backend-factory-software-290092",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/2026-11-19/resumes/tesla--software-engineer-backend-factory-software--58cbda06.docx",
+ "output_status": "builder/2026-11-19/status/tesla--software-engineer-backend-factory-software--58cbda06.json",
+ "output_answers": "builder/2026-11-19/answers/tesla--software-engineer-backend-factory-software--58cbda06.json",
+ "output_cover_letter": "builder/2026-11-19/cover_letters/tesla--software-engineer-backend-factory-software--58cbda06.docx",
+ "job_link": "https://www.tesla.com/careers/search/job/software-engineer-backend-factory-software-290092",
+ "apply_link": "https://www.tesla.com/careers/search/job/software-engineer-backend-factory-software-290092",
+ "company_size": "large",
+ "company_size_basis": "enterprise hiring system (firecrawl)",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (enterprise hiring system (firecrawl))",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}

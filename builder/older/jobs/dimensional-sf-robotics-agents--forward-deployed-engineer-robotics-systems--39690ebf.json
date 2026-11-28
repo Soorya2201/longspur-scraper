@@ -1,0 +1,91 @@
+{
+ "job_id": "dimensional-sf-robotics-agents--forward-deployed-engineer-robotics-systems--39690ebf",
+ "date_folder": "older",
+ "key": "ashby:f0f64b87-3be8-4ab3-8afb-4b581437c56f",
+ "company": "Dimensional (SF robotics/agents startup)",
+ "title": "Forward-Deployed Engineer (Robotics / Systems)",
+ "url": "https://jobs.ashbyhq.com/dimensional/f0f64b87-3be8-4ab3-8afb-4b581437c56f",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 68,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California",
+  "Shenzhen"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "embedded",
+  "perception",
+  "robotics",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-03-26T22:22:02Z",
+ "first_seen": "2026-11-24T15:05:59Z",
+ "job_description": "About Dimensional\n\nDimensional is building the foundation for physical intelligence in general-purpose robotics. We develop a unified framework that enables robots to perceive, reason, learn, and act across diverse real-world environments and embodiments. Dimensional’s mission is to make physical intelligence programmable, scalable, and accessible -- accelerating the development of generalist robots that can adapt, learn, and perform reliably in the real world.\n\nOur platform sits between robot hardware and AI models, providing a modular, composable architecture for training and deploying robotic intelligence at scale. By abstracting hardware differences and standardizing core capabilities—such as perception, spatial understanding, decision-making, and control—Dimensional allows developers and partners to build, transfer, and operate robotic skills efficiently across platforms.\n\n\n\nAbout This Role\n\nWe’re looking for a Forward-Deployed Engineer to work directly at the intersection of customers, software, and physical robotic systems. This role is about closing the last 10%: taking cutting-edge robotics software and making it work reliably in real-world environments. You’ll partner closely with end users to understand their workflows, deploy systems in the wild, and translate real-world constraints into product and engineering improvements. While experience with physical hardware is a plus, our core mission is to dramatically lower the barrier to deploying robots — strong software engineers with customer-facing experience are encouraged to apply.\n\nCore Responsibilities\n\n - Deploy, configure, and adapt the Dimensional robotics platform in real-world customer environments.\n\n - Partner directly with users to gather requirements, understand operational constraints, and identify edge cases encountered in production.\n\n - Serve as a key interface between product, engineering, and customers, ensuring tight feedback loops and rapid iteration.\n\n - Own end-to-end real-world implementations, from initial system setup and validation through stable, long-term operation.\n\n - Contribute production-quality, maintainable code to the core platform codebase, informed by deployment learnings.\n\n - Help define, document, and standardize best practices for deploying and operating robotic systems at scale.\n\nWhat We Look For\n\n - Prior experience in forward-deployed engineering, solutions engineering, or other customer-facing technical roles.\n\n - Strong software engineering fundamentals, including the ability to design, implement, and maintain production-quality systems.\n\n - Comfort working with real-world systems characterized by incomplete information, hardware constraints, and operational uncertainty.\n\n - Demonstrated ability to translate ambiguous customer requirements into well-defined technical solutions and execution plans.\n\n - Excellent written and verbal communication skills, with the ability to collaborate effectively with both technical and non-technical stakeholders.\n\nPreferred Qualifications\n\n - Demonstrated experience deploying and operating physical hardware systems in real-world environments.\n\n - Professional background at forward-deployed or deployment-intensive organizations (e.g., Palantir, Anduril, or similar).\n\n - Prior exposure to robotics, embedded systems, automation, or related physical systems domains.\n   \n\nDimensional is an equal opportunity employer committed to diversity and inclusion, supporting all applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, Veteran status, or other legally protected characteristics. \n\nAt Dimensional, accessibility is a fundamental human right. By welcoming diverse perspectives, we help you build a career where you feel you belong.\n\n ",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/dimensional/f0f64b87-3be8-4ab3-8afb-4b581437c56f/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred Location",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "San Francisco",
+     "Shenzhen",
+     "Open to both"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-11-24T15:07:00Z"
+ },
+ "output_resume": "builder/older/resumes/dimensional-sf-robotics-agents--forward-deployed-engineer-robotics-systems--39690ebf.docx",
+ "output_status": "builder/older/status/dimensional-sf-robotics-agents--forward-deployed-engineer-robotics-systems--39690ebf.json",
+ "output_answers": "builder/older/answers/dimensional-sf-robotics-agents--forward-deployed-engineer-robotics-systems--39690ebf.json",
+ "output_cover_letter": "builder/older/cover_letters/dimensional-sf-robotics-agents--forward-deployed-engineer-robotics-systems--39690ebf.docx",
+ "job_link": "https://jobs.ashbyhq.com/dimensional/f0f64b87-3be8-4ab3-8afb-4b581437c56f",
+ "apply_link": "https://jobs.ashbyhq.com/dimensional/f0f64b87-3be8-4ab3-8afb-4b581437c56f/application",
+ "company_size": "small",
+ "company_size_basis": "12 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (12 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Preferred Location  (options: San Francisco | Shenzhen | Open to both)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

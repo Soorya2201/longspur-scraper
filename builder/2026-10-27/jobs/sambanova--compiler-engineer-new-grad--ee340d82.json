@@ -1,0 +1,182 @@
+{
+ "job_id": "sambanova--compiler-engineer-new-grad--ee340d82",
+ "date_folder": "2026-10-27",
+ "key": "greenhouse:6224835004",
+ "company": "SambaNova",
+ "title": "Compiler Engineer - New Grad",
+ "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6224835004",
+ "job_status": "open",
+ "section": "masters",
+ "match_score": 90,
+ "priority_company": true,
+ "locations": [
+  "Austin, Texas, United States; San Jose, California, United States",
+  "San Jose, California, United States",
+  "Austin, Texas, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "agents",
+  "c",
+  "c++",
+  "compilers",
+  "full stack",
+  "gpu",
+  "llm",
+  "machine learning",
+  "python",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-27T19:24:10Z",
+ "first_seen": "2026-10-27T20:46:54Z",
+ "job_description": "SambaNova is a leader in next-generation AI infrastructure, delivering a full-stack inference platform for customers worldwide. At the core of SambaNova's technology is the RDU (Reconfigurable Dataflow Unit) — a chip built on a dataflow architecture rather than the traditional GPU model. Its decode performance is especially strong for agentic workloads like multi-turn agents, code generation, and long-running applications. RDUs are packaged into SambaRack, rack-scale hardware that lets customers deploy state-of-the-art models with better performance, greater energy efficiency, and faster time to value.\n\nAbout the Team\n\nThe compiler team at SambaNova powers the RDU through a unique compilation strategy. By fusing kernels into dataflow graphs that run across the entire accelerator architecture, we avoid sequential kernel launches and eliminate the memory traffic that bottlenecks conventional hardware. This is a key differentiator and unlike any other product on the market.\n\nAbout the Role\n\nAs a new grad Compiler Engineer, you'll work on core areas of our compiler, including the IR and pass infrastructure, model lowering and partitioning, tensor tiling, memory management, and mapping operations onto the fabric. Compiler and hardware design are closely linked here, and you'll see how compiler decisions affect chip performance. You'll write production code in C++ and Python, debug at a low level, and work with the runtime and hardware teams. Senior engineers will review your code and mentor you as you take on larger parts of the compiler.\n\nResponsibilities\n\n• Implement and optimize passes in the compiler's IR and pass infrastructure\n\n• Lower and partition machine learning models for execution on the RDU\n\n• Develop tensor tiling and memory management for on-chip memory\n\n• Map operations onto the RDU fabric to improve model performance\n\n• Debug compiler and performance issues at a low level in C++ and Python\n\nRequired Qualifications\n\n• B.S. in Computer Science, Electrical Engineering, Computer Engineering, or related field\n\n• Experience in machine learning systems development, including ML compilers, LLM inference kernels, or kernel generation\n\n• Strong programming skills in Python and C/C++\n\n• Experience programming GPUs or other AI accelerators\n\nPreferred Qualifications\n\n• M.S. or Ph.D. in Computer Science, Electrical Engineering, Computer Engineering, or related field\n\n• Experience with ML compiler frameworks such as MLIR or StableHLO\n\n• Experience with LLM kernel libraries\n\n• Machine learning systems research experience\n\n• Open source project ownership or contributions\n\n• Experience building AI agent driven tools or automation\n\nBase Salary Range:\n\nBase Pay Range\n\n$131,200—$196,800 USD\n\nSubmission Guidelines\n\nPlease note that in order to be considered an applicant for any position at SambaNova Systems, you must submit an application form for each position for which you believe you are qualified.\n\nEEO Policy\n\nSambaNova Systems is an Equal Opportunity/Affirmative Action Employer. All qualified applicants will receive consideration for employment without regard basis of age (40 and over), color, disability, gender identity, genetic information, marital status, military or veteran status, national origin/ancestry, race, religion, creed, sex (including pregnancy, childbirth, breastfeeding), sexual orientation, and any other applicable status protected by federal, state, or local laws.\n\nBenefits Summary for US-Based, Full-Time Employment Positions\n\nSambaNova offers a competitive total rewards package, including the base salary, plus equity and benefits. We cover 95% premium coverage for employee medical insurance, and 77% premium coverage for dependents and offer a Health Savings Account (HSA) with employer contribution. We also offer Dental, Vision, Short/Long term Disability, Basic Life, Voluntary Life, and AD&D insurance plans in addition to Flexible Spending Account (FSA) options like Health Care, Limited Purpose, and Dependent Care. Our library of well-being benefits available to you and your dependents includes a full subscription to Headspace, Gympass+ membership with access to physical gyms, One Medical membership, counseling services with an Employee Assistance Program, and much more.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6224835004",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you able to work on-site at our office 3-5 days per week?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Preferred office?",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "San Jose, CA",
+     "Austin, TX",
+     "Remote - US",
+     "N/A"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Now or in the future will you need immigration assistance?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Years of compiler experience",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-25T10:40:14Z"
+ },
+ "output_resume": "builder/2026-10-27/resumes/sambanova--compiler-engineer-new-grad--ee340d82.docx",
+ "output_status": "builder/2026-10-27/status/sambanova--compiler-engineer-new-grad--ee340d82.json",
+ "output_answers": "builder/2026-10-27/answers/sambanova--compiler-engineer-new-grad--ee340d82.json",
+ "output_cover_letter": "builder/2026-10-27/cover_letters/sambanova--compiler-engineer-new-grad--ee340d82.docx",
+ "job_link": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6224835004",
+ "apply_link": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6224835004",
+ "company_size": "mid",
+ "company_size_basis": "90 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (90 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Are you able to work on-site at our office 3-5 days per week?  (options: Yes | No)",
+  "[ANSWER, required] Preferred office?  (options: San Jose, CA | Austin, TX | Remote - US | N/A)",
+  "[ANSWER, required] Now or in the future will you need immigration assistance?  (options: Yes | No)",
+  "[ANSWER, required] Years of compiler experience  (options: 0 | 1 | 2 | 3 | 4)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
+ ]
+}

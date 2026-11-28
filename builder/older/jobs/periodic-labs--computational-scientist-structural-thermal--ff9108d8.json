@@ -1,0 +1,138 @@
+{
+ "job_id": "periodic-labs--computational-scientist-structural-thermal--ff9108d8",
+ "date_folder": "older",
+ "key": "ashby:0d96f03c-8f08-44ae-a7cb-8c4bbc80976c",
+ "company": "Periodic Labs",
+ "title": "Computational Scientist, Structural & Thermal",
+ "url": "https://jobs.ashbyhq.com/periodic-labs/0d96f03c-8f08-44ae-a7cb-8c4bbc80976c",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 72,
+ "priority_company": true,
+ "locations": [
+  "Menlo Park, CA",
+  "Menlo Park, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "agents",
+  "c++",
+  "deep learning",
+  "diffusion",
+  "gpu",
+  "llm",
+  "machine learning",
+  "python",
+  "statistics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-07-16T20:08:29Z",
+ "first_seen": "2026-10-12T00:52:49Z",
+ "job_description": "ABOUT PERIODIC LABS\n\nPeriodic Labs is an AI and physical sciences company building state-of-the-art models to accelerate breakthroughs across materials, energy, semiconductors, and beyond. Backed by world-class investors and growing rapidly, we operate at the pace the frontier requires. Our team brings deep expertise, genuine ownership, and an insatiable drive to push the boundaries of what’s scientifically possible.\n\n\n\nABOUT THE ROLE\n\nPeriodic Labs is building AI systems that can simulate physical science, verify predictions, and train on the full scientific method. We are looking for a Computational Scientist to develop structural, thermal, and coupled thermo-mechanical simulation capabilities for semiconductor systems and advanced materials.\n\nThis role is for someone who thinks of themselves as both a scientist and a software engineer. You understand solid mechanics and heat transfer at a level that goes beyond configuring a commercial FEA package, and you are comfortable building, extending, or automating solvers when the physics or scale of the problem requires it.\n\n\n\nWHAT YOU'LL DO\n\n - Develop agent-based structural and thermal simulation capabilities for semiconductor systems, including wafer stress and warpage, thin-film residual stress, thermo-mechanical reliability, thermal budget modeling, process-induced deformation, fracture and delamination, and coupled heat-stress problems.\n\n - Build or extend custom solvers where commercial FEA tools are too slow, too opaque, or insufficiently flexible. This may include custom FEM implementations, phase-field fracture models, crystal plasticity codes, thin-film mechanics frameworks, or reduced-order mechanical models, written in Python, C++, or Julia.\n\n - Model materials behavior at the level the physics requires: elasticity, plasticity, viscoelasticity, creep, fracture, diffusion-induced stress, thermal expansion mismatch, interfacial mechanics, and materials evolution under process conditions.\n\n - Validate models against experimental measurements including wafer metrology, curvature and bow measurements, DIC, profilometry, nanoindentation, or failure analysis data.\n\n - Design and curate evaluation datasets in collaboration with RL researchers to train LLMs capable of directing complex simulation pipelines.\n\n - Generate simulated datasets for ML training in regimes where experimental coverage is expensive or difficult to achieve.\n\n - Build and automate simulation pipelines at scale, architecting workflows that connect simulation outputs to data infrastructure, ML systems, and autonomous experimentation loops.\n\n\nYOU WILL THRIVE HERE IF YOU HAVE\n\n - Periodic Labs is an early-stage startup, and we're looking for someone who can bring technical leadership to modeling structural and thermal behavior in semiconductor devices, not necessarily someone who already has every skill listed below. A strong growth mindset, demonstrated ownership, and a track record of getting up to speed quickly in new technical areas are much more important than experience in semiconductors.\n\n - A PhD or equivalent research experience in mechanical engineering, materials science, aerospace engineering, or a closely related field, with a strong foundation in solid mechanics and heat transfer. Early-career candidates with strong research or engineering output are encouraged to apply.\n\n - Hands-on experience with computational mechanics at the code level: writing or substantially modifying FEM codes, implementing constitutive models, or developing custom solvers for structural or thermal problems.\n\n - Familiarity with open-source simulation frameworks such as FEniCS, deal.II, MOOSE, or similar is a strong positive signal. Contributions to open-source projects that others actually use are even better.\n\n - Strong Python skills, with C++, Julia, or Fortran proficiency a plus. Experience running simulations programmatically at scale rather than through point-and-click tools.\n\n - Deep understanding of solid mechanics theory: continuum mechanics, tensor formulations, constitutive modeling, variational methods, and numerical methods for PDEs.\n\n - Experience using mechanics or thermal simulations to explain experimental observations, guide materials or process decisions, or surface failure mechanisms that were not obvious from measurement alone.\n\n - Genuine curiosity about AI and a desire to work at the boundary of simulation and machine learning.\n\n\nSTRONG CANDIDATES MAY ALSO HAVE\n\n - Experience with GPU-accelerated FEM, reduced-order mechanical models, surrogate models, or physics-informed neural networks for structural problems.\n\n - Familiarity with multiscale mechanics: bridging from atomistic or DFT-informed potentials through molecular dynamics, mesoscale methods, and continuum mechanics.\n\n - Deep expertise in thin-film mechanics: residual stress, Stoney equation regimes and their limits, film-substrate interactions, delamination, and stress evolution during deposition.\n\n - Experience with wafer-scale mechanics: bow, warp, thermal cycling reliability, packaging-induced stress, or interconnect mechanics in advanced packaging contexts.\n\n - Background in fracture mechanics or damage modeling: LEFM, cohesive zone models, phase-field fracture, fatigue, or statistical failure models.\n\n - Knowledge of semiconductor metrology, failure analysis, or process integration that gives physical intuition for how models connect to real manufacturing decisions.\n\n\nMECHANICS\n\n - Minimum education: Bachelor's degree or similar experience\n\n - Location: Menlo Park, CA \n\n - Compensation: $250,000-350,000 + equity\n\n - Visa sponsorship: Yes, we sponsor visas and will do everything we can to assist in this process.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/periodic-labs/0d96f03c-8f08-44ae-a7cb-8c4bbc80976c/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Social Media profile (LinkedIn, X, etc.)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What excites you most about Periodic Labs?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you learn about Periodic Labs?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Social Media",
+     "News Article",
+     "Friends",
+     "At Work",
+     "Podcast"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Please name 1-3 examples of outstanding work you’ve done.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Can you work out of our office in Menlo Park, CA weekly? (We pay for your rideshare daily, and offer relocation assistance.)",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you - now or in the future - need sponsorship to work for any employer in the US?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-24T03:41:17Z"
+ },
+ "output_resume": "builder/older/resumes/periodic-labs--computational-scientist-structural-thermal--ff9108d8.docx",
+ "output_status": "builder/older/status/periodic-labs--computational-scientist-structural-thermal--ff9108d8.json",
+ "output_answers": "builder/older/answers/periodic-labs--computational-scientist-structural-thermal--ff9108d8.json",
+ "output_cover_letter": "builder/older/cover_letters/periodic-labs--computational-scientist-structural-thermal--ff9108d8.docx",
+ "job_link": "https://jobs.ashbyhq.com/periodic-labs/0d96f03c-8f08-44ae-a7cb-8c4bbc80976c",
+ "apply_link": "https://jobs.ashbyhq.com/periodic-labs/0d96f03c-8f08-44ae-a7cb-8c4bbc80976c/application",
+ "company_size": "small",
+ "company_size_basis": "28 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (28 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Social Media profile (LinkedIn, X, etc.)",
+  "[ANSWER, required] What excites you most about Periodic Labs?",
+  "[ANSWER, required] How did you learn about Periodic Labs?  (options: Social Media | News Article | Friends | At Work | Podcast)",
+  "[ANSWER, required] Please name 1-3 examples of outstanding work you’ve done.",
+  "[ANSWER, required] Can you work out of our office in Menlo Park, CA weekly? (We pay for your rideshare daily, and offer relocation assistance.)",
+  "[ANSWER, required] Will you - now or in the future - need sponsorship to work for any employer in the US?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

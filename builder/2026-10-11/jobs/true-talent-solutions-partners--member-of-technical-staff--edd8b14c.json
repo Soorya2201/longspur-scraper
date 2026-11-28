@@ -1,0 +1,101 @@
+{
+ "job_id": "true-talent-solutions-partners--member-of-technical-staff--edd8b14c",
+ "date_folder": "2026-10-11",
+ "key": "ashby:64dbc5f8-5761-4da3-aac4-85b62711739a",
+ "company": "True Talent Solutions Partners",
+ "title": "Member of Technical Staff",
+ "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/64dbc5f8-5761-4da3-aac4-85b62711739a",
+ "job_status": "no longer listed",
+ "section": "grad",
+ "match_score": 87,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "- Typically 1 to 6 years of relevant experience, with strong new graduates also considered.",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "backend",
+  "compilers",
+  "cuda",
+  "full stack",
+  "gpu",
+  "inference optimization",
+  "llm",
+  "optimization",
+  "systems programming",
+  "triton"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-11T17:52:19Z",
+ "first_seen": "2026-10-12T00:52:49Z",
+ "job_description": "ABOUT THE ROLE\n\nJoin a small team at an early-stage AI infrastructure startup, building and operating systems that make large language model inference faster and more cost-efficient. The role combines low-level performance engineering, infrastructure operations, and customer problem-solving.\n\n\nWHAT YOU'LL DO\n\n - Bring new open-source models into production with a focus on latency and throughput.\n\n - Optimize inference systems, including batching, KV cache, speculative decoding, and quantization.\n\n - Write and tune kernels using CUDA, HIP, and Triton across a range of accelerator platforms.\n\n - Design, deploy, and operate heterogeneous clusters across infrastructure vendors.\n\n - Improve the reliability, observability, and cost efficiency of production inference fleets.\n\n - Work with customers to understand performance needs and help set technical priorities.\n\n\nWHAT WE'RE LOOKING FOR\n\n - Typically 1 to 6 years of relevant experience, with strong new graduates also considered.\n\n - Strong computer science fundamentals, including understanding of computer architecture, memory hierarchy, and operating system internals.\n\n - Experience in backend, infrastructure, or systems engineering, rather than exclusively full-stack or web development.\n\n - Familiarity with CUDA, Triton, or GPU programming, and ideally experience with inference optimization or large-scale cluster operations.\n\n - Coursework or practical experience in operating systems, computer architecture, or compilers.\n\n - Evidence of exceptional technical work, strong communication skills, and experience using AI coding tools to improve engineering workflows.\n\n\nCOMPENSATION & BENEFITS\n\nSalary range: $200,000 to $300,000 annually. Visa sponsorship is available.\n\n\nLOCATION\n\nRemote within the United States. San Francisco, California is the primary location.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/64dbc5f8-5761-4da3-aac4-85b62711739a/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you have work authorization for the country this role is based in?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-10-12T00:53:21Z"
+ },
+ "output_resume": "builder/2026-10-11/resumes/true-talent-solutions-partners--member-of-technical-staff--edd8b14c.docx",
+ "output_status": "builder/2026-10-11/status/true-talent-solutions-partners--member-of-technical-staff--edd8b14c.json",
+ "output_answers": "builder/2026-10-11/answers/true-talent-solutions-partners--member-of-technical-staff--edd8b14c.json",
+ "output_cover_letter": "builder/2026-10-11/cover_letters/true-talent-solutions-partners--member-of-technical-staff--edd8b14c.docx",
+ "job_link": "https://jobs.ashbyhq.com/true-talent-solutions-partners/64dbc5f8-5761-4da3-aac4-85b62711739a",
+ "apply_link": "https://jobs.ashbyhq.com/true-talent-solutions-partners/64dbc5f8-5761-4da3-aac4-85b62711739a/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Do you have work authorization for the country this role is based in?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn Profile URL"
+ ],
+ "job_status_note": "Removed from the README (closed, or it no longer passes the filters). Kept here because the builder already worked on it."
+}

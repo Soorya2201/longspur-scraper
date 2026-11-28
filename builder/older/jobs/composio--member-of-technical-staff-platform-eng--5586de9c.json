@@ -1,0 +1,106 @@
+{
+ "job_id": "composio--member-of-technical-staff-platform-eng--5586de9c",
+ "date_folder": "older",
+ "key": "ashby:ae0ef27a-d029-46fa-a0df-35a021d66ae7",
+ "company": "Composio",
+ "title": "Member of Technical Staff - Platform Eng",
+ "url": "https://jobs.ashbyhq.com/composio/ae0ef27a-d029-46fa-a0df-35a021d66ae7",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": false,
+ "locations": [
+  "sf",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "distributed systems",
+  "git",
+  "linux",
+  "optimization",
+  "rest apis",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-02-10T05:22:53Z",
+ "first_seen": "2026-10-09T07:22:32Z",
+ "job_description": "At Composio, we are building infrastructure that allows agents to communicate with the tools you use for work including Github, Gmail, Notion, Salesforce, etc. We are a small team of engineers wrangling problems from context to search, that help us provide the most capable bridge between your agents and your tools.\n\n\n\nWe raised a $25M Series A from Lightspeed https://lsvp.com/stories/investing-in-composio-building-the-backbone-of-ai-agent-intelligence/ with some incredible angels like Guillermo Rauch (CEO of Vercel), Dharmesh Shah (CTO of Hubspot), Gokul Rajaram. Beginning of this year we 3x our ARR, our customer range from your friends in the YC batch to Wabi, Glean, Zoom and many more.\n\n\n\n\n\n\n\nWHAT YOU'LL DO?\n\n - evolve our platform primitives and APIs — auth, automatic refreshes, triggers, tool search, tool planning, orchestrating and managing sandboxes\n\n - manage multiple runtimes for code execution across lambdas and firecracker\n\n - performance optimization — tracing, CPU/heap profiling, optimizing db queries, optimizing temporal workflows.\n\n - work closely with product engineering teams and customers to win their workloads, improving the product in the process\n\n - writing articulate docs\n\n\n\n\n\"MUST HAVES\"\n\nif you are very good, nothing is a must per-se\n\n - core platform engineering\n   \n   - you've worked extensively in scaling backend distributed systems\n   \n   - you know how to maintain reliable systems while shipping fast\n   \n   - you are able to hold many different parts of the platform in mind at once\n\n - ai native\n   \n   - you have built with the language models\n   \n   - you have built for the language models\n\n - linux — you are comfortable in a linux enviornment\n\n - typist — you can write docs well and explain complex ideas clearly\n\n - human — you build trust and admit what you don’t know\n\n\n\n\nOPTIONAL\n\n - multiple years of experience writing Typescript, Go\n\n - contributions to a major open source project\n\n - started companies or build large side projects",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/composio/ae0ef27a-d029-46fa-a0df-35a021d66ae7/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Best link",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Our take home",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Any other relevant information?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-21T03:30:23Z"
+ },
+ "output_resume": "builder/older/resumes/composio--member-of-technical-staff-platform-eng--5586de9c.docx",
+ "output_status": "builder/older/status/composio--member-of-technical-staff-platform-eng--5586de9c.json",
+ "output_answers": "builder/older/answers/composio--member-of-technical-staff-platform-eng--5586de9c.json",
+ "output_cover_letter": "builder/older/cover_letters/composio--member-of-technical-staff-platform-eng--5586de9c.docx",
+ "job_link": "https://jobs.ashbyhq.com/composio/ae0ef27a-d029-46fa-a0df-35a021d66ae7",
+ "apply_link": "https://jobs.ashbyhq.com/composio/ae0ef27a-d029-46fa-a0df-35a021d66ae7/application",
+ "company_size": "small",
+ "company_size_basis": "30 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (30 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Best link",
+  "[ANSWER, optional] Our take home",
+  "[ANSWER, optional] Any other relevant information?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Resume"
+ ]
+}

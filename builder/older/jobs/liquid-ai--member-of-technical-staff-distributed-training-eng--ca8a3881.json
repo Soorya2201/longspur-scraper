@@ -1,0 +1,181 @@
+{
+ "job_id": "liquid-ai--member-of-technical-staff-distributed-training-eng--ca8a3881",
+ "date_folder": "older",
+ "key": "ashby:a25b97f4-02ee-4453-a2e1-f8d5cfe2c4b4",
+ "company": "Liquid AI",
+ "title": "Member of Technical Staff - Distributed Training Engineer",
+ "url": "https://jobs.ashbyhq.com/liquid-ai/a25b97f4-02ee-4453-a2e1-f8d5cfe2c4b4",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 84,
+ "priority_company": true,
+ "locations": [
+  "San Francisco"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "data pipelines",
+  "distributed systems",
+  "distributed training",
+  "gpu",
+  "machine learning",
+  "mixture of experts",
+  "networking",
+  "pytorch",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2025-07-29T21:40:50Z",
+ "first_seen": "2026-10-05T21:56:58Z",
+ "job_description": "ABOUT LIQUID AI\n\nSpun out of MIT CSAIL, we build general-purpose AI systems that run efficiently across deployment targets, from data center accelerators to on-device hardware, ensuring low latency, minimal memory usage, privacy, and reliability. We partner with enterprises across consumer electronics, automotive, life sciences, and financial services. We are scaling rapidly and need exceptional people to help us get there.\n\n\n\n\nTHE OPPORTUNITY\n\nOur Training Infrastructure team is building the distributed systems that power our next-generation Liquid Foundation Models. As we scale, we need to design, implement, and optimize the infrastructure that enables large-scale training.\n\nThis is a high-ownership training systems role focused on runtime/performance/reliability (not a general platform/SRE role). You’ll work on a small team with fast feedback loops, building critical systems from the ground up rather than inheriting mature infrastructure.\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\nWe need someone who:\n\n - Loves distributed systems complexity: Our team builds systems that keeps long training runs stable, debugs training failures across GPU clusters, and improves performance.\n\n - Wants to build: We need builders who find satisfaction in robust, fast, reliable infrastructure.\n\n - Thrives in ambiguity: Our systems support model architectures that are still evolving. We make decisions with incomplete information and iterate quickly.\n\n - Aligns with team priorities and delivers: Our best engineers align with team priorities while pushing back with data when they see problems.\n   \n   \n\n\nTHE WORK\n\n - Design and build core systems that make large training runs fast and reliable\n\n - Build scalable distributed training infrastructure for GPU clusters\n\n - Implement and tune parallelism/sharding strategies for evolving architectures\n\n - Optimize distributed efficiency (topology-aware collectives, comm/compute overlap, straggler mitigation)\n\n - Build data loading systems that eliminate I/O bottlenecks for multimodal datasets\n\n - Develop checkpointing mechanisms balancing memory constraints with recovery needs\n\n - Create monitoring, profiling, and debugging tools for training stability and performance\n   \n   \n\n\nDESIRED EXPERIENCE\n\nMust-have:\n\n - Hands-on experience building distributed training infrastructure (PyTorch Distributed DDP/FSDP, DeepSpeed ZeRO, Megatron-LM TP/PP)\n\n - Experience diagnosing performance bottlenecks and failure modes (profiling, NCCL/collectives issues, hangs, OOMs, stragglers)\n\n - Understanding of hardware accelerators and networking topologies\n\n - Experience optimizing data pipelines for ML workloads\n\nNice-to-have:\n\n - MoE (Mixture of Experts) training experience\n\n - Large-scale distributed training (100+ GPUs)\n\n - Open-source contributions to training infrastructure projects\n\n\n\n\nWHAT SUCCESS LOOKS LIKE (YEAR ONE)\n\n - Training throughput has increased\n\n - Overall training efficiency/cost has improved\n\n - Training stability has improved (fewer failures, faster recovery)\n\n - Data loading bottlenecks are eliminated for multimodal workloads\n\n\n\n\nWHAT WE OFFER\n\n - Greenfield challenges: Build systems from scratch for novel architectures. High ownership from day one.\n\n - Compensation: Competitive base salary with equity in a unicorn-stage company\n\n - Health: We pay 100% of medical, dental, and vision premiums for employees and dependents\n\n - Financial: 401(k) matching up to 4% of base pay\n\n - Time Off: Unlimited PTO plus company-wide Refill Days throughout the year",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/liquid-ai/a25b97f4-02ee-4453-a2e1-f8d5cfe2c4b4/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where are you currently located?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "San Francisco / Bay area",
+     "Boston metro area",
+     "Other US location (open to relocation)",
+     "Other US location (remote only)",
+     "Outside the US (open to relocation)",
+     "Outside the US (remote only)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Have you personally implemented and debugged large-model weight sharding at scale (FSDP, DeepSpeed ZeRO-3, or Megatron tensor/pipeline parallelism)?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes, I implemented and owned it",
+     "I used it but did not implement it",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Which of the following have you personally built or owned in a production training stack?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Checkpointing or checkpoint delivery",
+     "Fault-tolerant recovery",
+     "Parallelism strategy selection or tuning",
+     "Training framework or engine internals",
+     "Throughput or MFU optimization",
+     "None of these"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Largest training run you personally operated, in GPUs",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Under 8",
+     "8 to 64",
+     "64 to 512",
+     "512+"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Which best describes what you want from your next role?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Building and operating training infrastructure",
+     "A mix of infra and modeling research",
+     "Primarily modeling or research"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about Liquid AI?",
+    "required": false,
+    "type": "MultiValueSelect",
+    "options": [
+     "LinkedIn",
+     "Twitter/X",
+     "Hugging Face ",
+     "Research Paper",
+     "Referral",
+     "Recruiter",
+     "Other"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-26T16:08:00Z"
+ },
+ "output_resume": "builder/older/resumes/liquid-ai--member-of-technical-staff-distributed-training-eng--ca8a3881.docx",
+ "output_status": "builder/older/status/liquid-ai--member-of-technical-staff-distributed-training-eng--ca8a3881.json",
+ "output_answers": "builder/older/answers/liquid-ai--member-of-technical-staff-distributed-training-eng--ca8a3881.json",
+ "output_cover_letter": "builder/older/cover_letters/liquid-ai--member-of-technical-staff-distributed-training-eng--ca8a3881.docx",
+ "job_link": "https://jobs.ashbyhq.com/liquid-ai/a25b97f4-02ee-4453-a2e1-f8d5cfe2c4b4",
+ "apply_link": "https://jobs.ashbyhq.com/liquid-ai/a25b97f4-02ee-4453-a2e1-f8d5cfe2c4b4/application",
+ "company_size": "small",
+ "company_size_basis": "27 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (27 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Where are you currently located?  (options: San Francisco / Bay area | Boston metro area | Other US location (open to relocation) | Other US location (remote only) | Outside the US (open to relocation) | Outside the US (remote only))",
+  "[ANSWER, required] Have you personally implemented and debugged large-model weight sharding at scale (FSDP, DeepSpeed ZeRO-3, or Megatron tensor/pipeline parallelism)?  (options: Yes, I implemented and owned it | I used it but did not implement it | No)",
+  "[ANSWER, required] Which of the following have you personally built or owned in a production training stack?  (options: Checkpointing or checkpoint delivery | Fault-tolerant recovery | Parallelism strategy selection or tuning | Training framework or engine internals | Throughput or MFU optimization | None of these)",
+  "[ANSWER, required] Largest training run you personally operated, in GPUs  (options: Under 8 | 8 to 64 | 64 to 512 | 512+)",
+  "[ANSWER, required] Which best describes what you want from your next role?  (options: Building and operating training infrastructure | A mix of infra and modeling research | Primarily modeling or research)",
+  "[ANSWER, optional] How did you hear about Liquid AI?  (options: LinkedIn | Twitter/X | Hugging Face  | Research Paper | Referral | Recruiter | Other)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone Number",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Resume"
+ ]
+}

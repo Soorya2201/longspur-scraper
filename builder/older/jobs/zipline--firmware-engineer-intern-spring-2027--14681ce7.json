@@ -1,0 +1,260 @@
+{
+ "job_id": "zipline--firmware-engineer-intern-spring-2027--14681ce7",
+ "date_folder": "older",
+ "key": "greenhouse:8020863003",
+ "company": "Zipline",
+ "title": "Firmware Engineer Intern (Spring 2027)",
+ "url": "https://www.zipline.com/open-roles/8020863003?gh_jid=8020863003",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 80,
+ "priority_company": false,
+ "locations": [
+  "South San Francisco, California, USA",
+  "South San Francisco, California, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c",
+  "c++",
+  "distributed systems",
+  "embedded",
+  "linux",
+  "rust"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-09T22:28:23Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "About Zipline\n\nZipline is the world’s largest and most experienced drone delivery service. We are on a mission to serve all humans equally by ensuring access to food, medicine and essential goods anytime, anywhere. We design, build, and operate the world’s largest autonomous logistics system, delivering critical supplies quickly and reliably. Today, Zipline operates on four continents, makes a delivery somewhere in the world every 30 seconds, and has completed millions of deliveries to date, including blood, vaccines, medical supplies, food, and retail products.\n\nOur customers include the world’s largest and most prominent healthcare systems, governments, retailers, restaurants and global businesses who rely on us to save lives, reduce emissions, increase economic opportunity, and provide delivery from point A to point B as fast as possible. The drone is only 15% of what we’ve built to enable seamless, reliable, global operations.\n\nOur system strengthens supply chains, reduces congestion, and gives people time back. With more than 140 million commercial autonomous miles safely flown, Zipline is redefining access to healthcare, consumer products, and food across the globe.\n\nWe operate at a global scale and are looking for practical problem solvers who thrive on real-world challenges and rapid growth. Our team is motivated by building systems that have a direct, meaningful impact on people’s lives and by scaling the future of logistics. We are seeking people who sculpt from first principles, enjoy facing adversity, and can do the impossible at record breaking speeds.\n\nAbout the Firmware Team\n\nThe firmware team owns the embedded firmware on all of our microcontroller systems on our aircraft and delivery system. We range from the application layer to the platform and foundation it’s built on. Including bootloaders, RTOS integration, serial and ethernet communication, up to battery management and motor control.\n\nThe Role\n\nZipline aircraft depend on embedded firmware to execute critical flight and safety functions across a network of microcontrollers and embedded Linux computers. This software must perform reliably as aircraft move from manufacturing into delivery operations at field sites around the world, including locations that are difficult to access over a network.\n\nYou will own C++ firmware and supporting tools that are critical to the safety and operation of these systems. While making the system more observable and easier to diagnose at scale. Working alongside electrical, mechanical, embedded Linux, and systems engineers, you will turn hardware behavior and flight data into reliable, maintainable software for deployed aircraft.\n\nWhat You'll Do\n\n• Design and build C++ firmware for a distributed system of aircraft microcontrollers.\n\n• Develop reliable Ethernet, serial, and other microcontroller communication interfaces.\n\n• Define platform-level interfaces and reusable firmware components that support multiple aircraft subsystems.\n\n• Own the predictable and reliable performance of our microcontroller systems and the communication buses that connect them, across startup, real-time operation, fault handling, and recovery.\n\n• Optimize real-time behavior, including CPU utilization, memory usage, scheduling latency, timing jitter, and resource contention\n\n• Develop metrics, monitoring and troubleshooting capabilities to prepare the system for field deployment at scale\n\n• Develop Rust-based tooling and software-in-the-loop simulations to test and validate firmware behavior.\n\nWhat You'll Bring\n\nYou are a person who:\n\n• Is passionate about learning about firmware, realtime systems, Zipline’s aircraft and systems, and our mission.\n\n• Has prior internship or design team experience.\n\n• Has experience with writing C or C++.\n\n• Has excellent grades in embedded systems classes.\n\nIt is expected that you will be onsite in South San Francisco 5 days / week for this internship. Rising seniors are preferred.\n\nWhat Else You Should Know\n\nOur internships are full-time positions, in-person at our South San Francisco. We will host our Spring 2027 interns from January to April/May\n\nCandidates are limited to three (3) applications within a 30-day period.\n\nThe hourly rate for this internship is $54 per hour. Additional benefits may include relocation support, a housing stipend, overtime pay, paid sick time, and other benefits, where applicable and subject to local requirementsThe total compensation package for each role may also include: a housing stipend; overtime pay; relocation support; paid sick time; and more.\n\nZipline is an equal opportunity employer and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws or our own sensibilities.\n\nWe value diversity at Zipline and welcome applications from those who are traditionally underrepresented in tech. If you like the sound of this position but are not sure if you are the perfect fit, please apply!\n\nZipline is also committed to providing reasonable accommodations to individuals with disabilities. Please let your point of contact at Zipline know if you require any accommodations throughout your interview process.\n\nVoluntary Self-Identification\n\nFor government reporting purposes, we ask candidates to respond to the below self-identification survey. Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring process or thereafter. Any information that you do provide will be recorded and maintained in a confidential file.\n\nAs set forth in Zipline ’s Equal Employment Opportunity policy, we do not discriminate on the basis of any protected group status under any applicable law.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://www.zipline.com/open-roles/8020863003?gh_jid=8020863003",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you available for a full-time onsite internship next Spring (January 2027 - April/May 2027)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Please provide details on your current work authorization status in the United States:",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "I am legally authorized to work for any employer in the United States",
+     "I require, or in the future will require sponsorship to obtain work authorization in the country in which this position is based (for example, F-1, TN, H-1B, etc.)",
+     "I am not currently authorized to work in the United States."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have any experience with robotics projects? If so, what was the project and what was your role in it?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us how you heard about Zipline and this job!",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Google Search",
+     "Word of Mouth or Referrals",
+     "LinkedIn",
+     "SkillBridge",
+     "Glassdoor",
+     "Indeed",
+     "Handshake",
+     "BuiltIn",
+     "Social Media (Facebook, Whatsapp, Instagram, Twitter, etc.)",
+     "YouTube or News",
+     "Partner Organization (event, content, etc.)",
+     "Zipline Investors",
+     "University Careers Fair Event",
+     "Event at Zipline",
+     "Other Job Board",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Would you be interested and available for a combined Spring and Summer internship (January to August or September)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-24T16:02:49Z"
+ },
+ "output_resume": "builder/older/resumes/zipline--firmware-engineer-intern-spring-2027--14681ce7.docx",
+ "output_status": "builder/older/status/zipline--firmware-engineer-intern-spring-2027--14681ce7.json",
+ "output_answers": "builder/older/answers/zipline--firmware-engineer-intern-spring-2027--14681ce7.json",
+ "output_cover_letter": "builder/older/cover_letters/zipline--firmware-engineer-intern-spring-2027--14681ce7.docx",
+ "job_link": "https://www.zipline.com/open-roles/8020863003?gh_jid=8020863003",
+ "apply_link": "https://www.zipline.com/open-roles/8020863003?gh_jid=8020863003",
+ "company_size": "large",
+ "company_size_basis": "317 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (317 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Are you available for a full-time onsite internship next Spring (January 2027 - April/May 2027)?  (options: Yes | No)",
+  "[ANSWER, required] Please provide details on your current work authorization status in the United States:  (options: I am legally authorized to work for any employer in the United States | I require, or in the future will require sponsorship to obtain work authorization in the country in which this position is based (for example, F-1, TN, H-1B, etc.) | I am not currently authorized to work in the United States.)",
+  "[ANSWER, required] Do you have any experience with robotics projects? If so, what was the project and what was your role in it?",
+  "[ANSWER, required] Tell us how you heard about Zipline and this job!  (options: Google Search | Word of Mouth or Referrals | LinkedIn | SkillBridge | Glassdoor | Indeed | Handshake | BuiltIn | Social Media (Facebook, Whatsapp, Instagram, Twitter, etc.) | YouTube or News | Partner Organization (event, content, etc.) | Zipline Investors | University Careers Fair Event | Event at Zipline | Other Job Board | Other)",
+  "[ANSWER, required] Would you be interested and available for a combined Spring and Summer internship (January to August or September)?  (options: Yes | No)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, optional] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

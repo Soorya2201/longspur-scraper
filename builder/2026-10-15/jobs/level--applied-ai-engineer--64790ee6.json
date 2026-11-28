@@ -1,0 +1,142 @@
+{
+ "job_id": "level--applied-ai-engineer--64790ee6",
+ "date_folder": "2026-10-15",
+ "key": "ashby:473dba32-2fe2-43ca-8bd4-9aa41c249760",
+ "company": "Level",
+ "title": "Applied AI Engineer",
+ "url": "https://jobs.ashbyhq.com/level/473dba32-2fe2-43ca-8bd4-9aa41c249760",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": false,
+ "locations": [
+  "Austin, TX",
+  "Austin, Texas"
+ ],
+ "location_tier": "tx",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "fessional experience as an Engineer with at least 1+ years of hands-on experience building agentic systems on at least one moder",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "docker",
+  "embeddings",
+  "evaluation",
+  "gcp",
+  "information retrieval",
+  "llm",
+  "optimization",
+  "python",
+  "react",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [
+  "llamaindex"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-10-15T10:05:48Z",
+ "first_seen": "2026-10-15T11:36:32Z",
+ "job_description": "Applied AI Engineer\n\nWhat You'll Do:\n\n - Ship production agentic systems- Design and build agents and agentic workflows that solve a defined problem end to end. You own prompts, tools, retrieval, guardrails, observability, cost and latency budgets, and rollout.\n\n - Provide governance and security guidance surrounding AI designs, strategy, and usage.\n\n - Automate SME workflows- Identify high-leverage operational toil (review pipelines, content QA, labeling and ops loops, support triage, internal copilots) and partner with the SMEs running those workflows to define success criteria, validate outputs, and replace meaningful chunks of that work with AI systems they trust. SMEs are co-owners of quality from the start of the project.\n\n - Make AI features safe- Treat what you deliver as a regulated product. Design for relevant compliance frameworks (e.g., COPPA, FERPA, NIST CSF 2.0) from day one, run safety and bias evals before launch and continuously after, and build the human-in-the-loop and content-filtering controls AI features need before they reach end users.\n\n - Hand off what you ship- Production features leave your hands with documentation, runbooks, an eval harness, and dashboards.\n\n - Make AI features easier for the teams to utilize- foster a culture of safe AI adoption with manageable ecosystems that integrate and enable cross-functional teams to create and enhance their own workflows and automations.\n\nWhat You Need:\n\n - 7+ years professional experience as an Engineer with at least 1+ years of hands-on experience building agentic systems on at least one modern stack (LangGraph, the Anthropic SDK / Claude Agent SDK, OpenAI Agents SDK, Pydantic-AI, Mastra, LlamaIndex, CrewAI, or a homegrown stack). We care that you have built and operated agentic systems in production, not which framework.\n\n - Strong Python familiarity plus one typed language for production services (TypeScript, Go, or similar). Cloud experience (AWS or GCP) and containerized deployment.\n\n - Software engineering foundation (formal or autodidact), with several years of production environment experience and a track record of leading systems to launch.\n\n - Multiple shipped LLM-powered features in a production environment, with concrete stories about what broke, how you fixed it, and what you would do differently.\n\n - Practical knowledge of common agentic patterns: ReAct, tool use with structured schemas, prompt chaining, routing, orchestrator-workers, evaluator-optimizer / reflection, and human-in-the-loop. You can decide when a deterministic workflow is the right answer instead of an autonomous agent.\n\n - Hands-on experience in a production environment with retrieval: chunking, embeddings, hybrid search, re-ranking, metadata filtering, and the failure modes of each. Working knowledge of grounding techniques that anchor generated answers in retrieved evidence (citation and quote extraction, faithfulness and refusal evals, post-hoc consistency checks).\n\n - Strong prompt-engineering practice: zero-shot, few-shot, and many-shot patterns; example selection and ordering; in-context learning and chain-of-thought.\n\n - Comfort with structured output and validation in production (provider-native structured outputs, Instructor, Pydantic-AI, Outlines, or a comparable approach).\n\n - Disciplined evaluation practice. You do not rely on subjective review to decide whether a system is ready.\n\n - Experience in standing up local models and creating and testing closed local model solutions.\n\n - Strong written and verbal communication. You can explain an architectural trade-off to an executive and to a junior engineer in the same week.\n\n - You are comfortable using AI coding tools heavily in your implementation workflow while you own problem framing, design choices, and verification. We measure your output by working systems delivered, not lines of code written.\n\nNice to Have:\n\n - Advanced retrieval experience: GraphRAG, agentic retrieval, evaluation-driven retrieval tuning, and hybrid retrieval at scale.\n\n - Direct or transferable experience with safety, privacy, and policy constraints in user-facing AI. K-12 or other regulated-domain experience is a strong plus.\n\n - Experience with prompt-optimization frameworks (DSPy, TEXTGRAD, AdalFlow) where they paid off in production.\n\n - A public repo, package, gist, or technical write-up of meaningful AI work, or a representative project you can describe in detail under your confidentiality constraints.\n\n - Open-source contributions to AI tooling (frameworks, agents, evals, MCP servers).\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/level/473dba32-2fe2-43ca-8bd4-9aa41c249760/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Portfolio",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you open to relocation?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No",
+     "I live in the area"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about this position?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now, or in the future, require visa sponsorships?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-26T21:55:29Z"
+ },
+ "output_resume": "builder/2026-10-15/resumes/level--applied-ai-engineer--64790ee6.docx",
+ "output_status": "builder/2026-10-15/status/level--applied-ai-engineer--64790ee6.json",
+ "output_answers": "builder/2026-10-15/answers/level--applied-ai-engineer--64790ee6.json",
+ "output_cover_letter": "builder/2026-10-15/cover_letters/level--applied-ai-engineer--64790ee6.docx",
+ "job_link": "https://jobs.ashbyhq.com/level/473dba32-2fe2-43ca-8bd4-9aa41c249760",
+ "apply_link": "https://jobs.ashbyhq.com/level/473dba32-2fe2-43ca-8bd4-9aa41c249760/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you open to relocation?  (options: Yes | No | I live in the area)",
+  "[ANSWER, required] How did you hear about this position?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you now, or in the future, require visa sponsorships?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Portfolio",
+  "[PROFILE, required] Resume"
+ ]
+}

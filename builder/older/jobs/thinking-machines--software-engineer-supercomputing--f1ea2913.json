@@ -1,0 +1,145 @@
+{
+ "job_id": "thinking-machines--software-engineer-supercomputing--f1ea2913",
+ "date_folder": "older",
+ "key": "ashby:0046b97e-6b8d-4dde-8d11-37aed910151a",
+ "company": "Thinking Machines",
+ "title": "Software Engineer, Supercomputing",
+ "url": "https://jobs.ashbyhq.com/ThinkingMachines/0046b97e-6b8d-4dde-8d11-37aed910151a",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "backend",
+  "cuda",
+  "deep learning",
+  "distributed training",
+  "docker",
+  "gpu",
+  "jax",
+  "kubernetes",
+  "linux",
+  "networking",
+  "python",
+  "pytorch"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-04T17:29:13Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "ABOUT THINKING MACHINES\n\nThe mission of Thinking Machines is to build AI that extends human will and judgment. We are training frontier models with Inkling, developing Tinker to let people make models their own, and crafting interfaces that broaden human-AI communication. We believe the future worth building is human, and we're hiring people who want to build it.\n\n\n\n\nABOUT THE ROLE\n\nWe’re looking for an engineer to design, build, and operate the GPU supercomputing environment that powers large‑scale training and inference. You will deliver high‑performant, reliable, and cost‑efficient compute so our users and researchers can move fast at scale.\n\nNote: This is an \"evergreen role\" that we keep open on an on-going basis to express interest. We receive many applications, and there may not always be an immediate role that aligns perfectly with your experience and skills. Still, we encourage you to apply. We continuously review applications and reach out to applicants as new opportunities open. You are welcome to reapply if you get more experience, but please avoid applying more than once every 6 months. You may also find that we put up postings for singular roles for separate, project or team specific needs. In those cases, you're welcome to apply directly in addition to an evergreen role.\n\n\n\n\nWHAT YOU’LL DO\n\n - Operate and automate large GPU clusters including provisioning, imaging, and capacity planning.\n\n - Write software that abstracts cluster management and presents a unified interface for training and inference.\n\n - Extend scheduling/orchestration (Kubernetes, Slurm, or similar) for topology‑aware placement, preemption, quotas, and fair‑share multi‑tenancy.\n\n - Monitor and improve operational metrics of speed, reliability, and error recovery.\n\n - Build reliable storage and artifact paths for datasets, checkpoints, and logs with clear retention and lineage.\n\n - Partner with researchers to unblock scale runs and advise on parallelism and performance trade‑offs.\n   \n   \n\n\nSKILLS AND QUALIFICATIONS\n\nMinimum qualifications:\n\n - Bachelor’s degree or equivalent experience in computer science, engineering, or similar.\n\n - Proficiency in at least one backend language (we use Python or Rust).\n\n - Experience operating large‑scale clusters and container orchestration systems (e.g. Kubernetes or Slurm).\n\n - Comfort operating across the stack and owning projects end-to-end.\n\n - Thrive in a highly collaborative environment involving many, different cross-functional partners and subject matter experts.\n\n - A bias for action with a mindset to take initiative to work across different stacks and different teams where you spot the opportunity to make sure something ships.\n\nPreferred qualifications — we encourage you to apply if you meet some but not all of these:\n\n - Strong systems background: Linux, networking, and infrastructure‑as‑code.\n\n - Familiarity with CUDA/NCCL and performance profiling for distributed training/inference.\n\n - Prior work supporting large‑scale model training or inference environments.\n\n - Understanding of deep learning frameworks (e.g., PyTorch, TensorFlow, JAX) and their underlying system architectures.\n\n - Track record of working in fast-paced environments balancing care with urgency.\n   \n   \n\n\nLOGISTICS\n\n - Location: This role is based in San Francisco, California. \n\n - Compensation: Depending on background, skills and experience, the expected annual salary range for this position is $350,000 - $475,000 USD.\n\n - Visa sponsorship: We sponsor visas. While we can't guarantee success for every candidate or role, if you're the right fit, we're committed to working through the visa process together.\n\n - Benefits: Thinking Machines offers generous health, dental, and vision benefits, unlimited PTO, paid parental leave, and relocation support as needed.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/ThinkingMachines/0046b97e-6b8d-4dde-8d11-37aed910151a/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Role Title",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current Company",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Candidate Confidentiality Acknowledgment",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I agree",
+     "I do not agree"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-26T11:16:02Z"
+ },
+ "output_resume": "builder/older/resumes/thinking-machines--software-engineer-supercomputing--f1ea2913.docx",
+ "output_status": "builder/older/status/thinking-machines--software-engineer-supercomputing--f1ea2913.json",
+ "output_answers": "builder/older/answers/thinking-machines--software-engineer-supercomputing--f1ea2913.json",
+ "output_cover_letter": "builder/older/cover_letters/thinking-machines--software-engineer-supercomputing--f1ea2913.docx",
+ "job_link": "https://jobs.ashbyhq.com/ThinkingMachines/0046b97e-6b8d-4dde-8d11-37aed910151a",
+ "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/0046b97e-6b8d-4dde-8d11-37aed910151a/application",
+ "company_size": "mid",
+ "company_size_basis": "60 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (60 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Current Role Title",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, required] Candidate Confidentiality Acknowledgment  (options: I agree | I do not agree)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Current Company",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Website"
+ ]
+}

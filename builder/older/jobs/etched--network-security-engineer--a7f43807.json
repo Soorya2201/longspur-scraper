@@ -1,0 +1,122 @@
+{
+ "job_id": "etched--network-security-engineer--a7f43807",
+ "date_folder": "older",
+ "key": "ashby:0e70938e-685a-46e9-98a5-8ec3198d92cc",
+ "company": "Etched",
+ "title": "Network Security Engineer",
+ "url": "https://jobs.ashbyhq.com/Etched/0e70938e-685a-46e9-98a5-8ec3198d92cc",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": true,
+ "locations": [
+  "San Jose",
+  "San Jose, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "azure",
+  "docker",
+  "gcp",
+  "linux",
+  "networking",
+  "security",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "$150K – $350K • Plus Significant Equity",
+ "posted_at": "2026-06-25T23:58:28Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "About Etched\n\nEtched is building hardware for frontier intelligence. We co-design chips, racks, software, and manufacturing to deliver best-in-class throughput and latency across both prefill and decode workloads. Our first products are heavily focused on inference. Backed by hundreds of millions from top-tier investors and staffed by leading engineers, Etched is redefining the infrastructure layer for the fastest growing industry in history.\n\n\n\nJob Summary\n\nEtched's infrastructure spans some of the most sensitive compute environments in the industry: bare-metal HPC clusters running proprietary ASIC workloads, hybrid on-prem/cloud deployments, and internal toolchains that house irreplaceable chip design IP. As we scale from early silicon to production, securing these environments is foundational — not an afterthought.\n\n\n\nAs our first dedicated Network Security Engineer, you will own the design and implementation of Etched's network security posture end to end. You'll work alongside the infrastructure team to harden our physical and virtual networks, enforce least-privilege access to chip design environments, and build the detection and response capabilities that keep our most sensitive assets safe.\n\n\n\nThis is a high-ownership role for someone who wants to shape security architecture at a company building the compute infrastructure for the next decade of AI — not maintain someone else's stack.\n\n\n\nKey Responsibilities\n\n - Design and implement a zero-trust network architecture across on-prem datacenters, multiple office locations, and multi-cloud platforms, including secure remote access that eliminates VPN sprawl without sacrificing engineer usability and speed\n\n - Define and enforce network segmentation policies that isolate sensitive ASIC development workflows from general infrastructure, customer access, validation labs, and manufacturing infrastructure\n\n - Balancing prevention and detection, deploy, tune, and operate NDR, IDS/IPS, and next-generation firewalls across our physical and virtual network fabric; build automation to continuously assess and enforce firewall rules, ACLs, and routing policies - treating network security configuration as code\n\n - Integrate and operate EDR/XDR, MDM/MAM, SASE, and CASB tooling in partnership with end-user and IT teams, enforcing unified DLP policies and device compliance posture across endpoint, cloud, and network control planes to eliminate data exfiltration risk\n\n - Own our vulnerability management process for network-layer exposure: scanning, prioritization, and remediation tracking in partnership with infrastructure engineers\n\n - Lead incident response for network-layer security events: detection, containment, root-cause analysis, and post-incident hardening\n\n - Partner with legal, compliance, and leadership to support regulatory requirements and customer security reviews as they arise\n\n - Architect and deploy network segmentation for our HPC clusters, isolating EDA tool traffic, ASIC simulation workloads, and CI pipelines from each other and from the corporate network\n\n - Architect and deploy a ZTNA-based corporate network that eliminates VPN sprawl and ensures end-user devices maintain a consistent security posture and seamless access to sensitive development environments - whether engineers are on-site, remote, or traveling - replacing location-dependent trust with continuous identity and device health verification\n\n - Design and implement a scalable NDR pipeline that ingests flow data across bare-metal switches and cloud VPCs, feeds a centralized SIEM, and generates actionable alerts with low false-positive rates\n\n - Develop runbooks and automated playbooks for the highest-probability incident scenarios - credential compromise, lateral movement, and exfiltration from IP-sensitive environments\n\n - Integrate EDR/XDR telemetry with SASE enforcement and CASB inline controls to build a unified DLP detection and response pipeline spanning endpoints, cloud SaaS, and the corporate network\n\n - Partner with end-user and IT teams to roll out MDM/MAM policies that containerize sensitive IP on engineer devices and enforce compliance-based conditional access across managed and unmanaged environments\n\n\n\nYou may be a good fit if you have (Must-have qualifications)\n\n - Bring deep, broad networking expertise - from low-level packet analysis and firewall log forensics to BGP configuration, multi-cloud networking, and CASB/SASE integration across a diverse SaaS landscape\n\n - Have hands-on experience with the Fortinet ecosystem - firewalls, FortiSASE, FortiAPs, and switches - and are comfortable with Arista switch platforms, including configuration, EOS automation, and integration into a broader security architecture\n\n - Treat security as an engineering discipline: you write code and automation rather than relying on point-and-click tooling, version-control your configurations, and develop intent-driven network automation\n\n - Have experience securing high-value compute environments - datacenters, HPC clusters, semiconductor design environments, or similar settings where the cost of a breach is extremely high\n\n - Have deployed and integrated EDR/XDR, MDM/MAM, SASE, and CASB tooling, and understand how to stitch them together into a unified DLP and access control framework that spans endpoints, cloud, and the network\n\n - Have built or operated ZTNA-based access models and understand how to enforce consistent security posture across on-site, remote, and traveling users without degrading the experience for engineers\n\n - Are comfortable owning your domain with minimal oversight: you can independently scope a project, identify the right tooling, and drive it to completion\n\n - Have strong Linux fundamentals and understand how OS-level networking (iptables/nftables, network namespaces, eBPF) interacts with physical and virtual network security controls\n\n - Have built or operated network security monitoring at scale - you know the difference between a good alert and noise, and you can architect a detection pipeline that surfaces real signal\n\n - Can communicate risk clearly to both technical peers and non-technical leadership, and can translate security requirements into actionable infrastructure changes\n\n\n\nStrong candidates may also have experience with (Nice-to-have qualifications)\n\n - Experience with EDA environments or semiconductor IP security\n\n - Familiarity with cloud-native network security controls on AWS, GCP, or Azure (security groups, VPC flow logs, cloud firewalls, CSPM)\n\n - Background in or exposure to NIST, SOC 2, or ISO 27001 frameworks\n\n - Experience with eBPF-based network observability and security tooling\n\n\n\nBenefits\n\n - Medical, dental, and vision packages with generous premium coverage\n   \n   - $500 per month credit for waiving medical benefits\n\n - Housing subsidy of $2,500 per month for those living within walking distance of the office\n\n - Relocation support for those moving to San Jose (Santana Row)\n\n - Various wellness benefits covering fitness, mental health, and more\n\n - Daily lunch and dinner in our office\n\n - Unlimited compute budget subject to ROI justification\n\n\n\nHow we're different\n\nEtched believes in the Bitter Lesson http://www.incompleteideas.net/IncIdeas/BitterLesson.html. We are the first inference-focused frontier AI system. Our addressable market is the entirety of inference, unlike many of our competitors.\n\n \n\nWe are a fully in-person team in San Jose (Santana Row), and greatly value engineering skills. We do not have boundaries between engineering and research, and we expect all of our technical staff to contribute to both and work across disciplines as needed.\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Etched/0e70938e-685a-46e9-98a5-8ec3198d92cc/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred  Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you hear about this role?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "YES: If you currently hold a valid work permit (such as OPT, CPT, or an existing H-1B transfer).",
+     "NO: If you do not have any active, legal authorization to work in the country right now."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require employer sponsorship for employment visa status (e.g., H-1B)?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "YES",
+     "NO"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-26T11:16:18Z"
+ },
+ "output_resume": "builder/older/resumes/etched--network-security-engineer--a7f43807.docx",
+ "output_status": "builder/older/status/etched--network-security-engineer--a7f43807.json",
+ "output_answers": "builder/older/answers/etched--network-security-engineer--a7f43807.json",
+ "output_cover_letter": "builder/older/cover_letters/etched--network-security-engineer--a7f43807.docx",
+ "job_link": "https://jobs.ashbyhq.com/Etched/0e70938e-685a-46e9-98a5-8ec3198d92cc",
+ "apply_link": "https://jobs.ashbyhq.com/Etched/0e70938e-685a-46e9-98a5-8ec3198d92cc/application",
+ "company_size": "mid",
+ "company_size_basis": "117 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (117 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Preferred  Name",
+  "[ANSWER, required] How did you hear about this role?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?  (options: YES: If you currently hold a valid work permit (such as OPT, CPT, or an existing H-1B transfer). | NO: If you do not have any active, legal authorization to work in the country right now.)",
+  "[ANSWER, required] Will you now or in the future require employer sponsorship for employment visa status (e.g., H-1B)?  (options: YES | NO)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "job_id": "skild-ai--camera-systems-software-engineer--d8077ce5",
+ "date_folder": "older",
+ "key": "greenhouse:5235631008",
+ "company": "Skild AI",
+ "title": "Camera Systems Software Engineer",
+ "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5235631008",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 86,
+ "priority_company": false,
+ "locations": [
+  "San Mateo, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "• 5+ years of hands-on experience with embedded camera systems, including sensor",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c",
+  "c++",
+  "embedded",
+  "gpu",
+  "linux",
+  "machine learning",
+  "perception",
+  "rest apis",
+  "robotics",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-05-29T16:25:40Z",
+ "first_seen": "2026-10-12T00:52:49Z",
+ "job_description": "Company Overview\n\nAt Skild AI, we are building the world's first general purpose robotic intelligence that is robust and adapts to unseen scenarios without failing. We believe massive scale through data-driven machine learning is the key to unlocking these capabilities for the widespread deployment of robots within society. Our team consists of individuals with varying levels of experience and backgrounds, from new graduates to domain experts. Relevant industry experience is important, but ultimately less so than your demonstrated abilities and attitude. We are looking for passionate individuals who are eager to explore uncharted waters and contribute to our innovative projects.\n\nPosition Overview\n\nWe are seeking an experienced Camera Systems Software Engineer to own camera integration and enablement for real-time robotic systems built on NVIDIA Tegra platforms. This person will be responsible for the full camera lifecycle, from defining requirements with external camera partners to integrating, debugging, and maintaining low-latency camera pipelines using the Tegra camera stack.\n\nThis is a highly hands-on systems role that sits at the intersection of Linux, camera hardware, real-time software, calibration, synchronization, and high-level software interfaces. The ideal candidate has deep experience bringing up camera sensors, debugging low-level hardware/software issues, working with camera vendors, and building reliable APIs that expose synchronized camera data to perception, robotics, and autonomy systems.\n\nResponsibilities\n\n• Own camera systems end to end, including vendor requirements, sensor/module selection, hardware bring-up, software integration, debugging, calibration, validation, and long-term maintainability.\n\n• Work directly with camera vendors and hardware partners to define requirements for custom cameras, including sensors, optics, frame rates, exposure behavior, synchronization, timestamping, calibration needs, mechanical constraints, thermal constraints, and image-quality targets.\n\n• Develop and maintain low-level camera software, including sensor configuration, camera drivers, device-tree changes, capture-path validation, timestamp handling, metadata handling, and camera control interfaces.\n\n• Debug camera issues across the hardware/software boundary, including MIPI CSI-2, GMSL or FPD-Link, I2C control, power/reset/clock sequencing, dropped frames, timestamp instability, bandwidth limits, corrupted images, ISP behavior, and sensor-mode configuration.\n\n• Design reliable, low-latency camera pipelines for real-time robotic systems, with careful attention to buffering, memory movement, CPU/GPU interaction, scheduling, throughput, timing jitter, and dropped-frame behavior.\n\n• Build clean high-level APIs that expose camera frames, timestamps, metadata, calibration parameters, diagnostics, and health/status information to perception, autonomy, logging, and product software.\n\n• Collaborate closely with perception, robotics, embedded systems, electrical engineering, and external hardware partners to ensure the camera stack is reliable, observable, and production-ready.\n\nPreferred Qualifications\n\n• Bachelor’s or Master’s degree in Computer Engineering, Electrical Engineering, Robotics, Computer Science, or a related technical field.\n\n• 5+ years of hands-on experience with embedded camera systems, including sensor bring-up, camera module integration, driver-level debugging, and board-level validation.\n\n• Strong proficiency in C/C++ for Linux or performance-sensitive systems, including multithreading, memory management, profiling, and low-latency software design.\n\n• Experience with camera interfaces and supporting hardware, such as MIPI CSI-2, I2C, GMSL, FPD-Link, serializers/deserializers, power sequencing, reset sequencing, clocks, and sensor mode tables.\n\n• Experience developing or modifying Linux camera drivers, device trees, V4L2 drivers, media controller graphs, or similar low-level camera integration components\n\n• Strong understanding of vision requirements for real-time systems, including timestamping, synchronization, buffering, scheduling, latency measurement, jitter reduction, dropped-frame analysis, and deterministic data delivery.\n\n• Experience with multi-camera synchronization, hardware triggering, PTP, PPS, camera-IMU synchronization, or other precise timing systems.\n\n• Working knowledge of image sensors and imaging pipelines, including Bayer formats, RAW capture, YUV/RGB formats, HDR modes, exposure/gain control, white balance, ISP behavior, and image-quality tradeoffs.\n\n• Proficient with debugging tools and workflows, including kernel logs, tracing, profiling, oscilloscopes or logic analyzers, long-duration test scripts, capture validation tools, and reproducible failure isolation.\n\nBase Salary Range\n\n$100,000—$300,000 USD",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5235631008",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Personal Website or Portfolio",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Which office(s) are you willing to work?",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "Pittsburgh, PA",
+     "San Francisco, CA"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "For undergraduate applicants, transcripts must be included in your application. Please attach below.",
+    "required": false,
+    "type": "input_file",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work at Skild AI?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about two to three projects or accomplishments you’re most proud of! Whether it’s building something impactful, contributing to open-source work, launching a company, winning an award, or anything else that showcases your skills — we’re excited to hear about it!",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-24T03:41:15Z"
+ },
+ "output_resume": "builder/older/resumes/skild-ai--camera-systems-software-engineer--d8077ce5.docx",
+ "output_status": "builder/older/status/skild-ai--camera-systems-software-engineer--d8077ce5.json",
+ "output_answers": "builder/older/answers/skild-ai--camera-systems-software-engineer--d8077ce5.json",
+ "output_cover_letter": "builder/older/cover_letters/skild-ai--camera-systems-software-engineer--d8077ce5.docx",
+ "job_link": "https://job-boards.greenhouse.io/skildai-careers/jobs/5235631008",
+ "apply_link": "https://job-boards.greenhouse.io/skildai-careers/jobs/5235631008",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Which office(s) are you willing to work?  (options: Pittsburgh, PA | San Francisco, CA)",
+  "[ANSWER, optional] For undergraduate applicants, transcripts must be included in your application. Please attach below.",
+  "[ANSWER, required] Why do you want to work at Skild AI?",
+  "[ANSWER, required] Tell us about two to three projects or accomplishments you’re most proud of! Whether it’s building something impactful, contributing to open-source work, launching a company, winning an award, or anything else that showcases your skills — we’re excited to hear about it!",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Personal Website or Portfolio"
+ ]
+}

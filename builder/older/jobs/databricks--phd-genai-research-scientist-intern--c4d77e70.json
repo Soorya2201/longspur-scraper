@@ -1,0 +1,301 @@
+{
+ "job_id": "databricks--phd-genai-research-scientist-intern--c4d77e70",
+ "date_folder": "older",
+ "key": "greenhouse:7011263002",
+ "company": "Databricks",
+ "title": "PhD GenAI Research Scientist Intern",
+ "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7011263002",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 81,
+ "priority_company": true,
+ "locations": [
+  "San Francisco, California",
+  "Mountain View, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "deep learning",
+  "evaluation",
+  "fine-tuning",
+  "generative ai",
+  "llm",
+  "pytorch"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2023-11-07T21:36:32Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "Company Description:\n\nAt Databricks, we are obsessed with enabling data teams to solve the world’s toughest problems, from security threat detection to cancer drug development. We do this by building and running the world’s best data and AI platform, so our customers can focus on the high value challenges that are central to their own missions.\n\nThe Mosaic AI organization enables companies to develop AI models and systems using their own data, with technologies ranging from fine-tuning LLMs for enterprise domains, to a platform for building compound AI systems that use retrieval and agents. Mosaic AI is committed to the belief that a company’s AI models are just as valuable as any other core IP, and that high-quality AI models should be available to all.\n\nJob description:\n\nMost of the world's data+AI problems lie in enterprise domains, behind closed doors. Our research team's goal is to push the frontier of \"domain adaptation\" - how can we develop LLMs and AI systems that work well for custom domains. To do this we are tackling open research problems on a range of topics, from how to scale/automate eval, fine tune with synthetic data, retrieval augmentation, fast/efficient inference and more.\n\nYou will work with our research team on projects focused on adapting LLMs and AI systems towards enterprise domains. This may include:\n\n• Adapting, improving, and evaluating a method from the literature.\n\n• Designing an entirely new method for domain adaptation.\n\n• Composing together multiple methods to create new recipes for efficient post-training.\n\n• Evaluation of LLMs and AI systems.\n\nYour qualifications and qualities:\n\n• Required:\n\n• Research experience in and proficiency with the fundamentals of deep learning.\n\n• Pursuing a PhD in computer science or related fields (electrical engineering, neuroscience, physics, math, etc.).\n\n• Proficient software engineering skills, including with PyTorch.\n\nPay Range Transparency\n\nDatabricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles. Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page here.\n\nSF Bay Area Hourly Rate\n\n$54—$60 USD\n\nAbout Databricks\n\nDatabricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on LinkedIn, X, YouTube, and Instagram.\n\nBenefits\n\nAt Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click here.\n\nOur Commitment to Diversity and Inclusion\n\nAt Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.\n\nCompliance\n\nIf access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7011263002",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "PhD Advisor Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Location Preference",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "Mountain View, CA",
+     "San Francisco, CA",
+     "Bellevue, WA",
+     "Vancouver, Canada"
+    ],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn or Personal Website",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you hear about this job?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the country in which you are applying?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now or will you in the future need sponsorship for employment visa status in the country in which you are applying?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you currently or have you previously worked for Databricks in the past?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "No",
+     "Yes - I currently work at Databricks",
+     "Yes - Previous Full-Time Employee",
+     "Yes - Previous Contractor",
+     "Yes - Previous Intern"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your graduation date?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Earlier than Fall 2026",
+     "Fall 2026",
+     "Spring 2027",
+     "Later than Summer 2027"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your GPA",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "2.4 or below",
+     "2.5 - 2.7 (out of 4.0)",
+     "2.8 - 3.0 (out of 4.0)",
+     "3.1 - 3.3 (out of 4.0)",
+     "3.4 - 3.5 (out of 4.0)",
+     "3.6 or above (out of 4.0)",
+     "80% or above (Canadian Institutions)",
+     "70-79% (Canadian Institutions)",
+     "60-69% (Canadian Institutions)",
+     "59% or below (Canadian Institutions)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Which intern term are you applying for?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Winter 2026 (January - April)",
+     "Summer 2026 (May/June - August/September)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Please confirm whether any of the below applies to you.  Select all that apply.\n\nNote: This information will only be used to ensure compliance with U.S. sanctions and export controls.",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "Citizen or permanent resident of Cuba, Iran, North Korea, or Syria",
+     "Ordinarily a resident of Cuba, Iran, North Korea, Syria or the Crimea, Donetsk, Luhansk, Zaporizhzhia, or Kherson regions of Ukraine",
+     "Ordinarily a resident of Russia or Belarus and not willing to relocate for a Databricks role",
+     "None of the above"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you selected a response to the prior question other than “none of the above,” please confirm whether any of the following also applies to you.  Select all that apply.",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "U.S. citizen",
+     "U.S. non-citizen national",
+     "U.S. permanent resident (Green Card holder)",
+     "Individual granted asylum in the U.S.",
+     "Individual granted refugee status in the U.S.",
+     "Individual granted citizenship in a country other than Cuba, Iran, North Korea, or Syria",
+     "Individual granted permanent residency in a country other than Cuba, Iran, North Korea, or Syria",
+     "None of these apply to me",
+     "Not applicable (i.e., I selected “none of the above” for the prior question)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 11,
+  "fetched_at": "2026-11-24T16:34:12Z"
+ },
+ "output_resume": "builder/older/resumes/databricks--phd-genai-research-scientist-intern--c4d77e70.docx",
+ "output_status": "builder/older/status/databricks--phd-genai-research-scientist-intern--c4d77e70.json",
+ "output_answers": "builder/older/answers/databricks--phd-genai-research-scientist-intern--c4d77e70.json",
+ "output_cover_letter": "builder/older/cover_letters/databricks--phd-genai-research-scientist-intern--c4d77e70.docx",
+ "job_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=7011263002",
+ "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=7011263002",
+ "company_size": "large",
+ "company_size_basis": "889 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (889 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] PhD Advisor Name",
+  "[ANSWER, optional] How did you hear about this job?",
+  "[ANSWER, required] Are you legally authorized to work in the country in which you are applying?  (options: Yes | No)",
+  "[ANSWER, required] Do you now or will you in the future need sponsorship for employment visa status in the country in which you are applying?  (options: Yes | No)",
+  "[ANSWER, required] Do you currently or have you previously worked for Databricks in the past?  (options: No | Yes - I currently work at Databricks | Yes - Previous Full-Time Employee | Yes - Previous Contractor | Yes - Previous Intern)",
+  "[ANSWER, required] What is your graduation date?  (options: Earlier than Fall 2026 | Fall 2026 | Spring 2027 | Later than Summer 2027)",
+  "[ANSWER, required] What is your GPA  (options: 2.4 or below | 2.5 - 2.7 (out of 4.0) | 2.8 - 3.0 (out of 4.0) | 3.1 - 3.3 (out of 4.0) | 3.4 - 3.5 (out of 4.0) | 3.6 or above (out of 4.0) | 80% or above (Canadian Institutions) | 70-79% (Canadian Institutions) | 60-69% (Canadian Institutions) | 59% or below (Canadian Institutions))",
+  "[ANSWER, required] Which intern term are you applying for?  (options: Winter 2026 (January - April) | Summer 2026 (May/June - August/September))",
+  "[ANSWER, required] Please confirm whether any of the below applies to you.  Select all that apply.\n\nNote: This information will only be used to ensure compliance with U.S. sanctions and export controls.  (options: Citizen or permanent resident of Cuba, Iran, North Korea, or Syria | Ordinarily a resident of Cuba, Iran, North Korea, Syria or the Crimea, Donetsk, Luhansk, Zaporizhzhia, or Kherson regions of Ukraine | Ordinarily a resident of Russia or Belarus and not willing to relocate for a Databricks role | None of the above)",
+  "[ANSWER, required] If you selected a response to the prior question other than “none of the above,” please confirm whether any of the following also applies to you.  Select all that apply.  (options: U.S. citizen | U.S. non-citizen national | U.S. permanent resident (Green Card holder) | Individual granted asylum in the U.S. | Individual granted refugee status in the U.S. | Individual granted citizenship in a country other than Cuba, Iran, North Korea, or Syria | Individual granted permanent residency in a country other than Cuba, Iran, North Korea, or Syria | None of these apply to me | Not applicable (i.e., I selected “none of the above” for the prior question))",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] Location Preference  (options: Mountain View, CA | San Francisco, CA | Bellevue, WA | Vancouver, Canada)",
+  "[PROFILE, required] LinkedIn or Personal Website",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

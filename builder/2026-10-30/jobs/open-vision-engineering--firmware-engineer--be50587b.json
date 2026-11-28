@@ -1,0 +1,114 @@
+{
+ "job_id": "open-vision-engineering--firmware-engineer--be50587b",
+ "date_folder": "2026-10-30",
+ "key": "ashby:dcb3b89f-d6b9-4c2d-aa70-4b8d01bf0848",
+ "company": "Open Vision Engineering",
+ "title": "Firmware Engineer",
+ "url": "https://jobs.ashbyhq.com/pocket/dcb3b89f-d6b9-4c2d-aa70-4b8d01bf0848/application?embed=true",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 74,
+ "priority_company": false,
+ "locations": [
+  "SF"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "android",
+  "embedded",
+  "git",
+  "python"
+ ],
+ "jd_skills_missing_from_resume": [
+  "ios"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-31T00:00:00Z",
+ "first_seen": "2026-10-31T23:27:58Z",
+ "job_description": "What we’re looking for\n\n - Ability to read schematics and datasheets, bring up peripherals, and follow a problem from an app symptom down to the driver or hardware\n\n - Understanding of how embedded devices interface with phones or other hosts over Bluetooth/BLE, USB or Wi-Fi, including commands, status reporting, disconnects, retries, compatibility and partial transfers, or the ability to learn this quickly\n\n - Git, maintainable code, and tests that catch failures on real hardware\n\n - High ownership and clear communication across teams: you can turn an intermittent field report into a reproducible issue and a verified fix\n\n - A degree in Electrical Engineering, Computer Engineering, Computer Science, or equivalent practical experience\n\n - Open to any experience level, with no minimum years of experience. Show us what you’ve built and how you solve embedded problems\n\n - Audio-device firmware experience (voice recorders, microphones, headsets, wearables, or other products where capture quality and uninterrupted recording matter) is a strong plus\n\n - Experience with microphone and ADC signal paths, I²S/PDM, PCM/WAV, Opus or MP3 codecs, gain control, filtering, noise suppression or voice activity detection, and the ability to measure audio quality and explain the tradeoffs, is a strong plus\n\n - Experience with Zephyr or a similar RTOS, ARM Cortex-M, Actions Semiconductor platforms, or vendor SDKs and proprietary DSP components is a strong plus\n\n - Experience with flash or SD storage, FAT or LittleFS, recording recovery after power loss, and preserving files during concurrent recording and sync is a strong plus\n\n - Experience with low-power consumer electronics, bootloaders, secure boot or signed updates, Python scripting, CI and production test fixtures is a strong plus\n\n - Experience integrating firmware with iOS or Android companion apps, designing BLE GATT services or device SDK interfaces, and debugging interoperability across phone models, OS versions and app background states is a strong plus\n\n - Experience taking embedded products from prototype through manufacturing and supporting devices already in customers’ hands is a strong plus\n\nWhat we offer\n\n - Full-time role, in person in San Francisco 6 days a week\n\n - Base salary of $160K–$250K, depending on experience\n\nAbout Pocket\n\nPocket is a Y Combinator W26 company building a premium hardware plus software product in the AI voice recorder space. We are obsessed with quality and speed. We are scaling very fast in the US and European markets and building a device experience that can become the category leader.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/pocket/dcb3b89f-d6b9-4c2d-aa70-4b8d01bf0848/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you authorized to work in the U.S.?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn profile",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "X (Twitter) profile",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What interests you at Pocket?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-22T01:54:37Z"
+ },
+ "output_resume": "builder/2026-10-30/resumes/open-vision-engineering--firmware-engineer--be50587b.docx",
+ "output_status": "builder/2026-10-30/status/open-vision-engineering--firmware-engineer--be50587b.json",
+ "output_answers": "builder/2026-10-30/answers/open-vision-engineering--firmware-engineer--be50587b.json",
+ "output_cover_letter": "builder/2026-10-30/cover_letters/open-vision-engineering--firmware-engineer--be50587b.docx",
+ "job_link": "https://jobs.ashbyhq.com/pocket/dcb3b89f-d6b9-4c2d-aa70-4b8d01bf0848/application?embed=true",
+ "apply_link": "https://jobs.ashbyhq.com/pocket/dcb3b89f-d6b9-4c2d-aa70-4b8d01bf0848/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you authorized to work in the U.S.?  (options: Yes | No)",
+  "[ANSWER, optional] X (Twitter) profile",
+  "[ANSWER, optional] What interests you at Pocket?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn profile"
+ ]
+}

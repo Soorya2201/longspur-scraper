@@ -1,0 +1,168 @@
+{
+ "job_id": "eventual--software-engineer-multimodal-backend-systems--57a3dd37",
+ "date_folder": "older",
+ "key": "ashby:2bab624c-4e35-4b31-bd4f-4e68d648b87d",
+ "company": "Eventual",
+ "title": "Software Engineer, Multimodal Backend Systems",
+ "url": "https://jobs.ashbyhq.com/eventualcomputing/2bab624c-4e35-4b31-bd4f-4e68d648b87d",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "algorithms",
+  "aws",
+  "backend",
+  "c++",
+  "computer vision",
+  "data pipelines",
+  "frontend",
+  "gpu",
+  "machine learning",
+  "python",
+  "react"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "$150K – $250K • Offers Equity",
+ "posted_at": "2026-09-03T18:20:37Z",
+ "first_seen": "2026-10-15T23:57:31Z",
+ "job_description": "ABOUT EVENTUAL\n\nRobots and world models learn about the physical world from video: millions of hours of people cooking, building, carrying and fixing things. That footage is piling up faster than anyone can review it, and much of it is mislabeled, out of sync or not useful for training. Most teams still choose what to train on by having people watch a small sample. When a model learns from bad examples, it learns the wrong behavior.\n\nEventual is building data curation for Physical AI. We process video and sensor data at petabyte scale and extract signals from it: how hands and objects interact, what happens over time (a failed grasp, a retry, a recovery) and whether a clip is reliable enough to learn from. Leading Physical AI labs and robotics teams use these signals to decide what goes into their next training run.\n\nThe work spans large-scale data systems, computer vision and ML research, and it ships directly into how frontier models get trained. We’re a small team from AWS, Lyft and Tesla, backed by $30M from Felicis, CRV, Y Combinator and the co-founders of Databricks and Perplexity. We helped power the last generation of Physical AI in self-driving, and now we’re building what the next generation trains on.\n\nJoin our small (but powerful!) team, 4 days/week in our SF Mission District office.\n\n \n \n\n\nOUR MISSION:\n\nOur goal is to build Scenario Mining and Data Curation for robot fleet data. We empower Physical AI and robotics teams to instantly find, curate, and stream the data they need to train frontier models.\n\nEventual is an agile team where every engineer has high ownership across the stack from our compute infrastructure, to our data storage/querying layers and model training/deployment.\n\n \n \n\n\nYOUR ROLE:\n\nAs a Software Engineer working on our Multimodal Backend Systems, you will be responsible for building Eventual's core products and architecture. You will ship features that will be immediately used by our customers and will work with a tight-knit team that values open communication and cross-functional collaboration. We move quickly to solve a wide range of complex technical and product challenges. While we are an experienced team that can provide constant guidance and mentorship, we value engineers who can autonomously scope and solve difficult technical challenges.\n\n \n\n\nKEY RESPONSIBILITIES:\n\nWe are seeking engineers with deep expertise in at least one of the following core domains:\n\n\n\n1. Real-Time Video Infrastructure\n\n - Build our Streaming Architecture: Design, build, and optimize real-time WebRTC media pipelines and custom signaling mechanisms to stream multi-camera video feeds from robots to our platform\n\n - Manage Hardware-Accelerated Video Pipelines: Integrate and tune video codecs (H.264, HEVC/H.265, AV1) leveraging GPU acceleration (NVENC/NVDEC) for hardware decoding and dynamic bitrate adaptation\n\n - Scale Video Ingest & Storage: Engineer high-throughput video ingestion and distributed transcoding services that compress, index, and write petabyte-scale media corpora to object storage (AWS S3, GCS) for long-term retention and retrieval.\n\n\n2. Robotics & Physical AI Telemetry\n\n - Build Spatial Data Pipelines: Construct specialized storage formats, spatial indexes, and processing workflows to ingest, align, and query dense 3D LiDAR point clouds, depth maps, and multi-camera spatial datasets.\n\n - Stream High-Frequency Telemetry at Scale: Develop high throughput ingestion pipelines capable of capturing, parsing, and storing real-time sensor streams and high-frequency robot state telemetry across our customers’ fleets.\n\n - Ensure Sensor-to-Video Synchronization: Coordinate time-sync protocols (PTP/NTP) across disparate sensor feeds to temporally align LiDAR point clouds, IMU telemetry, and video frames into unified data structures for downstream consumption.\n\n\n3. Product & Multimedia Frontend\n\n - Develop Data-Dense User Interfaces: Architect intuitive, high-performance web applications using React, TypeScript, and modern state management to handle continuous streams of data.\n\n - Visualize 3D Spatial & Video Streams: Build custom frontends to render 3D LiDAR point clouds, spatial bounding boxes, and multi-camera video feeds.\n\n - Build Agentic/AI-Native Product Workflows: Create agentic data-exploration, curation and search tools that empower robotics operators and AI researchers to review, annotate, and analyze complex physical AI datasets.\n\n \n \n\n\nWHAT WE LOOK FOR:\n\nWe are looking for strong engineers who are problem-solvers at heart—combining excellent coding and architectural fundamentals in languages like Rust, C++, Python, or Go with a drive to reach for lower-level primitives when performance and efficiency demand it.\n\n\n\n\nPERKS & BENEFITS\n\n - In-person tight knit team with 4x a week in office\n\n - Competitive comp and startup equity\n\n - Catered lunches and dinners for SF employees\n\n - Commuter benefit\n\n - Team building events & poker nights\n\n - Health, vision, and dental coverage\n\n - Flexible PTO\n\n - Latest Apple equipment\n\n - 401k plan with match!\n\n\n\n\n \n ",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/eventualcomputing/2bab624c-4e35-4b31-bd4f-4e68d648b87d/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please share why you’re interested in working at Eventual",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work from our San Francisco office 4 days per week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently authorized to work in the United States, and will you require visa sponsorship now or in the future?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your compensation expectations for your next role?",
+    "required": false,
+    "type": "Number",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your earliest potential start date?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which programming languages have you used extensively in production?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Rust",
+     "C++",
+     "Python",
+     "Go",
+     "TypeScript",
+     "JavaScript",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you designed, built, or owned production systems that process high-volume or real-time data?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you had to optimize a production system for performance, throughput, latency, memory usage, or compute efficiency? If so, briefly describe the bottleneck and what you did to improve it.",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 8,
+  "fetched_at": "2026-11-27T13:17:00Z"
+ },
+ "output_resume": "builder/older/resumes/eventual--software-engineer-multimodal-backend-systems--57a3dd37.docx",
+ "output_status": "builder/older/status/eventual--software-engineer-multimodal-backend-systems--57a3dd37.json",
+ "output_answers": "builder/older/answers/eventual--software-engineer-multimodal-backend-systems--57a3dd37.json",
+ "output_cover_letter": "builder/older/cover_letters/eventual--software-engineer-multimodal-backend-systems--57a3dd37.docx",
+ "job_link": "https://jobs.ashbyhq.com/eventualcomputing/2bab624c-4e35-4b31-bd4f-4e68d648b87d",
+ "apply_link": "https://jobs.ashbyhq.com/eventualcomputing/2bab624c-4e35-4b31-bd4f-4e68d648b87d/application",
+ "company_size": "small",
+ "company_size_basis": "5 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (5 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Please share why you’re interested in working at Eventual",
+  "[ANSWER, required] Are you able to work from our San Francisco office 4 days per week?",
+  "[ANSWER, required] Are you currently authorized to work in the United States, and will you require visa sponsorship now or in the future?",
+  "[ANSWER, optional] What are your compensation expectations for your next role?",
+  "[ANSWER, optional] What is your earliest potential start date?",
+  "[ANSWER, required] Which programming languages have you used extensively in production?  (options: Rust | C++ | Python | Go | TypeScript | JavaScript | Other)",
+  "[ANSWER, optional] Have you designed, built, or owned production systems that process high-volume or real-time data?",
+  "[ANSWER, optional] Have you had to optimize a production system for performance, throughput, latency, memory usage, or compute efficiency? If so, briefly describe the bottleneck and what you did to improve it.",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Linkedin URL"
+ ]
+}

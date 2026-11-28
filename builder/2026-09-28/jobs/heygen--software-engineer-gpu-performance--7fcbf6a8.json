@@ -1,0 +1,137 @@
+{
+ "job_id": "heygen--software-engineer-gpu-performance--7fcbf6a8",
+ "date_folder": "2026-09-28",
+ "key": "greenhouse:5250979007",
+ "company": "HeyGen",
+ "title": "Software Engineer, GPU Performance",
+ "url": "https://job-boards.greenhouse.io/heygen/jobs/5250979007",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 85,
+ "priority_company": true,
+ "locations": [
+  "Los Angeles, Palo Alto, San Francisco, Toronto, Singapore",
+  "Palo Alto, California, United States",
+  "San Francisco, California, United States",
+  "Los Angeles, California, United States",
+  "Toronto, Ontario, Canada"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c++",
+  "cuda",
+  "diffusion",
+  "evaluation",
+  "gpu",
+  "inference optimization",
+  "machine learning",
+  "optimization",
+  "python",
+  "pytorch",
+  "systems programming",
+  "transformers"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-09-28T22:27:25Z",
+ "first_seen": "2026-10-05T21:56:58Z",
+ "job_description": "About HeyGen\n\nAt HeyGen, our mission is to make visual storytelling accessible to all. Over the last decade, visual content has become the preferred method of information creation, consumption, and retention. But the ability to create such content, in particular videos, continues to be costly and challenging to scale. Our ambition is to build technology that equips more people with the power to reach, captivate, and inspire audiences.\n\nLearn more at www.heygen.com. Visit our Mission and Culture doc here.\n\nPosition Summary\n\nHeyGen is building AI applications including Avatar IV, Photo Avatar, Interactive Avatar, and Video Translation. We’re looking for a Software Engineer focused on GPU performance to make the systems behind these experiences faster and more efficient.\n\nYou will work across model execution and inference infrastructure, using profiling and measurement to improve latency, throughput, and GPU cost. This role is a fit for an engineer who enjoys understanding how software uses the hardware beneath it.\n\nKey Responsibilities\n\n• Use NVIDIA Nsight Systems, Nsight Compute, and PyTorch Profiler to investigate GPU utilization, kernel execution, memory bandwidth, and CPU–GPU data movement.\n\n• Identify bottlenecks across model execution, preprocessing, and inference serving, then measure the impact of each optimization.\n\n• Improve performance through batching, scheduling, memory management, and better GPU utilization.\n\n• Develop or integrate high-performance GPU kernels when existing implementations limit performance.\n\n• Build benchmarks and automated checks that catch performance regressions across representative video workloads.\n\n• Collaborate with AI researchers and infrastructure engineers to bring optimizations into production.\n\n• Measure the effect of changes on latency, throughput, cost, and output quality.\n\nQualifications\n\n• Experience optimizing GPU-based AI workloads or high-performance computing systems.\n\n• Proficiency in Python and experience with PyTorch or a similar machine learning framework.\n\n• Strong curiosity about GPU hardware, including memory bandwidth, cache behavior, tensor cores, and data movement between CPU and GPU.\n\n• Experience using profiling tools to connect hardware behavior to application-level bottlenecks and validate improvements.\n\n• Ability to turn performance experiments into reliable production changes and communicate tradeoffs clearly.\n\nPreferred Qualifications\n\n• Experience with CUDA, Triton, or C++ GPU programming.\n\n• Experience optimizing video, image, audio, diffusion, or Transformer models.\n\n• Familiarity with multi-GPU inference, GPU interconnects, quantization, or large-scale model serving.\n\n• Experience building performance benchmarks or regression testing infrastructure.\n\n• Prior experience in a fast-paced technology environment.\n\nWhat HeyGen Offers\n\n• Competitive salary and benefits package.\n\n• Dynamic and inclusive work environment.\n\n• Opportunities for professional growth and advancement.\n\n• Collaborative culture that values innovation and creativity.\n\n• Access to the latest technologies and tools.\n\nHeyGen is an Equal Opportunity Employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.\n\nJoin us at HeyGen\n\nHelp us make AI video faster and more accessible. We’d love to hear from you.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/heygen/jobs/5250979007",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 1,
+  "fetched_at": "2026-11-26T04:04:53Z"
+ },
+ "output_resume": "builder/2026-09-28/resumes/heygen--software-engineer-gpu-performance--7fcbf6a8.docx",
+ "output_status": "builder/2026-09-28/status/heygen--software-engineer-gpu-performance--7fcbf6a8.json",
+ "output_answers": "builder/2026-09-28/answers/heygen--software-engineer-gpu-performance--7fcbf6a8.json",
+ "output_cover_letter": "builder/2026-09-28/cover_letters/heygen--software-engineer-gpu-performance--7fcbf6a8.docx",
+ "job_link": "https://job-boards.greenhouse.io/heygen/jobs/5250979007",
+ "apply_link": "https://job-boards.greenhouse.io/heygen/jobs/5250979007",
+ "company_size": "small",
+ "company_size_basis": "19 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (19 open roles on its careers board); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, optional] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website"
+ ]
+}

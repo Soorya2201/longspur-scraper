@@ -1,0 +1,95 @@
+{
+ "job_id": "modal--gtm-engineer-data-platform--89843e08",
+ "date_folder": "2026-10-13",
+ "key": "ashby:dd6fe63b-8265-474e-b1f0-fcc1c5a28daf",
+ "company": "Modal",
+ "title": "GTM Engineer - Data Platform",
+ "url": "https://jobs.ashbyhq.com/modal/dd6fe63b-8265-474e-b1f0-fcc1c5a28daf",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 67,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "New York",
+  "new york, new york"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "data pipelines",
+  "databases",
+  "docker",
+  "fine-tuning",
+  "git",
+  "gpu",
+  "python",
+  "snowflake",
+  "sql"
+ ],
+ "jd_skills_missing_from_resume": [
+  "dbt"
+ ],
+ "warnings": [],
+ "salary": "$200K – $220K",
+ "posted_at": "2026-10-13T21:17:54Z",
+ "first_seen": "2026-10-14T01:16:53Z",
+ "job_description": "ABOUT US:\nAI NEEDS A NEW INFRASTRUCTURE LAYER. WE'RE BUILDING IT AT MODAL.\n\nEvery era of computing brought new workloads that previous infrastructure couldn't support: mainframes, databases, and the cloud. Each time, the company that rebuilt the layer underneath defined the decade. AI is no different, except it touches everything instead of one slice, and the window to build the layer underneath it is open right now.\n\n\nOur customers include category-defining companies like Ramp https://modal.com/blog/how-ramp-built-a-full-context-background-coding-agent-on-modal, Cognition, DoorDash, and Suno. They rely on Modal for instant GPU access, sub-second container starts, and native storage, so it's simple to serve low-latency inference, fine-tune models, and access production-ready sandboxes at scale.\n\n\nWe've passed $1B in annualized run rate, up 15x from a year ago. In October 2026 we raised a $750M Series D led by Accel at a $15.75B valuation.\n\n\nOur team includes creators of popular open-source projects (e.g., Seaborn https://github.com/mwaskom/seaborn, Luigi https://github.com/spotify/luigi), academic researchers, international olympiad medalists, and experienced engineering and product leaders with decades of experience.\n\n\n\n\nABOUT GTM ENGINEERING:\n\nGTM Engineering is responsible for the data, business logic, workflows, and agents that enable our Marketing and Sales teams to help customers get the most out of Modal.\n\nLike the infrastructure beneath the Magic Kingdom https://en.wikipedia.org/wiki/Disney_utilidor_system, much of our work happens behind the scenes. We build systems that anticipate and deliver what customers need to grow on Modal.\n\nWe bring a product management, growth engineering, and data science approach to GTM, from centralizing our data platform https://deepline.com/blog/gtm-ai-nyc-chris-modal to building agents for account research https://parallel.ai/blog/case-study-modal.\n\n\n\n\nTHE ROLE:\n\nWe’re looking for a GTM Engineer to own our GTM data platform. This role combines analytics engineering with revenue operations: you’ll build the org map, people graph, and data systems that help us discover future customers and support our GTM workflows, partnering closely with our Data team on the shared foundation.\n\n\n\n\n\nWHAT YOU’LL WORK ON:\n\n - Build and maintain an org map and people graph connecting companies, labs, teams, and individuals to identify researchers, engineers, and early-stage startups, including people beyond our existing users and CRM\n\n - Own identity resolution, enrichment, and CRM schemas so affiliations, roles, and relationships stay accurate, current, and traceable to their sources\n\n - Build GTM data models in Snowflake and dbt connecting people, companies, workspaces, workloads, usage, and revenue, giving reps and agents a shared foundation for customer context\n\n - Partner with RevOps and Marketing to define and implement metrics, data models, and business rules for routing, territory assignments, compensation, pipeline reporting, and attribution\n\n - Partner with Data on usage forecasts and account signals; build reproducible reporting that reconciles actuals, forecasts, human adjustments, and credited attainment\n\n - Build reverse ETL pipelines for ad audiences, lifecycle campaigns, CRM enrichment, outbound, and event outreach, preserving engagement history and campaign eligibility\n\n - Own data quality and system health, from graph coverage and stale enrichment to failed syncs and historical reporting accuracy\n\n - Build the tooling that helps GTM Engineering ship reliably, from development environments, automated tests, and deployments to backups and shared AI agents and skills\n\n\n\n\nYOU MAY BE A FIT IF:\n\n - You’re fluent in SQL and proficient in Python\n\n - You already use AI coding tools and agents to build, debug, and automate your work, and help teammates do the same\n\n - You’ve built data models and production pipelines with tools like Snowflake, dbt, Modal, or Hex\n\n - You have hands-on experience with CRM architecture, integrations, and revenue or marketing operations\n\n - You understand how leads, accounts, opportunities, and revenue move through a business\n\n - You have high attention to detail and a habit of testing, documenting, and monitoring the systems you build\n\n\n\n\nNICE-TO-HAVE:\n\n - Experience with usage-based businesses\n\n ",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/modal/dd6fe63b-8265-474e-b1f0-fcc1c5a28daf/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you excited and able to work from our NYC or SF office?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-11-26T04:04:42Z"
+ },
+ "output_resume": "builder/2026-10-13/resumes/modal--gtm-engineer-data-platform--89843e08.docx",
+ "output_status": "builder/2026-10-13/status/modal--gtm-engineer-data-platform--89843e08.json",
+ "output_answers": "builder/2026-10-13/answers/modal--gtm-engineer-data-platform--89843e08.json",
+ "output_cover_letter": "builder/2026-10-13/cover_letters/modal--gtm-engineer-data-platform--89843e08.docx",
+ "job_link": "https://jobs.ashbyhq.com/modal/dd6fe63b-8265-474e-b1f0-fcc1c5a28daf",
+ "apply_link": "https://jobs.ashbyhq.com/modal/dd6fe63b-8265-474e-b1f0-fcc1c5a28daf/application",
+ "company_size": "mid",
+ "company_size_basis": "53 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (53 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Are you excited and able to work from our NYC or SF office?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

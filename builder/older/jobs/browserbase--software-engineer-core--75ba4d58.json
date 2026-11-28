@@ -1,0 +1,191 @@
+{
+ "job_id": "browserbase--software-engineer-core--75ba4d58",
+ "date_folder": "older",
+ "key": "greenhouse:4451762009",
+ "company": "Browserbase",
+ "title": "Software Engineer (Core)",
+ "url": "https://job-boards.greenhouse.io/browserbaseinc/jobs/4451762009",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 74,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "ci/cd",
+  "databases",
+  "distributed systems",
+  "docker",
+  "kubernetes",
+  "optimization",
+  "rest apis",
+  "system design",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [
+  "go"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-10-15T16:31:57Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "About Browserbase\n\nBrowserbase is the complete platform for building and deploying AI agents that browse and interact with the web like humans. With a single API key, developers can enable agents to search and retrieve information, fill out forms, and take action across websites. Today, Browserbase powers more than 50 million browser sessions each month for over 10,000 customers, including Ramp, DeepMind, Clay, Vercel, and Notion.\n\nWe're a Series B startup that's tripled our headcount in 2 years, and we're continuing to grow, fast. Backed by Kleiner Perkins, CRV, and Notable Capital, our team is building on our CEO's founding vision to power the world's best AI tools and help everyone automate the web.\n\nAbout the Role\n\nCore (aka Browserbase Core Infrastructure) is the backbone of everything we do. This team keeps our browsers running at scale, solving massive distributed systems challenges and making sure our platform is fast, reliable, and scalable.\n\nWhat you’ll do\n\n• Build, operate, and grow the Browserbase Core platform — designing and developing robust, scalable distributed backends with developer-friendly APIs.\n\n• Work closely with the rest of Engineering, gathering input and providing great support so every team can build on Core with confidence.\n\n• Help define, scope, and review key projects; set priorities on the roadmap; and sequence deliverables that push the platform forward.\n\n• Establish and reinforce best practices around development, operations, and reliability.\n\n• Continuously enhance the platform to meet rapidly expanding customer adoption and demand.\n\n• Investigate, troubleshoot, and resolve operational issues that arise in production.\n\n• Document as you go and share your knowledge with the team.\n\nTechnical skills\n\n• Deep experience building and scaling distributed systems, with scale on the order of hundreds or thousands of instances.\n\n• Strong expertise coding in Go or Typescript; bonus if you’ve touched Firecracker or similar VMMs.\n\n• Familiarity with CI/CD pipelines, Kubernetes and Docker, message queues, relational databases, automated testing, performance optimization, and zero-downtime multi-region deployments.\n\n• A systems-thinking mindset you understand how infrastructure choices ripple all the way up to customer experience.\n\nYou’re a good fit if you…\n\n• Have high agency: you can set direction, make judgment calls, and drive projects forward without waiting for perfect clarity.\n\n• Have a strong sense of ownership and bias toward action.\n\n• Can drive projects independently, with high accountability without much outside input.\n\n• Communicate clearly in writing and in person, and choose the right medium for the message.\n\n• Are adaptable and able to dive into unfamiliar systems, learn quickly, and make sound technical decisions.\n\n• Enjoy collaborating with a small, ambitious team in a fast-paced environment.\n\n• Are excited to work 5 days a week in our San Francisco HQ (or open to relocating here).\n\nWhy join us\n\n• Work on some of the hardest problems in modern infrastructure.\n\n• Collaborate with a small, high-bar team of engineers who care deeply about quality.\n\n• Build core technology that every Browserbase product depends on.\n\n• Join an ambitious startup where your impact will be felt immediately.\n\nBenefits\n\n• Competitive salary + meaningful early-stage equity\n\n• Comprehensive medical, dental, and vision coverage for you and your dependents\n\n• 401(k)\n\n• Daily catered lunches with a fully-stocked kitchen\n\n• Beautiful office in downtown San Francisco\n\n• All the AI tools + credits you want\n\n• Regular team offsites and company events\n\nBase Compensation\n\n$180,000—$300,000 USD\n\nBrowserbase is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees, regardless of race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, genetic information, veteran status, or any other characteristic protected by applicable law.\n\nIf you need a reasonable accommodation at any point during the application or interview process, please contact your recruiter.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/browserbaseinc/jobs/4451762009",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where are you currently based?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "We work full-time out of our office in San Francisco. Are you willing to relocate if you are not currently located in the area? If you already live in the Bay Area, please choose yes.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you require sponsorship to work in the United States now or in the future?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If so, please describe your current visa status.",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you need any additional disability assistance during your interviews?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-11-24T16:02:47Z"
+ },
+ "output_resume": "builder/older/resumes/browserbase--software-engineer-core--75ba4d58.docx",
+ "output_status": "builder/older/status/browserbase--software-engineer-core--75ba4d58.json",
+ "output_answers": "builder/older/answers/browserbase--software-engineer-core--75ba4d58.json",
+ "output_cover_letter": "builder/older/cover_letters/browserbase--software-engineer-core--75ba4d58.docx",
+ "job_link": "https://job-boards.greenhouse.io/browserbaseinc/jobs/4451762009",
+ "apply_link": "https://job-boards.greenhouse.io/browserbaseinc/jobs/4451762009",
+ "company_size": "small",
+ "company_size_basis": "16 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (16 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Where are you currently based?",
+  "[ANSWER, required] We work full-time out of our office in San Francisco. Are you willing to relocate if you are not currently located in the area? If you already live in the Bay Area, please choose yes.  (options: Yes | No)",
+  "[ANSWER, required] Will you require sponsorship to work in the United States now or in the future?  (options: Yes | No)",
+  "[ANSWER, optional] If so, please describe your current visa status.",
+  "[ANSWER, optional] Will you need any additional disability assistance during your interviews?",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
+ ]
+}

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.soorya.longspur.workday</string>
+    <!-- Daily Workday refresh from this Mac: Workday blocks GitHub's servers but answers a home connection.
+         Runs from the Desktop copy so it doesn't need the external drive. Runs at 12:00 AM and 12:00 PM. If the Mac is asleep then,
+         launchd runs it when the Mac wakes. -->
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/soorya/.longspur-workday/run_workday_refresh.sh</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>/Users/soorya/.longspur-workday</string>
+    <key>StartCalendarInterval</key>
+    <array>
+        <dict>
+            <key>Hour</key>
+            <integer>0</integer>
+            <key>Minute</key>
+            <integer>0</integer>
+        </dict>
+        <!-- second run: anything refused or offline at midnight gets another chance at noon -->
+        <dict>
+            <key>Hour</key>
+            <integer>12</integer>
+            <key>Minute</key>
+            <integer>0</integer>
+        </dict>
+    </array>
+    <key>StandardOutPath</key>
+    <string>/Users/soorya/.longspur-workday/logs/workday_launchd.out.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/soorya/.longspur-workday/logs/workday_launchd.err.log</string>
+    <key>RunAtLoad</key>
+    <false/>
+</dict>
+</plist>

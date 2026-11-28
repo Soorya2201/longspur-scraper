@@ -1,0 +1,165 @@
+{
+ "job_id": "dedalus-labs-inc--platform-engineer-intern-co-op--80a1680b",
+ "date_folder": "older",
+ "key": "ashby:fab1accf-2b21-453b-869f-a08759fa605c",
+ "company": "Dedalus Labs, Inc.",
+ "title": "Platform Engineer Intern / Co-op",
+ "url": "https://jobs.ashbyhq.com/dedalus-labs/fab1accf-2b21-453b-869f-a08759fa605c",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "ci/cd",
+  "docker",
+  "git",
+  "kubernetes",
+  "linux",
+  "python",
+  "rust",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$25 – $50 per hour",
+ "posted_at": "2026-08-15T02:00:46Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "ABOUT THE ROLE\n\nDedalus Labs builds persistent computers for AI agents. Our flagship product, Dedalus Machines, gives agents an isolated environment where they can run software, keep files and state, and work over time.\n\n \n\nYou'll improve the internal platform engineers use to build, test, release, and understand our software. This means GitHub Actions, build systems, release pipelines, and observability: collecting and connecting logs, metrics, traces, and errors so we can follow an operation across the platform and turn failures or regressions into specific fixes.\n\n \n\nOur open-source tooling includes Bessemer (BSMR) https://github.com/dedalus-labs/bsmr, our build system, and Hollywood https://github.com/dedalus-labs/hollywood, which generates GitHub Actions from typed TypeScript definitions and runs actions locally.\n\n\nABOUT THE INTERNSHIP\n\nThis is an evergreen opening. We review applications on an ongoing basis. Internships and co-ops last 3-9 months, depending on your school and co-op program.\n\n \n\nShow us that you can learn something difficult, finish a working version, and improve it when the first approach fails. Prior production ownership is not required. You should be able to explain your project’s hardest bug, limits, and your contribution.\n\n\nWORK YOU MIGHT TAKE ON\n\n - CI/CD and builds: Improve a GitHub Actions workflow, investigate a flaky test, reduce runner queue time, or fix a build-cache miss. Measure the effect on build time and reliability.\n\n - Release pipelines: Automate artifact publishing, staging checks, release promotion, or rollback verification. Make it possible to trace a running version back to its source and build.\n\n - Observability: Instrument a service and connect its logs, traces, metrics, and errors using consistent request, resource, and release identifiers. Build a dashboard or alert that helps an engineer identify a cause and take action.\n\n - Efficient ingestion: Improve telemetry collection, batching, buffering, or filtering. Measure ingestion delay, dropped events, and resource use so collecting more useful data stays affordable.\n\nFinish with tested changes, documentation, and evidence that the workflow is faster, more reliable, or easier to diagnose.\n\n\nWHAT WE LOOK FOR\n\nYou can write and debug software in Python, TypeScript, Go, Rust, or a similar language, and work comfortably with Git and Linux. Show us a CI workflow, release pipeline, developer tool, or observability project you built or improved. Coursework, research, open source, and independent projects count.\n\n \n\nExperience with GitHub Actions, build systems, release automation, or logs and observability is especially useful. Grafana, Datadog, Sentry, OpenTelemetry, and similar tools are relevant. Explain how you used the data to diagnose a problem or improve a decision. Containers, Kubernetes, and infrastructure as code are useful supporting skills.\n\n \n\nExperience at a big tech company or on another large, fast-moving codebase is a plus, not a requirement. We value what it taught you about code review, shared tooling, release discipline, and making changes other engineers can trust.\n\n \n\nYou understand when to use unit, integration, end-to-end, and property-based tests, and what each can and cannot establish. You choose efficient ways to verify a change, test invariants and failure cases, and make failures reproducible. Experience with formal verification or model checking is a plus.\n\n \n\nWhen stuck, you narrow the problem, read source or documentation, and run an informative experiment. You ask for help with evidence, act on feedback, and finish the work.\n\n \n\nYou can use AI tools. You must understand, test, and correct the code you submit.\n\n \n\nWe evaluate your work relative to your experience and opportunities. A degree or particular employer is not required.\n\n\nTHIS INTERNSHIP MAY BE A POOR FIT IF\n\n - You want to configure tools without understanding the workflows and failure modes they support.\n\n - You need every next step supplied before investigating a failed build, release, or missing signal.\n\n - You call a pipeline or dashboard finished without checking whether another engineer can use it to ship or diagnose a problem.\n\n\nLOGISTICS\n\n40 hours per week, five days onsite in San Francisco. Meals and office benefits included. Relocation and visa support may be considered individually. Strong interns may be considered for full-time roles.\n\n\nSHOW US YOUR WORK\n\nShow us a build or release workflow, developer tool, or observability project you improved, and a difficult problem you investigated. They can come from the same project. Use existing work.\n\n - Work: Show the code, demo, design, or result. Explain what you personally owned, what you reused, and one decision that made the result better or simpler.\n\n - Investigation: Describe the symptom, your first explanation, the evidence that changed your thinking, and how you established the result. Include the workload or users involved and any important limitations.\n\n - Engineering judgment: Link a public PR or commit, by you or anyone else, that you find interesting. Explain why it is an example of quality software engineering in the context in which it was written.\n\n - Writing: Share one piece of writing you care about as a separate, required sample. Any medium or length is welcome. Tell us why you wrote it, who it was for, and what you wanted to communicate. Looking back, what works well and what would you change? We care about the quality of your thinking and writing, and your reflection on the work. Link it or paste a redacted excerpt. Explain your contribution and any coauthors or AI assistance.\n\nEmployment, open source, research, coursework, and independent projects all count. Links to your technical work or existing demos are optional but highly recommended so we can evaluate your body of work. Redacted excerpts are welcome for private work.\n\n \n\nTell us which problem in this role you want to own and why.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/dedalus-labs/fab1accf-2b21-453b-869f-a08759fa605c/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where are you currently based?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please share links to your most relevant technical work.",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Tell us about one piece of work you completed and a difficult problem you investigated.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Comments or additional info?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Share one piece of your best writing.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why this role at Dedalus?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please confirm before submitting.",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "I chose this role and personally reviewed this application. It accurately describes my own work and writing, with any coauthors or AI assistance disclosed. This is an intentional application, not an automated mass submission."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "When can you work onsite in San Francisco?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which public PR or commit stands out to you as an example of quality software engineering, and why?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 9,
+  "fetched_at": "2026-11-24T16:34:01Z"
+ },
+ "output_resume": "builder/older/resumes/dedalus-labs-inc--platform-engineer-intern-co-op--80a1680b.docx",
+ "output_status": "builder/older/status/dedalus-labs-inc--platform-engineer-intern-co-op--80a1680b.json",
+ "output_answers": "builder/older/answers/dedalus-labs-inc--platform-engineer-intern-co-op--80a1680b.json",
+ "output_cover_letter": "builder/older/cover_letters/dedalus-labs-inc--platform-engineer-intern-co-op--80a1680b.docx",
+ "job_link": "https://jobs.ashbyhq.com/dedalus-labs/fab1accf-2b21-453b-869f-a08759fa605c",
+ "apply_link": "https://jobs.ashbyhq.com/dedalus-labs/fab1accf-2b21-453b-869f-a08759fa605c/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Where are you currently based?",
+  "[ANSWER, optional] Please share links to your most relevant technical work.",
+  "[ANSWER, required] Tell us about one piece of work you completed and a difficult problem you investigated.",
+  "[ANSWER, optional] Comments or additional info?",
+  "[ANSWER, required] Share one piece of your best writing.",
+  "[ANSWER, required] Why this role at Dedalus?",
+  "[ANSWER, required] Please confirm before submitting.  (options: I chose this role and personally reviewed this application. It accurately describes my own work and writing, with any coauthors or AI assistance disclosed. This is an intentional application, not an automated mass submission.)",
+  "[ANSWER, required] When can you work onsite in San Francisco?",
+  "[ANSWER, required] Which public PR or commit stands out to you as an example of quality software engineering, and why?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] LinkedIn URL",
+  "[PROFILE, required] Resume"
+ ]
+}

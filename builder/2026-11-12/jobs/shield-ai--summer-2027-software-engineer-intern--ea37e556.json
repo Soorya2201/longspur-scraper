@@ -1,0 +1,537 @@
+{
+ "job_id": "shield-ai--summer-2027-software-engineer-intern--ea37e556",
+ "date_folder": "2026-11-12",
+ "key": "ashby:db04c516-d21a-449c-8bfd-1cf830eafb5a",
+ "company": "Shield AI",
+ "title": "Summer 2027 - Software Engineer Intern",
+ "url": "https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 78,
+ "priority_company": false,
+ "locations": [
+  "San Diego, CA, US",
+  "San Diego, California",
+  "Dallas, TX, US",
+  "Seattle, WA, US",
+  "Arlington, VA, US"
+ ],
+ "location_tier": "ca",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "algorithms",
+  "c",
+  "c++",
+  "data pipelines",
+  "databases",
+  "deep learning",
+  "distributed systems",
+  "embedded",
+  "full stack",
+  "git",
+  "java",
+  "javascript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-12T19:43:32Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "Shield AI is a venture-backed defense-tech company with the mission of protecting service members and civilians with intelligent systems. Its products include Hivemind autonomy software, V-BAT and X-BAT aircraft, and Aechelon simulation and synthetic reality technologies. With offices and facilities across the U.S., Europe, the Middle East, and Asia-Pacific, Shield AI’s technology actively supports operations worldwide. For more information, visit www.shield.ai https://shield.ai/. Follow Shield AI on LinkedIn https://www.linkedin.com/company/shield-ai, X https://x.com/shieldaitech, Instagram https://www.instagram.com/shield_ai, and YouTube https://www.youtube.com/@Shield_AI. \n\n \n\nOur Summer Internship program is a wonderful opportunity for Fall and Spring graduates to immerse themselves in an innovative and mission driven culture. Our paid internship program will provide you with hands on mentorship, an opportunity to add real contribution to our company via your internship project, and a possible job offer at the end. You will have the chance to make lifelong friendships, expand your network, and learn all about what it's like to work in a high-growth, fast scaling tech unicorn. You'll take part in company sponsored events and enjoy exploring a new city. Read on below to learn more about this unique internship!\n\n \n \n \n\nAbout the Role\n\n - Shield AI's Software Development Engineer Intern program spans engineers who design, build, and test the code that powers our autonomous systems — from user-facing applications and embedded flight software to machine learning models and the underlying systems platforms that tie it all together. Over 10–12 weeks, interns work alongside full-time engineers to analyze requirements, write and debug production-quality code, and ship a real feature or capability using our standard Agile development practices.\n\n - Example Intern Projects\n   \n   - Applications: Build a new feature or internal tool (web, mobile, or desktop) that streamlines a mission-planning or fleet-management workflow.\n   \n   - Firmware/Embedded: Develop and debug embedded C/C++ code for a flight controller or sensor module, including bring-up and hardware-in-the-loop testing.\n   \n   - Machine Learning: Train, evaluate, and integrate a perception or decision-making model (e.g., object detection, sensor fusion) into an autonomy pipeline.\n   \n   - Systems Development: Extend a platform tool, API, or data pipeline that supports autonomy software, simulation, or cloud infrastructure.\n\nRequired Qualifications\n\n - \n\n - Currently pursuing a Bachelor's or Master's degree in Computer Science, Computer Engineering, Electrical Engineering, or a related technical field\n\n - Proficiency in at least one modern programming language (e.g., C, C++, Python, Java, or JavaScript)\n\n - Solid foundation in data structures, algorithms, and software design principles\n\n - Experience writing, testing, and debugging code, whether through coursework, personal projects, or prior internships\n\n - Familiarity with version control (e.g., Git) and collaborative development workflows\n\n - Strong analytical and problem-solving skills, with the ability to break down ambiguous requirements into working code\n\n - Effective written and verbal communication skills and the ability to work collaboratively in a team environment\n\nPreferred Qualifications\n\n - \n\n - Exposure to mobile or web application frameworks and full-stack development\n\n - Hands-on experience with embedded systems, microcontrollers, real-time operating systems, or assembly-level debugging\n\n - Coursework or projects involving machine learning, statistics, probability theory, or deep learning frameworks (e.g., PyTorch, TensorFlow)\n\n - Experience with cloud platforms, databases, networking, or distributed systems\n\n - Familiarity with Agile/Scrum development methodologies\n\n - Prior internship, research, or club/competition experience in robotics, autonomy, or aerospace applications\n\n - Interest in or exposure to the defense, aerospace, or autonomous systems industry\n\n \n\n#intern\n\n \n\nShield AI is proud to offer competitive pay and a housing stipend for qualified hires. While our People Experience team provides resources and assistance, interns are responsible to find their own housing and travel to and from their office location.\n\n \n\n###\n\n \n\nShield AI is proud to be an equal opportunity workplace and is an affirmative action employer. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, marital status, disability, gender identity or Veteran status. If you have a disability or special need that requires accommodation, please let us know. ",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current company",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current location",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Additional information",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which location are you applying for?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Twitter",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Portfolio",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Other",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you authorized to work in the United States?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you require sponsorship for employment now or in the future?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If yes, what type of sponsorship?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This position may require access to information and technology that is subject to export controls, such as EAR. Are you any of the following?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "A United States Citizen",
+     "A lawful permanent resident of the United States (i.e. Greencard holder)",
+     "A protected individual",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you selected \"A protected Individual\" OR \"Other\" to the above question, please explain further.",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please state your full legal name:",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Campus visit",
+     "LinkedIn Post",
+     "LinkedIn Sponsored Job/Ad",
+     "Industry Conference",
+     "Twitter/X",
+     "Instagram",
+     "Referral",
+     "Handshake",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If  \"Industry Conference\" or \"Other,\" please provide more details:",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Shield AI provides technology, services, and support to the United States military and allied forces with their various missions. If selected for employment with Shield AI, your contributions will directly relate to and/or support these missions.  Are there any reasons why you would not be able to fully contribute in support of the U.S. military and allied forces?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "(Optional) If you selected other or would like to expand on the above, feel free to do so below:",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If you are currently enrolled in or have graduated from a university within the past 24 months, what is your current or final GPA?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "4.0",
+     "3.5 - 3.9",
+     "3.0 - 3.4",
+     "2.5 - 2.9",
+     "Below 2.5"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Optional Comments on GPA",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current school or university:",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What degree are you currently pursuing?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Associate degree",
+     "Bachelor’s degree",
+     "Master’s degree",
+     "PhD or other doctoral degree",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you selected Other, please specify below:",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When did you begin your current degree program? Please answer in MM/YYYY format (e.g. 08/2022)",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When do you expect to complete your current degree program? Please answer in MM/YYYY format (e.g. 08/2022)",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which degrees have you already completed, if any? Select all that apply.",
+    "required": false,
+    "type": "MultiValueSelect",
+    "options": [
+     "I have not yet completed a degree",
+     "Associate degree",
+     "Bachelor’s degree",
+     "Master’s degree",
+     "PhD or other doctoral degree",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you selected Other, please specify below:",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you a member of any of the following student groups?",
+    "required": false,
+    "type": "MultiValueSelect",
+    "options": [
+     "Autonomous Vehicles",
+     "Aero Club",
+     "Engineering Affinity Group",
+     "Hackathons",
+     "Hyperloop",
+     "Motorsport Competitions",
+     "Robotics Club",
+     "Rocket Club",
+     "Other student groups"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you selected Other above, please specify below:",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about your two strongest technical accomplishments from school or past internships. Choose examples that best showcase your technical depth and make the case for why you'd be a great fit at Shield AI.",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Shield AI's mission is to protect service members and civilians with intelligent systems, and our values center on doing what honor dictates, leading as a servant, and pursuing excellence. Which of these resonates most with you, and how has it shown up in your own work, studies, or life experiences?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which of our office(s) would you be willing to work from/relocate to? Select all that apply",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Crystal City, Virginia (Washington DC Metro Area)",
+     "Frisco, Texas (Dallas Metro Area)",
+     "San Diego, California (San Diego Metro Area)",
+     "Seattle, Washington (Seattle Metro Area)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you're interested in software development roles, please breifly describe your C++ experience",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This position may require access to information and technology that is subject to export controls, such as EAR. Are you any of the following?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "A United States Citizen",
+     "A lawful permanent resident of the United States (i.e. Greencard holder)",
+     "A protected individual",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you selected \"A protected Individual\" OR \"Other\" to the above question, please explain further.",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you require sponsorship for employment now or in the future?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If yes, what type of sponsorship?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If \"Industry Conference\" or \"Other,\" please provide more details:",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Student Group/Club Membership",
+    "required": false,
+    "type": "MultiValueSelect",
+    "options": [
+     "Autonomous Vehicles",
+     "Aero Club",
+     "Engineering Affinity Group",
+     "Hackathons",
+     "Hyperloop",
+     "Motorsport Competitions",
+     "Robotics Club",
+     "Rocket Club",
+     "Other student groups"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you selected Other above, please specify below:",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Technical Accomplishments - School/Internships",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Values",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Preferred Work Location",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "San Diego, CA",
+     "San Mateo, CA",
+     "Frisco, TX",
+     "Arlington, VA",
+     "Seattle, WA"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 39,
+  "fetched_at": "2026-11-24T16:02:27Z"
+ },
+ "output_resume": "builder/2026-11-12/resumes/shield-ai--summer-2027-software-engineer-intern--ea37e556.docx",
+ "output_status": "builder/2026-11-12/status/shield-ai--summer-2027-software-engineer-intern--ea37e556.json",
+ "output_answers": "builder/2026-11-12/answers/shield-ai--summer-2027-software-engineer-intern--ea37e556.json",
+ "output_cover_letter": "builder/2026-11-12/cover_letters/shield-ai--summer-2027-software-engineer-intern--ea37e556.docx",
+ "job_link": "https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a",
+ "apply_link": "https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a/application",
+ "company_size": "large",
+ "company_size_basis": "686 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (686 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Additional information",
+  "[ANSWER, optional] Which location are you applying for?",
+  "[ANSWER, optional] Other",
+  "[ANSWER, required] Are you authorized to work in the United States?  (options: Yes | No)",
+  "[ANSWER, required] Will you require sponsorship for employment now or in the future?  (options: Yes | No)",
+  "[ANSWER, optional] If yes, what type of sponsorship?",
+  "[ANSWER, required] This position may require access to information and technology that is subject to export controls, such as EAR. Are you any of the following?  (options: A United States Citizen | A lawful permanent resident of the United States (i.e. Greencard holder) | A protected individual | Other)",
+  "[ANSWER, optional] If you selected \"A protected Individual\" OR \"Other\" to the above question, please explain further.",
+  "[ANSWER, required] Please state your full legal name:",
+  "[ANSWER, required] How did you hear about us?  (options: Campus visit | LinkedIn Post | LinkedIn Sponsored Job/Ad | Industry Conference | Twitter/X | Instagram | Referral | Handshake | Other)",
+  "[ANSWER, optional] If  \"Industry Conference\" or \"Other,\" please provide more details:",
+  "[ANSWER, required] Shield AI provides technology, services, and support to the United States military and allied forces with their various missions. If selected for employment with Shield AI, your contributions will directly relate to and/or support these missions.  Are there any reasons why you would not be able to fully contribute in support of the U.S. military and allied forces?  (options: Yes | No | Other)",
+  "[ANSWER, optional] (Optional) If you selected other or would like to expand on the above, feel free to do so below:",
+  "[ANSWER, required] If you are currently enrolled in or have graduated from a university within the past 24 months, what is your current or final GPA?  (options: 4.0 | 3.5 - 3.9 | 3.0 - 3.4 | 2.5 - 2.9 | Below 2.5)",
+  "[ANSWER, optional] Optional Comments on GPA",
+  "[ANSWER, required] Current school or university:",
+  "[ANSWER, required] What degree are you currently pursuing?  (options: Associate degree | Bachelor’s degree | Master’s degree | PhD or other doctoral degree | Other)",
+  "[ANSWER, required] If you selected Other, please specify below:",
+  "[ANSWER, required] When did you begin your current degree program? Please answer in MM/YYYY format (e.g. 08/2022)",
+  "[ANSWER, required] When do you expect to complete your current degree program? Please answer in MM/YYYY format (e.g. 08/2022)",
+  "[ANSWER, optional] Which degrees have you already completed, if any? Select all that apply.  (options: I have not yet completed a degree | Associate degree | Bachelor’s degree | Master’s degree | PhD or other doctoral degree | Other)",
+  "[ANSWER, optional] If you selected Other, please specify below:",
+  "[ANSWER, optional] Are you a member of any of the following student groups?  (options: Autonomous Vehicles | Aero Club | Engineering Affinity Group | Hackathons | Hyperloop | Motorsport Competitions | Robotics Club | Rocket Club | Other student groups)",
+  "[ANSWER, optional] If you selected Other above, please specify below:",
+  "[ANSWER, optional] Tell us about your two strongest technical accomplishments from school or past internships. Choose examples that best showcase your technical depth and make the case for why you'd be a great fit at Shield AI.",
+  "[ANSWER, optional] Shield AI's mission is to protect service members and civilians with intelligent systems, and our values center on doing what honor dictates, leading as a servant, and pursuing excellence. Which of these resonates most with you, and how has it shown up in your own work, studies, or life experiences?",
+  "[ANSWER, required] Which of our office(s) would you be willing to work from/relocate to? Select all that apply  (options: Crystal City, Virginia (Washington DC Metro Area) | Frisco, Texas (Dallas Metro Area) | San Diego, California (San Diego Metro Area) | Seattle, Washington (Seattle Metro Area))",
+  "[ANSWER, optional] If you're interested in software development roles, please breifly describe your C++ experience",
+  "[ANSWER, required] This position may require access to information and technology that is subject to export controls, such as EAR. Are you any of the following?  (options: A United States Citizen | A lawful permanent resident of the United States (i.e. Greencard holder) | A protected individual | Other)",
+  "[ANSWER, optional] If you selected \"A protected Individual\" OR \"Other\" to the above question, please explain further.",
+  "[ANSWER, required] Are you authorized to work in the United States?",
+  "[ANSWER, required] Will you require sponsorship for employment now or in the future?",
+  "[ANSWER, optional] If yes, what type of sponsorship?",
+  "[ANSWER, optional] If \"Industry Conference\" or \"Other,\" please provide more details:",
+  "[ANSWER, optional] Student Group/Club Membership  (options: Autonomous Vehicles | Aero Club | Engineering Affinity Group | Hackathons | Hyperloop | Motorsport Competitions | Robotics Club | Rocket Club | Other student groups)",
+  "[ANSWER, optional] If you selected Other above, please specify below:",
+  "[ANSWER, optional] Technical Accomplishments - School/Internships",
+  "[ANSWER, optional] Values",
+  "[ANSWER, required] Preferred Work Location  (options: San Diego, CA | San Mateo, CA | Frisco, TX | Arlington, VA | Seattle, WA)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Current company",
+  "[PROFILE, optional] Current location",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Twitter",
+  "[PROFILE, optional] GitHub",
+  "[PROFILE, optional] Portfolio"
+ ]
+}

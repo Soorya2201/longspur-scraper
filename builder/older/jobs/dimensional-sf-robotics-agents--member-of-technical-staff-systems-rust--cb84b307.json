@@ -1,0 +1,96 @@
+{
+ "job_id": "dimensional-sf-robotics-agents--member-of-technical-staff-systems-rust--cb84b307",
+ "date_folder": "older",
+ "key": "ashby:6ac27ba8-2db8-45b8-ae95-e288466b4fbd",
+ "company": "Dimensional (SF robotics/agents startup)",
+ "title": "Member of Technical Staff – Systems (Rust)",
+ "url": "https://jobs.ashbyhq.com/dimensional/6ac27ba8-2db8-45b8-ae95-e288466b4fbd",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 80,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California",
+  "Shenzhen"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "algorithms",
+  "embedded",
+  "perception",
+  "robotics",
+  "rust",
+  "system design",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-03-30T23:06:56Z",
+ "first_seen": "2026-11-24T15:05:59Z",
+ "job_description": "About Dimensional\n\nDimensional is building the foundation for physical intelligence in general-purpose robotics. We develop a unified framework that enables robots to perceive, reason, learn, and act across diverse real-world environments and embodiments. Dimensional’s mission is to make physical intelligence programmable, scalable, and accessible -- accelerating the development of generalist robots that can adapt, learn, and perform reliably in the real world.\n\nOur platform sits between robot hardware and AI models, providing a modular, composable architecture for training and deploying robotic intelligence at scale. By abstracting hardware differences and standardizing core capabilities—such as perception, spatial understanding, decision-making, and control—Dimensional allows developers and partners to build, transfer, and operate robotic skills efficiently across platforms.\n\n\n\nAbout This Role\n\nWe're looking for an engineer with deep Rust expertise and strong algorithmic fundamentals to work on performance-critical systems. You'll build the low-level infrastructure that powers real-time robotic perception, planning, and control.\n\nCore Responsibilities\n\n - Design and implement high-performance systems components in Rust.\n\n - Build and optimize data structures, algorithms, and computational pipelines for real-time robotics workloads.\n\n - Own performance-critical paths across the platform, from sensor processing to motion planning.\n\n - Contribute to the design of safe, concurrent systems that run reliably on embedded and edge hardware.\n\n - Collaborate with robotics and infrastructure teams to deliver integrated, production-quality solutions.\n\nWhat We Look For\n\n - Strong Rust experience in production environments.\n\n - Deep understanding of algorithms, data structures, and computational complexity.\n\n - Experience with systems programming -- memory management, concurrency, real-time constraints.\n\n - Ability to reason about performance at the hardware level (cache behavior, SIMD, memory layout).\n\n - Track record of shipping reliable, well-tested systems code.\n\nPreferred Qualifications\n\n - Contributions to notable Rust open-source projects.\n\n - Experience with robotics, real-time systems, or embedded platforms.\n\n - Background in competitive programming or algorithmic problem-solving.\n\n\n\nDimensional is an equal opportunity employer committed to diversity and inclusion, supporting all applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, Veteran status, or other legally protected characteristics.\n\n \n\nAt Dimensional, accessibility is a fundamental human right. By welcoming diverse perspectives, we help you build a career where you feel you belong.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/dimensional/6ac27ba8-2db8-45b8-ae95-e288466b4fbd/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred Location",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "San Francisco",
+     "Shenzhen",
+     "Open to both"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-11-24T15:07:01Z"
+ },
+ "output_resume": "builder/older/resumes/dimensional-sf-robotics-agents--member-of-technical-staff-systems-rust--cb84b307.docx",
+ "output_status": "builder/older/status/dimensional-sf-robotics-agents--member-of-technical-staff-systems-rust--cb84b307.json",
+ "output_answers": "builder/older/answers/dimensional-sf-robotics-agents--member-of-technical-staff-systems-rust--cb84b307.json",
+ "output_cover_letter": "builder/older/cover_letters/dimensional-sf-robotics-agents--member-of-technical-staff-systems-rust--cb84b307.docx",
+ "job_link": "https://jobs.ashbyhq.com/dimensional/6ac27ba8-2db8-45b8-ae95-e288466b4fbd",
+ "apply_link": "https://jobs.ashbyhq.com/dimensional/6ac27ba8-2db8-45b8-ae95-e288466b4fbd/application",
+ "company_size": "small",
+ "company_size_basis": "12 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (12 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Preferred Location  (options: San Francisco | Shenzhen | Open to both)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

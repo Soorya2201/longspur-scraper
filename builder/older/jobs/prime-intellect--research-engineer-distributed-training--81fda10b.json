@@ -1,0 +1,143 @@
+{
+ "job_id": "prime-intellect--research-engineer-distributed-training--81fda10b",
+ "date_folder": "older",
+ "key": "ashby:8bd52610-175c-42a7-a7cd-b29c45f9d305",
+ "company": "Prime Intellect",
+ "title": "Research Engineer - Distributed Training",
+ "url": "https://jobs.ashbyhq.com/PrimeIntellect/8bd52610-175c-42a7-a7cd-b29c45f9d305",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 86,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California",
+  "Remote"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "compilers",
+  "cuda",
+  "distributed training",
+  "evaluation",
+  "full stack",
+  "git",
+  "gpu",
+  "langchain",
+  "machine learning",
+  "mlops",
+  "networking"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-07-08T18:43:34Z",
+ "first_seen": "2026-10-15T23:57:31Z",
+ "job_description": "OWN YOUR INTELLIGENCE\n\n \n\nPrime Intellect is building the open superintelligence stack: the infrastructure frontier AI labs build internally, made available to every ambitious AI team.\n\n \n\nOur platform, Lab, unifies compute, environments, evaluations, secure sandboxes, high-performance training, and deployment into one full-stack system for post-training at frontier scale - from SFT and RL to tool use, agent workflows, and continuously improving production models. We are building open frontier AI: open-source models trained end to end for long-horizon tasks like autonomous research, and the full-stack platform our own research team uses to build them. The next generation of AI companies, enterprises, and research teams do not just need more GPUs. They need the ability to turn their own workflows, tools, data, and feedback loops into superintelligence they own.\n\nWe train open frontier models and ship the same stack to our customers. Its spans the full stack of training, deploying and continuously improving models — compute, large-scale RL, environments, sandboxes, evals, and deployment.\n\n \n\nPrime Intellect has raised $150M in total funding from Founders Fund, Radical Ventures, NVIDIA, and exceptional AI, infrastructure, and enterprise operators — including Andrej Karpathy, Dwarkesh Patel, and leaders and founders from Ramp, Perplexity, Harvey, Mercor, Zapier, Datadog, Semianalysis, Cognition, OpenAI, Thinking Machines, Together AI, SemiAnalysis, LangChain, Browserbase, Cloudflare, Sierra, Databricks, Airbnb, OpenRouter, Standard Intelligence, Fleet, Core Auto, and more. We are looking for people who want to build at the intersection of frontier research, real infrastructure, and go-to-market for a category that does not fully exist yet.\n\n \n\n\nROLE IMPACT\n\nBuild and optimize the distributed training infrastructure behind our pre-training and large-scale RL training workloads by contributing to our prime-rl https://github.com/PrimeIntellect-ai/prime-rl framework.\n\n\nRESPONSIBILITIES\n\n - Build and optimize the distributed training infrastructure behind our pre-training and large-scale RL training workloads by contributing to our prime-rl https://github.com/PrimeIntellect-ai/prime-rl framework.\n\n - Improve end-to-end training efficiency across compute, memory, networking, and scheduling layers.\n\n - Design and implement low-level performance optimizations, including kernels, communication paths, and runtime improvements.\n\n - Work on distributed training systems spanning data, tensor, and pipeline parallel workloads.\n\n - Help shape the architecture of our RL training stack, including async rollout and post-training systems.\n\n - Contribute to open-source libraries and internal infrastructure used for frontier-scale model training.\n\n - Collaborate closely with researchers and infrastructure engineers to translate bottlenecks into concrete systems improvements.\n\n - Stay at the frontier of training systems, inference systems, compiler/runtime tooling, and hardware-aware optimization techniques.\n\n\nREQUIREMENTS\n\n - Strong systems engineering experience in AI/ML infrastructure, especially around large-scale model training or inference.\n\n - Deep familiarity with PyTorch and distributed training frameworks such as PyTorch Distributed, DeepSpeed, FSDP, Megatron, vLLM, Ray, or related tooling.\n\n - Experience optimizing training performance across kernels, memory movement, communication overhead, or parallelization strategy.\n\n - Hands-on experience with large-scale training techniques including data parallelism, tensor parallelism, and pipeline parallelism.\n\n - Strong understanding of GPU architecture, profiling, and performance debugging.\n\n - Ability to identify bottlenecks across the stack and drive improvements from first principles.\n\n - Comfort working in a fast-moving environment with ambiguous problems and high ownership.\n\nEspecially Exciting (optional)\n\n - Experience writing or optimizing CUDA / Triton kernels.\n\n - Experience with compiler or runtime optimization for ML systems.\n\n - Experience working on RL training infrastructure, rollout systems, or asynchronous training pipelines.\n\n - Experience with multi-node GPU clusters and high-performance networking.\n\n - Contributions to open-source ML systems or infrastructure projects.\n\n - Interest in publishing technical work or sharing insights through engineering blogs and technical writing.\n\n\nWORK ARRANGEMENT\n\n - Flexible work arrangements, with the option to work remotely or in-person at our offices in San Francisco.\n\n\nBENEFITS AND PERKS\n\n - Cash Compensation Range of $150-350k, including equity incentives, aligning your success with the growth and impact of Prime Intellect.\n\n - Full medical, dental and vision coverage for employees and dependents.\n\n - Flexible PTO.\n\n - $200/month health and wellness benefit.\n\n - Visa sponsorship and relocation assistance for international candidates.\n\n - Professional development budget for courses and conferences.\n\n - Quarterly team off-sites, hackathons, conferences and learning opportunities.\n\n - Company-covered meals when working from our San Francisco office.\n\nIf you’re excited about building the systems foundation for frontier-scale training and open superintelligence, we’d love to hear from you.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/PrimeIntellect/8bd52610-175c-42a7-a7cd-b29c45f9d305/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Tell us about (or post links to) cool things you've built",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What do you optimize for in life?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why are you interested in joining Prime Intellect?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where  are you based?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you open to (sponsored) relocation to SF?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Personal Site / LinkedIn / Github / X",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Personal Site / LinkedIn / Github / X (2)",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-11-27T13:17:05Z"
+ },
+ "output_resume": "builder/older/resumes/prime-intellect--research-engineer-distributed-training--81fda10b.docx",
+ "output_status": "builder/older/status/prime-intellect--research-engineer-distributed-training--81fda10b.json",
+ "output_answers": "builder/older/answers/prime-intellect--research-engineer-distributed-training--81fda10b.json",
+ "output_cover_letter": "builder/older/cover_letters/prime-intellect--research-engineer-distributed-training--81fda10b.docx",
+ "job_link": "https://jobs.ashbyhq.com/PrimeIntellect/8bd52610-175c-42a7-a7cd-b29c45f9d305",
+ "apply_link": "https://jobs.ashbyhq.com/PrimeIntellect/8bd52610-175c-42a7-a7cd-b29c45f9d305/application",
+ "company_size": "small",
+ "company_size_basis": "35 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (35 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Tell us about (or post links to) cool things you've built",
+  "[ANSWER, optional] What do you optimize for in life?",
+  "[ANSWER, optional] Why are you interested in joining Prime Intellect?",
+  "[ANSWER, optional] Where  are you based?",
+  "[ANSWER, optional] Are you open to (sponsored) relocation to SF?",
+  "[ANSWER, optional] Personal Site / LinkedIn / Github / X",
+  "[ANSWER, optional] Personal Site / LinkedIn / Github / X (2)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

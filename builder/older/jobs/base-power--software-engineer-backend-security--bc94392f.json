@@ -1,0 +1,180 @@
+{
+ "job_id": "base-power--software-engineer-backend-security--bc94392f",
+ "date_folder": "older",
+ "key": "ashby:3fea4f0f-4ff4-434a-8df7-53dc247a61b4",
+ "company": "Base Power",
+ "title": "Software Engineer, Backend - Security",
+ "url": "https://jobs.ashbyhq.com/base-power/3fea4f0f-4ff4-434a-8df7-53dc247a61b4",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 75,
+ "priority_company": false,
+ "locations": [
+  "Austin, TX",
+  "Austin, Texas"
+ ],
+ "location_tier": "tx",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "backend",
+  "gcp",
+  "java",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-08T23:49:11Z",
+ "first_seen": "2026-11-09T20:24:40Z",
+ "job_description": "ABOUT BASE\n\nBase is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system. We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time.\n\n\n\n\nABOUT THE ROLE\n\nWe are seeking Software Engineers to build the Identity Provider and Authorization platform that decides who — and what — can access Base's systems.\n\nBase runs on a growing mix of internal apps, cloud infrastructure, and machines that all need to authenticate and authorize safely: employees signing into AWS and GCP, services talking to each other, and devices proving their own identity in the field. This role will own the platform layer that turns fragmented, ad hoc access into a single, auditable identity system.\n\nYou will design the core primitives for identity and access: workforce SSO, cloud federation, entitlements-as-code, and workload identity backed by a governed PKI. The ideal candidate is a hands-on engineer who takes security-critical systems seriously, moves fast without cutting corners on least privilege, and can turn a still-forming scope into durable infrastructure other engineers build on.\n\n\n\n\nWHAT YOU'LL DO\n\n - Build and operate Okta as Base's workforce identity provider — SSO, SAML/OIDC app integrations, SCIM provisioning, and joiner/mover/leaver lifecycle automation.\n\n - Design authentication policy (MFA, device assurance) and authorization primitives (RBAC, least-privilege role catalog, break-glass access) that other teams can safely build on.\n\n - Federate cloud access through AWS IAM Identity Center and GCP Workforce Identity Federation, replacing long-lived IAM users and service-account keys with short-lived credentials.\n\n - Define and maintain entitlements-as-code: every role, group mapping, and access grant lives in the GitOps monorepo as a reviewable pull request.\n\n - Build workload and headless identity infrastructure — private CA/PKI, AWS Roles Anywhere, GCP WIF-X509, and hardware-backed key custody (Secure Enclave, TPM, YubiKey).\n\n - Define Identity Assurance Level requirements, per NIST SP 800-63-3, for internal, partner, and service-to-service access.\n\n - Partner with IT, security, and application teams to keep identity, groups, and tokens as the shared foundation, while apps continue to own their own authorization business logic.\n\n\n\n\nWHAT YOU'LL BRING\n\n - Strong backend engineering experience in Go, Java, or a similar systems language.\n\n - Experience designing or operating identity systems — SSO/IdP, authn/authz, entitlements, or workload identity.\n\n - Working knowledge of OIDC, SAML, and SCIM, and judgment about when to use each.\n\n - Comfort with cryptographic identity primitives — PKI, mTLS, or hardware-backed keys.\n\n - High ownership, clear communication, and comfort making durable technical decisions in ambiguous, fast-moving environments, including scope that's still being defined.\n\n\n\n\nABOUT THE TEAM\n\nThe Identity Provider and Authorization team decides who — and what — can access Base's systems. We build and operate the workforce identity provider, federate access to cloud and internal infrastructure, define entitlements as code, and issue workload identity from a single governed PKI.\n\nOur scope spans internal and partner access today, with customer-facing (CIAM) and fine-grained ABAC still being scoped, plus the service-to-service and headless identity that keeps Base's growing fleet of software and devices secure. Application teams own their own authorization business logic — we supply the identity, groups, and tokens they build on.\n\nThis is a rare opportunity to build the identity layer for one of the fastest-scaling energy companies in the country, from close to zero.\n\n\n\nPlease note: Base is a startup, which means priorities shift and evolve quickly. Your role may expand or change based on the needs of the business at any given time, so the responsibilities listed may not be exhaustive.\n\n\n\n\nOUR VALUES\n\n - First Principles Thinking: Question assumptions. Principles > rules.\n\n - Operate at Base Pace: Focus on what matters, act quickly, and learn by doing.\n\n - Give & Get Feedback: Be direct, be humble, and maintain a growth mindset.\n\n - Everyone’s an Owner: Follow through on commitments and own results.\n\n - Strong Opinions, Loosely Held: Drive clarity and make calls with imperfect information.\n\n - Committed to the Mission: Rebuilding the grid is a big challenge. We work hard because we care deeply about the impact we’re creating. We work in-person. It’s not a 9-to-5. We are all-in.\n\n - Fun & Optimism Coexist with Grit: Collaboration and celebration coincide with the intensity of building real things.\n   \n   \n\n\nDO THE BEST WORK OF YOUR LIFE AT BASE.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/base-power/3fea4f0f-4ff4-434a-8df7-53dc247a61b4/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Tell us why you're a good fit for this position.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This role is fully in-office, five days a week. Are you able to meet this requirement, and/or are you open to relocating to meet this requirement?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your earliest available start date?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the U.S.?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I am a U.S. citizen or permanent resident (Green Card holder)",
+     "I currently hold an H-1B visa and would need a transfer to Base",
+     "I hold a TN visa and can work for Base with a new employer petition, or I am a Canadian Citizen eligible for a TN1A visa under the USCMA",
+     "I am an Australian citizen and eligible for an E-3 visa",
+     "I currently hold OPT and will require H-1B sponsorship in the future",
+     "I currently hold STEM OPT and will require H-1B sponsorship in the future",
+     "I am authorized to work in the U.S. under CPT (Curricular Practical Training) for the duration of my academic program",
+     "I require initial H-1B sponsorship to work for Base now",
+     "I require another type of visa sponsorship to work for Base now",
+     "I am not currently authorized to work in the U.S."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about Base Power Company?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Base Power Company website",
+     "LinkedIn",
+     "Job Board (e.g., Indeed, Built In, AngelList, Handshake, 12Twenty, etc.)",
+     "Base employee or recruiter",
+     "Referral (friend, peer, professor, etc.)",
+     "Career fair or on-campus event",
+     "Social media (e.g., Instagram, Twitter, TikTok)",
+     "News article, podcast, or media mention",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you were referred to Base, please share the name of your referrer.",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-24T03:41:09Z"
+ },
+ "output_resume": "builder/older/resumes/base-power--software-engineer-backend-security--bc94392f.docx",
+ "output_status": "builder/older/status/base-power--software-engineer-backend-security--bc94392f.json",
+ "output_answers": "builder/older/answers/base-power--software-engineer-backend-security--bc94392f.json",
+ "output_cover_letter": "builder/older/cover_letters/base-power--software-engineer-backend-security--bc94392f.docx",
+ "job_link": "https://jobs.ashbyhq.com/base-power/3fea4f0f-4ff4-434a-8df7-53dc247a61b4",
+ "apply_link": "https://jobs.ashbyhq.com/base-power/3fea4f0f-4ff4-434a-8df7-53dc247a61b4/application",
+ "company_size": "mid",
+ "company_size_basis": "199 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (199 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Tell us why you're a good fit for this position.",
+  "[ANSWER, required] This role is fully in-office, five days a week. Are you able to meet this requirement, and/or are you open to relocating to meet this requirement?",
+  "[ANSWER, required] What is your earliest available start date?",
+  "[ANSWER, required] Are you legally authorized to work in the U.S.?  (options: I am a U.S. citizen or permanent resident (Green Card holder) | I currently hold an H-1B visa and would need a transfer to Base | I hold a TN visa and can work for Base with a new employer petition, or I am a Canadian Citizen eligible for a TN1A visa under the USCMA | I am an Australian citizen and eligible for an E-3 visa | I currently hold OPT and will require H-1B sponsorship in the future | I currently hold STEM OPT and will require H-1B sponsorship in the future | I am authorized to work in the U.S. under CPT (Curricular Practical Training) for the duration of my academic program | I require initial H-1B sponsorship to work for Base now | I require another type of visa sponsorship to work for Base now | I am not currently authorized to work in the U.S.)",
+  "[ANSWER, required] How did you hear about Base Power Company?  (options: Base Power Company website | LinkedIn | Job Board (e.g., Indeed, Built In, AngelList, Handshake, 12Twenty, etc.) | Base employee or recruiter | Referral (friend, peer, professor, etc.) | Career fair or on-campus event | Social media (e.g., Instagram, Twitter, TikTok) | News article, podcast, or media mention | Other)",
+  "[ANSWER, optional] If you were referred to Base, please share the name of your referrer.",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn Profile URL",
+  "[PROFILE, optional] Website",
+  "[PROFILE, required] Current Location"
+ ]
+}

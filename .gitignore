@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+data/cache/
+resume/_secret_resume.pdf
+~$*
+logs/
+*.log
+.env
+# This repo publishes only the scan's job queue (builder/<day>/jobs). The resume builder's outputs
+# (status, resumes, answers, cover letters) live in a private repo and never come here.
+builder/*/status/
+builder/*/resumes/
+builder/*/answers/
+builder/*/cover_letters/

@@ -1,0 +1,172 @@
+{
+ "job_id": "mecka--member-of-technical-staff-evals-data-quality--cc63ea9d",
+ "date_folder": "2026-11-19",
+ "key": "ashby:ea22bcb8-5911-4b05-9bd9-ef13afa94bdc",
+ "company": "Mecka",
+ "title": "Member of Technical Staff, Evals & Data Quality",
+ "url": "https://jobs.ashbyhq.com/mecka.ai/ea22bcb8-5911-4b05-9bd9-ef13afa94bdc",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "New York",
+  "Toronto GTA",
+  "New York, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "computer vision",
+  "evaluation",
+  "machine learning",
+  "python",
+  "robotics",
+  "statistics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "CA$140K – CA$200K • Multiple Ranges",
+ "posted_at": "2026-11-19T22:39:54Z",
+ "first_seen": "2026-11-20T03:36:18Z",
+ "job_description": "ABOUT MECKA AI\n\nMecka AI is building the data infrastructure layer for robotics and embodied AI.\nWe design and operate global systems for data capture, data labeling, and hardware-enabled workflows used by leading AI labs and robotics companies to train and validate humanoid and embodied AI systems.\nWe work closely with frontier robotics teams to bridge real-world data, simulation, learning-based systems, and deployed hardware.\n\n\nTHE ROLE\n\nWhen a robotics team trains on Mecka’s data, they need to trust what they’re getting. You’ll define what that trust rests on: the benchmarks, audits and quality standards behind every delivery. You’ll dig into the failures that averages hide, question results that look too good and make the call on whether data is ready to ship.\n\nYou’ll work across Computer Vision, annotation, operations and delivery. We’re looking for someone with a machine learning and data science background who enjoys getting to the bottom of a difficult measurement problem, and can turn what they find into a quality bar the whole team can use.\n\n\nWHAT YOU’LL DO\n\n - Own the benchmark methodology: which evaluation sets exist, how they are sampled, which metrics apply and how versions are frozen and compared.\n\n - Write customer quality specifications and audit rubrics, and keep both aligned with what customers actually reject.\n\n - Run human audits and work with annotation and operations on sampling, agreement, throughput and cost.\n\n - Build automated checks and graders that reduce manual review costs and are hard to game.\n\n - Track where recorded hours are lost, report quality results regularly and make the ship or no-ship call on data.\n\n\nWHAT YOU NEED\n\n - Experience in evaluation, measurement or data quality for machine learning systems, or in data operations at scale.\n\n - A machine learning and data science background, with strong Python and working knowledge of statistics: sampling, precision and recall, agreement and confidence intervals.\n\n - Experience designing evaluation protocols and ground-truth pipelines from scratch.\n\n - The judgment to challenge a research team’s numbers and support that challenge with evidence.\n\n - An eye for how a metric can be gamed, and the habit of closing those gaps.\n\n\nNICE TO HAVE\n\n - Benchmarks and metrics: 3D pose, trajectory and reconstruction metrics such as MPJPE and ATE.\n\n - Audits and data quality: Sampling design, inter-annotator agreement, loss accounting and managing annotators or vendors.\n\n - Automated checks and graders: Verifiers, learned scoring, active learning and human-in-the-loop evaluation.\n\n - Data curation and scoring: Quality scoring, filtering and composition of large datasets.\n\n\n\nIf you don't check every box above but believe you can do the job, we encourage you to apply — we're looking for capability and trajectory, not a perfect checklist match.\n\nWe strive to create an inclusive work environment for all; we welcome applicants from all backgrounds and are committed to providing equal opportunities. Should you require any accommodations during the recruitment process, we will partner with you to meet your needs.\n\nWe may use AI-assisted tools to help evaluate applications against the requirements of this role. These tools support our recruiting team in identifying qualified candidates but do not replace human judgment or limit which applications may be reviewed or considered.\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/mecka.ai/ea22bcb8-5911-4b05-9bd9-ef13afa94bdc/application",
+  "questions": [
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin ",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you authorized to work in the country you currently reside in?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now or in the future require sponsorship to work in the country you reside in?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to relocate for this role?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are your compensation expectations within the posted range for this role?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When are you available to start a new role?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Immediate",
+     "1 weeks' notice",
+     "2 weeks' notice",
+     "More than 2 weeks notice"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you regularly use AI tools as a core part of your day-to-day work to automate repetitive tasks, accelerate execution, improve the quality of your work, and increase your overall productivity?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which of these areas interest you most? Select all that apply.",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Benchmarks and metrics",
+     "Audits and data quality",
+     "Automated checks and graders",
+     "Data curation and scoring"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-11-27T04:35:14Z"
+ },
+ "output_resume": "builder/2026-11-19/resumes/mecka--member-of-technical-staff-evals-data-quality--cc63ea9d.docx",
+ "output_status": "builder/2026-11-19/status/mecka--member-of-technical-staff-evals-data-quality--cc63ea9d.json",
+ "output_answers": "builder/2026-11-19/answers/mecka--member-of-technical-staff-evals-data-quality--cc63ea9d.json",
+ "output_cover_letter": "builder/2026-11-19/cover_letters/mecka--member-of-technical-staff-evals-data-quality--cc63ea9d.docx",
+ "job_link": "https://jobs.ashbyhq.com/mecka.ai/ea22bcb8-5911-4b05-9bd9-ef13afa94bdc",
+ "apply_link": "https://jobs.ashbyhq.com/mecka.ai/ea22bcb8-5911-4b05-9bd9-ef13afa94bdc/application",
+ "company_size": "small",
+ "company_size_basis": "41 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (41 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you authorized to work in the country you currently reside in?",
+  "[ANSWER, required] Do you now or in the future require sponsorship to work in the country you reside in?",
+  "[ANSWER, optional] Are you willing to relocate for this role?",
+  "[ANSWER, required] Are your compensation expectations within the posted range for this role?",
+  "[ANSWER, required] When are you available to start a new role?  (options: Immediate | 1 weeks' notice | 2 weeks' notice | More than 2 weeks notice)",
+  "[ANSWER, required] Do you regularly use AI tools as a core part of your day-to-day work to automate repetitive tasks, accelerate execution, improve the quality of your work, and increase your overall productivity?",
+  "[ANSWER, required] Which of these areas interest you most? Select all that apply.  (options: Benchmarks and metrics | Audits and data quality | Automated checks and graders | Data curation and scoring)",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone number",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Linkedin"
+ ]
+}

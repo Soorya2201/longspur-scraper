@@ -1,0 +1,175 @@
+{
+ "job_id": "elicit--ml-research-resident--5b96d946",
+ "date_folder": "older",
+ "key": "ashby:e04136b7-57e5-44d5-9a7c-cced3e2cb0f8",
+ "company": "Elicit",
+ "title": "ML Research Resident",
+ "url": "https://jobs.ashbyhq.com/elicit/e04136b7-57e5-44d5-9a7c-cced3e2cb0f8",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 72,
+ "priority_company": true,
+ "locations": [
+  "Oakland, CA (or remote within US timezones)",
+  "Oakland, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "llm",
+  "machine learning",
+  "system design",
+  "transformers"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2024-12-13T02:00:55Z",
+ "first_seen": "2026-10-15T23:57:31Z",
+ "job_description": "Elicit is building a research agent that can use an unlimited amount of test-time compute while keeping its reasoning transparent and verifiable.\n\n\n\n\nTHE RESIDENCY\n\nTransformers do a fixed amount of computation per token, and the quality of work degrades rapidly when they are applied iteratively. As research resident, you'll work with us for 3 months on developing computational procedures (operators) that can reliably improve a knowledge state over thousands of iterations.\n\nWhat is a knowledge state? A knowledge state consists of structured information - for example, a scientific paper might be represented as a set of claims supported by evidence and connected through logical reasoning; this might be combined with scratchpads, evergreen “notes to self”, search trees, and other information.\n\nWhat counts as improvement? Like scientists, we want LLMs to make genuine progress in understanding - separating inferences from raw evidence, finding connections between ideas, building clearer explanations, and identifying gaps in reasoning. But unlike typical ML systems that are often trained to do “whatever works”, we need improvements that are epistemically sound - each step should make the knowledge state more useful while remaining human-readable. An improvement might reorganize information to better answer a question, find an implicit assumption in an argument, or connect evidence across multiple sources.\n\nAs research resident, your work will focus on designing and testing improvement operators that maintain stability over 1000+ iterations while making genuine progress. You'll start with simple cases (e.g., shallow refactoring of scientific papers) and demonstrate reliable iteration before scaling to more complex reasoning tasks.\n\nDeveloping systems that perform legible reasoning over long horizons addresses core challenges in AI transparency and scalable reasoning.\n\n\n\n\nABOUT YOU\n\nStrong candidates will have experience with LLMs, good intuitions about what makes reasoning systematic and verifiable, and care about AI transparency.\n\nThe best applicants will additionally have a strong software engineering background and concrete examples of how they've applied this background to come up with novel abstractions that push the frontiers of automated reasoning.\n\n\n\n\nLOGISTICS\n\n - 3-month contract role\n\n - Compensation: $12-15k/month depending on experience\n\n - Location: In-person (Oakland) or remote (US)\n\n - Potential of full-time offer for exceptional candidates\n   \n   \n\n\nLOCATION AND TRAVEL\n\nWe have a great office in Oakland, CA, and we'd love to see you there if you're local. That said, we're just as happy for you to work remotely. We do get the whole team together for a quarterly retreat somewhere fun, because in-person time matters to us.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/elicit/e04136b7-57e5-44d5-9a7c-cced3e2cb0f8/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you agree not to use AI tools to fill out this application?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Websites ",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Link to code that demonstrates your programming style",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What experience do you have with software engineering?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What experience do you have with modern language models?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What's something you're learning now, or have recently learned?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Anything else that might not be obvious from your application?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about the residency?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What interests you most about this research project?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If you were to start on the project today, what are the first things you'd try?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Where are you based right now?",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "On a scale of 1–5, how excited would you be to move to the San Francisco bay area for the duration fo the residency?",
+    "required": false,
+    "type": "Number",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 12,
+  "fetched_at": "2026-11-27T13:17:22Z"
+ },
+ "output_resume": "builder/older/resumes/elicit--ml-research-resident--5b96d946.docx",
+ "output_status": "builder/older/status/elicit--ml-research-resident--5b96d946.json",
+ "output_answers": "builder/older/answers/elicit--ml-research-resident--5b96d946.json",
+ "output_cover_letter": "builder/older/cover_letters/elicit--ml-research-resident--5b96d946.docx",
+ "job_link": "https://jobs.ashbyhq.com/elicit/e04136b7-57e5-44d5-9a7c-cced3e2cb0f8",
+ "apply_link": "https://jobs.ashbyhq.com/elicit/e04136b7-57e5-44d5-9a7c-cced3e2cb0f8/application",
+ "company_size": "small",
+ "company_size_basis": "13 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (13 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Do you agree not to use AI tools to fill out this application?",
+  "[ANSWER, optional] Websites",
+  "[ANSWER, optional] Link to code that demonstrates your programming style",
+  "[ANSWER, required] What experience do you have with software engineering?",
+  "[ANSWER, required] What experience do you have with modern language models?",
+  "[ANSWER, optional] What's something you're learning now, or have recently learned?",
+  "[ANSWER, optional] Anything else that might not be obvious from your application?",
+  "[ANSWER, optional] How did you hear about the residency?",
+  "[ANSWER, required] What interests you most about this research project?",
+  "[ANSWER, required] If you were to start on the project today, what are the first things you'd try?",
+  "[ANSWER, required] Where are you based right now?",
+  "[ANSWER, optional] On a scale of 1–5, how excited would you be to move to the San Francisco bay area for the duration fo the residency?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

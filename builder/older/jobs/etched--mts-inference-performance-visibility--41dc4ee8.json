@@ -1,0 +1,124 @@
+{
+ "job_id": "etched--mts-inference-performance-visibility--41dc4ee8",
+ "date_folder": "older",
+ "key": "ashby:610c3836-9798-46ea-931a-02bb95b29467",
+ "company": "Etched",
+ "title": "MTS, Inference Performance Visibility",
+ "url": "https://jobs.ashbyhq.com/Etched/610c3836-9798-46ea-931a-02bb95b29467",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": true,
+ "locations": [
+  "San Jose",
+  "San Jose, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c++",
+  "compilers",
+  "embedded",
+  "gpu",
+  "linux",
+  "machine learning",
+  "optimization",
+  "python",
+  "rest apis",
+  "rust",
+  "statistics",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$150K – $400K • Plus Significant Equity",
+ "posted_at": "2026-01-18T19:16:32Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "About Etched\n\nEtched is building hardware for frontier intelligence. We co-design chips, racks, software, and manufacturing to deliver best-in-class throughput and latency across both prefill and decode workloads. Our first products are heavily focused on inference. Backed by hundreds of millions from top-tier investors and staffed by leading engineers, Etched is redefining the infrastructure layer for the fastest growing industry in history.\n\n\n\nJob Summary\n\nJoin our team and take the lead in illuminating the performance landscape of our cutting-edge ML accelerator. We are seeking a highly skilled engineer to design and develop a sophisticated performance analysis tool, tailored specifically for our hardware. You will be instrumental in creating the essential tooling that enables our ML engineers and customers to understand workload behavior, identify performance bottlenecks, and unlock the full potential of our hardware, accelerating the most demanding ML applications in the world. This is a unique opportunity to shape performance analysis for novel hardware from the ground up.\n\n\n\nKey responsibilities\n\n - Lead the design and architecture of a comprehensive performance analysis suite, including data collection mechanisms, data processing pipelines, analysis engines, and user interfaces (CLI and/or GUI).\n\n - Develop robust methods to capture performance data directly from our custom ML accelerator hardware (e.g., hardware performance counters, execution unit status, memory access patterns) via driver interfaces or other mechanisms.\n\n - Implement tracing for host-side API calls (runtime libraries, driver interactions) and system-level events (CPU activity, PCIe traffic, memory usage, network contention) related to our workloads.\n\n - Design and implement techniques to accurately correlate performance events across the host CPU, device driver, PCIe bus, multiple accelerators, and multiple hosts, ensuring precise time synchronization.\n\n - Build analysis modules to automatically interpret collected trace and counter data, identifying key performance limiters (e.g., compute-bound, memory bandwidth-bound, latency-bound, PCIe-bound, specific hardware bottlenecks).\n\n - Develop intuitive visualizations (timelines, dependency graphs, resource utilization charts, statistical summaries) to clearly communicate performance characteristics and bottlenecks to users.\n\n - Work closely with hardware architects, firmware engineers, driver developers, compiler engineers, and ML application engineers to understand their needs, define tool requirements, and provide expert guidance on performance analysis and optimization using the tool.\n\n\n\nRepresentative projects\n\n - Architect and implement the core data collection framework for hardware performance counters on a custom PCIe-based accelerator.\n\n - Develop a kernel driver module or user-space service for low-overhead tracing of accelerator activity.\n\n - Design and build a correlated timeline view visualizing CPU API calls, driver submissions, PCIe transfers, and accelerator execution units.\n\n - Create an analysis pass to detect and quantify memory access inefficiencies or PCIe bandwidth saturation while transacting on a PCIe-attached accelerator.\n\n\n\nYou may be a good fit if you have\n\n - Strong proficiency in C++ or Rust\n\n - Proficiency in Python is a plus\n\n - Deep understanding of computer architecture (CPU, GPU, accelerators), memory hierarchies (caches, DRAM), and interconnects (especially PCIe).\n\n - Proven experience in low-level performance analysis, profiling, and bottleneck identification on complex hardware systems (GPUs, CPUs, FPGAs, or custom accelerators).\n\n - Experience with performance analysis tools (e.g., NVIDIA Nsight, AMD uProf, Intel VTune, perf, Tracy, ETW).\n\n - Experience working close to hardware, potentially reading performance counters or interacting directly with device drivers.\n   \n\nStrong candidates may also have experience with (Nice-to-have qualifications)\n\n - Direct experience developing performance analysis or debugging tools.\n\n - Experience with ML accelerator architectures (GPUs, TPUs, etc.).\n\n - Experience with kernel-mode driver development (Linux or Windows).\n\n - Understanding of compiler internals, code generation, and optimization.\n\n - In-depth knowledge of the PCIe protocol and analysis tools (PCIe analyzers).\n\n - Experience with multi-chip or multi-host accelerator systems (e.g., TPU pods, or NVidia DGX clusters)\n\n - Experience with firmware or embedded systems development.\n\n - Experience with hardware description languages (Verilog, VHDL) or hardware verification.\n   \n\nBenefits\n\n - Medical, dental, and vision packages with generous premium coverage\n   \n   - $500 per month credit for waiving medical benefits\n\n - Housing subsidy of $2.5k per month for those living within walking distance of the office\n\n - Relocation support for those moving to San Jose (Santana Row)\n\n - Various wellness benefits covering fitness, mental health, and more\n\n - Daily lunch + dinner in our office\n\n - Unlimited compute budget subject to ROI justification\n\n\n\nHow we’re different\n\nEtched believes in the Bitter Lesson http://www.incompleteideas.net/IncIdeas/BitterLesson.html. We are the first inference-focused frontier AI system. Our addressable market is the entirety of inference, unlike many of our competitors.\n\n \n\nWe are a fully in-person team in San Jose (Santana Row), and greatly value engineering skills. We do not have boundaries between engineering and research, and we expect all of our technical staff to contribute to both and work across disciplines as needed.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Etched/610c3836-9798-46ea-931a-02bb95b29467/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred  Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you hear about this role?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "YES: If you currently hold a valid work permit (such as OPT, CPT, or an existing H-1B transfer).",
+     "NO: If you do not have any active, legal authorization to work in the country right now."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require employer sponsorship for employment visa status (e.g., H-1B)?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "YES",
+     "NO"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-26T11:17:13Z"
+ },
+ "output_resume": "builder/older/resumes/etched--mts-inference-performance-visibility--41dc4ee8.docx",
+ "output_status": "builder/older/status/etched--mts-inference-performance-visibility--41dc4ee8.json",
+ "output_answers": "builder/older/answers/etched--mts-inference-performance-visibility--41dc4ee8.json",
+ "output_cover_letter": "builder/older/cover_letters/etched--mts-inference-performance-visibility--41dc4ee8.docx",
+ "job_link": "https://jobs.ashbyhq.com/Etched/610c3836-9798-46ea-931a-02bb95b29467",
+ "apply_link": "https://jobs.ashbyhq.com/Etched/610c3836-9798-46ea-931a-02bb95b29467/application",
+ "company_size": "mid",
+ "company_size_basis": "117 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (117 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Preferred  Name",
+  "[ANSWER, required] How did you hear about this role?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?  (options: YES: If you currently hold a valid work permit (such as OPT, CPT, or an existing H-1B transfer). | NO: If you do not have any active, legal authorization to work in the country right now.)",
+  "[ANSWER, required] Will you now or in the future require employer sponsorship for employment visa status (e.g., H-1B)?  (options: YES | NO)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

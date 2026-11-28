@@ -1,0 +1,218 @@
+{
+ "job_id": "bot-auto--software-engineer-vcu-vehicle-control-unit--47dd6cfa",
+ "date_folder": "older",
+ "key": "greenhouse:5370716008",
+ "company": "Bot Auto",
+ "title": "Software Engineer, VCU (Vehicle Control Unit)",
+ "url": "https://job-boards.greenhouse.io/botauto/jobs/5370716008",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 78,
+ "priority_company": false,
+ "locations": [
+  "Houston, TX",
+  "Houston, Texas, United States"
+ ],
+ "location_tier": "tx",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "c",
+  "c++",
+  "ci/cd",
+  "compilers",
+  "embedded",
+  "evaluation",
+  "matlab",
+  "optimization",
+  "python",
+  "robotics",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-07-25T01:48:42Z",
+ "first_seen": "2026-10-09T07:22:32Z",
+ "job_description": "Company Introduction\n\nAt Bot Auto, we build autonomous trucks to transform the way goods are transported and improve the quality of life for communities worldwide. With a start-up spirit yet long-established experience, Bot Auto has the most seasoned team that has delivered several world’s first and world’s only. Together, we share vision, we see and build miracles and we drive the future of transportation. Join us and turn your dream into something RUNNING.\n\nPosition Overview\n\nWe are seeking a VCU Software Engineer to design, implement, integrate, and validate production-grade embedded software for advanced vehicle control systems. This role owns work across requirements, architecture, model-based development, embedded C/C++, AUTOSAR integration, and MIL/SIL/HIL validation. The ideal candidate combines strong vehicle-controls fundamentals with disciplined software engineering and hands-on debugging across simulation, bench, and vehicle environments.\n\nKey Responsibilities\n\nSoftware System Design:\n\n• Own the VCU software lifecycle from requirements analysis and architecture through implementation, integration, validation, release, and field support.\n\n• Define and maintain system and software requirements, architecture, interfaces, state machines, fault handling, and safe-state behavior.\n\n• Translate vehicle-level requirements into clear, testable software requirements with end-to-end traceability.\n\n• Partner with controls, hardware, systems, autonomy, validation, manufacturing, and service teams to optimize performance, safety, reliability, and diagnosability.\n\nEmbedded Software Development:Application Software and Integration:\n\n• Develop and optimize VCU application software using MATLAB/Simulink/Stateflow and embedded C/C++, including production-code generation where appropriate.\n\n• Implement vehicle operating modes, torque coordination, power and energy management, diagnostics, fault management, and drive-by-wire supervisory functions.\n\n• Integrate application software with AUTOSAR Classic components and layers, including ASW, RTE, BSW, MCAL, and external ECU interfaces.\n\n• Perform code and model reviews, static analysis, debugging, timing and memory analysis, and performance optimization to deliver robust real-time software.\n\n• Tooling and Diagnostics: Build or maintain Python-based automation, logging, calibration, monitoring, benchmarking, and data-analysis tools that improve engineering efficiency and product observability.\n\nVerification & Validation:\n\n• Define and execute unit, integration, MIL, SIL, and HIL test strategies, including requirement-based tests, fault injection, and regression coverage.\n\n• Automate build, test, and reporting workflows within CI/CD pipelines, and use results to drive measurable quality improvements.\n\n• Support bench and vehicle integration, diagnose cross-domain hardware/software issues, reproduce failures from logs, and drive issues to verified closure.\n\nCollaboration and Technical Leadership:\n\n• Coordinate technical decisions with internal teams, suppliers, and platform partners; document assumptions, interfaces, risks, and release readiness.\n\n• Contribute to design reviews, coding and modeling standards, knowledge sharing, and mentorship while continuously improving the team's development practices.\n\nSkills and Qualifications\n\n• Bachelor's or advanced degree in Computer Science, Electrical Engineering, Computer Engineering, Automotive Engineering, Robotics, or a related field.\n\n• Demonstrated experience developing and delivering embedded software for automotive, robotics, autonomous systems, or other safety-critical real-time products.\n\n• Strong embedded C/C++ skills and practical knowledge of real-time systems, microcontrollers, memory constraints, concurrency, and hardware/software interfaces.\n\n• Hands-on proficiency with MATLAB, Simulink, and Stateflow for model-based design, simulation, and production software development.\n\n• Solid understanding of vehicle control concepts, feedback control, state machines, fault detection, degraded modes, and safety mechanisms.\n\n• Experience with in-vehicle networks and diagnostics, including CAN/CAN-FD and working knowledge of UDS, XCP, or equivalent protocols.\n\n• Working knowledge of AUTOSAR Classic architecture and the interaction among application software, RTE, BSW, and MCAL.\n\n• Experience with requirement-based development and MIL, SIL, HIL, bench, or vehicle-level verification.\n\n• Proficiency with version control, code review, issue tracking, automated testing, CI/CD, and structured debugging workflows.\n\n• Strong analytical, communication, and cross-functional collaboration skills, with ownership from ambiguous problem definition through validated delivery.\n\nPreferred Qualifications\n\n• Experience with Infineon AURIX/TC3xx or comparable automotive microcontrollers and associated compilers, debuggers, and RTOS environments.\n\n• Practical exposure to ISO 26262, Automotive SPICE, MISRA C/C++, safety analysis, or safety-oriented development processes.\n\n• Experience with Vector, dSPACE, ETAS, or similar tools for network analysis, measurement, calibration, rapid prototyping, and HIL testing.\n\n• Hands-on experience with CANoe/CANalyzer, DaVinci Configurator/Developer, Embedded Coder, TargetLink, or comparable toolchains.\n\n• Python experience for test automation, log processing, data analysis, reporting, or developer tooling.\n\n• Experience with ECU bring-up, board-level debugging, vehicle testing, drive-by-wire systems, or autonomous/electric vehicle platforms.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/botauto/jobs/5370716008",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This role requires working onsite in Houston, TX. Are you able to work from this location?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the US?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now, or will you in the future, require immigration sponsorship for work authorization (for example, H-1B status)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If Yes: - What type of visa sponsorship will you require? - Do you currently hold a valid U.S. visa?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "DisabilityStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I do not want to answer",
+     "No, I do not have a disability and have not had one in the past",
+     "Yes, I have a disability, or have had one in the past"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 5,
+  "fetched_at": "2026-11-21T03:30:19Z"
+ },
+ "output_resume": "builder/older/resumes/bot-auto--software-engineer-vcu-vehicle-control-unit--47dd6cfa.docx",
+ "output_status": "builder/older/status/bot-auto--software-engineer-vcu-vehicle-control-unit--47dd6cfa.json",
+ "output_answers": "builder/older/answers/bot-auto--software-engineer-vcu-vehicle-control-unit--47dd6cfa.json",
+ "output_cover_letter": "builder/older/cover_letters/bot-auto--software-engineer-vcu-vehicle-control-unit--47dd6cfa.docx",
+ "job_link": "https://job-boards.greenhouse.io/botauto/jobs/5370716008",
+ "apply_link": "https://job-boards.greenhouse.io/botauto/jobs/5370716008",
+ "company_size": "small",
+ "company_size_basis": "20 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (20 open roles on its careers board); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] This role requires working onsite in Houston, TX. Are you able to work from this location?",
+  "[ANSWER, required] Are you legally authorized to work in the US?  (options: Yes | No)",
+  "[ANSWER, required] Do you now, or will you in the future, require immigration sponsorship for work authorization (for example, H-1B status)?  (options: Yes | No)",
+  "[ANSWER, optional] If Yes: - What type of visa sponsorship will you require? - Do you currently hold a valid U.S. visa?",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website",
+  "[EEO - do not auto-answer, optional] DisabilityStatus  (options: I do not want to answer | No, I do not have a disability and have not had one in the past | Yes, I have a disability, or have had one in the past)",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

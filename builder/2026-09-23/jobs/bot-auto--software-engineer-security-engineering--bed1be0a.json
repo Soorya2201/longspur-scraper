@@ -1,0 +1,209 @@
+{
+ "job_id": "bot-auto--software-engineer-security-engineering--bed1be0a",
+ "date_folder": "2026-09-23",
+ "key": "greenhouse:5433415008",
+ "company": "Bot Auto",
+ "title": "Software Engineer, Security Engineering",
+ "url": "https://job-boards.greenhouse.io/botauto/jobs/5433415008",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": false,
+ "locations": [
+  "Houston, TX",
+  "Houston, Texas, United States"
+ ],
+ "location_tier": "tx",
+ "yoe_required_min": 0.0,
+ "yoe_evidence": "• 0-2 years of software engineering, security engineering, or related e",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "c",
+  "c++",
+  "ci/cd",
+  "distributed systems",
+  "docker",
+  "embedded",
+  "full stack",
+  "javascript",
+  "kubernetes",
+  "linux"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-09-23T18:58:54Z",
+ "first_seen": "2026-10-09T07:22:32Z",
+ "job_description": "Company Introduction\n\nAt Bot Auto, we are revolutionizing the transportation of goods with our cutting-edge autonomous trucks, enhancing the quality of life for communities around the globe. With the agility of a start-up and the wisdom of seasoned experts, Bot Auto boasts a team that has achieved numerous world-firsts and unparalleled innovations. United by a shared vision, we create miracles and propel the future of transportation. Join us and transform your dreams into reality.\n\nWe are seeking a motivated Software Engineer, Security Engineering to help build and operate security across Bot Auto's autonomous trucking stack. The proprietary technology that powers our autonomous driving system is our core intellectual property, and protecting it - along with the safety-relevant systems behind our fleet - is mission critical. In this role, you will work with experienced engineers across onboard (in-vehicle) security as well as infrastructure and platform security. You will contribute to how Bot Auto adopts AI responsibly by helping assess risks in large language models and agentic systems and implementing practical protections. This is a hands-on role with opportunities to learn across the full stack, from the vehicle to the cloud, while building strong foundations in security engineering.\n\nKey Responsibilities\n\n• Implement and maintain security controls for onboard (in-vehicle) systems, including secure boot, code signing, secrets and key management, secure over-the-air (OTA) updates, and system hardening.\n\n• Support security across infrastructure and platforms, including Kubernetes, public cloud (AWS), on-prem data centers, CI/CD pipelines, and internal developer platforms.\n\n• Help evaluate and implement protections for AI systems, including defenses against prompt injection, data exfiltration, model and supply-chain risks, and unsafe agent behavior.\n\n• Build and maintain identity and access management, secrets management, and least-privilege authorization for services, devices, and fleet systems.\n\n• Participate in threat modeling, security design reviews, and risk assessments, and partner with engineering teams to address identified issues.\n\n• Help operate vulnerability management, dependency and supply-chain scanning, and secure software development lifecycle (SSDLC) tooling and processes.\n\n• Contribute to security detection, logging, monitoring, and incident response across onboard and infrastructure environments.\n\n• Improve security through automation, documentation, testing, and close collaboration with software, platform, and autonomy engineering teams.\n\nRequired Qualifications\n\n• Bachelor's degree in Computer Science, Engineering, Cybersecurity, or a related field, or equivalent practical experience\n\n• 0-2 years of software engineering, security engineering, or related experience; relevant internships, research, projects, or open-source contributions are welcome\n\n• Programming experience in one or more languages such as Python, Go, Rust, C/C++, or JavaScript/TypeScript\n\n• Foundational understanding of authentication and authorization, networking, operating systems, and common software security vulnerabilities\n\n• Familiarity with Linux and cloud or distributed systems, with an interest in learning how to secure production environments\n\nPreferred Qualifications\n\n• Internship, coursework, project, or hands-on experience in cybersecurity, embedded systems, automotive, IoT, or edge computing\n\n• Familiarity with containers, Kubernetes, AWS, infrastructure as code (Terraform, Pulumi), or CI/CD systems\n\n• Interest in or exposure to AI/LLM security topics such as prompt injection, model supply chain, agent sandboxing, or AI guardrails\n\n• Familiarity with IAM, secrets management, PKI, or zero-trust concepts\n\n• Experience with security tooling such as SAST/DAST, dependency scanning, SBOMs, SIEM, or vulnerability scanners through work, coursework, or personal projects\n\n• Awareness of security standards and frameworks such as ISO/SAE 21434, NIST, OWASP, or SOC 2\n\n• Exposure to threat modeling, incident response, capture-the-flag exercises, security research, or responsible vulnerability disclosure",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/botauto/jobs/5433415008",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Our primary office location for this role is Houston, TX. Would you be able to work onsite at Houston, TX office location?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the US?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now, or will you in the future, require immigration sponsorship for work authorization (for example, H-1B status)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If Yes: - What type of visa sponsorship will you require? - Do you currently hold a valid U.S. visa?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 5,
+  "fetched_at": "2026-11-21T03:30:18Z"
+ },
+ "output_resume": "builder/2026-09-23/resumes/bot-auto--software-engineer-security-engineering--bed1be0a.docx",
+ "output_status": "builder/2026-09-23/status/bot-auto--software-engineer-security-engineering--bed1be0a.json",
+ "output_answers": "builder/2026-09-23/answers/bot-auto--software-engineer-security-engineering--bed1be0a.json",
+ "output_cover_letter": "builder/2026-09-23/cover_letters/bot-auto--software-engineer-security-engineering--bed1be0a.docx",
+ "job_link": "https://job-boards.greenhouse.io/botauto/jobs/5433415008",
+ "apply_link": "https://job-boards.greenhouse.io/botauto/jobs/5433415008",
+ "company_size": "small",
+ "company_size_basis": "20 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (20 open roles on its careers board); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Our primary office location for this role is Houston, TX. Would you be able to work onsite at Houston, TX office location?",
+  "[ANSWER, required] Are you legally authorized to work in the US?  (options: Yes | No)",
+  "[ANSWER, required] Do you now, or will you in the future, require immigration sponsorship for work authorization (for example, H-1B status)?  (options: Yes | No)",
+  "[ANSWER, optional] If Yes: - What type of visa sponsorship will you require? - Do you currently hold a valid U.S. visa?",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

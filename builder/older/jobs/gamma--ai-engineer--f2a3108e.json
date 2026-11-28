@@ -1,0 +1,133 @@
+{
+ "job_id": "gamma--ai-engineer--f2a3108e",
+ "date_folder": "older",
+ "key": "ashby:6ed26f6b-bb17-41a5-8f63-f1901554cb6b",
+ "company": "Gamma",
+ "title": "AI Engineer",
+ "url": "https://jobs.ashbyhq.com/gamma/6ed26f6b-bb17-41a5-8f63-f1901554cb6b",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 80,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "evaluation",
+  "fine-tuning",
+  "llm",
+  "python",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2025-11-06T21:42:40Z",
+ "first_seen": "2026-10-15T23:57:31Z",
+ "job_description": "ABOUT THE ROLE\n\nYou'll own the core AI systems that power Gamma: the models, prompts, and pipelines behind text, image, and layout generation. With over 1 million AI-generated presentations and 6 million AI images created every day, this work operates at massive scale. Your job is to elevate quality, evaluate new frontier models, and push into new capabilities and modalities.\n\nThis role is about productizing existing foundation models, not training new ones. You'll focus on prompting, evaluating, and fine-tuning for maximum performance across Gamma's product surface. You'll also launch new modalities like voice and video, build the evaluation infrastructure to measure what \"good\" looks like, and own uptime, latency, and cost across our AI stack. You'll work closely with engineering and product to ship improvements that millions of users feel immediately.\n\nYou'll thrive here if you're a tinkerer who loves pushing foundation models to their limits and you're equally comfortable writing prompts and writing production code. If you get excited about mixing prompt engineering with software engineering to unlock new AI capabilities, this is your role.\n\nOur team has a strong in-office culture and works in person 4–5 days per week in San Francisco. We love working together to stay creative and connected, with flexibility to work from home when focus matters most.\n\n\n\n\nWHAT YOU'LL DO\n\n - Own Gamma's LLM and image prompts, measuring and continuously improving quality at scale across text, layout, and visual generation\n\n - Develop complex prompts for new features using AI JSX, balancing creativity with reliability\n\n - Build evaluation frameworks for prompts and models, combining quantitative metrics with qualitative feedback to create better test sets\n\n - Drive the AI roadmap based on quality gaps, constantly evaluating new frontier models and methods\n\n - Curate datasets for fine-tuning open-source models and launch new modalities like voice and video\n\n - Own analytics, tracking, uptime, latency, and cost across Gamma's AI infrastructure\n   \n   \n\n\nWHAT YOU'LL BRING\n\n - Proven track record pushing foundation models to their limits, with hands-on experience building and evaluating prompts at scale\n\n - Proficiency in TypeScript and Python, with a software engineering foundation that lets you move fluidly between prompt engineering and production development\n\n - Strong data instincts: experience writing evals, designing metrics, and translating qualitative feedback into measurable, actionable improvements\n\n - Self-sufficient in gathering and cleaning data to inform prompt improvements and model evaluations\n\n - Experience with modern LLMs and image models such as Flux and Imagen (Nice to have)\n\n - Familiarity with AI tooling like AI JSX for prompting and Braintrust for evaluations (Nice to have)\n\n\n\n\nCOMPENSATION RANGE: \n\nThe base salary for this full-time position, which spans multiple internal levels depending on qualifications, ranges between $180K - $300K plus benefits & equity.\n\n\n\nFinal offer amounts are determined by multiple factors, including but not limited to experience and expertise in the requirements listed above.\n\n\n\nIf you're interested in this role but you don't meet every requirement, we encourage you to apply anyway! We're always excited about meeting great people.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/gamma/6ed26f6b-bb17-41a5-8f63-f1901554cb6b/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "This position is based onsite at our Potrero Hill office in San Francisco, 4–5 days per week. Are you currently located in the Bay Area and open to this schedule?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes, I'm currently in the Bay Area and open to 4–5 days onsite",
+     "I'm not currently in the Bay Area but am open to relocation and 4-5 days onsite",
+     "No, I am looking for remote opportunities"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now, or will you someday, require any visa sponsorship to work in the US? If yes,  please share more details below:",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "What is it about Gamma or this specific role that made you apply?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Anything else we should know?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-27T13:17:17Z"
+ },
+ "output_resume": "builder/older/resumes/gamma--ai-engineer--f2a3108e.docx",
+ "output_status": "builder/older/status/gamma--ai-engineer--f2a3108e.json",
+ "output_answers": "builder/older/answers/gamma--ai-engineer--f2a3108e.json",
+ "output_cover_letter": "builder/older/cover_letters/gamma--ai-engineer--f2a3108e.docx",
+ "job_link": "https://jobs.ashbyhq.com/gamma/6ed26f6b-bb17-41a5-8f63-f1901554cb6b",
+ "apply_link": "https://jobs.ashbyhq.com/gamma/6ed26f6b-bb17-41a5-8f63-f1901554cb6b/application",
+ "company_size": "small",
+ "company_size_basis": "19 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (19 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] This position is based onsite at our Potrero Hill office in San Francisco, 4–5 days per week. Are you currently located in the Bay Area and open to this schedule?  (options: Yes, I'm currently in the Bay Area and open to 4–5 days onsite | I'm not currently in the Bay Area but am open to relocation and 4-5 days onsite | No, I am looking for remote opportunities)",
+  "[ANSWER, required] Do you now, or will you someday, require any visa sponsorship to work in the US? If yes,  please share more details below:",
+  "[ANSWER, required] What is it about Gamma or this specific role that made you apply?",
+  "[ANSWER, optional] Anything else we should know?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, required] Resume"
+ ]
+}

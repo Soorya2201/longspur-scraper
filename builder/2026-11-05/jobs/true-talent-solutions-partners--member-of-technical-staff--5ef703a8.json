@@ -1,0 +1,101 @@
+{
+ "job_id": "true-talent-solutions-partners--member-of-technical-staff--5ef703a8",
+ "date_folder": "2026-11-05",
+ "key": "ashby:67faec70-ccb5-43a0-9998-7452f90a8071",
+ "company": "True Talent Solutions Partners",
+ "title": "Member of Technical Staff",
+ "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/67faec70-ccb5-43a0-9998-7452f90a8071",
+ "job_status": "closed",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "- Typically 1 to 6 years of experience in backend, infrastructure, systems, or low-level engin",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "backend",
+  "cuda",
+  "gpu",
+  "inference optimization",
+  "machine learning",
+  "optimization",
+  "python",
+  "systems programming",
+  "triton"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-06T05:45:10Z",
+ "first_seen": "2026-11-06T07:00:32Z",
+ "job_description": "ABOUT THE ROLE\n\nJoin a small AI infrastructure team working to make model inference faster and more energy and cost efficient. You will optimize the systems that serve open-source language models across heterogeneous hardware, with ownership spanning kernel performance through production operations.\n\n\nWHAT YOU'LL DO\n\n - Ship support for new open-source models, tuning them for latency and throughput.\n\n - Optimize inference serving with techniques such as batching, KV caching, speculative decoding, and quantization.\n\n - Write and tune GPU kernels using CUDA, HIP, and Triton for a range of accelerator platforms.\n\n - Design, deploy, and operate heterogeneous clusters across hardware vendors.\n\n - Run production inference systems, improving reliability, observability, and cost per token.\n\n - Work directly with customers as part of solving infrastructure and performance problems.\n\n\nWHAT WE'RE LOOKING FOR\n\n - Typically 1 to 6 years of experience in backend, infrastructure, systems, or low-level engineering, including experience at scale or in a fast-moving startup.\n\n - Strong understanding of computer architecture, memory hierarchies, and operating system internals.\n\n - Experience with production infrastructure such as data centers, clusters, or large GPU fleets.\n\n - Familiarity with machine learning inference optimization, including quantization, batching, KV caching, or speculative decoding.\n\n - Experience with CUDA, Triton, or other GPU programming, and familiarity with Python, HIP, or accelerator platforms such as TPU or AWS Trainium.\n\n - Evidence of strong technical ownership, rapid learning, or exceptional performance in demanding engineering work; strong computer science fundamentals are valued.\n\n - Comfort using AI agents and coding tools to improve engineering workflows, and communicating with customers.\n\n\nCOMPENSATION & BENEFITS\n\nBase salary: $200,000 to $300,000 annually. Visa sponsorship is available.\n\n\nLOCATION\n\nOn-site in San Francisco, California, five days per week.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/67faec70-ccb5-43a0-9998-7452f90a8071/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you have work authorization for the country this role is based in?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-11-06T07:01:12Z"
+ },
+ "output_resume": "builder/2026-11-05/resumes/true-talent-solutions-partners--member-of-technical-staff--5ef703a8.docx",
+ "output_status": "builder/2026-11-05/status/true-talent-solutions-partners--member-of-technical-staff--5ef703a8.json",
+ "output_answers": "builder/2026-11-05/answers/true-talent-solutions-partners--member-of-technical-staff--5ef703a8.json",
+ "output_cover_letter": "builder/2026-11-05/cover_letters/true-talent-solutions-partners--member-of-technical-staff--5ef703a8.docx",
+ "job_link": "https://jobs.ashbyhq.com/true-talent-solutions-partners/67faec70-ccb5-43a0-9998-7452f90a8071",
+ "apply_link": "https://jobs.ashbyhq.com/true-talent-solutions-partners/67faec70-ccb5-43a0-9998-7452f90a8071/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Do you have work authorization for the country this role is based in?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn Profile URL"
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "job_id": "headlands-tech-holdings--c-software-developer-new-grad--4eafa95d",
+ "date_folder": "older",
+ "key": "greenhouse:4336806009",
+ "company": "Headlands Tech Holdings",
+ "title": "C++ Software Developer New Grad",
+ "url": "https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4336806009",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "Chicago, IL"
+ ],
+ "location_tier": "us_grad",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "algorithms",
+  "c++",
+  "compilers",
+  "distributed systems",
+  "evaluation",
+  "linux",
+  "networking",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-09-16T22:25:34Z",
+ "first_seen": "2026-11-19T00:20:41Z",
+ "job_description": "C++ Software Developer - New Grad Job Description for Headlands Tech\n\nLocations: Amsterdam; Chicago\n\nScope:\n\nAs a software developer at Headlands Tech you will design, engineer and implement the Firm’s trading software in the C++ programming language. You will work in close collaboration with the research, systems, and operations teams to architect, implement and analyze new automated electronic trading algorithms. You will play a key role in designing and constructing the Firm’s software infrastructure to support new and existing lines of business. In addition, you will expand the Firm’s proprietary research platform to improve performance and support new exchanges, products and functionality.\n\nQualifications:\n\n• Preferred degree in any computing related area (e.g., computer science, computer engineering, etc.)\n\n• In lieu of this, extensive professional software development experience\n\n• Well-versed in the fundamentals of software engineering\n\n• Genuine interest in solving technical problems, along with a strong ability to implement solutions\n\n• Low ego, able to work both in a collaborative team setting and autonomously\n\n• Committed to designing and implementing fully automated, scalable, and maintainable solutions with extensive testing\n\n• Superior ability to write in C++, or experience with other statically-typed imperative programming language\n\n• Comfortable operating at various different levels of abstraction, from individual machines to large scale distributed systems\n\n• Strong knowledge of the details of computing all throughout the technical stack\n\n• Knowledge of Linux a plus\n\n• Experience in the trading industry preferred but not mandatory\n\nDay to Day:\n\nThis isn't an exhaustive list, but represents a selection of the types of tasks that software developers at Headlands Tech take on while developing and maintaining a large scale 24 hour automated trading system.\n\n• Build, maintain, and improve exchange connectivity\n\n• Leverage existing infrastructure, extending functionality where necessary\n\n• Build a deep understanding of exchange behavior to integrate into our existing trading system\n\n• Maintain and extend core research infrastructure\n\n• Design, implement, and maintain distributed storage systems with various different performance and reliability requirements\n\n• Address performance limitations within our own software, open source libraries and applications, Linux, etc.\n\n• Investigate new technologies to improve stability, scalability, and performance\n\n• Implement new trading strategies in collaboration with research and operations teams\n\n• Extend strategy framework to enable new behaviors and improve existing ones\n\n• Investigate signal issues for trading system\n\n• Reconcile differences between trading strategies performance in simulation versus production\n\n• Investigate production trading issues in collaboration with operations, systems, and research teams\n\n• Optimize the performance of the live trading system\n\n• Measure latency and throughput through microbenchmarks, profiling, tracing, etc.\n\n• Optimize existing code using lock free data structures, compiler intrinsics, etc.\n\n• Develop new algorithms to address performance limitations at a higher abstraction layer\n\n• Rearchitect components of the trading system to eliminate bottlenecks\n\n• Fundamental network programming\n\n• Implement low level networking protocols\n\n• Investigate network captures to understand latency and behavior of both exchange and internal communication\n\n• Ensure the continued stability and reliability of the trading system\n\n• Build monitoring systems for trading strategies and all other pieces of our infrastructure\n\n• Conduct code reviews of other developers, researchers and operations team members\n\nWe are proud to be an equal opportunity workplace and to provide employees with a work environment free of discrimination and harassment. All employment decisions at Headlands Tech are based on business needs, job requirements and individual qualifications, without regard to race, color, religion or belief, national origin, sex, sexual orientation, gender identity/expression, age, status as a protected veteran, status as an individual with a disability, or any other applicable legally protected characteristics. Headlands Tech will not tolerate discrimination or harassment based on any of these characteristics.\n\nBy completing this application you agree to our GDPR and Privacy Policies.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4336806009",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Your Current Location",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to relocate?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Location Preference - Please mark  each location you are open to relocating to.",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "Amsterdam",
+     "Chicago",
+     "London",
+     "New York",
+     "Singapore",
+     "Any/all"
+    ],
+    "kind": "profile"
+   },
+   {
+    "label": "Sponsorship",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Available Start Date",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Desired Employment",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Full-time",
+     "Internship"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Education + GPA",
+    "required": false,
+    "type": "input_file",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What prompted you to apply to Headlands Tech? What are your career goals?",
+    "required": false,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why do you think you would be a good fit at Headlands Tech? What are your strengths?\n\nWhat are your weaknesses, or things you are not interested in doing professionally?",
+    "required": false,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Interest in Finance",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Not interested",
+     "Open to the idea",
+     "Interested but considering all opportunities",
+     "Interested and only considering Finance opportunities"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Other Processes/Offers/Timelines",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Employment Obligations",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Top 3 programming languages",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "If you received a degree in more than one discipline, please select additional majors from the list below.",
+    "required": false,
+    "type": "multi_value_multi_select",
+    "options": [
+     "Accounting",
+     "Actuarial Science",
+     "Aeronautical Engineering",
+     "Anthropology",
+     "Applied Mathematics",
+     "Artificial Intelligence",
+     "Astronomy",
+     "Biology",
+     "Biomedical Engineering",
+     "Business",
+     "Business Admission",
+     "Business Analytics",
+     "Business Management",
+     "Chemical Engineering",
+     "Chemistry",
+     "Civil Engineering",
+     "Communications",
+     "Computational Mathematics",
+     "Computer Engineering",
+     "Computer Science",
+     "Computer Technology",
+     "Cybersecurity",
+     "Data Analytics",
+     "Data Science",
+     "Econometrics",
+     "Economics",
+     "Electrical Engineering",
+     "Electronic Engineering",
+     "Electronics",
+     "Engineering",
+     "English Studies",
+     "Finance",
+     "Financial Engineering",
+     "Fine Arts",
+     "History",
+     "Industrial Engineering",
+     "Information Science",
+     "Information Systems",
+     "Information Technology",
+     "Languages",
+     "Law",
+     "Machine Learning",
+     "Marketing and Advertising",
+     "Mathematical Engineering",
+     "Mathematics",
+     "Mechanical Engineering",
+     "Music",
+     "Natural Sciences",
+     "Network Engineering",
+     "Nuclear Engineering",
+     "Operations Management",
+     "Other",
+     "Philosophy",
+     "Physics",
+     "Political Science",
+     "Pure Mathematics",
+     "Psychology",
+     "Social Sciences",
+     "Sociology",
+     "Software Engineering",
+     "Statistics",
+     "Systems Engineering",
+     "Technology"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Current job title",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current Company",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 14,
+  "fetched_at": "2026-11-26T04:05:05Z"
+ },
+ "output_resume": "builder/older/resumes/headlands-tech-holdings--c-software-developer-new-grad--4eafa95d.docx",
+ "output_status": "builder/older/status/headlands-tech-holdings--c-software-developer-new-grad--4eafa95d.json",
+ "output_answers": "builder/older/answers/headlands-tech-holdings--c-software-developer-new-grad--4eafa95d.json",
+ "output_cover_letter": "builder/older/cover_letters/headlands-tech-holdings--c-software-developer-new-grad--4eafa95d.docx",
+ "job_link": "https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4336806009",
+ "apply_link": "https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4336806009",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Your Current Location",
+  "[ANSWER, required] Are you willing to relocate?  (options: Yes | No)",
+  "[ANSWER, required] Sponsorship  (options: Yes | No)",
+  "[ANSWER, required] Available Start Date",
+  "[ANSWER, required] Desired Employment  (options: Full-time | Internship)",
+  "[ANSWER, optional] Education + GPA",
+  "[ANSWER, optional] What prompted you to apply to Headlands Tech? What are your career goals?",
+  "[ANSWER, optional] Why do you think you would be a good fit at Headlands Tech? What are your strengths?\n\nWhat are your weaknesses, or things you are not interested in doing professionally?",
+  "[ANSWER, required] Interest in Finance  (options: Not interested | Open to the idea | Interested but considering all opportunities | Interested and only considering Finance opportunities)",
+  "[ANSWER, required] Other Processes/Offers/Timelines",
+  "[ANSWER, required] Employment Obligations",
+  "[ANSWER, required] Top 3 programming languages",
+  "[ANSWER, optional] If you received a degree in more than one discipline, please select additional majors from the list below.  (options: Accounting | Actuarial Science | Aeronautical Engineering | Anthropology | Applied Mathematics | Artificial Intelligence | Astronomy | Biology | Biomedical Engineering | Business | Business Admission | Business Analytics | Business Management | Chemical Engineering | Chemistry | Civil Engineering | Communications | Computational Mathematics | Computer Engineering | Computer Science | Computer Technology | Cybersecurity | Data Analytics | Data Science | Econometrics | Economics | Electrical Engineering | Electronic Engineering | Electronics | Engineering | English Studies | Finance | Financial Engineering | Fine Arts | History | Industrial Engineering | Information Science | Information Systems | Information Technology | Languages | Law | Machine Learning | Marketing and Advertising | Mathematical Engineering | Mathematics | Mechanical Engineering | Music | Natural Sciences | Network Engineering | Nuclear Engineering | Operations Management | Other | Philosophy | Physics | Political Science | Pure Mathematics | Psychology | Social Sciences | Sociology | Software Engineering | Statistics | Systems Engineering | Technology)",
+  "[ANSWER, required] Current job title",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] Location Preference - Please mark  each location you are open to relocating to.  (options: Amsterdam | Chicago | London | New York | Singapore | Any/all)",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, required] Current Company"
+ ]
+}

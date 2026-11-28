@@ -1,0 +1,334 @@
+{
+ "job_id": "anthropic--research-scientist-interpretability--e6699418",
+ "date_folder": "older",
+ "key": "greenhouse:4980427008",
+ "company": "Anthropic",
+ "title": "Research Scientist, Interpretability",
+ "url": "https://job-boards.greenhouse.io/anthropic/jobs/4980427008",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": true,
+ "locations": [
+  "San Francisco, CA",
+  "San Francisco, California, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "algorithms",
+  "deep learning",
+  "llm",
+  "python",
+  "transformers"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2025-11-07T22:47:14Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "About Anthropic\n\nAnthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.\n\nAbout the role:\n\nWhen you see what modern language models are capable of, do you wonder, \"How do these things work? How can we trust them?\"\n\nThe Interpretability team at Anthropic is working to reverse-engineer how trained models work because we believe that a mechanistic understanding is the most robust way to make advanced systems safe. We’re looking for researchers and engineers to join our efforts.\n\nPeople mean many different things by \"interpretability\". We're focused on mechanistic interpretability, which aims to discover how neural network parameters map to meaningful algorithms. Some useful analogies might be to think of us as trying to do \"biology\" or \"neuroscience\" of neural networks using “microscopes” we build, or as treating neural networks as binary computer programs we're trying to \"reverse engineer\".\n\nA few places to learn more about our work and team at a high level are this introduction to Interpretability from our research lead, Chris Olah; a discussion of our work on the Hard Fork podcast produced by the New York Times, and this blog post (and accompanying video) sharing more about some of the engineering challenges we’d had to solve to get these results. Some of our team's notable publications include A Mathematical Framework for Transformer Circuits, In-context Learning and Induction Heads, Toy Models of Superposition, Scaling Monosemanticity, and our Circuits’ Methods and Biology papers. This work builds on ideas from members' work prior to Anthropic such as the original circuits thread, Multimodal Neurons, Activation Atlases, and Building Blocks.\n\nWe aim to create a solid foundation for mechanistically understanding neural networks and making them safe (see our vision post). In the short term, we have focused on resolving the issue of \"superposition\" (see Toy Models of Superposition, Superposition, Memorization, and Double Descent, and our May 2023 update), which causes the computational units of the models, like neurons and attention heads, to be individually uninterpretable, and on finding ways to decompose models into more interpretable components. Our subsequent work found millions of features in Sonnet, one of our production language models, represents progress in this direction. In our most recent work, we develop methods that allow us to build circuits using features and use this circuits to understand the mechanisms associated with a model's computation and study specific examples of multi-hop reasoning, planning, and chain-of-thought faithfulness on Haiku 3.5, one of our production models.” This is a stepping stone towards our overall goal of mechanistically understanding neural networks.\n\nWe often collaborate with teams across Anthropic, such as Alignment Science and Societal Impacts to use our work to make Anthropic’s models safer. We also have an Interpretability Architectures project that involves collaborating with Pretraining.\n\nResponsibilities:\n\n•\n\nDevelop methods for understanding LLMs by reverse engineering algorithms learned in their weights\n\n•\n\nDesign and run robust experiments, both quickly in toy scenarios and at scale in large models\n\n•\n\nCreate and analyze new interpretability features and circuits to better understand how models work.\n\n•\n\nBuild infrastructure for running experiments and visualizing results\n\n•\n\nWork with colleagues to communicate results internally and publicly\n\nYou may be a good fit if you:\n\n•\n\nHave a strong track record of scientific research (in any field), and have done some work on Interpretability\n\n•\n\nEnjoy team science – working collaboratively to make big discoveries\n\n•\n\nAre comfortable with messy experimental science. We're inventing the field as we work, and the first textbook is years away\n\n•\n\nYou view research and engineering as two sides of the same coin. Every team member writes code, designs and runs experiments, and interprets results\n\n•\n\nYou can clearly articulate and discuss the motivations behind your work, and teach us about what you've learned. You like writing up and communicating your results, even when they're null\n\nTo learn more about the skills we look for and how to prepare for this role, see our blog post – So You Want to Work in Mechanistic Interpretability?\n\nFamiliarity with Python is required for this role.\n\nRole Specific Location Policy:\n\n•\n\nThis role is based in San Francisco office; however, we are open to considering exceptional candidates for remote work on a case-by-case basis.\n\nThe annual compensation range for this role is listed below.\n\nFor sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role.\n\nAnnual Salary:\n\n$350,000—$850,000 USD\n\nLogistics\n\nMinimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience\n\nRequired field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience\n\nMinimum years of experience: Years of experience required will correlate with the internal job level requirements for the position\n\nLocation-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices.\n\nVisa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this.\n\nFor roles performing work in California: We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act.\n\nWe encourage you to apply even if you do not believe you meet every single qualification. Not all strong candidates will meet every single qualification as listed. Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team.\n\nYour safety matters to us. To protect yourself from potential scams, remember that Anthropic recruiters only contact you from @anthropic.com email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit anthropic.com/careers directly for confirmed position openings.\n\nHow we're different\n\nWe believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills.\n\nThe easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI & Compute, Concrete Problems in AI Safety, and Learning from Human Preferences.\n\nCome work with us!\n\nAnthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. Guidance on Candidates' AI Usage: Learn about our policy for using AI in our application process.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/4980427008",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "(Optional) Personal Preferences",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Publications (e.g. Google Scholar) URL",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "GitHub URL",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you open to working in-person in one of our offices 25% of the time?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "When is the earliest you would want to start working with us?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have any deadlines or timeline considerations we should be aware of?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "AI Policy for Application",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Why Anthropic?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work on the Anthropic interpretability team? (We value this response highly - great answers are often 200-400 words. We like to see deeper and more specific engagement with Anthropic and our interpretability agenda than simply interest in AI or LLMs.)",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please briefly describe the technical achievement you’re most proud of, including what you did, how you collaborated with others (if relevant), and its significance or impact.",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please share a link to the piece of work you've done that is most relevant to the interpretability team, along with a brief description of the work and its relevance.",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What’s your ideal breakdown of your time in a working week, in terms of hours or % per week spent on research discussions and meetings, coding and code review, reading papers, etc.?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or will you in the future require employment visa sponsorship to work in the country in which the job you're applying for is located?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Additional Information",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you open to relocation for this role?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What is the address from which you plan on working? If you would need to relocate, please type \"relocating\".",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you ever interviewed at Anthropic before?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you require visa sponsorship?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Please read the arbitration agreement below",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "I will read the arbitration agreement below."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Agreement to Arbitrate",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "I understand and agree to the terms of the Agreement to Arbitrate set forth above."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 19,
+  "fetched_at": "2026-11-26T16:07:53Z"
+ },
+ "output_resume": "builder/older/resumes/anthropic--research-scientist-interpretability--e6699418.docx",
+ "output_status": "builder/older/status/anthropic--research-scientist-interpretability--e6699418.json",
+ "output_answers": "builder/older/answers/anthropic--research-scientist-interpretability--e6699418.json",
+ "output_cover_letter": "builder/older/cover_letters/anthropic--research-scientist-interpretability--e6699418.docx",
+ "job_link": "https://job-boards.greenhouse.io/anthropic/jobs/4980427008",
+ "apply_link": "https://job-boards.greenhouse.io/anthropic/jobs/4980427008",
+ "company_size": "large",
+ "company_size_basis": "FAANG+",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (FAANG+)",
+ "application_questions": [
+  "[ANSWER, optional] (Optional) Personal Preferences",
+  "[ANSWER, required] Publications (e.g. Google Scholar) URL",
+  "[ANSWER, required] Are you open to working in-person in one of our offices 25% of the time?  (options: Yes | No)",
+  "[ANSWER, optional] When is the earliest you would want to start working with us?",
+  "[ANSWER, optional] Do you have any deadlines or timeline considerations we should be aware of?",
+  "[ANSWER, required] AI Policy for Application  (options: Yes | No)",
+  "[ANSWER, required] Why Anthropic?",
+  "[ANSWER, required] Why do you want to work on the Anthropic interpretability team? (We value this response highly - great answers are often 200-400 words. We like to see deeper and more specific engagement with Anthropic and our interpretability agenda than simply interest in AI or LLMs.)",
+  "[ANSWER, required] Please briefly describe the technical achievement you’re most proud of, including what you did, how you collaborated with others (if relevant), and its significance or impact.",
+  "[ANSWER, required] Please share a link to the piece of work you've done that is most relevant to the interpretability team, along with a brief description of the work and its relevance.",
+  "[ANSWER, required] What’s your ideal breakdown of your time in a working week, in terms of hours or % per week spent on research discussions and meetings, coding and code review, reading papers, etc.?",
+  "[ANSWER, required] Will you now or will you in the future require employment visa sponsorship to work in the country in which the job you're applying for is located?  (options: Yes | No)",
+  "[ANSWER, required] Additional Information",
+  "[ANSWER, required] Are you open to relocation for this role?  (options: Yes | No)",
+  "[ANSWER, optional] What is the address from which you plan on working? If you would need to relocate, please type \"relocating\".",
+  "[ANSWER, required] Have you ever interviewed at Anthropic before?  (options: Yes | No)",
+  "[ANSWER, required] Do you require visa sponsorship?  (options: Yes | No)",
+  "[ANSWER, required] Please read the arbitration agreement below  (options: I will read the arbitration agreement below.)",
+  "[ANSWER, required] Agreement to Arbitrate  (options: I understand and agree to the terms of the Agreement to Arbitrate set forth above.)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] Website",
+  "[PROFILE, optional] GitHub URL",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

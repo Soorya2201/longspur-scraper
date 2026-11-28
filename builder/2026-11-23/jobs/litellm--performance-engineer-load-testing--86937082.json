@@ -1,0 +1,123 @@
+{
+ "job_id": "litellm--performance-engineer-load-testing--86937082",
+ "date_folder": "2026-11-23",
+ "key": "ashby:88e821ac-6a98-446e-829e-2188c0e67f64",
+ "company": "LiteLLM",
+ "title": "Performance Engineer, Load Testing",
+ "url": "https://jobs.ashbyhq.com/litellm/88e821ac-6a98-446e-829e-2188c0e67f64",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "databases",
+  "evaluation",
+  "fastapi",
+  "llm",
+  "python",
+  "redis",
+  "rest apis",
+  "rust",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-23T21:44:41Z",
+ "first_seen": "2026-11-27T13:03:14Z",
+ "job_description": "LiteLLM is the world’s most popular AI Gateway, trusted by companies like Okta, NASA, and NVIDIA. We’ve grown ARR 6x in the last year to nearly $30M with a team of 20, and thousands of companies run production AI through LiteLLM across 100+ provider integrations.\n\nWe're looking for a Performance Engineer to own load, performance, and regression testing for the gateway.\n\n\n\n\nABOUT THE ROLE\n\nThis is a hands-on role. You'll build the tests and tooling that tell us whether a release is faster or slower than the one before it, and catch the difference before it reaches customers.\n\nOur performance problems rarely come from one big mistake. Changes across a few releases raised proxy overhead about 5x at the median and 18x at p95, and cut throughput by about 22%. One authorization change added about 35 database queries every time a client listed its MCP tools, and Claude Code timed out loading them. Each change looked fine on its own. Catching them means measuring the right things on every release and telling real regressions apart from noise.\n\nYou’ll work with our engineering and Rust teams and report to the CEO, and later to our Head of Engineering. This role is in person in San Francisco. We help with relocation and support H-1B transfers.\n\n\n\n\nRESPONSIBILITIES\n\n - Build load, soak, and regression tests that measure latency, throughput, memory, and database load on every release candidate.\n\n - Make performance a release gate, so a regression past an agreed budget blocks the release.\n\n - Give engineers a smoke test they can run on their laptops before they open a PR.\n\n - Trace regressions to the change that caused them, down to an extra database query, a serialization step, or a call to Redis.\n\n - Reproduce real customer workloads: streaming responses, large payloads, high concurrency, and many proxy replicas sharing Postgres and Redis.\n\n - Benchmark our move to Rust so components get faster without changing behavior.\n\n - Work with the engineers who own each area to fix what the tests find.\n\n\n\n\nWHAT IS OUR TECH STACK\n\nThe tech stack includes Python, FastAPI, Redis, Postgres. We're moving the gateway to Rust.\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\n - You've built the load, performance, or regression testing system at your company, and other engineers relied on it.\n\n - You've caught a performance regression before it shipped and traced it to its cause.\n\n - You know how to get reliable numbers from noisy benchmarks.\n\n - A deep understanding of high-throughput services: concurrency, event loops, connection pooling, and databases on the request path.\n\n - Strong software engineering fundamentals, preferably in Python.\n\n - You build tools other engineers want to use.\n\n - This isn't an SRE or DevOps role. You build the tests and tooling, and work with the team on the fixes.\n\n\n\n\nBONUS POINTS\n\n - You've built load testing or performance regression detection at large scale.\n\n - You've worked on a proxy, gateway, or load balancer where overhead is what you optimize.\n\n - Rust experience.\n\n - Experience at an early-stage startup.\n\n\n\n\nWHY JOIN LITELLM?\n\n - Work directly with the founders every day.\n\n - Own the performance of infrastructure that thousands of companies run in production.\n\n - Own a whole area of the codebase. We don't have PMs: engineers talk to customers and decide what to build.\n\n - Your work ships in open source, used by engineering teams around the world.\n\n - Move incredibly fast and see your work in production immediately.\n\n - Competitive salary, equity, health, dental, and vision benefits.\n\n\n\n\nABOUT LITELLM\n\nLiteLLM is the world's most widely adopted AI Gateway. We provide a unified API for 100+ LLM providers along with routing, authentication, budgets, observability, and governance for production AI systems. Thousands of companies rely on LiteLLM to power AI in production.\n\nIf you want to own the performance of the gateway thousands of companies depend on, we'd love to meet you.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/litellm/88e821ac-6a98-446e-829e-2188c0e67f64/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Github",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Tell us about the most exceptional thing you've built",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are you looking for in your next role?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why LiteLLM?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-27T12:57:27Z"
+ },
+ "output_resume": "builder/2026-11-23/resumes/litellm--performance-engineer-load-testing--86937082.docx",
+ "output_status": "builder/2026-11-23/status/litellm--performance-engineer-load-testing--86937082.json",
+ "output_answers": "builder/2026-11-23/answers/litellm--performance-engineer-load-testing--86937082.json",
+ "output_cover_letter": "builder/2026-11-23/cover_letters/litellm--performance-engineer-load-testing--86937082.docx",
+ "job_link": "https://jobs.ashbyhq.com/litellm/88e821ac-6a98-446e-829e-2188c0e67f64",
+ "apply_link": "https://jobs.ashbyhq.com/litellm/88e821ac-6a98-446e-829e-2188c0e67f64/application",
+ "company_size": "small",
+ "company_size_basis": "17 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (17 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Tell us about the most exceptional thing you've built",
+  "[ANSWER, required] What are you looking for in your next role?",
+  "[ANSWER, required] Why LiteLLM?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Github"
+ ]
+}

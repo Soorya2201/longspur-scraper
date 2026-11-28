@@ -1,0 +1,174 @@
+{
+ "job_id": "mecka--member-of-technical-staff-multimodal-foundation-mo--c4c15909",
+ "date_folder": "2026-11-19",
+ "key": "ashby:c7d0e81e-5421-4463-b197-081390513838",
+ "company": "Mecka",
+ "title": "Member of Technical Staff, Multimodal Foundation Models",
+ "url": "https://jobs.ashbyhq.com/mecka.ai/c7d0e81e-5421-4463-b197-081390513838",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "New York",
+  "Toronto GTA",
+  "New York, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "deep learning",
+  "distributed training",
+  "fine-tuning",
+  "gpu",
+  "jax",
+  "optimization",
+  "pytorch",
+  "reinforcement learning",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "CA$140K – CA$200K • Multiple Ranges",
+ "posted_at": "2026-11-19T22:39:02Z",
+ "first_seen": "2026-11-20T03:36:18Z",
+ "job_description": "ABOUT MECKA AI\n\nMecka AI is building the data infrastructure layer for robotics and embodied AI.\nWe design and operate global systems for data capture, data labeling, and hardware-enabled workflows used by leading AI labs and robotics companies to train and validate humanoid and embodied AI systems.\nWe work closely with frontier robotics teams to bridge real-world data, simulation, learning-based systems, and deployed hardware.\n\n\nTHE ROLE\n\nEvery capture tells a story: what someone did, when they did it and whether they completed the task. At Mecka, you’ll build vision-language and video models that turn that footage into useful annotations and catch quality issues across more video than a human team could review.\n\nYou’ll own the work from data selection and training through evaluation and production. We’re looking for someone who brings strong research instincts and the engineering skills to make models reliable at scale—and who wants to understand where they fail as much as where they succeed.\n\n\nWHAT YOU’LL DO\n\n - Build models that understand the footage. You’ll develop and improve vision-language and video models for egocentric and manipulation footage.\n\n - Catch problems across what we collect. You’ll build model pipelines that identify capture defects, missing coverage and task errors, then check their performance against human audits.\n\n - Make models more reliable. You’ll use supervised fine-tuning, preference optimization and reinforcement learning to improve reliability and reasoning.\n\n - Turn video into useful annotations. You’ll build pipelines for captioning, temporal grounding and video annotation at scale.\n\n - Take experiments through to production. You’ll run large experiments on distributed GPU infrastructure, analyze the results and turn successful approaches into production systems.\n\n\nWHAT YOU’LL BRING\n\n - Hands-on experience with large multimodal models. You’ve trained, fine-tuned or post-trained vision-language or multimodal models.\n\n - Strong deep learning fundamentals. You’re comfortable building and training models with PyTorch or JAX.\n\n - Experience running large experiments. You can design an experiment, see it through and draw sound conclusions from the results.\n\n - Familiarity with distributed training. You know your way around GPU-based development and distributed training infrastructure.\n\n - Research instincts and engineering discipline. You ask good questions, test your assumptions and build clean systems that hold up beyond the experiment.\n\n\nNICE TO HAVE\n\nExperience in one or more of these areas would be valuable:\n\n - Footage quality control: Using vision-language and video models to identify defects and gaps in captured data.\n\n - Video understanding and annotation: Structured captioning, temporal grounding and scene understanding.\n\n - Training and post-training: Reward modeling, synthetic data, and data curation and filtering for multimodal models.\n\n\n\nIf you don't check every box above but believe you can do the job, we encourage you to apply — we're looking for capability and trajectory, not a perfect checklist match.\n\nWe strive to create an inclusive work environment for all; we welcome applicants from all backgrounds and are committed to providing equal opportunities. Should you require any accommodations during the recruitment process, we will partner with you to meet your needs.\n\nWe may use AI-assisted tools to help evaluate applications against the requirements of this role. These tools support our recruiting team in identifying qualified candidates but do not replace human judgment or limit which applications may be reviewed or considered.\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/mecka.ai/c7d0e81e-5421-4463-b197-081390513838/application",
+  "questions": [
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin ",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you authorized to work in the country you currently reside in?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now or in the future require sponsorship to work in the country you reside in?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to relocate for this role?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are your compensation expectations within the posted range for this role?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When are you available to start a new role?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Immediate",
+     "1 weeks' notice",
+     "2 weeks' notice",
+     "More than 2 weeks notice"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you regularly use AI tools as a core part of your day-to-day work to automate repetitive tasks, accelerate execution, improve the quality of your work, and increase your overall productivity?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which of these areas interest you most? Select all that apply.",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Video understanding and annotation",
+     "Footage QC with vision-language and video models",
+     "Training and post-training of multimodal models"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-11-27T04:35:12Z"
+ },
+ "output_resume": "builder/2026-11-19/resumes/mecka--member-of-technical-staff-multimodal-foundation-mo--c4c15909.docx",
+ "output_status": "builder/2026-11-19/status/mecka--member-of-technical-staff-multimodal-foundation-mo--c4c15909.json",
+ "output_answers": "builder/2026-11-19/answers/mecka--member-of-technical-staff-multimodal-foundation-mo--c4c15909.json",
+ "output_cover_letter": "builder/2026-11-19/cover_letters/mecka--member-of-technical-staff-multimodal-foundation-mo--c4c15909.docx",
+ "job_link": "https://jobs.ashbyhq.com/mecka.ai/c7d0e81e-5421-4463-b197-081390513838",
+ "apply_link": "https://jobs.ashbyhq.com/mecka.ai/c7d0e81e-5421-4463-b197-081390513838/application",
+ "company_size": "small",
+ "company_size_basis": "41 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (41 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you authorized to work in the country you currently reside in?",
+  "[ANSWER, required] Do you now or in the future require sponsorship to work in the country you reside in?",
+  "[ANSWER, optional] Are you willing to relocate for this role?",
+  "[ANSWER, required] Are your compensation expectations within the posted range for this role?",
+  "[ANSWER, required] When are you available to start a new role?  (options: Immediate | 1 weeks' notice | 2 weeks' notice | More than 2 weeks notice)",
+  "[ANSWER, required] Do you regularly use AI tools as a core part of your day-to-day work to automate repetitive tasks, accelerate execution, improve the quality of your work, and increase your overall productivity?",
+  "[ANSWER, required] Which of these areas interest you most? Select all that apply.  (options: Video understanding and annotation | Footage QC with vision-language and video models | Training and post-training of multimodal models)",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone number",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Linkedin"
+ ]
+}

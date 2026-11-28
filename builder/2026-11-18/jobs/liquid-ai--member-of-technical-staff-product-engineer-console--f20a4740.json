@@ -1,0 +1,133 @@
+{
+ "job_id": "liquid-ai--member-of-technical-staff-product-engineer-console--f20a4740",
+ "date_folder": "2026-11-18",
+ "key": "ashby:3914c96f-0fbe-4bae-92fa-5a98f9a927f1",
+ "company": "Liquid AI",
+ "title": "Member of Technical Staff - Product Engineer (Console/API)",
+ "url": "https://jobs.ashbyhq.com/liquid-ai/3914c96f-0fbe-4bae-92fa-5a98f9a927f1",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 80,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "Boston"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "backend",
+  "gpu",
+  "inference optimization",
+  "rest apis"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-18T22:09:05Z",
+ "first_seen": "2026-11-19T00:20:41Z",
+ "job_description": "ABOUT LIQUID AI\n\nSpun out of MIT CSAIL, we build general-purpose AI systems that run efficiently across deployment targets, from data center accelerators to on-device hardware, ensuring low latency, minimal memory usage, privacy, and reliability. We partner with enterprises across consumer electronics, automotive, life sciences, and financial services. We are scaling rapidly and need exceptional people to help us get there.\n\n\n\n\nTHE OPPORTUNITY\n\nLiquid Console and our API let developers use Liquid’s models in their own applications. We’re looking for a product engineer to make our hosted inference API more reliable under production load and easier to adopt, from a developer’s first successful request to running a critical workflow.\n\nYou’ll build and operate the distributed services behind the API and ship improvements to the Console across onboarding, usage, credits, and billing. You’ll work with inference engineers, go-to-market teammates, and customers to decide what to fix first and take those improvements from discovery through production.\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\nWe need someone who:\n\n - You turn ambiguity into action. You can start with a customer problem, identify the constraints that matter, and deliver without waiting for a fully specified ticket.\n\n - You care about the whole product. You think beyond whether a feature works in isolation to how developers discover it, integrate it, and rely on it when something goes wrong.\n\n - You know what to fix first. You use production data and customer feedback to distinguish urgent problems from nice-to-haves. You ship iteratively and know when a system needs a more durable fix.\n\n\n\n\nTHE WORK\n\n - Build, scale, and operate the distributed services behind Liquid’s public inference API. Improve observability, investigate production issues, and make tradeoffs across reliability, latency, and cost.\n\n - Make it easier for developers to get from sign-up to a successful API request. Improve onboarding, API access, and how the product explains errors and limits.\n\n - Build self-serve Console features for usage, credits, billing, and account management, with clear interfaces backed by dependable services.\n\n - Work with inference engineers to diagnose issues that span the API and model-serving stack. Use customer feedback and production data to prioritize fixes and verify that they worked.\n\n\n\n\nDESIRED EXPERIENCE\n\nWhat you'll need:\n\n - Hands-on experience building and operating a distributed, customer-facing API or service in production, including instrumenting it, debugging failures, and scaling it under load.\n\n - Familiarity with AI model APIs or inference, and the developer workflows around integrating them.\n\n - Experience owning a project end to end, from an ambiguous problem through rollout and iteration, with the ability to work across backend services and customer-facing interfaces.\n\n - Sound product judgment and clear communication. You can explain what you chose to build, what you deferred, and why.\n\nHelpful, not required:\n\n - Experience building developer platforms, public APIs, or self-serve products.\n\n - Familiarity with model serving, GPU inference, or the workflows developers use to integrate model APIs.\n\n - Experience working on a small team or an early-stage product where priorities evolve quickly.\n\n\n\n\nWHAT SUCCESS LOOKS LIKE (YEAR ONE)\n\n - You own a critical part of the inference API in production, from shipping changes to diagnosing issues under real customer traffic.\n\n - You’ve measurably improved a reliability or operability problem, such as reducing timeouts or making incidents faster to diagnose.\n\n - You’ve shipped a Console improvement that removes a recurring obstacle to adoption, and you can show how it made a developer workflow better.\n\n\n\n\nWHAT WE OFFER\n\n - Direct product impact: Help shape the Console and API that connect customers to Liquid’s models, with ownership from the first customer conversation through production.\n\n - Compensation & Equity: Competitive base salary plus equity, so you share in what we build. Final offers reflect skills, experience, and location.\n\n - Time Off: Unlimited PTO, plus company-wide Refill Days, long weekends when the whole company rests together.\n\n - Health & Wellbeing: Comprehensive health coverage, with details varying by location.\n\n - Paid Leave: Paid leave for pregnancy, parenting, medical needs, and caring for family.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/liquid-ai/3914c96f-0fbe-4bae-92fa-5a98f9a927f1/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Github URL (or other project links/repo)",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where are you currently located?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "San Francisco / Bay area",
+     "Boston metro area",
+     "Other US location (open to relocation)",
+     "Other US location (remote only)",
+     "Outside the US (open to relocation)",
+     "Outside the US (remote only)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you hear about Liquid AI?",
+    "required": false,
+    "type": "MultiValueSelect",
+    "options": [
+     "LinkedIn",
+     "Twitter/X",
+     "Hugging Face ",
+     "Research Paper",
+     "Referral",
+     "Recruiter",
+     "Other"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-11-26T04:04:27Z"
+ },
+ "output_resume": "builder/2026-11-18/resumes/liquid-ai--member-of-technical-staff-product-engineer-console--f20a4740.docx",
+ "output_status": "builder/2026-11-18/status/liquid-ai--member-of-technical-staff-product-engineer-console--f20a4740.json",
+ "output_answers": "builder/2026-11-18/answers/liquid-ai--member-of-technical-staff-product-engineer-console--f20a4740.json",
+ "output_cover_letter": "builder/2026-11-18/cover_letters/liquid-ai--member-of-technical-staff-product-engineer-console--f20a4740.docx",
+ "job_link": "https://jobs.ashbyhq.com/liquid-ai/3914c96f-0fbe-4bae-92fa-5a98f9a927f1",
+ "apply_link": "https://jobs.ashbyhq.com/liquid-ai/3914c96f-0fbe-4bae-92fa-5a98f9a927f1/application",
+ "company_size": "small",
+ "company_size_basis": "27 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (27 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Where are you currently located?  (options: San Francisco / Bay area | Boston metro area | Other US location (open to relocation) | Other US location (remote only) | Outside the US (open to relocation) | Outside the US (remote only))",
+  "[ANSWER, optional] How did you hear about Liquid AI?  (options: LinkedIn | Twitter/X | Hugging Face  | Research Paper | Referral | Recruiter | Other)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone Number",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Github URL (or other project links/repo)",
+  "[PROFILE, optional] Resume"
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "job_id": "ambral--member-of-technical-staff-new-grad--9c5b85ac",
+ "date_folder": "older",
+ "key": "ashby:bfcfbd07-03b9-4e7c-82b1-b17d7c3a5e90",
+ "company": "Ambral",
+ "title": "Member of Technical Staff New Grad",
+ "url": "https://jobs.ashbyhq.com/ambral/bfcfbd07-03b9-4e7c-82b1-b17d7c3a5e90/application?embed=true",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 87,
+ "priority_company": false,
+ "locations": [
+  "SF",
+  "NYC"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "algorithms",
+  "evaluation",
+  "reinforcement learning",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-18T06:20:06Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "WHAT WE DO\n\nAmbral helps enterprises own the intelligence behind their most important workflows.\n\nEvery company has years of historical evidence showing how work gets done: the context people had, the decisions they made, the actions they took, and the outcomes that followed. Today, most of that history is inert. It isn’t structured in a way that companies can use to evaluate models and improve agent behavior.\n\nAmbral turns this history into replayable environments and eval sets grounded in real workflows and observed outcomes. We use those environments to improve model performance through reinforcement learning and other post-training techniques, alongside context engineering, harness design, and agent engineering.\n\nThe result is better, more cost-efficient AI for each enterprise’s specific work, powered by open-weight models that the company owns and controls. This allows each company to retain ownership of its core workflow intelligence instead of outsourcing it to a model provider.\n\nWe graduated from YC S2025, raised millions in funding, and are already deployed within multi-billion dollar enterprises. Now we're growing the founding team.\n\n\n\n\nWHAT YOU’LL DO\n\nWe’re building a replayable environment engine over real enterprise history.\n\nThe system reconstructs a company’s context as it existed at any past time, then exposes that state through the same tools an agent would use in production. This lets us place new policies and agent configurations inside real historical environments, observe how they reason and act, and grade their performance against real outcomes.\n\nYou’ll help build the infrastructure and work hands-on with customers to turn their real enterprise data into a scalable, continuous model-improvement system. The core problems include:\n\n - Forward deploying with our customers to understand their tasks and data\n\n - Developing the environment factory that converts recorded enterprise data and task definitions into runnable environments\n\n - Designing graders to turn ambiguous business objectives into verifiable rewards\n\n - Developing methods for mining useful tasks, trajectories, and evaluation cases from historical workflows\n\n - Experimenting with learning objectives and task design\n\n - Creating eval sets that are representative, reproducible, and resistant to overfitting\n\n - Finding the right combinations of models, tools, context, and policies to maximize performance while reducing inference cost\n\n - Building replay and observability systems that make agent behavior explainable and measurable\n\nThese problems are wide open. You’ll have significant ownership over the production systems that make it real.\n\nYou’ll work directly with the CTO, deploy into real enterprise workflows, and see your implementations tested against consequential problems and observable outcomes.\n\n\n\n\nWHO YOU ARE\n\n - You have experience building production-grade software (internships are ok) or in a quant role\n\n - You write strong software and can build systems that process large, messy datasets at scale\n\n - You have great intuition about systems, abstraction, and data structures\n\n - You’re comfortable turning fuzzy business objectives into tasks and signals that can be evaluated reliably\n\n - You can diagnose whether a model’s limitations come from the model itself, its context, its tools, its harness, or its training\n\n - You can move between research questions and production implementation without treating them as separate jobs\n\n - You care about reproducibility, observability, and understanding why a model behaves the way it does\n\n - You’re looking to do the best work of your life and build something you’ll be proud of for decades\n\nWe care much more about what you’ve built and how you think than credentials or conventional career paths.\n\n\n\n\n\nBENEFITS\n\n - Significant equity and ownership\n\n - Equinox membership\n\n - Free meals, coffee, and snacks\n\n - Health insurance\n\n - Unlimited PTO",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/ambral/bfcfbd07-03b9-4e7c-82b1-b17d7c3a5e90/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you currently authorized to work in the US?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you ever need sponsorship (now or in the future)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your earliest possible start date?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have a hard deadline to make a decision?",
+    "required": false,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-26T11:15:58Z"
+ },
+ "output_resume": "builder/older/resumes/ambral--member-of-technical-staff-new-grad--9c5b85ac.docx",
+ "output_status": "builder/older/status/ambral--member-of-technical-staff-new-grad--9c5b85ac.json",
+ "output_answers": "builder/older/answers/ambral--member-of-technical-staff-new-grad--9c5b85ac.json",
+ "output_cover_letter": "builder/older/cover_letters/ambral--member-of-technical-staff-new-grad--9c5b85ac.docx",
+ "job_link": "https://jobs.ashbyhq.com/ambral/bfcfbd07-03b9-4e7c-82b1-b17d7c3a5e90/application?embed=true",
+ "apply_link": "https://jobs.ashbyhq.com/ambral/bfcfbd07-03b9-4e7c-82b1-b17d7c3a5e90/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you currently authorized to work in the US?",
+  "[ANSWER, required] Will you ever need sponsorship (now or in the future)?",
+  "[ANSWER, required] What is your earliest possible start date?",
+  "[ANSWER, optional] Do you have a hard deadline to make a decision?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

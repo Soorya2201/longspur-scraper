@@ -1,0 +1,173 @@
+{
+ "job_id": "matx--software-engineer-ai-tooling--393519b0",
+ "date_folder": "2026-09-22",
+ "key": "ashby:4d6a4a63-2430-4ada-86b7-4c17cecad6b5",
+ "company": "MatX",
+ "title": "Software Engineer, AI Tooling",
+ "url": "https://jobs.ashbyhq.com/matx/4d6a4a63-2430-4ada-86b7-4c17cecad6b5",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 84,
+ "priority_company": true,
+ "locations": [
+  "Mountain View"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "compilers",
+  "evaluation",
+  "llm",
+  "python",
+  "rust"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-09-22T21:54:06Z",
+ "first_seen": "2026-10-15T23:57:31Z",
+ "job_description": "WHAT MATX IS BUILDING\n\nMatX's mission is to make the world’s best AI models run as efficiently as allowed by physics, bringing the world years ahead in AI quality and availability. We build custom silicon for training and running the world's largest AI models, with hardware/software co-design across ISA, RTL, simulator, compiler, and kernels. The AI tooling team sits across that whole stack and owns the agent harnesses and shared workflows that turn general-purpose coding agents into ones maximally useful on each layer.\n\n\n\n\nABOUT THE POSITION\n\nFrontier agents are stronger on our Rust and Python than on our Bluespec and SystemVerilog. What context, tools, and checks make an agent trustworthy on a testbench or a timing report, and how do you know? Very few people anywhere have worked through these questions on a chip that has to tape out, with the engineers who sign off on it working next to them. You'd work side-by-side with our hardware engineers, learn how RTL design, design verification (DV), and physical design (PD) work here, codify what's already working, and build what's missing.\n\n \n\n\nWHAT YOU'LL DO HERE:\n\n - Close the gap where agents are worst at hardware engineering work. Pair with RTL, DV, and PD engineers while they work, watch where their agents stumble, and identify and ship context, tools, or harness improvements.\n\n - Build tools to address problems that only exist now that agents write code, e.g. a review tool that breaks a large agent-generated diff into reviewable pieces.\n\n - Build the eval loop for our AI tooling by taking bugs out of our repo's history, replaying them against different agent configurations, and using the results to decide what we adopt.\n\n \n\n\nWHO YOU ARE:\n\n - Have RTL design, DV, or PD fluency, or will build it fast. You don't need to have taped out a chip, but you'd be working RTL, DV, and PD problems daily and judging to what extent an agent’s answer is accurate.\n\n - Use coding agents heavily and have strong opinions on what you let them do, what you don't, and how you verify their work.\n\n - Built engineering workflows (methodology, flow automation, review tooling, agent harnesses) that other engineers adopted and kept.\n\n - Notice LLM agents asserting something confidently wrong and modify their harness in response.\n\n \n\n\nBONUS POINTS IF YOU HAVE:\n\n - Built tooling or automation for chip design flows.\n\n - Are familiar with Bluespec or another high-level HDL, or with architecture and performance simulators.\n   \n   \n\n\nCOMPENSATION\n\nThe US base salary for this full-time position is determined based on a variety of factors including role, experience, location, job related skills, and relevant education and training. Career length is only a guideline for compensation.\n\n - Early Career - $160,000 - $275,000 + equity\n\n - Mid Career - $175,000 - $450,000 + equity\n\n - Senior Career - $275,000 - $600,000 + equity\n\n \n\nWhat We Offer\n\n - Time off: 4 weeks PTO (accrued) + 12 company Holidays + 3 religious observance days\n\n - Health:\n   \n   - Medical. Company-subsidized Medical (Kaiser or Anthem) for employees & dependents\n   \n   - Dental + Vision. Guardian Dental and Vision insurances for employee & dependents\n   \n   - HSA and FSA offerings via Lively (HSA includes MatX lump sum contribution)\n   \n   - Concierge Care Advocates via Mishe. A white-glove service to help you navigate the maze of insurance, find providers, file (and appeal) claims\n   \n   - Travel medical insurance. Covers both business and personal trips\n\n - MatX Family Fund. $6k fund via Benepass to fill the gaps in traditional insurance. Covers family-building, maternity, menopause, mental health and bodywork.\n\n - Financial Wellbeing:\n   \n   - Retirement. Choose from Roth/ 401K (or both) retirement plans with up to 5% company contribution to 401K (even if you don't contribute).\n   \n   - Wealthfront Workplace Accounts. Non-401K investment, high-yield savings & brokerage. MatX pays your fees for the 1st $100K\n   \n   - Life, AD&D and Disability. Company-paid life insurance (up to $300K) and long-term disability insurances.\n\n - Daily Meals: MatX provides $80/day budget for onsite and remote meals, via a plethora of options including Webox, Locale, plus Ramp virtual cards.\n\n - Commute on Us: Commute on our company Uber account, or reimburse your train rides. Either way, we pay 100% for your daily commute.\n\n - WFH Support:\n   \n   - Home Setup. $1500 to make your home office comfortable & productive for you\n   \n   - Cell & Internet Reimbursement. $60/mo for cellular and $60/mo for wifi\n\n - Professional Development: $1500 Professional Development Budget (per year)\n\n - MatX E[x]tras: $50/mo to use on whatever perk you value most\n\n - Mental Wellbeing: 100% paid mental health benefit via SpringHealth and Guardian EAP\n\n - Support to Parents: Up to 20 weeks paid parental leave regardless of path to parenthood, up to 18 weeks pregnancy disability leave, and flexible return-to-work hours\n\nAs part of our dedication to the diversity of our team and our focus on creating an inviting and inclusive work experience, MatX is committed to a policy of Equal Employment Opportunity and will not discriminate against an applicant or employee on the basis of race, color, religion, creed, national origin or ancestry, sex, gender, gender identity, gender expression, sexual orientation, age, physical or mental disability, medical condition, marital/domestic partner status, military and veteran status, genetic information or any other legally recognized protected basis under federal, state or local laws, regulations or ordinances.\n---------\n\nThis position requires access to information that is subject to U.S. export controls. This offer of employment is contingent upon the applicant's capacity to perform job functions in compliance with U.S. export control laws without obtaining a license from U.S. export control authorities.\n--------\n\nMatX does not accept unsolicited resumes from individual recruiters or third-party recruiting agencies in response to job postings. No fee will be paid to third parties who submit unsolicited candidates directly to our hiring managers or People team and any resumes submitted are deemed to be the property of MatX.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/matx/4d6a4a63-2430-4ada-86b7-4c17cecad6b5/application",
+  "questions": [
+   {
+    "label": "Legal Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Preferred Name",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred Pronouns",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What pronouns should be used to refer to you?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Linkedin Profile or Website Link",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Which best applies to your ideal work location?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I'd work hybrid from Mountain View HQ",
+     "I'd work hybrid from San Francisco (cowork space or MatX office opening soon!)",
+     "I'd work from either MV or SF; I'm flexible",
+     "I'd work from Tel Aviv office",
+     "I'd work remotely"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently authorized to work in the US?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require MatX to sponsor an immigration case in order to employ you (for example, H-1B or other employment-based immigration case)?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Can you share about a project that you feel is relevant or that you're particularly proud of, and include a link to the repository/Github if available?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Export Control Q1 - Are you one of the following?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 9,
+  "fetched_at": "2026-11-27T13:16:57Z"
+ },
+ "output_resume": "builder/2026-09-22/resumes/matx--software-engineer-ai-tooling--393519b0.docx",
+ "output_status": "builder/2026-09-22/status/matx--software-engineer-ai-tooling--393519b0.json",
+ "output_answers": "builder/2026-09-22/answers/matx--software-engineer-ai-tooling--393519b0.json",
+ "output_cover_letter": "builder/2026-09-22/cover_letters/matx--software-engineer-ai-tooling--393519b0.docx",
+ "job_link": "https://jobs.ashbyhq.com/matx/4d6a4a63-2430-4ada-86b7-4c17cecad6b5",
+ "apply_link": "https://jobs.ashbyhq.com/matx/4d6a4a63-2430-4ada-86b7-4c17cecad6b5/application",
+ "company_size": "small",
+ "company_size_basis": "39 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (39 open roles on its careers board); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, required] Legal Name",
+  "[ANSWER, optional] Preferred Pronouns",
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, optional] What pronouns should be used to refer to you?",
+  "[ANSWER, required] Which best applies to your ideal work location?  (options: I'd work hybrid from Mountain View HQ | I'd work hybrid from San Francisco (cowork space or MatX office opening soon!) | I'd work from either MV or SF; I'm flexible | I'd work from Tel Aviv office | I'd work remotely)",
+  "[ANSWER, required] Are you currently authorized to work in the US?",
+  "[ANSWER, required] Will you now or in the future require MatX to sponsor an immigration case in order to employ you (for example, H-1B or other employment-based immigration case)?",
+  "[ANSWER, optional] Can you share about a project that you feel is relevant or that you're particularly proud of, and include a link to the repository/Github if available?",
+  "[ANSWER, required] Export Control Q1 - Are you one of the following?",
+  "[PROFILE, optional] Preferred Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, optional] Linkedin Profile or Website Link"
+ ]
+}

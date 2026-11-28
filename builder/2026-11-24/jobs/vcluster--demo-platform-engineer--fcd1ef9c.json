@@ -1,0 +1,117 @@
+{
+ "job_id": "vcluster--demo-platform-engineer--fcd1ef9c",
+ "date_folder": "2026-11-24",
+ "key": "ashby:d150af34-b735-4ad0-8bc2-34af0267f4c7",
+ "company": "vCluster",
+ "title": "Demo Platform Engineer",
+ "url": "https://jobs.ashbyhq.com/vClusterLabs/d150af34-b735-4ad0-8bc2-34af0267f4c7",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 76,
+ "priority_company": true,
+ "locations": [
+  "United States"
+ ],
+ "location_tier": "us_pay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "bash",
+  "cuda",
+  "full stack",
+  "git",
+  "gpu",
+  "kubernetes",
+  "machine learning",
+  "node.js",
+  "python"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [],
+ "salary": "$140K – $165K • Offers Equity • Offers Bonus",
+ "posted_at": "2026-11-24T22:01:49Z",
+ "first_seen": "2026-11-25T00:23:17Z",
+ "job_description": "As a Demo Platform Engineer at vCluster Labs, you aren't just building demos; you are building the platform the entire Customer Engineering team sells on. You will own one shared, on-demand demo environment and one scenario library that stay current with every capability we ship, so any Solutions Engineer, CSE, or AI Infrastructure Engineer can show vCluster at its best without touching setup.\n\nThis is an internal force multiplier role: no accounts, no quota. Your customers are the CE team and anyone at vCluster Labs who needs to show the product. You will cut time to first demo for new hires, make live demos fail-proof, and turn the workflows CE repeats most into AI-powered tools the whole team runs and trusts.\n\n\n\n\nAS A DEMO PLATFORM ENGINEER, YOUR ROLE WILL INCLUDE:\n\n - Demo Environment as a Product: You will build, run, and evolve the on-demand demo environment like a product, with versioned releases, a ranked backlog, and a pull request path that lets CE contribute without breaking live environments. You will deliver self-service spin-up with automatic expiry and teardown, pre-configured licensing, per-user isolation, and cost caps, so nobody hand-configures anything before they can show something.\n\n - Full Product Coverage: You will keep the environment able to show the full product line: vCluster, vCluster Platform, vNode, and vMetal. That means tenant clusters on shared and private nodes, Auto Nodes, the vNode runtime, emulated bare metal provisioning, the Platform UI across multiple control plane clusters, OIDC, and the Argo CD golden path, plus scenarios on real GPU and bare metal hardware.\n\n - Scenario Library and Release Readiness: You will turn each capability into a field-ready scenario on the vCluster Demo Framework, with a value map, a Tell-Show-Tell script, sample workloads, and a recorded fallback. You are Customer Zero for every release: you work with Product and Engineering ahead of launch so new capabilities are demoable the day they ship, not weeks later.\n\n - High-Stakes Builds: You will build custom demos for strategic deals on short deadlines and own the technical setup for booths, keynotes, and webinars. You will also give every CE interview candidate a consistent, auto-expiring environment for their final-round demo.\n\n - Enablement and Feedback Loop: You will write the runbooks, guided walkthroughs, and hands-on labs that let a new hire self-serve through every scenario. You will report the product gaps, rough edges, and documentation holes you find, with reproduction steps and field impact.\n\n - AI-Powered Workflows: You will find the workflows CE repeats most and turn them into shared skills, agents, and templates anyone on the team can run. You will test their outputs and set clear guidance on where human review is required.\n\n\nTHIS ROLE COULD BE A FIT FOR YOU IF YOU BRING:\n\n - Hands-on Kubernetes: You install, operate, and debug clusters in real environments, not only deploy to them.\n\n - Infrastructure automation and code: You work fluently with Terraform or equivalent, Helm, and GitOps with Argo CD or Flux. You write Go, Python, or Bash that other people have run and maintained.\n\n - Tooling others depend on: You have built demo environments, internal platforms, developer tooling, lab or training infrastructure, or CI systems that other engineers relied on every day.\n\n - Technical storytelling: You can explain why a capability matters to a business and structure a demo around it. You write runbooks and walkthroughs someone else can follow cold.\n\n - AI workflows people actually adopted: You have built agents, skills, prompts, or tool integrations that other people use, beyond your own workflow.\n\n - Bias for action: You ship working results against tight, shifting deadlines and incomplete requirements.\n\n\nBONUS POINTS FOR:\n\n - Bare metal and private infrastructure: Provisioning with Metal3, Ironic, PXE, or Redfish, plus CNI and CSI configuration on private infrastructure.\n\n - GPU infrastructure: Exposure to the NVIDIA GPU Operator and CUDA tooling.\n\n - Tenant isolation: Familiarity with vCluster or other Kubernetes tenant isolation approaches.\n\n - Demo methodology: Demo2Win or similar demo training.\n\n\nABOUT VCLUSTER LABS\n\nWe're the #1 platform for AI infrastructure, trusted by the world's fastest-growing AI cloud builders. We're a venture-backed startup that's raised over $28M from top-tier investors including Khosla Ventures (first investor in OpenAI, GitLab, Stripe, and DoorDash), and we're in a hyper-growth phase looking for motivated people to join our team. Our headquarters are in San Francisco (Salesforce Tower), but our team is distributed around the globe with a remote-first culture.\n\nWe give AI Cloud providers and AI factories a hyperscaler-like experience on their own GPU infrastructure. Our platform runs the full stack an operator needs, from bare metal provisioning and node lifecycle management up through managed Kubernetes, Slurm, Ray, and inference clusters, so they can turn raw GPUs into cluster products they can sell in days instead of spending 12+ months building it themselves. Today we power over 100,000 GPUs and 1 million CPUs across 50+ AI clouds and Fortune 500 companies, backed by a team of 40+ infrastructure engineers who build alongside our customers rather than just shipping them software.\n\nWe're the company behind vCluster, the open source technology for tenant isolation on Kubernetes, with 11,000+ GitHub stars and 40M+ tenant clusters created since 2021. Open source is part of our DNA. At KubeCon North America 2025, we launched our Infrastructure Tenancy Platform for AI, a Kubernetes-native framework built for running AI, ML, and GPU-intensive workloads anywhere, with an NVIDIA-validated reference architecture for DGX systems.\n\nBenefits\n\nWe offer the following benefits:\n\n - Competitive Salary: We offer a competitive compensation package, including equity.\n\n - Premium Insurance: Health, dental, vision, and life Insurance, including plans for you and eligible dependents (benefits vary depending on country).\n\n - Flexible Working Schedule:  You have a doctor’s appointment or need to head to the supermarket to get groceries at 2pm? We won’t have an issue with that. To us, results matter more than clocking in and out at the same time every day.\n\n - Workplace Flexibility:  We’re very flexible about where you work. We know things can change in life and we’re happy to adjust the work environment for you along the way.\n\n\n\n\n\nCULTURE & VALUES\n\nAt vCluster Labs, we value and stand for:\n\n 1. Make it Happen: We have a relentless bias for action and the grit to push through obstacles. We do whatever it takes to figure it out, put in the work, and ruthlessly prioritize the actions that drive measurable impact for the business.\n\n 2. Own the Outcome: We understand that our responsibility doesn't end when a task is checked off; it ends when the value is delivered. We connect our daily individual actions to the broader success of the company and our customers.\n\n 3. Create Wow: We measure success by the experience we generate, both inside and outside the company. For our customers, this means impressive speed and intuitive experiences. For our team, this means going the extra mile to support one another and to continuously drive each other to new heights.\n\n 4. Open Source, Open Mind: We are actively contributing to and maintaining open-source projects. Internally, we foster meritocracy — the strongest ideas win, no matter who or where they come from.\n\n 5. Build Tomorrow’s Standards, Intentionally: We don't just ship software; we define the state-of-the-art of tomorrow. We are fearless in tearing down old approaches to build something better, but we are disciplined in how we do it because we know our users rely on our technology to run mission-critical infrastructure platforms.\n    \n    \n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/vClusterLabs/d150af34-b735-4ad0-8bc2-34af0267f4c7/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Full Legal Name",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Additional Information",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-11-25T00:24:20Z"
+ },
+ "output_resume": "builder/2026-11-24/resumes/vcluster--demo-platform-engineer--fcd1ef9c.docx",
+ "output_status": "builder/2026-11-24/status/vcluster--demo-platform-engineer--fcd1ef9c.json",
+ "output_answers": "builder/2026-11-24/answers/vcluster--demo-platform-engineer--fcd1ef9c.json",
+ "output_cover_letter": "builder/2026-11-24/cover_letters/vcluster--demo-platform-engineer--fcd1ef9c.docx",
+ "job_link": "https://jobs.ashbyhq.com/vClusterLabs/d150af34-b735-4ad0-8bc2-34af0267f4c7",
+ "apply_link": "https://jobs.ashbyhq.com/vClusterLabs/d150af34-b735-4ad0-8bc2-34af0267f4c7/application",
+ "company_size": "small",
+ "company_size_basis": "34 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (34 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Full Legal Name",
+  "[ANSWER, optional] Additional Information",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] LinkedIn Profile URL",
+  "[PROFILE, required] Location",
+  "[PROFILE, optional] Resume"
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "job_id": "lila-sciences--co-op-ai-driven-equation-discovery--4dc38a82",
+ "date_folder": "2026-10-30",
+ "key": "greenhouse:4469152009",
+ "company": "Lila Sciences",
+ "title": "Co-Op, AI-Driven Equation Discovery",
+ "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4469152009",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 68,
+ "priority_company": false,
+ "locations": [
+  "Cambridge, MA USA; San Francisco, CA USA",
+  "San Francisco, CA",
+  "Alewife, Cambridge, MA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "agents",
+  "evaluation",
+  "jax",
+  "llm",
+  "machine learning",
+  "optimization",
+  "python",
+  "pytorch"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-30T19:22:34Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "Your Impact at LILA\n\nThe PS AI team sits at the intersection of Physical Sciences R&D and AI/ML. Lila runs high-throughput experiments across electrochemistry, formulations, and advanced materials, generating rich datasets that demand more than black-box models.\n\nAs a Co-Op focused on AI-driven equation discovery, you will develop and benchmark methods that extract interpretable governing equations directly from that data. Discovered equations reveal the underlying physics, make predictions explainable, and serve as mechanistic building blocks for digital twins and closed-loop optimization.\n\nYou will work alongside PS AI researchers and physical scientists, helping shape how Lila turns experimental data into scientific understanding at scale.\n\nWhat You'll Be Building\n\n• Build end-to-end equation discovery pipelines from preprocessing through candidate generation and validation\n\n• Benchmark symbolic regression methods (SINDy, PDE-FIND, PySR, LLM-guided search) on Lila campaign data\n\n• Apply equation discovery to live electrochemistry, formulation, and materials datasets\n\n• Design evaluation harnesses measuring recovery rate, generalization, noise robustness, and physical consistency\n\n• Embed discovered equations into surrogate models, physics-informed models, and experimental digital twins\n\n• Translate open scientific questions into concrete problems with datasets, baselines, and success criteria\n\n• Document and present findings across PS AI and domain science teams\n\nWhat You'll Need to Succeed\n\n• Pursuing a Master's or PhD in ML, CS, applied math, physics, materials science, or chemical engineering\n\n• Strong Python skills with hands-on experience in PyTorch, JAX, or similar\n\n• Experience applying machine learning to messy, real-world scientific or experimental data\n\n• Solid grounding in linear algebra, calculus, and probability\n\n• Comfort reading and implementing methods from ML research papers\n\n• Ability to frame open-ended scientific questions as concrete ML tasks\n\n• Clear communication across research, engineering, and physical science teams\n\nBonus Points For\n\n• Working knowledge of symbolic or sparse regression methods (SINDy, PySR, PDE-FIND, or equivalent)\n\n• Experience with LLM-guided or agentic symbolic regression (LLM-SR, SR-Scientist, or similar)\n\n• Background in physics-informed ML, uncertainty quantification, or operator learning (PINNs, neural ODEs, FNO, DeepONet)\n\n• Exposure to digital twin or closed-loop workflows: model calibration, active learning, Bayesian optimization\n\n• Domain knowledge in electrochemistry, formulations, superconductors, or materials science\n\nAbout LILA\n\nLila Sciences is building Scientific Superintelligence™ to solve humankind's greatest challenges. We believe science is the most inspiring frontier for AI. Rather than hard-coding expert knowledge into tools, LILA builds systems that can learn for themselves.\n\nLILA combines advanced AI models with proprietary AI Science Factory™ instruments into an operating system for science that executes the entire scientific method autonomously, accelerating discovery at unprecedented speed, scale, and impact across medicine, materials, and energy. Learn more at www.lila.ai.\n\nGuided by our core values of truth, trust, curiosity, grit, and velocity, we move with startup speed while tackling problems of historic importance. If this sounds like an environment you'd love to work in, even if you don't meet every qualification listed above, we encourage you to apply.\n\nWe’re All In\n\nLila Sciences is committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status.\n\nInformation you provide during your application process will be handled in accordance with our Candidate Privacy Policy.\n\nA Note to Agencies\n\nLila Sciences does not accept unsolicited resumes from any source other than candidates. The submission of unsolicited resumes by recruitment or staffing agencies to Lila Sciences or its employees is strictly prohibited unless contacted directly by Lila Science’s internal Talent Acquisition team. Any resume submitted by an agency in the absence of a signed agreement will automatically become the property of Lila Sciences, and Lila Sciences will not owe any referral or other fees with respect thereto.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4469152009",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you currently reside within the continental United States?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work in the specified job location, or are you willing to relocate for this position?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Why Lila, why this role, and why at this moment in your life?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Privacy Notice",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "I have read and acknowledge the privacy notice below"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-24T16:02:36Z"
+ },
+ "output_resume": "builder/2026-10-30/resumes/lila-sciences--co-op-ai-driven-equation-discovery--4dc38a82.docx",
+ "output_status": "builder/2026-10-30/status/lila-sciences--co-op-ai-driven-equation-discovery--4dc38a82.json",
+ "output_answers": "builder/2026-10-30/answers/lila-sciences--co-op-ai-driven-equation-discovery--4dc38a82.json",
+ "output_cover_letter": "builder/2026-10-30/cover_letters/lila-sciences--co-op-ai-driven-equation-discovery--4dc38a82.docx",
+ "job_link": "https://job-boards.greenhouse.io/lilasciences/jobs/4469152009",
+ "apply_link": "https://job-boards.greenhouse.io/lilasciences/jobs/4469152009",
+ "company_size": "mid",
+ "company_size_basis": "114 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (114 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)?  (options: Yes | No)",
+  "[ANSWER, required] Do you currently reside within the continental United States?  (options: Yes | No)",
+  "[ANSWER, required] Are you able to work in the specified job location, or are you willing to relocate for this position?  (options: Yes | No)",
+  "[ANSWER, required] Why Lila, why this role, and why at this moment in your life?",
+  "[ANSWER, required] Privacy Notice  (options: I have read and acknowledge the privacy notice below)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, optional] Resume/CV",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
+ ]
+}

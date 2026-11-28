@@ -1,0 +1,112 @@
+{
+ "job_id": "cognition--research-engineer-safety-alignment--5b682978",
+ "date_folder": "2026-10-09",
+ "key": "ashby:023cea7e-70db-4f79-8e82-c57564466622",
+ "company": "Cognition",
+ "title": "Research Engineer, Safety & Alignment",
+ "url": "https://jobs.ashbyhq.com/cognition/023cea7e-70db-4f79-8e82-c57564466622",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "agents",
+  "evaluation",
+  "jax",
+  "machine learning",
+  "python",
+  "pytorch"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-09T13:44:58Z",
+ "first_seen": "2026-10-09T17:02:58Z",
+ "job_description": "WE ARE AN APPLIED AI LAB BUILDING END-TO-END SOFTWARE AGENTS.\n\nWe're the makers of Devin, the first AI software engineer. \n\nOur team is extremely talent-dense. Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI including Scale AI, Palantir, Cursor, Waymo, Tesla, Lunchclub, Modal, Google DeepMind, and Nuro.\n\nBuilding Devin is just the first step—our hardest challenges still lie ahead. If you’re excited to solve some of the world’s biggest problems and build AI that can reason on real-world tasks, apply to join us.\n\n\nROLE MISSION\n\nDevin writes and runs code, uses tools, takes actions in real customer systems, and operates for hours without a human in the loop. Safety here is not a research paper; it is whether an agent behaves correctly in production, millions of times a day. You will be a founding member of Cognition's safety team, reporting to the Head of Safety. You will build the evaluations and red-teaming that gate every release, develop alignment methods that shape how our models are trained, and work directly with the agent team on how Devin plans, acts, and asks for help. This is a hands-on research engineering role for someone who wants their safety work to run in the loop of a real agent, not sit in a benchmark.\n\n\n\n\nWHAT YOU'LL ACCOMPLISH\n\n - Build agentic safety evals: Design and run evaluations for the failure modes that matter for autonomous agents: unsafe actions, prompt injection, data exfiltration, sandbox escape, reward hacking, and misuse. Make them fast enough to run on every model and product release.\n\n - Red-team Devin: Attack the agent and its harness systematically. Find the failures before customers do and turn them into fixes and regression tests.\n\n - Develop alignment methods: Work with post-training on reward modeling, preference data, constitutional approaches, and other techniques that make the model safer without making it worse at the job.\n\n - Shape the agent harness: Partner with the agent team on permissions, oversight, and escalation: when Devin should act, when it should ask, and how it should explain itself.\n\n - Publish and share: Contribute to Cognition's external safety work through papers, evals, and open methods where it makes sense.\n   \n   \n\n\nEXCEPTIONAL CANDIDATES HAVE DEMONSTRATED\n\n - Safety or alignment research experience: Hands-on work on evaluations, red-teaming, alignment, or interpretability at a frontier AI lab or in published research. You have built things that changed how a model was trained or deployed.\n\n - Agentic systems understanding: You know how agents fail in practice: tool misuse, specification gaming, long-horizon drift, adversarial inputs. You have measured it or have concrete ideas about how to.\n\n - Strong engineering fundamentals: Proficiency in Python and PyTorch (or JAX). You can build eval infrastructure, run experiments at scale, and read the training and inference code.\n\n - Empirical rigor: You design clean experiments, report results honestly, and know the difference between a real improvement and noise.\n\n - Comfort with adversarial thinking: You enjoy breaking systems and are good at it.\n\n - Relevant industry experience: Prior experience at a frontier AI lab, applied AI company, or developer tools company.\n\n - Advanced degree: PhD in Computer Science, Machine Learning, Physics, Mathematics, or a related discipline; or equivalent industry research experience.\n\n\nOUR COMMITMENT\n\nEqual Opportunity. Cognition is an equal opportunity employer. We do not discriminate on the basis of any protected characteristic under applicable law. We are committed to providing reasonable accommodations for candidates with disabilities throughout the hiring process - please let us know if you need any. Cognition also considers applicants with criminal histories consistent with the SF Fair Chance Ordinance and similar local laws.\n\nData Privacy and Arbitration: By submitting your application, you agree to our Global Applicant and Job Candidate Privacy Notice https://cognition.com/documents/Cognition-Global-Applicant-and-Job-Candidate-Privacy-Notice.pdf. For US applicants, by submitting your application, you agree to the Applicant Arbitration Agreement https://cognition.com/documents/Cognition-Applicant-Arbitration-Agreement.pdf.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/cognition/023cea7e-70db-4f79-8e82-c57564466622/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred Name",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Linkedin profile",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Is there anything else you'd like to add in support of your application?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-11-21T03:30:17Z"
+ },
+ "output_resume": "builder/2026-10-09/resumes/cognition--research-engineer-safety-alignment--5b682978.docx",
+ "output_status": "builder/2026-10-09/status/cognition--research-engineer-safety-alignment--5b682978.json",
+ "output_answers": "builder/2026-10-09/answers/cognition--research-engineer-safety-alignment--5b682978.json",
+ "output_cover_letter": "builder/2026-10-09/cover_letters/cognition--research-engineer-safety-alignment--5b682978.docx",
+ "job_link": "https://jobs.ashbyhq.com/cognition/023cea7e-70db-4f79-8e82-c57564466622",
+ "apply_link": "https://jobs.ashbyhq.com/cognition/023cea7e-70db-4f79-8e82-c57564466622/application",
+ "company_size": "mid",
+ "company_size_basis": "120 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (120 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] How did you hear about us?",
+  "[ANSWER, optional] Is there anything else you'd like to add in support of your application?",
+  "[PROFILE, required] Name",
+  "[PROFILE, optional] Preferred Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Linkedin profile"
+ ]
+}

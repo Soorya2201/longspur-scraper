@@ -1,0 +1,126 @@
+{
+ "job_id": "skild-ai--research-engineer-post-training-deployment--850da1b7",
+ "date_folder": "older",
+ "key": "greenhouse:4091494008",
+ "company": "Skild AI",
+ "title": "Research Engineer, Post-training & Deployment",
+ "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4091494008",
+ "job_status": "open",
+ "section": "masters",
+ "match_score": 89,
+ "priority_company": false,
+ "locations": [
+  "San Mateo, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "computer vision",
+  "deep learning",
+  "full stack",
+  "jax",
+  "llm",
+  "machine learning",
+  "python",
+  "pytorch",
+  "robotics",
+  "tensorflow"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2024-08-27T20:58:53Z",
+ "first_seen": "2026-10-12T00:52:49Z",
+ "job_description": "Company Overview\n\nAt Skild AI, we are building the world's first general purpose robotic intelligence that is robust and adapts to unseen scenarios without failing. We believe massive scale through data-driven machine learning is the key to unlocking these capabilities for the widespread deployment of robots within society. Our team consists of individuals with varying levels of experience and backgrounds, from new graduates to domain experts. Relevant industry experience is important, but ultimately less so than your demonstrated abilities and attitude. We are looking for passionate individuals who are eager to explore uncharted waters and contribute to our innovative projects.\n\nPosition Overview\n\nWe are looking for a Research Engineer who is passionate about delivering results in the real world. As a member of the post-training team, you’ll be responsible for improving Skild foundation models and deploying them onto robots in the field. You’ll work with customers and deployment data to deliver reliable robot behavior in real-world environments, ensuring our systems are safe, efficient, and robust under operational constraints.\n\nWe work across the final mile of robotics: turning strong lab performance into dependable customer deployments and continuous improvement. By bridging this gap, you will define the standard for how autonomous systems scale from experimental prototypes into indispensable global infrastructure.\n\nResponsibilities\n\n• Research, post-train and evaluate large deep learning models for robotic manipulation tasks.\n\n• Develop frameworks to continuously improve robot behaviors.\n\n• Collaborate closely with our product teams to source and iterate on customer requirements to ensure technical alignment for on-site deployments.\n\n• Own scenario setup and data collection methodologies, managing the operational lifecycle for unique customer use-cases.\n\n• Work with our robotics teams to maintain and ensure robots are deployment-ready and execute full-stack software and hardware deployments at customer sites.\n\n• Build robust testing and evaluation pipelines for tracking model improvements and corner cases.\n\nPreferred Qualifications\n\n• BS, MS or PhD degree in Computer Science, Robotics, Engineering or a related field, or equivalent practical experience.\n\n• Proficiency in Python and at least one deep learning library such as PyTorch, TensorFlow, JAX, etc.\n\n• Deep technical knowledge in computer vision and deep learning for robotics, including reinforcement and imitation learning.\n\n• Prior experience working with large-scale model training.\n\n• Prior experience developing and deploying ML models or software on real robots.\n\n• Prior experience with ROS/ROS2 or other robotics middleware platforms.\n\n• Bonus if you have experience working with customers and deploying real-world robotics applications.\n\n• Bonus if you have experience leveraging LLMs to accelerate development and solve complex engineering problems.\n\nBase Salary Range\n\n$100,000—$300,000 USD",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4091494008",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Personal Website or Portfolio",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require employer sponsorship for employment authorization (e.g., H-1B visa)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-11-24T03:41:22Z"
+ },
+ "output_resume": "builder/older/resumes/skild-ai--research-engineer-post-training-deployment--850da1b7.docx",
+ "output_status": "builder/older/status/skild-ai--research-engineer-post-training-deployment--850da1b7.json",
+ "output_answers": "builder/older/answers/skild-ai--research-engineer-post-training-deployment--850da1b7.json",
+ "output_cover_letter": "builder/older/cover_letters/skild-ai--research-engineer-post-training-deployment--850da1b7.docx",
+ "job_link": "https://job-boards.greenhouse.io/skildai-careers/jobs/4091494008",
+ "apply_link": "https://job-boards.greenhouse.io/skildai-careers/jobs/4091494008",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Will you now or in the future require employer sponsorship for employment authorization (e.g., H-1B visa)?  (options: Yes | No)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, optional] Personal Website or Portfolio"
+ ]
+}

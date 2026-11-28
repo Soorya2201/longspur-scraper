@@ -1,0 +1,245 @@
+{
+ "job_id": "maven-securities--platform-engineer-hybrid-2-3-days-in-chicago-offic--834b750b",
+ "date_folder": "older",
+ "key": "greenhouse:8185796",
+ "company": "Maven Securities",
+ "title": "Platform Engineer (Hybrid) 2/3 days in Chicago Office",
+ "url": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8185796",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 68,
+ "priority_company": false,
+ "locations": [
+  "Chicago",
+  "Chicago"
+ ],
+ "location_tier": "us_pay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "kubernetes",
+  "linux",
+  "networking",
+  "python",
+  "rest apis"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-09-15T20:42:54Z",
+ "first_seen": "2026-11-05T06:21:49Z",
+ "job_description": "Senior Platform Engineer\n\nAbout Maven\n\nMaven is a market-leading proprietary trading firm deploying its own capital across discretionary, systematic, and market-making strategies. Backed by deep expertise in trading, technology, and research, we are relentlessly focused on improving liquidity across global listed derivatives. Through advanced execution and pricing technologies, we improve how financial markets operate.\n\nMaven has a culture that is relaxed and informal but highly rewarding of strong performance. We have offices in London, Amsterdam, Hong Kong, New York and Chicago. Technology is central to how the firm trades, and the people who join get real ownership of what they work on.\n\nThe team\n\nPlatform Engineering builds and operates the environment Maven's applications run on: 22 Kubernetes clusters across Europe, the US and Asia, all on-premises, supporting over 1,100 production deployments for 44 teams and desks.\n\nTeams own their own applications and deploy them themselves. Our job is to build the systems and ways of working that let them do that without coming through us: hosted developer environments, a safe path to production, and the clusters those workloads land on. Linux and networking sit with dedicated teams; we sit between that layer and the people building on top of it. We still get pulled into production problems that cut across stacks, but the aim is always the same: turn a recurring need into something a team can do themselves.\n\nThe role\n\nThis role is based in our Chicago office. You work US hours with the desks here: understand what they are trying to do, turn that into something they can run themselves, and deal with the production problems that cannot wait for London.\n\nYou will work with Platform colleagues in London and Asia, and with the Chicago infrastructure and trading technology teams.\n\nWhat you will be doing\n\n• Sitting with Chicago teams to understand what they are trying to accomplish, including the parts they have not spelled out, and turning that into a requirement the platform team can act on\n\n• Designing better ways of working for those teams: hosted developer environments (Coder), the path from a change to production, templates and checks that make the safe way the easy one\n\n• Recommending how we apply what we already have, and pushing back when a request is the wrong solution\n\n• Following through across the timezone gap so things do not stall when London has gone home\n\n• Being available in US hours when a deployment or application misbehaves, and handling the ones that cannot wait\n\n• Contributing to the shared platform rather than a US-specific fork. One repository, one set of standards\n\n• Working with the Chicago Linux, network and storage teams on anything that spans the hosts and the cluster\n\nWhat we are looking for\n\nAround six years in a platform, SRE, DevOps or development role. Depth matters more than the exact number.\n\n• Comfortable working with traders, researchers and developers: you can listen to a messy request, find the actual problem, and explain a proposed approach in their terms\n\n• Able to recommend a direction and to say no when the ask is unreasonable or would make things worse\n\n• Persistent follow-up. A lot of this job is unfinished conversations across a six-hour gap.\n\n• Production Kubernetes: you have deployed to it, debugged a broken change, and can deal with an incident without waiting for someone else. You do not need to have run a fleet.\n\n• Comfortable with GitOps. We use ArgoCD, Helm and Kustomize; Terraform or similar experience transfers.\n\n• Able to write code to automate work. We use Python most of the time; Go is also useful.\n\n• Experience building a development or deployment process that other teams then ran themselves.\n\nNice to have\n\nNone of these are required.\n\n• Experience in a trading firm, or another environment where the users of the platform are close to the business. Useful, not required; we have hired well from outside finance.\n\n• Judgment about when to decide locally and when to wait for the rest of the team\n\n• Coder, Gitpod, Codespaces, or another hosted developer environment\n\n• Kubernetes on-premises or on bare metal\n\n• Observability stacks you have operated: Prometheus, Thanos, Grafana, OpenTelemetry or similar\n\n• Experience in a new or growing regional team\n\n• Experience using AI-powered tools to improve efficiency and workflows.\n\nWhat we can offer you\n\n• A great engineering environment whereby technology is key to our success.\n\n• The upside of start-up without the associated risks.\n\n• A great, friendly, informal, and highly rewarding culture.\n\n• Informal dress code, loads of free food and social events.\n\n• Fast-growing global firm with plenty of opportunity where you will have significant impact.\n\nOur Benefits\n\nAt Maven, our goal is to create an environment that empowers and motivates our employees to maximise their potential. Our comprehensive benefits package is designed to optimise performance, reward our employees, and allow them time to pursue their passions.\n\nSalary Range: $150000 - $200000, plus a discretionary bonus.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8185796",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about this job?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When would you be available to start?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your salary expectation?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Recruitment Privacy Notice",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Acknowledge"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you require any support or adjustments during the recruitment process for any reason including those related to a disability, please indicate yes here and we will be in contact.\n \nIf you click Yes or No to this question you are opting in and consent to the collection of this information for the purposes of enabling Maven to facilitate any required support or adjustments.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "DisabilityStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I do not want to answer",
+     "No, I do not have a disability and have not had one in the past",
+     "Yes, I have a disability, or have had one in the past"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-26T11:15:53Z"
+ },
+ "output_resume": "builder/older/resumes/maven-securities--platform-engineer-hybrid-2-3-days-in-chicago-offic--834b750b.docx",
+ "output_status": "builder/older/status/maven-securities--platform-engineer-hybrid-2-3-days-in-chicago-offic--834b750b.json",
+ "output_answers": "builder/older/answers/maven-securities--platform-engineer-hybrid-2-3-days-in-chicago-offic--834b750b.json",
+ "output_cover_letter": "builder/older/cover_letters/maven-securities--platform-engineer-hybrid-2-3-days-in-chicago-offic--834b750b.docx",
+ "job_link": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8185796",
+ "apply_link": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8185796",
+ "company_size": "small",
+ "company_size_basis": "31 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (31 open roles on its careers board); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, optional] How did you hear about this job?",
+  "[ANSWER, required] When would you be available to start?",
+  "[ANSWER, required] What is your salary expectation?",
+  "[ANSWER, required] Recruitment Privacy Notice  (options: Acknowledge)",
+  "[ANSWER, required] If you require any support or adjustments during the recruitment process for any reason including those related to a disability, please indicate yes here and we will be in contact.\n \nIf you click Yes or No to this question you are opting in and consent to the collection of this information for the purposes of enabling Maven to facilitate any required support or adjustments.  (options: Yes | No)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location",
+  "[EEO - do not auto-answer, optional] DisabilityStatus  (options: I do not want to answer | No, I do not have a disability and have not had one in the past | Yes, I have a disability, or have had one in the past)",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

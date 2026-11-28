@@ -1,0 +1,88 @@
+{
+ "job_id": "rhoda-ai--software-engineer-intern-inference--e463ac95",
+ "date_folder": "older",
+ "key": "ashby:2de33083-782f-489e-9b91-f40761a36bf4",
+ "company": "Rhoda AI",
+ "title": "Software Engineer Intern, Inference",
+ "url": "https://jobs.ashbyhq.com/rhoda-ai/2de33083-782f-489e-9b91-f40761a36bf4",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 86,
+ "priority_company": false,
+ "locations": [
+  "Sunnyvale, CA",
+  "Sunnyvale, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "c++",
+  "compilers",
+  "cuda",
+  "data pipelines",
+  "deep learning",
+  "diffusion",
+  "embedded",
+  "evaluation",
+  "gpu",
+  "inference optimization",
+  "machine learning",
+  "onnx"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-21T01:58:59Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "At Rhoda AI, we’re building the next generation of generalist intelligent robots. We own the full robotics stack from high-performance hardware and robot systems to the infrastructure and state-of-the-art foundation world models that control our robots. Our robots are designed to be generalists capable of operating in complex, real-world environments and handling long-tail edge cases, made possible by our cutting edge research and end-to-end system design. We've raised over $450M and are investing aggressively in model research, infrastructure, hardware development, and manufacturing scale-up to make generalist robotics a reality.\n\n\nTHE ROLE\n\nOur foundation world models have to run fast enough to control robots in the real world, and efficiently enough to support large-scale research. As an Inference Infrastructure Engineer Intern, you'll work with our infra and research engineers to make model inference faster and more efficient across the stack, from data pipelines down to GPU kernels. You'll own a scoped, high-impact project end to end, ship it into our production or research workflow, and present your results to the team.\n\n\nWHAT YOU'LL DO\n\n - Profile and benchmark inference for large video and world models to find bottlenecks in latency, throughput, and memory.\n\n - Apply and evaluate inference optimization techniques like quantization and low-precision inference, step distillation and sampling acceleration for diffusion-style models, attention and caching optimizations across frames, model compilation, and graph-level optimizations.\n\n - Make data movement and processing more efficient: video decoding and preprocessing, input pipelines, host–device transfer, caching, and storage/IO paths that feed inference and training.\n\n - Write and tune GPU kernels (CUDA, Triton, or similar) for performance-critical operators, and integrate them into our inference stack.\n\n - Build tooling and benchmarks that let the team track performance regressions and improvements reliably.\n\n - Work with researchers to turn promising ideas into production-quality infrastructure.\n\n\nWHAT WE'RE LOOKING FOR\n\nYou don't need all of these. Strong depth in any one of the areas below is enough to apply:\n\n - ML inference optimization: hands-on experience making deep learning models run faster or cheaper, e.g. quantization (INT8/FP8), pruning/distillation, operator fusion, mixed precision, or compilers and runtimes such as torch.compile, TensorRT, ONNX Runtime, or TVM.\n\n - Data efficiency optimization: experience speeding up data loading and preprocessing pipelines (especially video or other high-bandwidth sensor data), cutting IO and memory overhead, or improving data/compute utilization in ML systems.\n\n - GPU kernel optimization: experience writing or tuning GPU kernels in CUDA, Triton, CUTLASS, or similar; familiarity with the GPU memory hierarchy, occupancy, and profiling tools (Nsight Systems/Compute, PyTorch profiler).\n\n\nBASIC QUALIFICATIONS\n\n - Currently pursuing a BS, MS, or PhD in Computer Science, Electrical/Computer Engineering, or a related field.\n\n - Strong programming skills in Python and/or C++.\n\n - Solid understanding of deep learning fundamentals and at least one framework (PyTorch preferred).\n\n - Comfortable reading performance data and reasoning about trade-offs between latency, throughput, memory, and accuracy.\n\n\nNICE TO HAVE\n\n - Experience with video model inference is a huge plus, e.g. optimizing video generation, video diffusion, or world models, or real-time video understanding pipelines.\n\n - Research experience in systems or ML, e.g. publications or substantial research projects (MLSys, OSDI/SOSP, CVPR/ICCV, NeurIPS/ICML/ICLR, or similar).\n\n - Experience with real-time or latency-critical inference, e.g. on robots or edge/embedded accelerators.\n\n - Experience with multi-GPU inference (tensor/sequence/pipeline parallelism).\n\n - Contributions to open-source ML systems projects.\n\n\nWHAT YOU'LL GET\n\n - A real project with measurable impact on robots operating in the real world.\n\n - Mentorship from experienced infra and research engineers.\n\n - Access to modern GPU compute for experiments.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/rhoda-ai/2de33083-782f-489e-9b91-f40761a36bf4/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-11-24T16:02:47Z"
+ },
+ "output_resume": "builder/older/resumes/rhoda-ai--software-engineer-intern-inference--e463ac95.docx",
+ "output_status": "builder/older/status/rhoda-ai--software-engineer-intern-inference--e463ac95.json",
+ "output_answers": "builder/older/answers/rhoda-ai--software-engineer-intern-inference--e463ac95.json",
+ "output_cover_letter": "builder/older/cover_letters/rhoda-ai--software-engineer-intern-inference--e463ac95.docx",
+ "job_link": "https://jobs.ashbyhq.com/rhoda-ai/2de33083-782f-489e-9b91-f40761a36bf4",
+ "apply_link": "https://jobs.ashbyhq.com/rhoda-ai/2de33083-782f-489e-9b91-f40761a36bf4/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

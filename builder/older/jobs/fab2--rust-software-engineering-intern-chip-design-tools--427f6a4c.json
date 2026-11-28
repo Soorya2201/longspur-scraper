@@ -1,0 +1,190 @@
+{
+ "job_id": "fab2--rust-software-engineering-intern-chip-design-tools--427f6a4c",
+ "date_folder": "older",
+ "key": "ashby:4e3958f5-4e0d-4acc-9072-e40822ddf904",
+ "company": "Fab2",
+ "title": "Rust Software Engineering Intern, Chip Design Tools - Winter",
+ "url": "https://jobs.ashbyhq.com/Fab2/4e3958f5-4e0d-4acc-9072-e40822ddf904",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "San Francisco Office",
+  "Austin",
+  "Austin, Texas"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "algorithms",
+  "c++",
+  "data pipelines",
+  "databases",
+  "full stack",
+  "git",
+  "gpu",
+  "optimization",
+  "rest apis",
+  "rust"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$114K – $131K • +Housing Stipend",
+ "posted_at": "2026-08-28T00:20:19Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "About fab2\n\nThe fab2 team can build anything. We design all the hardware and software needed to make chips and we make the fabs, tools, and components ourselves.\n\nWe're looking for exceptional, hands-on people who can iterate to the limits of what's possible.\n\n \n\nfab2 was founded by Sam Zeloof https://www.youtube.com/@SamZeloof and Jim Keller https://en.wikipedia.org/wiki/Jim_Keller_(engineer). Sam is best known for making chips in his garage, and Jim has been a leader in the semiconductor industry for the past 40 years.\n\n\n\n\nAbout the Team\n\nWe are building the software that silicon chip designers should have had 20 years ago.\n\n\n\nDesigning a chip today means stitching together a pile of desktop software, much of it decades old. We have a lot of respect for those tools, but in many ways they are behind. They've carried the industry this far, but we see enormous room to do better. For example: real version control, real collaboration, and interfaces that give you intuition rather than requiring it. We've concluded that we must build a lot of it from scratch. Studio is a fast, browser-based, multiplayer platform for designing and assembling whole chips. Figma plus GitHub, for silicon. The primary goal is simple: a user should never have to install anything or leave our app to take a chip from idea to finished design. Schematic capture, physical layout, and simulation, all in one place, end to end.\n\n\n\nStudio is one half of a bigger idea at Fab2: making chips should be fast. We build our own fab equipment for the same reason we build our own software, because the components for what we want don't exist yet. Studio is the design side of that, and we want to close the feedback loop between designing a chip and fabricating it, so the whole cycle gets faster instead of just one part. Your users include the chip and process engineers sitting near you, which means the feedback loop on your own work is short too.\n\n\n\nIt's a deep application, dozens of complex tools and the heft of Photoshop, but we want it to feel as intuitive and powerful as Figma. It's Rust across the stack, compiled to WebAssembly, with custom rendering with wgpu/WebGPU, one code path native and in the browser.\n\n\n\nAbout the Role\n\nFullstack, Rust end-to-end, working on the application itself. You will own major features from design through shipping and touch the whole stack. These are some of the problems on the table right now:\n\n\n\n - Deeply interactive, low-latency editing tools: drag a wire and watch it auto-route, place a block, measure, annotate, catch mistakes the instant they happen. Careful handling, some algorithms and computational geometry. We need to constantly fight to keep the tools simple.\n\n - A document model that can be diffed and merged like source code and at the same time real-time collaborative. This is the foundation everything else sits on.\n\n - The sync engine streaming edits between clients, so chip designers can work together without sending files back and forth. More like a game server than CRUD: eventual consistency, high bandwidth streaming, correctness. Whether the wire format decodes to owned data or stays zero-copy so it holds up when the design is very large is a decision you own.\n\n - A GPU canvas that renders millions of polygons and stays smooth: spatial indexing, culling, level of detail, all in one Rust code path for web and native.\n\n - Simulation you can feel: waveforms that stream onto the screen as the solver produces them, with an interactive tier that answers in milliseconds while heavier analysis runs behind it.\n\n\n\nThere is also plenty nearby as the application grows: a plugin system built on sandboxed WebAssembly components, a scripting API where a script is the same first-class client as the mouse, and integrations that send finished designs to the fab.\n\n\n\nWho Does Well Here\n\nThe people who have done well on this team tend to come from deep, rich applications: tools and engine programmers, people who have built game level editors, DAWs, CAD tools, rendering pipelines, or software where the hard problems live in the seams between data, rendering, and input. It is tools programming where the output of the tool is silicon.\n\n\n\nYou don't need to know anything about chip design, but you need to be willing to learn. If you've drawn a schematic, run SPICE, or built RLC circuits, you'll ramp faster and probably care more about getting it right, but we can teach, and fresh eyes are part of the point. We are building tools intuitive to new users, not just folks used to the old silicon design tools from the 90s.\n\n\n\nWe take on ambitious goals and work hard. We build complex things quickly. We care that you own every line you ship, and care about clean code. A portfolio (GitHub is fine) is required. We currently use things like: Bevy's ECS, wgpu, Axum, WebAssembly, PostgreSQL.\n\n\n\nRequired Experience\n\n - Strong Rust, or serious C++/systems experience and the obvious curiosity to go deep in Rust.\n\n - Solid systems fundamentals: memory, performance, concurrency. You profile before you optimize. You've taken something slow and made it fast, and you can tell us about why it was slow.\n\n - A track record of non-trivial software you built from scratch and can walk us through end to end. The weird side project, engine, or tool you wrote because the existing one annoyed you.\n\n\n\nNice-to-have\n\n - A game, engine, or real-time background: ECS, scene graphs, spatial indexing, physics engines, frame budgets, GUI, low-latency input.\n\n - Some EE, analog and digital. You don't need to be a chip designer.\n\n - Time lived inside deep, serious software, and opinions about it: Blender, Ableton, KiCad, CAD tools, DAWs, game engines.\n\n - Distributed or real-time systems: write-ahead logs, event sourcing, replication, CRDTs, OT, websockets. Data pipelines.\n\n - Geometry, graph, and routing algorithms; spatial data structures; optimization.\n\n - Familiarity with schema evolution and serialization formats like Protobuf, Flatbuffers, Cap’n Proto.\n\n - Graphics and visualization: turning big, complex datasets into something legible, fast, and even beautiful on screen. Custom rendering, shaders, GPU pipelines (WebGPU, Vulkan, OpenGL).\n\n - An interest in version control, not just using Git but how it works underneath.\n\n\n\nWorking at fab2\nWe’re an early-stage hardware startup with solid funding, world-class advisors, and labs/offices in Austin, TX, Lockhart, TX, and San Francisco, CA. fab2 is committed to fair and equitable compensation. Software Interns are paid hourly, at a rate equivalent to an annualized range of $114,000–$131,000 depending on experience and education. Actual earnings vary with hours worked.\n\n\nInternship Benefits:\n\n - Housing Stipend to help with first month expenses\n\n - Lunches daily, Dinners 3x per week, Stocked Office Kitchen with Snacks and Spindrifts\n\n - Weekly Learning & Development opportunities\n\n - Commuter Benefits including Parking and Late Night Uber rides from the office\n\n - Paid Time Off inclusive of Holidays and Sick Time\n\n - Visa Sponsorship\n\n - Medical, Dental, and Vision insurance\n\n - 401(k) retirement plan\n\n - Life and Disability Insurance\n\n\n\nWe are an equal-opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.\n\n\nExport Control Analysis: This position involves access to technology that is subject to U.S. export controls. Any job offer made will be contingent upon the applicant’s capacity to serve in compliance with U.S. export controls.\n\n \n\nfab2, formerly known as Atomic Semi",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Fab2/4e3958f5-4e0d-4acc-9072-e40822ddf904/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Portfolio - File upload",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Portfolio - website link",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Have you included a portfolio with your application?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Tell us a bit about yourself and why you'd like to join fab2",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Ideal start date in office",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Ideal end date",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you, at any point, require employer sponsorship to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Twitter",
+     "LinkedIn",
+     "Sam's Youtube",
+     "Google Search",
+     "Indeed or other search engine",
+     "Word of mouth",
+     "Referral",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "I am one of the following: (a) a citizen of the United States; (b) a lawful permanent resident of the United States; or (c) a person admitted into the United States as an asylee or refugee:",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If no, is your home country listed below?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 9,
+  "fetched_at": "2026-11-24T16:34:02Z"
+ },
+ "output_resume": "builder/older/resumes/fab2--rust-software-engineering-intern-chip-design-tools--427f6a4c.docx",
+ "output_status": "builder/older/status/fab2--rust-software-engineering-intern-chip-design-tools--427f6a4c.json",
+ "output_answers": "builder/older/answers/fab2--rust-software-engineering-intern-chip-design-tools--427f6a4c.json",
+ "output_cover_letter": "builder/older/cover_letters/fab2--rust-software-engineering-intern-chip-design-tools--427f6a4c.docx",
+ "job_link": "https://jobs.ashbyhq.com/Fab2/4e3958f5-4e0d-4acc-9072-e40822ddf904",
+ "apply_link": "https://jobs.ashbyhq.com/Fab2/4e3958f5-4e0d-4acc-9072-e40822ddf904/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Have you included a portfolio with your application?",
+  "[ANSWER, optional] Tell us a bit about yourself and why you'd like to join fab2",
+  "[ANSWER, required] Ideal start date in office",
+  "[ANSWER, required] Ideal end date",
+  "[ANSWER, required] Are you currently authorized to work in the United States?",
+  "[ANSWER, required] Will you, at any point, require employer sponsorship to work in the United States?",
+  "[ANSWER, required] How did you hear about us?  (options: Twitter | LinkedIn | Sam's Youtube | Google Search | Indeed or other search engine | Word of mouth | Referral | Other)",
+  "[ANSWER, required] I am one of the following: (a) a citizen of the United States; (b) a lawful permanent resident of the United States; or (c) a person admitted into the United States as an asylee or refugee:",
+  "[ANSWER, required] If no, is your home country listed below?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Portfolio - File upload",
+  "[PROFILE, optional] Portfolio - website link",
+  "[PROFILE, required] Location"
+ ]
+}

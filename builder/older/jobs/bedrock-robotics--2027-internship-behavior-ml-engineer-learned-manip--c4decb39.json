@@ -1,0 +1,138 @@
+{
+ "job_id": "bedrock-robotics--2027-internship-behavior-ml-engineer-learned-manip--c4decb39",
+ "date_folder": "older",
+ "key": "ashby:96a6423e-7439-4cb4-9109-117b14e47f7c",
+ "company": "Bedrock Robotics",
+ "title": "2027 Internship Behavior ML Engineer, Learned Manipulation Policies",
+ "url": "https://jobs.ashbyhq.com/bedrock-robotics/96a6423e-7439-4cb4-9109-117b14e47f7c",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 81,
+ "priority_company": true,
+ "locations": [
+  "San Francisco, CA",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "algorithms",
+  "diffusion",
+  "evaluation",
+  "machine learning",
+  "python",
+  "pytorch",
+  "reinforcement learning",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-02T16:34:38Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "JOIN THE TEAM BRINGING AUTONOMY TO THE BUILT WORLD\n\n\nAt Bedrock, we're moving AI out of the lab and onto real job sites. Our team includes veterans who helped launch Waymo, scaled Segment to a $3.2B acquisition, and grew Uber Freight to $5B in revenue. We retrofit the heavy equipment contractors already own, starting with excavators, so experienced crews can safely take on more projects and deliver more of the critical infrastructure our society needs.\n\nIn August 2026, Bedrock-equipped excavators began doing fully autonomous, paid work on live commercial job sites. We've more than doubled our customer base since 2025, and our machines now work with contractors across the South, Midwest, and Mid-Atlantic\n\nIn October 2026, we raised a $600M Series C co-led by CapitalG and Emergence Capital, bringing our total funding to nearly $1B. We're using it to put more autonomous machines to work, build the field and operations teams behind every deployment, and expand into new machine types and job-site tasks.\n\nThis is where algorithms meet steel-toed boots. You'll work alongside construction veterans and world-class engineers to solve physical-world problems that simulations can't touch. If you're ready to do meaningful work on hard problems, we'd love to have you join us.\n\n\nABOUT THE ROLE & TEAM\n\nTeaching a 40-ton excavator to move like an expert operator is a very different problem from teaching a car to stay in its lane. The motions are multimodal, there are many good ways to swing, dig, and dump and the consequences of getting them wrong are measured in cubic yards and bent steel. Bedrock's Behavior ML team builds the learned policies that decide what our machines actually do, and diffusion policies are a central bet: models that can represent the full distribution of expert behavior instead of averaging it into mush. As our Behavior ML intern, you'll help train those policies and build the evaluation that tells us whether they're genuinely better working alongside two hosts who sit on both the training and evaluation sides of the problem.\n\n\n\n\nWHAT YOU'LL DO\n\n - Train and iterate on diffusion flow matching, and related behavior policies using real fleet demonstration data and simulated rollouts\n\n - Run architecture, conditioning, and hyperparameter explorations, and turn the results into clear findings the team can build on\n\n - Build and improve evaluation pipelines that score behavior models on task success, smoothness, safety margins, and operator-likeness\n\n - Investigate failure modes - distribution shift, mode collapse, out-of-distribution scenes and propose fixes\n\n - Work with the simulation and eval teams to make sure offline metrics actually predict on-machine performance\n\n - Contribute to the shared training codebase with clean, reviewed, reproducible work\n\n - Share results regularly with the behavior, controls, and autonomy teams\n\n\nWHAT WE'RE LOOKING FOR\n\n\nREQUIRED\n\n - Currently pursuing a BS, MS, or PhD in computer science, robotics, machine learning, or a related field or bringing equivalent research or industry experience\n\n - Strong Python and hands-on experience training models in PyTorch (or equivalent)\n\n - Working understanding of generative modeling diffusion models, flow matching, VAEs, or similar and of imitation learning or behavior cloning\n\n - Experience running and interpreting real training experiments: you know how to tell a real improvement from noise\n\n - Clear communication, you can explain what you tried, what happened, and what you'd do next\n\n\nPREFERRED\n\n - Published work or substantial project experience in diffusion, flow matching, robot learning, or imitation learning\n\n - Experience training and building Vision Language Action (VLA) models\n\n - Experience training Reinforcement Learning (RL) policies for robot manipulation\n\n - Experience evaluating policies in simulation and reasoning about the sim-to-real gap\n\n - Familiarity with large-scale training infrastructure and experiment tracking tooling\n\n - Exposure to robotics, autonomous vehicles, or other physical-world control problems\n\n - Interest in construction, earthwork, or heavy equipment - no prior experience required\n\nAbout This Internship\n\nThis is a fixed-term, project-based internship designed strictly for students (undergraduate or graduate) seeking resume-building experience, hands-on skill development, or industry exposure rather than a direct career launchpad. Candidates will own discrete, short-term projects that can be fully completed within the internship timeframe. Please note that while exceptional interns may occasionally be considered if business needs align, opportunities for full-time conversion are highly limited.\"\n\n \n\nBedrock Robotics is an Equal Opportunity Employer\n\nWe’re committed to building a diverse and inclusive workplace. We consider all qualified applicants for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, age, disability, veteran status, genetic information, or any other protected characteristic.\n\nReasonable Accommodations\n\nWe want our hiring process to be accessible to everyone. If you need an accommodation to participate in the application or interview process, please let your recruiter know so we can support you.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/bedrock-robotics/96a6423e-7439-4cb4-9109-117b14e47f7c/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please provide your phone number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please provide your LinkedIn profile",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please provide your GitHub repository link.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why are you interested in Bedrock Robotics?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This role requires being in the office 5 days a week. Are you able to commute to this location?\"",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-11-24T16:02:53Z"
+ },
+ "output_resume": "builder/older/resumes/bedrock-robotics--2027-internship-behavior-ml-engineer-learned-manip--c4decb39.docx",
+ "output_status": "builder/older/status/bedrock-robotics--2027-internship-behavior-ml-engineer-learned-manip--c4decb39.json",
+ "output_answers": "builder/older/answers/bedrock-robotics--2027-internship-behavior-ml-engineer-learned-manip--c4decb39.json",
+ "output_cover_letter": "builder/older/cover_letters/bedrock-robotics--2027-internship-behavior-ml-engineer-learned-manip--c4decb39.docx",
+ "job_link": "https://jobs.ashbyhq.com/bedrock-robotics/96a6423e-7439-4cb4-9109-117b14e47f7c",
+ "apply_link": "https://jobs.ashbyhq.com/bedrock-robotics/96a6423e-7439-4cb4-9109-117b14e47f7c/application",
+ "company_size": "mid",
+ "company_size_basis": "63 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (63 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Please provide your phone number",
+  "[ANSWER, required] Please provide your LinkedIn profile",
+  "[ANSWER, required] Please provide your GitHub repository link.",
+  "[ANSWER, required] Why are you interested in Bedrock Robotics?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you now or in the future require visa sponsorship to work in the United States?",
+  "[ANSWER, required] This role requires being in the office 5 days a week. Are you able to commute to this location?\"",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

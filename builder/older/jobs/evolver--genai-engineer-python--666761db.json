@@ -1,0 +1,258 @@
+{
+ "job_id": "evolver--genai-engineer-python--666761db",
+ "date_folder": "older",
+ "key": "greenhouse:4092111009",
+ "company": "Evolver",
+ "title": "GenAI Engineer (Python)",
+ "url": "https://job-boards.greenhouse.io/evolver/jobs/4092111009",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 86,
+ "priority_company": false,
+ "locations": [
+  "Palo Alto, CA",
+  "Palo Alto, California, United States",
+  "New York, New York, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "algorithms",
+  "azure",
+  "databases",
+  "generative ai",
+  "llm",
+  "machine learning",
+  "numpy",
+  "pandas",
+  "python",
+  "pytorch",
+  "rag"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-01-06T22:35:56Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "About Us:\n\nWe’re an innovative tech startup on a mission to change the game in professional services through Generative AI. By blending deep industry expertise with powerful AI-driven automation, we’re building tools that make complex tasks easier, faster, and more accurate. As a new team member, you’ll have the chance to learn, grow, and make a meaningful impact on our projects and products.\n\nRole Overview:\n\nWe’re looking for a motivated Software Developer who’s ready to jump into the world of Generative AI! This is an amazing opportunity for a recent graduate with a passion for Python and a strong interest in AI development. You'll work alongside a supportive team to develop, test, and refine products that use cutting-edge AI technology to automate complex tasks in the professional services industry.\n\nKey Responsibilities:\n\n• Hands-on Development: Work with our team to develop and test AI-powered software solutions.\n\n• Collaborate: Partner with product managers, senior developers, and industry experts to understand project goals and deliver effective solutions.\n\n• Problem-Solving: Support the team in troubleshooting challenges, brainstorming solutions, and refining features to improve performance.\n\n• Learn and Grow: Gain experience with AI tools, frameworks, and cloud platforms under the guidance of senior team members.\n\n• Stay Updated: Keep learning about AI, machine learning, and software development to grow your skills.\n\n‍\n\n‍Qualifications:\n\n• Education:\n\n• Bachelor’s or Master’s degree in Computer Science, Engineering, or a related field.\n\n• Technical Skills:\n\n• Proficiency in Python and libraries such as PyTorch, Pandas, NumPy, or similar.\n\n• Familiarity with fundamental concepts in data structures and algorithms.\n\n• Preferred:\n\n• Experience with LLMs from OpenAI, Anthropic, Google, or Meta and their application in chatbots, RAG systems, and agents\n\n• Experience with Cloud development, preferably Azure (e.g., Azure App Service, Azure Functions, Azure Database Services, Azure AI services, and Azure Search).\n\n• Soft Skills:\n\n• Ability to communicate and work well in a team.\n\n• Attention to detail and a proactive approach to problem-solving.\n\n• Enthusiasm for technology and a passion for innovation.\n\n• Willingness to learn and adapt quickly.\n\n‍What We Offer:\n\n• Competitive Entry-Level Salary: Reflecting your skills and potential.\n\n• Flexible Work: Work options to support your lifestyle.\n\n• Growth Opportunities: Hands-on experience and professional development.\n\n• Cutting-Edge Environment: Work at the forefront of AI and technology.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/evolver/jobs/4092111009",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This role is hybrid in person in Palo Alto, CA. Do you live in the area or are you open to relocation?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How many years of professional software engineering experience do you have?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "0 - 1 year",
+     "1 - 3 years",
+     "3 - 5 years",
+     "5 + years"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How many years of python experience do you have?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "0 - 1 year",
+     "1 - 3 years",
+     "3 - 5 years",
+     "5 - 8 years",
+     "8 + years"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you shipped multiple GenAI features to production?",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you worked directly with non-technical stakeholders?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship to work in the United States?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 8,
+  "fetched_at": "2026-11-26T11:17:13Z"
+ },
+ "output_resume": "builder/older/resumes/evolver--genai-engineer-python--666761db.docx",
+ "output_status": "builder/older/status/evolver--genai-engineer-python--666761db.json",
+ "output_answers": "builder/older/answers/evolver--genai-engineer-python--666761db.json",
+ "output_cover_letter": "builder/older/cover_letters/evolver--genai-engineer-python--666761db.docx",
+ "job_link": "https://job-boards.greenhouse.io/evolver/jobs/4092111009",
+ "apply_link": "https://job-boards.greenhouse.io/evolver/jobs/4092111009",
+ "company_size": "small",
+ "company_size_basis": "17 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (17 open roles on its careers board); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] This role is hybrid in person in Palo Alto, CA. Do you live in the area or are you open to relocation?  (options: Yes | No)",
+  "[ANSWER, required] How many years of professional software engineering experience do you have?  (options: 0 - 1 year | 1 - 3 years | 3 - 5 years | 5 + years)",
+  "[ANSWER, required] How many years of python experience do you have?  (options: 0 - 1 year | 1 - 3 years | 3 - 5 years | 5 - 8 years | 8 + years)",
+  "[ANSWER, optional] Have you shipped multiple GenAI features to production?  (options: Yes | No)",
+  "[ANSWER, required] Have you worked directly with non-technical stakeholders?  (options: Yes | No)",
+  "[ANSWER, required] Are you legally authorized to work in the United States?  (options: Yes | No)",
+  "[ANSWER, required] Will you now or in the future require visa sponsorship to work in the United States?  (options: Yes | No)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, optional] Website",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

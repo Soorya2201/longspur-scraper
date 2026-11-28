@@ -1,0 +1,63 @@
+{
+ "job_id": "apple--coordination-sre--d397cdfe",
+ "date_folder": "2026-10-21",
+ "key": "apple:200690343",
+ "company": "Apple",
+ "title": "Coordination SRE",
+ "url": "https://jobs.apple.com/en-us/details/200690343/coordination-sre",
+ "job_status": "no longer listed",
+ "section": "no_yoe",
+ "match_score": 48,
+ "priority_company": true,
+ "locations": [
+  "Cupertino"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "aws",
+  "databases",
+  "java",
+  "kubernetes",
+  "optimization",
+  "python",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [
+  "distributed systems",
+  "go",
+  "networking",
+  "system design",
+  "terraform"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-21T16:11:44Z",
+ "first_seen": "2026-10-21T18:43:00Z",
+ "job_description": "Apple’s Services Engineering organization (ASE) is seeking experienced distributed systems engineers to join our Coordination SRE team. Engineers in ASE Coordination SRE develop and contribute to software built to manage Apache Zookeeper and ETCD, both open source distributed coordination and state management systems which are used to power some of Apple’s most critical internet services. You will be joining a team of experts, working at the cutting edge of modern distributed system deployment architectures. The team’s work is deployed at massive scale in data-centers worldwide, forming a platform upon which iCloud and many other internet services at Apple are built. In ASE, your work will benefit hundreds of millions of users and is critical to the success of Apple cloud infrastructure technologies.\nThe ASE Coordination SRE team develops applications and tooling that are safe, reliable, scalable, and fast. This work requires an innovative spirit and an extraordinary degree of care and rigor in engineering. Team members contribute to all major components of Coordination Systems deployment infrastructure, including maintenance automation, monitoring and alerting tooling/dashboards, deployment architecture, as well as contributing back to the upstream patches to the database focused on stability, performance, and scaling. This role also requires excellent communication and a high degree of customer focus when engaging with internal platform customers. As a distributed team, ability to work optimally with colleagues based in other locations is also essential; experience in this area is a plus. Prior experience with development or maintenance of distributed databases / storage systems is recommended. Apple values craftsmanship and Performance is a key ingredient. Come join us at Apple Services Engineering and help us deliver services and applications that are fluid and responsive. You additionally will collaborate with engineers from across Apple to define the metrics, set targets, uncover optimization opportunities, define quality guardrails, and ship a product/service that will delight our customers. This role is for engineers who enjoy deep technical engineering that spans large cross-organizational projects. Your openness to learning and implementing new technologies will contribute to the continuous evolution of our organization.\nMinimum Qualifications\nBS or MS in Computer Science / related fields or equivalent work experience\nUnderstanding of core SRE concepts - Monitoring, Alerting, Incident management. Proficient in one or more of the following programming languages: Java, Go (golang), Python\nUnderstanding of database concepts (consistency models, isolation levels, crash and recovery semantics).\nPerformance engineering (design concepts, profile-guided optimization).\nOperating systems concepts (process scheduling, disk and network I/O, performance).\nDatacenter architecture (networking topologies, host placement strategies, and failure modes); design of multi-datacenter systems; failure domains; and wide-area networking.\nPreferred Qualifications\nExperience developing critical internet services and/or platform infrastructure.\nOptional experiencing with managing services run on Kubernetes\nOptional experience with EC2, EBS, and Terraform\nService management and migrations across bare metal, virtualized (EC2), and Kubernetes platforms.\nFundamentals of system-level hardware and networking components (storage devices and controllers, network interfaces, CPU and memory layout in server-class systems).\nDemonstrated expertise developing database systems, storage engines, distributed systems, or performance engineering.",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://jobs.apple.com/en-us/details/200690343/coordination-sre",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/2026-10-21/resumes/apple--coordination-sre--d397cdfe.docx",
+ "output_status": "builder/2026-10-21/status/apple--coordination-sre--d397cdfe.json",
+ "output_answers": "builder/2026-10-21/answers/apple--coordination-sre--d397cdfe.json",
+ "output_cover_letter": "builder/2026-10-21/cover_letters/apple--coordination-sre--d397cdfe.docx",
+ "job_link": "https://jobs.apple.com/en-us/details/200690343/coordination-sre",
+ "apply_link": "https://jobs.apple.com/en-us/details/200690343/coordination-sre",
+ "company_size": "large",
+ "company_size_basis": "FAANG+",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (FAANG+)",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ],
+ "job_status_note": "Removed from the README (closed, or it no longer passes the filters). Kept here because the builder already worked on it."
+}

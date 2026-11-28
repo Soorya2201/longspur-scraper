@@ -1,0 +1,153 @@
+{
+ "job_id": "inferact--inference-engineering-co-op--3f72bdb6",
+ "date_folder": "2026-11-18",
+ "key": "ashby:2b6032f9-12a5-4083-b5e6-4bec5376cbaa",
+ "company": "Inferact",
+ "title": "Inference Engineering, Co-op",
+ "url": "https://jobs.ashbyhq.com/inferact/2b6032f9-12a5-4083-b5e6-4bec5376cbaa",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 85,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "agents",
+  "algorithms",
+  "backend",
+  "c++",
+  "compilers",
+  "cuda",
+  "diffusion",
+  "distributed systems",
+  "evaluation",
+  "gpu",
+  "inference optimization",
+  "jax"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt",
+  "terraform"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-19T06:39:16Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "Overview\n\nInferact's mission is to grow vLLM as the world's AI inference engine and accelerate AI progress by making inference cheaper and faster. Founded by the creators and core maintainers of vLLM, we sit at the intersection of models and hardware, a position that took years to build.\n\n \n\nAbout the Role\n\nWe're looking for exceptional University of Waterloo co-op students who want to work on the systems that determine how fast, efficiently, and reliably frontier AI models run on frontier workloads at scale. This is not a sandboxed internship project. We will match your strengths and interests to a real engineering problem across the vLLM stack, from model execution and low-level accelerator code to distributed serving and the cloud platform that makes it all usable.\n\nYou'll work alongside the creators and core maintainers of vLLM on work intended to ship into open source, production systems, or the tooling that supports both. You will have a primary technical track, meaningful ownership, and mentorship from a small, senior team, with opportunities to collaborate across models, compilers, accelerators, networking, and distributed systems. The goal is to let exceptional students learn at the frontier while making contributions used by developers and AI teams around the world.\n\n \n\nPotential Focus Areas\n\nYour co-op will have a primary home in one of the following tracks, with opportunities to contribute across others:\n\n - Inference Runtime: Bring new model architectures and inference techniques to life in vLLM. Implement ideas from research papers; support mixture-of-experts, multimodal, diffusion, and agentic workloads; and improve scheduling, continuous batching, KV-cache memory management, prefix caching, and hybrid model serving.\n\n - Performance & Scale: Build the distributed serving data plane that lets vLLM run across many GPUs and nodes. Work on tensor, expert, or context parallelism; prefill/decode separation and KV-cache transport; fault tolerance and multi-tenancy; and high-performance communication using NCCL, DeepEP, NVSHMEM, RDMA, or InfiniBand.\n\n - Kernel Engineering: Raise the hardware performance ceiling by writing and optimizing attention, GEMM, sampling, KV-cache, fused, and quantization kernels. Use CUDA, Triton, TileLang, CUTLASS/CUTE, or related tools; reason about memory hierarchy, occupancy, and tensor cores; and prove speedups through profiling, correctness tests, and reproducible benchmarks.\n\n - AMD GPU Performance: Help make vLLM first-class on AMD accelerators. Work across ROCm, HIP, Triton, CK, AITER, kernels, runtime paths, quantization, compiler integration, and performance-regression infrastructure while learning how AMD-specific execution, memory, and toolchain constraints shape inference.\n\n - TPU Performance: Help make vLLM fast and correct on Google TPUs. Build backend, runtime, and compiler integrations with JAX, XLA, Pallas, MLIR, and related tooling; inspect compiler artifacts; work on lowering, fusion, and code generation; and benchmark production-relevant serving across correctness, latency, and throughput.\n\n - Cloud Orchestration: Build the operational platform that makes large-scale inference deployable and reliable. Work on Kubernetes and custom operators, topology-aware GPU scheduling, zero-downtime vLLM rollouts, token-aware routing, observability, infrastructure-as-code, automated recovery, and bring-your-own-cloud or multi-cloud fleet management.\n\nYou are not expected to arrive with experience in every track. We care most about unusual depth or learning velocity in one area, strong fundamentals, and evidence that you can turn a difficult problem into working, measurable software.\n\n \n\nSkills and Qualifications\n\nMinimum qualifications:\n\n - Currently pursuing a bachelor's, master's, or PhD degree in computer science, engineering, mathematics, or a related technical field, and eligible for a University of Waterloo co-op work term.\n\n - Strong programming ability in Python, C++, Rust, Go, or another systems-oriented language.\n\n - Strong computer science fundamentals and the ability to learn from research papers, technical documentation, and complex systems code.\n\n - Evidence that you have built and debugged nontrivial software through coursework, research, a prior internship, open-source work, or an ambitious side project.\n\n - A builder mindset: you define what success means, measure results, validate correctness, communicate clearly, and keep iterating until the system works.\n\nPreferred qualifications:\n\n - Depth in at least one relevant area such as ML or inference systems, distributed systems, GPU or accelerator programming, compilers, high-performance computing, operating systems, networking, Kubernetes, or cloud infrastructure.\n\n - Hands-on experience with one or more relevant technologies such as PyTorch, vLLM, SGLang, TensorRT-LLM, CUDA, Triton, TileLang, ROCm/HIP, JAX/XLA, Pallas, Kubernetes, Helm, Terraform, Ray, or SLURM.\n\n - Experience profiling or benchmarking software, validating numerical or systems correctness, or building tests that protect against performance regressions.\n\n - Experience with systems beyond a single local process or device, including multi-GPU, multi-node, research-cluster, high-throughput, or production-like workloads.\n\nBonus points if you have:\n\n - Contributed to open-source ML, systems, compiler, or infrastructure projects, especially vLLM or adjacent projects.\n\n - Built a research system, benchmark suite, compiler or kernel project, distributed service, or infrastructure tool that demonstrates unusual technical depth and initiative.\n\n - Worked across more than one layer of the stack and enjoy moving between algorithms, runtimes, systems, and hardware rather than staying inside a single abstraction.\n\n - Created a technical artifact such as a paper, design document, blog post, demo, or talk that clearly explains what you built and what you learned.\n\n \n\nMeet Inferact at Waterloo\n\nInterested in learning more about Inferact, vLLM, and the engineering problems you could work on during your co-op? Join us for our University of Waterloo Employer Information Session to meet the team, learn more about Inferact, and hear about the Inference Engineering Co-op opportunity.\n\n - Venue: Tatham Centre, Room 2218\n\n - Date: Monday, October 5, 2026\n\n - Time: 5:00 PM – 7:00 PM ET\n\n \n\nLogistics\n\n - Location: San Francisco, California. This co-op is in-office only at Inferact's San Francisco office and is intended for the University of Waterloo co-op program.\n\n - Work term: Co-op / internship. Exact dates will align with the applicable Waterloo work term.\n\n - Compensation: Competitive compensation based on the applicable co-op market and candidate background, plus a housing stipend for the duration of the co-op term.\n\n \n\nInferact, Inc. is an E-Verify company, and you may review the Notice of E-Verify Participation https://drive.google.com/file/d/1TWSDK2aZycxydMvPle230QSwuQtuNIyM/view?usp=sharing and the Right to Work posters in English and Spanish https://drive.google.com/file/d/1WxUM6hcXhb3CuJ_nWgnMmHF99XsuT9sI/view?usp=sharing.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/inferact/2b6032f9-12a5-4083-b5e6-4bec5376cbaa/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub Handle",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please share a link to a personal project, open-source contribution, or technical blog post that you're most proud of or find most relevant to this role.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently enrolled at the University of Waterloo and eligible to participate in an official University of Waterloo co-op work term for this internship?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This is an on-site role based in San Francisco. If you're not already local, would you be open to relocating?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Describe the most technically demanding thing you have built, in a course, a personal project, a co-op term, or open source. What was hard about it, and what would you do differently now?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about something significant you built, fixed, or changed that nobody asked you to. What made you decide it was worth doing, how did you get it shipped, and what happened as a result?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-24T16:02:26Z"
+ },
+ "output_resume": "builder/2026-11-18/resumes/inferact--inference-engineering-co-op--3f72bdb6.docx",
+ "output_status": "builder/2026-11-18/status/inferact--inference-engineering-co-op--3f72bdb6.json",
+ "output_answers": "builder/2026-11-18/answers/inferact--inference-engineering-co-op--3f72bdb6.json",
+ "output_cover_letter": "builder/2026-11-18/cover_letters/inferact--inference-engineering-co-op--3f72bdb6.docx",
+ "job_link": "https://jobs.ashbyhq.com/inferact/2b6032f9-12a5-4083-b5e6-4bec5376cbaa",
+ "apply_link": "https://jobs.ashbyhq.com/inferact/2b6032f9-12a5-4083-b5e6-4bec5376cbaa/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Please share a link to a personal project, open-source contribution, or technical blog post that you're most proud of or find most relevant to this role.",
+  "[ANSWER, required] Are you currently enrolled at the University of Waterloo and eligible to participate in an official University of Waterloo co-op work term for this internship?",
+  "[ANSWER, required] This is an on-site role based in San Francisco. If you're not already local, would you be open to relocating?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, optional] Describe the most technically demanding thing you have built, in a course, a personal project, a co-op term, or open source. What was hard about it, and what would you do differently now?",
+  "[ANSWER, optional] Tell us about something significant you built, fixed, or changed that nobody asked you to. What made you decide it was worth doing, how did you get it shipped, and what happened as a result?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] GitHub Handle",
+  "[PROFILE, required] Resume"
+ ]
+}

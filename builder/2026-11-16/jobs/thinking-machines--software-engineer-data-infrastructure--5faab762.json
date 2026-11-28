@@ -1,0 +1,149 @@
+{
+ "job_id": "thinking-machines--software-engineer-data-infrastructure--5faab762",
+ "date_folder": "2026-11-16",
+ "key": "ashby:ec5f88b6-e221-499c-bc8f-a27b66213b87",
+ "company": "Thinking Machines",
+ "title": "Software Engineer, Data Infrastructure",
+ "url": "https://jobs.ashbyhq.com/ThinkingMachines/ec5f88b6-e221-499c-bc8f-a27b66213b87",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 74,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California",
+  "New York"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "airflow",
+  "backend",
+  "distributed systems",
+  "distributed training",
+  "kafka",
+  "llm",
+  "python",
+  "rust",
+  "spark",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [
+  "dbt",
+  "terraform"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-11-16T19:46:28Z",
+ "first_seen": "2026-11-16T23:22:39Z",
+ "job_description": "ABOUT THINKING MACHINES\n\nThe mission of Thinking Machines is to build AI that extends human will and judgment. We are training frontier models with Inkling, developing Tinker to let people make models their own, and crafting interfaces that broaden human-AI communication. We believe the future worth building is human, and we're hiring people who want to build it.\n\n\n\n\nABOUT THE ROLE\n\nWe’re looking for an engineer to join us and contribute to data infrastructure. You'll join a small, high-impact team responsible for architecting and scaling the core infrastructure behind distributed training pipelines, multimodal data catalogs, and intelligent processing systems that operate over petabytes of data.\n\nInfrastructure is critical to us: it's the bedrock that enables every breakthrough. You'll work directly with researchers to accelerate experiments, develop new datasets, improve infrastructure efficiency, and enable key insights across our data assets.\n\nIf you're excited by distributed systems, large-scale data mining, open-source tools like Spark, Kafka, Beam, Ray, and Delta Lake, and enjoy building from the ground up, we'd love to hear from you.\n\n \n\n\nWHAT YOU’LL DO\n\n - Design, build, and operate scalable, fault-tolerant infrastructure for LLM Research: distributed compute, data orchestration, and storage across modalities.\n\n - Develop high-throughput systems for data ingestion, processing, and transformation — including training data catalogs, deduplication, quality checks, and search.\n\n - Build systems for traceability, reproducibility, and robust quality control at every stage of the data lifecycle.\n\n - Implement and maintain monitoring and alerting to support platform reliability and performance.\n\n - Collaborate with research teams to unlock new features, improve data quality, and accelerate training cycles.\n   \n    \n\n\nSKILLS AND QUALIFICATIONS\n\n\nMINIMUM QUALIFICATIONS\n\n - Bachelor’s degree or equivalent experience in computer science, engineering, or similar.\n\n - Proficiency in at least one backend language (we use Python or Rust).\n\n - Are fluent in distributed compute frameworks such as Apache Spark or Ray.\n\n - Are deeply familiar with cloud infrastructure, data lake architectures, and batch and streaming pipelines.\n\n - Comfort operating across the stack and owning projects end-to-end.\n\n - Thrive in a highly collaborative environment involving many, different cross-functional partners and subject matter experts.\n\n - A bias for action with a mindset to take initiative to work across different stacks and different teams where you spot the opportunity to make sure something ships.\n\n\nPREFERRED QUALIFICATIONS\n\n - Have hands-on experience with Kafka, dbt, Terraform, and Airflow.\n\n - Have experience building a web crawler.\n\n - Have extensive experience understanding and scaling deduplication, data mining, and search.\n\n - Have strong knowledge of file formats and storage systems (e.g., Parquet, Delta Lake, etc.) and how they impact performance and scalability.\n\n - Are proactive about documentation, testing, and empowering your teammates with good tooling.\n   \n    \n\n\nLOGISTICS\n\n - Location: This role is based in San Francisco, California or New York, New York.\n\n - Compensation: Depending on background, skills and experience, the expected annual salary range for this position is $300,000 - $400,000 USD.\n\n - Visa sponsorship: We sponsor visas. While we can't guarantee success for every candidate or role, if you're the right fit, we're committed to working through the visa process together.\n\n - Benefits: Thinking Machines offers generous health, dental, and vision benefits, unlimited PTO, paid parental leave, and relocation support as needed.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/ThinkingMachines/ec5f88b6-e221-499c-bc8f-a27b66213b87/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Role Title",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current Company",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Candidate Confidentiality Acknowledgment",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I agree",
+     "I do not agree"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-24T03:41:02Z"
+ },
+ "output_resume": "builder/2026-11-16/resumes/thinking-machines--software-engineer-data-infrastructure--5faab762.docx",
+ "output_status": "builder/2026-11-16/status/thinking-machines--software-engineer-data-infrastructure--5faab762.json",
+ "output_answers": "builder/2026-11-16/answers/thinking-machines--software-engineer-data-infrastructure--5faab762.json",
+ "output_cover_letter": "builder/2026-11-16/cover_letters/thinking-machines--software-engineer-data-infrastructure--5faab762.docx",
+ "job_link": "https://jobs.ashbyhq.com/ThinkingMachines/ec5f88b6-e221-499c-bc8f-a27b66213b87",
+ "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/ec5f88b6-e221-499c-bc8f-a27b66213b87/application",
+ "company_size": "mid",
+ "company_size_basis": "60 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (60 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Current Role Title",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, required] Candidate Confidentiality Acknowledgment  (options: I agree | I do not agree)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Current Company",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Website"
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "job_id": "modal--infrastructure-security-engineer--93e7965f",
+ "date_folder": "older",
+ "key": "ashby:8de60620-09bf-4905-910f-a290814a29ee",
+ "company": "Modal",
+ "title": "Infrastructure Security Engineer",
+ "url": "https://jobs.ashbyhq.com/modal/8de60620-09bf-4905-910f-a290814a29ee",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "New York",
+  "Stockholm",
+  "new york, new york"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "backend",
+  "databases",
+  "distributed systems",
+  "docker",
+  "fine-tuning",
+  "gcp",
+  "git",
+  "gpu",
+  "kubernetes",
+  "networking"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$200K – $300K • Offers Equity",
+ "posted_at": "2026-04-21T00:38:17Z",
+ "first_seen": "2026-10-23T22:59:28Z",
+ "job_description": "ABOUT US:\nAI NEEDS A NEW INFRASTRUCTURE LAYER. WE'RE BUILDING IT AT MODAL.\n\nEvery era of computing brought new workloads that previous infrastructure couldn't support: mainframes, databases, and the cloud. Each time, the company that rebuilt the layer underneath defined the decade. AI is no different, except it touches everything instead of one slice, and the window to build the layer underneath it is open right now.\n\n\nOur customers include category-defining companies like Ramp https://modal.com/blog/how-ramp-built-a-full-context-background-coding-agent-on-modal, Cognition, DoorDash, and Suno. They rely on Modal for instant GPU access, sub-second container starts, and native storage, so it's simple to serve low-latency inference, fine-tune models, and access production-ready sandboxes at scale.\n\n\nWe've passed $1B in annualized run rate, up 15x from a year ago. In October 2026 we raised a $750M Series D led by Accel at a $15.75B valuation.\n\n\nOur team includes creators of popular open-source projects (e.g., Seaborn https://github.com/mwaskom/seaborn, Luigi https://github.com/spotify/luigi), academic researchers, international olympiad medalists, and experienced engineering and product leaders with decades of experience.\n\n\n\n\nTHE ROLE:\n\nWe’re looking for an Infrastructure Security Engineer to design and secure the core systems that power our platform. This role focuses on building security directly into our infrastructure: from container isolation and orchestration to identity and secrets management in a multi-tenant, cloud-native environment.\n\nYou’ll work closely with engineering teams to define secure primitives and ensure our platform is resilient, scalable, and trustworthy by design.\n\nThis is a hands-on, deeply technical role focused on real systems, not compliance or policy.\n\n\n\n\nWHAT YOU’LL WORK ON:\n\nPlatform & Runtime Security\n\n - Design and improve isolation mechanisms for multi-tenant workloads (containers, sandboxing, execution environments)\n\n - Strengthen boundaries between customers, workloads, and internal systems\n\n - Identify and mitigate risks in distributed, dynamic compute environments\n\nContainer & Orchestration Security\n\n - Secure and harden containerized workloads and orchestration systems (e.g., Kubernetes or similar)\n\n - Improve workload isolation, scheduling boundaries, and runtime protections\n\n - Evaluate tradeoffs in multi-tenant execution models\n\nIdentity & Access Management\n\n - Design and improve authentication and authorization systems across services\n\n - Implement strong service-to-service identity and least-privilege access patterns\n\n - Improve access controls across infrastructure and internal systems\n\nSecrets & Key Management\n\n - Build and maintain systems for securely managing secrets, tokens, and credentials\n\n - Improve rotation, auditing, and access controls\n\n - Reduce secret sprawl and integrate secure patterns into developer workflows\n\nCloud & Infrastructure Security\n\n - Secure cloud environments across providers (AWS, GCP, etc.) with a focus on consistency and portability\n\n - Improve network boundaries, service segmentation, and access controls\n\n - Embed security into infrastructure-as-code and deployment systems\n\nEngineering Partnership\n\n - Work closely with product and infrastructure teams to design secure systems from the ground up\n\n - Review architecture and code for security risks and provide actionable guidance\n\n - Identify patterns in risks and drive cross-cutting improvements\n\n\n\n\nYOU MAY BE A FIT IF:\n\nCore Experience\n\n - You have experience securing cloud-native infrastructure and distributed systems in production\n\n - You have a background in infrastructure, backend, or security engineering\n\n - You’ve worked in multi-tenant or high-scale environments\n\nTechnical Depth\n\n - You have a strong understanding of containerization and orchestration systems (e.g., Kubernetes or similar)\n\n - You’ve designed or secured isolation mechanisms in multi-tenant systems\n\n - You have a solid understanding of authentication, authorization, and service identity models\n\n - You have experience with secrets management and secure handling of credentials\n\n - You have a strong foundation in networking concepts (segmentation, service communication, access boundaries)\n\nMindset\n\n - You have a builder mentality: you design and implement, not just review\n\n - You take a pragmatic approach to security in fast-moving environments\n\n - You’re comfortable working deeply with engineers and influencing system design\n\n\n\n\nNICE-TO-HAVE:\n\n - Experience with sandboxing or runtime isolation technologies (e.g., gVisor, Firecracker, seccomp, or similar)\n\n - Familiarity with kernel-level or low-level isolation primitives\n\n - Experience securing Kubernetes or similar orchestration systems in production\n\n - Background in developer infrastructure, compute platforms, or multi-tenant systems",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/modal/8de60620-09bf-4905-910f-a290814a29ee/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you excited and able to work from our NYC office?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-11-21T07:49:00Z"
+ },
+ "output_resume": "builder/older/resumes/modal--infrastructure-security-engineer--93e7965f.docx",
+ "output_status": "builder/older/status/modal--infrastructure-security-engineer--93e7965f.json",
+ "output_answers": "builder/older/answers/modal--infrastructure-security-engineer--93e7965f.json",
+ "output_cover_letter": "builder/older/cover_letters/modal--infrastructure-security-engineer--93e7965f.docx",
+ "job_link": "https://jobs.ashbyhq.com/modal/8de60620-09bf-4905-910f-a290814a29ee",
+ "apply_link": "https://jobs.ashbyhq.com/modal/8de60620-09bf-4905-910f-a290814a29ee/application",
+ "company_size": "mid",
+ "company_size_basis": "53 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (53 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Are you excited and able to work from our NYC office?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

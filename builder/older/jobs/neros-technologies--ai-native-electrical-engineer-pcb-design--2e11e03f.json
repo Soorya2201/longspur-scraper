@@ -1,0 +1,265 @@
+{
+ "job_id": "neros-technologies--ai-native-electrical-engineer-pcb-design--2e11e03f",
+ "date_folder": "older",
+ "key": "greenhouse:5209589007",
+ "company": "Neros Technologies",
+ "title": "AI-Native Electrical Engineer, PCB Design",
+ "url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5209589007",
+ "job_status": "open",
+ "section": "masters",
+ "match_score": 73,
+ "priority_company": false,
+ "locations": [
+  "Torrance, California, United States",
+  "Torrance, California, United States"
+ ],
+ "location_tier": "ca",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "agents",
+  "ci/cd",
+  "evaluation",
+  "git",
+  "llm",
+  "python",
+  "rest apis",
+  "robotics",
+  "sql"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-12T15:31:26Z",
+ "first_seen": "2026-11-19T00:20:41Z",
+ "job_description": "Who we are\n\nNeros is a defense technology company rebuilding America’s drone industrial base. We design and manufacture high-performance unmanned systems that are tested in combat, iterated at startup speed, and built at massive scale. Our team culture is fast, hands-on, and obsessed with closing the gap between design and deployment.\n\nAs drones transform the character of warfare, Neros is delivering the systems the West needs to compete on the modern battlefield and deter the adversaries of democracy. We’re hiring engineers, operators, and builders who want to move fast, take on extreme ownership, and get capability into the hands of warfighters in months, not years.\n\nWhat you will be doing\n\nNeros designs the core electronics on its drones in-house: flight controllers, ESCs, radios, video transmitters, and autonomy compute. As an AI-Native Electrical Engineer reporting to the Director of Electrical Engineering, you will build and own the AI system that designs, validates, and releases that hardware: a versioned part and circuit library backed by live component data, agents that design from it, automated reviews, and release packages and BOMs that flow straight into our PLM. The goal is a design flow where our engineers write the requirements and approve the result, and the work in between is automated. If you have designed a board and built something real with AI, apply even if you do not match every line below.\n\nResponsibilities\n\n• Build agents that turn a spec into a routed board. They draft schematics from library parts and reusable circuit blocks, then place, route, and generate outputs through ECAD tool APIs and MCP servers.\n\n• Build automated design reviews and SPICE, PDN, and SI checks that run on every commit. Measure catch rate and cost against past Neros designs with known bugs.\n\n• Build the framework and agents that generate symbols, footprints, and 3D models from datasheets, check them against IPC-7351 and our internal standards, and release them as versioned packages in Git.\n\n• Build the tooling that proposes second sources and flags EOL and PCN notices against every active BOM, using lifecycle and compliance data from SiliconExpert and similar sources.\n\n• Build the release pipeline that turns a signed-off design into fabrication and assembly packages and a BOM in Siemens Teamcenter.\n\nYou should have the following\n\n• BS or MS in Electrical or Computer Engineering, or equivalent hands-on experience. New graduates are encouraged to apply.\n\n• At least one PCB you designed that was fabricated, assembled, and brought up, whether in a class, on a student team, at work, or on your own.\n\n• Solid circuit fundamentals, including component selection and derating, power supply design, decoupling, and basic signal integrity.\n\n• Hands-on experience with an ECAD tool such as Altium Designer, KiCad, or Cadence, including creating your own symbols and footprints.\n\n• Proficiency in Python, Git, and the command line, including pull requests and code review.\n\n• Experience with REST APIs and structured data such as JSON and SQL.\n\n• Experience building with LLMs beyond chat: tool calling, agents, MCP servers, evals, or software shipped with AI coding tools such as Claude Code or Cursor.\n\n• A portfolio, GitHub, or project write-up that shows something you built.\n\n• Ability to work onsite at our Torrance headquarters, and eligibility to work with export-controlled technical data as a U.S. person\n\nNice to Have\n\n• Code-first hardware design tools such as atopile, SKiDL, JITX, or Zener, or scripting against the KiCad or Altium APIs.\n\n• Built or maintained a component library or reusable circuit blocks that other engineers depended on, including extracting structured data from datasheets.\n\n• Component engineering or PLM experience: lifecycle and compliance data, ECOs, and tools such as SiliconExpert, Octopart, or Teamcenter, including their APIs.\n\n• Semantic versioning, dependency pinning, and hardware CI with tools like KiBot or GitHub Actions.\n\n• Automated SPICE simulation, or field-solver based impedance and SI/PI analysis.\n\n• RF, high-speed digital, or flex circuit layout, plus working knowledge of DFM/DFA/DFT and IPC-2221 and IPC-7351.\n\n• Drone, robotics, rocketry, CubeSat, or FPV projects.\n\nUS Salary Range\n\n$136,500 – $191,500 USD\n\nThe salary range for this role is an estimate based on a wide range of compensation factors, inclusive of base salary only. Actual salary may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business considerations. Highly competitive equity grants are considered part of Neros' total compensation package.\n\nWe’re an equal opportunity employer. We welcome all applicants without attention to race, color, religion, sex, sexual orientation, gender identity, national origin, veteran or disability status.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5209589007",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website/Portfolio",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "What is your timeline for starting a new role?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Immediately",
+     "Approx. 2 weeks",
+     "More than one month",
+     "Flexible, will discuss on a call"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently located in Torrance or willing to relocate/commute?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Export Compliance: \n\nThe person hired will have access to information and items controlled by the International Traffic in Arms Regulation (ITAR), and, therefore, must be a \"U.S. Person\" or otherwise eligible to receive an export license. As defined in the ITAR, a “U.S. Person” includes U.S. citizens, noncitizen U.S. nationals, lawful permanent residents (i.e., Green Card holders), and certain other classes of individuals (e.g., asylees/refugees). Please consult with a knowledgeable advisor if you are unsure whether you are a “U.S. Person.”  To assist Neros in assessing its export compliance obligations in relation to your application, please identify which statement best applies to you:",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "I am currently a \"U.S. Person\"",
+     "I will soon become a \"U.S. Person\" (requires explanation if selected)",
+     "I am not a \"U.S. Person,\" but I am eligible for licensing (requires explanation if selected)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your base salary expectations? Please keep in mind Neros Technologies offers a total compensation package of a base annual salary and equity stock options",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Any additional information you would like to share:",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about Neros?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "LinkedIn",
+     "Other Job Board",
+     "Search Engine",
+     "Social Media",
+     "Referral",
+     "News/Media Outlet",
+     "Recruiter Outreach",
+     "Event"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 7,
+  "fetched_at": "2026-11-26T11:15:57Z"
+ },
+ "output_resume": "builder/older/resumes/neros-technologies--ai-native-electrical-engineer-pcb-design--2e11e03f.docx",
+ "output_status": "builder/older/status/neros-technologies--ai-native-electrical-engineer-pcb-design--2e11e03f.json",
+ "output_answers": "builder/older/answers/neros-technologies--ai-native-electrical-engineer-pcb-design--2e11e03f.json",
+ "output_cover_letter": "builder/older/cover_letters/neros-technologies--ai-native-electrical-engineer-pcb-design--2e11e03f.docx",
+ "job_link": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5209589007",
+ "apply_link": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5209589007",
+ "company_size": "mid",
+ "company_size_basis": "114 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (114 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] What is your timeline for starting a new role?  (options: Immediately | Approx. 2 weeks | More than one month | Flexible, will discuss on a call)",
+  "[ANSWER, required] Are you currently located in Torrance or willing to relocate/commute?  (options: Yes | No)",
+  "[ANSWER, required] Export Compliance: \n\nThe person hired will have access to information and items controlled by the International Traffic in Arms Regulation (ITAR), and, therefore, must be a \"U.S. Person\" or otherwise eligible to receive an export license. As defined in the ITAR, a “U.S. Person” includes U.S. citizens, noncitizen U.S. nationals, lawful permanent residents (i.e., Green Card holders), and certain other classes of individuals (e.g., asylees/refugees). Please consult with a knowledgeable advisor if you are unsure whether you are a “U.S. Person.”  To assist Neros in assessing its export compliance obligations in relation to your application, please identify which statement best applies to you:  (options: I am currently a \"U.S. Person\" | I will soon become a \"U.S. Person\" (requires explanation if selected) | I am not a \"U.S. Person,\" but I am eligible for licensing (requires explanation if selected))",
+  "[ANSWER, required] What are your base salary expectations? Please keep in mind Neros Technologies offers a total compensation package of a base annual salary and equity stock options",
+  "[ANSWER, required] Any additional information you would like to share:",
+  "[ANSWER, required] How did you hear about Neros?  (options: LinkedIn | Other Job Board | Search Engine | Social Media | Referral | News/Media Outlet | Recruiter Outreach | Event)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, optional] Resume/CV",
+  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, optional] Website/Portfolio",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

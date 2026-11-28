@@ -1,0 +1,136 @@
+{
+ "job_id": "tensordyne--system-software-engineer-networking--cca2bf06",
+ "date_folder": "older",
+ "key": "greenhouse:8635190002",
+ "company": "Tensordyne",
+ "title": "System Software Engineer, Networking",
+ "url": "https://job-boards.greenhouse.io/tensordyne/jobs/8635190002",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": true,
+ "locations": [
+  "Sunnyvale",
+  "San Jose, California, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "agents",
+  "c",
+  "c++",
+  "ci/cd",
+  "embedded",
+  "full stack",
+  "generative ai",
+  "linux",
+  "networking",
+  "python",
+  "rust",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-07-15T17:06:09Z",
+ "first_seen": "2026-10-05T21:56:58Z",
+ "job_description": "System Software Engineer, Networking\n\nAbout Tensordyne\n\nAI is reshaping our world, taking on cognitive work that once belonged only to humans — perceiving across modalities and environments, learning quickly, and solving hard problems. Tensordyne is an AI systems company building very high-performance, low-power generative AI inference platforms. Through custom silicon, hardware, and software, our mission is to accelerate multimodal generative AI inference at scale with safe, sustainable, high-performance systems for our hyperscaler and neocloud data center customers.\n\nWe are a well-funded, fast-paced startup with headquarters in Sunnyvale, CA and Munich, Germany, plus talented team members working remotely across North America and Europe. We take care of our people and their families with comprehensive benefits, competitive compensation, flexible spending options, and recognition programs — because category-defining technology starts with a healthy, supported team. Come help us shape the future of multimodal generative AI.\n\nAbout the Role\n\nWe are looking for a Networking Engineer to design, build, and optimize the multi-hop fabrics that connect Tensordyne's AI inference systems at rack, pod, and cluster scale. This is a deeply technical, hands-on role for someone who is at home moving up and down the stack — tuning userspace services, patching kernel drivers, and reaching into firmware — to squeeze latency, bandwidth, and reliability out of large, lossless networks.\n\nYou will own networking problems end-to-end: from topology and fabric architecture through control-plane behavior, data-plane programming, and the hardware and firmware that sit underneath. The ideal candidate treats \"the network\" as one continuous system spanning application, operating system, ASIC, and optics, and is energized by chasing a single packet path across all of those boundaries.\n\nThis role is based on-site at our Sunnyvale, CA headquarters.\n\nWhat You'll Do\n\n• Architect ultra-high-bandwidth, non-blocking multi-hop scale-out fabrics (Clos spine–leaf and super-spine style topologies) for large-scale distributed AI inference, and define redundancy, oversubscription, and performance targets.\n\n• Optimize lossless Ethernet and RDMA/RoCE transport using congestion-control mechanisms such as PFC, ECN, and DCQCN, including buffer and QoS tuning tied to real workload behavior.\n\n• Work across the full stack — userspace control-plane services, the Linux kernel and network device drivers, switch ASIC SDK/SAI layers, and platform firmware — to diagnose and remove bottlenecks wherever they live.\n\n• Drive route, neighbor, next-hop, and ECMP programming flows from control-plane intent all the way to confirmed ASIC hardware state, and build mechanisms that distinguish control-plane acceptance from SDK acceptance from hardware programming acknowledgement.\n\n• Select and validate switches, optics, transceivers, and cabling systems, and lead fabric bring-up, link training, SerDes tuning, and performance baselining together with hardware and platform teams.\n\n• Build and maintain high-resolution telemetry pipelines that surface network health, detect microbursts, and expose congestion patterns across the fleet.\n\n• Develop automation for provisioning, configuration management, and remediation, and contribute to reproducible build and rollout pipelines for network software and images.\n\n• Debug complex, cross-boundary issues that span kernel drivers, platform monitoring, routing and control-plane agents, ASIC state, optics, firmware, and topology.\n\n• Define deployment standards and operational best practices so fabrics can be stood up consistently across sites, and support the path from factory qualification through mass deployment.\n\n• Partner closely with silicon, hardware, platform, and manufacturing teams, and help evaluate next-generation networking technologies and vendor solutions.\n\n• Mentor teammates and help shape Tensordyne's long-term networking strategy and roadmap.\n\nWhat We're Looking For\n\n• Strong experience designing and operating data center or HPC networks, ideally supporting distributed AI or other tightly-coupled workloads.\n\n• Deep, hands-on familiarity with the networking stack across layers — L2/L3 forwarding, ECMP, BGP, RoCE, QoS, PFC, buffer tuning, and telemetry — and comfort reasoning about how they interact end-to-end.\n\n• Demonstrated willingness and ability to optimize a system by working through multiple layers: userspace services, the Linux kernel and network drivers, and firmware/SDK layers underneath.\n\n• Solid software engineering fundamentals: clear interfaces, thoughtful data models, state-machine design, error handling, testing, observability, and maintainable code in C/C++, Python, Go, and/or Rust.\n\n• Strong hands-on skills in network configuration, debugging, and performance tuning, and a track record of chasing hard problems across software, hardware, and vendor boundaries.\n\n• Ability to independently drive ambiguous, open-ended networking work from problem definition through implementation, validation, rollout, and support.\n\n• Excellent technical communication skills, with the ability to explain complex networking concepts and practical trade-offs clearly.\n\n• BS or MS in Electrical Engineering, Computer Science, or a related technical field, or equivalent practical experience.\n\nNice to Have\n\n• Experience with SONiC or comparable network operating system stacks (FBOSS, Cumulus Linux, or equivalent platform software), and with SAI implementations.\n\n• Experience integrating or debugging switch ASIC SDKs from Broadcom, Marvell, NVIDIA, Intel, or comparable vendors.\n\n• Familiarity with InfiniBand and high-performance Ethernet fabric design.\n\n• Platform and board-level bring-up experience touching thermal and fan control, power monitoring, transceivers, watchdogs, CPLDs, OSFP/CMIS, or LEDs.\n\n• Experience with OpenConfig gNMI, YANG data models, or other structured telemetry.\n\n• Comfort with CI/CD pipelines, reproducible builds, distributed config and state management, and large-scale automation.\n\n• Prior technical leadership or mentoring experience.\n\nTensordyne's culture was built on the following values\n\n• Put people first. We only succeed when our people succeed.\n\n• Ethics and integrity always; Being open, honest, and respectful of everyone.\n\n• Think Big. Be ambitious and have audacious goals.\n\n• Aim for excellence. Quality and excellence count in everything we do.\n\n• Own it and get it done. Results matter!\n\n• Make each person better together, than they would be as an individual.\n\n• Embrace each others’ differences, and embrace that there will be differences.\n\nAdditional Information\n\nTo comply with U.S. export control laws and regulations, candidates for this role may need to meet certain legal status requirements as provided in those laws and regulations.\n\nTensordyne is an equal opportunity employer. We believe that a diverse team is better at tackling complex problems and coming up with innovative solutions. All qualified applicants will receive consideration for employment without regard to age, color, gender identity or expression, marital status, national origin, disability, protected veteran status, race, religion, pregnancy, sexual orientation, or any other characteristic protected by applicable laws, regulations and ordinances.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/tensordyne/jobs/8635190002",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 1,
+  "fetched_at": "2026-11-26T11:16:08Z"
+ },
+ "output_resume": "builder/older/resumes/tensordyne--system-software-engineer-networking--cca2bf06.docx",
+ "output_status": "builder/older/status/tensordyne--system-software-engineer-networking--cca2bf06.json",
+ "output_answers": "builder/older/answers/tensordyne--system-software-engineer-networking--cca2bf06.json",
+ "output_cover_letter": "builder/older/cover_letters/tensordyne--system-software-engineer-networking--cca2bf06.docx",
+ "job_link": "https://job-boards.greenhouse.io/tensordyne/jobs/8635190002",
+ "apply_link": "https://job-boards.greenhouse.io/tensordyne/jobs/8635190002",
+ "company_size": "small",
+ "company_size_basis": "26 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (26 open roles on its careers board); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, optional] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website"
+ ]
+}

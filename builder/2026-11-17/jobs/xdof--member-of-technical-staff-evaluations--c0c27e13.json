@@ -1,0 +1,124 @@
+{
+ "job_id": "xdof--member-of-technical-staff-evaluations--c0c27e13",
+ "date_folder": "2026-11-17",
+ "key": "ashby:eb508f6e-26fe-40f4-8fd8-1fc429d6eef1",
+ "company": "XDOF",
+ "title": "Member of Technical Staff, Evaluations",
+ "url": "https://jobs.ashbyhq.com/XDOF/eb508f6e-26fe-40f4-8fd8-1fc429d6eef1",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": true,
+ "locations": [
+  "San Mateo Hybrid",
+  "San Mateo, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "c++",
+  "docker",
+  "evaluation",
+  "fine-tuning",
+  "llm",
+  "machine learning",
+  "python",
+  "robotics",
+  "statistics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$180K – $300K • Offers Equity",
+ "posted_at": "2026-11-17T14:17:59Z",
+ "first_seen": "2026-11-26T23:26:01Z",
+ "job_description": "At XDOF, we’re at an inflection point. Frontier labs are racing to build general-purpose robots, and high-quality training data is the bottleneck. We’re building the foundation behind the foundation models – the data collection systems, operational capability, exabyte-scale data warehouse, and model evaluation platform – to help our partners drive the field forward.\n\nWe’re looking for an Evaluations Software Engineer to build how the field measures robot intelligence. You’ll develop the benchmarks that tell our partners how their LLMs, VLAs, and WAMs actually perform on physical tasks, in simulation and on real hardware. Examples of things you might work on: designing benchmark tasks, developing our simulation pipeline, measuring how well simulation predicts real-world performance, and integrating novel research into the evaluations workflow.\n\nWhat You’ll Do\n\nEvaluations engineers own how we measure models and what we learn from it. Sample projects include:\n\n - designing benchmark tasks for LLMs, VLAs, and WAMs that test real robotics capabilities, from long-horizon planning to dexterous manipulation\n\n - building verifiers, success detectors, and progress metrics that grade episodes reliably in simulation and on real hardware\n\n - building harnesses that let LLMs and coding agents control robots, directly or by planning over VLAs\n\n - measuring how well simulation results predict real-world performance, and improving that correlation\n\n - fine-tuning open-source VLAs consistently so every model gets a fair baseline\n\n - analyzing failures across runs to find capability gaps, and turning them into targeted data collection and RL environments\n\n - producing partner-facing results with rigorous statistics and clear reporting\n\nYou might be a good fit if you have:\n\n - strong programming skills in Python or C++\n\n - built benchmarks, evaluation pipelines, or graders for ML models, and thought hard about what a score actually measures\n\n - hands-on experience with robot learning, simulation (MuJoCo, Isaac Sim, or similar), or deploying policies on real hardware\n\n - worked with LLM or coding agents, and can read a trace to diagnose why a model failed\n\n - an adversarial mindset: your first question about a metric is how it could be gamed\n\n - built and shipped software in fast-moving environments\n\nBonus points if you have:\n\n - contributed to robotics or agent benchmarks (e.g. LIBERO, BEHAVIOR, RoboArena, Terminal-Bench)\n\n - experience with RL, reward modeling, or post-training\n\n - worked on real2sim, system identification, or sim-to-real transfer\n\n - experience with statistics for evaluation, like confidence intervals and variance across runs\n\n - familiarity with containerized evaluation frameworks such as Harbor",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/XDOF/eb508f6e-26fe-40f4-8fd8-1fc429d6eef1/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you require visa sponsorship now or in the future? If so, which one?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Can you work onsite/hybrid at the required location",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us? And why are you interested in  applying?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Linkedin URL",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-26T23:26:40Z"
+ },
+ "output_resume": "builder/2026-11-17/resumes/xdof--member-of-technical-staff-evaluations--c0c27e13.docx",
+ "output_status": "builder/2026-11-17/status/xdof--member-of-technical-staff-evaluations--c0c27e13.json",
+ "output_answers": "builder/2026-11-17/answers/xdof--member-of-technical-staff-evaluations--c0c27e13.json",
+ "output_cover_letter": "builder/2026-11-17/cover_letters/xdof--member-of-technical-staff-evaluations--c0c27e13.docx",
+ "job_link": "https://jobs.ashbyhq.com/XDOF/eb508f6e-26fe-40f4-8fd8-1fc429d6eef1",
+ "apply_link": "https://jobs.ashbyhq.com/XDOF/eb508f6e-26fe-40f4-8fd8-1fc429d6eef1/application",
+ "company_size": "small",
+ "company_size_basis": "30 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (30 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Do you require visa sponsorship now or in the future? If so, which one?",
+  "[ANSWER, required] Can you work onsite/hybrid at the required location",
+  "[ANSWER, required] How did you hear about us? And why are you interested in  applying?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Linkedin URL"
+ ]
+}

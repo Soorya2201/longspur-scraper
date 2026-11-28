@@ -1,0 +1,276 @@
+{
+ "job_id": "vertex-service-partners--junior-ai-engineer--7122e0e6",
+ "date_folder": "2026-11-20",
+ "key": "greenhouse:4517555009",
+ "company": "Vertex Service Partners",
+ "title": "Junior AI Engineer",
+ "url": "https://job-boards.greenhouse.io/vertexservicepartners/jobs/4517555009",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 88,
+ "priority_company": false,
+ "locations": [
+  "Charlotte, NC"
+ ],
+ "location_tier": "us_grad",
+ "yoe_required_min": 0.0,
+ "yoe_evidence": "• You have 0–2 years of professional software, data, or AI engineering experienc",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "azure",
+  "ci/cd",
+  "databases",
+  "full stack",
+  "git",
+  "javascript",
+  "llm",
+  "machine learning",
+  "node.js",
+  "python",
+  "rag"
+ ],
+ "jd_skills_missing_from_resume": [
+  "dbt"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-20T21:03:47Z",
+ "first_seen": "2026-11-21T03:29:26Z",
+ "job_description": "About Us\n\nVertex Service Partners is a home improvement services company focused on residential roofing and other exterior services across the United States. Backed by Alpine Investors, a top-decile private equity fund with $4.0 billion of committed capital, Vertex is building a best-in-class national platform. Our company is built on our core values—servant leadership, unwavering character, a growth mindset, persistence, empowerment, pace, and fun—and guided by three pillars: being the Employer of Choice, Partner of Choice, and Contractor of Choice. We offer transformative support in operations, marketing, training, talent, finance, and technology, all while preserving the autonomy of local brands.\n\nMission of the role\n\nAs a Junior AI Engineer on the AI Engineering team, you help build the AI-powered applications, automations, and models our brands use every day: tools that route leads to sales reps, calculate commissions, staff call centers, onboard and offboard field employees, and deliver the morning reports leadership relies on. Working alongside the Senior Manager of AI Engineering, you take features from request to production. You gather context from the business, build with AI-assisted development (e.g., Claude Code), connect to our business systems and data warehouse, and prove your work with tests before it ships. You start on well-scoped pieces of live applications and grow into owning features, LLM capabilities, and machine learning models end-to-end.\n\nWhere you'll make an impact\n\n• Internal applications — Build and improve full-stack web applications in TypeScript, React, and Node on Postgres using AI coding assistants (e.g., Claude Code), working in GitHub with pull requests, code review, and CI/CD.\n\n• LLM-powered features — Ship features built on large language models (e.g., the Claude API and Snowflake Cortex), such as plain-English summaries in automated reports, in-app assistants that answer “how do I…” questions, and routing requests to the right team. Evaluate the output so quality is measured, not assumed.\n\n• Machine learning — Help train, deploy, and monitor predictive models in our data warehouse, such as lead-to-rep matching scores and revenue predictions, including scheduled scoring and retraining.\n\n• System integrations — Connect our applications to the platforms the business runs on, including field-service management, HR and payroll, recruiting, sales/CRM, SMS, and email. Make those integrations safe to re-run, resilient to failure, and easy to audit.\n\n• Data modeling in dbt — Write dbt models in SQL with the help of AI coding assistants while understanding the dbt methodology yourself: declaring sources, layering staging, intermediate, and mart models, building the DAG with ref(), choosing materializations (view, table, incremental), and adding tests and documentation in YAML. Know how data flows from raw source to the mart an app or report reads, and what breaks downstream when a model changes.\n\n• Reporting & alerting automation — Build scheduled reports, data-quality checks, and watchdogs (Python, serverless functions) that tell the right people when something has gone wrong in the business or in one of our own services.\n\n• Cloud deployment & operations — Deploy and run services on Azure (App Service, Functions, Key Vault, Entra ID sign-in, Application Insights) and help keep them healthy once they are live.\n\n• Business partnership — Work directly with sales, operations, recruiting, and finance users to understand what they need, demo what you built, and document it so others can support it.\n\nKey outcomes\n\n• Ships to production early — Delivers small, reviewed changes to live applications in the first month and owns a feature end-to-end by the end of the first quarter.\n\n• Capacity multiplier — Takes well-defined features, fixes, and enhancements off senior engineering's plate so senior time goes to architecture and the hardest problems.\n\n• Reliable, tested work — Changes ship with tests and documentation; integrations don't double-send, double-pay, or fail silently.\n\n• Measured AI — LLM and ML features have an evaluation set or a before/after measurement, so we know they work.\n\n• Trusted by users — The business teams who use our tools see their requests understood, delivered, and followed up on.\n\nThis role allows you to\n\n• Put AI into production. Sales reps, managers, and executives use your work every day; it doesn't sit in a demo.\n\n• Learn full-stack, data, and applied-AI engineering at the same time, with direct mentorship from a senior AI engineering leader.\n\n• Build with modern AI-assisted tooling and learn how to direct it, review it, and ship it responsibly.\n\n• Grow quickly in a collaborative, entrepreneurial, fast-growing company.\n\nWho you are\n\n• You have 0–2 years of professional software, data, or AI engineering experience, or a CS/engineering degree, bootcamp, or equivalent portfolio.\n\n• You write working Python and TypeScript/JavaScript, and solid SQL (joins, CTEs, window functions, CASE statements).\n\n• You have built and deployed at least one project that someone other than you has used.\n\n• You have called an LLM API from code (Anthropic, OpenAI, or similar) and understand prompts, tool use, and the limits of model output.\n\n• You use AI coding tools (Claude Code, Cursor, etc.) daily, and you review, test, and question what they produce rather than accepting it as-is.\n\n• You're comfortable with Git/GitHub: small commits, clear pull requests, and having your code reviewed and iterating on feedback.\n\n• You understand, or can quickly learn, how data moves from source systems through modeled layers in a data warehouse.\n\n• You're a clear communicator who can explain a technical fix to a non-technical manager in a couple of sentences.\n\n• You're curious about how the business runs and enjoy turning a vague request into something that works.\n\nNice to have\n\n• dbt, Snowflake, or a modern data stack.\n\n• React (Tailwind, TanStack Query) and Postgres with an ORM.\n\n• Azure or another major cloud (serverless functions, app hosting, identity).\n\n• ML fundamentals: training, evaluating, and serving a classification or regression model.\n\n• RAG, agent, or tool-use patterns with LLMs, and evaluating LLM output.\n\n• Automated testing (Vitest/Jest, pytest, Playwright).\n\n• Field-service, home services, or multi-site experience.\n\nPersonal characteristics\n\n• Data-driven decision-maker — Skilled at working with data and finding meaning and action in numbers.\n\n• Flexible & adaptable — Willing to take on new projects and challenges to support the evolving needs of a high-growth company.\n\n• Get-it-done attitude — Problem-solves on the fly and completes time-sensitive work to drive the business forward.\n\n• Service-oriented — Builds strong relationships with peers across the corporate team and operating companies.\n\n• Resourceful — Drives action and achieves results creatively with finite resources.\n\n• Critical thinker and learner — Picks things up quickly and asks “why” rather than taking “yes” for an answer.\n\n• Culture carrier — A humble servant leader with unyielding integrity who is self-aware, open to feedback, and respectful of others.\n\nBenefits:\n\nFull-time employees are eligible to participate in the following benefits:\n\n• Health, Dental, and Vision Insurance\n\n• 401(k) with company match\n\n• Company sponsored Life and AD&D coverage\n\n• Paid Time Off\n\n• Opportunities for growth and on-the-job training\n\nWhy Join Us?\n\n• Build Something Big – Shape processes for a rapidly growing organization.\n\n• Growth-Oriented Culture – Work in a dynamic, people-first environment.\n\n• Make an Impact Across Regions – Partner with business leaders to drive meaningful change.\n\nApply Today!\n\nVertex Service Partners is an equal opportunity employer and does not discriminate based on race, color, religion, sex, national origin, political affiliation, sexual orientation, marital status, disability, age, military service, or any other protected class. If you need a reasonable accommodation due to a disability, please contact Human Resources with your request and contact information. Applicant Privacy Policy",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/vertexservicepartners/jobs/4517555009",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you authorized to work in the U.S.?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your desired pay for this role?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to relocate if required?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What level of travel are you willing and able to do for this role?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "0% – I am not willing/able to travel for work",
+     "Up to 10% – Occasional travel (e.g. for training or events)",
+     "10% to 25% – Light travel",
+     "25% to 50% – Moderate travel",
+     "50% to 75% – Frequent travel",
+     "75% to 100% – Heavy/regular travel, including overnight stays"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If applicable, please share your LinkedIn / Website link(s) here:",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How does this position fit with your goals and what experience should we be aware of?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your address/location?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you chose referral, QR code, or other, please specify who/how here:",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about this opportunity?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Employee referral",
+     "Business Card (QR Code)",
+     "Company website",
+     "Job board (Indeed, LinkedIn, etc.)",
+     "Social media",
+     "Recruiting agency",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "DisabilityStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I do not want to answer",
+     "No, I do not have a disability and have not had one in the past",
+     "Yes, I have a disability, or have had one in the past"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 11,
+  "fetched_at": "2026-11-21T03:30:12Z"
+ },
+ "output_resume": "builder/2026-11-20/resumes/vertex-service-partners--junior-ai-engineer--7122e0e6.docx",
+ "output_status": "builder/2026-11-20/status/vertex-service-partners--junior-ai-engineer--7122e0e6.json",
+ "output_answers": "builder/2026-11-20/answers/vertex-service-partners--junior-ai-engineer--7122e0e6.json",
+ "output_cover_letter": "builder/2026-11-20/cover_letters/vertex-service-partners--junior-ai-engineer--7122e0e6.docx",
+ "job_link": "https://job-boards.greenhouse.io/vertexservicepartners/jobs/4517555009",
+ "apply_link": "https://job-boards.greenhouse.io/vertexservicepartners/jobs/4517555009",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Are you authorized to work in the U.S.?  (options: Yes | No)",
+  "[ANSWER, required] What is your desired pay for this role?",
+  "[ANSWER, required] Are you willing to relocate if required?  (options: Yes | No)",
+  "[ANSWER, required] What level of travel are you willing and able to do for this role?  (options: 0% – I am not willing/able to travel for work | Up to 10% – Occasional travel (e.g. for training or events) | 10% to 25% – Light travel | 25% to 50% – Moderate travel | 50% to 75% – Frequent travel | 75% to 100% – Heavy/regular travel, including overnight stays)",
+  "[ANSWER, optional] If applicable, please share your LinkedIn / Website link(s) here:",
+  "[ANSWER, required] How does this position fit with your goals and what experience should we be aware of?",
+  "[ANSWER, optional] What is your address/location?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status?  (options: Yes | No)",
+  "[ANSWER, optional] If you chose referral, QR code, or other, please specify who/how here:",
+  "[ANSWER, required] How did you hear about this opportunity?  (options: Employee referral | Business Card (QR Code) | Company website | Job board (Indeed, LinkedIn, etc.) | Social media | Recruiting agency | Other)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[EEO - do not auto-answer, optional] DisabilityStatus  (options: I do not want to answer | No, I do not have a disability and have not had one in the past | Yes, I have a disability, or have had one in the past)",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

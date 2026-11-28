@@ -1,0 +1,66 @@
+{
+ "job_id": "apple--applied-researcher-on-device-multimodal-reasoning--b046d8ae",
+ "date_folder": "older",
+ "key": "apple:200676219",
+ "company": "Apple",
+ "title": "Applied Researcher: On-Device Multimodal Reasoning",
+ "url": "https://jobs.apple.com/en-us/details/200676219/applied-researcher-on-device-multimodal-reasoning",
+ "job_status": "closed",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": true,
+ "locations": [
+  "Sunnyvale"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "c++",
+  "compilers",
+  "computer vision",
+  "deep learning",
+  "embeddings",
+  "gpu",
+  "inference optimization",
+  "llm",
+  "machine learning",
+  "optimization",
+  "perception",
+  "python"
+ ],
+ "jd_skills_missing_from_resume": [
+  "slam",
+  "tensorrt"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-08-05T22:59:27Z",
+ "first_seen": "2026-10-09T07:22:32Z",
+ "job_description": "The Video Computer Vision (VCV) organization is an applied research and engineering team developing real-time, on-device Computer Vision and Machine Perception technologies across Apple products. Within VCV, our team builds next-generation multimodal AI systems that combine on-device multimodal encoders, large language models, and foundation models to create intelligent systems capable of understanding, reasoning, and acting across language, vision, audio, and tools. Our work is deeply integrated into the Apple ecosystem, partnering across hardware, software, and ML teams to deliver real-time, scalable, and privacy-preserving experiences reaching millions of users.\nWe are seeking an Applied Researcher with deep expertise in multimodal reasoning at small model scale — making vision-language models in the smaller regime (under ~10B parameters, down to sub-1B) think, plan, and act reliably under strict compute, memory, and latency constraints. In this role you will own the reasoning side of the on-device multimodal stack: designing compact VLMs that reason over images, video, and 3D scene content; compressing and distilling the reasoning process itself; and engineering the decoding and inference path that makes multi-step reasoning affordable on an Apple device. This role offers the unique opportunity to define what on-device intelligence looks like for hundreds of millions of users. You'll push the boundaries of what small models can achieve — enabling real-time multimodal understanding and multi-step reasoning without reliance on cloud connectivity. You'll collaborate with hardware teams, compiler engineers, and ML researchers to unlock capabilities that few organizations can deliver at Apple's scale and quality bar.\nThis role spans multiple dimensions of efficient on-device reasoning — including VLM architecture and connector design, reasoning post-training (SFT/RL), chain-of-thought compression, speculative and structured decoding, visual token reduction, quantization and distillation, and hardware-aware inference optimization.\n\nA core focus of this role is efficient reasoning: compressed and latent chain-of-thought, reasoning distillation from frontier teachers, adaptive test-time compute (knowing when — and how long — to think), speculative and structured decoding, KV-cache compression, and visual-token efficiency. A second focus is reasoning over real-time visual perception experts. Rather than consuming pixels alone, the VLM should be able to invoke and reason over the outputs of specialist on-device vision models — feed-forward 3D scene and geometry estimators (VGGT-style reconstruction, depth, camera pose), human body and hand mesh/pose recovery, object detectors, localizers, and trackers — and fuse those structured, metric outputs into its reasoning about the scene. This raises real research questions: how to represent geometry, body parameters, and detections compactly in a token-budgeted context; how to schedule which experts run at which frame rate within a real-time budget; and how to train a small model to invoke, trust, and cross-check them. Efficiency is treated as a first-class metric here: reasoning quality is measured at a fixed latency, memory, and power budget.\nMinimum Qualifications\nMS in Computer Science, Machine Learning, AI, Computer Vision, or a related field (or equivalent practical experience)\nStrong foundation in deep learning, with specific experience in LLM or VLM training, post-training, or inference optimization\nDemonstrated experience working with multimodal models (vision-language models, multimodal LLMs) in resource-constrained environments, including hands-on work with reasoning quality, decoding, or model compression\nProficiency in Python and modern deep learning frameworks (PyTorch preferred), with familiarity with inference and optimization toolchains (quantization, distillation, pruning — e.g., vLLM/SGLang, llama.cpp, MLX, CoreML)\nPreferred Qualifications\nPhD with research in efficient multimodal reasoning, LLM reasoning, model compression, efficient inference/decoding, or lightweight VLM architectures\nExperience training or post-training vision-language models end-to-end — connector/projector design, visual instruction tuning, resolution and token-budget trade-offs, small-model recipes\nHands-on experience with reasoning techniques: chain-of-thought distillation and compression, latent/implicit reasoning, reward-guided decoding, RL for reasoning (GRPO, RLVR, STaR), or test-time compute allocation\nExpertise in decoding and serving optimizations: speculative decoding, structured/grammar-constrained generation, KV-cache quantization and eviction, continuous batching, long-context inference\nExperience combining LLMs with real-time perception models — 3D reconstruction and geometry (VGGT, DUSt3R/MASt3R-style, SLAM, monocular depth), human pose and body/hand mesh recovery (SMPL-family), detection, segmentation, or tracking — and with spatial or 3D-grounded reasoning and embodied/spatial VQA\nExperience deploying LLM or multimodal models on mobile or edge hardware (CoreML, MLX, TensorRT-LLM, or equivalent), with attention to ANE/GPU kernel and memory constraints\nExperience with quantization-aware training, mixed-precision inference, and knowledge distillation for vision-language models\nFamiliarity with efficient vision encoders and self-supervised/joint-embedding pretraining (V-JEPA, I-JEPA, MAE, DINO/DINOv2, SigLIP, CLIP), Mamba/SSM vision backbones, or streaming architectures for real-time video with fixed memory budgets\nInterest in Video-LLMs, long-video reasoning, and world models for prediction and planning\nPublication record in top-tier venues is a plus (NeurIPS, ICML, ICLR, CVPR, ECCV, ACL, MLSys, ICRA, etc.)",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://jobs.apple.com/en-us/details/200676219/applied-researcher-on-device-multimodal-reasoning",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/older/resumes/apple--applied-researcher-on-device-multimodal-reasoning--b046d8ae.docx",
+ "output_status": "builder/older/status/apple--applied-researcher-on-device-multimodal-reasoning--b046d8ae.json",
+ "output_answers": "builder/older/answers/apple--applied-researcher-on-device-multimodal-reasoning--b046d8ae.json",
+ "output_cover_letter": "builder/older/cover_letters/apple--applied-researcher-on-device-multimodal-reasoning--b046d8ae.docx",
+ "job_link": "https://jobs.apple.com/en-us/details/200676219/applied-researcher-on-device-multimodal-reasoning",
+ "apply_link": "https://jobs.apple.com/en-us/details/200676219/applied-researcher-on-device-multimodal-reasoning",
+ "company_size": "large",
+ "company_size_basis": "FAANG+",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (FAANG+)",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}

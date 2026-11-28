@@ -1,0 +1,145 @@
+{
+ "job_id": "thinking-machines--security-engineer-detection-response--0ac3ae63",
+ "date_folder": "2026-10-27",
+ "key": "ashby:9cff7438-49a8-4801-b19e-22b40067769b",
+ "company": "Thinking Machines",
+ "title": "Security Engineer, Detection & Response",
+ "url": "https://jobs.ashbyhq.com/ThinkingMachines/9cff7438-49a8-4801-b19e-22b40067769b",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 84,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "azure",
+  "data pipelines",
+  "gcp",
+  "gpu",
+  "kafka",
+  "kubernetes",
+  "machine learning",
+  "mlops",
+  "python",
+  "rest apis",
+  "rust"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-27T18:51:47Z",
+ "first_seen": "2026-10-27T20:46:54Z",
+ "job_description": "ABOUT THINKING MACHINES\n\nThe mission of Thinking Machines is to build AI that extends human will and judgment. We are training frontier models with Inkling, developing Tinker to let people make models their own, and crafting interfaces that broaden human-AI communication. We believe the future worth building is human, and we're hiring people who want to build it.\n\n\n\n\nABOUT THE ROLE\n\nWe’re looking for a detection and response engineer to build how we find, investigate, and stop threats against our company, platforms, models, and data. You’ll own the pipelines that turn raw telemetry into high-fidelity detections, lead the response when real incidents happen, and run a threat intelligence practice that keeps our defenses focused on the adversaries who actually target frontier AI labs. You’ll partner closely with security, infrastructure, research, and product teams so that detection and response scale with the company instead of slowing it down.\n\n\n\n\nWHAT YOU’LL DO\n\n - Lead incident response end-to-end: triage, scoping, containment, eradication, recovery, and blameless postmortems that turn lessons into new detections and controls.\n\n - Design, build, and operate the security data pipelines and tooling that power detection and response: collecting, normalizing, enriching, and storing telemetry from cloud, Kubernetes, identity, endpoint, SaaS, and application sources.\n\n - Author, deploy, and maintain high-fidelity detections across SIEM, endpoint, cloud, and security tooling\n\n - Build and run our threat intelligence practice: track actors and campaigns relevant to AI labs such as espionage, model weight theft, supply chain compromise, and credential abuse. Turn that intel into hunts, detections, and hardening recommendations.\n\n - Proactively hunt for threats across our environment, and build automation and response tooling: enrichment, playbooks, automated containment that shortens time to detect and respond.\n\n - Collaborate with researchers and product teams to detect AI-specific threats in production. Develop and exercise incident response plans, on-call processes, and tabletop exercises with engineering, research, legal, and leadership.\n\n - Participate in an on-call pager rotation for security incidents.\n   \n   \n\n\nSKILLS AND QUALIFICATIONS\n\n\nMINIMUM QUALIFICATIONS\n\n - Bachelor’s degree or equivalent experience in computer science, engineering, or similar.\n\n - Proficiency in Python or Rust for building data pipelines, detections, and internal tools.\n\n - A track record responding to real security incidents in production environments, including leading investigations and coordinating across teams under pressure.\n\n - Hands-on experience building and operating security data pipelines at scale: log ingestion, parsing and normalization, enrichment, and storage and query in a SIEM or data lake (e.g., Splunk, Elastic, Panther, BigQuery, Snowflake, or ClickHouse).\n\n - Experience producing and consuming threat intelligence: tracking adversary TTPs, mapping them to frameworks like MITRE ATT&CK, and translating intel into detections and hunts.\n\n - Strong understanding of cloud, AWS, GCP, or Azure, Kubernetes, and identity provider telemetry, and how attackers move through these environments.\n\n - Familiarity with host and network forensics, including endpoint telemetry, memory and disk analysis, and network logs.\n\n - Comfort operating across the stack and owning projects end-to-end.\n\n - Clear communication: incident reports, intel briefs, and postmortems for both technical and non-technical audiences.\n\n\nPREFERRED QUALIFICATIONS\n\n - Detection and response experience at an AI lab, cloud provider, or other high-threat environment targeted by sophisticated actors.\n\n - Experience detecting AI-specific abuse, such as prompt injection, model extraction, or anomalous API usage.\n\n - Familiarity with ML infrastructure telemetry: GPU clusters, training jobs, and model artifact storage.\n\n - Experience with stream processing (e.g., Kafka, Flink, Vector) and cost-aware log management at high volume.\n\n - Malware analysis or reverse engineering experience.\n\n - Talks, blogs, open-source detection content, or published threat research.\n\n\n\n\nLOGISTICS\n\n - Location: This role is based in San Francisco, California. \n\n - Compensation: Depending on background, skills and experience, the expected annual salary range for this position is $300,000-$350,000 USD.\n\n - Visa sponsorship: We sponsor visas. While we can't guarantee success for every candidate or role, if you're the right fit, we're committed to working through the visa process together.\n\n - Benefits: Thinking Machines offers generous health, dental, and vision benefits, unlimited PTO, paid parental leave, and relocation support as needed.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/ThinkingMachines/9cff7438-49a8-4801-b19e-22b40067769b/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Role Title",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current Company",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Candidate Confidentiality Acknowledgment",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I agree",
+     "I do not agree"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-25T10:40:16Z"
+ },
+ "output_resume": "builder/2026-10-27/resumes/thinking-machines--security-engineer-detection-response--0ac3ae63.docx",
+ "output_status": "builder/2026-10-27/status/thinking-machines--security-engineer-detection-response--0ac3ae63.json",
+ "output_answers": "builder/2026-10-27/answers/thinking-machines--security-engineer-detection-response--0ac3ae63.json",
+ "output_cover_letter": "builder/2026-10-27/cover_letters/thinking-machines--security-engineer-detection-response--0ac3ae63.docx",
+ "job_link": "https://jobs.ashbyhq.com/ThinkingMachines/9cff7438-49a8-4801-b19e-22b40067769b",
+ "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/9cff7438-49a8-4801-b19e-22b40067769b/application",
+ "company_size": "mid",
+ "company_size_basis": "60 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (60 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Current Role Title",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, required] Candidate Confidentiality Acknowledgment  (options: I agree | I do not agree)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Current Company",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Website"
+ ]
+}

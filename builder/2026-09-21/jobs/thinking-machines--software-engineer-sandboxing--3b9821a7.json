@@ -1,0 +1,145 @@
+{
+ "job_id": "thinking-machines--software-engineer-sandboxing--3b9821a7",
+ "date_folder": "2026-09-21",
+ "key": "ashby:cc4f4b4e-8671-4f7b-8d3d-a2514a43f5b2",
+ "company": "Thinking Machines",
+ "title": "Software Engineer, Sandboxing",
+ "url": "https://jobs.ashbyhq.com/ThinkingMachines/cc4f4b4e-8671-4f7b-8d3d-a2514a43f5b2",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California",
+  "New York"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "docker",
+  "kubernetes",
+  "linux",
+  "networking",
+  "python",
+  "rest apis",
+  "rust",
+  "security",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-09-22T01:25:07Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "ABOUT THINKING MACHINES\n\nThe mission of Thinking Machines is to build AI that extends human will and judgment. We are training frontier models with Inkling, developing Tinker to let people make models their own, and crafting interfaces that broaden human-AI communication. We believe the future worth building is human, and we're hiring people who want to build it.\n\n\n\n\nABOUT THE ROLE\n\nOur models and agents increasingly need to run code, use tools, and take actions in the world — safely, reliably, and at scale. The Core Services team builds the sandboxing infrastructure that makes this possible: the isolated execution environments where models write and run code, browse, and interact with tools, both for our researchers during training and for external users building on Tinker.\n\nWe're hiring a software engineer to help design, build, and operate this sandboxing platform. You'll work on the systems that isolate and constrain untrusted, model-generated code, and that scale to support thousands of concurrent executions across the company. This is foundational infrastructure: every research experiment and every product surface that lets a model take action depends on it being fast, secure, and dependable.\n\n \n\n\nWHAT YOU'LL DO\n\n - Design, build, and operate sandboxed execution environments for running untrusted, model-generated code and tool calls at scale.\n\n - Improve isolation boundaries using technologies such as containers, microVMs, or gVisor-style kernels, balancing security against startup latency and throughput.\n\n - Build the scheduling, resource-management, and lifecycle systems that provision, reuse, and tear down sandboxes efficiently under heavy concurrent load.\n\n - Partner with researchers and Tinker's product team to expose sandboxing primitives that are simple to use and hard to misuse.\n\n - Instrument sandboxes for observability and abuse detection, and respond to novel escape or exploitation attempts as they're discovered.\n\n - Own reliability and performance of the sandboxing platform end-to-end, from API design down to the underlying virtualization layer.\n   \n    \n\n\nSKILLS AND QUALIFICATIONS\n\n\nMINIMUM QUALIFICATIONS\n\n - Bachelor's degree or equivalent experience in computer science, engineering, or similar.\n\n - Proficiency in at least one backend language (we use Python or Rust).\n\n - Experience building or operating isolation or virtualization technology, such as containers, microVMs (e.g. Firecracker, Cloud Hypervisor), or sandboxed runtimes (e.g. gVisor, Kata Containers).\n\n - Solid grounding in Linux internals relevant to isolation: namespaces, cgroups, seccomp, capabilities, and networking.\n\n - Comfort operating across the stack and owning projects end-to-end.\n\n - Thrive in a highly collaborative environment involving many, different cross-functional partners and subject matter experts.\n\n\nPREFERRED QUALIFICATIONS\n\n - Experience securing systems that execute untrusted or adversarial code, including threat modeling and hardening against sandbox escapes.\n\n - Familiarity with running large-scale, multi-tenant infrastructure on Kubernetes or similar orchestration systems.\n\n - Experience with performance-sensitive systems programming and reducing cold-start latency for ephemeral compute.\n\n - Track record of contributing to open-source infrastructure or security tooling.\n\n - Interest in how AI agents use tools and code execution, and how that shapes the design of safe execution environments.\n   \n    \n\n\nLOGISTICS\n\n - Location: This role is based in San Francisco, California or New York, New York.\n\n - Compensation: Depending on background, skills and experience, the expected annual salary range for this position is $300,000 - $400,000 USD.\n\n - Visa sponsorship: We sponsor visas. While we can't guarantee success for every candidate or role, if you're the right fit, we're committed to working through the visa process together.\n\n - Benefits: Thinking Machines offers generous health, dental, and vision benefits, unlimited PTO, paid parental leave, and relocation support as needed.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/ThinkingMachines/cc4f4b4e-8671-4f7b-8d3d-a2514a43f5b2/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Role Title",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current Company",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Candidate Confidentiality Acknowledgment",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I agree",
+     "I do not agree"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-26T04:05:06Z"
+ },
+ "output_resume": "builder/2026-09-21/resumes/thinking-machines--software-engineer-sandboxing--3b9821a7.docx",
+ "output_status": "builder/2026-09-21/status/thinking-machines--software-engineer-sandboxing--3b9821a7.json",
+ "output_answers": "builder/2026-09-21/answers/thinking-machines--software-engineer-sandboxing--3b9821a7.json",
+ "output_cover_letter": "builder/2026-09-21/cover_letters/thinking-machines--software-engineer-sandboxing--3b9821a7.docx",
+ "job_link": "https://jobs.ashbyhq.com/ThinkingMachines/cc4f4b4e-8671-4f7b-8d3d-a2514a43f5b2",
+ "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/cc4f4b4e-8671-4f7b-8d3d-a2514a43f5b2/application",
+ "company_size": "mid",
+ "company_size_basis": "60 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (60 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Current Role Title",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, required] Candidate Confidentiality Acknowledgment  (options: I agree | I do not agree)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Current Company",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Website"
+ ]
+}

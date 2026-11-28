@@ -1,0 +1,186 @@
+{
+ "job_id": "preference-model--member-of-technical-staff-ml-platform-engineer--c4bf01e5",
+ "date_folder": "2026-10-27",
+ "key": "ashby:b77e59f1-e2ef-43c1-88f2-d05c7264479a",
+ "company": "Preference Model",
+ "title": "Member of Technical Staff - ML Platform Engineer",
+ "url": "https://jobs.ashbyhq.com/Preference-Model/b77e59f1-e2ef-43c1-88f2-d05c7264479a",
+ "job_status": "no longer listed",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "docker",
+  "evaluation",
+  "gcp",
+  "gpu",
+  "kubernetes",
+  "machine learning",
+  "mlops",
+  "python",
+  "rest apis",
+  "vllm"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "$180K – $350K • Offers Equity",
+ "posted_at": "2026-10-27T23:27:36Z",
+ "first_seen": "2026-10-28T01:28:14Z",
+ "job_description": "ABOUT US\n\nPreference Model is a superintelligence data research company. We build RL environments for training capable, better-aligned superintelligences.\n\nAlmost every aspect of how a model behaves is shaped by the reward signals it's trained on. The biggest problem with AIs today is that they don't always do what we intend. Sometimes that's because they aren't capable enough, and sometimes it's because they aren't aligned. Both problems come down to the training objectives.\n\nWe're trying to address both of these issues in the most direct, highest leverage way available to us, which today means researching how to build RL environments better, not just for the AIs of today but for the AIs as they will be when they outsmart us.\n\nOver the past year, we've built RL environments for several frontier labs, and we're backed by $16M in seed funding led by a16z. Our founding team has previous experience on Anthropic’s data team building data infrastructure, and datasets behind Claude.\n\n \n\n\nABOUT THE ROLE\n\nAn RL environment is only useful once it runs reliably inside a lab's training stack. Every environment we build has to be packaged, sandboxed, run at scale, checked against each lab's requirements, and delivered in the format that lab's platform expects. Much of that work is still manual today, and it takes time away from the people designing environments.\n\nAs an MTS on our ML Platform team, you will own the systems that take an environment from a builder's repo to a lab's training run. That includes Karotte, our open-source framework for defining RL environments, the internal platform that builds, runs, and reviews environments on CPU, GPU, and TPU, and the integrations that deliver them to each lab we work with. This is an engineering role where you will ensure what our Capabilities team builds runs and ships cleanly.\n\nYou'll join a small Platform team and work directly with environment builders and post-training researchers. In your first six months, success looks like a delivery path to each partner lab that is mostly automated: tasks marked ready get built, validated against that lab's requirements, and packaged without hand work. Our needs change quickly, so you'll also pick up other platform and infrastructure work as priorities shift.\n\n \n\n\nWHAT YOU WILL DO\n\n - Own the integrations that deliver our environments to partner labs: build container images, match each lab's submission format, and automate the checks that confirm requirements are met before anything ships. Do the delivery work by hand where you have to, then automate it.\n\n - Build and maintain Karotte, our open-source environment framework, from API design through releases and migrations that keep existing environments working.\n\n - Run and scale the infrastructure that builds, runs, and grades environments, including containerized rollouts and grading across CPU, GPU, and TPU, VM-based sandboxing, and the resource limits and isolation that stop a model from gaming its own grader.\n\n - Build the internal tools environment builders use every day (CLI, docs, data catalog, access controls, and run monitoring) so they spend their time on environment design instead of infrastructure.\n\n - Partner with environment builders and post-training researchers to turn recurring pain points into platform features, and ship quickly in response to their feedback.\n   \n\n\nWHAT WE ARE LOOKING FOR\n\n - Strong software engineering fundamentals and a track record of building and operating production infrastructure or developer platforms that other engineers depend on.\n\n - Proficiency in Python, including writing libraries and APIs that other people build on.\n\n - Hands-on experience with containers and orchestration (Docker, Kubernetes, or similar) and at least one major cloud platform (GCP, AWS, or similar).\n\n - A working understanding of how to run untrusted code safely: isolation, resource limits, and what happens when a process fills the disk or refuses to exit.\n\n - Extensive hands-on use of coding agents (Claude Code, Cursor, Codex, or similar), and an intuition for where models cut corners.\n\n - You've owned something tedious end to end, such as a migration, a release process, or a delivery pipeline, and automated away as much of it as you could.\n\n\nNICE TO HAVE\n\n - Experience building RL environments, eval harnesses, or agent benchmarks (Terminal-Bench, SWE-bench, or similar).\n\n - Familiarity with RL post-training and inference stacks (verl, Ray, SkyPilot, vLLM, SGLang, or similar).\n\n\nYOU MAY BE A GOOD FIT IF ONE OF THE FOLLOWING APPLIES\n\n - You've built sandbox or code-execution infrastructure (microVMs such as Firecracker, gVisor, or similar) at an infrastructure startup or frontier lab.\n\n - You've been an early platform or infrastructure engineer at a startup and built the internal platform the rest of engineering relied on.\n\n - You've worked as a forward deployed or integrations engineer, getting your company's software running inside customers' own environments.\n\n - You've built developer tooling or internal platforms used by ML researchers, even outside a formal ML role.\n\n - You've maintained an open-source developer framework with real external users.\n\n\n\n\nWHAT WE OFFER:\n\n - Competitive cash and equity compensation (>90th percentile)\n\n - Ownership and autonomy in a fast moving startup environment\n\n - Opportunity to work alongside senior and staff engineers from frontier labs and infrastructure companies, plus top ML engineers\n\n - Health, vision, dental, benefits\n\n - 401K match\n\n - Lunch provided everyday onsite\n\n - Weekly snack orders\n\n - Visa sponsorship & relocation support available\n\n\n\nWe value diverse perspectives and experiences. If you're excited about this role but don't check every box, we still encourage you to apply.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Preference-Model/b77e59f1-e2ef-43c1-88f2-d05c7264479a/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "This role is based on-site in our San Francisco office. We are minimum 4 days in office, please confirm you  are able to work in office.",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Github URL",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you currently legally authorized to work in the country/city for which this job is posted?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now, or in the future, require visa sponsorship to work in the country/city for which this job is posted?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why are you interested in Preference Model and what we do?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What's something you  excel at that you can teach us?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which areas do you have expertise in?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Pre-Training ",
+     "Post-Training ",
+     "Reinforcement Learning ",
+     "Recursive Self-Improvement ",
+     "Evaluations ",
+     "Agent Building ",
+     "ML Infrastructure ",
+     "Inference ",
+     "Kernels / Low-level / CUDA",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "LinkedIn",
+     "Github",
+     "a16z",
+     "Other (other job board or platform)",
+     "Referral"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-10-28T01:28:52Z"
+ },
+ "output_resume": "builder/2026-10-27/resumes/preference-model--member-of-technical-staff-ml-platform-engineer--c4bf01e5.docx",
+ "output_status": "builder/2026-10-27/status/preference-model--member-of-technical-staff-ml-platform-engineer--c4bf01e5.json",
+ "output_answers": "builder/2026-10-27/answers/preference-model--member-of-technical-staff-ml-platform-engineer--c4bf01e5.json",
+ "output_cover_letter": "builder/2026-10-27/cover_letters/preference-model--member-of-technical-staff-ml-platform-engineer--c4bf01e5.docx",
+ "job_link": "https://jobs.ashbyhq.com/Preference-Model/b77e59f1-e2ef-43c1-88f2-d05c7264479a",
+ "apply_link": "https://jobs.ashbyhq.com/Preference-Model/b77e59f1-e2ef-43c1-88f2-d05c7264479a/application",
+ "company_size": "small",
+ "company_size_basis": "5 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (5 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] This role is based on-site in our San Francisco office. We are minimum 4 days in office, please confirm you  are able to work in office.",
+  "[ANSWER, required] Are you currently legally authorized to work in the country/city for which this job is posted?",
+  "[ANSWER, required] Will you now, or in the future, require visa sponsorship to work in the country/city for which this job is posted?",
+  "[ANSWER, required] Why are you interested in Preference Model and what we do?",
+  "[ANSWER, required] What's something you  excel at that you can teach us?",
+  "[ANSWER, required] Which areas do you have expertise in?  (options: Pre-Training  | Post-Training  | Reinforcement Learning  | Recursive Self-Improvement  | Evaluations  | Agent Building  | ML Infrastructure  | Inference  | Kernels / Low-level / CUDA | Other)",
+  "[ANSWER, required] How did you hear about us?  (options: LinkedIn | Github | a16z | Other (other job board or platform) | Referral)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Github URL"
+ ],
+ "job_status_note": "Removed from the README (closed, or it no longer passes the filters). Kept here because the builder already worked on it."
+}

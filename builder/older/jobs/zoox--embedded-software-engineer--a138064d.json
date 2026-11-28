@@ -1,0 +1,192 @@
+{
+ "job_id": "zoox--embedded-software-engineer--a138064d",
+ "date_folder": "older",
+ "key": "lever:ea3fbfaf-588b-434a-9a5a-c61edc731a40",
+ "company": "Zoox",
+ "title": "Embedded Software Engineer",
+ "url": "https://jobs.lever.co/zoox/ea3fbfaf-588b-434a-9a5a-c61edc731a40",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 78,
+ "priority_company": true,
+ "locations": [
+  "Foster City, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "1–3 years of experience developing simulation infrastructure or embedded softwa",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "c",
+  "c++",
+  "embedded",
+  "python",
+  "rest apis",
+  "robotics",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$137,000–$207,000",
+ "posted_at": "2026-08-31T20:41:39Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "Zoox is looking for an embedded software engineer to build out simulation infrastructure for our firmware. Our firmware runs on many ECUs across the robot, including the components that drive, brake, steer, and monitor the vehicle's health. Today, most of that firmware depends on hardware-in-the-loop (HIL) benches, which are expensive, hard to scale, and slow to iterate on. You will build the simulation capabilities that let firmware run in virtualized, software-in-the-loop (SIL), and hybrid SIL/HIL environments, integrated with Zoox's core simulation platform and the pipelines the rest of the autonomy stack already uses.\nYou'll be one of the first engineers on a new embedded-focused simulation team within the Firmware organization: simulation infrastructure engineering, built by and for firmware. The work you do here will lay the groundwork for Firmware's adoption of Zoox's simulation and more advanced test platform infrastructure. It spans much of the embedded stack, from low-level BSPs, through middleware such as messaging, HALs, and OSALs, up to the application layer. You'll need to understand what embedded software optimizes for (determinism, timing, resource limits, hardware interfaces) and turn that into simulation infrastructure that firmware teams trust and adopt.\n\n\nIn this role, you will: \n•\n\nBuild out simulation infrastructure for Zoox's embedded platforms, filling the gaps in Zoox's simulation stack that keep firmware from adopting it\n\n•\n\nVirtualize embedded platforms across the stack, from BSPs and HAL/OSAL layers to messaging middleware and peripherals, so firmware can run without target hardware\n\n•\n\nDevelop and extend SIL environments that integrate firmware with Zoox's core simulation platform and pipelines\n\n•\n\nSupport and evolve hybrid SIL/HIL test platforms that combine real hardware with simulated components\n\n•\n\nPartner with Zoox's simulation, HIL, and firmware feature teams to adapt existing firmware for simulation and reduce the Firmware org's reliance on HIL\nQualifications\n•\n\nBachelor's or Master's degree in Electrical/Computer Engineering, Computer Science, Robotics, or equivalent experience\n\n•\n\n1–3 years of experience developing simulation infrastructure or embedded software for real-time systems\n\n•\n\nStrong C/C++ and Python programming skills\n\n•\n\nUnderstanding of embedded fundamentals: RTOS concepts, interrupts and timing, memory-constrained systems, and hardware/peripheral interfaces\n\n•\n\nExperience building simulation, emulation, or virtualization environments for embedded systems (e.g., SIL, QEMU, Renode, hardware/peripheral models)\nBonus Qualifications\n•\n\nExperience with QNX, SafeRTOS, FreeRTOS, or similar embedded operating systems\n\n•\n\nFamiliarity with automotive communication protocols (CAN, LIN, Ethernet) and how to model or bridge them in simulation\n\n•\n\nHands-on experience with HIL systems or hybrid SIL/HIL test setups\nCompensation\nThere are three major components to compensation for this position: salary, Amazon Restricted Stock Units (RSUs), and Zoox Stock Appreciation Rights. A sign-on bonus may be offered as part of the compensation package. Compensation will vary based on geographic location and level. Leveling, as well as positioning within a level, is determined by a range of factors, including, but not limited to, a candidate's relevant years of experience, domain knowledge, and interview performance. The salary range listed in this posting is representative of the range of levels Zoox is considering for this position.\n \nZoox also offers a comprehensive package of benefits including paid time off (e.g. sick leave, vacation, bereavement), unpaid time off, Zoox Stock Appreciation Rights, Amazon RSUs, health insurance, long-term care insurance, long-term and short-term disability insurance, and life insurance.\n \n",
+ "application": {
+  "status": "ok",
+  "source": "lever",
+  "apply_url": "https://jobs.lever.co/zoox/ea3fbfaf-588b-434a-9a5a-c61edc731a40/apply",
+  "questions": [
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "file",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Full name",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Pronouns",
+    "required": false,
+    "type": "checkbox",
+    "options": [
+     "He/him",
+     "She/her",
+     "They/them",
+     "Xe/xem",
+     "Ze/hir",
+     "Ey/em",
+     "Hir/hir",
+     "Fae/faer",
+     "Hu/hu",
+     "Use name only",
+     "Custom"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current location",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current company",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Other website",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your preferred first name and last name? If your legal first and last name is your preferred name, you do not need to respond.",
+    "required": false,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Export Control and Compliance: For the sole purpose of determining export licensing requirements, please list any countries of which you are a citizen or legal permanent resident, and when you obtained such status.",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Sponsorship: Do you require sponsorship, or will you require sponsorship in the future for employment authorization in the United States?",
+    "required": true,
+    "type": "select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": true,
+    "type": "checkbox",
+    "options": [
+     "Zoox Ads / Social Media",
+     "LinkedIn",
+     "Event, Media Interview, or other PR",
+     "Recruiter Outreach",
+     "Employee Referral",
+     "CVPR Conference",
+     "SHPE Conference",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you attended an on-campus or virtual event, which did you attend?",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-11-26T04:05:26Z"
+ },
+ "output_resume": "builder/older/resumes/zoox--embedded-software-engineer--a138064d.docx",
+ "output_status": "builder/older/status/zoox--embedded-software-engineer--a138064d.json",
+ "output_answers": "builder/older/answers/zoox--embedded-software-engineer--a138064d.json",
+ "output_cover_letter": "builder/older/cover_letters/zoox--embedded-software-engineer--a138064d.docx",
+ "job_link": "https://jobs.lever.co/zoox/ea3fbfaf-588b-434a-9a5a-c61edc731a40",
+ "apply_link": "https://jobs.lever.co/zoox/ea3fbfaf-588b-434a-9a5a-c61edc731a40/apply",
+ "company_size": "large",
+ "company_size_basis": "246 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (246 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Pronouns  (options: He/him | She/her | They/them | Xe/xem | Ze/hir | Ey/em | Hir/hir | Fae/faer | Hu/hu | Use name only | Custom)",
+  "[ANSWER, optional] Other website",
+  "[ANSWER, optional] What is your preferred first name and last name? If your legal first and last name is your preferred name, you do not need to respond.",
+  "[ANSWER, required] Export Control and Compliance: For the sole purpose of determining export licensing requirements, please list any countries of which you are a citizen or legal permanent resident, and when you obtained such status.",
+  "[ANSWER, required] Sponsorship: Do you require sponsorship, or will you require sponsorship in the future for employment authorization in the United States?  (options: Yes | No)",
+  "[ANSWER, required] How did you hear about us?  (options: Zoox Ads / Social Media | LinkedIn | Event, Media Interview, or other PR | Recruiter Outreach | Employee Referral | CVPR Conference | SHPE Conference | Other)",
+  "[ANSWER, optional] If you attended an on-campus or virtual event, which did you attend?",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] Full name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, optional] Current location",
+  "[PROFILE, optional] Current company",
+  "[PROFILE, optional] LinkedIn URL"
+ ]
+}

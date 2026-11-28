@@ -1,0 +1,101 @@
+{
+ "job_id": "composio--member-of-technical-staff-research-engineer--3ce1c593",
+ "date_folder": "older",
+ "key": "ashby:aaf139ec-fc60-4591-9f9a-64a8532dbc08",
+ "company": "Composio",
+ "title": "Member of Technical Staff -  Research Engineer",
+ "url": "https://jobs.ashbyhq.com/composio/aaf139ec-fc60-4591-9f9a-64a8532dbc08",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 69,
+ "priority_company": false,
+ "locations": [
+  "sf",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "evaluation",
+  "git"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-02-10T06:36:07Z",
+ "first_seen": "2026-10-09T07:22:32Z",
+ "job_description": "At Composio, we are building infrastructure that allows agents to communicate with the tools you use for work including Github, Gmail, Notion, Salesforce, etc. We are a small team of engineers wrangling problems from context to search, that help us provide the most capable bridge between your agents and your tools.\n\n\n\nWe raised a $25M Series A from Lightspeed https://lsvp.com/stories/investing-in-composio-building-the-backbone-of-ai-agent-intelligence/ with some incredible angels like Guillermo Rauch (CEO of Vercel), Dharmesh Shah (CTO of Hubspot), Gokul Rajaram. Beginning of this year we 3x our ARR, our customer range from your friends in the YC batch to Wabi, Glean, Zoom and many more.\n\n\n\n\n\n\n\nWHAT YOU'LL DO?\n\n - build large evals with real tool calling data, measuring where models suck in long horizon tool execution\n\n - work on search problems for finding semantically similar tools and cached tool execution paths and plans.\n\n - train large agentic harness systems to improve session accuracy with millions of real tool calls as baseline data\n\n - SFT on our agentic traces and RL models on top of our agentic harness and app sandboxes.\n\n\n\n\n\"MUST HAVES\"\n\nif you are very good, nothing is a must per-se\n\n - research\n   \n   - you can independently execute against the research goals  \n   \n   - you can prototype and test experiments very quickly\n   \n   - you can work with product and engineering teams to take research ideas to production in a matter of days\n\n - typist — you can write docs well and explain complex ideas clearly\n\n - human — you build trust and admit what you don’t know",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/composio/aaf139ec-fc60-4591-9f9a-64a8532dbc08/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Best link",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Our take home",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Any other relevant information?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-21T03:30:22Z"
+ },
+ "output_resume": "builder/older/resumes/composio--member-of-technical-staff-research-engineer--3ce1c593.docx",
+ "output_status": "builder/older/status/composio--member-of-technical-staff-research-engineer--3ce1c593.json",
+ "output_answers": "builder/older/answers/composio--member-of-technical-staff-research-engineer--3ce1c593.json",
+ "output_cover_letter": "builder/older/cover_letters/composio--member-of-technical-staff-research-engineer--3ce1c593.docx",
+ "job_link": "https://jobs.ashbyhq.com/composio/aaf139ec-fc60-4591-9f9a-64a8532dbc08",
+ "apply_link": "https://jobs.ashbyhq.com/composio/aaf139ec-fc60-4591-9f9a-64a8532dbc08/application",
+ "company_size": "small",
+ "company_size_basis": "30 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (30 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Best link",
+  "[ANSWER, optional] Our take home",
+  "[ANSWER, optional] Any other relevant information?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Resume"
+ ]
+}

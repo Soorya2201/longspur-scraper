@@ -1,0 +1,152 @@
+{
+ "job_id": "elicit--machine-learning-engineer--d3ebc977",
+ "date_folder": "older",
+ "key": "ashby:913a03d5-bd26-4c64-8346-21a029f344f7",
+ "company": "Elicit",
+ "title": "Machine Learning Engineer",
+ "url": "https://jobs.ashbyhq.com/elicit/913a03d5-bd26-4c64-8346-21a029f344f7",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": true,
+ "locations": [
+  "Oakland, CA (or remote within US timezones)",
+  "Oakland, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "agents",
+  "backend",
+  "cuda",
+  "databases",
+  "evaluation",
+  "fine-tuning",
+  "inference optimization",
+  "machine learning",
+  "optimization",
+  "python",
+  "rest apis"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2021-01-23T04:35:25Z",
+ "first_seen": "2026-10-15T23:57:31Z",
+ "job_description": "ABOUT ELICIT\n\nElicit https://elicit.com is building the reasoning layer for science and decision-making. We use language models to search over 125 million papers, extract data, and surface insights so that researchers, policy-makers, and industry leaders can go from questions to evidence-backed decisions in minutes.\n\nToday, hundreds of thousands of researchers have used Elicit to speed up literature reviews, automate systematic reviews, and explore new domains. As we expand our impact beyond academic research, we are laying the groundwork for ML systems that are systematic, transparent, and unbounded https://blog.elicit.com/ai-safety/ when reasoning at scale.\n\nTo do this, Elicit is pioneering supervision of process, not outcomes https://ought.org/updates/2022-04-06-process. Instead of favoring large black-box models, we break complex questions down into human-legible steps and supervise the reasoning process itself. This approach delivers more transparent, defensible answers today and charts a safer path toward advanced AI tomorrow.\n\nOur vision is ambitious: we’re building the default starting point for understanding and reasoning through any hard question. We invite you to help us build that future. \n\n(See how people use Elicit today on Twitter https://twitter.com/elicitorg; explore our vision in the roadmap https://ought.org/updates/2022-04-08-elicit-plan.)\n\n\n\n\nABOUT THE ROLE\n\nAs a Machine Learning Engineer at Elicit, you’ll build products and workflows that help researchers and scientific teams make higher quality decisions with language models.\n\nThis is not a role for someone who only wants to develop models in isolation from user impact. A large part of the work is software engineering: building product experiences, APIs, data integrations, evaluation systems, and reliable harnesses that make language models reliably useful and trustworthy in high-stakes domains.\n\nYou’ll work on problems like:\n\n - Turning messy, ambiguous research tasks into clear product experiences\n\n - Building interfaces and artifacts that help users understand, trust, and act on model outputs, thinking beyond the chat interface while leveraging full model capabilities\n\n - Combining language models with external tools, structured and unstructured data, and retrieval systems\n\n - Improving quality through building careful evaluations, truth-conducive model environments and tools, and targeted ML modeling where the impact is high\n\n\n\n\nWHAT YOU’LL BUILD\n\n - Agentic harnesses for target assessment, evidence synthesis, and experiment planning that allow models to provide guarantees about their processes\n\n - Data integrations across literature, scientific databases, customer data, and internal tools\n\n - APIs that customers can use in their own systems\n\n - Evaluation systems that help us understand whether a change actually improves user outcomes\n\n - Trust and transparency features, like source-quality signals, intermediate reasoning, and better ways to inspect and fix outputs\n   \n   \n\n\nEXAMPLE PROJECTS\n\nExamples of projects you could work on:\n\n - Build a target-assessment workflow that combines literature, genetics, chemistry, clinical, regulatory, and company data into a shareable artifact.\n\n - Build experiment-planning and iteration tools that help researchers decide what to do next and learn from new results.\n\n - Build evidence-monitoring workflows that keep teams up to date through alerts, briefs, and living reports.\n\n - Build enterprise APIs and structured-output pipelines that plug Elicit into customers’ internal systems.\n\n - Build interfaces that make it easier to inspect, trust, and correct model outputs.\n\n - Build workflow-specific evals and quality systems that tell us whether a product change actually helped users.\n\n - Improve extraction, reasoning, or search quality with better prompts, better system design, or finetuning when appropriate.\n\n\n\n\nWHAT YOU BRING\n\n - A strong software engineering background and can build end-to-end systems, not just scripts or notebooks\n\n - Fluency with language models to reason well about prompting, retrieval, evals, failure modes, and where (and how) finetuning is or isn’t worth it\n\n - Strong product sense and likes turning fuzzy user problems into concrete things people can use\n\n - An excitement to solve difficult, creative problems rather than narrow optimization on well-defined benchmarks\n\n - Ability to move across backend, data, and model layers as needed\n\n - Clear communication with product, design, domain experts, and other engineers\n\n - Ability to use coding assistants effectively and thoughtfully, and has adapted their workflow to become much more effective with them\n\nTo get a sense for how some of us look at applications, see this thread https://twitter.com/stuhlmueller/status/1704543826218729868. (The short version: Wherever we can, we prefer to directly evaluate work.)\n\n\n\n\nYOU’LL THRIVE HERE IF YOU:\n\n - Like shipping user-facing things quickly\n\n - Enjoy working on ambiguous problems with a lot of autonomy\n\n - Care about product quality and user trust, not just technical novelty\n\n - Want to build new kinds of software made possible by language models\n\n - Are excited to use AI tools as part of your daily engineering workflow, while still applying strong judgment\n   \n   \n\n\nWHAT WE’RE NOT LOOKING FOR:\n\nThis is probably not the right role if you mainly want to:\n\n - do low-level model systems work like CUDA optimization or model serving infrastructure as your primary focus\n\n - work only on research experiments without owning production systems\n\n - optimize benchmark numbers without much connection to user workflows or product outcomes\n\nWe do care about model quality, evals, and sometimes finetuning. But those matter because they help us build products users can rely on, not as ends in themselves.\n\n\n\n\nAM I A GOOD FIT?\n\nConsider these questions:\n\n 1. How does a transformer work?\n\n 2. What is a tokenizer?\n\n 3. What is a decorator in Python?\n\n 4. What are generic types?\n\nStrong applicants will find it easy to answer these questions.\n\n\n\n[https://app.ashbyhq.com/api/images/user-content/797554ae-ec94-4cd4-8a92-0ca2488582e0/b3dfeb51-0b0a-456d-bab1-5e1fd385abab/elicit-team-2.jpeg]\n\n\n\n\nLOCATION AND TRAVEL\n\nWe have a great office in Oakland, CA, and we'd love to see you there if you're local. That said, we're just as happy for you to work remotely. We do get the whole team together for a quarterly retreat somewhere fun, because in-person time matters to us.\n\n\n\n\nBENEFITS\n\nIn addition to working on important problems as part of a happy, productive, and positive team, we also offer great benefits (with some variation based on work location):\n\n - Flexible work environment - work from our office in Oakland or remotely as long as you can travel to work in-person for retreats and coworking events https://www.notion.so/elicit-research/In-person-work-at-Elicit-How-we-combine-remote-flexibility-with-in-person-time-233cfae9876c80f8802ed08d4c2548a5?source=copy_link\n\n - Fully covered health, dental, vision, and life insurance for you, generous coverage for the rest of your family\n\n - Flexible vacation policy, with a recommendation of 20 days/year + company holidays\n\n - 401K with a 6% employer match\n\n - Every Elician receives a $200 monthly wellbeing stipend to spend on whatever supports your health and wellbeing.\n\n - A new Mac + $1,000 budget to set up your workstation or home office in your first year, then $500 every year thereafter\n\n - $1,000 quarterly AI Experimentation & Learning budget, so you can freely experiment with new AI tools to incorporate into your workflow, take courses, purchase educational resources, or attend AI-focused conferences and events\n\n - A team administrative assistant that you can delegate personal and work tasks to\n\n - Commuter benefits, a relocation bonus, and more! \n\n - You can find more reasons to work with us in this thread https://twitter.com/stuhlmueller/status/1694059800408269091.\n\n\n\n\nCOMPENSATION\n\nFor all roles at Elicit, we use a data-backed compensation framework to make sure our salaries are market-competitive, equitable, and simple. For this role, we're targeting starting ranges of: \n\n - Career (L3): $185-220K + equity\n\n - Senior (L4): $220-260K + equity\n\n - Expert/Staff (L5): $250-320K + significant equity\n\nWe're optimizing for a hire who can contribute at a L4/senior-level or above. We'd love to meet staff/principal level contributors as well.\n\nWe also offer above-market equity for all roles at Elicit, as well as employee-friendly equity terms.\n\n\n\n\nJOIN US!\n\n ",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/elicit/913a03d5-bd26-4c64-8346-21a029f344f7/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Websites ",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Link to code that demonstrates your programming style",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about this role?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What's something you're learning now?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which of your past experiences or projects are most relevant to the work you will do at Elicit?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Based on what you've read here or already know about Elicit, what interests you most about this role in particular?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Where are you based right now?",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "On a scale of 1–5, how excited would you be to move to the San Francisco bay area?",
+    "required": false,
+    "type": "Number",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 8,
+  "fetched_at": "2026-11-27T13:17:28Z"
+ },
+ "output_resume": "builder/older/resumes/elicit--machine-learning-engineer--d3ebc977.docx",
+ "output_status": "builder/older/status/elicit--machine-learning-engineer--d3ebc977.json",
+ "output_answers": "builder/older/answers/elicit--machine-learning-engineer--d3ebc977.json",
+ "output_cover_letter": "builder/older/cover_letters/elicit--machine-learning-engineer--d3ebc977.docx",
+ "job_link": "https://jobs.ashbyhq.com/elicit/913a03d5-bd26-4c64-8346-21a029f344f7",
+ "apply_link": "https://jobs.ashbyhq.com/elicit/913a03d5-bd26-4c64-8346-21a029f344f7/application",
+ "company_size": "small",
+ "company_size_basis": "13 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (13 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Websites",
+  "[ANSWER, optional] Link to code that demonstrates your programming style",
+  "[ANSWER, optional] How did you hear about this role?",
+  "[ANSWER, required] What's something you're learning now?",
+  "[ANSWER, required] Which of your past experiences or projects are most relevant to the work you will do at Elicit?",
+  "[ANSWER, required] Based on what you've read here or already know about Elicit, what interests you most about this role in particular?",
+  "[ANSWER, required] Where are you based right now?",
+  "[ANSWER, optional] On a scale of 1–5, how excited would you be to move to the San Francisco bay area?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

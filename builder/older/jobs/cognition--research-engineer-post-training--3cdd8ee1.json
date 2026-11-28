@@ -1,0 +1,115 @@
+{
+ "job_id": "cognition--research-engineer-post-training--3cdd8ee1",
+ "date_folder": "older",
+ "key": "ashby:72d3db28-07d3-4c28-b49f-1bdf6e8e0f10",
+ "company": "Cognition",
+ "title": "Research Engineer, Post-Training",
+ "url": "https://jobs.ashbyhq.com/cognition/72d3db28-07d3-4c28-b49f-1bdf6e8e0f10",
+ "job_status": "closed",
+ "section": "no_yoe",
+ "match_score": 80,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "distributed training",
+  "evaluation",
+  "full stack",
+  "gpu",
+  "machine learning",
+  "optimization",
+  "reinforcement learning",
+  "statistics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-06T18:15:20Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "WE ARE AN APPLIED AI LAB BUILDING END-TO-END SOFTWARE AGENTS.\n\nWe're the makers of Devin, the first AI software engineer. \n\nOur team is extremely talent-dense. Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI including Scale AI, Palantir, Cursor, Waymo, Tesla, Lunchclub, Modal, Google DeepMind, and Nuro.\n\nBuilding Devin is just the first step—our hardest challenges still lie ahead. If you’re excited to solve some of the world’s biggest problems and build AI that can reason on real-world tasks, apply to join us.\n\n\nROLE MISSION\n\nPost-training is the critical bridge between raw model capability and a system that is actually useful, safe, and effective in the real world. You will shape how our agents learn by iterating on training recipes, evaluations, and alignment methods that directly determine what Devin and our future systems can do. This role blends deep research and hands-on engineering. We don't distinguish between the two.\n\n\n\n\nWHAT YOU'LL ACCOMPLISH\n\n - Post-Training Recipe Development: Iterate on the full stack of datasets, training stages, and hyperparameters that determine model behavior. Measure how choices compound across evals and production performance, not just isolated benchmarks.\n\n - Evaluation Design and Integrity: Build evals that actually capture what matters. The loop never ends: define, optimize, realize the gaps, and rebuild. You'll be responsible for making numbers go up and making sure the numbers mean something.\n\n - Deep Understanding: When training produces results that don't make sense, you dig until you understand why. The goal isn't just to fix it; it's to carry that understanding forward to the next problem.\n\n - Alignment and Agent Behavior: Apply and advance techniques like RLHF, RLAIF, and constitutional approaches to shape how agents reason, act, and collaborate with humans in long-horizon tasks.\n\n - Scaling and Exploration: Measure how performance scales with data and compute, and develop new methodologies when existing ones hit ceilings. We expect both rigor and invention.\n\n\n\n\nEXCEPTIONAL CANDIDATES HAVE DEMONSTRATED\n\n - A track record of advancing ML systems through post-training, alignment, or related methods: RLHF, RLAIF, preference modeling, reward learning, or equivalent\n\n - Strong fundamentals in probability, statistics, and ML theory. The ability to look at experimental data and distinguish real effects from noise and bugs\n\n - Evidence of original contributions: publications at top venues, open-source impact, or equivalent industry results\n\n - Experience with large-scale distributed training and the debugging that comes with it\n\n - Systems-level thinking: not just model optimization, but understanding how training pipelines, data, and evaluation interact\n\n - Comfort with ambiguity and fast-moving research environments where priorities shift quickly\n\n - We care more about demonstrated capability than credentials. A PhD is one signal among many.\n\n\n\n\nRESOURCES & ENVIRONMENT\n\n - Small, highly selective team where research and product move together; prototypes reach real deployment quickly\n\n - Compute is not a constraint: large allocations with training jobs routinely running across thousands of GPUs from day one\n\n - The environment rewards speed, autonomy, and technical depth with minimal process overhead; this is one of the most competitive and fast-moving problems in AI\n\n - Everything needed to operate at frontier scale from day one.\n\n\nOUR COMMITMENT\n\nEqual Opportunity. Cognition is an equal opportunity employer. We do not discriminate on the basis of any protected characteristic under applicable law. We are committed to providing reasonable accommodations for candidates with disabilities throughout the hiring process - please let us know if you need any. Cognition also considers applicants with criminal histories consistent with the SF Fair Chance Ordinance and similar local laws.\n\nData Privacy and Arbitration: By submitting your application, you agree to our Global Applicant and Job Candidate Privacy Notice https://cognition.com/documents/Cognition-Global-Applicant-and-Job-Candidate-Privacy-Notice.pdf. For US applicants, by submitting your application, you agree to the Applicant Arbitration Agreement https://cognition.com/documents/Cognition-Applicant-Arbitration-Agreement.pdf.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/cognition/72d3db28-07d3-4c28-b49f-1bdf6e8e0f10/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred Name",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Linkedin profile",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Is there anything else you'd like to add in support of your application?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-11-19T00:39:47Z"
+ },
+ "output_resume": "builder/older/resumes/cognition--research-engineer-post-training--3cdd8ee1.docx",
+ "output_status": "builder/older/status/cognition--research-engineer-post-training--3cdd8ee1.json",
+ "output_answers": "builder/older/answers/cognition--research-engineer-post-training--3cdd8ee1.json",
+ "output_cover_letter": "builder/older/cover_letters/cognition--research-engineer-post-training--3cdd8ee1.docx",
+ "job_link": "https://jobs.ashbyhq.com/cognition/72d3db28-07d3-4c28-b49f-1bdf6e8e0f10",
+ "apply_link": "https://jobs.ashbyhq.com/cognition/72d3db28-07d3-4c28-b49f-1bdf6e8e0f10/application",
+ "company_size": "mid",
+ "company_size_basis": "120 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (120 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] How did you hear about us?",
+  "[ANSWER, optional] Is there anything else you'd like to add in support of your application?",
+  "[PROFILE, required] Name",
+  "[PROFILE, optional] Preferred Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Linkedin profile"
+ ]
+}

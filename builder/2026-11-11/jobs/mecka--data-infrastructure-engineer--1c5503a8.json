@@ -1,0 +1,161 @@
+{
+ "job_id": "mecka--data-infrastructure-engineer--1c5503a8",
+ "date_folder": "2026-11-11",
+ "key": "ashby:913e3661-95fc-4165-83ee-205b5adde1ef",
+ "company": "Mecka",
+ "title": "Data & Infrastructure Engineer",
+ "url": "https://jobs.ashbyhq.com/mecka.ai/913e3661-95fc-4165-83ee-205b5adde1ef",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "Toronto GTA",
+  "New York",
+  "Richmond Hill, ON"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "ci/cd",
+  "data pipelines",
+  "docker",
+  "linux",
+  "machine learning",
+  "python",
+  "robotics",
+  "sql"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "CA$140K – CA$165K • Offers Equity",
+ "posted_at": "2026-11-11T13:42:39Z",
+ "first_seen": "2026-11-11T17:36:01Z",
+ "job_description": "ABOUT MECKA AI\n\nMecka AI is building the data infrastructure layer for robotics and embodied AI.\nWe design and operate global systems for data capture, data labeling, and hardware-enabled workflows used by leading AI labs and robotics companies to train and validate humanoid and embodied AI systems.\nWe work closely with frontier robotics teams to bridge real-world data, simulation, learning-based systems, and deployed hardware.\n\nThe role\n\nEvery hour our operators work produces hours of synchronized video, robot state, and actions, and that data is a core product. You'll own the path from robot site to a searchable, trustworthy dataset that our researchers train on and our customers buy. You'll also run the infrastructure that keeps a growing, geographically spread fleet updated, monitored, and healthy.\n\nWhat you'll do\n\n - Own data storage and lifecycle: ingest from sites, object storage layout, retention, tiering, and cost.\n\n - Build the catalog: episode metadata, task labels, operator and robot info, quality flags, and search, so anyone can find \"all successful pick-and-place episodes on arm model X last month.\"\n\n - Build automated quality checks: dropped frames, sync drift, missing streams, failed or truncated episodes.\n\n - Build dataset export and delivery: convert raw episodes into the formats training teams and customers expect, with versioning and provenance.\n\n - Handle data governance: access control, customer and site data agreements, privacy (faces, sensitive scenes on site), and audit trails for data we sell.\n\n - Run fleet infrastructure: provisioning edge machines at sites, remote software deploys and rollbacks, secrets, VPN/connectivity, monitoring, and alerting.\n\n - Keep cloud costs and bandwidth under control as data volume grows.\n\n - Build dashboards to monitor data collection status and progress\n\nWhat we're looking for\n\n - 3-4 years as a data, platform, or infrastructure engineer owning production systems end to end.\n\n - Experience with large unstructured data (video, sensor logs, images) in object storage, not only tabular warehouses.\n\n - Strong Python and SQL; comfortable with infrastructure-as-code, containers, and CI/CD.\n\n - You've built pipelines with real failure handling: retries, idempotency, backfills, and monitoring.\n\nNice to have\n\n - Experience with robotics or autonomous-vehicle data, or ML training data pipelines.\n\n - Edge fleet management: deploying to many remote Linux devices on unreliable networks.\n\n - Experience packaging and delivering datasets to external customers.\n\n - Familiarity with data privacy rules across multiple countries.\n\n\n\nIf you don't check every box above but believe you can do the job, we encourage you to apply — we're looking for capability and trajectory, not a perfect checklist match.\n\nWe strive to create an inclusive work environment for all; we welcome applicants from all backgrounds and are committed to providing equal opportunities. Should you require any accommodations during the recruitment process, we will partner with you to meet your needs.\n\nWe may use AI-assisted tools to help evaluate applications against the requirements of this role. These tools support our recruiting team in identifying qualified candidates but do not replace human judgment or limit which applications may be reviewed or considered.\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/mecka.ai/913e3661-95fc-4165-83ee-205b5adde1ef/application",
+  "questions": [
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin ",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you authorized to work in the country you currently reside in?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now or in the future require sponsorship to work in the country you reside in?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to relocate for this role?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are your compensation expectations within the posted range for this role?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When are you available to start a new role?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Immediate",
+     "1 weeks' notice",
+     "2 weeks' notice",
+     "More than 2 weeks notice"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you regularly use AI tools as a core part of your day-to-day work to automate repetitive tasks, accelerate execution, improve the quality of your work, and increase your overall productivity?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-26T04:04:36Z"
+ },
+ "output_resume": "builder/2026-11-11/resumes/mecka--data-infrastructure-engineer--1c5503a8.docx",
+ "output_status": "builder/2026-11-11/status/mecka--data-infrastructure-engineer--1c5503a8.json",
+ "output_answers": "builder/2026-11-11/answers/mecka--data-infrastructure-engineer--1c5503a8.json",
+ "output_cover_letter": "builder/2026-11-11/cover_letters/mecka--data-infrastructure-engineer--1c5503a8.docx",
+ "job_link": "https://jobs.ashbyhq.com/mecka.ai/913e3661-95fc-4165-83ee-205b5adde1ef",
+ "apply_link": "https://jobs.ashbyhq.com/mecka.ai/913e3661-95fc-4165-83ee-205b5adde1ef/application",
+ "company_size": "small",
+ "company_size_basis": "41 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (41 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you authorized to work in the country you currently reside in?",
+  "[ANSWER, required] Do you now or in the future require sponsorship to work in the country you reside in?",
+  "[ANSWER, optional] Are you willing to relocate for this role?",
+  "[ANSWER, required] Are your compensation expectations within the posted range for this role?",
+  "[ANSWER, required] When are you available to start a new role?  (options: Immediate | 1 weeks' notice | 2 weeks' notice | More than 2 weeks notice)",
+  "[ANSWER, required] Do you regularly use AI tools as a core part of your day-to-day work to automate repetitive tasks, accelerate execution, improve the quality of your work, and increase your overall productivity?",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone number",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Linkedin"
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "job_id": "skild-ai--robotics-engineer-teleoperation--1ffed578",
+ "date_folder": "2026-10-14",
+ "key": "greenhouse:5453536008",
+ "company": "Skild AI",
+ "title": "Robotics Engineer, Teleoperation",
+ "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5453536008",
+ "job_status": "open",
+ "section": "masters",
+ "match_score": 73,
+ "priority_company": false,
+ "locations": [
+  "San Mateo "
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "c++",
+  "computer vision",
+  "evaluation",
+  "linux",
+  "machine learning",
+  "networking",
+  "python",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-15T00:39:36Z",
+ "first_seen": "2026-10-15T04:47:12Z",
+ "job_description": "Company Overview\n\nAt Skild AI, we are building the world's first general purpose robotic intelligence that is robust and adapts to unseen scenarios without failing. We believe massive scale through data-driven machine learning is the key to unlocking these capabilities for the widespread deployment of robots within society. Our team consists of individuals with varying levels of experience and backgrounds, from new graduates to domain experts. Relevant industry experience is important, but ultimately less so than your demonstrated abilities and attitude. We are looking for passionate individuals who are eager to explore uncharted waters and contribute to our innovative projects.\n\nPosition Overview\n\nWe are seeking a Robotics Engineer to own our teleop systems. Teleoperation is a key source of the data that trains our models, and you will make it more reliable and capable over time. You will be the first point of contact when teleop issues block data collection, and you will continuously evaluate and integrate the latest teleop hardware and software, from VR headsets and trackers to retargeting methods, robot end-effectors, and beyond. You will work at the frontier of robot teleoperation, helping define how humans teach robots at scale.\n\nThis is a hands-on role at the center of our data engine. You will work closely with ML, robotics, and data operations teams, as well as the operators who collect data every day.\n\nResponsibilities\n\n• Triage and fix teleop issues that block data collection, from tracking and retargeting to latency and data recording.\n\n• Build tools and monitoring that catch teleop failures before they cost collection time.\n\n• Evaluate and integrate new teleop hardware and software, including VR headsets, glove and body trackers, and retargeting methods.\n\n• Benchmark robot end-effectors for teleoperation performance and data quality.\n\n• Work with operators to make teleop faster, more reliable, and easier to use.\n\nPreferred Qualifications\n\n• BS, MS or higher degree in Computer Science, Robotics, Engineering or a related field, or equivalent practical experience.\n\n• Proficiency in Python and C++.\n\n• Experience developing or debugging software on real robots.\n\n• Experience with teleoperation, VR/AR (e.g., OpenXR, Unity), or motion capture systems.\n\n• Experience with video streaming systems (e.g., GStreamer) and basic computer vision principles.\n\n• Familiarity with robot kinematics, inverse kinematics, and motion retargeting.\n\n• Experience with Linux, networking, and ROS/ROS2 or similar robotics middleware.\n\n• Experience with dexterous hands, humanoids, or other high-DoF robots is a plus.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5453536008",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Personal Website or Portfolio",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Which office(s) are you willing to work?",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "San Mateo"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 2,
+  "fetched_at": "2026-11-26T11:15:50Z"
+ },
+ "output_resume": "builder/2026-10-14/resumes/skild-ai--robotics-engineer-teleoperation--1ffed578.docx",
+ "output_status": "builder/2026-10-14/status/skild-ai--robotics-engineer-teleoperation--1ffed578.json",
+ "output_answers": "builder/2026-10-14/answers/skild-ai--robotics-engineer-teleoperation--1ffed578.json",
+ "output_cover_letter": "builder/2026-10-14/cover_letters/skild-ai--robotics-engineer-teleoperation--1ffed578.docx",
+ "job_link": "https://job-boards.greenhouse.io/skildai-careers/jobs/5453536008",
+ "apply_link": "https://job-boards.greenhouse.io/skildai-careers/jobs/5453536008",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Which office(s) are you willing to work?  (options: San Mateo)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Personal Website or Portfolio"
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "job_id": "moab--data-ai-analyst--32dab759",
+ "date_folder": "older",
+ "key": "ashby:8ab10f9b-2a49-409d-8b20-7ecf1ed92ee4",
+ "company": "Moab",
+ "title": "Data & AI Analyst",
+ "url": "https://jobs.ashbyhq.com/moab/8ab10f9b-2a49-409d-8b20-7ecf1ed92ee4",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 66,
+ "priority_company": false,
+ "locations": [
+  "New York City ",
+  "New York City , NY"
+ ],
+ "location_tier": "us_pay",
+ "yoe_required_min": 0.0,
+ "yoe_evidence": "- 0–5+ years of experience in a data analyst, implementation analyst, or technical",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "data pipelines",
+  "git",
+  "llm",
+  "python",
+  "rest apis",
+  "sql",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$125K – $175K • Offers Equity",
+ "posted_at": "2026-03-18T14:25:24Z",
+ "first_seen": "2026-11-24T15:05:59Z",
+ "job_description": "About Moab\n\nMoab is building a modern, all-in-one software platform for equipment dealers & rental businesses.\n\nThe equipment dealer & rental market is a key part of the multi-trillion dollar construction, agriculture, and logistics industries, and is currently underserved by antiquated incumbent software solutions (most of which were founded in the 1980's and 1990's).\n\nOur vision is to connect everyone who is selling, buying, renting, servicing, or utilizing equipment, starting with a new system-of-record for equipment rental businesses that will help our customers create efficiency in the back office and generate more revenue in the front office.\n\nWe're a small team of energetic, dedicated, and passionate individuals. We value team members that can not only roll up their sleeves to do hands-on work, but also think clearly & creatively about the big picture. We seek new team members who are eager to dive in and collaborate with the rest of the team to drive impact for our customers and for the business. At Moab, you'll find significant room for career growth, fostered by a meritocratic culture that prioritizes individual and team development.\n\n\n\nAbout the Role\n\nThe Data & AI Analyst (Operations) will be a core member of the Business Operations team, sitting at the intersection of customer implementation, internal tooling, and data operations.\n\nThis is a hands-on, technical role that blends data work with product-like ownership of the internal tools and workflows that power Moab's operations. You'll manage customer data migrations from SMB to enterprise using Moab's Python SDK and API. You'll maintain and extend the AI-powered internal tooling our team relies on daily for operations and customer enablement. And you'll build out reporting and BI capabilities that give both our team and our customers visibility into what matters.\n\nIf you like variety, working across the stack, and having real ownership over the systems that make a business run, this role is for you.\n\n\n\nWhat You'll Do\n\n - Maintain, improve, and build new internal tools (including AI-powered tooling) used across operations and customer enablement.\n\n - Own customer data migrations end-to-end: map, transform, validate, and load data into Moab's schema using our Python SDK and API, supporting everything from mid-market implementations to bespoke enterprise engagements.\n\n - Design and maintain a library of Python scripts and reusable transformation utilities that make customer onboarding repeatable and scalable.\n\n - Define and enforce standards for data migrations (canonical schemas, QA practices, and documentation).\n\n - Build and maintain reporting and BI solutions (Power BI, SQL-based dashboards) for internal stakeholders and customers, covering implementation progress, data health, and operational metrics.\n\n - Partner with Engineering and Business Operations to resolve data quality issues, enhance the SDK, and improve internal workflows.\n\n - Contribute to process documentation, internal libraries, and cross-functional enablement resources.\n\n\n\nWhat You Need\n\nIf you don't think you meet all of the criteria below but are excited about the role, please apply. Nobody checks every box; we're looking for someone who's eager to learn and grow with us.\n\n - 0–5+ years of experience in a data analyst, implementation analyst, or technical operations role.\n\n - Strong proficiency in Python and SQL; experience working with APIs and SDKs.\n\n - Comfort maintaining and iterating on internal tools and automation. You don't just write scripts, you think about how to make them better over time.\n\n - Understanding of data modeling, data transformation, and ETL concepts.\n\n - Experience with Power BI (or similar BI tools), or the ability to learn quickly.\n\n - Comfort working in Git/GitHub and collaborating on code in a team environment.\n\n - Excellent communication skills and a high attention to detail.\n\n - A proactive, ownership-driven mindset; able to balance speed and precision in a fast-paced environment.\n\n\n\nNice to Haves\n\n - Experience with customer data migrations or data integrations in a SaaS environment.\n\n - Familiarity with AI/LLM-based tooling or workflow automation.\n\n - Ability to own ETL / data pipelines using existing vendors (e.g., Fivetran).\n\n - Interest in building standardization and automation for scaling data processes.\n\n\n\nWhy Moab\n\n - Be part of a small, high-impact team shaping the foundation of Moab's data and tooling operations.\n\n - Work with modern tools — including AI-powered internal systems — alongside an experienced, fast-moving startup team.\n\n - Significant career growth opportunities in a high-visibility, cross-functional role.\n\n - Competitive compensation, equity, and benefits.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/moab/8ab10f9b-2a49-409d-8b20-7ecf1ed92ee4/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you open to working 5 days per week in-person in NYC?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-11-24T15:07:01Z"
+ },
+ "output_resume": "builder/older/resumes/moab--data-ai-analyst--32dab759.docx",
+ "output_status": "builder/older/status/moab--data-ai-analyst--32dab759.json",
+ "output_answers": "builder/older/answers/moab--data-ai-analyst--32dab759.json",
+ "output_cover_letter": "builder/older/cover_letters/moab--data-ai-analyst--32dab759.docx",
+ "job_link": "https://jobs.ashbyhq.com/moab/8ab10f9b-2a49-409d-8b20-7ecf1ed92ee4",
+ "apply_link": "https://jobs.ashbyhq.com/moab/8ab10f9b-2a49-409d-8b20-7ecf1ed92ee4/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you open to working 5 days per week in-person in NYC?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

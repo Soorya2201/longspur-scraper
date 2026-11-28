@@ -1,0 +1,56 @@
+{
+ "job_id": "tesla--validation-tooling-software-engineer-residential-e--c474fa8f",
+ "date_folder": "2026-11-10",
+ "key": "firecrawl:https://www.tesla.com/careers/search/job/validation-tooling-software-engineer-residential-energy-products-287272",
+ "company": "Tesla",
+ "title": "Validation & Tooling Software Engineer, Residential Energy Products",
+ "url": "https://www.tesla.com/careers/search/job/validation-tooling-software-engineer-residential-energy-products-287272",
+ "job_status": "closed",
+ "section": "grad",
+ "match_score": 86,
+ "priority_company": true,
+ "locations": [
+  "Bay Area, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c",
+  "c++",
+  "docker",
+  "embedded",
+  "linux",
+  "python",
+  "rust"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": null,
+ "first_seen": "2026-11-10T20:58:56Z",
+ "job_description": "# Build your Career at Tesla\n\n![Tesla Careers Hero](https://digitalassets.tesla.com/inside-tesla/image/upload/v1742235844/careers-search-hero-high_brwmo4.avif)\n\n[Go to search](https://www.tesla.com/careers/search/)\n\n# Validation & Tooling Software Engineer, Residential Energy Products\n\n| Job Category | Energy Engineering |\n| Location | Palo Alto, California |\n| Req. ID | 287272 |\n| Job Type | Full-time |\n\n**What to Expect**\n\nThe Tesla Energy Device Software team is looking for a Software Engineer to design and maintain the internal tooling and simulation infrastructure that lets residential energy firmware teams move faster with higher confidence. You will work across Powerwall, Backup Gateway, Wall Connector, and related home energy products—building Software-in-the-Loop (SIL) environments that approach real-world behavior, and the visualization and debugging tools that make complex multi-process systems understandable.\n\nDevice software is only as good as the feedback loop around it. Our goal is tooling that shortens the path from idea to validated behavior: high-fidelity SIL, field-trace capture and replay, rich reports and dashboards, control-flow and system visibility, and extensible instrumentation (traces, hooks, probes). As products, revisions, capabilities, and regional variants grow—including market-specific configurations such as external companion hardware—you will regularly extend the platform so new and existing products can be brought into the same validation and debugging workflow.\n\n**What You’ll Do**\n\n- Design, implement, and maintain internal SIL, harness, and developer tooling (primarily Python and Go) that improves correctness, debuggability, and release confidence for residential energy device software\n- Build and evolve close-to-real-life SIL environments for multi-process embedded Linux systems; close gaps between simulation and field behavior where they matter most\n- Develop visualization and debugging tools—including report generation, SIL-driven dashboards, control-flow visualization, and related analysis views—so engineers can understand system behavior without spelunking logs alone\n- Implement and support trace/hook/instrumentation systems that reach into device software (Go, Rust, C/C++); enable capture of traces in the field and faithful replay in SIL\n- Onboard new products, product revisions, capabilities, and regional or market-specific configurations (e.g. installations that require additional external hardware) into shared tooling and SIL workflows\n- Collaborate with Product, Device Software, Hardware, and Validation to turn team pain points into clear tool designs, tests, and shippable internal platforms\n- Improve reliability and usability of tooling used daily by engineers; reduce time-to-root-cause for lab, SIL, and field issues\n- Contribute to automated tests, CI integration, and engineering practices that raise product reliability, developer productivity, and release confidence\n- Support production and fleet needs where tooling helps: bring-up, field anomaly reproduction, and continuous improvement after launch\n\n\n**What You’ll Bring**\n\n- Degree in Computer Science, Computer Engineering, Electrical Engineering, or equivalent experience\n- Ability to multi-task, prioritize, and work in an extremely fast-paced, collaborative environment\n- Experience building internal developer, validation, or simulation tooling that other engineers rely on day to day\n- Proficiency in languages used for tooling and integration—Python, Go; Rust, C, or C++ experience is a plus for working close to device software and multi-process systems\n- Comfort working across the boundary between tools and the systems under test: embedded or device software, multi-process Linux, IPC, logs, and traces\n- Real-world experience in one or more of: Software-in-the-Loop (SIL), simulation harnesses, or high-fidelity test environments for embedded or multi-process systems; Debug, visualization, or observability tooling (dashboards, report generators, timeline/control-flow views, or similar); Trace, instrumentation, capture/replay, or hook-based systems for reproducing field or lab scenarios offline; Extending test or simulation platforms to support new products, hardware variants, or regional configurations\n- Strong software fundamentals: clear interfaces, maintainability, failure handling, and testability—tooling is product software for internal users\n- Experience with unit / integration automation, CI pipelines, or HIL-style validation adjacent to SIL is a plus\n- Experience with Docker and QEMU (or similar container and machine emulation tooling) is a plus for packaging, isolation, and realistic SIL environments\n- Exposure to complex embedded Linux systems, home energy / battery / inverter products, multi-device site setups, or market-specific product variants is a plus\n\n\n**Compensation and Benefits**\n\nBenefits\n\nAlong with competitive pay, as a full-time Tesla employee, you are eligible for the following benefits at day 1 of hire:\n\n- Medical plans > plan options with $0 payroll deduction\n- Family-building, fertility, adoption and surrogacy benefits\n- Dental (including orthodontic coverage) and vision plans, both have options with a $0 paycheck contribution\n- Company Paid (Health Savings Accounts) HSA Contribution when enrolled in the High-Deductible medical plan with HSA\n- Healthcare and Dependent Care Flexible Spending Accounts (FSA)\n- 401(k) with employer match, Employee Stock Purchase Plans, and other financial benefits\n- Company paid Basic Life, AD&D\n- Short-term and long-term disability insurance (90 day waiting period)\n- Employee Assistance Program\n- Sick and Vacation time (Flex time for salary positions, Accrued hours for Hourly positions), and Paid Holidays\n- Back-up childcare and parenting support resources\n- Voluntary benefits to include: critical illness, hospital indemnity, accident insurance, theft & legal services, and pet insurance\n- Weight Loss and Tobacco Cessation Programs\n- Tesla Babies program\n- Commuter benefits\n- Employee discounts and perks program\n- Earned Wage Access: Real-time pay access paid daily, subject to eligibility and schedule (applicable for below Sr. Managers levels)\n\nExpected Compensation\n\n$140,000 - $300,000/annual salary + cash and stock awards + benefits\n\nPay offered may vary depending on multiple individualized factors, including market location, job-related knowledge, skills, and experience. The total compensation package for this position may also include other elements dependent on the position offered. Details of participation in these benefit plans will be provided if an employee receives an offer of employment.\n\nTesla is an Equal Opportunity employer. All qualified applicants will receive consideration for employment without regard to any factor, including veteran status and disability status, protected by applicable federal, state or local laws.\n\nTesla is also committed to working with and providing reasonable accommodations to individuals with disabilities. Please let your recruiter know if you need an accommodation at any point during the interview process.\n\nFor quick access to screen reading technology compatible with this site [click here to download a free compatible screen reader](https://chrome.google.com/webstore/detail/chromevox/kgejglhpjiefppelpmljglcjbhoiplfn) (free step by step [tutorial can be found here](http://www.chromevox.com/tutorial)). Please contact [ADA@tesla.com](mailto:ADA@tesla.com) for ADA related questions or to request ADA accommodations.\n\nPrivacy is a top priority for Tesla. We build it into our products and view it as an essential part of our business. To understand more about the data we collect and process as part of your application, please view our [Tesla Talent Privacy Notice](https://digitalassets.tesla.com/tesla-contents/image/upload/Tesla-Talent-Privacy-Notice-%28Global%29).",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://www.tesla.com/careers/search/job/validation-tooling-software-engineer-residential-energy-products-287272",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/2026-11-10/resumes/tesla--validation-tooling-software-engineer-residential-e--c474fa8f.docx",
+ "output_status": "builder/2026-11-10/status/tesla--validation-tooling-software-engineer-residential-e--c474fa8f.json",
+ "output_answers": "builder/2026-11-10/answers/tesla--validation-tooling-software-engineer-residential-e--c474fa8f.json",
+ "output_cover_letter": "builder/2026-11-10/cover_letters/tesla--validation-tooling-software-engineer-residential-e--c474fa8f.docx",
+ "job_link": "https://www.tesla.com/careers/search/job/validation-tooling-software-engineer-residential-energy-products-287272",
+ "apply_link": "https://www.tesla.com/careers/search/job/validation-tooling-software-engineer-residential-energy-products-287272",
+ "company_size": "large",
+ "company_size_basis": "enterprise hiring system (firecrawl)",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (enterprise hiring system (firecrawl))",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}

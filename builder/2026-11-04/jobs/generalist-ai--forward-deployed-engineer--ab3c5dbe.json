@@ -1,0 +1,107 @@
+{
+ "job_id": "generalist-ai--forward-deployed-engineer--ab3c5dbe",
+ "date_folder": "2026-11-04",
+ "key": "ashby:88d48e83-127f-4035-a271-9592cef5402f",
+ "company": "Generalist AI",
+ "title": "Forward Deployed Engineer",
+ "url": "https://jobs.ashbyhq.com/generalist/88d48e83-127f-4035-a271-9592cef5402f",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 77,
+ "priority_company": true,
+ "locations": [
+  "Boston (Somerville)",
+  "Somerville, Massachusetts"
+ ],
+ "location_tier": "us_pay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "machine learning",
+  "rest apis",
+  "robotics",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "$150K – $200K • Offers Equity",
+ "posted_at": "2026-11-04T22:23:10Z",
+ "first_seen": "2026-11-05T00:57:36Z",
+ "job_description": "\nABOUT GENERALIST\n\nAt Generalist, we are on a mission to build general intelligence for the physical world and make it useful to everyone. We believe the industries and homes of the future will depend on humans and machines working together in new ways. Robots can help us build more and get more done.\n\nWe build embodied foundation models, starting with a focus on dexterity. This requires advancing the frontiers of data, models, and hardware, to enable robots to intelligently interact with the physical world.\n\nThe company embraces both large-scale AI and robotics as core to its DNA. Our team of researchers, roboticists, and company builders come from OpenAI, Boston Dynamics, Google DeepMind, and other frontier labs—with a track record of shipping AI breakthroughs. Before Generalist, we pioneered large embodied multimodal models and vision-language-action models (PaLM-E, https://research.google/blog/palm-e-an-embodied-multimodal-language-model/ RT-2 https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action/, Gemini Robotics https://deepmind.google/models/gemini-robotics/), launched and scaled ChatGPT https://chatgpt.com/ and GPT-4 https://openai.com/index/gpt-4-research/ to hundreds of millions of users, engineered the foundations of autonomous driving, built next-generation robots (Atlas https://bostondynamics.com/atlas/, Spot https://bostondynamics.com/products/spot/, Stretch https://bostondynamics.com/products/stretch/) and pushed the limits of what they can do (from parkour https://www.youtube.com/watch?v=tF4DML7FIWk to manipulation https://bostondynamics.com/blog/large-behavior-models-atlas-find-new-footing/, and testing robustness https://www.youtube.com/watch?v=aFuA50H9uek).\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.\n\n\n\n\nABOUT THE ROLE:\n\nGeneralist is building AI that enables robots to do useful work in the physical world. As a Forward Deployed Engineer, you will turn that technology into working customer deployments, owning the engineering from understanding a workflow and designing an integration to deploying software, debugging robot behavior, and helping customers get started.\n\nYou will be one of Generalist’s first Forward Deployed Engineers and help build the foundation of the function. Alongside delivering our earliest deployments, you will shape how we scope technical work, measure success, diagnose failures, and turn what we learn at one customer into tools and practices the whole team can use.\n\nThis is a hands-on cross-functional engineering role. You will write and ship code, work directly with robot hardware and customer systems, and collaborate closely with our research, engineering, operations, and partnerships teams. You should enjoy moving between a customer conversation, a system design, and a debugging session, staying accountable until the system works in practice.\n\n\n\n\nYOU'LL BE RESPONSIBLE FOR:\n\n - Owning the technical delivery of customer deployments, from understanding requirements and defining success criteria through integration, software rollout, onboarding, live debugging in the field, and ongoing improvement.\n\n - Designing and building software integrations that connect Generalist’s systems with customer APIs, applications, and workflows, with attention to reliability and maintainability.\n\n - Designing robot tasks and evaluation workflows, examining rollout data, and refining tasks when performance in the real world falls short of expectations.\n\n - Debugging across software, integrations, robot behavior, and the operating environment. Use logs, observations, and focused experiments to isolate problems, implement fixes, and verify results.\n\n - Working directly with customers to understand constraints, explain technical tradeoffs, and communicate progress clearly. Bring in the right specialists when needed while retaining ownership of the outcome.\n\n - Turning deployment experience into reusable tooling, documentation, diagnostics, and playbooks, and proposed system improvements that make each subsequent deployment easier and more reliable.\n\n\n\n\nYOU MIGHT THRIVE IN THIS ROLE IF YOU:\n\n - Have built and shipped production software and can independently take a technical problem from an ambiguous requirement to a tested, working solution.\n\n - Have strong software engineering fundamentals and experience designing integrations across APIs, services, or complex systems. You can explain your design choices and reason through failure modes.\n\n - Debug methodically: establish what should happen, gather evidence about what actually happened, test hypotheses, and check that a fix addresses the underlying problem.\n\n - Enjoy working directly with customers and users. You ask good questions, translate their needs into engineering work, and explain complex issues clearly without making promises the system cannot support.\n\n - Learn unfamiliar technical domains quickly and are curious about machine learning, robotics, and the gap between a successful demonstration and reliable operation.\n\n - Take ownership in an early-stage environment, create structure where it is missing, and balance immediate customer needs with improvements that will serve future deployments.\n\n - Are excited to work hands-on with robots and customer teams, including time at customer sites.\n\n\n\nExperience in robotics, machine learning, or deploying complex software in customer environments is a plus. Strong software engineers who are eager to learn robotics are encouraged to apply.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/generalist/88d48e83-127f-4035-a271-9592cef5402f/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "SFO/San Mateo",
+     "BOS/Somerville"
+    ],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Anything Else",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-11-26T11:15:50Z"
+ },
+ "output_resume": "builder/2026-11-04/resumes/generalist-ai--forward-deployed-engineer--ab3c5dbe.docx",
+ "output_status": "builder/2026-11-04/status/generalist-ai--forward-deployed-engineer--ab3c5dbe.json",
+ "output_answers": "builder/2026-11-04/answers/generalist-ai--forward-deployed-engineer--ab3c5dbe.json",
+ "output_cover_letter": "builder/2026-11-04/cover_letters/generalist-ai--forward-deployed-engineer--ab3c5dbe.docx",
+ "job_link": "https://jobs.ashbyhq.com/generalist/88d48e83-127f-4035-a271-9592cef5402f",
+ "apply_link": "https://jobs.ashbyhq.com/generalist/88d48e83-127f-4035-a271-9592cef5402f/application",
+ "company_size": "small",
+ "company_size_basis": "41 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (41 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Anything Else",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location  (options: SFO/San Mateo | BOS/Somerville)",
+  "[PROFILE, optional] LinkedIn URL"
+ ]
+}

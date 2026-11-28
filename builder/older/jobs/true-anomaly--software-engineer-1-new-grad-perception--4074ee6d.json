@@ -1,0 +1,237 @@
+{
+ "job_id": "true-anomaly--software-engineer-1-new-grad-perception--4074ee6d",
+ "date_folder": "older",
+ "key": "greenhouse:5221970007",
+ "company": "True Anomaly",
+ "title": "Software Engineer 1 New Grad - Perception",
+ "url": "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5221970007",
+ "job_status": "closed",
+ "section": "masters",
+ "match_score": 85,
+ "priority_company": false,
+ "locations": [
+  "Long Beach, CA",
+  "Denver, CO"
+ ],
+ "location_tier": "ca",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "algorithms",
+  "c++",
+  "computer vision",
+  "deep learning",
+  "embedded",
+  "inference optimization",
+  "machine learning",
+  "onnx",
+  "optimization",
+  "perception",
+  "python",
+  "pytorch"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-26T00:19:51Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "Space is a warfighting domain. True Anomaly seeks those with the talent and ambition to build the technology that secures it.\n\nOUR MISSION\n\nTrue Anomaly delivers decisive capabilities for space superiority. We build autonomous spacecraft, advanced payloads, mission software, and space-based interceptors — enabling the U.S. and its Allies to secure the space environment and counter threats from the ultimate high ground.\n\nOUR VALUES\n\n• Be the offset. We create asymmetric advantages with creativity and ingenuity.\n\n• What would it take? We challenge assumptions to deliver ambitious results.\n\n• It’s the people. Our team is our competitive advantage and we are better together.\n\nBENEFITS & PERKS*\n\n• Best-in-class healthcare: 100% company-paid medical, dental, and vision coverage for you and your dependents, with HSA/HRA options\n\n• Generous time off: Flexible Time Off (FTO) for exempt employees, accrued PTO of up to 25 days for non-exempt employees, plus 12 paid holidays; Parental Leave; Sick Leave\n\n• Fuel for your day: Daily catered lunch and unlimited snacks for in-office employees\n\n• And more: 401(k) retirement plan, fitness reimbursement, and Dog Fridays\n\n• Equity participation: Equity is included as part of our total compensation package, giving you an opportunity to share in the company’s success.\n\n*Do not apply to fixed term and temporary roles\n\nYOUR MISSION\n\nYou'll work on hybrid perception systems combining classical computer vision with modern deep learning for autonomous spacecraft: building multi-object tracking pipelines that fuse neural network detections with Kalman filtering, developing coordinate transformation chains from pixels to orbital frames, training models on synthetic space imagery, and deploying algorithms onboard under strict compute/power constraints.\n\nYour work enables spacecraft to detect objects against star fields, track multiple targets through occlusions, discriminate threats from decoys, and generate angle measurements for navigation — using both classical geometric methods and learned representations where each approach excels. This is entry-level work blending traditional robotics perception with modern ML. You'll implement Extended Kalman Filters, train neural networks in PyTorch, write C++ flight code, and see your algorithms operate in orbit.\n\nThis is a 3 month temporary employment engagement. There is potential to convert to regular employment based on performance and business need.\n\nRESPONSIBILITIES\n\n• Implement classical tracking algorithms: Extended Kalman Filters for state estimation, Hungarian algorithm for data association, track management logic (tentative/confirmed/coasted tracks)\n\n• Train neural networks for detection and classification: YOLO for object detection, ResNet-based classifiers for threat discrimination, learned appearance features for re-identification\n\n• Build hybrid perception pipelines: neural network detections → classical tracking → coordinate transformations → angle-only measurements for navigation\n\n• Develop image processing chains: hot pixel filtering, adaptive thresholding, centroiding, connected component analysis, star catalog matching\n\n• Deploy models to edge hardware: quantize neural networks (INT8), integrate with C++ inference engines (ONNX Runtime, TensorRT), optimize for space-qualified processors\n\n• Implement coordinate transformations: pixel → camera frame → body frame → Earth-Centered Inertial (ECI), accounting for lens distortion and attitude uncertainty\n\n• Generate synthetic training data: render spacecraft in Blender with domain randomization (lighting, attitudes, backgrounds), create labeled datasets for rare scenarios\n\n• Validate end-to-end performance: software-in-the-loop simulation, processor-in-the-loop testing, hardware-in-the-loop with real camera feeds\n\nQUALIFICATIONS\n\n• Currently pursuing or recently completed Bachelor's or Master's degree in computer science, electrical engineering, robotics, aerospace engineering, or related technical field\n\n• Coursework in both computer vision and estimation theory (or willingness to learn both)\n\n• Proficiency in Python; some exposure to C++ (we'll teach you more)\n\n• Familiarity with either classical tracking (Kalman filters, data association) OR deep learning (PyTorch, training neural networks)\n\n• Understanding of linear algebra, probability, and coordinate transformations\n\n• Ability to read research papers from both robotics (ICRA, IROS) and ML venues (CVPR, NeurIPS) and implement algorithms\n\n• Strong debugging skills: tracking down lost tracks, numerical instability, and model failure modes\n\n• Eagerness to learn the intersection of classical perception and modern ML\n\n• U.S. Citizen (required for facility access and government contracts)\n\nPREFERRED SKILLS AND EXPERIENCE\n\n• Experience with Extended Kalman Filters, multi-object tracking, or state estimation\n\n• Familiarity with neural network training in PyTorch or TensorFlow: object detection (YOLO, Faster R-CNN), classification, or segmentation\n\n• Understanding of coordinate frames: camera intrinsics/extrinsics, quaternions, rotation matrices, ECI/LVLH/RIC frames\n\n• Exposure to model optimization for edge deployment: quantization (INT8, FP16), ONNX, TensorRT\n\n• Experience with OpenCV, image processing pipelines, or classical feature extraction\n\n• Coursework in optimal estimation, sensor fusion, or probabilistic robotics (Kalman/particle filters)\n\n• Prior work with synthetic data generation, Blender/Unreal for rendering, or domain randomization\n\n• Understanding of data association algorithms: Hungarian algorithm, auction algorithm, JPDA\n\n• Familiarity with tracking-by-detection pipelines: detection → association → update → track management\n\n• Experience debugging visual systems: false positives, missed detections, track ID switches, covariance tuning\n\n• Prior internship or project deploying algorithms to embedded systems (Jetson, mobile, ROS)\n\n• Exposure to multi-modal perception: fusing camera + IMU, camera + lidar, or learned sensor fusion\n\nCOMPENSATION\n\n• Base Salary:\n\n• Denver: $75,000\n\n• Long Beach: $80,000\n\nYour actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, location, and experience.\n\nADDITIONAL REQUIREMENTS\n\n• Work Location—Successful candidates will be located near Centennial, CO or Long Beach, CA.\n\n• Work environment—the work environment; temperature, noise level, inside or outside, or other factors that will affect the person's working conditions while performing the job.\n\n• Physical demands—the physical demands of the job, including bending, sitting, lifting and driving.\n\nThis position will be open until it is successfully filled. To submit your application, please follow the directions below.\n\n#LI-Onsite\n\nTo conform to U.S. Government space technology export regulations, including the International Traffic in Arms Regulations (ITAR) you must be a U.S. citizen, lawful permanent resident of the U.S., protected individual as defined by 8 U.S.C. 1324b(a)(3), or eligible to obtain the required authorizations from the U.S. Department of State.\n\nTrue Anomaly is committed to equal employment opportunity on any basis protected by applicable state and federal laws. If you have a disability or additional need that requires accommodation, please do not hesitate to let us know.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5221970007",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "The person hired will have access to information and items controlled by the International Traffic in Arms Regulation (ITAR). To conform to U.S. Government space technology export regulations, including the ITAR, you must be a U.S. citizen, lawful permanent resident of the U.S. (i.e., current Green Card holder), lawfully admitted into the U.S. as a refugee or granted asylum, or be eligible to obtain the required authorizations from the U.S. Department of State. \n\nAre you currently a U.S. Person as described above, or otherwise eligible to obtain the required authorization?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "U.S. citizen or national of the United States",
+     "U.S. lawful permanent resident (Green Card holder)",
+     "Refugee admitted under 8 U.S.C. § 1157",
+     "Asylee granted asylum under 8 U.S.C. § 1158",
+     "Not currently a U.S. Person / Other status"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If other, please provide details as it relates to ITAR eligibility. Answer N/A if not applicable.",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you need, or will you need in the future, any immigration related support or sponsorship from True Anomaly in order to begin or continue employment with True Anomaly? This includes support (such as J-1, F-1, CPT letter or STEM OPT Training Plan), visa sponsorship for employment (H-1B, H-1B1, E-1, O-1, or TN), and any EAD holders that will need longer term employment authorization (temporary work visa or permanent residency).",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 5,
+  "fetched_at": "2026-10-28T08:41:06Z"
+ },
+ "output_resume": "builder/older/resumes/true-anomaly--software-engineer-1-new-grad-perception--4074ee6d.docx",
+ "output_status": "builder/older/status/true-anomaly--software-engineer-1-new-grad-perception--4074ee6d.json",
+ "output_answers": "builder/older/answers/true-anomaly--software-engineer-1-new-grad-perception--4074ee6d.json",
+ "output_cover_letter": "builder/older/cover_letters/true-anomaly--software-engineer-1-new-grad-perception--4074ee6d.docx",
+ "job_link": "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5221970007",
+ "apply_link": "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5221970007",
+ "company_size": "large",
+ "company_size_basis": "215 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (215 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Are you legally authorized to work in the United States?  (options: Yes | No)",
+  "[ANSWER, required] The person hired will have access to information and items controlled by the International Traffic in Arms Regulation (ITAR). To conform to U.S. Government space technology export regulations, including the ITAR, you must be a U.S. citizen, lawful permanent resident of the U.S. (i.e., current Green Card holder), lawfully admitted into the U.S. as a refugee or granted asylum, or be eligible to obtain the required authorizations from the U.S. Department of State. \n\nAre you currently a U.S. Person as described above, or otherwise eligible to obtain the required authorization?  (options: U.S. citizen or national of the United States | U.S. lawful permanent resident (Green Card holder) | Refugee admitted under 8 U.S.C. § 1157 | Asylee granted asylum under 8 U.S.C. § 1158 | Not currently a U.S. Person / Other status)",
+  "[ANSWER, required] If other, please provide details as it relates to ITAR eligibility. Answer N/A if not applicable.",
+  "[ANSWER, required] Do you need, or will you need in the future, any immigration related support or sponsorship from True Anomaly in order to begin or continue employment with True Anomaly? This includes support (such as J-1, F-1, CPT letter or STEM OPT Training Plan), visa sponsorship for employment (H-1B, H-1B1, E-1, O-1, or TN), and any EAD holders that will need longer term employment authorization (temporary work visa or permanent residency).  (options: Yes | No)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

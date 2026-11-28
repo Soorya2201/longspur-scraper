@@ -1,0 +1,249 @@
+{
+ "job_id": "sierra--software-engineer-inference--528b2168",
+ "date_folder": "2026-10-05",
+ "key": "ashby:b8666a78-fcb1-47bb-ad07-5edb6cd3ad71",
+ "company": "Sierra",
+ "title": "Software Engineer, Inference",
+ "url": "https://jobs.ashbyhq.com/Sierra/b8666a78-fcb1-47bb-ad07-5edb6cd3ad71",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": true,
+ "locations": [
+  "San Francisco, CA",
+  "San Francisco, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "distributed systems",
+  "docker",
+  "gpu",
+  "llm",
+  "machine learning",
+  "mlops",
+  "optimization",
+  "vllm"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$230K – $390K • Offers Equity",
+ "posted_at": "2026-10-05T23:30:38Z",
+ "first_seen": "2026-10-06T04:42:26Z",
+ "job_description": "ABOUT US\n\nSierra is the leading platform for customer-facing AI agents, working with many of the world's biggest brands — including The GAP, Rocket Mortgage, SoFi, Sutter Health, and SoftBank — to transform how they serve customers and grow their businesses. We are primarily an in-person company based in San Francisco, with growing offices across North America, Europe, and Asia.\n\nWe are guided by a set of values that are at the core of our actions and define our culture: Trust, Customer Obsession, Craftsmanship, Intensity, and a commitment to balancing Family along the way. These values are the foundation of our work, and we are committed to upholding them in everything we do.\n\nSierra was co-founded by Bret Taylor https://www.linkedin.com/in/brettaylor/ and Clay Bavor https://www.linkedin.com/in/claybavor/ who first met while working together at Google over 20 years ago. Bret currently serves as Chairman of the Board of Open AI. Previously, he was co-CEO of Salesforce and CTO of Facebook. Clay spent 18 years at Google, where he most recently led Google Labs.\n\n\nABOUT THE ROLE\n\nSierra’s AI agents depend on foundation models to reason and act in real time. The Inference team builds the systems that make those models fast, reliable, and efficient at scale.\n\nAs a Software Engineer on Inference, you’ll help define Sierra’s inference architecture across both self-hosted models and third-party inference providers. You’ll work on the systems responsible for serving and routing inference, managing capacity and quota, and optimizing for latency, reliability, and cost.\n\nThis is a systems-first role at the intersection of distributed infrastructure and AI. You don’t need to be an ML researcher—we’re looking for engineers who love complex systems problems and are excited to apply that expertise to one of the fastest-moving areas of AI infrastructure.\n\n\n\n\nWHAT YOU'LL DO\n\n - Partner with frontier labs and providers. At our scale, we rely on frontier labs, and inference providers to supply capacity, training and inference infrastructure.\n\n - Shape Sierra’s inference architecture. Design how inference traffic flows across models, infrastructure, and providers, including new serving and proxy layers as Sierra scales.\n\n - Build for low latency and high reliability. Develop systems for routing, failover, capacity management, and quota that keep inference performant and available across large-scale production workloads.\n\n - Build and operate self-hosted inference. Run models on GPU infrastructure, from building containers and operating inference engines to managing the underlying compute capacity.\n\n - Optimize inference performance. Work with the Applied Research team on techniques such as speculative decoding and serving-engine optimizations that improve latency, throughput, and cost.\n\n - Build across a hybrid inference stack. Work with both Sierra-managed infrastructure and leading inference platforms, making architectural decisions about where and how workloads should run.\n\n - Push the serving stack forward. Work closely with inference providers to tune engines and infrastructure for Sierra’s workloads.\n\n - Support the broader model lifecycle. Contribute to infrastructure that enables post-training while partnering closely with our Models and Agent Runtime teams.\n\n\nWHAT YOU'LL BRING\n\n - Deep systems thinking and strong distributed systems fundamentals.\n\n - Experience designing, building, and operating large-scale production systems.\n\n - Strong judgment around tradeoffs involving latency, reliability, capacity, and cost.\n\n - Experience taking ownership of complex infrastructure from architecture through production operation.\n\n - Excitement about applying systems expertise to AI infrastructure and learning quickly as the underlying technology evolves.\n\n\nEVEN BETTER\n\n - Experience with ML infrastructure, MLOps, or production inference systems.\n\n - Experience serving LLMs or other large models at scale.\n\n - Experience operating self-hosted inference and GPU infrastructure.\n\n - Familiarity with inference frameworks such as vLLM or SGLang.\n\n - Experience with post-training infrastructure or inference-performance optimization.\n\n\nOUR VALUES\n\n - Trust: We do the right thing, even when no one is looking, and even when it’s hard. When we screw up, we take accountability, fully and completely. We act in such a way that if all of our actions were completely visible to our customers, we would be proud.\n\n - Customer Obsession: Our entire business is designed to ensure every agent built on Sierra succeeds, and that we are accountable to our customers and their success. We do whatever it takes to make our customers successful, and we go the extra mile in how we show up as a partner with unreasonable hospitality.\n\n - Craftsmanship: A great company is the aggregation of thousands of things done well. As they say, “how you do anything is how you do everything”. Most important is craftsmanship in building agents that are so great that people thank them at the end of a call. That’s the standard.\n\n - Intensity: We operate with urgency, and we want to win. We are never complacent. We fight to win every deal, big or small, using the full force of the company. And when we fail, we talk about it openly and without blame so we succeed the next time.\n\n - Family: We know that balance and intensity are compatible, and we model it in our actions and processes. We work hard, and turn on the afterburners when needed. But we pick up our parents at the airport when they’re visiting from out of town. We go to our kids’ events. And we show up for one another, in moments of celebration and hardship.\n\n\nWHAT WE OFFER\n\nWe want our benefits to reflect our values and offer the following to full-time employees:\n\n - Flexible (unlimited) paid time off\n\n - Medical, dental, and vision benefits for you and your family\n\n - Life insurance and disability benefits\n\n - Retirement plan dependent on country of employment\n\n - Parental leave\n\n - Fertility and family building benefits\n\n - Lunch, as well as delicious snacks and coffee to keep you energized when working onsite\n\n - Discretionary benefit stipend giving people the ability to spend where it matters most\n\n - Free alphorn lessons\n\nThese benefits are further detailed in Sierra's policies, may vary by region and employment type, and are subject to change at any time, consistent with the terms of any applicable compensation or benefits plans. Eligible full-time employees can participate in Sierra's equity plans subject to the terms of the applicable plans and policies.\n\n\nBE YOU, WITH US\n\nWe're working to bring the transformative power of AI to every organization in the world. To do so, it is important to us that the diversity of our employees represents the diversity of our customers. We believe that our work and culture are better when we encourage, support, and respect different skills and experiences represented within our team. We encourage you to apply through the link on this page even if your experience doesn't precisely match the job description.\n\nSierra is a proud equal opportunity employer. All qualified applicants will receive consideration for employment without regard to any characteristic protected by applicable federal, state or local laws, including veteran status and disability status. Hiring decisions are made by people, based on merit. If you need a reasonable accommodation for a disability, a religious practice, pregnancy or any related condition at any point in the application or interview process, contact us at accommodations@sierra.ai. Requests are handled confidentially and do not affect your candidacy.\n\nWe will consider qualified applicants with arrest and conviction records in accordance with applicable fair chance laws.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Sierra/b8666a78-fcb1-47bb-ad07-5edb6cd3ad71/application",
+  "questions": [
+   {
+    "label": "Legal First Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Legal Last Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Preferred First & Last Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you able to work from a Sierra office listed for this role?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes, I am based in one of Sierra's office locations.",
+     "While I am not currently based in one of Sierra's office locations, I am open to relocation.",
+     "No, I am not able to work from a Sierra office."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship to work in the United States?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you fluent in any of these languages?",
+    "required": false,
+    "type": "MultiValueSelect",
+    "options": [
+     "American Sign Language (ASL)",
+     "Arabic",
+     "Brazilian Portuguese",
+     "Cantonese",
+     "Danish",
+     "Dutch",
+     "Finnish",
+     "French",
+     "German",
+     "Greek",
+     "Hebrew",
+     "Italian",
+     "Japanese",
+     "Korean",
+     "Malay",
+     "Mandarin",
+     "Polish",
+     "Romanian",
+     "Russian",
+     "Spanish",
+     "Swedish",
+     "Tagalog",
+     "Tamil",
+     "Thai",
+     "Turkish",
+     "Ukrainian",
+     "Vietnamese",
+     "Zulu",
+     "I prefer not to answer"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "We use Metaview, an AI notetaking tool, to streamline interviews by recording and summarizing discussions, enabling interviewers to be fully present without manual notetaking. With your approval, it silently records notes during interviews. Can Metaview transcribe all your interviews?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What's your favorite junk food?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about this opportunity?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Blog or news article",
+     "Company website",
+     "Current employee",
+     "Event",
+     "LinkedIn",
+     "Other",
+     "Podcast",
+     "Search engine"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Trust is one of Sierra’s values. I confirm that the information I provide is true, complete, and reflects my own experience and thinking, and I understand that an offer may be withdrawn, or employment ended, if Sierra learns otherwise.",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     ""
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Anything else? (Optional)",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 12,
+  "fetched_at": "2026-11-26T04:04:52Z"
+ },
+ "output_resume": "builder/2026-10-05/resumes/sierra--software-engineer-inference--528b2168.docx",
+ "output_status": "builder/2026-10-05/status/sierra--software-engineer-inference--528b2168.json",
+ "output_answers": "builder/2026-10-05/answers/sierra--software-engineer-inference--528b2168.json",
+ "output_cover_letter": "builder/2026-10-05/cover_letters/sierra--software-engineer-inference--528b2168.docx",
+ "job_link": "https://jobs.ashbyhq.com/Sierra/b8666a78-fcb1-47bb-ad07-5edb6cd3ad71",
+ "apply_link": "https://jobs.ashbyhq.com/Sierra/b8666a78-fcb1-47bb-ad07-5edb6cd3ad71/application",
+ "company_size": "large",
+ "company_size_basis": "203 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (203 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Legal First Name",
+  "[ANSWER, required] Legal Last Name",
+  "[ANSWER, required] Preferred First & Last Name",
+  "[ANSWER, required] Are you able to work from a Sierra office listed for this role?  (options: Yes, I am based in one of Sierra's office locations. | While I am not currently based in one of Sierra's office locations, I am open to relocation. | No, I am not able to work from a Sierra office.)",
+  "[ANSWER, required] Are you legally authorized to work in the United States?  (options: Yes | No)",
+  "[ANSWER, required] Will you now or in the future require visa sponsorship to work in the United States?  (options: Yes | No)",
+  "[ANSWER, optional] Are you fluent in any of these languages?  (options: American Sign Language (ASL) | Arabic | Brazilian Portuguese | Cantonese | Danish | Dutch | Finnish | French | German | Greek | Hebrew | Italian | Japanese | Korean | Malay | Mandarin | Polish | Romanian | Russian | Spanish | Swedish | Tagalog | Tamil | Thai | Turkish | Ukrainian | Vietnamese | Zulu | I prefer not to answer)",
+  "[ANSWER, required] We use Metaview, an AI notetaking tool, to streamline interviews by recording and summarizing discussions, enabling interviewers to be fully present without manual notetaking. With your approval, it silently records notes during interviews. Can Metaview transcribe all your interviews?  (options: Yes | No)",
+  "[ANSWER, optional] What's your favorite junk food?",
+  "[ANSWER, required] How did you hear about this opportunity?  (options: Blog or news article | Company website | Current employee | Event | LinkedIn | Other | Podcast | Search engine)",
+  "[ANSWER, required] Trust is one of Sierra’s values. I confirm that the information I provide is true, complete, and reflects my own experience and thinking, and I understand that an offer may be withdrawn, or employment ended, if Sierra learns otherwise.  (options: )",
+  "[ANSWER, optional] Anything else? (Optional)",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] LinkedIn",
+  "[PROFILE, required] Location"
+ ]
+}

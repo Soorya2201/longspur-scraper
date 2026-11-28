@@ -1,0 +1,288 @@
+# Soorya's Longspur: companies of interest (🎯 PRIORITY)
+#
+# Every company here is crawled before all others and its jobs are listed first in each README section.
+# Format:  NN. Company | all-jobs link | how Longspur covers it        ★ = your list  ◆ = AI Infra Summit 2026 (Santa Clara)  ● = missing-company scan 2026-10-12
+# To add one: append a line here AND an entry with `priority: true` in config/companies.yaml.
+# (Longspur reads the names below to tag matching Simplify-feed jobs as 🎯 too.)
+# 280 companies · 216 crawled directly · updated 2026-10-12
+
+  1. a16z speedrun talent network (job board) ★ | https://speedrun-talent-network.com/jobs?q=new+grad&scope=everywhere | crawled via Firecrawl every 12h (needs FIRECRAWL_API_KEY); a16z portfolio + wider market
+  2. Abridge ★ | https://jobs.ashbyhq.com/abridge | crawled directly (ashby)
+  3. Accenture ★ | https://accenture.wd103.myworkdayjobs.com/AccentureCareers | crawled directly (workday)
+  4. Actnano ◆ | https://actnano.applytojob.com/ | not crawled directly: JazzHR board
+  5. Airbnb ★ | https://job-boards.greenhouse.io/airbnb | crawled directly (greenhouse)
+  6. AIRSYS ◆ | https://airsysnorthamerica.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+  7. Akeana ◆ | https://akeana.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+  8. Alchip ◆ | https://alchip.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+  9. AllSpice ◆ | https://jobs.ashbyhq.com/allspice | crawled directly (ashby)
+ 10. Amazon ★ | https://www.amazon.jobs/en/search | crawled directly (amazon)
+ 11. Ambarella ◆ | https://ambarella.wd108.myworkdayjobs.com/Ambarella | crawled directly (workday)
+ 12. AMD ★ | https://careers.amd.com/careers-home/jobs | crawled directly (jibe)
+ 13. Amphenol ◆ | https://www.amphenol.com/careers | not crawled directly: site blocks bots; via Simplify feed only
+ 14. Andes Technology ◆ | https://andestech.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+ 15. Anthropic ★ | https://job-boards.greenhouse.io/anthropic | crawled directly (greenhouse)
+ 16. Apple ★ | https://jobs.apple.com/en-us/search | crawled directly (apple)
+ 17. Applied Intuition ★ | https://jobs.ashbyhq.com/applied | crawled directly (ashby)
+ 18. AppLovin ★ | https://job-boards.greenhouse.io/applovin | crawled directly (greenhouse)
+ 19. Arista Networks ◆ | https://jobs.smartrecruiters.com/aristanetworks | crawled directly (smartrecruiters)
+ 20. Arm ● | https://careers.arm.com/search-jobs | crawled directly (jsonld)
+ 21. Arteris ◆ | https://arteris.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+ 22. AscentOptics ◆ | https://ascentoptics.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+ 23. ASRock Rack ◆ | https://asrockrack.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+ 24. Astera Labs ◆ | https://job-boards.greenhouse.io/asteralabs | crawled directly (greenhouse)
+ 25. AT&T ◆ | https://att.wd1.myworkdayjobs.com/ATTGeneral | crawled directly (workday)
+ 26. AT&T (college) ◆ | https://att.wd1.myworkdayjobs.com/ATTcollege | crawled directly (workday)
+ 27. Atlassian ● | https://www.atlassian.com/company/careers/all-jobs | crawled directly (atlassian)
+ 28. Atoms ★ | https://job-boards.greenhouse.io/atoms | crawled directly (greenhouse)
+ 29. Augment Code ● | https://job-boards.greenhouse.io/augmentcomputing | crawled directly (greenhouse)
+ 30. AWS ◆ | https://www.amazon.jobs/en/search | crawled directly (amazon)
+ 31. Axelera AI ◆ | https://jobs.ashbyhq.com/axelera | crawled directly (ashby)
+ 32. Axiado ◆ | https://jobs.smartrecruiters.com/axiado | crawled directly (smartrecruiters)
+ 33. Ayar Labs ◆ | https://ayarlabs.com/careers | crawled via Firecrawl every 48h (needs FIRECRAWL_API_KEY)
+ 34. Azul ◆ | https://jobs.lever.co/azul | crawled directly (lever)
+ 35. Backblaze ◆ | https://job-boards.greenhouse.io/backblaze | crawled directly (greenhouse)
+ 36. Baya Systems ◆ | https://job-boards.greenhouse.io/bayasystems | crawled directly (greenhouse)
+ 37. Bedrock Robotics ★ | https://jobs.ashbyhq.com/bedrock-robotics | crawled directly (ashby)
+ 38. Bitdeer AI ◆ | https://bitdeer.breezy.hr/ | not crawled directly: Breezy board
+ 39. Blaize ◆ | https://blaize.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+ 40. Booz Allen Hamilton ★ | https://bah.wd1.myworkdayjobs.com/BAH_Jobs | crawled directly (workday)
+ 41. Boston Consulting Group (incl. BCG X) ★ | https://careers.bcg.com/global/en/search-results | not crawled directly: Phenom site, no public API; via Simplify feed only
+ 42. Brex ★ | https://job-boards.greenhouse.io/brex | crawled directly (greenhouse)
+ 43. Browserbase ● | https://jobs.ashbyhq.com/browserbase | crawled directly (ashby)
+ 44. Cadence ◆ | https://cadence.wd1.myworkdayjobs.com/External_Careers | crawled directly (workday)
+ 45. Cartesia ● | https://jobs.ashbyhq.com/cartesia | crawled directly (ashby)
+ 46. Celestica ◆ | https://careers.celestica.com/ | not crawled directly: SuccessFactors
+ 47. Cerebras ◆ | https://jobs.ashbyhq.com/cerebras | crawled directly (ashby)
+ 48. Checkr ★ | https://job-boards.greenhouse.io/checkr | crawled directly (greenhouse)
+ 49. Ciena ◆ | https://ciena.wd5.myworkdayjobs.com/Careers | crawled directly (workday)
+ 50. CIQ ◆ | https://job-boards.greenhouse.io/ciq | crawled directly (greenhouse)
+ 51. Cirrascale Cloud Services ◆ | https://cirrascale.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+ 52. ClearML ◆ | https://clear.ml/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+ 53. Clockwork.io ◆ | https://job-boards.greenhouse.io/clockworksystems | crawled directly (greenhouse)
+ 54. Cloudflare ★ | https://job-boards.greenhouse.io/cloudflare | crawled directly (greenhouse)
+ 55. Cockroach Labs ◆ | https://job-boards.greenhouse.io/cockroachlabs | crawled directly (greenhouse)
+ 56. Coder ◆ | https://jobs.ashbyhq.com/coder | crawled directly (ashby)
+ 57. Cognichip ◆ | https://cognichip.ai/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+ 58. Cognition AI ★ | https://jobs.ashbyhq.com/cognition | crawled directly (ashby)
+ 59. Cohere ★ | https://jobs.ashbyhq.com/cohere | crawled directly (ashby)
+ 60. Cohesity ● | https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers | crawled directly (workday)
+ 61. Contextual AI ★ | https://contextual.ai/careers | not crawled directly: no job board found on site; via Simplify feed only
+ 62. CoreSite ◆ | https://jobs.coresite.com/ | not crawled directly: blocks bots
+ 63. CoreWeave ● | https://job-boards.greenhouse.io/coreweave | crawled directly (greenhouse)
+ 64. Cornelis Networks ◆ | https://cornelisnetworks.bamboohr.com/careers | crawled directly (bamboohr)
+ 65. Credo ◆ | https://credo.careers.hibob.com/ | not crawled directly: HiBob board
+ 66. Crusoe ★ | https://jobs.ashbyhq.com/crusoe | crawled directly (ashby)
+ 67. Cursor (Anysphere) ★ | https://jobs.ashbyhq.com/cursor | crawled directly (ashby)
+ 68. CXL Consortium ◆ | https://computeexpresslink.org | industry consortium, no job board
+ 69. d-Matrix ◆ | https://jobs.ashbyhq.com/d-matrix | crawled directly (ashby)
+ 70. D. E. Shaw ★ | https://www.deshaw.com/careers/choose-your-path | not crawled directly: custom site; via Simplify feed only
+ 71. Data4 ◆ | https://data4.bamboohr.com/careers | not crawled directly: Europe-only
+ 72. DataBank ◆ | https://databank.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+ 73. Databricks ★ | https://job-boards.greenhouse.io/databricks | crawled directly (greenhouse)
+ 74. Datadog ★ | https://job-boards.greenhouse.io/datadog | crawled directly (greenhouse)
+ 75. Deloitte ★ | https://apply.deloitte.com/careers/SearchJobs | not crawled directly: Avature/SuccessFactors; via Simplify feed only
+ 76. Delos Data ◆ | https://jobs.ashbyhq.com/delos-data | crawled directly (ashby)
+ 77. Digital Realty ◆ | https://hdep.fa.us2.oraclecloud.com/hcmUI/CandidateExperience | not crawled directly: Oracle HCM (site id not confirmed)
+ 78. DIMAAG ◆ | https://dimaag.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+ 79. Dnotitia ◆ | https://dno.career.greetinghr.com/ | not crawled directly: Korea (GreetingHR)
+ 80. DriveNets ◆ | https://drivenets.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+ 81. E2B ● | https://jobs.ashbyhq.com/e2b | crawled directly (ashby)
+ 82. Eaton ◆ | https://jobs.eaton.com/ | not crawled directly: Eightfold (not PCSX-enabled)
+ 83. Eclypsium ◆ | https://eclypsium.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+ 84. EdgeCortix ◆ | https://edgecortix.bamboohr.com/careers | crawled directly (bamboohr)
+ 85. Electronic Arts ● | https://jobs.ea.com/en_US/careers/SearchJobs/?listFilterMode=1 | crawled directly (avature)
+ 86. ElevenLabs ★ | https://jobs.ashbyhq.com/elevenlabs | crawled directly (ashby)
+ 87. Elicit ● | https://jobs.ashbyhq.com/elicit | crawled directly (ashby)
+ 88. Equinix ◆ | https://equinix.wd1.myworkdayjobs.com/External | crawled directly (workday)
+ 89. Eridu ◆ | https://eridu.ai/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+ 90. Etched ★ | https://jobs.ashbyhq.com/etched | crawled directly (ashby)
+ 91. Euclyd ◆ | https://euclyd.ai/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+ 92. Exa ● | https://jobs.ashbyhq.com/exa | crawled directly (ashby)
+ 93. EY ★ | https://careers.ey.com/ey/search/ | not crawled directly: SuccessFactors; via Simplify feed only
+ 94. Factory ● | https://jobs.ashbyhq.com/factory | crawled directly (ashby)
+ 95. Faire ★ | https://job-boards.greenhouse.io/faire | crawled directly (greenhouse)
+ 96. Fal ● | https://jobs.ashbyhq.com/fal-ai | crawled directly (ashby)
+ 97. Fiddler AI ◆ | https://jobs.ashbyhq.com/fiddler-ai | crawled directly (ashby)
+ 98. Figma ★ | https://job-boards.greenhouse.io/figma | crawled directly (greenhouse)
+ 99. Fortanix ◆ | https://fortanix.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+100. FuriosaAI ◆ | https://job-boards.greenhouse.io/furiosaai | crawled directly (greenhouse)
+101. General Motors ★ | https://generalmotors.wd5.myworkdayjobs.com/Careers_GM | crawled directly (workday)
+102. Generalist AI ★ | https://jobs.ashbyhq.com/generalist | crawled directly (ashby)
+103. GigaIO ◆ | https://gigaio.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+104. Glean ★ | https://job-boards.greenhouse.io/gleanwork | crawled directly (greenhouse)
+105. Global Unichip (GUC) ◆ | https://guc-asic.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+106. Goldman Sachs ★ | https://higher.gs.com/results | not crawled directly: GraphQL site; via Simplify feed only
+107. Google ★ | https://www.google.com/about/careers/applications/jobs/results/ | crawled directly (google)
+108. GridCARE ◆ | https://jobs.ashbyhq.com/gridcare | crawled directly (ashby)
+109. Groq ● | https://jobs.gem.com/groq | crawled directly (gem)
+110. Harvey AI ★ | https://jobs.ashbyhq.com/harvey | crawled directly (ashby)
+111. HCLTech ◆ | https://careers.hcltech.com/ | not crawled directly: SuccessFactors
+112. Hebbia ★ | https://jobs.ashbyhq.com/hebbia-ai | crawled directly (ashby)
+113. Hedgehog ◆ | https://hedgehog.cloud/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+114. HeyGen ★ | https://job-boards.greenhouse.io/heygen | crawled directly (greenhouse)
+115. HPE ◆ | https://hpe.wd5.myworkdayjobs.com/Jobsathpe | crawled directly (workday)
+116. Hugging Face ● | https://apply.workable.com/huggingface | crawled directly (workable)
+117. HyperAccel ◆ | https://hyperaccel.career.greetinghr.com/ | not crawled directly: Korea (GreetingHR)
+118. Hypertec ◆ | https://hypertec.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+119. IBM ● | https://www.ibm.com/careers/search | crawled directly (ibm)
+120. Imbue ★ | https://job-boards.greenhouse.io/imbue | crawled directly (greenhouse)
+121. Innodisk ◆ | https://innodisk.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+122. Intel ◆ | https://intel.wd1.myworkdayjobs.com/External | crawled directly (workday)
+123. Intelliflex ◆ | https://intelliflex.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+124. iPronics ◆ | https://ipronics.com/careers/ | not crawled directly: Spain (Sesame HR)
+125. Johnson Controls ◆ | https://jci.wd5.myworkdayjobs.com/JCI | crawled directly (workday)
+126. JPMorgan Chase ★ | https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs | crawled directly (oracle)
+127. Kentik ◆ | https://job-boards.greenhouse.io/kentik | crawled directly (greenhouse)
+128. Keysight ◆ | https://jobs.keysight.com/jobs | crawled directly (jibe)
+129. Khazna Data Centers ◆ | https://www.khazna.ae/careers | not crawled directly: UAE only
+130. Krea ● | https://jobs.ashbyhq.com/krea | crawled directly (ashby)
+131. lakeFS (Treeverse) ◆ | https://lakefs.io/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+132. Lam Research ● | https://lamresearch.eightfold.ai/careers | crawled directly (pcsx)
+133. Lambda ◆ | https://jobs.ashbyhq.com/lambda | crawled directly (ashby)
+134. Latitude.sh ◆ | https://latitude.sh/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+135. Legrand ◆ | https://www.legrand.us/careers | not crawled directly: Oracle HCM
+136. Letta ● | https://jobs.ashbyhq.com/letta | crawled directly (ashby)
+137. Lightbits Labs ◆ | https://lightbitslabs.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+138. Lightfield ★ | https://jobs.ashbyhq.com/lightfield | crawled directly (ashby)
+139. Lightmatter ◆ | https://job-boards.greenhouse.io/lightmatter | crawled directly (greenhouse)
+140. Lightning AI ● | https://job-boards.greenhouse.io/lightningai | crawled directly (greenhouse)
+141. Lightwave Logic ◆ | https://lightwavelogic.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+142. LinkedIn ★ | https://www.linkedin.com/company/linkedin/jobs/ | crawled directly (smartrecruiters)
+143. Liqid ◆ | https://liqid.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+144. Liquid AI ◆ | https://jobs.ashbyhq.com/liquid-ai | crawled directly (ashby)
+145. LiteLLM ● | https://jobs.ashbyhq.com/litellm | crawled directly (ashby)
+146. Luma AI ★ | https://jobs.ashbyhq.com/lumaai | crawled directly (ashby)
+147. Lumen ◆ | https://jobs.lumen.com/global/en | not crawled directly: Phenom
+148. Make Rain ★ | https://jobs.lever.co/make-rain | crawled directly (lever)
+149. MangoBoost ◆ | https://mangoboost.io/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+150. Marvell ◆ | https://marvell.wd1.myworkdayjobs.com/MarvellCareers | crawled directly (workday)
+151. MatX ● | https://jobs.ashbyhq.com/matx | crawled directly (ashby)
+152. McKinsey & Company (incl. QuantumBlack) ★ | https://www.mckinsey.com/careers/search-jobs | not crawled directly: custom site blocks bots; via Simplify feed only
+153. Mercor ★ | https://jobs.ashbyhq.com/mercor | crawled directly (ashby)
+154. Meshy ★ | https://jobs.ashbyhq.com/meshy | crawled directly (ashby)
+155. Meta ★ | https://www.metacareers.com/jobsearch?offices[0]=Menlo%20Park%2C%20CA&offices[1]=Sunnyvale%2C%20CA&offices[2]=Burlingame%2C%20CA&offices[3]=San%20Francisco%2C%20CA&roles[0]=Full%20time%20employment | crawled directly (firecrawl)
+156. Micas Networks ◆ | https://job-boards.greenhouse.io/micasnetworks | crawled directly (greenhouse)
+157. Micron ◆ | https://micron.wd1.myworkdayjobs.com/External | crawled directly (workday)
+158. Microsoft ★ | https://apply.careers.microsoft.com/careers | crawled directly (microsoft)
+159. MinIO ◆ | https://job-boards.greenhouse.io/minio | crawled directly (greenhouse)
+160. MIPS ◆ | https://mips.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+161. Mirantis ◆ | https://jobs.smartrecruiters.com/mirantis | crawled directly (smartrecruiters)
+162. Mission Critical Group ◆ | https://jobs.smartrecruiters.com/missioncriticalgroup | crawled directly (smartrecruiters)
+163. Mistral AI ★ | https://jobs.ashbyhq.com/mistral.ai | crawled directly (ashby)
+164. MiTAC Computing ◆ | https://mitaccomputing.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+165. Modular ● | https://jobs.gem.com/modular | crawled directly (gem)
+166. Moreh ◆ | https://moreh.io/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+167. Multiverse Computing ◆ | https://multiversecomputing.teamtailor.com/jobs | crawled directly (teamtailor)
+168. NADDOD ◆ | https://naddod.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+169. Napatech ◆ | https://napatech.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+170. Netflix ★ | https://explore.jobs.netflix.net/careers | crawled directly (eightfold)
+171. Netris ◆ | https://netris.io/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+172. Nokia ◆ | https://jobs.nokia.com/en/sites/CX_1/jobs | crawled directly (oracle)
+173. Nuro ★ | https://job-boards.greenhouse.io/nuro | crawled directly (greenhouse)
+174. Nutanix ◆ | https://careers.nutanix.com/en/jobs/ | crawled directly (jobvite)
+175. NVIDIA ★ | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite | crawled directly (workday)
+176. NXP Semiconductors ★ | https://nxp.wd3.myworkdayjobs.com/careers | crawled directly (workday)
+177. Open Compute Project ◆ | https://opencompute.org | industry consortium, no job board
+178. OpenAI ★ | https://jobs.ashbyhq.com/openai | crawled directly (ashby)
+179. OpenEdges Technology ◆ | https://openedges.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+180. Opengear ◆ | https://opengear.com/about-us/careers/ | not crawled directly: UKG board
+181. Options Technology ◆ | https://jobs.ashbyhq.com/options-it | crawled directly (ashby)
+182. Oracle ◆ | https://careers.oracle.com/en/sites/jobsearch/jobs | crawled directly (oracle)
+183. Palantir ★ | https://jobs.lever.co/palantir | crawled directly (lever)
+184. Parallel Web Systems ● | https://jobs.ashbyhq.com/parallel | crawled directly (ashby)
+185. Path Robotics ◆ | https://job-boards.greenhouse.io/pathrobotics | crawled directly (greenhouse)
+186. Penguin Solutions ◆ | https://careers.penguinsolutions.com/search/ | not crawled directly: SuccessFactors
+187. Periodic Labs ● | https://jobs.ashbyhq.com/periodic-labs | crawled directly (ashby)
+188. Perplexity AI ★ | https://jobs.ashbyhq.com/perplexity | crawled directly (ashby)
+189. Phononic ◆ | https://phononic.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+190. Positron AI ◆ | https://ats.rippling.com/positron/jobs | crawled directly (rippling)
+191. Prime Intellect ● | https://jobs.ashbyhq.com/primeintellect | crawled directly (ashby)
+192. Primemas ◆ | https://primemas.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+193. proteanTecs ◆ | https://www.proteantecs.com/careers | not crawled directly: Comeet board
+194. Protopia AI ◆ | https://protopia.ai/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+195. Pure Storage (Everpure) ◆ | https://job-boards.greenhouse.io/purestorage | crawled directly (greenhouse)
+196. PwC ★ | https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers | crawled directly (workday)
+197. PwC (entry level) ◆ | https://pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers | crawled directly (workday)
+198. Qdrant ★ | https://qdrant.tech/careers/ | not crawled directly: no public job board found; via Simplify feed only
+199. Quadric ◆ | https://jobs.ashbyhq.com/quadric | crawled directly (ashby)
+200. Qualcomm ★ | https://careers.qualcomm.com/careers | crawled directly (pcsx)
+201. Qualitas Semiconductor ◆ | https://qualitas-semi.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+202. RackN ◆ | https://rackn.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+203. Rafay Systems ◆ | https://rafay.co/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+204. Rambus ◆ | https://careers-rambus.icims.com/jobs/search | not crawled directly: iCIMS
+205. Ramp ★ | https://jobs.ashbyhq.com/ramp | crawled directly (ashby)
+206. Rebellions ◆ | https://rebellions.ai/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+207. Red Hat ◆ | https://redhat.wd5.myworkdayjobs.com/jobs | crawled directly (workday)
+208. Replit ★ | https://jobs.ashbyhq.com/replit | crawled directly (ashby)
+209. Retool ● | https://jobs.gem.com/retool | crawled directly (gem)
+210. Rippling ★ | https://ats.rippling.com/rippling/jobs | crawled directly (rippling)
+211. Rivian ★ | https://careers.rivian.com/careers-home/jobs | not crawled directly: iCIMS site; Rivian-VW JV is crawled separately; Simplify covers Rivian new-grad
+212. Rivian and VW Group Technology ★ | https://jobs.ashbyhq.com/rivianvw.tech | crawled directly (ashby)
+213. RunPod ◆ | https://jobs.ashbyhq.com/runpod | crawled directly (ashby)
+214. Saitech ◆ | https://saitechincorporated.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+215. Salesforce ★ | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site | crawled directly (workday)
+216. Salience Labs ◆ | https://jobs.ashbyhq.com/salience-labs | crawled directly (ashby)
+217. SambaNova ◆ | https://job-boards.greenhouse.io/sambanovasystems | crawled directly (greenhouse)
+218. Samsung ◆ | https://sec.wd3.myworkdayjobs.com/Samsung_Careers | crawled directly (workday)
+219. Samsung Semiconductor ◆ | https://job-boards.greenhouse.io/samsungsemiconductor | crawled directly (greenhouse)
+220. Samtec ◆ | https://samtec.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+221. Sandisk ● | https://avature.sandisk.com/Careers/SearchJobs | crawled via Firecrawl every 48h (needs FIRECRAWL_API_KEY)
+222. Scale AI ★ | https://job-boards.greenhouse.io/scaleai | crawled directly (greenhouse)
+223. Scality ◆ | https://jobs.lever.co/scality | crawled directly (lever)
+224. Scintil Photonics ◆ | https://scintil-photonics.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+225. Seagate ◆ | https://seagatecareers.com/search/ | not crawled directly: SuccessFactors
+226. Sentry ● | https://jobs.ashbyhq.com/sentry | crawled directly (ashby)
+227. Siemens ◆ | https://jobs.siemens.com/careers | not crawled directly: custom
+228. Sierra AI ★ | https://jobs.ashbyhq.com/sierra | crawled directly (ashby)
+229. SiFive ◆ | https://sifive.wd1.myworkdayjobs.com/sifivecareers | crawled directly (workday)
+230. Silicom ◆ | https://silicom-usa.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+231. Silicon Storage Technology ◆ | https://sst.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+232. SiMa.ai ◆ | https://jobs.jobvite.com/simaai/jobs | crawled directly (jobvite)
+233. Similarweb ◆ | https://job-boards.greenhouse.io/similarweb | crawled directly (greenhouse)
+234. SingleStore ● | https://job-boards.greenhouse.io/singlestore | crawled directly (greenhouse)
+235. Singtel ◆ | https://singtel.com/careers | not crawled directly: Singapore only
+236. SK hynix ◆ | https://skhynix.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+237. SNIA ◆ | https://snia.org | industry consortium, no job board
+238. Snowflake ★ | https://jobs.ashbyhq.com/snowflake | crawled directly (ashby)
+239. Solidigm ◆ | https://jobs.smartrecruiters.com/solidigm | crawled directly (smartrecruiters)
+240. Spectro Cloud ◆ | https://careers.spectrocloud.com/jobs | crawled directly (teamtailor)
+241. STACK Infrastructure ◆ | https://stackinfra.wd108.myworkdayjobs.com/STACK_AMER | crawled directly (workday)
+242. Stripe ★ | https://job-boards.greenhouse.io/stripe | crawled directly (greenhouse)
+243. Synopsys ◆ | https://careers.synopsys.com/search-jobs | crawled directly (jsonld)
+244. Teleport ◆ | https://jobs.ashbyhq.com/goteleport | crawled directly (ashby)
+245. Telstra ◆ | https://telstra.wd3.myworkdayjobs.com/Telstra_Careers | not crawled directly: Australia only
+246. Tensordyne ★ | https://job-boards.greenhouse.io/tensordyne | crawled directly (greenhouse)
+247. Tenstorrent ◆ | https://job-boards.greenhouse.io/tenstorrent | crawled directly (greenhouse)
+248. Tesla ★ | https://www.tesla.com/careers/search/?site=US | crawled directly (firecrawl)
+249. Together AI ★ | https://job-boards.greenhouse.io/togetherai | crawled directly (greenhouse)
+250. TransGrid Energy ◆ | https://jobs.ashbyhq.com/transgrid-energy | crawled directly (ashby)
+251. Twitch ★ | https://job-boards.greenhouse.io/twitch | crawled directly (greenhouse)
+252. Two Sigma ★ | https://careers.twosigma.com/careers/SearchJobs | not crawled directly: Avature site; via Simplify feed only
+253. UALink Consortium ◆ | https://ualinkconsortium.org | industry consortium, no job board
+254. Uber ★ | https://jobs.uber.com/en/jobs/ | crawled via Firecrawl every 24h (needs FIRECRAWL_API_KEY)
+255. UCIe Consortium ◆ | https://uciexpress.org | industry consortium, no job board
+256. Ultra Ethernet Consortium ◆ | https://ultraethernet.org | industry consortium, no job board
+257. Unifabrix ◆ | https://unifabrix.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+258. Unity ● | https://unitytech.wd1.myworkdayjobs.com/Unity | crawled directly (workday)
+259. Upscale AI ◆ | https://jobs.lever.co/upscale-ai | crawled directly (lever)
+260. Uptime Institute ◆ | https://uptimeinstitute.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+261. Vapi ★ | https://jobs.ashbyhq.com/vapi | crawled directly (ashby)
+262. VAST Data ◆ | https://www.vastdata.com/careers | not crawled directly: board not identified (greenhouse 'vast' is a different company)
+263. vCluster (Loft Labs) ◆ | https://jobs.ashbyhq.com/vclusterlabs | crawled directly (ashby)
+264. Verda (DataCrunch) ◆ | https://jobs.verda.com/jobs | crawled directly (teamtailor)
+265. Vertical Compute ◆ | https://verticalcompute.recruitee.com/ | not crawled directly: Europe (Recruitee)
+266. Vertiv ◆ | https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience | not crawled directly: Oracle HCM (site id not confirmed)
+267. VIAVI Solutions ◆ | https://viavisolutions.wd1.myworkdayjobs.com/careers | crawled directly (workday)
+268. Viridien ★ | https://cgg.wd103.myworkdayjobs.com/ViridienCareers | crawled directly (workday); Houston, TX roles
+269. Virtana ◆ | https://virtana.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+270. Virtusa ◆ | https://virtusa.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+271. Walmart ● | https://walmart.wd504.myworkdayjobs.com/WalmartExternal | crawled directly (workday)
+272. Waymo ★ | https://job-boards.greenhouse.io/waymo | crawled directly (greenhouse)
+273. Weaviate ★ | https://jobs.ashbyhq.com/weaviate | crawled directly (ashby)
+274. WEKA ◆ | https://weka.io/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+275. Western Digital ◆ | https://jobs.smartrecruiters.com/WesternDigital | crawled directly (smartrecruiters)
+276. WhiteFiber ◆ | https://whitefiber.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+277. Winbond ◆ | https://winbond.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+278. XCENA ◆ | https://xcena.com/careers | no job board found yet (small site or none posted); via Simplify feed if listed
+279. Zoox ★ | https://jobs.lever.co/zoox | crawled directly (lever)
+280. Zscaler ● | https://job-boards.greenhouse.io/zscaler | crawled directly (greenhouse)

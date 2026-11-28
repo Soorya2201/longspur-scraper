@@ -1,0 +1,142 @@
+{
+ "job_id": "mach9--software-engineer-3d-graphics--f0b58ade",
+ "date_folder": "2026-10-20",
+ "key": "ashby:b5aaabd0-d286-440c-8e95-c650fceb0fa8",
+ "company": "Mach9",
+ "title": "Software Engineer - 3D Graphics",
+ "url": "https://jobs.ashbyhq.com/mach9/b5aaabd0-d286-440c-8e95-c650fceb0fa8/application?embed=true",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 86,
+ "priority_company": false,
+ "locations": [
+  "SF"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "algorithms",
+  "gpu",
+  "javascript",
+  "robotics",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-21T06:28:03Z",
+ "first_seen": "2026-10-21T07:44:27Z",
+ "job_description": "THE ROLE\n\nAt Mach9, Digital Surveyor turns massive LiDAR datasets into precise CAD deliverables, automating work that currently takes surveyors and engineers weeks. Making that possible in a browser requires a 3D engine that can render tens of millions of points while supporting CAD-grade picking, clipping, snapping, and measurement. You'll work directly on that engine and the tools built on it.\n\nThis role is ideal for an early-career engineer with a strong foundation in 3D math who wants to work on a real production renderer, not a demo.\n\nYou'll do well here if you enjoy digging into difficult technical problems and building software that stays fast and reliable on large, messy real-world datasets. When the right approach isn't obvious, you'll research how others have solved similar problems, test your assumptions, and choose a practical solution. Our engineers are trusted to own their work and drive meaningful outcomes.\n\n\nWHERE YOU WILL MAKE AN IMPACT\n\n - Build 3D tools that surveyors use to inspect point clouds and create precise engineering drawings\n\n - Extend our point-cloud renderer and GPU picking system\n\n - Solve geometry problems behind clipping, snapping, construction planes, and camera controls\n\n - Find and fix performance problems that appear with large real-world datasets\n\n - Improve the shared rendering and interaction systems behind our CAD tools\n\n\nWHAT YOU BRING\n\n - A strong foundation in 3D math and spatial reasoning, including transforms, planes, and projections\n\n - Experience building software through coursework, personal projects, internships, or full-time work\n\n - The ability to read and change code you did not write\n\n - Attention to correctness and performance\n\n - Sound judgment about when to refine a solution and when to ship it\n\n - Experience with TypeScript and browser graphics, or comparable experience writing performance-sensitive graphics code in a statically typed language\n\n - The initiative to investigate problems, ask useful questions, and finish what you start\n\n\nBONUS EXPERIENCE\n\n - WebGL, GLSL, Three.js, Cesium, or another real-time graphics system\n\n - Point clouds, geospatial data, or large-coordinate rendering\n\n - Experience applying geometry, spatial algorithms, or numerical methods to open-ended problems with noisy data and real-world tradeoffs\n\n - CAD, mapping, visualization, robotics, or game-engine projects\n\n\n\n\n\nABOUT MACH9\n\nMach9 is transforming civil infrastructure design with AI-powered geospatial tools. Our platform accelerates the creation of engineering deliverables from raw data, cutting manual drafting time by 96×. Trusted by global leaders in engineering and construction, we're backed by Y Combinator, Quiet Capital, and top founders and executives from Cruise, Autodesk, Adobe, and DoorDash.\n\nWe believe the needs of a startup benefit from an in-person culture. The team works out of our office in SoMa, with the flexibility to work from home when needed.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/mach9/b5aaabd0-d286-440c-8e95-c650fceb0fa8/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Personal Website (optional)",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Anything else we should know? (try to fill this in if you are not a bot)",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Can you work in person in San Francisco, CA?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now, or in the future, require sponsorship for employment visa status (e.g. H-1B)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Describe a 3D, graphics, or geometry project you built. What was hard, and what did you personally implement?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Link to that work if you have it. If you don't, one line saying so.",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-26T04:04:37Z"
+ },
+ "output_resume": "builder/2026-10-20/resumes/mach9--software-engineer-3d-graphics--f0b58ade.docx",
+ "output_status": "builder/2026-10-20/status/mach9--software-engineer-3d-graphics--f0b58ade.json",
+ "output_answers": "builder/2026-10-20/answers/mach9--software-engineer-3d-graphics--f0b58ade.json",
+ "output_cover_letter": "builder/2026-10-20/cover_letters/mach9--software-engineer-3d-graphics--f0b58ade.docx",
+ "job_link": "https://jobs.ashbyhq.com/mach9/b5aaabd0-d286-440c-8e95-c650fceb0fa8/application?embed=true",
+ "apply_link": "https://jobs.ashbyhq.com/mach9/b5aaabd0-d286-440c-8e95-c650fceb0fa8/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Anything else we should know? (try to fill this in if you are not a bot)",
+  "[ANSWER, required] Can you work in person in San Francisco, CA?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you now, or in the future, require sponsorship for employment visa status (e.g. H-1B)?",
+  "[ANSWER, required] Describe a 3D, graphics, or geometry project you built. What was hard, and what did you personally implement?",
+  "[ANSWER, required] Link to that work if you have it. If you don't, one line saying so.",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Personal Website (optional)"
+ ]
+}

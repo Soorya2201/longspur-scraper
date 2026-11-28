@@ -1,0 +1,134 @@
+{
+ "job_id": "abundant--member-of-technical-staff-research-intern--60aad4df",
+ "date_folder": "older",
+ "key": "ashby:1ebf7fda-c322-404d-acc3-2757bbd79996",
+ "company": "Abundant",
+ "title": "Member of Technical Staff, Research (Intern)",
+ "url": "https://jobs.ashbyhq.com/abundant/1ebf7fda-c322-404d-acc3-2757bbd79996",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "algorithms",
+  "aws",
+  "data pipelines",
+  "deep learning",
+  "evaluation",
+  "inference optimization",
+  "machine learning",
+  "nlp",
+  "reinforcement learning",
+  "rest apis",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-09-09T21:30:00Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "IMPORTANT:  in the application form, please specify what term you would like to begin your internship (winter/summer/fall)\n\n\n\n\nABOUT ABUNDANT\n\nAI models rely on two fundamental ingredients: compute and data. Abundant is building the NVIDIA of training data. NVIDIA, the leader in compute, has a peak market cap of $5T and generated $130B in revenue last year as the need for scaling compute has exploded. We believe the need to scale data is just beginning, as we move beyond SFT and human supervision to RL and Learning from Experience.\n\n \n\nOur founding team consists of former founders, ML engineers, roboticists and data leads from Waymo, Google, Mercor and AWS. Our team has previously worked with DeepMind to deploy deep learning models at 1B user scale, trained SOTA models for self-driving at Waymo, and scaled data pipelines of tens of thousands of human annotators at YouTube. Our pioneering work in human computation, synthetic data, simulation and RL give us the advantage in delivering results to our customers.\n\n \n\nWhy now? Training data is more important and more scarce than ever before. Scaling laws dictate that linear improvement in model performance demands an exponential increase in training data. But there is only one World Wide Web and most of it has already been trained on. The next advances will require major advances in simulation, synthetic data and learning from experience.\n\n \n\nWhat happens if we succeed? Abundant will be the core enabler for not only AGI, but ASI and physical intelligence. Most of the challenges in model algorithms and compute are already solved. What’s missing? The data necessary to move from general knowledge to domain expertise; from chatbots to agents; and from text to multimodal and physical AI. Ask any AI researcher or roboticist: the core bottleneck to progress is the availability of data, hence “abundant data”.\n\n \n\nAbundant works with a majority of the top AI labs, as well as frontier startups and F500 enterprises.\n\n \n\n\nTHE ROLE\n\nAs a Member of Technical Staff, you will work directly with Abundant's founding team to architect  the next generation of model reasoning and intelligence. You will lead at the absolute frontier where research and execution collide, co-designing strategies alongside top-tier researchers from AI labs to push SOTA boundaries. This is a role for a extremely strong engineers who are already contributing frontier research.\n\n \n\n\nWHAT YOU’LL DO\n\n - Drive Foundational Research & Execution: Architect and execute a core research agenda to discover simple, generalizable ideas that advance model reasoning and intelligence at scale. This includes owning the full research-to-production lifecycle and ensuring rapid deployment of your work in live systems.\n\n - Model Alignment & Data Strategy: Partner with the world's most advanced AI research teams to design, engineer, and iterate on high-impact datasets and large-scale benchmarking efforts that shape how frontier models behave, specifically focusing on critical alignment, safety, and defining optimal reward signals.\n\n - Autonomous Problem Selection: Autonomously identify, scope, and manage long-running research projects, choosing the most impactful problems that are critical to scaling data for AGI/ASI.\n\n - System Infrastructure: Collaborate closely with engineering teams on data pipelines, internal tooling, and high-performance deep learning algorithm implementations.\n\n\nWHO YOU ARE\n\n - Exceptional Research Depth & Strategic Vision: Research expertise in a related field (e.g., CS, ML, NLP) ideally with that work published at a major conference (NeurIPS, ICML, ICLR). You must possess the velocity to master complex fields and a proven track record in the productization of research, encompassing high-stakes evaluation, large-scale benchmarking, and product feature development.\n   \n   - Proven experience shipping research directly to production and live systems, specifically focusing on advanced post-training, distillation, and high-stakes evaluation methodologies.\n   \n   - Large-scale agent systems: orchestration frameworks, tool APIs, distributed execution, observability, and logging infrastructure.\n\n - Strategic & Ethical Leadership: You possess a thoughtful, strategic perspective on the societal and safety impacts of deploying general-purpose AI systems. Experience advising on or shaping governmental policy related to AI safety and governance (e.g., House of Lords or Online Safety Bill initiatives) is required.\n   \n    \n\n\nCOMPENSATION\n\nBase Salary\n\n$10,000/month\n\nBenefits\n\nHealth, dental, vision + flexible PTO",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/abundant/1ebf7fda-c322-404d-acc3-2757bbd79996/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What city/state are you currently located in?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to relocate, if necessary?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Anything else you'd like to share?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-11-24T16:02:57Z"
+ },
+ "output_resume": "builder/older/resumes/abundant--member-of-technical-staff-research-intern--60aad4df.docx",
+ "output_status": "builder/older/status/abundant--member-of-technical-staff-research-intern--60aad4df.json",
+ "output_answers": "builder/older/answers/abundant--member-of-technical-staff-research-intern--60aad4df.json",
+ "output_cover_letter": "builder/older/cover_letters/abundant--member-of-technical-staff-research-intern--60aad4df.docx",
+ "job_link": "https://jobs.ashbyhq.com/abundant/1ebf7fda-c322-404d-acc3-2757bbd79996",
+ "apply_link": "https://jobs.ashbyhq.com/abundant/1ebf7fda-c322-404d-acc3-2757bbd79996/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status (e.g., H-1B)?",
+  "[ANSWER, required] What city/state are you currently located in?",
+  "[ANSWER, required] Are you willing to relocate, if necessary?",
+  "[ANSWER, optional] Anything else you'd like to share?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn"
+ ]
+}

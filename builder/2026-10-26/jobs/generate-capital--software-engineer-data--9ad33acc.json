@@ -1,0 +1,159 @@
+{
+ "job_id": "generate-capital--software-engineer-data--9ad33acc",
+ "date_folder": "2026-10-26",
+ "key": "ashby:91d20c40-c3e8-46f2-bea8-a42b565e31c8",
+ "company": "Generate Capital",
+ "title": "Software Engineer - Data",
+ "url": "https://jobs.ashbyhq.com/generate/91d20c40-c3e8-46f2-bea8-a42b565e31c8/application?embed=true",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "SF"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 2.0,
+ "yoe_evidence": "- 2–3 years of professional software or data engineering experience. Exceptional",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "azure",
+  "data pipelines",
+  "full stack",
+  "gcp",
+  "python",
+  "rest apis",
+  "snowflake",
+  "sql"
+ ],
+ "jd_skills_missing_from_resume": [
+  "dbt"
+ ],
+ "warnings": [
+  "asks 2+ yrs"
+ ],
+ "salary": "",
+ "posted_at": "2026-10-27T00:00:00Z",
+ "first_seen": "2026-10-28T01:28:14Z",
+ "job_description": "You are a builder who would rather fix the system than fix the same ticket twice. Generate's Data & Technology team runs the data platform the whole firm depends on, and we are increasingly replacing SaaS tools, spreadsheets, and manual processes with software we build ourselves. This role sits at the center of both: keeping our data pipelines healthy today and helping build the tools that come next. You're comfortable debugging code you didn't write, you enjoy working directly with the people who use what you build, and AI agents are already central to how you work.\n\n\n\nWhat you will be doing at Generate Capital as a Software Engineer, Data:\n\n - Own the day-to-day health of our data pipelines: Python ETL jobs, dbt models in Snowflake, Azure Data Factory pipelines, and the reports and system integrations that depend on them.\n\n - Triage failures to root cause and fix them, from vendor schema changes and API rate limits to failed model tests and broken dependencies.\n\n - Work directly with stakeholders across the business to understand the impact of an issue, keep them informed, and confirm the resolution actually solved their problem.\n\n - Collaborate with the data team on fixes, code reviews, and releases.\n\n - Treat every recurring ticket as a design problem, adding the alerting, validation, retries, and schema-change handling that stop a whole class of failure from coming back.\n\n - Proactively find weaknesses in process, architecture, code quality, and security before they break, and drive the fix.\n\n - Help define and enforce repeatable patterns for quality and security across deployment, logging, testing, and secrets handling.\n\n - Help build, ship, and run internal applications that replace SaaS vendors, spreadsheets, and manual processes.\n\n - Sit with business stakeholders, translate their problems into requirements and prototypes, and turn those into working software.\n\n - Use AI coding agents as your default way of working, and share your workflows and tooling so the whole team gets faster.\n\n\n\nCandidate qualifications & core characteristics:\n\n - A demonstrated passion for, or commitment to, our mission.\n\n - 2–3 years of professional software or data engineering experience. Exceptional new graduates with substantial shipped work will be considered.\n\n - Strong Python and SQL.\n\n - Experience building or operating software in a cloud environment. Azure is preferred; AWS or GCP experience is welcome.\n\n - AI coding agents are already central to how you work, and you can walk us through your workflow in detail.\n\n - Comfort debugging systems you didn't build, under time pressure, with incomplete information.\n\n - Ability to translate business problems into technical solutions.\n\n - Experience with Snowflake and dbt is a plus.\n\n - Experience building internal tools or full-stack applications is a plus.\n\n - Experience in financial services, energy, or another data-heavy environment is advantageous.\n\n - Unimpeachable integrity and glowing references.\n\n - Outstanding communication and interpersonal skills, including empathy, intuition, and listening as well as strong writing and documentation skills.\n\n - High level of self-awareness and humility, with excitement about confronting uncomfortable situations or new challenges.\n\n - Intellectual agility, curiosity, and creativity; problem-solving is your default mode.\n\n - Entrepreneurial spirit: flexibility, comfort with risk, recognition that “perfect can be the enemy of the good”.\n\n\n\nThis is a hybrid role based in San Francisco, CA.\n\n\n\nGenerate’s compensation packages are dependent on the facts and circumstances of each case. Salary decisions take into account a wide variety of factors including, but not limited to: skill sets, experience and training, licensure and certifications, geographic location, and other business and organizational needs. A reasonable estimate of the base salary range for this role is $130,000 - $160,000. In addition, the compensation package may include a discretionary bonus and other benefits, including health care benefits, retirement benefits, benefits permitting paid days off (including sick leave, parental leave, and paid time off or vacation benefits), and other benefits that must be reported for federal tax purposes. It is not typical for an individual to be hired at the top of this range.\n\n\n\nGenerate Capital is an equal opportunity employer and does not discriminate against otherwise qualified applicants on the basis of actual or perceived race, color, creed, religion, ancestry, citizenship status, age, sex, marital status, sexual orientation, gender identity, national origin, disability or handicap, veteran status, or any other characteristic protected by applicable federal, state, or local laws.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/generate/91d20c40-c3e8-46f2-bea8-a42b565e31c8/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email Address",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work at Generate Capital?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you eligible to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you require sponsorship now or in the future?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": " Are you open to relocating if you do not currently reside in the San Francisco Bay Area or Greater New York Metro Area?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "I confirm that  I have reviewed the Job Description.",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-26T04:04:37Z"
+ },
+ "output_resume": "builder/2026-10-26/resumes/generate-capital--software-engineer-data--9ad33acc.docx",
+ "output_status": "builder/2026-10-26/status/generate-capital--software-engineer-data--9ad33acc.json",
+ "output_answers": "builder/2026-10-26/answers/generate-capital--software-engineer-data--9ad33acc.json",
+ "output_cover_letter": "builder/2026-10-26/cover_letters/generate-capital--software-engineer-data--9ad33acc.docx",
+ "job_link": "https://jobs.ashbyhq.com/generate/91d20c40-c3e8-46f2-bea8-a42b565e31c8/application?embed=true",
+ "apply_link": "https://jobs.ashbyhq.com/generate/91d20c40-c3e8-46f2-bea8-a42b565e31c8/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Why do you want to work at Generate Capital?",
+  "[ANSWER, required] Are you eligible to work in the United States?",
+  "[ANSWER, optional] Will you require sponsorship now or in the future?",
+  "[ANSWER, optional] Are you open to relocating if you do not currently reside in the San Francisco Bay Area or Greater New York Metro Area?",
+  "[ANSWER, optional] I confirm that  I have reviewed the Job Description.",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email Address",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Location",
+  "[PROFILE, optional] LinkedIn URL",
+  "[PROFILE, required] Resume"
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "job_id": "reflection-ai--member-of-technical-staff-pre-training-infra--7eec8490",
+ "date_folder": "older",
+ "key": "ashby:5f773a1e-fee2-427d-88f5-0eee11b76d77",
+ "company": "Reflection AI",
+ "title": "Member of Technical Staff - Pre-Training Infra",
+ "url": "https://jobs.ashbyhq.com/reflectionai/5f773a1e-fee2-427d-88f5-0eee11b76d77",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA",
+  "San Francisco, California",
+  "London",
+  "New York, NY"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "distributed training",
+  "gpu",
+  "machine learning",
+  "optimization",
+  "security",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-03-24T19:20:12Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "OUR MISSION\n\nReflection is a research lab making intelligence open and accessible for everyone to use, customize, and build on. We build open models that let anyone control their intelligence and help shape the future of AI. Our mission: make intelligence open and accessible to all.\n\n\n\n\nABOUT THE ROLE\n\n - Build and scale distributed training systems that power frontier model pre-training.\n\n - Work closely with research teams to design and operate large-scale training runs for foundation models.\n\n - Develop infrastructure that enables efficient training across thousands of GPUs using modern distributed training frameworks.\n\n - Optimize training throughput, stability, and efficiency for large model training workloads.\n\n - Collaborate directly with pre-training researchers to translate experimental ideas into scalable, production-ready training systems.\n\n - Improve performance of distributed training workloads through optimization of communication, memory usage, and GPU utilization.\n\n - Build and maintain training pipelines that support large-scale datasets, checkpointing, and experiment iteration.\n\n - Debug and resolve performance bottlenecks across distributed training stacks including model parallelism, GPU communication, and training runtime systems.\n\n - Contribute to the development of systems that enable rapid experimentation and iteration on new training techniques.\n   \n   \n   \n\n\nIDEAL EXPERIENCE\n\n - Experience building or operating distributed training systems for large machine learning models.\n\n - Strong experience working with modern distributed training frameworks such as Megatron, DeepSpeed, or similar large-scale training systems.\n\n - Familiarity with large-scale model parallelism strategies (data, tensor, pipeline, or expert parallelism).\n\n - Experience optimizing training throughput and GPU utilization in large distributed environments.\n\n - Familiarity with GPU communication libraries such as NCCL and performance tuning for distributed workloads.\n\n - Experience working closely with ML researchers to productionize experimental training workflows.\n\n - Strong debugging skills across GPU compute, distributed training systems, and large-scale ML pipelines\n\n - Experience working with large datasets and training pipelines used for foundation model pre-training.\n\n\n\n\nWHAT WE OFFER:\n\nWe believe that to make intelligence open and accessible to all, you need to start at the foundation. Joining Reflection means building from the ground up as part of a talent-dense team. You will help define our future as a company, and help define the future of open foundational models.\n\nWe want you to do the most impactful work of your career with the confidence that you and the people you care about most are supported.\n\n - Top-tier compensation: Salary and equity structured to recognize and retain our talent globally.\n\n - Stock options: Everyone who joins and contributes to Reflection's success gets to share in the upside through stock options.\n\n - Health & wellness: Comprehensive medical, dental, vision, and life, with an annual wellness allowance.\n\n - Meals: Lunch and dinner are provided in the office daily.\n\n - Life & family: 22 weeks paid parental leave for all new birthing and non-birthing parents, including adoptive and surrogate journeys.\n\n - Vacation days: Unlimited paid time off in the U.S. and 30 days in the U.K.\n\n - Sponsorship support: We sponsor visas to help exceptional talent join our team and support long-term immigration pathways where applicable.\n\n - Team building: We have regular off-sites, happy hours, and team celebrations.\n\nExport Control Notice: This position may require access to technology or source code subject to the U.S. Export Administration Regulations. Any offer of employment for this role may be conditioned on the Company's ability to provide the candidate with access to such technology or source code in compliance with applicable U.S. export control laws, which may require the Company to seek government authorization.\n\n\n\nEqual Employment Opportunity Statement\nReflection AI is an equal opportunity employer. We do not discriminate on the basis of race, color, religion, sex (including pregnancy), sexual orientation, gender identity or expression, national origin, ancestry, age, marital status, disability, genetic information, veteran or military status, or any other characteristic protected by applicable law. We encourage applicants from all backgrounds to apply.\n\nWe provide reasonable accommodations throughout the hiring process for applicants with disabilities, pregnancy-related limitations, or religious needs. If you need an accommodation, contact us at accommodations@reflection.ai.\n\nWe will consider for employment qualified applicants with arrest and conviction records in accordance with applicable law, including the San Francisco Fair Chance Ordinance and the California Fair Chance Act.\n\n\n\nCandidate and Employee Privacy Notice: We collect and process personal data about applicants for the purposes described in our Candidate and Employee Privacy Notice https://cdn.sanity.io/files/irpbdun9/production/ee08c38bf22bd45a3f3a81f6a7abddb9210726b7.pdf",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/reflectionai/5f773a1e-fee2-427d-88f5-0eee11b76d77/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Office location of choice",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "New York",
+     "San Francisco",
+     "London",
+     "Washington, D.C."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States or the United Kingdom?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship (e.g., a work visa) to work in the United States or the United Kingdom?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How soon can you start full-time?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-26T11:16:44Z"
+ },
+ "output_resume": "builder/older/resumes/reflection-ai--member-of-technical-staff-pre-training-infra--7eec8490.docx",
+ "output_status": "builder/older/status/reflection-ai--member-of-technical-staff-pre-training-infra--7eec8490.json",
+ "output_answers": "builder/older/answers/reflection-ai--member-of-technical-staff-pre-training-infra--7eec8490.json",
+ "output_cover_letter": "builder/older/cover_letters/reflection-ai--member-of-technical-staff-pre-training-infra--7eec8490.docx",
+ "job_link": "https://jobs.ashbyhq.com/reflectionai/5f773a1e-fee2-427d-88f5-0eee11b76d77",
+ "apply_link": "https://jobs.ashbyhq.com/reflectionai/5f773a1e-fee2-427d-88f5-0eee11b76d77/application",
+ "company_size": "small",
+ "company_size_basis": "41 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (41 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Office location of choice  (options: New York | San Francisco | London | Washington, D.C.)",
+  "[ANSWER, required] Are you legally authorized to work in the United States or the United Kingdom?",
+  "[ANSWER, required] Will you now or in the future require sponsorship (e.g., a work visa) to work in the United States or the United Kingdom?",
+  "[ANSWER, required] How soon can you start full-time?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn URL"
+ ]
+}

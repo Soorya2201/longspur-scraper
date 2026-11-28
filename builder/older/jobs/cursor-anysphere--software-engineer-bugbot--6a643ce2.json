@@ -1,0 +1,124 @@
+{
+ "job_id": "cursor-anysphere--software-engineer-bugbot--6a643ce2",
+ "date_folder": "older",
+ "key": "ashby:88d47f97-0bea-448c-9abb-4720e4acf17a",
+ "company": "Cursor (Anysphere)",
+ "title": "Software Engineer, Bugbot",
+ "url": "https://jobs.ashbyhq.com/cursor/88d47f97-0bea-448c-9abb-4720e4acf17a",
+ "job_status": "closed",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": true,
+ "locations": [
+  "San Francisco, CA",
+  "San Francisco, CA",
+  "Remote",
+  "New York, NY"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "ci/cd",
+  "evaluation",
+  "frontend",
+  "full stack",
+  "llm",
+  "machine learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-03-12T06:32:58Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.\n\nSpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.\n\nAbout the role\n\nWe're hiring a Software Engineer to work on Bugbot. Bugbot reviews pull requests, catches bugs, suggests improvements, and is becoming a critical part of how engineering teams ship software. As LLMs rapidly mature, the surface area of what Bugbot can do is expanding just as fast.\n\nFrom the model integration and agent harness improvement to the product UI, integrations, and onboarding experience, you’ll maintain Bugbot being the industry's best AI code reviewer. This is a full-stack IC role where you'll ship features end-to-end and directly shape how millions of engineers interact with AI during code review.\n\n\n\nWhat you’ll do\n\n - Launch new Bugbot features end-to-end from defining the feature and building the UI to wiring up the backend and iterating on model behavior so that each release meaningfully improves code review quality. You can check out Bugbot blog post for some examples of how Bugbot was improved in the past: https://cursor.com/blog/building-bugbot .\n\n - Evolve the review pipeline adapting prompting strategies, model routing, context selection, and agent orchestration to take advantage of new capabilities while managing cost and latency.\n\n - Build integrations that embed Bugbot into every engineer's workflow making AI-assisted review a seamless, default part of the development loop.\n\n - Own product quality and reliability monitor precision and recall, triage false positives, improve observability across the review pipeline, and ensure Bugbot earns trust with every review it posts.\n\n - Design onboarding and adoption flows that help teams go from first install to daily active usage.\n\n - Partner with ML, infrastructure, and product teams to inform model improvements with real-world review data, shape the Bugbot roadmap, and scale the system as adoption grows.\n\n - You will own Bugbot's product surface end-to-end: features, integrations, review pipeline, onboarding, configuration, and the user experience of AI code review.\n\n - You will not own foundation model training or core infrastructure services — but you will be a key consumer and collaborator, driving requirements based on what Bugbot needs.\n\n - You will not be a backend-only engineer or an ML researcher who doesn't ship product. This role requires you to move fluidly between the model layer and the product layer.\n\n - Quality is the product. A code review assistant that posts noisy or unhelpful comments is worse than no assistant at all. You'll be obsessive about making Bugbot's output genuinely useful. You obsess about your evals.\n\n\n\nYou may be a fit if\n\n - You’ve built or worked on agents that integrate into the code review or CI/CD workflow.\n\n - You’ve shipped full-stack product features end-to-end and enjoy moving between frontend, backend, and model integration.\n\n - You care deeply about developer experience and collecting new evals from customers and internal team members.\n\n - You can hold the tension between \"ship fast to learn\" and \"don't erode trust with bad suggestions.\"\n\n - You’ve launched a product or feature to external users and owned the full loop: onboarding, documentation, feedback, and iteration.\n\n#LI-DNI",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/cursor/88d47f97-0bea-448c-9abb-4720e4acf17a/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub Profile",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please write a short note on a project you're proud of:",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship to work in the country where this position is located?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Has someone at Cursor or Graphite referred you for this role? If so, please include their email here",
+    "required": false,
+    "type": "Email",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-05T00:58:17Z"
+ },
+ "output_resume": "builder/older/resumes/cursor-anysphere--software-engineer-bugbot--6a643ce2.docx",
+ "output_status": "builder/older/status/cursor-anysphere--software-engineer-bugbot--6a643ce2.json",
+ "output_answers": "builder/older/answers/cursor-anysphere--software-engineer-bugbot--6a643ce2.json",
+ "output_cover_letter": "builder/older/cover_letters/cursor-anysphere--software-engineer-bugbot--6a643ce2.docx",
+ "job_link": "https://jobs.ashbyhq.com/cursor/88d47f97-0bea-448c-9abb-4720e4acf17a",
+ "apply_link": "https://jobs.ashbyhq.com/cursor/88d47f97-0bea-448c-9abb-4720e4acf17a/application",
+ "company_size": "mid",
+ "company_size_basis": "87 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (87 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Please write a short note on a project you're proud of:",
+  "[ANSWER, required] Will you now or in the future require visa sponsorship to work in the country where this position is located?",
+  "[ANSWER, optional] Has someone at Cursor or Graphite referred you for this role? If so, please include their email here",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Resume",
+  "[PROFILE, optional] LinkedIn URL",
+  "[PROFILE, optional] GitHub Profile"
+ ]
+}

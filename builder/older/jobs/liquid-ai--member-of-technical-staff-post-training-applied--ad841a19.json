@@ -1,0 +1,206 @@
+{
+ "job_id": "liquid-ai--member-of-technical-staff-post-training-applied--ad841a19",
+ "date_folder": "older",
+ "key": "ashby:f898850b-a1ca-4c9e-9e15-a9aa1ce306b6",
+ "company": "Liquid AI",
+ "title": "Member of Technical Staff - Post Training, Applied",
+ "url": "https://jobs.ashbyhq.com/liquid-ai/f898850b-a1ca-4c9e-9e15-a9aa1ce306b6",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 78,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "Remote",
+  "Boston"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "fine-tuning",
+  "hugging face",
+  "inference optimization",
+  "llm",
+  "machine learning",
+  "optimization",
+  "pytorch",
+  "reinforcement learning",
+  "vllm"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-01-23T16:51:11Z",
+ "first_seen": "2026-10-05T21:56:58Z",
+ "job_description": "ABOUT LIQUID AI\n\nSpun out of MIT CSAIL, we build general-purpose AI systems that run efficiently across deployment targets, from data center accelerators to on-device hardware, ensuring low latency, minimal memory usage, privacy, and reliability. We partner with enterprises across consumer electronics, automotive, life sciences, and financial services. We are scaling rapidly and need exceptional people to help us get there.\n\n\n\n\nTHE OPPORTUNITY\n\nYou will own applied post-training for text workloads, adapting Liquid Foundation Models for some of the world’s largest enterprise customers. Working directly with customers and our internal technical teams, you will translate business needs into models that perform reliably on real tasks, with ownership from scoping through adaptation, evaluation, and delivery. Between engagements, you will turn what you learn into reusable tooling and workflows that make future delivery faster and more effective.\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\nWe need someone who:\n\n - Takes ownership: Clarifies ambiguous requirements, surfaces risks early, and follows through until the customer’s problem is solved.\n\n - Lets evidence guide decisions: Tests assumptions, investigates failure cases, and chooses approaches based on measurable improvements in model quality and customer outcomes.\n\n - Communicates clearly: Explains technical trade-offs, keeps customers and internal teams aligned, and pushes back when expectations or proposed approaches need to change.\n\n\n\n\nTHE WORK\n\n - Own enterprise post-training engagements for workloads, translating customer requirements into technical specifications, delivery plans, and evaluation criteria.\n\n - Build data generation, curation, filtering, and quality assessment workflows tailored to customer tasks.\n\n - Select and execute appropriate post-training methods, including supervised fine-tuning, instruction tuning, and preference alignment approaches such as RLHF and DPO.\n\n - Design task-specific evaluations, analyze model failures, and use the results to guide improvements in data and training.\n\n - Deliver adapted models with clear evidence of performance, documented limitations, and guidance for customer use.\n\n - Build reusable tooling and workflows that accelerate future engagements and feed practical insights back into core model development.\n\n\n\n\nEXPERIENCE & CAPABILITIES\n\nWhat you'll need:\n\n - Particularly strong judgment in data quality and evaluation design, supported by hands-on experience generating, curating, and evaluating data for LLM post-training.\n\n - Experience training or fine-tuning language models using methods such as SFT, instruction tuning, RLHF, DPO, or similar preference alignment approaches.\n\n - The ability to reason across data, training, alignment, and evaluation as a connected system, with practical experience in chat model alignment, instruction tuning, or text data curation at scale.\n\n - Proficiency with PyTorch, Hugging Face, and modern language model architectures.\n\nHelpful, not required:\n\n - Experience delivering applied ML projects to external customers with measurable outcomes.\n\n - Familiarity with inference optimization frameworks such as vLLM, SGLang, or TensorRT.\n\n - Experience building reusable ML tooling or evaluation infrastructure.\n\n\n\n\nWHAT SUCCESS LOOKS LIKE (YEAR ONE)\n\n - You have independently delivered enterprise text post-training projects that meet agreed evaluation criteria, with minimal oversight.\n\n - Customers trust your technical judgment and delivery, with a clear understanding of model performance, limitations, and trade-offs.\n\n - Your reusable tooling and workflows are being used in subsequent engagements, reducing repeated work and accelerating delivery.\n\n\n\n\nWHAT WE OFFER\n\n - Applied ML with direct impact: Generate data, fine-tune models, and ship solutions for enterprise customers. Your work feeds directly back into our core model development.\n\n - Compensation & Equity: Competitive base salary plus equity, so you share in what we build. Final offers reflect skills, experience, and location.\n\n - Time Off: Unlimited PTO, plus company-wide Refill Days, long weekends when the whole company rests together.\n\n - Health & Wellbeing: Comprehensive health coverage, with details varying by location.\n\n - Paid Leave: Paid leave for pregnancy, parenting, medical needs, and caring for family.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/liquid-ai/f898850b-a1ca-4c9e-9e15-a9aa1ce306b6/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where are you currently located?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "San Francisco / Bay area",
+     "Boston metro area",
+     "Other US location (open to relocation)",
+     "Other US location (remote only)",
+     "Outside the US (open to relocation)",
+     "Outside the US (remote only)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you hear about Liquid AI?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "LinkedIn",
+     "Twitter/X",
+     "Hugging Face ",
+     "Research Paper",
+     "Referral",
+     "Recruiter",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you personally trained or fine-tuned text language models using one of: SFT, preference optimization (DPO, IPO, KTO, ORPO), or RL methods (PPO, GRPO, etc.)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you personally designed custom evaluations for language models (custom benchmarks, LLM-as-judge, reward model evals, or human eval workflows)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you personally worked on data generation or curation for LLM training (synthetic data, filtering, distillation, or human data curation)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to work directly with enterprise customers on technical delivery, including joining customer meetings, translating requirements into specs, and owning project outcomes end-to-end?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which best describes the work you are looking for in your next role?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Adapting and post-training models for specific customer use cases, shipping to production",
+     "Core foundation model research and pre-training",
+     "Open to either"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Post-training techniques you have hands-on experience with (check all that apply):",
+    "required": false,
+    "type": "MultiValueSelect",
+    "options": [
+     "SFT",
+     "DPO, IPO, KTO, or ORPO",
+     "PPO",
+     "GRPO",
+     "RLOO or other REINFORCE-style methods",
+     "Reward model training"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Evaluation work you have personally done (check all that apply):",
+    "required": false,
+    "type": "MultiValueSelect",
+    "options": [
+     "Designed a custom benchmark or eval harness from scratch",
+     "Built an LLM-as-judge evaluation",
+     "Built or tuned reward models for evaluation",
+     "Designed human evaluation or annotator workflows",
+     "Used standard public benchmarks only (MMLU, GSM8K, IFEval, HELM, etc.)"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 9,
+  "fetched_at": "2026-11-26T11:17:09Z"
+ },
+ "output_resume": "builder/older/resumes/liquid-ai--member-of-technical-staff-post-training-applied--ad841a19.docx",
+ "output_status": "builder/older/status/liquid-ai--member-of-technical-staff-post-training-applied--ad841a19.json",
+ "output_answers": "builder/older/answers/liquid-ai--member-of-technical-staff-post-training-applied--ad841a19.json",
+ "output_cover_letter": "builder/older/cover_letters/liquid-ai--member-of-technical-staff-post-training-applied--ad841a19.docx",
+ "job_link": "https://jobs.ashbyhq.com/liquid-ai/f898850b-a1ca-4c9e-9e15-a9aa1ce306b6",
+ "apply_link": "https://jobs.ashbyhq.com/liquid-ai/f898850b-a1ca-4c9e-9e15-a9aa1ce306b6/application",
+ "company_size": "small",
+ "company_size_basis": "27 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (27 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Where are you currently located?  (options: San Francisco / Bay area | Boston metro area | Other US location (open to relocation) | Other US location (remote only) | Outside the US (open to relocation) | Outside the US (remote only))",
+  "[ANSWER, required] How did you hear about Liquid AI?  (options: LinkedIn | Twitter/X | Hugging Face  | Research Paper | Referral | Recruiter | Other)",
+  "[ANSWER, required] Have you personally trained or fine-tuned text language models using one of: SFT, preference optimization (DPO, IPO, KTO, ORPO), or RL methods (PPO, GRPO, etc.)?",
+  "[ANSWER, required] Have you personally designed custom evaluations for language models (custom benchmarks, LLM-as-judge, reward model evals, or human eval workflows)?",
+  "[ANSWER, required] Have you personally worked on data generation or curation for LLM training (synthetic data, filtering, distillation, or human data curation)?",
+  "[ANSWER, required] Are you willing to work directly with enterprise customers on technical delivery, including joining customer meetings, translating requirements into specs, and owning project outcomes end-to-end?",
+  "[ANSWER, required] Which best describes the work you are looking for in your next role?  (options: Adapting and post-training models for specific customer use cases, shipping to production | Core foundation model research and pre-training | Open to either)",
+  "[ANSWER, optional] Post-training techniques you have hands-on experience with (check all that apply):  (options: SFT | DPO, IPO, KTO, or ORPO | PPO | GRPO | RLOO or other REINFORCE-style methods | Reward model training)",
+  "[ANSWER, optional] Evaluation work you have personally done (check all that apply):  (options: Designed a custom benchmark or eval harness from scratch | Built an LLM-as-judge evaluation | Built or tuned reward models for evaluation | Designed human evaluation or annotator workflows | Used standard public benchmarks only (MMLU, GSM8K, IFEval, HELM, etc.))",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone Number",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Resume"
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "job_id": "thinking-machines--research-engineer-infrastructure-kernels--62582f17",
+ "date_folder": "older",
+ "key": "ashby:2d7a9e99-836a-475b-9ae3-b6b1df8baa6d",
+ "company": "Thinking Machines",
+ "title": "Research Engineer, Infrastructure, Kernels",
+ "url": "https://jobs.ashbyhq.com/ThinkingMachines/2d7a9e99-836a-475b-9ae3-b6b1df8baa6d",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "compilers",
+  "cuda",
+  "deep learning",
+  "evaluation",
+  "gpu",
+  "jax",
+  "llm",
+  "machine learning",
+  "optimization",
+  "pytorch",
+  "robotics",
+  "statistics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-04T17:26:20Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "ABOUT THINKING MACHINES\n\nThe mission of Thinking Machines is to build AI that extends human will and judgment. We are training frontier models with Inkling, developing Tinker to let people make models their own, and crafting interfaces that broaden human-AI communication. We believe the future worth building is human, and we're hiring people who want to build it.\n\n\n\n\nABOUT THE ROLE\n\nWe’re looking for an infrastructure research engineer to design, optimize, and maintain the compute foundations that power large-scale language model training. You will develop high-performance ML kernels (e.g., CUDA, CuTe, Triton), enable efficient low-precision arithmetic, and improve the distributed compute stack that makes training large models possible.\n\nThis role is perfect for an engineer who enjoys working close to the metal and across the research boundary. You’ll collaborate with researchers and systems architects to bridge algorithmic design with hardware efficiency. You’ll prototype new kernel implementations, profile performance across hardware generations, and help define the numerical and parallelism strategies that determine how we scale next-generation AI systems.\n\nNote: This is an \"evergreen role\" that we keep open on an on-going basis to express interest. We receive many applications, and there may not always be an immediate role that aligns perfectly with your experience and skills. Still, we encourage you to apply. We continuously review applications and reach out to applicants as new opportunities open. You are welcome to reapply if you get more experience, but please avoid applying more than once every 6 months. You may also find that we put up postings for singular roles for separate, project or team specific needs. In those cases, you're welcome to apply directly in addition to an evergreen role.\n\n\n\n\nWHAT YOU’LL DO\n\n - Design and implement custom ML kernels (e.g., CUDA, CuTe, Triton) for core LLM operations such as attention, matrix multiplication, gating, and normalization, optimized for modern GPU and accelerator architectures.\n\n - Design and think through compute primitives to reduce memory bandwidth bottlenecks and improve kernel compute efficiency.\n\n - Collaborate with research teams to align kernel-level optimizations with model architecture and algorithmic goals.\n\n - Develop and maintain a library of reusable kernels and performance benchmarks that serve as the foundation for internal model training.\n\n - Contribute to infrastructure stability and scalability, ensuring reproducibility, consistency across precision formats, and high utilization of compute resources.\n\n - Document and share insights through internal talks, technical papers, or open-source contributions to strengthen the broader ML systems community.\n   \n   \n\n\nSKILLS AND QUALIFICATIONS\n\nMinimum qualifications:\n\n - Bachelor’s degree or equivalent experience in computer science, electrical engineering, statistics, machine learning, physics, robotics, or similar.\n\n - Strong engineering skills, ability to contribute performant, maintainable code and debug in complex codebases\n\n - Understanding of deep learning frameworks (e.g., PyTorch, JAX) and their underlying system architectures.\n\n - Thrive in a highly collaborative environment involving many, different cross-functional partners and subject matter experts.\n\n - A bias for action with a mindset to take initiative to work across different stacks and different teams where you spot the opportunity to make sure something ships.\n\n - Proficiency in CUDA, CuTe, Triton, or other GPU programming frameworks.\n\n - Demonstrated ability to analyze, profile, and optimize compute-intensive workloads.\n\nPreferred qualifications — we encourage you to apply if you meet some but not all of these:\n\n - Experience training or supporting large-scale language models with tens of billions of parameters or more.\n\n - Track record of improving research productivity through infrastructure design or process improvements.\n\n - Experience developing or tuning kernels for deep learning frameworks such as PyTorch, JAX, or custom accelerators.\n\n - Familiarity with tensor parallelism, pipeline parallelism, or distributed data processing frameworks.\n\n - Experience implementing low-precision formats (FP8, INT8, block floating point) or contributing to related compiler stacks (e.g., XLA, TVM).\n\n - Contributions to open-source GPU, ML systems, or compiler optimization projects.\n\n - Prior research or engineering experience in numerical optimization, communication-efficient training, or scalable AI infrastructure.\n   \n   \n\n\nLOGISTICS\n\n - Location: This role is based in San Francisco, California. \n\n - Compensation: Depending on background, skills and experience, the expected annual salary range for this position is $400,000 - $500,000 USD.\n\n - Visa sponsorship: We sponsor visas. While we can't guarantee success for every candidate or role, if you're the right fit, we're committed to working through the visa process together.\n\n - Benefits: Thinking Machines offers generous health, dental, and vision benefits, unlimited PTO, paid parental leave, and relocation support as needed.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/ThinkingMachines/2d7a9e99-836a-475b-9ae3-b6b1df8baa6d/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Role Title",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current Company",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Candidate Confidentiality Acknowledgment",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I agree",
+     "I do not agree"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-26T11:16:03Z"
+ },
+ "output_resume": "builder/older/resumes/thinking-machines--research-engineer-infrastructure-kernels--62582f17.docx",
+ "output_status": "builder/older/status/thinking-machines--research-engineer-infrastructure-kernels--62582f17.json",
+ "output_answers": "builder/older/answers/thinking-machines--research-engineer-infrastructure-kernels--62582f17.json",
+ "output_cover_letter": "builder/older/cover_letters/thinking-machines--research-engineer-infrastructure-kernels--62582f17.docx",
+ "job_link": "https://jobs.ashbyhq.com/ThinkingMachines/2d7a9e99-836a-475b-9ae3-b6b1df8baa6d",
+ "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/2d7a9e99-836a-475b-9ae3-b6b1df8baa6d/application",
+ "company_size": "mid",
+ "company_size_basis": "60 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (60 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Current Role Title",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, required] Candidate Confidentiality Acknowledgment  (options: I agree | I do not agree)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Current Company",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Website"
+ ]
+}

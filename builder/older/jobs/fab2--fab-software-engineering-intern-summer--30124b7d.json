@@ -1,0 +1,189 @@
+{
+ "job_id": "fab2--fab-software-engineering-intern-summer--30124b7d",
+ "date_folder": "older",
+ "key": "ashby:36ab33ab-82e7-4cc4-8137-f451fd6036a0",
+ "company": "Fab2",
+ "title": "Fab Software Engineering Intern - Summer",
+ "url": "https://jobs.ashbyhq.com/Fab2/36ab33ab-82e7-4cc4-8137-f451fd6036a0",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 80,
+ "priority_company": false,
+ "locations": [
+  "San Francisco Office",
+  "Austin",
+  "Austin, Texas"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "backend",
+  "databases",
+  "distributed systems",
+  "frontend",
+  "full stack",
+  "git",
+  "rust",
+  "system design",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$114K – $131K • +Housing Stipend",
+ "posted_at": "2026-09-05T16:55:05Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "About fab2\n\nThe fab2 team can build anything. We design all the hardware and software needed to make chips and we make the fabs, tools, and components ourselves.\n\nWe're looking for exceptional, hands-on people who can iterate to the limits of what's possible.\n\n \n\nfab2 was founded by Sam Zeloof https://www.youtube.com/@SamZeloof and Jim Keller https://en.wikipedia.org/wiki/Jim_Keller_(engineer). Sam is best known for making chips in his garage, and Jim has been a leader in the semiconductor industry for the past 40 years.\n\n\n\nAbout the Role\n\nWe are seeking Software Engineering Interns to work on the Fab team for the summer term. The internship begins in May or June, with a preferred commitment of 4 to 8 months. You will build full-stack applications, tools, and infrastructure for a software-defined semiconductor fab.\n\n\n\nThis is a deeply broad, multi-domain, hands-on role. You’ll work on control of semiconductor fabrication equipment, and data analysis of semiconductor process development. The software you build will help engineers develop and operate the fab. If you’re excited by building complex features from scratch, and learning new domains quickly, this is a great place to grow.\n\n\n\nOur philosophy is to get things built and tested in days or weeks, not months. Because of this, a portfolio (can be your GitHub) is required to apply: show us the things you’ve actually built!  For us, a good portfolio includes evidence of software engineering excellence and curiosity.\n\n\n\nResponsibilities\n\n - Develop frontend + backend, data driven applications to run the fab\n\n - Build software for sequencing and controlling fab operations\n\n\n\nRequired Experience\n\n - Pursuing a BS in Computer Science, Computer Engineering, or demonstrated exceptional skill in software engineering\n\n - Strong programming skills in Rust and Go or Typescript plus a strong desire to learn\n\n - Solid understanding of systems fundamentals: memory, performance, concurrency\n\n - Experience building non-trivial software projects from scratch (personal, academic, or professional)\n\n - Interest in one or more of the following areas: databases, visualization, data processing pipelines\n\n\n\nNice-to-have\n\n - Experience with interactive software such as Figma, Blender, CAD tools, KiCad, or scientific computing environments\n\n - Familiarity with schema evolution, database migrations, or serialization formats like Protobuf\n\n - Understanding of collaborative or distributed systems (e.g., CRDTs, OT, WebSockets)\n\n - Appreciation for texts such as Structure and Interpretation of Computer Programs and Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems\n\n - Exposure to advanced 2D/3D visualization, simulation, or novel user interfaces\n\n\n\nWorking at fab2\n\nWe’re an early-stage hardware startup with solid funding, world-class advisors, and labs/offices in Austin, TX, Lockhart, TX, and San Francisco, CA. fab2 is committed to fair and equitable compensation. Software Interns are paid hourly, at a rate equivalent to an annualized range of $114,000–$131,000 depending on experience and education. Actual earnings vary with hours worked.\n\n\n\nInternship Benefits:\n\n - Housing Stipend to help with first month expenses\n\n - Lunches daily, Dinners 3x per week, Stocked Office Kitchen with Snacks and Spindrifts\n\n - Weekly Learning & Development opportunities\n\n - Commuter Benefits including Parking and Late Night Uber rides from the office\n\n - Paid Time Off inclusive of Holidays and Sick Time\n\n - Visa Sponsorship\n\n - Medical, Dental, and Vision insurance\n\n - 401(k) retirement plan\n\n - Life and Disability Insurance\n\n\n\nWe are an equal-opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.\n\n\n\nExport Control Analysis: This position involves access to technology that is subject to U.S. export controls. Any job offer made will be contingent upon the applicant’s capacity to serve in compliance with U.S. export controls.\n\n\n\nfab2, formerly known as Atomic Semi",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Fab2/36ab33ab-82e7-4cc4-8137-f451fd6036a0/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Portfolio - File upload",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Portfolio - website link",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Have you included a portfolio with your application?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Tell us a bit about yourself and why you'd like to join fab2",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Ideal start date in office",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Ideal end date",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you, at any point, require employer sponsorship to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Twitter",
+     "LinkedIn",
+     "Sam's Youtube",
+     "Google Search",
+     "Indeed or other search engine",
+     "Word of mouth",
+     "Referral",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "I am one of the following: (a) a citizen of the United States; (b) a lawful permanent resident of the United States; or (c) a person admitted into the United States as an asylee or refugee:",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If no, is your home country listed below?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 9,
+  "fetched_at": "2026-11-24T16:02:59Z"
+ },
+ "output_resume": "builder/older/resumes/fab2--fab-software-engineering-intern-summer--30124b7d.docx",
+ "output_status": "builder/older/status/fab2--fab-software-engineering-intern-summer--30124b7d.json",
+ "output_answers": "builder/older/answers/fab2--fab-software-engineering-intern-summer--30124b7d.json",
+ "output_cover_letter": "builder/older/cover_letters/fab2--fab-software-engineering-intern-summer--30124b7d.docx",
+ "job_link": "https://jobs.ashbyhq.com/Fab2/36ab33ab-82e7-4cc4-8137-f451fd6036a0",
+ "apply_link": "https://jobs.ashbyhq.com/Fab2/36ab33ab-82e7-4cc4-8137-f451fd6036a0/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Have you included a portfolio with your application?",
+  "[ANSWER, optional] Tell us a bit about yourself and why you'd like to join fab2",
+  "[ANSWER, required] Ideal start date in office",
+  "[ANSWER, required] Ideal end date",
+  "[ANSWER, required] Are you currently authorized to work in the United States?",
+  "[ANSWER, required] Will you, at any point, require employer sponsorship to work in the United States?",
+  "[ANSWER, required] How did you hear about us?  (options: Twitter | LinkedIn | Sam's Youtube | Google Search | Indeed or other search engine | Word of mouth | Referral | Other)",
+  "[ANSWER, required] I am one of the following: (a) a citizen of the United States; (b) a lawful permanent resident of the United States; or (c) a person admitted into the United States as an asylee or refugee:",
+  "[ANSWER, required] If no, is your home country listed below?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Portfolio - File upload",
+  "[PROFILE, optional] Portfolio - website link",
+  "[PROFILE, required] Location"
+ ]
+}

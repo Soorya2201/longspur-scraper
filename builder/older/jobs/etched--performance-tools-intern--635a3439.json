@@ -1,0 +1,265 @@
+{
+ "job_id": "etched--performance-tools-intern--635a3439",
+ "date_folder": "older",
+ "key": "ashby:f02e8035-7dc9-4b0c-aab7-75bbb4e975b8",
+ "company": "Etched",
+ "title": "Performance Tools Intern",
+ "url": "https://jobs.ashbyhq.com/Etched/f02e8035-7dc9-4b0c-aab7-75bbb4e975b8",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 70,
+ "priority_company": true,
+ "locations": [
+  "San Jose",
+  "San Jose, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c++",
+  "compilers",
+  "embedded",
+  "gpu",
+  "linux",
+  "machine learning",
+  "networking",
+  "optimization",
+  "python",
+  "rest apis",
+  "rust",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-03T17:44:43Z",
+ "first_seen": "2026-11-27T13:03:14Z",
+ "job_description": "About Etched\n\nEtched is building hardware for frontier intelligence. We co-design chips, racks, software, and manufacturing to deliver best-in-class throughput and latency across both prefill and decode workloads. Our first products are heavily focused on inference. Backed by hundreds of millions from top-tier investors and staffed by leading engineers, Etched is redefining the infrastructure layer for the fastest growing industry in history.\n\n\n\nJob Summary\n\nJoin our team and take the lead in illuminating the performance landscape of our cutting-edge ML accelerator. We are seeking a highly skilled engineer to design and develop a sophisticated performance analysis tool, tailored specifically for our hardware. You will be instrumental in creating the essential tooling that enables our ML engineers and customers to understand workload behavior, identify performance bottlenecks, and unlock the full potential of our hardware, accelerating the most demanding ML applications in the world. This is a unique opportunity to shape performance analysis for novel hardware from the ground up.\n\n\n\nDuring your internship, you may:\n\n - Build components of our performance analysis and profiling infrastructure.\n\n - Collect and analyze performance data from our custom ML accelerators, including hardware counters, execution traces, and memory behavior.\n\n - Develop tooling to trace host-side runtime activity, system behavior, and accelerator execution.\n\n - Help correlate performance events across CPUs, accelerators, storage, networking, and distributed workloads.\n\n - Build analysis and visualization tools that help engineers identify performance bottlenecks and optimize models.\n\n - Work alongside hardware, compiler, firmware, and inference engineers to understand performance challenges and develop tools that improve developer productivity.\n   \n   \n\nRepresentative projects\n\n - Implement the data collection framework for hardware performance counters on a custom PCIe-based accelerator.\n\n - Develop a user-space service for low-overhead tracing of accelerator activity.\n\n - Design and build a correlated timeline view visualizing CPU API calls, driver submissions, PCIe transfers, and accelerator execution units.\n\n - Create an analysis pass to detect and quantify memory access inefficiencies or PCIe bandwidth saturation while transacting on a PCIe-attached accelerator.\n   \n\nYou may be a good fit if you have\n\n - Strong programming skills in C++ or Rust. Experience with Python is a plus.\n\n - Solid understanding of computer architecture, including CPUs, GPUs or AI accelerators, memory hierarchies, and parallel programming.\n\n - Experience or strong interest in low-level performance analysis, profiling, and performance optimization.\n\n - Familiarity with performance analysis tools such as Nsight, VTune, Xprof, Perfetto, or similar tools is a plus.\n\n - Experience or strong interest in operating systems, compilers, firmware, drivers, or other low-level systems software.\n\n - Passion for understanding how complex systems behave under real workloads and building tools that help other engineers optimize performance.\n\n - Strong problem-solving skills and curiosity to learn quickly in a fast-paced engineering environment.\n   \n   \n\nStrong candidates may also have experience with (Nice-to-have qualifications)\n\n - Direct experience developing performance analysis or debugging tools.\n\n - Experience with ML accelerator architectures (GPUs, TPUs, etc.).\n\n - Experience with kernel-mode driver development (Linux or Windows).\n   \n   \n\nHow we’re different\n\nEtched believes in the Bitter Lesson http://www.incompleteideas.net/IncIdeas/BitterLesson.html. We are the first inference-focused frontier AI system. Our addressable market is the entirety of inference, unlike many of our competitors.\n\n \n\nWe are a fully in-person team in San Jose (Santana Row), and greatly value engineering skills. We do not have boundaries between engineering and research, and we expect all of our technical staff to contribute to both and work across disciplines as needed.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Etched/f02e8035-7dc9-4b0c-aab7-75bbb4e975b8/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub or Portfolio URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Which term(s) would you like to be considered for? ",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Fall (September - December)",
+     "Spring (January - May)",
+     "Summer (May - August)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "College or University",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Major or Field of Study",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current Program Type",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "PhD",
+     "Master's Degree",
+     "JD",
+     "MBA",
+     "Bachelor's Degree",
+     "High School",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Expected Graduation Date",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current GPA",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work in-person in San Jose this summer?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your work authorization status?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "US Citizen or Permanent Resident",
+     "H1B",
+     "TN",
+     "F1 / Stem OPT",
+     "L1",
+     "E3",
+     "Other (please explain below)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you answered other:",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why do you want to join Etched?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please provide 2-3 bullet points showcasing exceptional ability.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you open to starting full-time immediately after your internship? (either graduated or willing to take time off from school)",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "SAT or ACT Score",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about Etched?",
+    "required": false,
+    "type": "ValueSelect",
+    "options": [
+     "LinkedIn",
+     "Company Website",
+     "Through a Friend",
+     "Referral",
+     "Twitter/X",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Is there anything else you'd like us to know?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 15,
+  "fetched_at": "2026-11-27T12:57:31Z"
+ },
+ "output_resume": "builder/older/resumes/etched--performance-tools-intern--635a3439.docx",
+ "output_status": "builder/older/status/etched--performance-tools-intern--635a3439.json",
+ "output_answers": "builder/older/answers/etched--performance-tools-intern--635a3439.json",
+ "output_cover_letter": "builder/older/cover_letters/etched--performance-tools-intern--635a3439.docx",
+ "job_link": "https://jobs.ashbyhq.com/Etched/f02e8035-7dc9-4b0c-aab7-75bbb4e975b8",
+ "apply_link": "https://jobs.ashbyhq.com/Etched/f02e8035-7dc9-4b0c-aab7-75bbb4e975b8/application",
+ "company_size": "mid",
+ "company_size_basis": "117 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (117 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Which term(s) would you like to be considered for?  (options: Fall (September - December) | Spring (January - May) | Summer (May - August))",
+  "[ANSWER, required] College or University",
+  "[ANSWER, required] Major or Field of Study",
+  "[ANSWER, required] Current Program Type  (options: PhD | Master's Degree | JD | MBA | Bachelor's Degree | High School | Other)",
+  "[ANSWER, required] Expected Graduation Date",
+  "[ANSWER, optional] Current GPA",
+  "[ANSWER, required] Are you able to work in-person in San Jose this summer?",
+  "[ANSWER, required] What is your work authorization status?  (options: US Citizen or Permanent Resident | H1B | TN | F1 / Stem OPT | L1 | E3 | Other (please explain below))",
+  "[ANSWER, optional] If you answered other:",
+  "[ANSWER, required] Why do you want to join Etched?",
+  "[ANSWER, required] Please provide 2-3 bullet points showcasing exceptional ability.",
+  "[ANSWER, required] Are you open to starting full-time immediately after your internship? (either graduated or willing to take time off from school)",
+  "[ANSWER, required] SAT or ACT Score",
+  "[ANSWER, optional] How did you hear about Etched?  (options: LinkedIn | Company Website | Through a Friend | Referral | Twitter/X | Other)",
+  "[ANSWER, optional] Is there anything else you'd like us to know?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Preferred Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, optional] LinkedIn Profile URL",
+  "[PROFILE, optional] GitHub or Portfolio URL",
+  "[PROFILE, required] Resume"
+ ]
+}

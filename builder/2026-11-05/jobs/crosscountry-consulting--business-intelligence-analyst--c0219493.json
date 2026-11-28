@@ -1,0 +1,222 @@
+{
+ "job_id": "crosscountry-consulting--business-intelligence-analyst--c0219493",
+ "date_folder": "2026-11-05",
+ "key": "lever:b043ecd7-c72b-43b3-997e-bd787e7f7930",
+ "company": "CrossCountry Consulting",
+ "title": "Business Intelligence Analyst",
+ "url": "https://jobs.lever.co/crosscountry-consulting/b043ecd7-c72b-43b3-997e-bd787e7f7930",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 40,
+ "priority_company": false,
+ "locations": [
+  "Dallas, TX",
+  "McLean, VA",
+  "New York, NY",
+  "Boston, MA",
+  "Chicago, IL"
+ ],
+ "location_tier": "tx",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "snowflake",
+  "sql"
+ ],
+ "jd_skills_missing_from_resume": [
+  "dbt"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-05T21:33:29Z",
+ "first_seen": "2026-11-24T15:05:59Z",
+ "job_description": "CrossCountry Consulting is the transformation partner for the Office of the CFO. As a trusted advisor to Fortune 500 companies, emerging growth market leaders, and private equity sponsors, we combine deep domain expertise with the power of data, AI, and technology to modernize workflows, drive human-centered change, and maximize transaction value. Grounded in our Core Values, we are committed to solving today's most complex challenges while delivering a better experience for our clients, our people, and our communities. When you join CrossCountry, you become part of a team that believes in collaboration, generosity, and the drive to help our clients work smarter, build resiliency, and prepare for the future.\n\n\nWe’re building a modern enterprise data warehouse on Snowflake and need a BI Analyst who works directly with the business to turn data into decisions. You’ll partner with stakeholders to scope their reporting needs, build dashboards, and teach teams how to use them. This role is as much about relationships and enablement as it is about building.\n\nWhat You'll Do:\n•\n\nPartner with stakeholders across finance, sales, and operations to understand their goals and translate them into clear requirements and KPIs\n\n•\n\nScope dashboard projects: define success criteria, prioritize requests, set timelines, and manage expectations\n\n•\n\nBuild, publish, and maintain dashboards and reports in Power BI (or Tableau) that are accurate, intuitive, and actionable\n\n•\n\nWrite SQL against Snowflake to explore data, validate results, and support ad hoc analysis\n\n•\n\nWork with Data Engineering to shape the semantic layer and data models, define KPI and calculation logic, flag data quality issues, and improve report performance and Snowflake costs\n\n•\n\nBuild the business definitions and synonyms that help AI tools (like Snowflake Cortex Analyst or Power BI Copilot) answer questions correctly\n\n•\n\nTest AI-generated reports and text-to-SQL results against known-correct answers before they go live\n\n•\n\nRun training sessions, workshops, and office hours that build self-service skills across the business\n\n•\n\nCreate user guides, metric definitions, and walkthroughs so business users can trust and navigate the data\n\n•\n\nGather feedback after launch, track adoption, and iterate on dashboards\nWhat You'll Bring:\n•\n\n5+ years in business intelligence, analytics, FP&A, or a similar role\n\n•\n\nStrong dashboarding skills in Power BI, Tableau, or a comparable BI tool\n\n•\n\nWorking SQL proficiency (joins, aggregations, CTEs, basic window functions)\n\n•\n\nDemonstrated ability to run requirements-gathering conversations and turn vague asks into scoped deliverables\n\n•\n\nHands-on use of AI tools in analytical work, with the judgment to evaluate output quality and spot unsupported answers.\n\n•\n\nExperience facilitating trainings, workshops, or demos for non-technical audiences\n\n•\n\nExcellent written and verbal communication, with the ability to explain data clearly\n\n•\n\nStrong attention to detail and a habit of validating numbers before sharing them\nPreferred Qualifications:\n•\n\nExperience with Snowflake or another cloud data warehouse\n\n•\n\nFamiliarity with DAX and dimensional modeling concepts\n\n•\n\nExperience writing business definitions, synonyms, or test cases for AI-driven or natural-language analytics tools.\n\n•\n\nBackground in finance, FP&A, or sales operations\n\n•\n\nExposure to dbt, Fivetran, or modern data stack tools\n\n•\n\nExperience building a data community or champions program\n\n•\n\nBachelor’s degree in Finance, Business, IT, Analytics, or a related field (or equivalent experience)\nCrossCountry Consulting is required to include an estimate of the compensation range for this role. The following range takes into account a wide range of factors including but not limited to, skills, experience, education, licenses, certifications, business needs, and internal equity. An estimate of the current range is $120,000 - $175,000 per year + annual bonus + additional benefits. \n \n#LI-AJ1\n\n\nBenefits Summary\nThe CrossCountry total rewards package includes comprehensive healthcare options, including medical, dental, and vision coverage; flexible spending accounts; and a 401(k) with company matching. Additionally, employees can take advantage of generous parental and maternity leave policies, technology stipends, and wellness reimbursement programs, all designed to support both professional growth and personal well-being. For detailed information about benefits at CrossCountry, please visit our dedicated benefits site: https://www.crosscountry-consulting.com/careers/benefits/.\n \nEqual Employment Opportunity (EEO)\nCrossCountry provides equal employment opportunities (EEO) to all employees and applicants for employment and believes that respect and fair treatment are critical to creating a productive and inclusive workplace. \n \nAs an equal opportunity employer, CrossCountry is fully committed to comply with all federal, state, and local laws and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability, pregnancy, genetics, sexual orientation, veteran status, gender identity or expression or any other protected characteristic. The company also complies with pay transparency and labor laws applicable to all terms and conditions of employment.\n  \n",
+ "application": {
+  "status": "ok",
+  "source": "lever",
+  "apply_url": "https://jobs.lever.co/crosscountry-consulting/b043ecd7-c72b-43b3-997e-bd787e7f7930/apply",
+  "questions": [
+   {
+    "label": "Which location are you applying for?",
+    "required": true,
+    "type": "select",
+    "options": [
+     "McLean, VA",
+     "New York, NY",
+     "Boston, MA",
+     "Chicago, IL",
+     "Dallas, TX"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn profile",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "file",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Full name",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Pronouns",
+    "required": false,
+    "type": "checkbox",
+    "options": [
+     "He/him",
+     "She/her",
+     "They/them",
+     "Xe/xem",
+     "Ze/hir",
+     "Ey/em",
+     "Hir/hir",
+     "Fae/faer",
+     "Hu/hu",
+     "Use name only",
+     "Custom"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current location",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current company",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Other URL",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why do you want to join CrossCountry Consulting?",
+    "required": false,
+    "type": "checkbox",
+    "options": [
+     "Career change",
+     "Better work/life balance",
+     "To make an impact on a growing company",
+     "Looking for an environment that will support and encourage my professional growth",
+     "Heard you have free coffee and great happy hours!"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "radio",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you need sponsorship or visa-related assistance to work in the United States?",
+    "required": true,
+    "type": "radio",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you require sponsorship or visa-related assistance, please specify your current visa type and any future sponsorship needs.",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work a hybrid schedule (2-3 days/week in office) from one of the locations below? If so, please select one.",
+    "required": true,
+    "type": "select",
+    "options": [
+     "DC",
+     "NYC",
+     "Boston",
+     "Dallas",
+     "Chicago",
+     "None of these locations"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 8,
+  "fetched_at": "2026-11-24T15:06:51Z"
+ },
+ "output_resume": "builder/2026-11-05/resumes/crosscountry-consulting--business-intelligence-analyst--c0219493.docx",
+ "output_status": "builder/2026-11-05/status/crosscountry-consulting--business-intelligence-analyst--c0219493.json",
+ "output_answers": "builder/2026-11-05/answers/crosscountry-consulting--business-intelligence-analyst--c0219493.json",
+ "output_cover_letter": "builder/2026-11-05/cover_letters/crosscountry-consulting--business-intelligence-analyst--c0219493.docx",
+ "job_link": "https://jobs.lever.co/crosscountry-consulting/b043ecd7-c72b-43b3-997e-bd787e7f7930",
+ "apply_link": "https://jobs.lever.co/crosscountry-consulting/b043ecd7-c72b-43b3-997e-bd787e7f7930/apply",
+ "company_size": "mid",
+ "company_size_basis": "88 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (88 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Which location are you applying for?  (options: McLean, VA | New York, NY | Boston, MA | Chicago, IL | Dallas, TX)",
+  "[ANSWER, optional] Pronouns  (options: He/him | She/her | They/them | Xe/xem | Ze/hir | Ey/em | Hir/hir | Fae/faer | Hu/hu | Use name only | Custom)",
+  "[ANSWER, optional] Other URL",
+  "[ANSWER, optional] Why do you want to join CrossCountry Consulting?  (options: Career change | Better work/life balance | To make an impact on a growing company | Looking for an environment that will support and encourage my professional growth | Heard you have free coffee and great happy hours!)",
+  "[ANSWER, required] Are you legally authorized to work in the United States?  (options: Yes | No)",
+  "[ANSWER, required] Do you need sponsorship or visa-related assistance to work in the United States?  (options: Yes | No)",
+  "[ANSWER, required] If you require sponsorship or visa-related assistance, please specify your current visa type and any future sponsorship needs.",
+  "[ANSWER, required] Are you able to work a hybrid schedule (2-3 days/week in office) from one of the locations below? If so, please select one.  (options: DC | NYC | Boston | Dallas | Chicago | None of these locations)",
+  "[PROFILE, optional] LinkedIn profile",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] Full name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Current location",
+  "[PROFILE, required] Current company",
+  "[PROFILE, required] LinkedIn URL"
+ ]
+}

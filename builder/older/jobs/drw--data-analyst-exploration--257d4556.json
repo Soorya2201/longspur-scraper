@@ -1,0 +1,274 @@
+{
+ "job_id": "drw--data-analyst-exploration--257d4556",
+ "date_folder": "older",
+ "key": "greenhouse:8189760",
+ "company": "DRW",
+ "title": "Data Analyst, Exploration",
+ "url": "https://job-boards.greenhouse.io/drweng/jobs/8189760",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 75,
+ "priority_company": false,
+ "locations": [
+  "Chicago, New York City"
+ ],
+ "location_tier": "us_pay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "• 1-2 years of relevant experience",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "airflow",
+  "aws",
+  "bash",
+  "git",
+  "linux",
+  "numpy",
+  "pandas",
+  "python",
+  "spark",
+  "sql"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-09-18T19:57:07Z",
+ "first_seen": "2026-11-24T15:05:59Z",
+ "job_description": "DRW is a diversified trading firm with over 3 decades of experience bringing sophisticated technology and exceptional people together to operate in markets around the world. We value autonomy and the ability to quickly pivot to capture opportunities, so we operate using our own capital and trading at our own risk.\n\nHeadquartered in Chicago with offices throughout the U.S., Canada, Europe, and Asia, we trade a variety of asset classes including Fixed Income, ETFs, Equities, FX, Commodities and Energy across all major global markets. We have also leveraged our expertise and technology to expand into three non-traditional strategies: real estate, venture capital and cryptoassets.\n\nWe operate with respect, curiosity and open minds. The people who thrive here share our belief that it’s not just what we do that matters–it's how we do it. DRW is a place of high expectations, integrity, innovation and a willingness to challenge consensus.\n\nAs a Data Analyst, Exploration you will play an integral role in all operational aspects of onboarding, managing and maintaining various datasets used by traders and quantitative researchers. You will work closely with a variety of stakeholders, including data strategists and data engineers, as well as teams across technology, operations, research, and risk management. You should be comfortable investigating complex data issues in a fast-paced environment.\n\nWhat you will do in this role:\n\n• Analyze new datasets to profile their content, identify collection and storage requirements for data engineering teams and proactively surface insights about the datasets for data strategists and front-office stakeholders\n\n• Collect metrics and analyze datasets across different dimensions of data quality including completeness, validity, accuracy, timeliness, and consistency\n\n• Curate data catalog entries to ensure our research data assets are accurately represented and easily discoverable\n\n• Engage with global front office research teams to support datasets throughout their lifecycle, addressing content inquiries and managing communications with external data vendors\n\n• Monitor and resolve production data issues while engaging key stakeholders across multiple teams and facilitating global support\n\n• Assist the wider team by identifying opportunities to improve existing datasets and data management processes\n\nWhat you will need in this role:\n\n• 1-2 years of relevant experience\n\n• Strong foundational knowledge of financial instruments and market data symbology, with an interest in developing further expertise in these areas\n\n• Proficiency with SQL and Python for exploratory data analysis (PySpark, pandas, numpy, Jupyter Notebooks)\n\n• Ability to document and clearly explain complex data analysis findings\n\n• Exceptional attention to detail and effective communication skills\n\n• Ability to think both independently and collaboratively\n\nAdditional skills or experience which enhance consideration for this role:\n\n• Experience with cloud services such as AWS Athena and Amazon S3\n\n• Familiarity with Linux and basic Bash scripting skills\n\n• Experience with version control tools such as Git\n\n• Good understanding of data management and data quality principles, with experience developing data quality checks or reports\n\n• Prior experience using the Bloomberg Terminal\n\n• Experience with Apache Airflow or similar tools\n\nThe annual base salary range for this position is $100,000 to $120,000 depending on the candidate’s experience, qualifications, and relevant skill set. The position is also eligible for an annual discretionary bonus. In addition, DRW offers a comprehensive suite of employee benefits including group medical, pharmacy, dental and vision insurance, 401k (with discretionary employer match), short and long-term disability, life and AD&D insurance, health savings accounts, and flexible spending accounts.\n\nFor more information about DRW's processing activities and our use of job applicants' data, please view our Privacy Notice at https://drw.com/privacy-notice.\n\nCalifornia residents, please review the California Privacy Notice for information about certain legal rights at https://drw.com/california-privacy-notice.\n\n[#LI-TL1]",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/drweng/jobs/8189760",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you hear about this job?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Fairygodboss",
+     "College Recruiting - Careers Services",
+     "College Recruiting - Job Fair/Information Sessions",
+     "Trading Competition/Hackathon",
+     "Conference",
+     "DRW Careers Page",
+     "Employee Referral",
+     "External Referral",
+     "Facebook",
+     "Glassdoor",
+     "Indeed",
+     "Job Board - Other",
+     "LinkedIn",
+     "Newspaper",
+     "Other",
+     "Recruiting Agency"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Please provide additional detail if appropriate.",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status (e.g. H-1B visa status)? If yes, please explain.",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please provide visa status and expiration if applicable.",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Legal First Name",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Legal Last Name",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 8,
+  "fetched_at": "2026-11-24T15:06:56Z"
+ },
+ "output_resume": "builder/older/resumes/drw--data-analyst-exploration--257d4556.docx",
+ "output_status": "builder/older/status/drw--data-analyst-exploration--257d4556.json",
+ "output_answers": "builder/older/answers/drw--data-analyst-exploration--257d4556.json",
+ "output_cover_letter": "builder/older/cover_letters/drw--data-analyst-exploration--257d4556.docx",
+ "job_link": "https://job-boards.greenhouse.io/drweng/jobs/8189760",
+ "apply_link": "https://job-boards.greenhouse.io/drweng/jobs/8189760",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] How did you hear about this job?  (options: Fairygodboss | College Recruiting - Careers Services | College Recruiting - Job Fair/Information Sessions | Trading Competition/Hackathon | Conference | DRW Careers Page | Employee Referral | External Referral | Facebook | Glassdoor | Indeed | Job Board - Other | LinkedIn | Newspaper | Other | Recruiting Agency)",
+  "[ANSWER, optional] Please provide additional detail if appropriate.",
+  "[ANSWER, required] Are you legally authorized to work in the United States?  (options: Yes | No)",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status (e.g. H-1B visa status)? If yes, please explain.",
+  "[ANSWER, optional] Please provide visa status and expiration if applicable.",
+  "[ANSWER, required] Legal First Name",
+  "[ANSWER, required] Legal Last Name",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, optional] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

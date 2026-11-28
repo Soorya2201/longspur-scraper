@@ -1,0 +1,128 @@
+{
+ "job_id": "pluralis-research--research-scientist-intern--e69f7bf6",
+ "date_folder": "older",
+ "key": "ashby:c8f78978-a693-4863-bcc0-66af5c3fd0be",
+ "company": "Pluralis Research",
+ "title": "Research Scientist Intern",
+ "url": "https://jobs.ashbyhq.com/pluralis-research/c8f78978-a693-4863-bcc0-66af5c3fd0be",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 80,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Fransisco, California",
+  "Australia"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "deep learning",
+  "distributed systems",
+  "gpu",
+  "machine learning",
+  "pytorch"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-31T22:13:20Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "Pluralis Research works on Protocol Learning: training and serving large models in a fully decentralized way on small consumer-grade devices connected via the internet. Despite being dismissed as infeasible, we have made significant advances on this problem, most recently Agora, a permissionless run that pretrained an 8B model from scratch on consumer GPUs spread over the internet, with no single participant ever holding the full weights (tech report https://arxiv.org/abs/2607.13332). While many of the core research problems have been solved, Protocol Learning unlocks a series of new challenges. For the mission in full, read A Third Path: Protocol Learning https://pluralis.ai/blog/a-third-path-protocol-learning/.\n\nThis setting breaks nearly every assumption of datacenter training and inference: communication-efficient training across different parallelism axes, fault tolerance as nodes join and drop mid-run, heterogeneous compute and networks, and robustness to malicious participants. Our published methods include Subspace Networks https://arxiv.org/abs/2506.01260, Factored Gossip DiLoCo https://arxiv.org/abs/2606.22768, AsyncMesh https://arxiv.org/abs/2601.22442, and Sentinel https://arxiv.org/abs/2603.03592.\n\nAs a Research Scientist Intern you join us for a 6-month, fixed-term research internship during your PhD, focused on publishing. You work on the problems that stay open as we push from the 8B run toward frontier scale, with access to significant compute and focused mentorship from senior scientists. These are foundational papers up for grabs.\n\n\nKEY RESPONSIBILITIES\n\n - Publish in Tier-1 venues: Conduct novel research in Protocol Learning with the explicit goal of publishing in tier-1 ML conferences (NeurIPS, ICML, ICLR).\n\n - Own a real problem: Pick a question that blocks Protocol Learning at scale and answer it — the internship is scoped so a foundational paper is a realistic outcome, not a stretch goal.\n\n\nWHAT WE'RE LOOKING FOR\n\n - Publication track record (required): Current PhD candidate with at least one publication in top-tier ML venues (NeurIPS, ICML, ICLR).\n\n - Research focus: You work in a core technical area relevant to frontier models.\n\n - Technical depth: Strong theoretical understanding of deep learning and distributed systems principles.\n\n - Implementation skills: Proficiency in PyTorch and experience with large-scale training infrastructure.\n\n - Mission alignment: You believe Protocol Learning is the viable third path for collective, trustless, and sovereign AI.\n\n\nFYI'S\n\n - This is a 6-month, fixed-term research internship. We only hire in Australia and the US, and visa sponsorship is limited to these countries.\n\n - We work remotely across the world, with the main teams in Australia and North America. You'll need to be comfortable working across timezones.\n\n - Applicants must have professional-level English proficiency (written and spoken).\n\n - Recruiters: we aren't looking for agency support at this time. We'll reach out if we need help.\n\nWe are backed by Union Square Ventures https://www.usv.com/ and other tier-1 investors, and we are a world-class, deeply technical team of ML researchers. Pluralis is unapologetically ideological. We believe AI, and the world, end up on a better path if we succeed in implementing the protocol for intelligence. If this resonates, please apply.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/pluralis-research/c8f78978-a693-4863-bcc0-66af5c3fd0be/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin / Twitter URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Google Scholar URL ",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you require visa sponsorship and relocation support?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please briefly summarise one exceptional thing you have done",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why would you want to join Pluralis?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-24T16:33:57Z"
+ },
+ "output_resume": "builder/older/resumes/pluralis-research--research-scientist-intern--e69f7bf6.docx",
+ "output_status": "builder/older/status/pluralis-research--research-scientist-intern--e69f7bf6.json",
+ "output_answers": "builder/older/answers/pluralis-research--research-scientist-intern--e69f7bf6.json",
+ "output_cover_letter": "builder/older/cover_letters/pluralis-research--research-scientist-intern--e69f7bf6.docx",
+ "job_link": "https://jobs.ashbyhq.com/pluralis-research/c8f78978-a693-4863-bcc0-66af5c3fd0be",
+ "apply_link": "https://jobs.ashbyhq.com/pluralis-research/c8f78978-a693-4863-bcc0-66af5c3fd0be/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Google Scholar URL",
+  "[ANSWER, required] Do you require visa sponsorship and relocation support?",
+  "[ANSWER, required] Please briefly summarise one exceptional thing you have done",
+  "[ANSWER, required] Why would you want to join Pluralis?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Linkedin / Twitter URL",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Resume"
+ ]
+}

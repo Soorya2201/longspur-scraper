@@ -1,0 +1,141 @@
+{
+ "job_id": "thinking-machines--software-engineer-inference--99ad53ee",
+ "date_folder": "2026-10-01",
+ "key": "ashby:d7513f3d-6a49-485d-b3c7-ecb629ad48db",
+ "company": "Thinking Machines",
+ "title": "Software Engineer, Inference",
+ "url": "https://jobs.ashbyhq.com/ThinkingMachines/d7513f3d-6a49-485d-b3c7-ecb629ad48db",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California",
+  "New York"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "distributed systems",
+  "gpu",
+  "inference optimization",
+  "llm",
+  "machine learning",
+  "optimization",
+  "python"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-02T00:00:16Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "ABOUT THINKING MACHINES\n\nThe mission of Thinking Machines is to build AI that extends human will and judgment. We are training frontier models with Inkling, developing Tinker to let people make models their own, and crafting interfaces that broaden human-AI communication. We believe the future worth building is human, and we're hiring people who want to build it.\n\n\n\n\nABOUT THE ROLE\n\nWe're hiring a Software Engineer, Inference to own the reliability, scale, and efficiency of the systems that serve our models to real users. Our research and inference teams push the limits of model performance and serving efficiency; this role makes sure those gains reach production safely and stay up — powering Tinker's live, multi-tenant serving and the products built on top of our models.\n\nThis is a production-facing systems role at the center of the company. You'll be the bridge between cutting-edge inference techniques and the day-to-day reality of serving real traffic: rollouts, capacity, incidents, and everything that keeps a fast-growing platform online.\n\n\n\n\nWHAT YOU'LL DO\n\n - Operate and scale the production inference systems that serve live traffic, including Tinker's multi-tenant serving platform\n\n - Own the rollout process for new models, model versions, and inference optimizations, ensuring safe, incremental deployment to production\n\n - Build and improve observability, alerting, and capacity planning so the team can detect, diagnose, and resolve production issues quickly\n\n - Partner with inference and research teams to productionize new serving techniques without compromising reliability\n\n - Lead incident response for production inference issues, driving root cause analysis and durable fixes\n\n - Design for graceful degradation, failover, and redundancy so that serving stays resilient as usage grows\n\n - Manage capacity and cost tradeoffs for serving infrastructure as traffic and model sizes scale\n\n\n\n\nSKILLS & QUALIFICATIONS\n\n\nMINIMUM QUALIFICATIONS\n\n - Experience operating large-scale, latency-sensitive production systems\n\n - Proficiency in Python and Go or another systems language\n\n - Experience with observability, monitoring, and incident response for production services\n\n - Strong understanding of distributed systems and how they fail at scale\n\n\n\n\nPREFERRED QUALIFICATIONS\n\n - Experience running production inference for large language models or other large-scale ML systems\n\n - Experience with deployment and rollout systems, such as canarying, blue/green deploys, or feature flags\n\n - Experience with capacity planning and cost optimization for GPU or TPU infrastructure\n\n - Familiarity with inference-specific techniques, such as batching, caching, or quantization, and their operational implications\n\n - Comfortable being on-call and leading incident response for critical production systems\n\n - Comfortable working with high autonomy in a fast-changing, early-stage environment\n\n\n\n\nLOGISTICS\n\n - Location: This role is based in San Francisco, California or New York, New York.\n\n - Compensation: Depending on background, skills and experience, the expected annual salary range for this position is $300,000 - $400,000 USD.\n\n - Visa sponsorship: We sponsor visas. While we can't guarantee success for every candidate or role, if you're the right fit, we're committed to working through the visa process together.\n\n - Benefits: Thinking Machines offers generous health, dental, and vision benefits, unlimited PTO, paid parental leave, and relocation support as needed.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/ThinkingMachines/d7513f3d-6a49-485d-b3c7-ecb629ad48db/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Role Title",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current Company",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Candidate Confidentiality Acknowledgment",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I agree",
+     "I do not agree"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-26T04:04:49Z"
+ },
+ "output_resume": "builder/2026-10-01/resumes/thinking-machines--software-engineer-inference--99ad53ee.docx",
+ "output_status": "builder/2026-10-01/status/thinking-machines--software-engineer-inference--99ad53ee.json",
+ "output_answers": "builder/2026-10-01/answers/thinking-machines--software-engineer-inference--99ad53ee.json",
+ "output_cover_letter": "builder/2026-10-01/cover_letters/thinking-machines--software-engineer-inference--99ad53ee.docx",
+ "job_link": "https://jobs.ashbyhq.com/ThinkingMachines/d7513f3d-6a49-485d-b3c7-ecb629ad48db",
+ "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/d7513f3d-6a49-485d-b3c7-ecb629ad48db/application",
+ "company_size": "mid",
+ "company_size_basis": "60 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (60 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Current Role Title",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, required] Candidate Confidentiality Acknowledgment  (options: I agree | I do not agree)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Current Company",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Website"
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "job_id": "true-talent-solutions-partners--founding-engineer-new-grad-to-early-career--543df110",
+ "date_folder": "2026-10-18",
+ "key": "ashby:ff231315-4c58-4b9d-8f60-4ce310cd8119",
+ "company": "True Talent Solutions Partners",
+ "title": "Founding Engineer, New Grad to Early Career",
+ "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/ff231315-4c58-4b9d-8f60-4ce310cd8119",
+ "job_status": "no longer listed",
+ "section": "grad",
+ "match_score": 72,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 0.0,
+ "yoe_evidence": "- 0 to 5 years of software engineering experience, including internships, with exper",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "data pipelines",
+  "fine-tuning",
+  "full stack",
+  "machine learning",
+  "rust",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [
+  "distributed systems"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-19T03:49:44Z",
+ "first_seen": "2026-10-19T04:54:18Z",
+ "job_description": "ABOUT THE ROLE\n\nJoin an early-stage cybersecurity startup as a founding engineer building systems to help enterprises monitor and secure their use of AI. You will work across backend infrastructure, detection, and applied machine learning, with direct input into the platform's architecture and technical direction.\n\n\nWHAT YOU'LL DO\n\n - Own features end to end, from design through production deployment with enterprise customers.\n\n - Build data infrastructure to ingest high-volume telemetry from endpoint, network, identity, and model systems.\n\n - Design real-time detection and policy enforcement for emerging AI agent risks.\n\n - Work directly with customers during evaluations and deployments, adapting features to their needs.\n\n - Train small models to make low-latency judgments based on behavioral baselines.\n\n - Test models and agents for issues such as prompt injection, tool misuse, data exposure, and scope drift.\n\n - Help shape the platform's architecture and technical direction.\n\n\nWHAT WE'RE LOOKING FOR\n\n - 0 to 5 years of software engineering experience, including internships, with experience building backend or full-stack systems.\n\n - Strong backend and systems fundamentals, including distributed systems, infrastructure, or streaming data pipelines.\n\n - Experience shipping production software and working effectively in an early-stage environment.\n\n - Familiarity with Go, Rust, cloud infrastructure, real-time data systems, or security integrations.\n\n - Helpful experience includes applied machine learning, model fine-tuning, security engineering, red teaming, customer-facing engineering, or quantitative problem-solving.\n\n\nCOMPENSATION & BENEFITS\n\nBase salary is $160,000 to $300,000 annually. Visa sponsorship is available.\n\n\nLOCATION\n\nOn-site in San Francisco, California, United States.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/ff231315-4c58-4b9d-8f60-4ce310cd8119/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you have work authorization for the country this role is based in?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-10-19T04:54:49Z"
+ },
+ "output_resume": "builder/2026-10-18/resumes/true-talent-solutions-partners--founding-engineer-new-grad-to-early-career--543df110.docx",
+ "output_status": "builder/2026-10-18/status/true-talent-solutions-partners--founding-engineer-new-grad-to-early-career--543df110.json",
+ "output_answers": "builder/2026-10-18/answers/true-talent-solutions-partners--founding-engineer-new-grad-to-early-career--543df110.json",
+ "output_cover_letter": "builder/2026-10-18/cover_letters/true-talent-solutions-partners--founding-engineer-new-grad-to-early-career--543df110.docx",
+ "job_link": "https://jobs.ashbyhq.com/true-talent-solutions-partners/ff231315-4c58-4b9d-8f60-4ce310cd8119",
+ "apply_link": "https://jobs.ashbyhq.com/true-talent-solutions-partners/ff231315-4c58-4b9d-8f60-4ce310cd8119/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Do you have work authorization for the country this role is based in?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn Profile URL"
+ ],
+ "job_status_note": "Removed from the README (closed, or it no longer passes the filters). Kept here because the builder already worked on it."
+}

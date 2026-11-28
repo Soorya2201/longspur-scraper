@@ -1,0 +1,258 @@
+{
+ "job_id": "idler--research-engineer--8ec55c15",
+ "date_folder": "older",
+ "key": "ashby:cce9ab39-0ab0-489d-bbf9-4df74c2baeee",
+ "company": "Idler",
+ "title": "Research Engineer",
+ "url": "https://jobs.ashbyhq.com/idler/cce9ab39-0ab0-489d-bbf9-4df74c2baeee",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 85,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "- 1-10 years of experience writing excellent production software (new grads OK)",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "data pipelines",
+  "databases",
+  "evaluation",
+  "full stack",
+  "node.js",
+  "react",
+  "redis",
+  "security",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$125K – $400K • 0.01% – 1%",
+ "posted_at": "2025-10-14T20:39:45Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "About idler\n\nidler is a frontier data research lab. We build the evals and environments that the world's leading frontier labs use to measure and train their models.\n\nAfter raising a $9m seed round led by Paradigm, we spent the last year developing coding evals for top coding models you know and love. At the same time, we've expanded into other domains besides coding: RSI & Auto-Research, Law, Enterprise Business, Cybersecurity, and others. Now, we are facing more lab demand for our data than we can serve, and are rapidly scaling the team to grow the business.\n\nOur approach to creating training data scales using technology, and all of our data products are built on a unified self-reinforcing platform that learns through experience.\n\nYou would be joining a close-knit team that has reached product market fit, and your work would directly help to multiply our revenue.\n\nYou can see some of our work here: https://idler.ai/collections\n\n\n\nAbout the role\n\nAs a Research Engineer at idler, you’ll build the systems and infrastructure that our entire company relies on. You will solve open-ended, technical challenges with focus on performance, scale, and simplicity. In the era of AI-coding, systems-level thinking and attention to detail is more important than experience with a particular framework or language.\n\n\n\nExamples of what you'll do\n\n - Design and build scaleable systems that generate RL environments\n\n - Create agentic QA systems to validate environment quality and fairness\n\n - Work directly with AI researchers at leading labs to understand what makes training data effective\n\n - Handle petabyte scale ETL and orchestrate millions of concurrent jobs\n\n - Support new product lines as we expand beyond coding environments\n\n - Manage our security posture and compliance requirements\n\n\n\nWhat we’re looking for\n\n - 1-10 years of experience writing excellent production software (new grads OK)\n\n - Experience with full-stack applications in a popular programming language\n\n - A meticulous problem solver who creates robust systems under time pressure\n\n\n\nTech stack\n\nTypescript, React, NodeJS, Postgres, Redis, Vercel, Cursor/Claude Code/Codex, Tinker, Modal, AWS, Daytona, GRPO\n\n\n\nDetails\n\n - In-person in San Francisco\n\n - Competitive salary + meaningful equity\n\n - Free meals in office\n\n - Healthcare, 401(k), 15 days of PTO per year\n\n - Relocation assistance\n\n - Small, ambitious team\n\nThis is an in-person role in San Francisco. We're a tight-knit founding team and we play to win. Join us if you like to win too. ",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/idler/cce9ab39-0ab0-489d-bbf9-4df74c2baeee/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you currently authorized to work in the US?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you ever need sponsorship (now or in the future)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When can you start a new role?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to be fully in-person in San Francisco?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have a hard deadline to make a decision?",
+    "required": false,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your most significant technical achievement?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please provide an example or evidence of your exceptional ability.",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What previous work  of yours is relevant for this role?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work at idler?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please link your best commit/PR on GitHub.",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you first learn to code?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is the most impressive outcome you achieved with a single prompt?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Where can we find your publications, papers or research?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How many years of relevant experience do you have outside internships/academia?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "7+",
+     "5-7",
+     "2-4",
+     "0-1"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about idler?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Where can we learn more about you?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Additional Information",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have any additional notes about your visa sponsorship?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 18,
+  "fetched_at": "2026-11-26T16:07:54Z"
+ },
+ "output_resume": "builder/older/resumes/idler--research-engineer--8ec55c15.docx",
+ "output_status": "builder/older/status/idler--research-engineer--8ec55c15.json",
+ "output_answers": "builder/older/answers/idler--research-engineer--8ec55c15.json",
+ "output_cover_letter": "builder/older/cover_letters/idler--research-engineer--8ec55c15.docx",
+ "job_link": "https://jobs.ashbyhq.com/idler/cce9ab39-0ab0-489d-bbf9-4df74c2baeee",
+ "apply_link": "https://jobs.ashbyhq.com/idler/cce9ab39-0ab0-489d-bbf9-4df74c2baeee/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you currently authorized to work in the US?",
+  "[ANSWER, required] Will you ever need sponsorship (now or in the future)?",
+  "[ANSWER, required] When can you start a new role?",
+  "[ANSWER, required] Are you willing to be fully in-person in San Francisco?",
+  "[ANSWER, optional] Do you have a hard deadline to make a decision?",
+  "[ANSWER, required] What is your most significant technical achievement?",
+  "[ANSWER, required] Please provide an example or evidence of your exceptional ability.",
+  "[ANSWER, required] What previous work  of yours is relevant for this role?",
+  "[ANSWER, required] Why do you want to work at idler?",
+  "[ANSWER, required] Please link your best commit/PR on GitHub.",
+  "[ANSWER, required] How did you first learn to code?",
+  "[ANSWER, optional] What is the most impressive outcome you achieved with a single prompt?",
+  "[ANSWER, optional] Where can we find your publications, papers or research?",
+  "[ANSWER, required] How many years of relevant experience do you have outside internships/academia?  (options: 7+ | 5-7 | 2-4 | 0-1)",
+  "[ANSWER, optional] How did you hear about idler?",
+  "[ANSWER, optional] Where can we learn more about you?",
+  "[ANSWER, optional] Additional Information",
+  "[ANSWER, optional] Do you have any additional notes about your visa sponsorship?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website"
+ ]
+}

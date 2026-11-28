@@ -1,0 +1,261 @@
+{
+ "job_id": "etched--firmware-intern--9d3ab28c",
+ "date_folder": "older",
+ "key": "ashby:699f3ab2-07e4-466c-9d76-3d4a3abb4ebc",
+ "company": "Etched",
+ "title": "Firmware Intern",
+ "url": "https://jobs.ashbyhq.com/Etched/699f3ab2-07e4-466c-9d76-3d4a3abb4ebc",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 81,
+ "priority_company": true,
+ "locations": [
+  "San Jose",
+  "San Jose, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "algorithms",
+  "c",
+  "c++",
+  "ci/cd",
+  "embedded",
+  "linux",
+  "rust",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-02-07T01:19:52Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "About Etched\n\nEtched is building hardware for frontier intelligence. We co-design chips, racks, software, and manufacturing to deliver best-in-class throughput and latency across both prefill and decode workloads. Our first products are heavily focused on inference. Backed by hundreds of millions from top-tier investors and staffed by leading engineers, Etched is redefining the infrastructure layer for the fastest growing industry in history.\n\n\n\nJob Summary\n\nIn our firmware role, you will help develop firmware for our chips, designed to run large AI models efficiently. You’ll work across the stack—from low-level drivers, hardware interfaces, and system initialization code to integration with runtime libraries and model-execution frameworks. Your work will focus on making the hardware operate reliably and at peak performance, enabling high-throughput inference and training workloads. You’ll collaborate with hardware, architecture, and software teams to bring up new silicon, validate features, and support real-world AI applications. We are looking for Spring '27, and Summer '27 interns.\n\n\n\nYou may be a good fit if you have\n\n - Progress towards a Bachelor’s, Master’s, or PhD degree in Computer Science, Engineering, or a related technical field.\n\n - Proficiency in C/C++ or Rust\n\n - Strong fundamentals in data structures and algorithms\n\n - Strong understanding of low-level software engineering\n\n - Strong understanding of hardware/software co-design\n\n - Excellent communication and collaboration skills\n\n\n\nStrong candidates may also have (Nice to have qualifications)\n\n - Experience with Linux internals, kernel development, or driver debugging\n\n - Experience with hardware diagnostics or interpreting hardware logs\n\n - Exposure to server virtualization or CI/CD pipelines\n\n - Experience with Rust or embedded development\n\nWe encourage you to apply even if you do not believe you meet every qualification.\n\n\n\nProgram details\n\n - 12-week paid internship\n\n - Generous housing support for those relocating\n\n - Daily lunch and dinner in our office\n\n - Based at our office in San Jose, CA\n\n - Direct mentorship from industry leaders and world-class engineers\n\n - Opportunity to work on one of the most important problems of our time\n\n\nFor any questions, contact internships@etched.com\n\n\n\nHow we’re different\n\nEtched believes in the Bitter Lesson http://www.incompleteideas.net/IncIdeas/BitterLesson.html. We are the first inference-focused frontier AI system. Our addressable market is the entirety of inference, unlike many of our competitors.\n\n \n\nWe are a fully in-person team in San Jose (Santana Row), and greatly value engineering skills. We do not have boundaries between engineering and research, and we expect all of our technical staff to contribute to both and work across disciplines as needed.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Etched/699f3ab2-07e4-466c-9d76-3d4a3abb4ebc/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub or Portfolio URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Which term(s) would you like to be considered for? ",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Fall (September - December)",
+     "Spring (January - May)",
+     "Summer (May - August)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "College or University",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Major or Field of Study",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current Program Type",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "PhD",
+     "Master's Degree",
+     "JD",
+     "MBA",
+     "Bachelor's Degree",
+     "High School",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Expected Graduation Date",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current GPA",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work in-person in San Jose this summer?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your work authorization status?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "US Citizen or Permanent Resident",
+     "H1B",
+     "TN",
+     "F1 / Stem OPT",
+     "L1",
+     "E3",
+     "Other (please explain below)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you answered other:",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why do you want to join Etched?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please provide 2-3 bullet points showcasing exceptional ability.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you open to starting full-time immediately after your internship? (either graduated or willing to take time off from school)",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "SAT or ACT Score",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about Etched?",
+    "required": false,
+    "type": "ValueSelect",
+    "options": [
+     "LinkedIn",
+     "Company Website",
+     "Through a Friend",
+     "Referral",
+     "Twitter/X",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Is there anything else you'd like us to know?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 15,
+  "fetched_at": "2026-11-24T16:34:10Z"
+ },
+ "output_resume": "builder/older/resumes/etched--firmware-intern--9d3ab28c.docx",
+ "output_status": "builder/older/status/etched--firmware-intern--9d3ab28c.json",
+ "output_answers": "builder/older/answers/etched--firmware-intern--9d3ab28c.json",
+ "output_cover_letter": "builder/older/cover_letters/etched--firmware-intern--9d3ab28c.docx",
+ "job_link": "https://jobs.ashbyhq.com/Etched/699f3ab2-07e4-466c-9d76-3d4a3abb4ebc",
+ "apply_link": "https://jobs.ashbyhq.com/Etched/699f3ab2-07e4-466c-9d76-3d4a3abb4ebc/application",
+ "company_size": "mid",
+ "company_size_basis": "117 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (117 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Which term(s) would you like to be considered for?  (options: Fall (September - December) | Spring (January - May) | Summer (May - August))",
+  "[ANSWER, required] College or University",
+  "[ANSWER, required] Major or Field of Study",
+  "[ANSWER, required] Current Program Type  (options: PhD | Master's Degree | JD | MBA | Bachelor's Degree | High School | Other)",
+  "[ANSWER, required] Expected Graduation Date",
+  "[ANSWER, optional] Current GPA",
+  "[ANSWER, required] Are you able to work in-person in San Jose this summer?",
+  "[ANSWER, required] What is your work authorization status?  (options: US Citizen or Permanent Resident | H1B | TN | F1 / Stem OPT | L1 | E3 | Other (please explain below))",
+  "[ANSWER, optional] If you answered other:",
+  "[ANSWER, required] Why do you want to join Etched?",
+  "[ANSWER, required] Please provide 2-3 bullet points showcasing exceptional ability.",
+  "[ANSWER, required] Are you open to starting full-time immediately after your internship? (either graduated or willing to take time off from school)",
+  "[ANSWER, required] SAT or ACT Score",
+  "[ANSWER, optional] How did you hear about Etched?  (options: LinkedIn | Company Website | Through a Friend | Referral | Twitter/X | Other)",
+  "[ANSWER, optional] Is there anything else you'd like us to know?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Preferred Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, optional] LinkedIn Profile URL",
+  "[PROFILE, optional] GitHub or Portfolio URL",
+  "[PROFILE, required] Resume"
+ ]
+}

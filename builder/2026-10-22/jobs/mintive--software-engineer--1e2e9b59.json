@@ -1,0 +1,205 @@
+{
+ "job_id": "mintive--software-engineer--1e2e9b59",
+ "date_folder": "2026-10-22",
+ "key": "ashby:b08a0215-5fe9-4473-8f45-b1b79593f595",
+ "company": "Mintive",
+ "title": "Software Engineer",
+ "url": "https://jobs.ashbyhq.com/mintmcp/b08a0215-5fe9-4473-8f45-b1b79593f595",
+ "job_status": "no longer listed",
+ "section": "grad",
+ "match_score": 86,
+ "priority_company": false,
+ "locations": [
+  "San Mateo, CA",
+  "San Francisco, CA",
+  "San Mateo, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "databases",
+  "git",
+  "machine learning",
+  "python",
+  "rest apis",
+  "security",
+  "snowflake",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-22T13:42:14Z",
+ "first_seen": "2026-10-22T17:16:20Z",
+ "job_description": "ABOUT US\n\nMintive helps companies put agents to work safely. We exist to help companies do more of their work with agents, and we build the infrastructure that makes a company's own work runnable by them. That has to start from trust. Our first product is an MCP gateway that gives those agents governed access to company data and tools.\n\n \n\nBefore agents can touch Slack, GitHub, Jira, Snowflake, internal databases, or production systems, you need to know what they can reach, what they did, and why they were allowed to do it. Most people carry far more permissions than any single task needs. If an agent uses your token directly, it inherits all of them. Our gateway product scopes that access down to exactly what an agent needs to do its job and captures the data flows and audit logs security teams need. From there we are building the rest of the agent stack: connectors, monitoring, sandboxing, long-running agents, and memory, with the goal of becoming the system a company's work runs on.\n\n \n\nWe work in person in the San Francisco Bay Area. The structure is flat and the market moves fast, so you have a lot of latitude over what you work on and how.\n\n \n\nWe are AI-native. Everyone uses Claude and Codex every day, and we have more agents than employees. They run in Slack alongside the team and handle sales, marketing, deal ops, and engineering on the same gateway we sell to customers, and we are building an entire company operating system around them.\n\n \n\nSince launching in February 2026, we have grown to 50+ paying customers, with strong inbound demand. Customers include Coursera, Arlo, and Braze. We are backed by Cowboy Ventures and Coatue, with angels including Frederic Kerrest (Okta), Michael Grinich (WorkOS), Andrej Karpathy, Jeff Dean, and Scott Belsky. Our founders are machine learning experts from Stanford, Berkeley, and CMU, with applied research at Google Brain and Waymo, and one co-founded Coursera.\n\n \n\n\nTHE JOB\n\nYou will own features end to end, from conception to production, across our gateway infrastructure, enterprise deployments, and agentic systems. The work leans backend and infra, but nothing is off limits: when the product needs a better UI you build it, and when a connector breaks during a security review you fix it.\n\n \n\nClaude and Codex are your primary working environment, and you use a fleet of agents to move faster than a team this size has any right to. Agents write much of the code and review PRs, so your real job is the judgment they cannot make: shaping the problem, making architecture, product, and UX calls, hardening enterprise paths, designing connectors, protecting security-sensitive surfaces, and catching generated code that is quietly wrong. Roles are blurred and we ship within hours, and you will learn directly from the founders and from customers.\n\n \n\nWe hire across levels, from strong early-career builders to seasoned engineers, and we set level and pay to match. What matters most is judgment, range, and how fast you ship.\n\n \n\n\nABOUT YOU\n\n - You are a builder with a track record of shipping to real users, whether that is a product, an internal tool, an open-source project, or a serious side project. You ship, then iterate, without waiting for specs or approvals.\n\n - You have strong fundamentals and learn fast. How quickly you pick things up matters as much as years of experience.\n\n - You care about product value and customer needs over technical purity.\n\n - You take infra seriously. You think about blast radius, trust boundaries, and what happens when your code is in the path of every customer's agents.\n\n - You can read unfamiliar code, reason from first principles, and explain your tradeoffs.\n\n - You are comfortable across the stack (TypeScript, Python, CockroachDB), or you pick up new languages, protocols, and domains fast.\n\n - You are excited to build with agents, and to learn when they help and when they hide a problem.\n\n - You already build with AI every day and want room to move without heavy process.\n   \n    \n\n\nNICE TO HAVE:\n\n - Developer-facing products, protocol or gateway work, or infrastructure at scale.\n\n - Background in security, identity, or permission systems.\n\n - Contributions to open source, MCP servers, or agentic frameworks.\n\n - Design sensibility: engineers who care about design, designers who think about infrastructure.\n   \n    \n\n\nWHAT WE OFFER:\n\n - Competitive compensation and meaningful equity.\n\n - Unusual scope and ownership of features that ship to enterprise customers.\n\n - Building and deploying agents on the same platform we sell.\n\n - Direct access to the founders, customer context, and product direction, with mentorship as you grow.\n\n - Health benefits, on a team that puts family and health first.\n   \n    \n\nPrefer to have your agent apply? Point it at https://www.mintmcp.com/hiring/mcp\n\n ",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/mintmcp/b08a0215-5fe9-4473-8f45-b1b79593f595/application",
+  "questions": [
+   {
+    "label": "First and Last Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Pronouns",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Using Google's leveling system, what level of engineer do you expect you're at currently",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "L3 (New grad)",
+     "L4 (Mid-level)",
+     "L5 (Senior)",
+     "L6 (Staff)",
+     "L7 (Senior Staff)",
+     "L8+ (Principal +)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have a college degree?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What institution(s) did you graduate from?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What was your major/minor?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently enrolled in full-time education, and if so, is your graduation date over 2 months away?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require Mintive to commence or sponsor an immigration case in order to employ you (for example, H1-B or other employment-based immigration) in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If you do/would require immigration support, would you need an H1B, O1 visa, or transfer of either?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you worked at a startup? (i.e., internship, part-time, etc)",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you open to working in a hybrid environment in our San Mateo or San Francisco offices 3x a week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Link to Website / GitHub / Portfolio",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why are you interested in working at Mintive?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 13,
+  "fetched_at": "2026-10-22T17:16:54Z"
+ },
+ "output_resume": "builder/2026-10-22/resumes/mintive--software-engineer--1e2e9b59.docx",
+ "output_status": "builder/2026-10-22/status/mintive--software-engineer--1e2e9b59.json",
+ "output_answers": "builder/2026-10-22/answers/mintive--software-engineer--1e2e9b59.json",
+ "output_cover_letter": "builder/2026-10-22/cover_letters/mintive--software-engineer--1e2e9b59.docx",
+ "job_link": "https://jobs.ashbyhq.com/mintmcp/b08a0215-5fe9-4473-8f45-b1b79593f595",
+ "apply_link": "https://jobs.ashbyhq.com/mintmcp/b08a0215-5fe9-4473-8f45-b1b79593f595/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] First and Last Name",
+  "[ANSWER, optional] Pronouns",
+  "[ANSWER, required] Using Google's leveling system, what level of engineer do you expect you're at currently  (options: L3 (New grad) | L4 (Mid-level) | L5 (Senior) | L6 (Staff) | L7 (Senior Staff) | L8+ (Principal +))",
+  "[ANSWER, required] Do you have a college degree?",
+  "[ANSWER, optional] What institution(s) did you graduate from?",
+  "[ANSWER, optional] What was your major/minor?",
+  "[ANSWER, required] Are you currently enrolled in full-time education, and if so, is your graduation date over 2 months away?",
+  "[ANSWER, required] Will you now or in the future require Mintive to commence or sponsor an immigration case in order to employ you (for example, H1-B or other employment-based immigration) in the United States?",
+  "[ANSWER, required] If you do/would require immigration support, would you need an H1B, O1 visa, or transfer of either?",
+  "[ANSWER, required] Have you worked at a startup? (i.e., internship, part-time, etc)",
+  "[ANSWER, required] Are you open to working in a hybrid environment in our San Mateo or San Francisco offices 3x a week?",
+  "[ANSWER, optional] Link to Website / GitHub / Portfolio",
+  "[ANSWER, optional] Why are you interested in working at Mintive?",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Phone Number"
+ ],
+ "job_status_note": "Removed from the README (closed, or it no longer passes the filters). Kept here because the builder already worked on it."
+}

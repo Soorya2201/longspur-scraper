@@ -1,0 +1,193 @@
+{
+ "job_id": "lila-sciences--research-engineer-scientific-data-workflow-infrast--5a4571bd",
+ "date_folder": "older",
+ "key": "greenhouse:4286513009",
+ "company": "Lila Sciences",
+ "title": "Research Engineer, Scientific Data & Workflow Infrastructure",
+ "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4286513009",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "Cambridge, MA USA; San Francisco, CA USA",
+  "Alewife, Cambridge, MA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "airflow",
+  "ci/cd",
+  "data pipelines",
+  "docker",
+  "embedded",
+  "gpu",
+  "kubernetes",
+  "llm",
+  "machine learning",
+  "python",
+  "rest apis"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-03T13:42:32Z",
+ "first_seen": "2026-10-15T23:57:31Z",
+ "job_description": "Your Impact at LILA\n\nLila is building an operating system for science, powered by scientific superintelligence — generating hypotheses, designing and running experiments, and learning from new data in real time to speed up discovery in fields like therapeutics and advanced materials.\n\nThe Molecular Intelligence team builds ML and physics-based infrastructure for drug discovery: biophysics workflows, computational chemistry tools, cofolding models, low-data learning systems, simulation workflows, and agent-usable scientific pipelines. This role sits embedded with scientists, working closely with Lila’s platform teams on the storage, compute, and orchestration layers beneath it. You’ll build the provenance system that connects every scientific input, code version, model, run, and result produced across Lila’s simulation, ML, and agent-driven workflows — so a scientist can find a result months later, trace exactly how it was produced, and reuse it without reconstructing it from logs.\n\nWhat You'll Be Building\n\n• Shared provenance infrastructure — a queryable, trusted record connecting inputs, code/model versions, runs, and outputs across simulation, ML, and agent workflows.\n\n• Data models and metadata schemas for runs, artifacts, and results that work across heterogeneous scientific tools.\n\n• Reusable Python libraries and APIs that let tools, pipelines, and AI agents write to and read from shared storage and metadata systems.\n\n• Structured records from agent activity — turning ephemeral agent traces into durable, queryable data.\n\n• Production-grade tooling from research prototypes — taking scientific workflows from one-off scripts to scalable, maintainable services.\n\n• Engineering conventions (CI, testing, packaging, release practices, documentation) that hold up across local, cloud, and GPU compute environments.\n\nWhat You'll Need to Succeed\n\n• Strong Python engineering skills with a track record of designing and shipping maintainable systems.\n\n• Experience with data modeling — schemas, metadata, identifiers, versioning for data that changes over time.\n\n• Experience designing APIs and building libraries that other engineers or scientists depend on.\n\n• Experience supporting research workflows (ML experiments, simulations, data pipelines) with a clear sense of what makes results reproducible.\n\nBonus Points For\n\n• Familiarity with chemistry, computational biophysics, molecular simulation, or drug discovery workflows.\n\n• Experience with experiment tracking / data lineage tools (MLflow, Weights & Biases, OpenLineage, DVC).\n\n• Experience with workflow orchestration (Flyte, Ray, Argo, Airflow, Temporal, Dagster).\n\n• Experience with Kubernetes, containers, and CI/CD at scale.\n\n• GPU computing experience, ideally at hundreds-to-thousands-of-GPU scale.\n\n• Experience building tools for LLM agents or automated research workflows.\n\nCompensation\n\nWe offer competitive base compensation with bonus potential and generous early-stage equity. Your final offer will reflect your background, expertise, and expected impact.\n\nU.S. Benefits. Full-time U.S. employees receive a comprehensive benefits program including medical, dental, and vision coverage; employer-paid life and disability insurance; flexible time off with generous company wide holidays; paid parental leave; an educational assistance program; commuter benefits, including bike share memberships for office based employees; and a company subsidized lunch program.\n\nInternational Benefits. Full-time employees outside the U.S. receive a comprehensive benefits program tailored to their region. USD salary ranges apply only to U.S.-based positions; international salaries are set to local market.\n\nExpected Base Salary Range\n\n$148,000—$240,000 USD\n\nAbout LILA\n\nLila Sciences is building Scientific Superintelligence™ to solve humankind's greatest challenges. We believe science is the most inspiring frontier for AI. Rather than hard-coding expert knowledge into tools, LILA builds systems that can learn for themselves.\n\nLILA combines advanced AI models with proprietary AI Science Factory™ instruments into an operating system for science that executes the entire scientific method autonomously, accelerating discovery at unprecedented speed, scale, and impact across medicine, materials, and energy. Learn more at www.lila.ai.\n\nGuided by our core values of truth, trust, curiosity, grit, and velocity, we move with startup speed while tackling problems of historic importance. If this sounds like an environment you'd love to work in, even if you don't meet every qualification listed above, we encourage you to apply.\n\nWe’re All In\n\nLila Sciences is committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status.\n\nInformation you provide during your application process will be handled in accordance with our Candidate Privacy Policy.\n\nA Note to Agencies\n\nLila Sciences does not accept unsolicited resumes from any source other than candidates. The submission of unsolicited resumes by recruitment or staffing agencies to Lila Sciences or its employees is strictly prohibited unless contacted directly by Lila Science’s internal Talent Acquisition team. Any resume submitted by an agency in the absence of a signed agreement will automatically become the property of Lila Sciences, and Lila Sciences will not owe any referral or other fees with respect thereto.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/lilasciences/jobs/4286513009",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you currently reside within the continental United States?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work in the specified job location, or are you willing to relocate for this position?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Why Lila, why this role, and why at this moment in your life?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Privacy Notice",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "I have read and acknowledge the privacy notice below"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-27T13:17:02Z"
+ },
+ "output_resume": "builder/older/resumes/lila-sciences--research-engineer-scientific-data-workflow-infrast--5a4571bd.docx",
+ "output_status": "builder/older/status/lila-sciences--research-engineer-scientific-data-workflow-infrast--5a4571bd.json",
+ "output_answers": "builder/older/answers/lila-sciences--research-engineer-scientific-data-workflow-infrast--5a4571bd.json",
+ "output_cover_letter": "builder/older/cover_letters/lila-sciences--research-engineer-scientific-data-workflow-infrast--5a4571bd.docx",
+ "job_link": "https://job-boards.greenhouse.io/lilasciences/jobs/4286513009",
+ "apply_link": "https://job-boards.greenhouse.io/lilasciences/jobs/4286513009",
+ "company_size": "mid",
+ "company_size_basis": "114 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (114 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)?  (options: Yes | No)",
+  "[ANSWER, required] Do you currently reside within the continental United States?  (options: Yes | No)",
+  "[ANSWER, required] Are you able to work in the specified job location, or are you willing to relocate for this position?  (options: Yes | No)",
+  "[ANSWER, required] Why Lila, why this role, and why at this moment in your life?",
+  "[ANSWER, required] Privacy Notice  (options: I have read and acknowledge the privacy notice below)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, optional] Resume/CV",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
+ ]
+}

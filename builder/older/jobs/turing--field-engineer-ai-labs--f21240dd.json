@@ -1,0 +1,188 @@
+{
+ "job_id": "turing--field-engineer-ai-labs--f21240dd",
+ "date_folder": "older",
+ "key": "greenhouse:5985543004",
+ "company": "Turing",
+ "title": "Field Engineer, AI Labs",
+ "url": "https://job-boards.greenhouse.io/turing/jobs/5985543004",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 70,
+ "priority_company": true,
+ "locations": [
+  "New York, New York, United States; San Francisco, California, United States; Seattle, Washington, United States",
+  "San Francisco, California, United States",
+  "New York, New York, United States",
+  "Seattle, Washington, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "• 1 to 5 years of professional experience in data science, AI/ML engineering, soluti",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "data pipelines",
+  "evaluation",
+  "fine-tuning",
+  "generative ai",
+  "llm",
+  "machine learning",
+  "pandas",
+  "python",
+  "reinforcement learning",
+  "rest apis"
+ ],
+ "jd_skills_missing_from_resume": [
+  "grpc"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-04-30T22:47:23Z",
+ "first_seen": "2026-11-26T23:26:01Z",
+ "job_description": "About Turing\n\nTuring’s mission is to accelerate superintelligence to drive real economic progress. Headquartered in San Francisco, Turing works with frontier AI labs to generate high-quality datasets, reinforcement learning environments, and frontier research benchmarks that improve model capabilities in software engineering, enterprise knowledge work, and advanced STEM reasoning. In software engineering, Turing is the largest and longest-running data provider in the category. Turing also works with Fortune 500 enterprises across financial services, life sciences, healthcare, retail, automotive, and CPG to build and deploy end-to-end agentic AI systems inside mission-critical workflows. By operating on both sides, Turing closes the loop between frontier research and enterprise deployment, turning real-world deployment signals into better data, evaluations, and more capable models. Learn more at www.turing.com.\n\nAbout the role\n\nTuring builds the training and evaluation data powering the world’s leading frontier AI labs. As these labs push the frontier, they bring us their newest models and ask the critical question: how does our model perform against your benchmark datasets, where does it fail, and what data will make it climb the hill?\n\nAs a Field Engineer, AI Labs, you are the technical face of Turing to frontier research teams. You sit at the exact intersection of client-facing solutions engineering and hands-on AI evaluation. When a frontier lab provides a new model endpoint, you wire it up, run comprehensive evals across Turing’s datasets, synthesize raw performance metrics into actionable intelligence, and present those findings directly to client researchers and technical leaders.\n\nThis is not a pure research engineering seat and not a traditional forward-deployed IT role. It is a high-velocity, high-agency solutions engineering role for a technically fluent, dependable builder who thrives on talking to customers, running benchmarks across model APIs, and packaging last-mile data deliveries with extreme precision.\n\nWhy this role matters\n\nYou will work directly with research scientists and technical executives at top AI labs (such as xAI, Anthropic, OpenAI, and emergent frontier labs). Every eval you run and every benchmark report you write directly influences how frontier labs evaluate model capabilities, uncover failure modes, and procure the pre-training and post-training data required for next-generation intelligence.\n\nWhat you’ll own\n\nEvaluation & Benchmarking\n\n• Connect frontier model APIs and inference endpoints (OpenAI, Anthropic, AWS Bedrock, vLLM, private client gateways) into evaluation harnesses.\n\n• Execute large-scale benchmark runs across proprietary Turing datasets (reasoning, coding, multimodal, agentic environments, and GDP Val).\n\n• Analyze eval results, isolate failure cases, detect model behavioral drift, and identify the exact data distributions needed to address capability gaps.\n\nTechnical Pre-Sales & Client Engagement\n\n• Serve as the technical counterpart to sales leads on calls with frontier AI labs and enterprise AI teams.\n\n• Translate complex evaluation metrics into compelling, high-signal reports, client presentations, and technical collateral.\n\n• Answer technical questionnaires and RFIs from lab researchers regarding data design, task curation, difficulty stratification, and rubrics.\n\n• Surface lab feedback and emerging benchmark requirements back to internal R&D and dataset design teams.\n\nInternal Data Systems & Catalog Stewardship\n\n• Navigate and operate Turing’s internal data infrastructure (DataOS, Data Hub, and task catalogs) to query, manipulate, and move data pipelines.\n\n• Slice and curate custom data subsets based on specific difficulty thresholds, benchmark rubrics, or top-performing data points.\n\n• Audit data provenance and maintain up-to-date specifications across Turing's public catalog and internal dataset inventories.\n\nPackaging & Last-Mile Delivery\n\n• Own last-mile delivery, schema alignment, and packaging so that data delivered matches client technical specifications flawlessly.\n\n• Work closely with engineering and quality leads to verify that all data deliverables adhere to rigorous validation standards before client handoff.\n\nWhat you bring\n\nRequired\n\n• 1 to 5 years of professional experience in data science, AI/ML engineering, solutions engineering, or data analytics with a demonstrated transition into generative AI.\n\n• Strong hands-on Python proficiency: working with REST/gRPC model APIs, inference endpoints (OpenAI, Anthropic, Bedrock, vLLM), pandas, and SQL.\n\n• Practical experience with model evaluation, benchmark design, or LLM-as-a-judge pipelines. You know how benchmarks are structured, scored, and debugged.\n\n• High agency and a scrappy, startup mindset: you have owned projects end-to-end, delivered under tight deadlines, and thrive in fast-paced environments where playbooks are being built in real time.\n\n• Exceptional written and verbal communication: ability to walk research scientists through technical evaluation metrics and command confidence on commercial calls.\n\n• Comfort working with command-line tools, internal tooling, and data manipulation workflows.\n\nPreferred\n\n• Prior experience at an early-stage AI startup or high-growth technology company where you wore multiple hats across engineering and customer support.\n\n• Hands-on experience with evaluation harnesses and agent benchmarks (e.g., Harbor, Terminal-Bench, SWE-bench, Inspect) or agentic workflows.\n\n• Experience fine-tuning models (e.g., LoRA/QLoRA), working with open-weights models, or conducting multimodal evaluations.\n\n• Familiarity with data quality control, task verification, or synthetic data generation pipelines.\n\nHow we work\n\n• High ownership, low ego: You own the last mile from intake to client handoff. The outcome matters more than who gets credit.\n\n• Technical fluency with commercial empathy: We don't hide behind jargon. We present clear, honest numbers to lab researchers and act as their trusted technical partners.\n\n• Rigorous data integrity: Provenance, versioning, and reproducibility come first. What we benchmark is what the client gets.\n\nLocation & Work Model\n\n• Location: United States. Strong preference for candidates based in the San Francisco Bay Area (for regular interaction with local AI labs and team hubs); remote within the US considered for exceptional candidates.\n\n• Employment Type: Full-time standard employee.\n\nCompensation & Benefits\n\nThe annual base salary range for this full-time position is $175,000 – $232,000 USD. In addition to base salary, this role is eligible for equity, performance incentives, and comprehensive company benefits.\n\nIndividual compensation is determined by job-related skills, experience, qualifications, and relevant business considerations.\n\nValues\n\n• We are client first: We put our clients at the center of everything we do, because their success is the ultimate measure of our value.\n\n• We work at Start-Up Speed: We move fast, stay agile and favor action because momentum is the foundation of perfection\n\n• We are AI forward: We help our clients build the future of Al and implement it in our own roles and workflow to amplify productivity.\n\nAdvantages of joining Turing\n\n• Work at the frontier of AI, helping the world’s leading AI labs improve their most advanced models by building expert datasets, RL environments, and first-of-a-kind benchmarks.\n\n• Contribute to leading-edge AI research and showcase your work at top conferences such as ICLR, ICML, and NeurIPS.\n\n• Bring frontier AI innovation to the enterprise, applying lessons learned from leading AI labs to solve real-world business challenges.\n\n• Collaborate with and learn from exceptional colleagues with deep AI experience from Google, Meta, Amazon, and other leading technology companies.\n\n• Move at the pace of AI innovation, with the speed, ownership, and impact of a startup.\n\nTuring is proud to be an equal opportunity employer. We do not discriminate on the basis of race, religion, color, national origin, gender, gender identity, sexual orientation, age, marital status, disability, protected veteran status, or any other legally protected characteristics. At Turing we are dedicated to building a diverse, inclusive and authentic workplace and celebrate authenticity, so if you’re excited about this role but your past experience doesn’t align perfectly with every qualification in the job description, we encourage you to apply anyways. You may be just the right candidate for this or other roles.\n\nFor applicants from the European Union, please review Turing's GDPR notice here.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/turing/jobs/5985543004",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Your country of residence",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you require sponsorship or other assistance or support to be authorized to, or otherwise, work from your country of residence?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Your authorization to work in the country where you live.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "I am authorized to work in the country due to my nationality.",
+     "I am authorized to work in the country based on a valid work permit and do not need a company to sponsor my visa.",
+     "I am authorized to work in the country based on a valid work permit which needs to be sponsored by the company I work for.",
+     "I am not authorized to work in the country and need visa support."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "required",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-26T23:26:37Z"
+ },
+ "output_resume": "builder/older/resumes/turing--field-engineer-ai-labs--f21240dd.docx",
+ "output_status": "builder/older/status/turing--field-engineer-ai-labs--f21240dd.json",
+ "output_answers": "builder/older/answers/turing--field-engineer-ai-labs--f21240dd.json",
+ "output_cover_letter": "builder/older/cover_letters/turing--field-engineer-ai-labs--f21240dd.docx",
+ "job_link": "https://job-boards.greenhouse.io/turing/jobs/5985543004",
+ "apply_link": "https://job-boards.greenhouse.io/turing/jobs/5985543004",
+ "company_size": "small",
+ "company_size_basis": "31 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "the application form requires a cover letter",
+ "application_questions": [
+  "[ANSWER, required] Cover Letter",
+  "[ANSWER, required] Your country of residence",
+  "[ANSWER, required] Will you require sponsorship or other assistance or support to be authorized to, or otherwise, work from your country of residence?  (options: Yes | No)",
+  "[ANSWER, required] Your authorization to work in the country where you live.  (options: I am authorized to work in the country due to my nationality. | I am authorized to work in the country based on a valid work permit and do not need a company to sponsor my visa. | I am authorized to work in the country based on a valid work permit which needs to be sponsored by the company I work for. | I am not authorized to work in the country and need visa support.)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
+ ]
+}

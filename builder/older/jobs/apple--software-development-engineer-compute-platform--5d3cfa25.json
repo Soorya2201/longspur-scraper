@@ -1,0 +1,56 @@
+{
+ "job_id": "apple--software-development-engineer-compute-platform--5d3cfa25",
+ "date_folder": "older",
+ "key": "apple:200678571",
+ "company": "Apple",
+ "title": "Software Development Engineer, Compute Platform",
+ "url": "https://jobs.apple.com/en-us/details/200678571/software-development-engineer-compute-platform",
+ "job_status": "closed",
+ "section": "no_yoe",
+ "match_score": 80,
+ "priority_company": true,
+ "locations": [
+  "Seattle"
+ ],
+ "location_tier": "us_pay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "ated fields and 3+ years of experience or MS with 1+ years of experience or PhD",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c++",
+  "distributed systems",
+  "kubernetes",
+  "node.js",
+  "python",
+  "rest apis",
+  "time series"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-23T02:32:36Z",
+ "first_seen": "2026-10-28T16:47:06Z",
+ "job_description": "People at Apple don't just build products — they craft the kind of experience that has revolutionized entire industries. The diverse collection of our people and their ideas inspire innovation in everything we do. Imagine what you could do here! Join Apple, and help us leave the world better than we found it.\n\nThe Apple Services Engineering (ASE) team builds and provides systems and infrastructure that power Apple's services (such as iCloud, iTunes, Siri, and Maps). We are the foundation on which Apple's software developers build the products that our customers love. Our services have to scale globally, stay highly available, and \"just work.\" If you love designing, engineering and running systems and infrastructure that will help millions of customers, then this is the place for you!\n\nApple Services Engineering (ASE)'s Compute team is seeking a software engineer comfortable across data and systems to help our batch-focused compute platform make better decisions. The platform runs millions of jobs a day across tens of thousands of hosts and retains a detailed record of how each one behaved. You will turn that record into predictions, optimizations and services the platform can act on, improving both the efficiency of the fleet and the reliability of the workloads that run on it.\n\nThe work is end to end: you will explore the data, build and validate the model, take it to production, and demonstrate the gains on live clusters. The platform is technically deep, and a prediction only pays off if you understand the systems that will act on it.\nIn this role, you will develop, debug, and maintain data-driven features of a large-scale batch focussed compute platform. You will:\n\n* Own features end to end that turn job behavior into decisions the platform acts on — from the initial data analysis through the model or heuristic, the APIs, production serving, and the measurement that proves it worked\n* Implement your own changes across the stack, from platform services and control plane paths down to node-level resource limits and configuration\n* Design and run validation in production: shadow mode, staged rollouts, explicit success metrics, and a rollback plan\n* Have full ownership for the decisions your models make. When a prediction misbehaves, diagnose it, bound the impact, and help fix the system that trusted it\n* Write and review code, generate and review design documentation\n* Engage directly with customers and partner teams on their compute needs: understand their workloads, analyze cluster utilization and capacity, and turn that analysis into demand forecasts, node pool configuration and quota decisions that balance customer demand against fleet efficiency\n* Bring quantitative analysis to open questions across the team — sizing, planning and prioritization decisions where good data changes the answer\n* Participate in software qualifications and rollouts to production clusters\n* Participate in an on-call rotation where engineers respond to platform issues for same-day resolution\n* Work with a wide range of software and hardware engineering teams across Apple to support their workflows or integrate their technology into our platform\n* Hold yourself and others to a high quality standard expected of Apple products\nMinimum Qualifications\nStrong programming skills in a general-purpose language (Go, Python, C++, or similar), and demonstrated ability to design, debug, and test complex software systems\nWorking knowledge of distributed systems and operating system fundamentals\nExperience instrumenting large-scale infrastructure and analyzing the data it produces — reasoning quantitatively about how CPU, memory, I/O or network consumption behaves and how it scales — and turning that analysis into a decision or a measurable improvement in production\nComfort reasoning quantitatively about production data — distributions and tails, not just averages — and about the risk a wrong estimate creates for a running workload\nTrack record of owning a project from an ambiguous problem statement through production\nStrong communication and organizational skills, including the ability to work directly with customers and to make quantitative results legible and actionable for people who are not data specialists\nBS in Computer Science / related fields and 3+ years of experience or MS with 1+ years of experience or PhD\nPreferred Qualifications\nExperience building or operating a large-scale compute platform with responsibility for its capacity, efficiency, or performance\nExperience improving utilization on a production platform — right-sizing requests from historical usage, oversubscription, bin packing, co-locating batch alongside latency-sensitive work, or reclaiming unallocated capacity. Comparable work on Kubernetes VPA, on runtime or demand prediction feeding an HPC scheduler, or on an in-house equivalent is equally relevant\nExperience characterizing workloads at fleet scale, for example grouping jobs into behavioral classes or building the telemetry to do so\nExperience shipping a model or heuristic that made automated decisions in production, and owning the outcome\nExperience with forecasting, regression, or uncertainty estimation applied to operational time series\nExperience modelling how a system's resource consumption scales — for example projecting the network, storage or I/O demand created by growing a compute footprint — and using that to inform capacity or sizing decisions\nExperience with Kubernetes / Slurm or a comparable batch scheduling system",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://jobs.apple.com/en-us/details/200678571/software-development-engineer-compute-platform",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/older/resumes/apple--software-development-engineer-compute-platform--5d3cfa25.docx",
+ "output_status": "builder/older/status/apple--software-development-engineer-compute-platform--5d3cfa25.json",
+ "output_answers": "builder/older/answers/apple--software-development-engineer-compute-platform--5d3cfa25.json",
+ "output_cover_letter": "builder/older/cover_letters/apple--software-development-engineer-compute-platform--5d3cfa25.docx",
+ "job_link": "https://jobs.apple.com/en-us/details/200678571/software-development-engineer-compute-platform",
+ "apply_link": "https://jobs.apple.com/en-us/details/200678571/software-development-engineer-compute-platform",
+ "company_size": "large",
+ "company_size_basis": "FAANG+",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (FAANG+)",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}

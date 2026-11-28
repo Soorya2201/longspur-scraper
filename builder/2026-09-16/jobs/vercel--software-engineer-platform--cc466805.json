@@ -1,0 +1,158 @@
+{
+ "job_id": "vercel--software-engineer-platform--cc466805",
+ "date_folder": "2026-09-16",
+ "key": "greenhouse:6195280004",
+ "company": "Vercel",
+ "title": "Software Engineer, Platform",
+ "url": "https://job-boards.greenhouse.io/vercel/jobs/6195280004",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 78,
+ "priority_company": false,
+ "locations": [
+  "Hybrid - San Francisco, New York City",
+  "San Francisco, California, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "rust",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-09-16T17:48:47Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "About Vercel:\n\nVercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer experience.\n\nNow we're scaling our products for both agents and people to ship and run software, built in the open and trusted by OpenAI, PayPal, Ramp, Supreme, and millions of developers worldwide.\n\nAbout the role\n\nWe’re looking for a Software Engineer to join our Platform team. You will build the observability systems that give Vercel visibility into how we build, ship, and operate our systems. Core Platform owns Vercel’s reliability, resilience, and engineering velocity. We’re looking for engineers to create observability for everything from cost attribution to deployment velocity, alongside the logs, metrics, and traces necessary to optimize how Vercel builds its systems. This is a role with a wide breadth where we quickly develop critical systems and improve the entire Vercel code base. You will report to Eric Larson, Engineering Manager, Platform and will be located onsite, hybrid, or remote.\n\nIf you’re based within a pre-determined commuting distance of one of our offices (SF, NY, London, or Berlin), the role includes in-office anchor days on Monday, Tuesday, and Friday, even if the role is listed as remote. For location-specific details, please connect with our recruiting team.\n\nWhat you'll do\n\n• Design and build high-scale, internal observability systems (metrics, logs, and traces) that give engineering and the business visibility into Vercel's own infrastructure.\n\n• Build cost attribution and chargeback tooling so spend can be accurately mapped to the parts of the business driving it, reducing reliance on third-party tools like Datadog.\n\n• Partner with Backend and Platform teams to instrument services for compliance, auditing, and record-keeping requirements.\n\n• Evaluate, integrate, and help operate observability infrastructure across our existing vendors and the CNCF ecosystem.\n\n• Ship pragmatic, high-leverage visibility quickly that drives improvement in how we build, deploy, and operate our systems.\n\n• Work closely with Backend and Platform engineers to scale observability infrastructure to the throughput and cardinality of Vercel's full production traffic.\n\nWhat you need\n\n• Proficient in TypeScript, with backend/infrastructure experience.\n\n• Hands-on experience with Go, Rust, or Zig in production systems.\n\n• Experience with distributed computing systems at scale.\n\n• Experience with cloud infrastructure, including object storage.\n\n• Familiarity with observability tooling and concepts (Datadog, Grafana, New Relic, Splunk, or CNCF-based stacks such as Prometheus-compatible backends).\n\nBonus if you\n\n• Have contributed to or worked closely with CNCF observability projects.\n\n• Built, scaled, and improved internal developer platforms.\n\nBenefits & Compensation:\n\n• Competitive compensation package, including equity.\n\n• Inclusive Healthcare Package.\n\n• Learn and Grow - we provide mentorship and send you to events that help you build your network and skills.\n\n• Flexible Time Off.\n\n• We will provide you the gear you need to do your role, and a WFH budget for you to outfit your space as needed.\n\nThe San Francisco, CA base pay range for this role is $208,000-$312,000. Actual salary will be based on job-related skills, experience, and location. Compensation outside of San Francisco may be adjusted based on employee location. The total compensation package may include benefits, equity-based compensation, and eligibility for a company bonus or variable pay program depending on the role. Your recruiter can share more details during the hiring process.\n\nDisclosures:\n\n• Privacy: Please review our Job Applicant Privacy Policy for more information on how we handle your data.\n\n• Equal Opportunity: Vercel is committed to fostering and empowering an inclusive community within our organization. We do not discriminate on the basis of race, religion, color, gender expression or identity, sexual orientation, national origin, citizenship, age, marital status, veteran status, disability status, or any other characteristic protected by law. Vercel encourages everyone to apply for our available positions, even if they don't necessarily check every box on the job description.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6195280004",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Github",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 1,
+  "fetched_at": "2026-11-26T04:05:05Z"
+ },
+ "output_resume": "builder/2026-09-16/resumes/vercel--software-engineer-platform--cc466805.docx",
+ "output_status": "builder/2026-09-16/status/vercel--software-engineer-platform--cc466805.json",
+ "output_answers": "builder/2026-09-16/answers/vercel--software-engineer-platform--cc466805.json",
+ "output_cover_letter": "builder/2026-09-16/cover_letters/vercel--software-engineer-platform--cc466805.docx",
+ "job_link": "https://job-boards.greenhouse.io/vercel/jobs/6195280004",
+ "apply_link": "https://job-boards.greenhouse.io/vercel/jobs/6195280004",
+ "company_size": "mid",
+ "company_size_basis": "85 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (85 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, optional] Resume/CV",
+  "[PROFILE, required] Github",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "job_id": "liquid-ai--member-of-technical-staff-gpu-inference-engineer--1df11062",
+ "date_folder": "2026-11-19",
+ "key": "ashby:bc1f64c2-d0d0-495b-b70f-edf7bd520dd6",
+ "company": "Liquid AI",
+ "title": "Member of Technical Staff -  GPU Inference Engineer",
+ "url": "https://jobs.ashbyhq.com/liquid-ai/bc1f64c2-d0d0-495b-b70f-edf7bd520dd6",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 87,
+ "priority_company": true,
+ "locations": [
+  "San Francisco"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "cuda",
+  "evaluation",
+  "gpu",
+  "hugging face",
+  "llm",
+  "optimization",
+  "python",
+  "pytorch",
+  "rest apis",
+  "transformers",
+  "triton",
+  "vllm"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-19T19:40:29Z",
+ "first_seen": "2026-11-19T20:56:21Z",
+ "job_description": "Role: Member of Technical Staff - GPU Inference Engineer \nTeam: Research & Engineering \nLocation: San Francisco; Boston; Remote \nLocation Type: Hybrid \nEmployment Type: Full-time\n\n\n\n\nABOUT LIQUID AI\n\nSpun out of MIT CSAIL, we build general-purpose AI systems that run efficiently across deployment targets, from data center accelerators to on-device hardware, ensuring low latency, minimal memory usage, privacy, and reliability. We partner with enterprises across consumer electronics, automotive, life sciences, and financial services. We are scaling rapidly and need exceptional people to help us get there.\n\n\n\n\nTHE OPPORTUNITY\n\nGPU inference sits underneath much of how we build and ship models at Liquid. Evaluation runs, synthetic data generation, and our API service all depend on how fast and how cheaply we can serve Liquid Foundation Models on GPUs, and demand for that work is growing. You will join the small team that owns our GPU serving stack, built on vLLM and SGLang, and make it faster and cheaper to run.\n\n\n\nThis is a high-ownership role: you will be pointed at whichever inference bottleneck matters most and carry it from profiling to a benchmarked result. The work sits at the serving-framework level rather than in custom CUDA kernels, which is a separate role on the team.\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\nWe need someone who:\n\n - Reasons from first principles: Explains why a workload is slow before changing it, working from what the model and the GPU are actually doing rather than from framework defaults.\n\n - Picks up the next problem and owns it: Moves from evaluation throughput to data generation to API serving as priorities shift, and takes each one through to a measured result.\n\n - Makes other teams faster: Works directly with the researchers and engineers who depend on inference, and treats their throughput as the result that counts.\n   \n   \n\n\nTHE WORK\n\n - Own and improve our GPU serving stack on vLLM and SGLang, from configuration and scheduling choices to changes in the frameworks themselves\n\n - Speed up large-scale evaluation and synthetic data generation, and design the inference pipelines those workloads run on\n\n - Select, profile, and benchmark the inference engine behind our API service, and adapt the API layer around it\n\n - Integrate Liquid Foundation Models into vLLM, SGLang, and Hugging Face Transformers, and maintain those public integrations as models and frameworks change\n\n - Diagnose throughput and latency problems alongside the researchers and serving engineers who hit them\n\n\n\n\nEXPERIENCE & CAPABILITIES\n\nWhat you'll need:\n\n - Hands-on experience running LLM inference on GPUs with a serving framework such as vLLM or SGLang, beyond default configuration\n\n - First-principles understanding of LLM inference: the transformer forward pass, autoregressive decoding on a GPU, and the latency, throughput, and memory trade-offs that follow\n\n - Solid grasp of GPU fundamentals as they bear on inference. You do not need to have written CUDA kernels\n\n - Experience profiling and benchmarking inference workloads and acting on what the numbers show\n\n - Strong Python and PyTorch, and comfort reading and changing large open-source codebases\n\n\n\nHelpful, not required:\n\n - Merged contributions to vLLM, SGLang, or FlashInfer\n\n - Lower-level GPU optimization experience, such as CUDA or Triton kernels\n\n - Experience building high-throughput batch inference for evaluation or synthetic data generation\n   \n   \n\n\nWHAT SUCCESS LOOKS LIKE (YEAR ONE)\n\n - Evaluation and synthetic data generation run measurably faster and at lower cost per token on the same hardware, freeing GPU capacity for other work\n\n - The inference engine and configuration behind our API service are chosen on benchmark evidence, and have been profiled and tuned for latency and throughput\n\n - Liquid models run correctly and efficiently in the public serving frameworks and libraries our users rely on, including vLLM, SGLang, and Transformers\n   \n   \n\n\nWHAT WE OFFER\n\n - Problems standard stacks don't solve: Our hybrid architectures do not drop into off-the-shelf serving frameworks unchanged, and the inference you speed up feeds how every Liquid model is evaluated and trained. High ownership from day one.\n\n - Compensation & Equity: Competitive base salary plus equity, so you share in what we build. Final offers reflect skills, experience, and location.\n\n - Time Off: Unlimited PTO, plus company-wide Refill Days, long weekends when the whole company rests together.\n\n - Health & Wellbeing: Comprehensive health coverage, with details varying by location.\n\n - Paid Leave: Paid leave for pregnancy, parenting, medical needs, and caring for family.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/liquid-ai/bc1f64c2-d0d0-495b-b70f-edf7bd520dd6/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where are you currently located?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "San Francisco / Bay area",
+     "Boston metro area",
+     "Other US location (open to relocation)",
+     "Other US location (remote only)",
+     "Outside the US (open to relocation)",
+     "Outside the US (remote only)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you hear about Liquid AI?",
+    "required": false,
+    "type": "MultiValueSelect",
+    "options": [
+     "LinkedIn",
+     "Twitter/X",
+     "Hugging Face ",
+     "Research Paper",
+     "Referral",
+     "Recruiter",
+     "Other"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-11-26T21:55:27Z"
+ },
+ "output_resume": "builder/2026-11-19/resumes/liquid-ai--member-of-technical-staff-gpu-inference-engineer--1df11062.docx",
+ "output_status": "builder/2026-11-19/status/liquid-ai--member-of-technical-staff-gpu-inference-engineer--1df11062.json",
+ "output_answers": "builder/2026-11-19/answers/liquid-ai--member-of-technical-staff-gpu-inference-engineer--1df11062.json",
+ "output_cover_letter": "builder/2026-11-19/cover_letters/liquid-ai--member-of-technical-staff-gpu-inference-engineer--1df11062.docx",
+ "job_link": "https://jobs.ashbyhq.com/liquid-ai/bc1f64c2-d0d0-495b-b70f-edf7bd520dd6",
+ "apply_link": "https://jobs.ashbyhq.com/liquid-ai/bc1f64c2-d0d0-495b-b70f-edf7bd520dd6/application",
+ "company_size": "small",
+ "company_size_basis": "27 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (27 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Where are you currently located?  (options: San Francisco / Bay area | Boston metro area | Other US location (open to relocation) | Other US location (remote only) | Outside the US (open to relocation) | Outside the US (remote only))",
+  "[ANSWER, optional] How did you hear about Liquid AI?  (options: LinkedIn | Twitter/X | Hugging Face  | Research Paper | Referral | Recruiter | Other)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Resume"
+ ]
+}

@@ -1,0 +1,217 @@
+# Longspur search profile: what counts as "my kind of job".
+# Edit freely. Every run re-reads this file.
+
+# Day boundaries for the README's per-day tables.
+timezone: America/Los_Angeles
+
+locations:
+  # Bay Area roles always pass. Other California roles pass when include_rest_of_california is on.
+  include_rest_of_california: true
+  # Texas roles (Austin, Dallas-Fort Worth, Houston, San Antonio, ...). Shown with 🤠.
+  include_texas: true
+  # Fully-remote US roles (no California office listed). Shown with 🌐, mixed into the same per-day tables.
+  include_remote_us: true
+  # 💵 Anywhere else in the US when the pay is high. A role outside CA / TX / remote-US is kept when its posted
+  # pay range reaches min_salary (top of the range, annual base), or, with assume_faang, when the company is
+  # FAANG+ (their new-grad pay clears it even where no range is posted). FAANG+ career sites are crawled US-wide.
+  us_high_pay:
+    enabled: true
+    min_salary: 100000
+    assume_faang: true
+  # 🗽 Anywhere else in the US when the posting says it is for new grads: the title or description names new /
+  # recent / university / college grads, "early career", "class of 2027" or "2027 start", or Simplify's New-Grad
+  # board lists it. "Junior", "Engineer I" or "entry level" alone don't count. Logic: longspur/locations.py.
+  us_new_grad:
+    enabled: true
+
+# 🛂 Work authorization (F-1 / OPT): drop a role whose description requires U.S. citizenship, "U.S. person" status
+# (ITAR/EAR), a green card or a security clearance, or says it will not sponsor a visa now or in the future.
+# Roles that don't mention it stay in. Logic: longspur/workauth.py.
+work_authorization:
+  # true: hide roles that won't sponsor / need US citizenship, a green card, US-person status or a clearance
+  # (from the posting, Simplify, the title, or a companies.yaml `sponsorship: none` policy such as IBM's), for
+  # new and existing jobs. false: show them marked 🛑 with the quote. ❗ (a mention without a clear no) shows either way.
+  exclude_restricted: true
+
+roles:
+  # A title has to match at least one family to be considered.
+  # Regexes, matched case-insensitively against the job title.
+  families:
+    software: '\b(software|swe|sde|backend|back[- ]end|frontend|front[- ]end|full[- ]?stack|mobile|ios|android|platform|infrastructure|distributed systems|developer|devops|site reliability|sre|cloud|product engineer|forward[- ]deployed|founding engineer|member of (the )?technical staff|mts|compiler|software systems engineer|security engineer|tools engineer|web engineer|api engineer|embedded software|firmware|performance (tools|modeling|engineer\w*)|build (and release )?engineer|kernel|(device|gpu|graphics) drivers?|internal acceleration|core engineering)\b'
+    ai_ml: '\b(machine learning|ml|ai|a\.i\.|artificial intelligence|deep learning|llm|genai|generative|nlp|natural language|computer vision|perception|robotics|autonomy|applied scientist|research engineer|research scientist|inference|foundation model|multimodal|speech|recommend\w*|ranking|search)\b'
+    data: '\b(data scientist|data science|data engineer|analytics engineer|machine learning scientist|decision scientist|data platform)\b'
+    quant: '\b(quant|quantitative)\b'
+    # Analyst roles (added 2026-11-23): data / business / BI / product / systems / operations / risk analysts and analytics titles.
+    analyst: '\b(analyst|analytics|business intelligence|bi (developer|engineer)|insights)\b'
+    # Scientific computing / HPC / imaging roles (e.g. Viridien's Seismic Imaging Analyst, HPC Jr Linux IT Specialist).
+    scientific: '\b(hpc|high[- ]performance computing|scientific (software|computing|programmer|developer)|research software|computational (scientist|engineer)|seismic imaging|imaging (analyst|scientist|geophysicist)|geophysical data)\b'
+
+  # Titles that match a family but are not engineering roles you want.
+  exclude: '\b(sales|business development|seo|search strategy|account (executive|manager)|solutions? (engineer|consultant|architect)|customer (engineer|success)|support engineer|technical support|recruit\w*|sourcer|marketing|counsel|attorney|paralegal|legal|accountant|payroll|technician|mechanic|nurse|physician|clinical|pharmac\w*|warehouse|(?<!kernel )(?<!device )(?<!gpu )(?<!graphics )driver(?!s? (software|engineer|developer|development))|facilities|construction|civil|mechanical|manufacturing|supply chain|procurement|buyer|test operator|assembler|hvac|electrician|program manager|project manager|product manager|product designer|designer|copywriter|writer|editor|executive assistant|administrative|receptionist|teacher|tutor|annotator|labeler|operator|grants?|hr|human resources|rater|trainer \(|ai trainer|data annotator|cook|chef|barista|speech[- ](therap\w*|patholog\w*|language)|process engineer|fabrication|metrology|it systems|help ?desk|referrals?|expression of interest|eoi|talent (pool|community|network)|general application|future opportunit\w*)\b'
+
+  # Seniority / non-full-time titles that are always dropped.
+  seniority_exclude: '\b(senior|intermediate|mid[- ]level|sr\.?|staff|principal|lead|leader|manager|director|head|vp|vice president|chief|architect|distinguished|fellow|expert|specialist ii|(ii|iii|iv|v)|(engineer|scientist|developer|swe|sde)\s*[2-5]|l[4-9]|level [2-9]|e[4-9]|ic[3-6])\b'
+  intern_exclude: '\b(intern|interns|internships?|co-?op|apprentice\w*|summer 20\d\d|fall 20\d\d|spring 20\d\d|winter 20\d\d|student researcher|working student|werkstudent|part[- ]time|contract(or)?|temporary|seasonal)\b'
+  # 💼 Internships (added 2026-11-24): kept, in their own README section, because an internship after the May 2027
+  # graduation can convert to a full-time offer. Dropped only when the posting says the intern must go back to
+  # school afterwards (or graduate after 2027). Set include: false to drop every internship again.
+  internships:
+    include: true
+    titles: '\b(intern|interns|internships?|co-?op|summer 20\d\d|fall 20\d\d|spring 20\d\d|winter 20\d\d)\b'
+    return_to_school: '(return(ing)?|go(ing)? back) to (school|campus|your (studies|university|program|degree)|(the|your) (university|academic program))|returning (student|to (school|university|college|your studies))|continu(e|ing) (your |their )?(studies|education|enrollment|degree program) (after|following|upon completion of) (the|this) internship|(at least )?one (more |additional )?(semester|quarter|term|year) (of (school|study|coursework) )?remaining (after|following|upon)|enrolled (in|at) [^.]{0,60}(following|after|upon completion of) the internship|(graduat\w*|degree completion)[^.]{0,40}(december|winter|fall|spring|summer|may|june)? ?20(2[89]|3\d)'
+
+# Companies never shown anywhere (README, lists, Discord), from any source incl. Simplify/speedrun.
+# Matched by name prefix, so "TikTok" also drops "TikTok Shop" etc.
+exclude_companies: [TikTok, ByteDance]
+
+# 🔥 FAANG+: on the same posting day these companies are listed first. Matched by name prefix
+# ("Amazon" also covers "Amazon Web Services").
+faang: [Meta, Apple, Amazon, Netflix, Google, Microsoft, NVIDIA, OpenAI, Anthropic]
+
+scoring:
+  # Phrases that describe the jobs you want most. A title containing one of these gets a bonus.
+  target_titles:
+    - machine learning engineer
+    - ml engineer
+    - ai engineer
+    - applied scientist
+    - research engineer
+    - software engineer
+    - data scientist
+    - data engineer
+    - business analytics
+    - data analyst
+    - analytics
+    - member of technical staff
+    - forward deployed
+    - founding engineer
+    - founding ml
+    - research scientist
+    - backend engineer
+    - full stack
+    - full-stack
+    - frontend engineer
+    - software developer
+    - systems engineer
+    - platform engineer
+    - infrastructure engineer
+    - devops
+    - security engineer
+    - cloud engineer
+    - algorithm engineer
+    - compiler engineer
+    - performance engineer
+    - product engineer
+    - ai resident
+    - applied research
+    - application developer
+    - software development engineer
+    - firmware
+    - validation engineer
+    - integration engineer
+    - quantitative
+    - optimization engineer
+    - developer
+    - llm
+    - inference
+  # Used only until a resume is dropped into resume/. Then skills are read from the resume.
+  fallback_skills: [python, pytorch, machine learning, deep learning, llm, transformers, nlp, computer vision, sql, docker, kubernetes, aws, c++, distributed systems, data pipelines, git, linux, rest apis, react, typescript]
+  # 🟢 = top `top_percent`% of open roles by match score, 🟡 = up to `good_percent`%.
+  # The fixed thresholds below are floors (a job needs at least this score to get the color).
+  top_percent: 10
+  good_percent: 30
+  top_threshold: 70
+  good_threshold: 55
+  priority_picks: 25
+
+limits:
+  # Firecrawl: the credits are paced over the billing period read from the API (longspur/sources/firecrawl.py);
+  # this renewal day of the month is only the fallback when the API doesn't say.
+  firecrawl_reset_day: 4
+  # Max job descriptions fetched per run for Simplify listings (the rest are fetched on later runs).
+  simplify_description_budget: 600
+  # Application forms (questions + cover-letter flag) fetched per run for jobs not yet cached.
+  application_question_budget: 300
+  # Max detail pages fetched per run for each crawler that needs per-job detail calls.
+  detail_budget_per_company: 500
+  # Ignore postings older than this many days.
+  max_age_days: 120
+  # A posting missing from N successful scans in a row is marked closed.
+  close_after_misses: 2
+  # README only shows roles posted within this many days. Older open roles live in lists/*.md,
+  # and every role ever found is kept in data/all_jobs.csv.
+  readme_max_age_days: 10
+  # Workday rate-limits an IP that asks too much at once (250-360 of ~390 tenants got 429 per scan in Nov 2026).
+  # Each Workday company is refreshed once every workday_every_hours; in between its last good result is reused.
+  # A scan refreshes at most workday_per_scan of them: never-fetched / failed-last-time first, then FAANG+ and
+  # 🎯 priority (NVIDIA, Adobe, ...), then the stalest.
+  workday_every_hours: 24
+  workday_per_scan: 40        # scans run hourly: 24 x 40 covers ~390 tenants a day with room for retries
+  workday_max_minutes: 12     # no new Workday refresh starts after this; the rest wait for the next scan
+  workday_workers: 3          # companies refreshing at once (they share the Workday lane below)
+  workday_concurrency: 2      # Workday requests in flight at once per Workday shard (wd1, wd5, ...)
+  workday_min_gap: 0.6        # seconds between Workday requests on a shard
+  workday_slow_shards: {wd3: 2.0, wd103: 2.0}   # shards that rate-limit hardest: one request at a time, this gap
+  workday_429_waits: [15, 40] # seconds to wait after a 429 before retrying; then that company is skipped this scan
+  workday_429_waits_ci: []    # on GitHub Actions: no waiting (Workday refuses its IPs; the Mac refreshes twice a day)
+  workday_shard_rest_after_ci: 3  # on GitHub: after 3 refusals in a row on a shard, leave the rest of it to the Mac
+  # Max rows per day table in the README's 🗂️ New Openings by Day.
+  readme_rows_per_day: 150
+  # Rows shown per README section (within the age window).
+  readme_rows_per_section: 200
+
+notify:
+  # Discord alerts for jobs first seen in a scan. Needs the DISCORD_WEBHOOK_URL repo secret.
+  buckets: [masters, grad, no_yoe, intern]   # drop no_yoe / intern here if alerts get noisy
+  min_score: 0                       # e.g. 55 = only 🟡/🟢 matches
+  priority_only: false               # true = only 🎯 priority companies
+  max_per_run: 40
+
+cover_letter:
+  # cover_letter_needed = "yes" when the form requires one, or the company is mid-size or large.
+  # Size comes from open roles on the company's own careers board (FAANG+ and companies on enterprise
+  # hiring systems such as Workday/Oracle/Eightfold count as large).
+  mid_min_open_roles: 50
+  large_min_open_roles: 200
+
+# Weekly market report (longspur/weekly.py, every Sunday morning).
+analysis:
+  # Also record entry-level roles elsewhere in the US (Greenhouse / Lever / Ashby boards) as a
+  # comparison pool. They are never shown in the README.
+  market_pool: true
+  # Segments analysed separately (always market-wide = CA/TX + US-wide, with each pool shown side by side).
+  # A posting belongs to a segment if its role family is listed OR its title matches `titles`.
+  # Role families: ML / AI · Robotics / autonomy · Embedded / hardware · Infra / cloud / SRE · Data · Security ·
+  # Frontend / mobile · Systems / networking · Quant / trading · Scientific / HPC · Forward-deployed / solutions ·
+  # Software (general / backend / full-stack)
+  segments:
+    All roles:
+      all: true
+    AI/ML & inference:
+      families: [ML / AI]
+      titles: '\b(inference|serving|model (optimization|performance|efficiency)|ml (infra|infrastructure|systems|platform)|ai infra\w*|gpu)\b'
+    SDE / FDE:
+      families: [Software (general / backend / full-stack), Forward-deployed / solutions, Frontend / mobile, Infra / cloud / SRE, Systems / networking]
+      titles: '\b(forward[- ]deployed|fde|sde)\b'
+
+# 🔭 Board sweep: crawl every Greenhouse / Ashby board we can find that isn't in companies.yaml,
+# and add the roles no other source has. Swept roles must have an engineering title and a clear
+# entry-level signal (new grad / Master's wording, "0-1 years" stated, or a junior title like
+# "Software Engineer I"); "no years mentioned" alone isn't enough for companies nobody curated.
+sweep:
+  enabled: true
+  refresh_days: 7        # how often the board list is rebuilt (data/boards/registry.json)
+  workers: 16
+  common_crawl: true     # best effort; skipped when its index API is down
+  # Web searches that find new boards (Firecrawl, ~10 credits each, once per refresh).
+  # Empty the list to turn searching off.
+  search_limit: 50
+  search_queries:
+    - 'site:jobs.ashbyhq.com "new grad" software engineer'
+    - 'site:jobs.ashbyhq.com "early career" engineer California'
+    - 'site:jobs.ashbyhq.com "software engineer" Austin OR Dallas OR Houston'
+    - 'site:job-boards.greenhouse.io "new grad" software engineer'
+    - 'site:job-boards.greenhouse.io "software engineer I" California'
+    - 'site:job-boards.greenhouse.io "machine learning engineer" "new grad" OR "university grad"'
+    - 'site:job-boards.greenhouse.io "entry level" software engineer Texas'
+    - 'site:jobs.ashbyhq.com "machine learning" "new grad" OR "university"'

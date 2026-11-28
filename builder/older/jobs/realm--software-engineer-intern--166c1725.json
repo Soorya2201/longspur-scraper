@@ -1,0 +1,167 @@
+{
+ "job_id": "realm--software-engineer-intern--166c1725",
+ "date_folder": "older",
+ "key": "ashby:a8a2f78e-1c28-4b52-a77a-c2b2ad9b7a8a",
+ "company": "Realm",
+ "title": "Software Engineer - Intern",
+ "url": "https://jobs.ashbyhq.com/realmalliance/a8a2f78e-1c28-4b52-a77a-c2b2ad9b7a8a",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 76,
+ "priority_company": false,
+ "locations": [
+  "Remote"
+ ],
+ "location_tier": "remote_us",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "algorithms",
+  "aws",
+  "backend",
+  "ci/cd",
+  "computer vision",
+  "kubernetes",
+  "llm",
+  "system design",
+  "tensorflow",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-26T16:12:00Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "COMPANY OVERVIEW\n\nRealm http://realmalliance.com builds AI for the mining industry. We integrate with existing mine infrastructure — cameras, SCADA systems, drones, and data repositories — to predict equipment failures, detect unsafe behaviors, and optimize operations. Our platform deploys intelligence in various ways to improve productivity and safety — monitoring PPE compliance via computer vision, optimizing froth flotation processes, analyzing longwall shearer performance, tracking MSHA citation patterns, and more.\n\nOur founders started their careers at Palantir before going on to build Blend Labs (publicly traded fintech, founded as CTO) and Even (acquired by Walmart). Our leadership team brings experience from Uber, Metropolis, and other high-bar organizations. We're a small, senior team that ships daily to production mines.\n\nAI isn't just our product — it's how we build. We're an AI-first engineering team that uses the latest models and tooling throughout our development process, moving faster and at higher quality than traditional teams our size.\n\nOur culture values high agency, deep ownership, collaboration, and autonomy across a fully remote workforce. Teams here move quickly and make meaningful contributions to a product that shapes global industrial outcomes.\n\n\nWHAT YOU'LL DO\n\nAs an intern at Realm, you'll work alongside full-time engineers on real features that run at active mine sites - not toy projects or internal tooling.\n\n - Contribute to our TypeScript backend serving real-time mining operations data\n\n - Build and ship features end-to-end\n\n - Work on applied AI features using LLMs (Claude, GPT, Gemini) for intelligent analysis and automation\n\n - Contribute to computer vision pipelines leveraging LLMs and services like AWS Rekognition and TensorFlow\n\n - Deploy code to production via Kubernetes with CI/CD\n\n - Interact directly with users and translate real-world operational challenges into features\n\n - Work closely with our CEO -- former CTO and Cofounder of Blend Labs -- and a senior engineering team invested in your growth\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\nMust-Have Qualifications\n\n - Currently a Junior or Senior pursuing a BS in Computer Science or a related field\n\n - Strong CS fundamentals - data structures, algorithms, and system design\n\n - Proficiency with agentic coding tools (Claude Code, Codex, or Cursor)\n\n - Comfort working across the stack, you don't need to be an expert in everything, but you're willing to figure things out\n\nNice-to-Have Qualifications\n\n - Prior internship or project experience in a production codebase\n\n - TypeScript experience\n\n - AI or computer vision experience\n\n\n\n\n\nINTERVIEW PROCESS\n\n 1. Engineering quiz (async, ~60 min) — 8-question code reading and analysis assessment. No trick questions — we're testing how you think about real code.\n\n 2. Live coding interviews — Algorithmic problem solving and a simulated development task.\n\n 3. Behavioral interview with senior leadership — Culture fit, working style, and past experience.\n\n\n\n\nWHY REALM?\n\n - Work on mission-critical problems at the intersection of AI, security, and global infrastructure\n\n - Competitive paid internship compensation\n\n - Real ownership: your code ships to production mines\n\n - Direct mentorship from a senior engineering team with deep startup and industry experience\n\n - Dynamic, remote work environment with global reach\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/realmalliance/a8a2f78e-1c28-4b52-a77a-c2b2ad9b7a8a/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you hear about Realm?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "In 2-3 sentences, describe a specific project from your resume and your exact role in it.",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently pursuing a Bachelor's or Master's degree?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What year are you currently in?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Sophomore",
+     "Junior",
+     "Senior",
+     "1st-year Master's",
+     "2nd-year Master's"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in United States without sponsorship?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now or in the future require sponsorship for employment visa status to work in the United States?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "No, I do not require sponsorship now or in the future",
+     "No, I do not require sponsorship now, but may require it in the future ",
+     "Yes, I currently hold a visa status that would require a transfer to a new employer",
+     "Yes, I would require new sponsorship "
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Anything else you'd like us to know?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-11-24T16:33:57Z"
+ },
+ "output_resume": "builder/older/resumes/realm--software-engineer-intern--166c1725.docx",
+ "output_status": "builder/older/status/realm--software-engineer-intern--166c1725.json",
+ "output_answers": "builder/older/answers/realm--software-engineer-intern--166c1725.json",
+ "output_cover_letter": "builder/older/cover_letters/realm--software-engineer-intern--166c1725.docx",
+ "job_link": "https://jobs.ashbyhq.com/realmalliance/a8a2f78e-1c28-4b52-a77a-c2b2ad9b7a8a",
+ "apply_link": "https://jobs.ashbyhq.com/realmalliance/a8a2f78e-1c28-4b52-a77a-c2b2ad9b7a8a/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] How did you hear about Realm?",
+  "[ANSWER, optional] In 2-3 sentences, describe a specific project from your resume and your exact role in it.",
+  "[ANSWER, required] Are you currently pursuing a Bachelor's or Master's degree?",
+  "[ANSWER, required] What year are you currently in?  (options: Sophomore | Junior | Senior | 1st-year Master's | 2nd-year Master's)",
+  "[ANSWER, required] Are you legally authorized to work in United States without sponsorship?",
+  "[ANSWER, required] Do you now or in the future require sponsorship for employment visa status to work in the United States?  (options: No, I do not require sponsorship now or in the future | No, I do not require sponsorship now, but may require it in the future  | Yes, I currently hold a visa status that would require a transfer to a new employer | Yes, I would require new sponsorship )",
+  "[ANSWER, optional] Anything else you'd like us to know?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn Profile URL",
+  "[PROFILE, required] Location"
+ ]
+}

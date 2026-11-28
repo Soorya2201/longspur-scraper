@@ -1,0 +1,175 @@
+{
+ "job_id": "mistral-ai--ai-scientist--dab7c588",
+ "date_folder": "older",
+ "key": "ashby:9fc579c8-784c-4b91-bcd0-392f35d13100",
+ "company": "Mistral AI",
+ "title": "AI Scientist",
+ "url": "https://jobs.ashbyhq.com/mistral.ai/9fc579c8-784c-4b91-bcd0-392f35d13100",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 70,
+ "priority_company": true,
+ "locations": [
+  "Palo Alto",
+  "San Francisco",
+  "Palo Alto, California",
+  "New York"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "distributed systems",
+  "fine-tuning",
+  "full stack",
+  "java",
+  "jax",
+  "kubernetes",
+  "llm",
+  "machine learning",
+  "mlops",
+  "nlp",
+  "python",
+  "pytorch"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-07-03T13:03:22Z",
+ "first_seen": "2026-10-05T21:56:58Z",
+ "job_description": "ABOUT MISTRAL\n\nMistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms.\n\nWe are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited.\n\n\n\n\nTHE ROLE\n\nAs an AI Scientist,  you will research and develop novel methods to advance the capabilities of large language models. This role exists to push the boundaries of what AI can achieve, enabling Mistral to deliver systems that transform how businesses operate and integrate into daily life.\n\nYou will join a team of engineers and scientists focused on building tooling and infrastructure to train, evaluate, and analyse AI models at scale. Your work will span multiple use cases and modalities, from reasoning and code generation to text, image, and speech processing.\n\nThe impact of this role is far-reaching, as you will collaborate cross-functionally to ship AI systems that have real-world applications and open-source frontier models for global benefit.\n\n\n\n\n\nWHAT YOU WILL DO\n\n - Research and develop innovative methods to advance the frontier of large language models.\n\n - Build tooling and infrastructure to enable large-scale training, evaluation, and analysis of AI models.\n\n - Collaborate with scientists, engineers, and product teams to deploy AI systems with tangible real-world impact.\n\n - Design and implement solutions that address complex challenges in AI model development and deployment.\n\n - Contribute to the open-source community by releasing cutting-edge models and tools.\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\n - A strong publication record in a relevant scientific domain, such as machine learning or natural language processing.\n\n - High proficiency as a software engineer in at least one programming language, such as Python, Rust, Go, or Java.\n\n - Hands-on experience with AI frameworks like PyTorch or JAX, or distributed systems such as Ray or Kubernetes.\n\n - A self-starter mindset, with the autonomy to drive projects forward and the ability to work effectively in a team.\n\n - Experience with training large transformer models in a distributed manner.\n\n - Familiarity with the full MLOps stack, including fine-tuning, evaluation, and deployment.\n\n - Experience with audio or speech processing, including input/output and NLP.\n\n \n\n\n\n\nWHAT WE OFFER\n\nWe offer a comprehensive benefits package designed to support your well-being, growth, and work-life balance. Benefits vary by country and may include healthcare coverage, parental leave, retirement plans, relocation support, wellness programs, meal and transportation allowances, and other location-specific perks.\n\nFor the most up-to-date details on benefits available in your location, please refer to our Benefits page https://app.notion.com/p/mistralai/Benefits-at-Mistral-36e6ba59a7fe836b93dd01737fcc27ef?source=copy_link.\n\n\n\n\nPRIVACY POLICY\n\nYour privacy matters to us. You can learn more about how we handle your personal data in our Applicant Privacy Policy https://legal.mistral.ai/terms/applicant-privacy-policy.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/mistral.ai/9fc579c8-784c-4b91-bcd0-392f35d13100/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Location",
+    "required": false,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Google Scholar",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How many years of professional experience do you have after Academia?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "0-3",
+     "3-6",
+     "6-8",
+     "8+"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Broadly speaking, what is your area of expertise?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Agents",
+     "Coding Agents",
+     "Multimodal - video/image/OCR",
+     "Multimodal - audio",
+     "Pretraining",
+     "Safety",
+     "Reasoning/ Reinforcement Learning",
+     "Multilinguality",
+     "Others"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have a PhD?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Google Scholar/ORCID profile or a summary of your publications if applicable",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-11-26T11:16:13Z"
+ },
+ "output_resume": "builder/older/resumes/mistral-ai--ai-scientist--dab7c588.docx",
+ "output_status": "builder/older/status/mistral-ai--ai-scientist--dab7c588.json",
+ "output_answers": "builder/older/answers/mistral-ai--ai-scientist--dab7c588.json",
+ "output_cover_letter": "builder/older/cover_letters/mistral-ai--ai-scientist--dab7c588.docx",
+ "job_link": "https://jobs.ashbyhq.com/mistral.ai/9fc579c8-784c-4b91-bcd0-392f35d13100",
+ "apply_link": "https://jobs.ashbyhq.com/mistral.ai/9fc579c8-784c-4b91-bcd0-392f35d13100/application",
+ "company_size": "large",
+ "company_size_basis": "268 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (268 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Google Scholar",
+  "[ANSWER, required] How many years of professional experience do you have after Academia?  (options: 0-3 | 3-6 | 6-8 | 8+)",
+  "[ANSWER, required] Broadly speaking, what is your area of expertise?  (options: Agents | Coding Agents | Multimodal - video/image/OCR | Multimodal - audio | Pretraining | Safety | Reasoning/ Reinforcement Learning | Multilinguality | Others)",
+  "[ANSWER, required] Do you have a PhD?",
+  "[ANSWER, optional] Google Scholar/ORCID profile or a summary of your publications if applicable",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, optional] Resume",
+  "[PROFILE, optional] Current Location",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] GitHub"
+ ]
+}

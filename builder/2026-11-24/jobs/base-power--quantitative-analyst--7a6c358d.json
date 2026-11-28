@@ -1,0 +1,180 @@
+{
+ "job_id": "base-power--quantitative-analyst--7a6c358d",
+ "date_folder": "2026-11-24",
+ "key": "ashby:d8f62c73-d754-411e-b30f-99f856659906",
+ "company": "Base Power",
+ "title": "Quantitative Analyst",
+ "url": "https://jobs.ashbyhq.com/base-power/d8f62c73-d754-411e-b30f-99f856659906",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 76,
+ "priority_company": false,
+ "locations": [
+  "Austin, TX",
+  "Austin, Texas"
+ ],
+ "location_tier": "tx",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "machine learning",
+  "pandas",
+  "python",
+  "sql",
+  "statistics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-25T02:15:16Z",
+ "first_seen": "2026-10-15T04:47:12Z",
+ "job_description": "ABOUT BASE\n\nBase is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system. We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time.\n\n\n\n\nABOUT THE ROLE\n\n\nABOUT THE ROLE\n\nQuant Analysts build and improve the models that drive Base’s Trading & Risk platform - the system that spans our distributed fleet of batteries and the households we serve. You’ll own the price models that tell Base where value exists in wholesale markets like ERCOT and PJM, and the hedging strategy that turns that analysis into a plan for managing Base’s risk.\n\nThis is a mid-to-senior role that combines quantitative analysis, software engineering, and energy market expertise. Base has a price model for ERCOT that provides the foundation for future improvements. You’ll extend that work to PJM, sharpen how Base captures grid congestion, and use what you build to shape Base’s hedging strategy there.\n\n\n\n\nWHAT YOU’LL DO\n\n - Improve Base’s price distributions by capturing grid congestion effects, like midday price excursions regularly seen, that our current models miss\n\n - Build a price model for PJM, so Base can track risk and make hedging decisions there as well as it already does in ERCOT\n\n - Build a hedging strategy for PJM, using the models you build to decide what that strategy should be\n\n\n\n\nWHAT YOU’LL BRING\n\n - Energy markets and domain knowledge: you understand wholesale energy market operations like ERCOT, including real-time arbitrage, ancillary services, and capacity, along with unit commitment, economic dispatch, and production cost modeling\n\n - Coding and SQL: you build models in Python (or another language) and pull your own data with SQL, and you can work through a model independently\n\n - Statistics and machine learning: You understand the bias-variance tradeoff, train/validation/test evaluation, and loss functions for categorical and continuous targets, and you’re deeply familiar with at least one statistical subfield, like extreme value theory, information theory, or stochastic processes. You’ve deployed models to production with versioning and maintenance, scaled training beyond a single machine, and know Python, pandas, and visualization libraries well.\n\n\n\n\nABOUT THE TEAM\n\nBase’s Risk & Trading team turns the grid-service capability of our distributed battery fleet into revenue. That means building and defending the models that decide which markets and products Base participates in, from real-time arbitrage to multi-year distribution deals. The team’s calls carry real weight — a mis-modeled coincident peak or an unvetted market opinion shows up directly in Base’s book. You’ll work alongside traders, market operations engineers, and policy leads who bring the same rigor to distribution-scale energy that a trading desk brings to wholesale power.\n\n\n\nPlease note: Base is a startup, which means priorities shift and evolve quickly. Your role may expand or change based on the needs of the business at any given time, so the responsibilities listed may not be exhaustive.\n\n\n\n\nOUR VALUES\n\n - First Principles Thinking: Question assumptions. Principles > rules.\n\n - Operate at Base Pace: Focus on what matters, act quickly, and learn by doing.\n\n - Give & Get Feedback: Be direct, be humble, and maintain a growth mindset.\n\n - Everyone’s an Owner: Follow through on commitments and own results.\n\n - Strong Opinions, Loosely Held: Drive clarity and make calls with imperfect information.\n\n - Committed to the Mission: Rebuilding the grid is a big challenge. We work hard because we care deeply about the impact we’re creating. We work in-person. It’s not a 9-to-5. We are all-in.\n\n - Fun & Optimism Coexist with Grit: Collaboration and celebration coincide with the intensity of building real things.\n   \n   \n\n\nDO THE BEST WORK OF YOUR LIFE AT BASE.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/base-power/d8f62c73-d754-411e-b30f-99f856659906/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Tell us why you're a good fit for this position.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This role is fully in-office, five days a week. Are you able to meet this requirement, and/or are you open to relocating to meet this requirement?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your earliest available start date?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the U.S.?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I am a U.S. citizen or permanent resident (Green Card holder)",
+     "I currently hold an H-1B visa and would need a transfer to Base",
+     "I hold a TN visa and can work for Base with a new employer petition, or I am a Canadian Citizen eligible for a TN1A visa under the USCMA",
+     "I am an Australian citizen and eligible for an E-3 visa",
+     "I currently hold OPT and will require H-1B sponsorship in the future",
+     "I currently hold STEM OPT and will require H-1B sponsorship in the future",
+     "I am authorized to work in the U.S. under CPT (Curricular Practical Training) for the duration of my academic program",
+     "I require initial H-1B sponsorship to work for Base now",
+     "I require another type of visa sponsorship to work for Base now",
+     "I am not currently authorized to work in the U.S."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about Base Power Company?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Base Power Company website",
+     "LinkedIn",
+     "Job Board (e.g., Indeed, Built In, AngelList, Handshake, 12Twenty, etc.)",
+     "Base employee or recruiter",
+     "Referral (friend, peer, professor, etc.)",
+     "Career fair or on-campus event",
+     "Social media (e.g., Instagram, Twitter, TikTok)",
+     "News article, podcast, or media mention",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you were referred to Base, please share the name of your referrer.",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-26T11:15:47Z"
+ },
+ "output_resume": "builder/2026-11-24/resumes/base-power--quantitative-analyst--7a6c358d.docx",
+ "output_status": "builder/2026-11-24/status/base-power--quantitative-analyst--7a6c358d.json",
+ "output_answers": "builder/2026-11-24/answers/base-power--quantitative-analyst--7a6c358d.json",
+ "output_cover_letter": "builder/2026-11-24/cover_letters/base-power--quantitative-analyst--7a6c358d.docx",
+ "job_link": "https://jobs.ashbyhq.com/base-power/d8f62c73-d754-411e-b30f-99f856659906",
+ "apply_link": "https://jobs.ashbyhq.com/base-power/d8f62c73-d754-411e-b30f-99f856659906/application",
+ "company_size": "mid",
+ "company_size_basis": "199 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (199 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Tell us why you're a good fit for this position.",
+  "[ANSWER, required] This role is fully in-office, five days a week. Are you able to meet this requirement, and/or are you open to relocating to meet this requirement?",
+  "[ANSWER, required] What is your earliest available start date?",
+  "[ANSWER, required] Are you legally authorized to work in the U.S.?  (options: I am a U.S. citizen or permanent resident (Green Card holder) | I currently hold an H-1B visa and would need a transfer to Base | I hold a TN visa and can work for Base with a new employer petition, or I am a Canadian Citizen eligible for a TN1A visa under the USCMA | I am an Australian citizen and eligible for an E-3 visa | I currently hold OPT and will require H-1B sponsorship in the future | I currently hold STEM OPT and will require H-1B sponsorship in the future | I am authorized to work in the U.S. under CPT (Curricular Practical Training) for the duration of my academic program | I require initial H-1B sponsorship to work for Base now | I require another type of visa sponsorship to work for Base now | I am not currently authorized to work in the U.S.)",
+  "[ANSWER, required] How did you hear about Base Power Company?  (options: Base Power Company website | LinkedIn | Job Board (e.g., Indeed, Built In, AngelList, Handshake, 12Twenty, etc.) | Base employee or recruiter | Referral (friend, peer, professor, etc.) | Career fair or on-campus event | Social media (e.g., Instagram, Twitter, TikTok) | News article, podcast, or media mention | Other)",
+  "[ANSWER, optional] If you were referred to Base, please share the name of your referrer.",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn Profile URL",
+  "[PROFILE, optional] Website",
+  "[PROFILE, required] Current Location"
+ ]
+}

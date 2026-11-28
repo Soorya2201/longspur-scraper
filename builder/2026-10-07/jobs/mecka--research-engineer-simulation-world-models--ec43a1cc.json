@@ -1,0 +1,161 @@
+{
+ "job_id": "mecka--research-engineer-simulation-world-models--ec43a1cc",
+ "date_folder": "2026-10-07",
+ "key": "ashby:4ffe7389-0840-495d-b918-9ecfc6dfcb4e",
+ "company": "Mecka",
+ "title": "Research Engineer, Simulation & World Models",
+ "url": "https://jobs.ashbyhq.com/mecka.ai/4ffe7389-0840-495d-b918-9ecfc6dfcb4e",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "New York",
+  "New York, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "c++",
+  "gpu",
+  "python",
+  "reinforcement learning",
+  "robotics",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "CA$140K – CA$200K • Offers Equity",
+ "posted_at": "2026-10-07T15:33:50Z",
+ "first_seen": "2026-11-04T01:22:27Z",
+ "job_description": "ABOUT MECKA AI\n\nMecka AI is building the data infrastructure layer for robotics and embodied AI.\nWe design and operate global systems for data capture, data labeling, and hardware-enabled workflows used by leading AI labs and robotics companies to train and validate humanoid and embodied AI systems.\nWe work closely with frontier robotics teams to bridge real-world data, simulation, learning-based systems, and deployed hardware.\n\nThe Role\n\nBuild simulation systems that train and evaluate robots and embodied agents. Model physical interactions, create scalable training worlds and connect simulation with real-world data across Mecka Labs.\n\nThis is a hands-on research engineering role for someone exceptional in simulation, physics and learning. You'll work with MuJoCo, Isaac Sim and related tools, close sim-to-real gaps, and build learned or hybrid world models for prediction, planning and control. You own whether the simulated world behaves credibly and runs at scale; partner roles turn it into trainable tasks and reliable evaluations.\n\n\n\n\nWHAT YOU WILL BE DOING:\n\n - Build simulation environments: Model robots, sensors, objects, contacts, materials and dynamics, with scenarios grounded in real behavior.\n\n - Scale training workloads: Build reliable pipelines for parallel rollouts, synthetic data, policy training and evaluation.\n\n - Improve physical fidelity: Calibrate against measured data, find mismatches in dynamics or sensing and make targeted improvements.\n\n - Drive sim-to-real: Use system identification, domain randomization and controlled experiments to improve transfer.\n\n - Develop world models: Build learned dynamics or latent models, combine them with physics-based systems and test their value for prediction, planning and control.\n\n - Build with the team: Turn prototypes into reusable simulation assets, training infrastructure and documented methods with researchers and engineers.\n\n\nWHAT YOU BRING:\n\n - Simulation and physics: Deep experience building and debugging physics-based simulation with MuJoCo, Isaac Sim or comparable platforms.\n\n - Robotics learning: Strong reinforcement learning and embodied AI fundamentals, including observations, actions, rewards and policy evaluation.\n\n - World models: Experience with learned dynamics, latent world models or hybrid physics-learning systems.\n\n - Research engineering: Strong Python and C++ systems skills; you build scalable, reproducible tools other researchers can extend.\n\n - Experimental judgment: Design controlled experiments, measure sim-to-real gaps and trace failures to models, data, policies or infrastructure.\n\n\nEVEN BETTER IF YOU HAVE:\n\n - Simulation or training infrastructure used at scale by a robotics or embodied AI research team.\n\n - Demonstrated sim-to-real transfer in manipulation, locomotion, navigation or another physical domain.\n\n - Published or open-source work in world models, differentiable simulation, GPU-accelerated simulation or model-based reinforcement learning.\n\n\n\nIf you don't check every box above but believe you can do the job, we encourage you to apply — we're looking for capability and trajectory, not a perfect checklist match.\n\nWe strive to create an inclusive work environment for all; we welcome applicants from all backgrounds and are committed to providing equal opportunities. Should you require any accommodations during the recruitment process, we will partner with you to meet your needs.\n\nWe may use AI-assisted tools to help evaluate applications against the requirements of this role. These tools support our recruiting team in identifying qualified candidates but do not replace human judgment or limit which applications may be reviewed or considered.\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/mecka.ai/4ffe7389-0840-495d-b918-9ecfc6dfcb4e/application",
+  "questions": [
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin ",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you have work authorization for the location the role is posted in?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are your compensation expectations within the posted range for this role?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When are you available to start a new role?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Immediate",
+     "1 weeks' notice",
+     "2 weeks' notice",
+     "More than 2 weeks notice"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you regularly use AI tools as a core part of your day-to-day work to automate repetitive tasks, accelerate execution, improve the quality of your work, and increase your overall productivity?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you personally built and debugged physics-based robotic simulation environments using MuJoCo, Isaac Sim, or a comparable simulation platform?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you personally developed learned dynamics models, world models, or hybrid physics-learning systems for robotic prediction, planning, or control?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-25T10:40:18Z"
+ },
+ "output_resume": "builder/2026-10-07/resumes/mecka--research-engineer-simulation-world-models--ec43a1cc.docx",
+ "output_status": "builder/2026-10-07/status/mecka--research-engineer-simulation-world-models--ec43a1cc.json",
+ "output_answers": "builder/2026-10-07/answers/mecka--research-engineer-simulation-world-models--ec43a1cc.json",
+ "output_cover_letter": "builder/2026-10-07/cover_letters/mecka--research-engineer-simulation-world-models--ec43a1cc.docx",
+ "job_link": "https://jobs.ashbyhq.com/mecka.ai/4ffe7389-0840-495d-b918-9ecfc6dfcb4e",
+ "apply_link": "https://jobs.ashbyhq.com/mecka.ai/4ffe7389-0840-495d-b918-9ecfc6dfcb4e/application",
+ "company_size": "small",
+ "company_size_basis": "41 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (41 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Do you have work authorization for the location the role is posted in?",
+  "[ANSWER, required] Are your compensation expectations within the posted range for this role?",
+  "[ANSWER, required] When are you available to start a new role?  (options: Immediate | 1 weeks' notice | 2 weeks' notice | More than 2 weeks notice)",
+  "[ANSWER, required] Do you regularly use AI tools as a core part of your day-to-day work to automate repetitive tasks, accelerate execution, improve the quality of your work, and increase your overall productivity?",
+  "[ANSWER, required] Have you personally built and debugged physics-based robotic simulation environments using MuJoCo, Isaac Sim, or a comparable simulation platform?",
+  "[ANSWER, required] Have you personally developed learned dynamics models, world models, or hybrid physics-learning systems for robotic prediction, planning, or control?",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Linkedin",
+  "[PROFILE, required] Phone number",
+  "[PROFILE, required] Location"
+ ]
+}

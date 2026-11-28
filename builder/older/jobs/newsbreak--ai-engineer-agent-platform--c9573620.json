@@ -1,0 +1,220 @@
+{
+ "job_id": "newsbreak--ai-engineer-agent-platform--c9573620",
+ "date_folder": "older",
+ "key": "greenhouse:4683873006",
+ "company": "NewsBreak",
+ "title": "AI Engineer, Agent Platform",
+ "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4683873006",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "Mountain View, California, United States",
+  "Mountain View, California, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "databases",
+  "evaluation",
+  "fine-tuning",
+  "frontend",
+  "git",
+  "information retrieval",
+  "javascript",
+  "llm",
+  "next.js",
+  "node.js"
+ ],
+ "jd_skills_missing_from_resume": [
+  "go"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-05-27T23:00:17Z",
+ "first_seen": "2026-10-09T07:22:32Z",
+ "job_description": "About NewsBreak\n\nLocal life runs on local information. What happened down the street? Who can fix this? Where should we go tonight? NewsBreak started in 2015 to answer these questions, and today more than 40 million people a month rely on us to follow what’s going on in their zip code.\n\nThree platforms with one vision: powering local life. Led by founder and CEO Jeff Zheng, NewsBreak is our local life and news platform; Nearby AI connects people with local businesses; and NDot AI helps publishers and creators grow and earn.\n\nBuilding for the long term. A $115 million Series C made us a unicorn in 2021, and we keep investing in our people. We’re Great Place to Work® certified and named to Fast Company’s Best Workplaces for Innovators (2025) and Fortune’s Best Workplaces in the Bay Area™ (2026).\n\nEveryone makes an impact. Whether you write code, shape products, tell our story, or run the business, we want people who own projects end to end, stay curious, and speak up. Join us.\n\nLearn more at: NewsBreak, Nearby AI, NDot AI\n\nAbout the Role\n\nWe're building the agent platform that powers NewsBreak's next-generation AI products — from local-news synthesis agents that millions of Americans wake up to, to paid-growth agents that autonomously decide what to advertise and where. One platform, several agentic products, real users, real spend, real consequences.\n\nWe're hiring our first dedicated Agent Platform engineer to own this layer end-to-end. You'll join a small, focused team that ships weekly, works closely with product, and takes eval and observability seriously. Our codebase already runs multiple agents in production — and you'll help build what comes next.\n\nResponsibilities\n\n• Build the agent runtime that orchestrates context assembly, tool invocation, model routing, and workflow tracking across multiple agentic products — the foundational layer that other teams build on top of\n\n• Design the eval and observability harness that runs thousands of agent traces per day, surfaces regressions before they ship, and turns production failures into actionable improvements\n\n• Own the context engineering layer — retrieval, ranking, compression, and memory — that determines what makes it into a model call; contribute informed opinions on RAG vs. long-context vs. structured tool returns\n\n• Integrate and benchmark new foundation models as they become available; make principled decisions about model selection across agents based on capability and cost\n\n• Build user-facing surfaces — playgrounds, agent traces, control panels — and ship them to production; the internal product team relies on these tools daily\n\n• Collaborate closely with product to take new agent concepts from early brief to working v1 in weeks\n\nRequirements\n\n• Demonstrable experience shipping an AI product with real users — a side project, internal tool, open-source agent, or startup MVP you can speak to concretely\n\n• Active, hands-on familiarity with modern AI development tooling (Cursor, Claude Code, Codex, v0, or equivalents) and a clear sense of how and when to apply them\n\n• Ability to work end-to-end independently: backend, frontend, deployment, instrumentation, and iteration — without needing a fully defined spec to get started\n\n• Developed perspective on AI agent design: context management, tool-calling protocols, eval strategy, and the tradeoffs between fine-tuning, prompting, and scaffolding\n\n• Strong proficiency in Python (or Go / Node) with solid backend engineering experience — APIs, databases, queues, caches — and an understanding of how system design needs evolve with scale\n\n• Sufficient frontend capability (React or Next.js) to ship functional internal tools independently\n\n• Product sensibility: willingness to push back when something feels off, and a habit of thinking about the end user alongside the technical architecture\n\nPreferred Qualifications\n\n• Experience building or operating a multi-agent system in production (orchestration, sub-agents, MCP, skills)\n\n• Hands-on experience with eval frameworks (LM-eval, custom harnesses, LLM-as-judge), prompt iteration workflows, or fine-tuning (LoRA / RLHF / DPO)\n\n• A public artifact — GitHub repo, technical blog, paper, or demo — that reflects how you approach problems\n\n• Experience integrating LLMs with complex, real-world data (news, ads, geo, user behavior) at scale\n\nBenefits\n\nWe offer a competitive benefits package:\n\n• Health, dental, and vision care for you and your family (100% coverage for employee)\n\n• Top-tier 401(K) plan with company matching\n\n• Paid time off and paid holidays\n\n• FSA, HSA and commuter benefits programs\n\n• Team activity budget\n\nThe US base salary range for this full-time position is listed below. Pay may vary based on a number of factors including job-related skills, level, experience, geographic location and relevant education or training. At NewsBreak, we design our overall rewards package to attract top talents. Depending on the position, the role may also be eligible for discretionary bonus and options. Your recruiter can share more details during the hiring process.\n\nAnnual Base Pay Range\n\n$120,000—$220,000 USD\n\nCPRA Privacy Notice for California Candidates",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/newsbreak/jobs/4683873006",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States without requiring visa sponsorship now or in the future?",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "Yes",
+     "No — I will require H1B or other sponsorship",
+     "I currently have OPT/CPT"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What's your earliest start date?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work onsite in our Mountain View, CA office? (5 days in-office required)",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your salary expectations? Please state a range.",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Show Us What You've Built (Or your GitHub link)",
+    "required": false,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "DisabilityStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I do not want to answer",
+     "No, I do not have a disability and have not had one in the past",
+     "Yes, I have a disability, or have had one in the past"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-21T03:30:20Z"
+ },
+ "output_resume": "builder/older/resumes/newsbreak--ai-engineer-agent-platform--c9573620.docx",
+ "output_status": "builder/older/status/newsbreak--ai-engineer-agent-platform--c9573620.json",
+ "output_answers": "builder/older/answers/newsbreak--ai-engineer-agent-platform--c9573620.json",
+ "output_cover_letter": "builder/older/cover_letters/newsbreak--ai-engineer-agent-platform--c9573620.docx",
+ "job_link": "https://job-boards.greenhouse.io/newsbreak/jobs/4683873006",
+ "apply_link": "https://job-boards.greenhouse.io/newsbreak/jobs/4683873006",
+ "company_size": "mid",
+ "company_size_basis": "62 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (62 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Are you legally authorized to work in the United States without requiring visa sponsorship now or in the future?  (options: Yes | No — I will require H1B or other sponsorship | I currently have OPT/CPT)",
+  "[ANSWER, required] What's your earliest start date?",
+  "[ANSWER, required] Are you able to work onsite in our Mountain View, CA office? (5 days in-office required)  (options: Yes | No)",
+  "[ANSWER, required] What are your salary expectations? Please state a range.",
+  "[ANSWER, optional] Show Us What You've Built (Or your GitHub link)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[EEO - do not auto-answer, optional] DisabilityStatus  (options: I do not want to answer | No, I do not have a disability and have not had one in the past | Yes, I have a disability, or have had one in the past)",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

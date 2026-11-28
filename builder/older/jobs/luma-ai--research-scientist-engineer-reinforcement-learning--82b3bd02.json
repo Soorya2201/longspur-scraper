@@ -1,0 +1,164 @@
+{
+ "job_id": "luma-ai--research-scientist-engineer-reinforcement-learning--82b3bd02",
+ "date_folder": "older",
+ "key": "ashby:90734653-886d-4f6f-8af8-fb130d5400ab",
+ "company": "Luma AI",
+ "title": "Research Scientist / Engineer – Reinforcement Learning Infrastructure",
+ "url": "https://jobs.ashbyhq.com/lumaai/90734653-886d-4f6f-8af8-fb130d5400ab",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 87,
+ "priority_company": true,
+ "locations": [
+  "Redwood City, CA",
+  "Redwood City, California",
+  "Remote, US",
+  "New York, NY",
+  "Seattle, WA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "distributed training",
+  "docker",
+  "gpu",
+  "inference optimization",
+  "kubernetes",
+  "llm",
+  "networking",
+  "optimization",
+  "pytorch",
+  "reinforcement learning",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$195K – $395K • Offers Commission • Offers Equity",
+ "posted_at": "2026-07-24T21:55:45Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "You'll build the systems that make reinforcement learning work at frontier scale — coupling policy optimization with large fleets of inference workers, agentic environments, and the reward and verification systems that turn model behavior into learning signal. RL is how Luma's models go from capable to useful.\n\nRL at scale is a full-loop systems problem: training, rollout generation, environment execution, and reward computation running concurrently across thousands of GPUs, all needing to stay fast, stable, and correct together. It fits someone who has lived this — post-trained LLMs with RL, built environments and verifiers, and debugged asynchronous rollout pipelines at scale. If you haven't operated RL at real scale, this will be deep water.\n\n\nWhat You'll Own\n\n - Design, build, and scale distributed RL post-training systems, orchestrating trainer, rollout, environment, and reward workloads across thousands of GPUs.\n\n - Build high-throughput rollout generation, integrating inference engines (vLLM, SGLang), weight synchronization, and asynchronous/off-policy schemes.\n\n - Design RL environments for agentic, multi-step tasks — sandboxed code execution, tool use, computer use, multimodal interaction — reproducible and scalable to millions of episodes.\n\n - Build reward infrastructure: verifiable/programmatic rewards, reward-model serving, LLM-as-judge pipelines, and defenses against reward hacking.\n\n - Develop the evaluation, monitoring, and debugging tooling that keeps large RL runs stable.\n\n - Advance training efficiency and stability, and turn new post-training ideas into production runs with researchers.\n   \n\nFirst 90 Days\n\nOne way the first 90 could unfold.\n\n - Days 1–30 — Immerse & Diagnose: Learn the current RL stack and where throughput, stability, or correctness break.\n\n - Days 30–60 — Ship & Validate: Improve a piece of the loop (rollout throughput, reward infra, or an environment) and prove it on a real run.\n\n - Days 60–90 — Scale & Systemize: Harden the full loop across thousands of GPUs and asynchronous architectures.\n   \n\nWhat You Bring\n\n - Hands-on experience post-training LLMs with RL (PPO/GRPO-family, RLHF, RLVR) at meaningful scale.\n\n - Extensive distributed PyTorch training and parallelism (FSDP, Tensor/Pipeline/Expert Parallel) for foundation models.\n\n - Experience building RL environments, reward functions, verifiers, or evaluation harnesses for LLM agents, including sandboxed execution and multi-turn tool use.\n\n - Deep familiarity with RL post-training frameworks (veRL, OpenRLHF, TRL, Ray orchestration) and rollout inference engines (vLLM, SGLang).\n\n - Strong understanding of GPU clusters, networking, and communication libraries (NCCL, MPI) under mixed training and inference workloads.\n   \n\nNice to Have\n\n - Running RL training across 100+ GPUs, including asynchronous or disaggregated trainer/rollout architectures.\n\n - Containerization and orchestration (Kubernetes, Ray) for large environment fleets and sandboxed workloads.\n\n - Research contributions in RL for LLMs, or open-source contributions to RL training frameworks.\n   \n\nAbout Luma: Luma's mission is to build unified general intelligence that can generate, understand, and operate in the physical world. We believe multimodality is critical for intelligence — the next step beyond language models comes from vision. Luma is an equal opportunity employer.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/lumaai/90734653-886d-4f6f-8af8-fb130d5400ab/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Contact Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you open to relocation?",
+    "required": false,
+    "type": "ValueSelect",
+    "options": [
+     "N/A - I am already based in the required location.",
+     "Yes - I can relocate.",
+     "No - I am looking for remote only."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Want our monthly talent newsletter?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Portfolio/GitHub/Website",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you discover us?",
+    "required": false,
+    "type": "MultiValueSelect",
+    "options": [
+     "Referred by a Luma AI team member",
+     "Luma AI Website",
+     "I've used Luma products before",
+     "LinkedIn",
+     "Github",
+     "X/Twitter",
+     "Discord",
+     "Luma Hosted Event (e.g. Dinner)",
+     "External Event (e.g. Conference)",
+     "Reddit",
+     "University/College Job Board",
+     "University/College Event",
+     "Podcast",
+     "News"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-26T11:16:06Z"
+ },
+ "output_resume": "builder/older/resumes/luma-ai--research-scientist-engineer-reinforcement-learning--82b3bd02.docx",
+ "output_status": "builder/older/status/luma-ai--research-scientist-engineer-reinforcement-learning--82b3bd02.json",
+ "output_answers": "builder/older/answers/luma-ai--research-scientist-engineer-reinforcement-learning--82b3bd02.json",
+ "output_cover_letter": "builder/older/cover_letters/luma-ai--research-scientist-engineer-reinforcement-learning--82b3bd02.docx",
+ "job_link": "https://jobs.ashbyhq.com/lumaai/90734653-886d-4f6f-8af8-fb130d5400ab",
+ "apply_link": "https://jobs.ashbyhq.com/lumaai/90734653-886d-4f6f-8af8-fb130d5400ab/application",
+ "company_size": "small",
+ "company_size_basis": "10 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (10 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Contact Number",
+  "[ANSWER, optional] Are you open to relocation?  (options: N/A - I am already based in the required location. | Yes - I can relocate. | No - I am looking for remote only.)",
+  "[ANSWER, optional] Want our monthly talent newsletter?",
+  "[ANSWER, optional] How did you discover us?  (options: Referred by a Luma AI team member | Luma AI Website | I've used Luma products before | LinkedIn | Github | X/Twitter | Discord | Luma Hosted Event (e.g. Dinner) | External Event (e.g. Conference) | Reddit | University/College Job Board | University/College Event | Podcast | News)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location",
+  "[PROFILE, optional] LinkedIn URL",
+  "[PROFILE, optional] Portfolio/GitHub/Website"
+ ]
+}

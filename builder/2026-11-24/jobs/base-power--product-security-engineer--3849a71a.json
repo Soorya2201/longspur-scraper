@@ -1,0 +1,179 @@
+{
+ "job_id": "base-power--product-security-engineer--3849a71a",
+ "date_folder": "2026-11-24",
+ "key": "ashby:095df108-3edd-44d5-818e-86283d98705f",
+ "company": "Base Power",
+ "title": "Product Security Engineer",
+ "url": "https://jobs.ashbyhq.com/base-power/095df108-3edd-44d5-818e-86283d98705f",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 50,
+ "priority_company": false,
+ "locations": [
+  "Austin, TX",
+  "Austin, Texas"
+ ],
+ "location_tier": "tx",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "embedded",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-11-25T02:15:21Z",
+ "first_seen": "2026-10-14T23:18:19Z",
+ "job_description": "ABOUT BASE\n\nBase is America’s next-generation power company. We’re rebuilding the foundation of modern civilization–electricity–by deploying a vast network of distributed batteries that is transforming today’s fragile, centralized grid into a resilient and abundant system. We are engineers, operators, and creatives solving some of the most complex, interdisciplinary challenges of our time.\n\n\n\n\nABOUT THE ROLE\n\nBase's batteries are internet-connected industrial control systems in miniature. Installed across thousands of homes, together they operate as a distributed power plant. The attack surface runs from silicon to cloud.\n\nYou'll own the end-to-end security of the fleet and how it interacts with the world. The fleet is live today and scaling quickly, so the exposure is real and compounds with every install. This is a generalist role: you'll go wherever the risk is highest, across software, firmware, hardware, and cloud. You'll dive into unfamiliar systems, bottom out assumptions, and prove what's actually true.\n\n\n\n\nWHAT YOU'LL DO\n\n - Own threat modeling and design review across the product, from gateway SoCs and boot chains through embedded firmware, fleet transport, command authority, and cloud services\n\n - Turn threat models into prioritized security objectives and drive their implementation\n\n - Design and build the security foundations under the fleet: device identity and factory provisioning, code and OTA signing, service authentication, and certificate lifecycle across devices that outlive the systems issuing them\n\n - Analyze vulnerability reports and internal findings: reproduce them, run variant analysis, determine exploitability and design impact, and set the direction of the fix\n\n - Test our product the way an attacker would, at whichever layer matters, then turn findings into requirements and standards changes\n\n - Author security engineering standards and reference patterns, build the tooling that makes review and enforcement repeatable\n\n - Produce the technical assessments Base's position rests on in utility, interconnection, and certification engagements where device security is in scope\n\n\n\n\nWHAT YOU'LL BRING\n\n - Experience securing production systems that span multiple trust boundaries\n\n - A track record of shipping security work end-to-end and collaborating across teams to make it stick\n\n - The judgment to distinguish plausible attacks from consequential ones and prioritize accordingly\n\n - The ability to get productive quickly in unfamiliar systems, bottom out assumptions, and support conclusions with evidence\n\n - Enough software engineering depth to read, test, and change the systems you review, regardless of language or tech-stack\n\n - Clear communication and writing skills - ability to rally other teams\n\n\n\n\nABOUT THE TEAM\n\nBase's Product Security team owns the security of a fleet that's already live in thousands of homes and scaling fast, from the SoCs and boot chains inside each battery to the cloud services commanding them. The team is small and generalist by design. Rather than splitting into narrow specialties, its engineers go wherever the risk is highest, moving fluidly across firmware, hardware, software, and cloud. The team's job is equal parts establishing what's actually true about the fleet's current state and building the lasting foundations, like device identity, signing, and certificate lifecycle, that let it keep scaling safely.\n\n\n\nPlease note: Base is a startup, which means priorities shift and evolve quickly. Your role may expand or change based on the needs of the business at any given time, so the responsibilities listed may not be exhaustive.\n\n\n\n\nOUR VALUES\n\n - First Principles Thinking: Question assumptions. Principles > rules.\n\n - Operate at Base Pace: Focus on what matters, act quickly, and learn by doing.\n\n - Give & Get Feedback: Be direct, be humble, and maintain a growth mindset.\n\n - Everyone’s an Owner: Follow through on commitments and own results.\n\n - Strong Opinions, Loosely Held: Drive clarity and make calls with imperfect information.\n\n - Committed to the Mission: Rebuilding the grid is a big challenge. We work hard because we care deeply about the impact we’re creating. We work in-person. It’s not a 9-to-5. We are all-in.\n\n - Fun & Optimism Coexist with Grit: Collaboration and celebration coincide with the intensity of building real things.\n   \n   \n\n\nDO THE BEST WORK OF YOUR LIFE AT BASE.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/base-power/095df108-3edd-44d5-818e-86283d98705f/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Tell us why you're a good fit for this position.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This role is fully in-office, five days a week. Are you able to meet this requirement, and/or are you open to relocating to meet this requirement?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your earliest available start date?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the U.S.?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I am a U.S. citizen or permanent resident (Green Card holder)",
+     "I currently hold an H-1B visa and would need a transfer to Base",
+     "I hold a TN visa and can work for Base with a new employer petition, or I am a Canadian Citizen eligible for a TN1A visa under the USCMA",
+     "I am an Australian citizen and eligible for an E-3 visa",
+     "I currently hold OPT and will require H-1B sponsorship in the future",
+     "I currently hold STEM OPT and will require H-1B sponsorship in the future",
+     "I am authorized to work in the U.S. under CPT (Curricular Practical Training) for the duration of my academic program",
+     "I require initial H-1B sponsorship to work for Base now",
+     "I require another type of visa sponsorship to work for Base now",
+     "I am not currently authorized to work in the U.S."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about Base Power Company?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Base Power Company website",
+     "LinkedIn",
+     "Job Board (e.g., Indeed, Built In, AngelList, Handshake, 12Twenty, etc.)",
+     "Base employee or recruiter",
+     "Referral (friend, peer, professor, etc.)",
+     "Career fair or on-campus event",
+     "Social media (e.g., Instagram, Twitter, TikTok)",
+     "News article, podcast, or media mention",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you were referred to Base, please share the name of your referrer.",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-26T11:15:47Z"
+ },
+ "output_resume": "builder/2026-11-24/resumes/base-power--product-security-engineer--3849a71a.docx",
+ "output_status": "builder/2026-11-24/status/base-power--product-security-engineer--3849a71a.json",
+ "output_answers": "builder/2026-11-24/answers/base-power--product-security-engineer--3849a71a.json",
+ "output_cover_letter": "builder/2026-11-24/cover_letters/base-power--product-security-engineer--3849a71a.docx",
+ "job_link": "https://jobs.ashbyhq.com/base-power/095df108-3edd-44d5-818e-86283d98705f",
+ "apply_link": "https://jobs.ashbyhq.com/base-power/095df108-3edd-44d5-818e-86283d98705f/application",
+ "company_size": "mid",
+ "company_size_basis": "199 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (199 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Tell us why you're a good fit for this position.",
+  "[ANSWER, required] This role is fully in-office, five days a week. Are you able to meet this requirement, and/or are you open to relocating to meet this requirement?",
+  "[ANSWER, required] What is your earliest available start date?",
+  "[ANSWER, required] Are you legally authorized to work in the U.S.?  (options: I am a U.S. citizen or permanent resident (Green Card holder) | I currently hold an H-1B visa and would need a transfer to Base | I hold a TN visa and can work for Base with a new employer petition, or I am a Canadian Citizen eligible for a TN1A visa under the USCMA | I am an Australian citizen and eligible for an E-3 visa | I currently hold OPT and will require H-1B sponsorship in the future | I currently hold STEM OPT and will require H-1B sponsorship in the future | I am authorized to work in the U.S. under CPT (Curricular Practical Training) for the duration of my academic program | I require initial H-1B sponsorship to work for Base now | I require another type of visa sponsorship to work for Base now | I am not currently authorized to work in the U.S.)",
+  "[ANSWER, required] How did you hear about Base Power Company?  (options: Base Power Company website | LinkedIn | Job Board (e.g., Indeed, Built In, AngelList, Handshake, 12Twenty, etc.) | Base employee or recruiter | Referral (friend, peer, professor, etc.) | Career fair or on-campus event | Social media (e.g., Instagram, Twitter, TikTok) | News article, podcast, or media mention | Other)",
+  "[ANSWER, optional] If you were referred to Base, please share the name of your referrer.",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn Profile URL",
+  "[PROFILE, optional] Website",
+  "[PROFILE, required] Current Location"
+ ]
+}

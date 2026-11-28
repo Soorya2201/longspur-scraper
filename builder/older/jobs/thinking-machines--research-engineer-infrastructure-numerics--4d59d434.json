@@ -1,0 +1,145 @@
+{
+ "job_id": "thinking-machines--research-engineer-infrastructure-numerics--4d59d434",
+ "date_folder": "older",
+ "key": "ashby:93855db2-9a80-421d-9e80-ace9eca24650",
+ "company": "Thinking Machines",
+ "title": "Research Engineer, Infrastructure, Numerics",
+ "url": "https://jobs.ashbyhq.com/ThinkingMachines/93855db2-9a80-421d-9e80-ace9eca24650",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "deep learning",
+  "distributed systems",
+  "distributed training",
+  "evaluation",
+  "gpu",
+  "jax",
+  "llm",
+  "machine learning",
+  "node.js",
+  "optimization",
+  "pytorch",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-04T17:39:54Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "ABOUT THINKING MACHINES\n\nThe mission of Thinking Machines is to build AI that extends human will and judgment. We are training frontier models with Inkling, developing Tinker to let people make models their own, and crafting interfaces that broaden human-AI communication. We believe the future worth building is human, and we're hiring people who want to build it.\n\n\n\n\nABOUT THE ROLE\n\nWe’re looking for an infrastructure research engineer to design and build the core systems that enable efficient large-scale model training with a focus on numerics. You will focus on improving the numerical foundations of our distributed training stack, from precision formats and kernel optimizations to communication frameworks that make training trillion-parameter models stable, scalable, and fast.\n\nThis role is ideal for someone who thrives at the intersection of research and systems engineering: a builder who understands both the math of optimization and the realities of distributed compute.\n\nNote: This is an \"evergreen role\" that we keep open on an on-going basis to express interest. We receive many applications, and there may not always be an immediate role that aligns perfectly with your experience and skills. Still, we encourage you to apply. We continuously review applications and reach out to applicants as new opportunities open. You are welcome to reapply if you get more experience, but please avoid applying more than once every 6 months. You may also find that we put up postings for singular roles for separate, project or team specific needs. In those cases, you're welcome to apply directly in addition to an evergreen role.\n\n\n\n\nWHAT YOU’LL DO\n\n - Design and optimize distributed training infrastructure for large-scale LLMs, focusing on performance, stability, and reproducibility across multi-GPU and multi-node setups.\n\n - Implement and evaluate low-precision numerics (for example, BF16, MXFP8, NVFP4) to improve efficiency without sacrificing model quality.\n\n - Develop kernels and communication primitives that use hardware-level support for mixed and low-precision arithmetic.\n\n - Collaborate with research teams to co-design model architectures and training recipes that align with emerging numeric formats and stability constraints.\n\n - Prototype and benchmark scaling strategies such as data, tensor, and pipeline parallelism that integrate precision-adaptive computation and quantized communication.\n\n - Contribute to the design of our internal orchestration and monitoring systems to ensure that thousands of distributed experiments can run efficiently and reproducibly.\n\n - Publish and share learnings through internal documentation, open-source libraries, or technical reports that advance the field of scalable AI infrastructure.\n   \n   \n\n\nSKILLS AND QUALIFICATIONS\n\nMinimum qualifications:\n\n - Bachelor’s degree or equivalent experience in computer science, electrical engineering, statistics, machine learning, physics, robotics, or similar.\n\n - Understanding of deep learning frameworks (e.g., PyTorch, JAX) and their underlying system architectures.\n\n - Thrive in a highly collaborative environment involving many, different cross-functional partners and subject matter experts.\n\n - A bias for action with a mindset to take initiative to work across different stacks and different teams where you spot the opportunity to make sure something ships.\n\n - Strong engineering skills, ability to contribute performant, maintainable code and debug in complex codebases in areas such as floating-point numerics, low-precision arithmetic, and distributed systems.\n\nPreferred qualifications — we encourage you to apply if you meet some but not all of these:\n\n - Familiarity with distributed frameworks such as PyTorch/XLA, DeepSpeed, Megatron-LM.\n\n - Experience implementing FP8, INT8, or block-floating point (MX) formats and understanding their numerical trade-offs.\n\n - Prior contributions to open-source deep learning infrastructure such as PyTorch, DeepSpeed, or XLA.\n\n - Publications, patents, or projects related to numerical optimization, communication-efficient training, or systems for large models.\n\n - Experience training and supporting large-scale AI models.\n\n - Track record of improving research productivity through infrastructure design or process improvements.\n   \n   \n\n\nLOGISTICS\n\n - Location: This role is based in San Francisco, California. \n\n - Compensation: Depending on background, skills and experience, the expected annual salary range for this position is $400,000 - $500,000 USD.\n\n - Visa sponsorship: We sponsor visas. While we can't guarantee success for every candidate or role, if you're the right fit, we're committed to working through the visa process together.\n\n - Benefits: Thinking Machines offers generous health, dental, and vision benefits, unlimited PTO, paid parental leave, and relocation support as needed.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/ThinkingMachines/93855db2-9a80-421d-9e80-ace9eca24650/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Role Title",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current Company",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Candidate Confidentiality Acknowledgment",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I agree",
+     "I do not agree"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-26T11:16:02Z"
+ },
+ "output_resume": "builder/older/resumes/thinking-machines--research-engineer-infrastructure-numerics--4d59d434.docx",
+ "output_status": "builder/older/status/thinking-machines--research-engineer-infrastructure-numerics--4d59d434.json",
+ "output_answers": "builder/older/answers/thinking-machines--research-engineer-infrastructure-numerics--4d59d434.json",
+ "output_cover_letter": "builder/older/cover_letters/thinking-machines--research-engineer-infrastructure-numerics--4d59d434.docx",
+ "job_link": "https://jobs.ashbyhq.com/ThinkingMachines/93855db2-9a80-421d-9e80-ace9eca24650",
+ "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/93855db2-9a80-421d-9e80-ace9eca24650/application",
+ "company_size": "mid",
+ "company_size_basis": "60 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (60 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Current Role Title",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, required] Candidate Confidentiality Acknowledgment  (options: I agree | I do not agree)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Current Company",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Website"
+ ]
+}

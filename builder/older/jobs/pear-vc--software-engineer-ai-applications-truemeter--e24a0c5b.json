@@ -1,0 +1,128 @@
+{
+ "job_id": "pear-vc--software-engineer-ai-applications-truemeter--e24a0c5b",
+ "date_folder": "older",
+ "key": "ashby:0338b819-66e5-4874-9cdd-2cc411f91aac",
+ "company": "Pear VC",
+ "title": "Software Engineer, AI Applications - TrueMeter",
+ "url": "https://jobs.ashbyhq.com/Pear-VC/0338b819-66e5-4874-9cdd-2cc411f91aac",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 77,
+ "priority_company": false,
+ "locations": [
+  "San Francisco Bay Area",
+  "Palo Alto, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "- 1+ year of experience building production backends or full-stack systems (Pyt",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "backend",
+  "ci/cd",
+  "data pipelines",
+  "full stack",
+  "gcp",
+  "langchain",
+  "llm",
+  "python",
+  "rest apis",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [
+  "microservices"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2025-11-04T01:23:49Z",
+ "first_seen": "2026-10-12T00:52:49Z",
+ "job_description": "SOFTWARE ENGINEER – AI APPLICATIONS\n\n📍 San Francisco Bay Area | Hybrid (3 days onsite, 2 remote)\n\n\n\n\nABOUT TRUEMETER\n\nThe U.S. power grid wasn’t built for the AI era.\n\nData centers are exploding in demand, renewables are lagging, and businesses are stuck with utility bills that grow faster than inflation.\n\nTrueMeter is fixing that. We’re building the AI Energy Agent that becomes the default way any business pays for power — consolidating messy, multi-utility bills into a single and cheaper subscription.\n\nWe launched our MVP in May 2024. Since then, we’ve onboarded millions of dollars in energy spend from major brands. We’re seed-stage, backed by top Silicon Valley investors, and moving fast.\n\nIf you love building AI-powered systems from scratch and want to work on something that actually matters for the planet, keep reading.\n\n\n\n\nTHE ROLE\n\nWe’re hiring a Backend Software Engineer (AI Applications) who thrives in early-stage chaos — someone who can go from an idea or prototype to a working system in days, not months.\n\nYou’ll build the backend that powers our AI Energy Agent: LLM-driven systems that read, structure, and reason about energy data. You’ll integrate with dozens of utility APIs, orchestrate data pipelines, and develop services that make AI truly useful in production.\n\nYou’ll work directly with the co-founder/CTO and other engineers, designing backend systems that scale from 10 customers to 10,000 — and you’ll do it fast, with ownership, and with pride.\n\n\n\n\nWHAT YOU’LL BUILD\n\n - AI-Driven Backends: Build production systems that connect LLMs and coding agents with our data and product APIs.\n   \n\n - Service Architecture: Design and deploy fast, secure microservices in Python (and optionally TypeScript).\n   \n\n - Data Integration: Build reliable connectors to energy company portals and public data sources.\n   \n\n - Infra for Intelligence: Help design the backend infrastructure that lets AI agents read, reason, and act autonomously across our data stack.\n   \n\n - Performance & Scale: Own systems that need to run 24/7 — low latency, high reliability.\n   \n\n - Observability & Tooling: Ship CI/CD pipelines, logs, and metrics to keep everything visible and maintainable.\n   \n\n - Collaboration: Work with customer success/sales teams to translate messy real-world problems into clean technical abstractions.\n   \n\n\nWHO YOU ARE\n\n - 1+ year of experience building production backends or full-stack systems (Python, GCP or AWS infrastructure).\n   \n\n - AI-native mindset — excited to integrate LLMs and tools like LangChain, OpenAI APIs, or custom agents into real systems.\n   \n\n - Rapid prototyper — can turn an idea into a running system quickly and iterate based on feedback.\n   \n\n - Clear communicator — able to explain complex systems to both technical and business teams.\n   \n\n - Independent executor — scopes work, executes, and delivers without handholding.\n   \n\n - Startup-ready — understands things break, priorities shift, and that’s what makes it fun.\n   \n\n - Impact-driven — connects code directly to customer outcomes and business metrics.\n\n - Ambitious — you care deeply about impact and are willing to put in the work to want to help build something big.\n\nBonus points if you’ve built production systems involving energy, fintech, or automation.\n\n\n\n\nWHY JOIN TRUEMETER\n\nBecause you’ll get to build the AI backbone of the energy economy — at a time when both AI and energy are being reinvented.\n\nYou’ll work directly with Stanford alum founders and an elite set of engineers who ship fast, think deeply, and care about doing things that matter. You’ll see your code go from prototype to production in days — and know that it’s helping real businesses save money and reduce emissions.\n\nThis is a from-scratch, high-ownership, high-impact role. If you want to help redefine how the physical world runs on AI, this is your shot.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Pear-VC/0338b819-66e5-4874-9cdd-2cc411f91aac/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Desired work location",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently eligible to work in the United States of America?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now or in the future require visa sponsorship to continue working in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-24T03:41:19Z"
+ },
+ "output_resume": "builder/older/resumes/pear-vc--software-engineer-ai-applications-truemeter--e24a0c5b.docx",
+ "output_status": "builder/older/status/pear-vc--software-engineer-ai-applications-truemeter--e24a0c5b.json",
+ "output_answers": "builder/older/answers/pear-vc--software-engineer-ai-applications-truemeter--e24a0c5b.json",
+ "output_cover_letter": "builder/older/cover_letters/pear-vc--software-engineer-ai-applications-truemeter--e24a0c5b.docx",
+ "job_link": "https://jobs.ashbyhq.com/Pear-VC/0338b819-66e5-4874-9cdd-2cc411f91aac",
+ "apply_link": "https://jobs.ashbyhq.com/Pear-VC/0338b819-66e5-4874-9cdd-2cc411f91aac/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Desired work location",
+  "[ANSWER, required] Are you currently eligible to work in the United States of America?",
+  "[ANSWER, required] Do you now or in the future require visa sponsorship to continue working in the United States?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] LinkedIn",
+  "[PROFILE, required] Phone",
+  "[PROFILE, optional] Resume"
+ ]
+}

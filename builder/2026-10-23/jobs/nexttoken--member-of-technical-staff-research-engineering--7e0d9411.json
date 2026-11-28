@@ -1,0 +1,131 @@
+{
+ "job_id": "nexttoken--member-of-technical-staff-research-engineering--7e0d9411",
+ "date_folder": "2026-10-23",
+ "key": "ashby:7210dc03-3696-4ec0-9a25-634b07f43106",
+ "company": "NextToken",
+ "title": "Member of Technical Staff - Research Engineering",
+ "url": "https://jobs.ashbyhq.com/nexttoken/7210dc03-3696-4ec0-9a25-634b07f43106/application?embed=true",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 89,
+ "priority_company": false,
+ "locations": [
+  "SF",
+  "Mountain View, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "evaluation",
+  "fine-tuning",
+  "inference optimization",
+  "jax",
+  "machine learning",
+  "optimization",
+  "pytorch",
+  "reinforcement learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-24T00:00:00Z",
+ "first_seen": "2026-10-30T23:52:57Z",
+ "job_description": "ABOUT NEXTTOKEN\n\nNextToken builds specialized models and the systems that help them improve. We work with AI product teams to turn production traces, expert feedback, and real tasks into evaluations, training data, and more capable models. Our goal is to make it practical for companies to develop intelligence of their own: models that understand their work and improve as that work evolves.\n\nOur founding team has built search infrastructure and post-trained models at frontier AI labs and on large-scale product teams. You’ll work directly with the founders on research and engineering, help shape our technical direction, and see your work deployed in customer products.\n\n\nTHE ROLE\n\nYou'll develop the data, evaluations, and post-training methods that improve models on real product tasks. That means understanding where an agent fails, deciding what evidence would establish an improvement, and carrying an experiment through to a model people can use.\n\nThe work combines research judgment with hands-on engineering. You'll work with the founders, systems engineers, and customer teams, shaping both individual experiments and the tools that make the next experiment easier.\n\n\nWHAT YOU'LL WORK ON\n\n - Develop post-training methods for specialized language models and agents. Design and run training recipes that combine supervised fine-tuning, reinforcement learning, and distillation, and investigate how they affect capability, generalization, and efficiency.\n\n - Research synthetic data generation and curation. Explore teacher selection, trajectory sampling, and data mixtures that produce useful learning signals from production tasks and feedback.\n\n - Develop agent environments, reward models, and verifiers for training and evaluation. Establish benchmarks that capture meaningful product improvements and expose weaknesses in model behavior.\n\n - Work with systems engineers to improve the efficiency of experiments and model inference. Connect algorithmic choices to their implications for rollout cost, memory use, and training stability.\n\n - Carry promising research into customer applications and turn successful approaches into reusable methods and tools. Use production behavior to identify the next research questions.\n\n - Communicate findings through technical writing, research publications, and open-source contributions where appropriate.\n\n\nWHAT WE'RE LOOKING FOR\n\n - Understanding of modern post-training methods, including reinforcement learning with verifiable rewards (RLVR), policy optimization approaches such as GRPO, and on-policy distillation and self-distillation (OPSD). You can reason about their learning signals, tradeoffs, and failure modes, with practical depth in at least one relevant area.\n\n - Familiarity with how frameworks such as PyTorch or JAX execute model training, and the ability to inspect research code, diagnose training problems, and assess whether an implementation matches the intended method.\n\n - Experience investigating model training, evaluations, agent environments, or related ML research. You can explain your contribution and the evidence supporting the result.\n\n - Strong experimental judgment: well-chosen baselines, controlled comparisons, and attention to generalization, data leakage, and misleading rewards or metrics.\n\n - Ability to turn an open-ended problem into a research plan, work through unfamiliar systems, and explain technical decisions to teammates and customers.\n\nWe welcome experienced research engineers and applied researchers, as well as strong engineers earlier in their careers.\n\nExperience with agentic RL, reward modeling, synthetic data, distillation, or efficient inference is especially relevant. Research papers, open-source contributions, and independently built systems are all useful ways to show your work.\n\n\nAPPLY\n\nTell us about a project you're proud of: the problem, what you personally built or investigated, and how you assessed the result. Include a resume and any links to code, papers, or technical writing you'd like us to read. If your interests span research and systems, apply once and tell us where you'd most like to contribute.\n\nExplore our published research https://nexttoken.co/research for examples of how we approach these problems.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/nexttoken/7210dc03-3696-4ec0-9a25-634b07f43106/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please include a short description of the work you're proudest of.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why are you interested in joining NextToken?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future need visa sponsorship to work in the US? If so, which kind?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "No sponsorship needed",
+     "OPT or STEM OPT",
+     "H-1B transfer",
+     "New H-1B",
+     "TN",
+     "O-1",
+     "Other or not sure"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Personal site, GitHub, X, or other links",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-21T07:48:48Z"
+ },
+ "output_resume": "builder/2026-10-23/resumes/nexttoken--member-of-technical-staff-research-engineering--7e0d9411.docx",
+ "output_status": "builder/2026-10-23/status/nexttoken--member-of-technical-staff-research-engineering--7e0d9411.json",
+ "output_answers": "builder/2026-10-23/answers/nexttoken--member-of-technical-staff-research-engineering--7e0d9411.json",
+ "output_cover_letter": "builder/2026-10-23/cover_letters/nexttoken--member-of-technical-staff-research-engineering--7e0d9411.docx",
+ "job_link": "https://jobs.ashbyhq.com/nexttoken/7210dc03-3696-4ec0-9a25-634b07f43106/application?embed=true",
+ "apply_link": "https://jobs.ashbyhq.com/nexttoken/7210dc03-3696-4ec0-9a25-634b07f43106/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Please include a short description of the work you're proudest of.",
+  "[ANSWER, required] Why are you interested in joining NextToken?",
+  "[ANSWER, required] Will you now or in the future need visa sponsorship to work in the US? If so, which kind?  (options: No sponsorship needed | OPT or STEM OPT | H-1B transfer | New H-1B | TN | O-1 | Other or not sure)",
+  "[ANSWER, optional] Personal site, GitHub, X, or other links",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn"
+ ]
+}

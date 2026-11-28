@@ -1,0 +1,120 @@
+{
+ "job_id": "exa--software-engineer-knowledge-engine-data-infrastruc--9be106e8",
+ "date_folder": "older",
+ "key": "ashby:1f90ebb9-0f74-4a52-822a-d0ea6acdef4f",
+ "company": "Exa",
+ "title": "Software Engineer, Knowledge Engine  – Data Infrastructure",
+ "url": "https://jobs.ashbyhq.com/exa/1f90ebb9-0f74-4a52-822a-d0ea6acdef4f",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": true,
+ "locations": [
+  "San Francisco, California",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "data pipelines",
+  "evaluation",
+  "python",
+  "rest apis",
+  "spark"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$180K – $350K • Offers Equity",
+ "posted_at": "2026-06-14T22:39:58Z",
+ "first_seen": "2026-10-15T23:57:31Z",
+ "job_description": "The Knowledge Platform team builds Exa's knowledge engine. We continuously synthesize information from across the web and beyond into one of the world's largest open-domain knowledge graphs, with hundreds of billions of evidence-backed claims. The work has two halves: construction pipelines that decide what to trust, and retrieval engines that decide how best to search it. Our goal is to give agents answers to any factual question about the world with unprecedented precision and completeness.\n\nIn this role, you'll build the knowledge construction pipelines: turning everything from a 100k docs/s web crawl to vendor datasets into a graph of what is true about the world, and keeping it correct as data changes.\n\nThis is greenfield work with a massive scope. There is no off-the-shelf system for building a model of the world from the open web, so you'll make foundational decisions, from how claims are represented and resolved to how trust is assigned and how the graph evolves over time, that everything built on top of it depends on.\n\n\n\n\nWHAT YOU'LL DO\n\n - Continuously synthesize the live web crawl, vendor deliveries and APIs, and other off-the-web sources into one typed graph: extraction that turns pages and records into ontology-shaped claims, each carrying its provenance, timestamp and confidence.\n\n - Bring every new source in cleanly: versioned, append-only history with schema evolution, late-arriving and corrected records, and replayable cursors, so every claim traces back to the exact delivery that produced it.\n\n - Decide what to trust: entity resolution across billions of records (blocking, pairwise scoring, clustering) into canonical people, companies, places and publications, then truth discovery that weighs source reliability, recency and corroboration to reconcile conflicting claims.\n\n - Keep that picture current and convergent: streams arrive continuously, out of order and at very different rates, so the graph is eventually consistent by design. You'll build incremental computation over change data feeds, where each update is a diff of what changed and every job is idempotent and resumable, so the graph converges to the same state however runs interleave, fail or replay, and readers only ever see committed, consistent versions.\n\n - Measure precision and completeness: labeled evals for extraction and resolution, per-source coverage and correctness metrics, and lineage that pinpoints which source or stage broke and why.\n\n\nWHAT WE'RE LOOKING FOR\n\n - You've built and operated large-scale distributed data pipelines in production over petabytes of structured and unstructured data, with Spark over a lakehouse format (Delta Lake, Iceberg, Hudi).\n\n - You understand incremental processing deeply: change data capture, idempotent writes, backfills and reprocessing.\n\n - Strong in Python and at least one systems language; you can read and tune Spark query plans.\n\n - You obsess over correctness, reliability and data quality as much as scale.\n\n\nBONUS\n\n - Entity resolution, record linkage, knowledge graphs or ontologies\n\n - Information extraction or truth discovery at scale\n\n - Lance or other columnar/vector-native formats\n\n\nEXAMPLE PROJECTS\n\n - Take a new billion-row dataset from first delivery to queryable entities in days, not months.\n\n - Keep a graph of hundreds of billions of claims current with incremental updates, so a fact that changes on the web reaches it in minutes.\n\n - Build a system that knows every company and person in the world, with one evidence-backed record each, resolved across the web and every source we ingest.\n\nExa is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, creed, color, religion, sex, sexual orientation, gender identity or expression, national origin, disability, age, veteran status, marital status, pregnancy or related conditions, criminal histories consistent with applicable law, or any other basis protected by applicable law.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/exa/1f90ebb9-0f74-4a52-822a-d0ea6acdef4f/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Earliest month you'd be able to join",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you require Visa sponsorship to work in  your selected location? (SF, SG)",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why are you interested in working at Exa? (can be short)",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What's something you worked on that you were proud of?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What motivates you?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-11-27T13:17:09Z"
+ },
+ "output_resume": "builder/older/resumes/exa--software-engineer-knowledge-engine-data-infrastruc--9be106e8.docx",
+ "output_status": "builder/older/status/exa--software-engineer-knowledge-engine-data-infrastruc--9be106e8.json",
+ "output_answers": "builder/older/answers/exa--software-engineer-knowledge-engine-data-infrastruc--9be106e8.json",
+ "output_cover_letter": "builder/older/cover_letters/exa--software-engineer-knowledge-engine-data-infrastruc--9be106e8.docx",
+ "job_link": "https://jobs.ashbyhq.com/exa/1f90ebb9-0f74-4a52-822a-d0ea6acdef4f",
+ "apply_link": "https://jobs.ashbyhq.com/exa/1f90ebb9-0f74-4a52-822a-d0ea6acdef4f/application",
+ "company_size": "mid",
+ "company_size_basis": "73 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (73 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Earliest month you'd be able to join",
+  "[ANSWER, required] Do you require Visa sponsorship to work in  your selected location? (SF, SG)",
+  "[ANSWER, required] Why are you interested in working at Exa? (can be short)",
+  "[ANSWER, required] What's something you worked on that you were proud of?",
+  "[ANSWER, required] What motivates you?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "job_id": "cartesia--inference-engineer--4f548c2e",
+ "date_folder": "older",
+ "key": "ashby:bd9d6688-5486-470f-a273-20874a44f107",
+ "company": "Cartesia",
+ "title": "Inference Engineer",
+ "url": "https://jobs.ashbyhq.com/cartesia/bd9d6688-5486-470f-a273-20874a44f107",
+ "job_status": "closed",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": true,
+ "locations": [
+  "*HQ - San Francisco, CA",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "cuda",
+  "distributed systems",
+  "machine learning",
+  "system design",
+  "transformers",
+  "triton",
+  "vllm"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "$180K – $250K",
+ "posted_at": "2024-12-12T10:29:16Z",
+ "first_seen": "2026-10-15T23:57:31Z",
+ "job_description": "ABOUT CARTESIA\n\nOur mission is to architect AI that learns from and interacts with the world like humans do.\n\nWe're pioneering the model architectures that will make this possible. Our founding team met as PhDs at the Stanford AI Lab, where we invented State Space Models or SSMs, a new primitive for training efficient, large-scale foundation models. Our team combines deep expertise in model innovation and systems engineering paired with a design-minded product engineering team to build and ship cutting edge models and experiences.\n\nWe're funded by leading investors at Index Ventures and Lightspeed Venture Partners, along with Factory, Conviction, A Star, General Catalyst, SV Angel, Databricks and others. We're fortunate to have the support of many amazing advisors, and 90+ angels across many industries, including the world's foremost experts in AI.\n\n\n\n\nABOUT THE ROLE\n\nWe're hiring an Inference Engineer to advance our mission of building real-time multimodal intelligence. \n\n\n\n\nYOUR IMPACT\n\n - Design and build low latency, scalable, and reliable model inference and serving stack for our cutting edge foundation models using Transformers, SSMs and hybrid models.\n\n - Work closely with our research team and product engineers to serve our suite of products in a fast, cost-effective, and reliable manner. \n\n - Design and build robust inference infrastructure and monitoring for our products. \n\n - Have significant autonomy to shape our products and directly impact how cutting-edge AI is applied across various devices and applications.\n\n\n\n\nWHAT YOU BRING\n\nGiven the scale and difficulty of problems we work on, we value strong engineering skills at Cartesia.\n\n - Strong engineering skills, comfortable navigating complex codebases and an eye for writing clean and maintainable code. \n\n - Experience building large-scale distributed systems with high demands on performance, reliability, and observability.\n\n - Technical leadership with the ability to execute and deliver zero-to-one results amidst ambiguity. \n\n - Background in or experience working on inference pipelines with machine learning and generative models.\n\n - Experience implementing state of the art Machine Learning models and research to applied problems.\n\n - Preferable: experience with vLLM, SGLang, Continuous Batching or other inference frameworks.\n\n - Preferable: experience working in CUDA, Triton or similar\n\n\n\nNote: Cartesia participates in E-Verify and will provide the federal government with Form I-9 information to confirm employment eligibility after hire.\n\n\n\n\nMORE DETAILS\n\n🏢 In-office policy: We’re an in-person team based out of offices in 🇺🇸 San Francisco, 🇬🇧 London and 🇮🇳 Bangalore. We love being in the office, hanging out together, and learning from each other every day.\n\n🌎 Visa sponsorship: We provide visa sponsorship support and assess each circumstance on a case-by-case basis. However, visa sponsorship is dependent on many factors, including the role you are applying for, and the location you are going to be based, and so we can't always guarantee success. Your Recruiter will work with you to understand your visa sponsorship needs from the first call.\n\n🚢 We ship fast. All of our work is novel and cutting edge, and execution speed is paramount. We have a high bar, and we don’t sacrifice quality or design along the way.\n\n🤝 We support each other. We have an open & inclusive culture that’s focused on giving everyone the resources they need to succeed.\n\n\n\n\nOUR BENEFITS (US EMPLOYEES ONLY) \n\n💰 Compensation Competitive base salary alongside attractive equity package.\n\n🩺 Health Insurance Fully covered medical insurance along with dental and vision for you and your family.\n\n🧑‍🧑‍🧒‍🧒 Parental Leave 9 weeks paternity & 12 weeks maternity leave \n\n🏦 401(k)\n\n🚆 Commuter Allowance A monthly stipend to help you get to and from the office.\n\n🏖️ Flexible PTO Take as much time as you need to recharge your batteries.\n\n🍲 Meals & Snacks Lunch, dinner and plenty of snacks, provided daily.\n\n🦖 Your own personal Yoshi\n\n\n\n\nOUR COMMITMENT TO EQUAL OPPORTUNITY\n\nCartesia is an equal opportunity employer. We consider qualified applicants without regard to race, color, religion, sex, national origin, age, disability, veteran status, genetic information, or any other legally protected status.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/cartesia/bd9d6688-5486-470f-a273-20874a44f107/application",
+  "questions": [
+   {
+    "label": "Full Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you authorized to work in the United States without sponsorship?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you open to being on-site in our San Francisco office ~4 days per week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn ",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Google Scholar",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Portfolio/Personal Site",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why Cartesia?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-20T13:14:11Z"
+ },
+ "output_resume": "builder/older/resumes/cartesia--inference-engineer--4f548c2e.docx",
+ "output_status": "builder/older/status/cartesia--inference-engineer--4f548c2e.json",
+ "output_answers": "builder/older/answers/cartesia--inference-engineer--4f548c2e.json",
+ "output_cover_letter": "builder/older/cover_letters/cartesia--inference-engineer--4f548c2e.docx",
+ "job_link": "https://jobs.ashbyhq.com/cartesia/bd9d6688-5486-470f-a273-20874a44f107",
+ "apply_link": "https://jobs.ashbyhq.com/cartesia/bd9d6688-5486-470f-a273-20874a44f107/application",
+ "company_size": "small",
+ "company_size_basis": "21 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (21 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you authorized to work in the United States without sponsorship?",
+  "[ANSWER, required] Are you open to being on-site in our San Francisco office ~4 days per week?",
+  "[ANSWER, optional] Google Scholar",
+  "[ANSWER, required] Why Cartesia?",
+  "[PROFILE, required] Full Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Portfolio/Personal Site",
+  "[PROFILE, optional] GitHub"
+ ]
+}

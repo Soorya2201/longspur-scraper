@@ -1,0 +1,187 @@
+{
+ "job_id": "sciemo--data-scientist--8f05091d",
+ "date_folder": "older",
+ "key": "ashby:208da924-4a08-4be7-a20c-a420f08e77d2",
+ "company": "Sciemo",
+ "title": "Data Scientist",
+ "url": "https://jobs.ashbyhq.com/sciemo/208da924-4a08-4be7-a20c-a420f08e77d2/application?embed=true",
+ "job_status": "closed",
+ "section": "grad",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "Research Triangle Park, Durham, NC",
+  "Philadelphia, PA",
+  "NYC",
+  "Atlanta, GA"
+ ],
+ "location_tier": "us_grad",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "llm",
+  "machine learning",
+  "optimization",
+  "pandas",
+  "python",
+  "scikit-learn",
+  "spark",
+  "sql",
+  "statistics",
+  "time series"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-25T00:07:34Z",
+ "first_seen": "2026-11-19T00:20:41Z",
+ "job_description": "about sciemo\n\nSciemo builds AI for consumer goods: technology that helps businesses make faster, smarter, and more human decisions across the entire IBP process. From optimizing promotions to balancing demand and supply, Sciemo's platform transforms messy, siloed data into measurable business impact. Its AI agents assist decision-makers in real-time, turning complexity into clarity. We are headquartered in New York City.\n\n\nROLE\n\nAs a Data Scientist, you will build the models that turn customer data into decisions — forecasting, optimization, measurement, and the analysis that tells us whether any of it is working.\n\nYou'll work across the full lifecycle: understanding a business problem, exploring the data, developing and validating models, and partnering with engineers to get them into production. You'll also work directly with customer data and customer-facing teams, which means your analysis needs to hold up under scrutiny from people whose decisions depend on it.\n\nThis role is a strong fit for someone earlier in their career who wants real ownership quickly. You'll get direct mentorship from our Co-Founder & CAIO and senior engineers, and the scope to grow fast.\n\n\n\n\nRESPONSIBILITIES\n\nModeling & Analysis\n\n• Develop, validate, and iterate on models for forecasting, optimization, anomaly detection, and measurement.\n\n• Perform exploratory analysis on complex customer datasets to surface patterns worth acting on.\n\n• Design and analyze experiments; build the measurement approaches that quantify business impact.\n\n• Establish rigorous validation practices — backtesting, holdouts, and honest error analysis.\n\nProduction & Collaboration\n\n• Partner with ML and data engineers to move models from notebook to production.\n\n• Contribute to feature engineering, evaluation pipelines, and model monitoring.\n\n• Write clean, reproducible Python that other people can read and build on.\n\nBusiness Impact\n\n• Translate business questions into analytical problems, and analytical results back into recommendations.\n\n• Communicate findings clearly to internal teams and customers, including non-technical audiences.\n\n• Follow deployed models into the real world and help make sure they're delivering what we promised.\n\n\n\n\nALL ABOUT YOU\n\n• Experience developing and validating models on real, messy data — through internships, prior roles, or substantive project work.\n\n• Solid foundation in statistics and machine learning: regression, time series, tree-based methods, experimental design.\n\n• Strong Python (pandas, scikit-learn, and the surrounding ecosystem) and strong SQL.\n\n• Curiosity about the business problem behind the data, not just the modeling technique.\n\n• Clear communication — you can explain what you did, why, and what it means, to someone who doesn't do this for a living.\n\n• Strong problem-solving skills, adaptability, and a \"hacker\" mentality.\n\n• Eagerness to learn quickly in a startup environment.\n\nNice to have\n\n• Exposure to CPG, retail, or consumer brand data.\n\n• Experience with Spark, cloud platforms (AWS or similar), or orchestration tools.\n\n• Familiarity with LLMs and their practical use in analytical workflows.\n\n\n\n\nBENEFITS & PERKS\n\nCheck out our one pager https://sciemo.atlassian.net/wiki/external/NDRhYTRlZGVmNjY0NGI4MTljYzIwOGQyNzdmYzBlOTM!\n\n\n\n\nLOCATION\n\nHybrid role based in New York City; open to remote U.S. candidates willing to travel monthly to our NYC office.\n\nequal opportunity employer\n\nWe are an equal opportunity employer and consider applicants without regard to gender, gender identity, sexual orientation, race, ethnicity, disability, veteran status, or any other characteristic protected by law. We actively encourage diversity, inclusion, and equitable hiring practices.\n\nIf you require accommodations during the hiring process, please reach out to our recruitment team at join@sciemo.ai",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/sciemo/208da924-4a08-4be7-a20c-a420f08e77d2/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "URL (LinkedIn)",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "URL (Github, Kaggle, Stackoverflow, Website, Portfolio)",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "When are you available to start?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Monthly Availability",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the US?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for work authorization ",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What type of visa sponsorship will you require?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Visa Sponsorhip Not Required",
+     "F-1 OPT",
+     "H-1B",
+     "TN",
+     "O-1",
+     "H1B1",
+     "E-3"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Additional Information ",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "650c8614-4194-430b-88cf-3fbfb6391a9e",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 9,
+  "fetched_at": "2026-11-19T00:22:21Z"
+ },
+ "output_resume": "builder/older/resumes/sciemo--data-scientist--8f05091d.docx",
+ "output_status": "builder/older/status/sciemo--data-scientist--8f05091d.json",
+ "output_answers": "builder/older/answers/sciemo--data-scientist--8f05091d.json",
+ "output_cover_letter": "builder/older/cover_letters/sciemo--data-scientist--8f05091d.docx",
+ "job_link": "https://jobs.ashbyhq.com/sciemo/208da924-4a08-4be7-a20c-a420f08e77d2/application?embed=true",
+ "apply_link": "https://jobs.ashbyhq.com/sciemo/208da924-4a08-4be7-a20c-a420f08e77d2/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] URL (LinkedIn)",
+  "[ANSWER, optional] URL (Github, Kaggle, Stackoverflow, Website, Portfolio)",
+  "[ANSWER, required] When are you available to start?",
+  "[ANSWER, required] Monthly Availability  (options: Yes | No)",
+  "[ANSWER, required] Are you legally authorized to work in the US?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for work authorization",
+  "[ANSWER, required] What type of visa sponsorship will you require?  (options: Visa Sponsorhip Not Required | F-1 OPT | H-1B | TN | O-1 | H1B1 | E-3)",
+  "[ANSWER, optional] Additional Information",
+  "[ANSWER, optional] 650c8614-4194-430b-88cf-3fbfb6391a9e",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location"
+ ]
+}

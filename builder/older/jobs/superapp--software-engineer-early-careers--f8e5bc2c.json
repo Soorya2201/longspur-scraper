@@ -1,0 +1,213 @@
+{
+ "job_id": "superapp--software-engineer-early-careers--f8e5bc2c",
+ "date_folder": "older",
+ "key": "greenhouse:8813982002",
+ "company": "SuperApp",
+ "title": "Software Engineer - Early Careers",
+ "url": "https://job-boards.greenhouse.io/superapp/jobs/8813982002",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 86,
+ "priority_company": false,
+ "locations": [
+  "SF"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "algorithms",
+  "c++",
+  "docker",
+  "frontend",
+  "java",
+  "kubernetes",
+  "machine learning",
+  "perception",
+  "python",
+  "react",
+  "rest apis",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-09-16T13:41:59Z",
+ "first_seen": "2026-10-30T23:52:57Z",
+ "job_description": "About SuperApp\n\nAI was single-player. SuperApp makes it multiplayer.\n\nSuperApp is building the AI collaboration super app—a shared workspace where people and leading AI models think, create, and make decisions together in real time. Instead of splitting communication, AI assistance, and content creation across separate tools, SuperApp brings group messaging, multi-model intelligence, and collaborative creation into one continuous experience.\n\nTeams can move from an initial conversation to a finished document, presentation, spreadsheet, or interactive app without losing the sources, decisions, feedback, and context that shaped the work. SuperApp is multi-provider by design: people can choose, pin, or compare leading models, while the platform can route each step to the capability best suited to the task. (superapp.chat)\n\nOur Engineering Team architects the underlying operating system, core services, platform infrastructure, dev toolkits, core algorithms, machine learning models, packaged end-user apps, and app store marketplace. SuperApp engineers are excited to solve hard problems for complex organizations and are self-starters from day one.\n\nAs a Software Engineer, you’ll design and develop SuperApp services and applications, touching various layers of the stack. Our product and infrastructure is written in Go, Python, Java, and C++. Our tech stack is React and Typescript on the frontend. We operate using the micro-services model and leverage Docker and Kubernetes for our deployments.\n\nWe're hiring across all teams and technical areas, which includes Product Engineering and Infrastructure Engineering!\n\nWhat you’ll do:\n\n• Collaborate with other engineers, product designers, and product managers to drive new features and applications from ideation to implementation to production\n\n• Develop the user interfaces of applications, the core platform, and reusable components\n\n• Evaluating new frontend libraries and technologies to fit our needs and iterating on and maintaining Instabase's frontend stack\n\n• Develop new features that can be leveraged by the other Instabase teams to develop apps and solutions\n\n• Move fast and be empowered to make product and design decisions. You will start contributing to our codebase during your first week, and as an early team member, you will help shape the UI and direction of our product\n\nAbout you:\n\n• Bachelor’s, Master’s, or PhD program in Computer Science, Human Computer Interaction, Applied Mathematics, Computer Engineering, or a degree in a related field\n\n• Preferred graduation date between May 2027 - June 2027\n\n• Proficient in one of more of the following languages and frameworks: Python, Go, React, and REST APIs.\n\n• Solid communication and collaboration and a strong eagerness to learn\n\nBenefits:\n\n• Flexible PTO: Because life is better when you actually live it!\n\n• Comprehensive Coverage: Top-notch medical, dental, and vision insurance.\n\n• Parental Leave & Fertility Benefits: Supporting you in growing your family, your way.\n\n• Therapy Sessions Covered: Mental health matters—10 free sessions through Samata Health.\n\n• Wellness Stipend: For gym memberships, fitness tech, or whatever keeps you thriving.\n\n• Lunch on Us: Enjoy a lunch credit when you’re in the office.\n\n#Li-Hybrid\n\nSuperApp is an Equal Opportunity Employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender perception or identity, national origin, age, marital status, protected veteran status, or disability status. Research shows that in order to apply for a job, women feel they need to meet 100% of the criteria while men usually apply after meeting about 60%. Regardless of how you identify, if you believe you can do the job and are a good match, we encourage you to apply.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/superapp/jobs/8813982002",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Graduation Date",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Dec 2025",
+     "May 2026",
+     "June 2026",
+     "July 2026"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Target Start Date",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "June 2026",
+     "July 2026"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Area of Interest",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Product Engineering",
+     "Infrastructure Engineering"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Github Profile",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "DisabilityStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I do not want to answer",
+     "No, I do not have a disability and have not had one in the past",
+     "Yes, I have a disability, or have had one in the past"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-21T07:48:52Z"
+ },
+ "output_resume": "builder/older/resumes/superapp--software-engineer-early-careers--f8e5bc2c.docx",
+ "output_status": "builder/older/status/superapp--software-engineer-early-careers--f8e5bc2c.json",
+ "output_answers": "builder/older/answers/superapp--software-engineer-early-careers--f8e5bc2c.json",
+ "output_cover_letter": "builder/older/cover_letters/superapp--software-engineer-early-careers--f8e5bc2c.docx",
+ "job_link": "https://job-boards.greenhouse.io/superapp/jobs/8813982002",
+ "apply_link": "https://job-boards.greenhouse.io/superapp/jobs/8813982002",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Graduation Date  (options: Dec 2025 | May 2026 | June 2026 | July 2026)",
+  "[ANSWER, required] Target Start Date  (options: June 2026 | July 2026)",
+  "[ANSWER, required] Area of Interest  (options: Product Engineering | Infrastructure Engineering)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, optional] Resume/CV",
+  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, required] Github Profile",
+  "[EEO - do not auto-answer, optional] DisabilityStatus  (options: I do not want to answer | No, I do not have a disability and have not had one in the past | Yes, I have a disability, or have had one in the past)",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

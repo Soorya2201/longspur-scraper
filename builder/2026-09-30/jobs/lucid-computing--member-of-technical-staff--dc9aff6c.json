@@ -1,0 +1,134 @@
+{
+ "job_id": "lucid-computing--member-of-technical-staff--dc9aff6c",
+ "date_folder": "2026-09-30",
+ "key": "ashby:a19cd7c3-6ed2-4659-bf9a-1c27200319d7",
+ "company": "Lucid Computing",
+ "title": "Member of Technical Staff",
+ "url": "https://jobs.ashbyhq.com/lucidcomputing/a19cd7c3-6ed2-4659-bf9a-1c27200319d7/application?embed=true",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 85,
+ "priority_company": false,
+ "locations": [
+  "SF",
+  "London, UK"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c",
+  "c++",
+  "compilers",
+  "cuda",
+  "distributed systems",
+  "gpu",
+  "machine learning",
+  "networking",
+  "rust",
+  "security",
+  "systems programming",
+  "triton"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-09-30T14:18:55Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "The Role\n\nLucid builds verifiable compute infrastructure: systems that produce cryptographic evidence about what AI hardware is doing, where it's doing it, and whether the computation matched what was claimed. \n\n\n\nWhere We're Hiring\n\nApplied cryptography. Attestation protocols, proof systems, and the evidence formats that make a claim about compute independently checkable. You've built cryptographic systems that shipped, and you can reason about threat models as fluently as about primitives.\n\nHardware and silicon security. Roots of trust, TEEs and secure enclaves, and attestation on modern accelerators, including direct technical work with silicon vendors. You know GPU architecture and how logical tensors map to physical hardware.\n\nGPU, compilers, and ML systems. Static analysis of kernels to extract memory access patterns and computational structure, and deriving what a workload should do from its definition. CUDA, Triton, CUTLASS, PTX/SASS, MLIR/LLVM.\n\nDistributed systems and infrastructure. The platform that collects, stores, and serves verification evidence at cluster scale, plus the control plane around it. You've built distributed systems where correctness and availability both actually mattered.\n\nNetworking and measurement. Network taps, timing and latency measurement, and the inference problems underneath geolocating compute. You're comfortable with noisy physical-world signals and adversaries who know you're measuring.\n\nTrusted environments and security engineering. Building and defending hardened compute environments, including physical and supply-chain security. Prior work in classified, regulated, or high-assurance settings is directly relevant.\n\nIf your specialty is adjacent to these but not on the list, apply anyway and tell us where you'd fit.\n\n\n\n\nWhat Every Track Requires\n\n - Real depth in your area. Years of it, or unusual velocity that substitutes for years. We'd rather have the person who's the local expert on one thing than four people who've touched everything.\n\n - Strong systems programming. Rust, C, C++, or Go, with the correctness bar that comes with security-critical infrastructure.\n\n - Ownership. You can take a problem from ambiguous question to shipped system without a spec or a manager checking in. At our size, the person who built it is also the person who explains it to customers, vendors, and regulators.\n   \n\nBonus\n\n - Formal methods or verification tooling\n\n - Open-source contributions to infrastructure or security projects\n\n - Experience at a company at a similar stage (sub-50 people, pre-Series A or Series A)\n\n - Genuine interest in AI safety, governance, or responsible deployment\n   \n\nNote on level and scope\n\nWe're open to both early-career and experienced candidates. For the latter, we're open to higher compensation and more senior titles. We'll also consider exceptional candidates on a part-time basis.\n\nPracticalities\n\nThis role can be based in San Francisco or London, or fully remote. The base salary range for this role is listed above. Compensation also includes equity.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/lucidcomputing/a19cd7c3-6ed2-4659-bf9a-1c27200319d7/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn or personal website",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you hear about this opportunity?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Earliest start date",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you located in SF or London? If not, are you open to relocation?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why Lucid?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Anything else you'd like us to know?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-11-26T04:04:52Z"
+ },
+ "output_resume": "builder/2026-09-30/resumes/lucid-computing--member-of-technical-staff--dc9aff6c.docx",
+ "output_status": "builder/2026-09-30/status/lucid-computing--member-of-technical-staff--dc9aff6c.json",
+ "output_answers": "builder/2026-09-30/answers/lucid-computing--member-of-technical-staff--dc9aff6c.json",
+ "output_cover_letter": "builder/2026-09-30/cover_letters/lucid-computing--member-of-technical-staff--dc9aff6c.docx",
+ "job_link": "https://jobs.ashbyhq.com/lucidcomputing/a19cd7c3-6ed2-4659-bf9a-1c27200319d7/application?embed=true",
+ "apply_link": "https://jobs.ashbyhq.com/lucidcomputing/a19cd7c3-6ed2-4659-bf9a-1c27200319d7/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] How did you hear about this opportunity?",
+  "[ANSWER, required] Earliest start date",
+  "[ANSWER, required] Are you located in SF or London? If not, are you open to relocation?",
+  "[ANSWER, optional] Why Lucid?",
+  "[ANSWER, optional] Anything else you'd like us to know?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn or personal website"
+ ]
+}

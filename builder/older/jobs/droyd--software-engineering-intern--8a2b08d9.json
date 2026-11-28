@@ -1,0 +1,133 @@
+{
+ "job_id": "droyd--software-engineering-intern--8a2b08d9",
+ "date_folder": "older",
+ "key": "ashby:8d46ed05-1b38-4c68-938e-f10b4c7d4694",
+ "company": "Droyd",
+ "title": "Software Engineering Intern",
+ "url": "https://jobs.ashbyhq.com/droyd/8d46ed05-1b38-4c68-938e-f10b4c7d4694",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 80,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "backend",
+  "c++",
+  "ci/cd",
+  "data pipelines",
+  "embedded",
+  "linux",
+  "networking",
+  "python",
+  "robotics",
+  "rust",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2024-06-06T20:33:14Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "About the Team\n\nDroyd builds autonomous robotic systems that automate repetitive manual work in real environments. Our robots run under tight latency, reliability, and hardware constraints, which makes software a core part of everything we ship.\n\nOur software team builds the systems that connect models to hardware, manage fleets, and keep robots operating in production.\n\nAbout the Role\n\nAs a Software Engineering Intern at Droyd, you’ll work across our backend and systems software stack. You’ll help build the infrastructure that powers learning, inference, control, and fleet operations for our robotic arms.\n\nThis role is based in San Francisco, CA. We’re an in-person company. We build faster that way.\n\nIn This Role, You’ll\n\n - Design and implement backend systems that integrate AI models with robotic hardware\n\n - Work on projects such as data pipelines, embedded and systems software, observability tooling, and fleet infrastructure\n\n - Help build and optimize low-latency streaming and video processing pipelines\n\n - Support integrations with external robotic systems, including ROS2 nodes and hardware interfaces\n\nWe’re Looking For Candidates Who\n\n - Are current juniors or seniors (or equivalent) studying computer science, computer engineering, or a related field\n\n - Are comfortable programming in languages such as Python, C++, or Rust\n\n - Have interest or experience in systems programming, embedded software, or robotics\n\n - Are willing to balance school and work in a fast-paced environment\n\n - Take ownership, learn quickly, and can carry projects forward with guidance\n\nNice to Have\n\n - Experience with Linux systems, networking, or process management\n\n - Exposure to hardware interfaces such as UART, I2C, CAN, or similar protocols\n\n - Familiarity with cloud platforms, CI/CD, or real-time systems\n\nAbout Droyd\n\nDroyd builds autonomous robotic systems to automate manual work for enterprises. We design the hardware, write the control and software stack, and deploy robots that operate in real production environments.\n\nIf we do this right, robots stop being demos and start being tools people rely on every day.\n\nJoin us and help build systems that ship.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/droyd/8d46ed05-1b38-4c68-938e-f10b4c7d4694/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Social URL or website",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you willing to start immediately?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-11-24T16:34:14Z"
+ },
+ "output_resume": "builder/older/resumes/droyd--software-engineering-intern--8a2b08d9.docx",
+ "output_status": "builder/older/status/droyd--software-engineering-intern--8a2b08d9.json",
+ "output_answers": "builder/older/answers/droyd--software-engineering-intern--8a2b08d9.json",
+ "output_cover_letter": "builder/older/cover_letters/droyd--software-engineering-intern--8a2b08d9.docx",
+ "job_link": "https://jobs.ashbyhq.com/droyd/8d46ed05-1b38-4c68-938e-f10b4c7d4694",
+ "apply_link": "https://jobs.ashbyhq.com/droyd/8d46ed05-1b38-4c68-938e-f10b4c7d4694/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Social URL or website",
+  "[ANSWER, required] Are you willing to start immediately?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, optional] GitHub URL",
+  "[PROFILE, optional] Resume",
+  "[PROFILE, required] Location"
+ ]
+}

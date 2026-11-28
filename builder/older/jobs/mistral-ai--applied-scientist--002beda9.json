@@ -1,0 +1,182 @@
+{
+ "job_id": "mistral-ai--applied-scientist--002beda9",
+ "date_folder": "older",
+ "key": "ashby:5d15e1fe-789d-451d-8521-568906620c21",
+ "company": "Mistral AI",
+ "title": "Applied Scientist",
+ "url": "https://jobs.ashbyhq.com/mistral.ai/5d15e1fe-789d-451d-8521-568906620c21",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": true,
+ "locations": [
+  "Palo Alto",
+  "Palo Alto, California",
+  "New York"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "diffusion",
+  "full stack",
+  "gpu",
+  "jax",
+  "machine learning",
+  "python",
+  "pytorch",
+  "rag",
+  "robotics",
+  "time series"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-03T18:33:59Z",
+ "first_seen": "2026-10-05T21:56:58Z",
+ "job_description": "ABOUT MISTRAL\n\nMistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms.\n\nWe are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited.\n\n\n\n\nTHE ROLE\n\n \n\nMistral AI is seeking Applied Scientists and Research Engineers to drive innovative research and collaborate with clients on complex research projects.\n\nYou will develop SOTA models across different modalities such as text, image, and speech. By developing novel methods and research ideas you will apply these models across a diverse set of use cases and domains. Working cross-functionally with both external and internal science, engineering, and product teams you will deliver high-impact AI solutions that turn the needle.\n\n \n\n\nWHAT YOU WILL DO\n\n \n\n• Run pre-training, post-training and deploy state of the art models on clusters with thousands of GPUs. You don’t panic when you see OOM errors or when NCCL feels like not wanting to talk.\n\n• Generate and curate data for pre-training and post-training, working on evaluations and making sure the model’s performance beats expectations.\n\n• Develop the necessary tools and frameworks to facilitate data generation, model training, evaluation and deployment.\n\n• Collaborate with cross-functional teams to tackle complex use cases using agents and RAG pipelines.\n\n• Manage research projects and communications with client research teams.\n\n\n\n \n\n\nWHAT WE'RE LOOKING FOR\n\n \n \n\n• You have excellent communication skills. You are at ease explaining complex technical concepts to both technical and non-technical audiences.\n\n• You’re an expert with PyTorch or JAX.\n\n• You’re not afraid of contributing to a big codebase and can find yourself around independently with little guidance.\n\n• You write clean, readable, high-performance, fault-tolerant Python code.\n\n• You don’t need roadmaps: you just do. You don’t need a manager: you just ship.\n\n• Low-ego, collaborative and eager to learn.\n\n• You have a track record of success through personal projects, professional projects or in academia.\n\n \n\n\nNICE TO HAVE\n\n \n \n\n• Hold a PhD / master in a relevant field (e.g., Mathematics, Physics, Machine Learning, Computer Science & Engineering), but if you’re an exceptional candidate from a different background, you should apply.\n\n• Can bring a variety of research experience (agents, multi-modality, robotics, diffusion, time-series).\n\n• Have contributed to a large codebase used by many (open source or in the industry).\n\n• Have a track record of publications in top academic journals or conferences.\n\n• Love improving existing code by fixing typing issues, adding tests and improving CI pipelines.\n\n \n \n\n\n\n\nWHAT WE OFFER\n\nWe offer a comprehensive benefits package designed to support your well-being, growth, and work-life balance. Benefits vary by country and may include healthcare coverage, parental leave, retirement plans, relocation support, wellness programs, meal and transportation allowances, and other location-specific perks.\n\nFor the most up-to-date details on benefits available in your location, please refer to our Benefits page https://app.notion.com/p/mistralai/Benefits-at-Mistral-36e6ba59a7fe836b93dd01737fcc27ef?source=copy_link.\n\n\n\n\nPRIVACY POLICY\n\nYour privacy matters to us. You can learn more about how we handle your personal data in our Applicant Privacy Policy https://legal.mistral.ai/terms/applicant-privacy-policy.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/mistral.ai/5d15e1fe-789d-451d-8521-568906620c21/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current company",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Location",
+    "required": false,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Additional information",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Twitter",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Google Scholar",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Design Portfolio",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This position is based in our Palo Alto, San Francisco, or New York office. We offer visa transfers and relocation assistance. Please confirm your situation:",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you run training jobs over multiple GPU nodes, if so what parallelism techniques have you used? - If there are certain frameworks to do this, which ones?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you done supervised fine-tuning work? If so, can you describe the nature of it?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-26T11:16:05Z"
+ },
+ "output_resume": "builder/older/resumes/mistral-ai--applied-scientist--002beda9.docx",
+ "output_status": "builder/older/status/mistral-ai--applied-scientist--002beda9.json",
+ "output_answers": "builder/older/answers/mistral-ai--applied-scientist--002beda9.json",
+ "output_cover_letter": "builder/older/cover_letters/mistral-ai--applied-scientist--002beda9.docx",
+ "job_link": "https://jobs.ashbyhq.com/mistral.ai/5d15e1fe-789d-451d-8521-568906620c21",
+ "apply_link": "https://jobs.ashbyhq.com/mistral.ai/5d15e1fe-789d-451d-8521-568906620c21/application",
+ "company_size": "large",
+ "company_size_basis": "268 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (268 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Additional information",
+  "[ANSWER, optional] Google Scholar",
+  "[ANSWER, optional] Design Portfolio",
+  "[ANSWER, required] This position is based in our Palo Alto, San Francisco, or New York office. We offer visa transfers and relocation assistance. Please confirm your situation:",
+  "[ANSWER, required] Have you run training jobs over multiple GPU nodes, if so what parallelism techniques have you used? - If there are certain frameworks to do this, which ones?",
+  "[ANSWER, required] Have you done supervised fine-tuning work? If so, can you describe the nature of it?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Current company",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Current Location",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Twitter",
+  "[PROFILE, optional] GitHub"
+ ]
+}

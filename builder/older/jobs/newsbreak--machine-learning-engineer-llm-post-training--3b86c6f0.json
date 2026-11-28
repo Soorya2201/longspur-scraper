@@ -1,0 +1,237 @@
+{
+ "job_id": "newsbreak--machine-learning-engineer-llm-post-training--3b86c6f0",
+ "date_folder": "older",
+ "key": "greenhouse:4688409006",
+ "company": "NewsBreak",
+ "title": "Machine Learning Engineer, LLM Post-Training",
+ "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4688409006",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 86,
+ "priority_company": false,
+ "locations": [
+  "Mountain View, California, United States",
+  "Mountain View, California, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "distributed training",
+  "fine-tuning",
+  "gpu",
+  "hugging face",
+  "llm",
+  "machine learning",
+  "pytorch",
+  "reinforcement learning",
+  "vllm"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-06-10T18:13:25Z",
+ "first_seen": "2026-10-09T07:22:32Z",
+ "job_description": "About NewsBreak\n\nLocal life runs on local information. What happened down the street? Who can fix this? Where should we go tonight? NewsBreak started in 2015 to answer these questions, and today more than 40 million people a month rely on us to follow what’s going on in their zip code.\n\nThree platforms with one vision: powering local life. Led by founder and CEO Jeff Zheng, NewsBreak is our local life and news platform; Nearby AI connects people with local businesses; and NDot AI helps publishers and creators grow and earn.\n\nBuilding for the long term. A $115 million Series C made us a unicorn in 2021, and we keep investing in our people. We’re Great Place to Work® certified and named to Fast Company’s Best Workplaces for Innovators (2025) and Fortune’s Best Workplaces in the Bay Area™ (2026).\n\nEveryone makes an impact. Whether you write code, shape products, tell our story, or run the business, we want people who own projects end to end, stay curious, and speak up. Join us.\n\nLearn more at: NewsBreak, Nearby AI, NDot AI\n\nAbout the Role\n\nWe are looking for a hands-on Machine Learning Engineer to drive the post-training of our large language models, with a strong emphasis on reinforcement learning (RL). You will own the full post-training stack — continuous pre-training (CPT), supervised fine-tuning (SFT), and RL — along with the data preparation that powers it. Just as important, you will work directly with product and business teams to translate real-world use cases into concrete training objectives and ship model improvements quickly. This is a high-ownership role for someone who has actually trained models, not just read about it.\n\nResponsibilities\n\n• Lead post-training of our LLMs across the full pipeline: continuous pre-training, SFT, and reinforcement learning, with RL as the primary focus (e.g., RLHF, PPO, GRPO, DPO, and related methods).\n\n• Design, build, and curate the data that drives each training stage — instruction/SFT datasets, preference pairs, reward signals, on-policy rollouts, and rejection-sampled completions — and define data-preparation strategies tailored to specific business needs.\n\n• Partner closely with business and product stakeholders to understand their scenarios, rapidly convert requirements into training plans, and deliver targeted model capabilities on tight timelines.\n\n• Run large-scale training on mid-to-large GPU clusters, applying distributed-training techniques (data parallelism, FSDP, and where relevant tensor/pipeline parallelism) and tuning for throughput and stability.\n\n• Build and maintain evaluation and reward/verifier pipelines to measure model quality, prevent regressions, and ensure training–serving consistency.\n\n• Stay current with post-training research and turn promising techniques into working, production-ready code.\n\nRequirements\n\n• Hands-on LLM post-training experience. You have personally run CPT, SFT, and RL training — with demonstrated, practical RL experience (RLHF / PPO / GRPO / DPO or similar), beyond just launching training scripts.\n\n• Strong data engineering for ML. You can independently design data-preparation plans for a given business scenario — sourcing, cleaning, filtering, labeling strategy, and synthetic/preference data generation — to meet specific product requirements.\n\n• Proven large-scale GPU training ability. You have trained LLMs on mid-to-large GPU hardware and are comfortable with distributed training and debugging at scale.\n\n• Strong PyTorch fundamentals; working familiarity with frameworks such as Hugging Face TRL/Accelerate, DeepSpeed or FSDP, and inference engines like vLLM.\n\n• Solid understanding of tokenization, attention, chat templates, and common failure modes in alignment/agent training.\n\n• A bias toward fast iteration and business impact, with strong communication skills to work across research and product teams.\n\nPreferred Qualifications\n\n• Experience designing reward models or rule-based verifiers for RL.\n\n• Experience with tool-use / agentic model training (function calling, multi-step planning).\n\n• Publications or open-source contributions in LLM post-training or RL.\n\nBenefits\n\nWe offer a competitive benefits package:\n\n• Health, dental, and vision care for you and your family (100% coverage for employee)\n\n• Top-tier 401(K) plan with company matching\n\n• Paid time off and paid holidays\n\n• FSA, HSA and commuter benefits programs\n\n• Team activity budget\n\nThe US base salary range for this full-time position is listed below. Pay may vary based on a number of factors including job-related skills, level, experience, geographic location and relevant education or training. At NewsBreak, we design our overall rewards package to attract top talents. Depending on the position, the role may also be eligible for discretionary bonus and options. Your recruiter can share more details during the hiring process.\n\nAnnual Base Pay Range\n\n$150,000—$230,000 USD\n\nCPRA Privacy Notice for California Candidates",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/newsbreak/jobs/4688409006",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States without requiring visa sponsorship now or in the future?",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "Yes",
+     "No — I will require H1B or other sponsorship",
+     "I currently have OPT/CPT"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What's your earliest start date?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work onsite in our Mountain View, CA office? (5 days in-office required)",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your salary expectations? Please state a range.",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you trained an LLM on a multi-GPU cluster (8+ GPUs)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you built data pipelines for LLM post-training (preference pairs, reward signals, etc.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you personally run RL training on an LLM (PPO, GRPO, DPO, or similar)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What makes you a strong fit for this role?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 9,
+  "fetched_at": "2026-11-21T03:30:20Z"
+ },
+ "output_resume": "builder/older/resumes/newsbreak--machine-learning-engineer-llm-post-training--3b86c6f0.docx",
+ "output_status": "builder/older/status/newsbreak--machine-learning-engineer-llm-post-training--3b86c6f0.json",
+ "output_answers": "builder/older/answers/newsbreak--machine-learning-engineer-llm-post-training--3b86c6f0.json",
+ "output_cover_letter": "builder/older/cover_letters/newsbreak--machine-learning-engineer-llm-post-training--3b86c6f0.docx",
+ "job_link": "https://job-boards.greenhouse.io/newsbreak/jobs/4688409006",
+ "apply_link": "https://job-boards.greenhouse.io/newsbreak/jobs/4688409006",
+ "company_size": "mid",
+ "company_size_basis": "62 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (62 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Are you legally authorized to work in the United States without requiring visa sponsorship now or in the future?  (options: Yes | No — I will require H1B or other sponsorship | I currently have OPT/CPT)",
+  "[ANSWER, required] What's your earliest start date?",
+  "[ANSWER, required] Are you able to work onsite in our Mountain View, CA office? (5 days in-office required)  (options: Yes | No)",
+  "[ANSWER, required] What are your salary expectations? Please state a range.",
+  "[ANSWER, required] Have you trained an LLM on a multi-GPU cluster (8+ GPUs)?  (options: Yes | No)",
+  "[ANSWER, required] Have you built data pipelines for LLM post-training (preference pairs, reward signals, etc.  (options: Yes | No)",
+  "[ANSWER, required] Have you personally run RL training on an LLM (PPO, GRPO, DPO, or similar)?  (options: Yes | No)",
+  "[ANSWER, required] What makes you a strong fit for this role?",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

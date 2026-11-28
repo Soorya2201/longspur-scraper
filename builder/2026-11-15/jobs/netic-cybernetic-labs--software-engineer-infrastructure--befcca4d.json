@@ -1,0 +1,202 @@
+{
+ "job_id": "netic-cybernetic-labs--software-engineer-infrastructure--befcca4d",
+ "date_folder": "2026-11-15",
+ "key": "ashby:178a50d3-f3e8-4031-829f-ce6d6f3ed245",
+ "company": "Netic (Cybernetic Labs)",
+ "title": "Software Engineer, Infrastructure",
+ "url": "https://jobs.ashbyhq.com/netic/178a50d3-f3e8-4031-829f-ce6d6f3ed245",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 76,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California",
+  "New York"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "biguous requirements to see around the corner for 1-2 years ahead of our current systems—measure impact and iterate continuously.",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "azure",
+  "ci/cd",
+  "databases",
+  "distributed systems",
+  "gcp",
+  "git",
+  "kubernetes",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "$145K – $330K",
+ "posted_at": "2026-11-15T19:38:21Z",
+ "first_seen": "2026-11-15T22:13:31Z",
+ "job_description": "Netic is the AI revenue engine for essential services who are the backbone of the American economy.  With $43M in funding from Founders Fund, Greylock, Hanabi, and Dylan Field who led our Series B, we helped our customers book hundreds of thousands of jobs across services industries in North America. There are now companies operating entirely AI-first on Netic.\n\n \n\nYou’ll join our team with relentless builders from Scale, Databricks, HRT, Meta, MIT, Stanford, and Harvard in bringing frontier AI to the physical economy, where the problems are hard, the data is complex, and the impact is immediate and tangible.\n\nAs an Infrastructure Engineer, you’ll architect and scale the backbone supporting our autonomous AI agents—tackling real-world challenges with immediate, tangible impact. You’ll collaborate with a driven team of builders to shape infrastructure and processes from the ground up, leveraging cutting-edge cloud and orchestration technologies. If you thrive in fast-paced, ambiguous environments and are excited to set new standards in the agentic space, this is your opportunity to build and leave your mark.\n\n \n\n\nWHAT YOU'LL DO\n\n - Build cloud infrastructure: Design and operate the backbone that hosts our AI agents and supports our platform.\n\n - Automate operations: Create infrastructure as code and automated deployment pipelines for reliable releases.\n\n - Enable scale: Implement systems that handle usage spikes gracefully through autoscaling and multi-region support.\n\n - Create observability: Build monitoring, logging, and dashboards that provide real-time visibility into system health.\n\n - Maintain security: Implement security best practices including IAM, network segmentation, and audit trails.\n\n\nWHAT YOU'LL BRING\n\n - Infrastructure experience: Seasoned in running distributed systems at scale with major cloud platforms (we use GCP but AWS and Azure is great, too).\n\n - Automation skills: Proven record of owning infrastructure-as-code and CI/CD pipelines (Terraform, Git Actions, etc).\n\n - Performance expertise: Experience optimizing systems and databases to meet latency and cost targets under multi-modal workloads. For example, experience with pgBouncer, Kubernetes-based autoscaling, and similar tools.\n\n - Observability knowledge: Fluent with modern monitoring and tracing tooling (we use Datadog) and built-in tools in Vercel or GCP.\n\n - Security awareness: Understanding of enterprise security requirements and compliance needs like authentication and service proxies.\n\n - Product mindset: Treat infrastructure as a product and prioritize ambiguous requirements to see around the corner for 1-2 years ahead of our current systems—measure impact and iterate continuously.\n\nOur values\n\n 1. Obsess over the customer\n\n 2. Every second counts\n\n 3. Sweat the details\n\n 4. There are no blockers\n\n 5. Be self-directed\n\n 6. Seek and speak the truth\n\n 7. Enjoy the ride\n    \n    \n\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or any other legally protected status. ",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/netic/178a50d3-f3e8-4031-829f-ce6d6f3ed245/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Github",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "When can you start a new role?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work from our SF office five days per week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What's the most interesting paper, blog post, or documentation you've read in the past month?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What percentage of time do you generally enjoy spending coding?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What technical domain do you prefer to work in and have most expertise with?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Front End",
+     "Full Stack",
+     "Back End",
+     "Infrastructure",
+     "Database Operations / SRE",
+     "Low-Level Systems Development",
+     "Distributed Systems",
+     "AI / ML"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your compensation expectations for this role?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Additional Information",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you over the age of 18?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 9,
+  "fetched_at": "2026-11-22T23:06:36Z"
+ },
+ "output_resume": "builder/2026-11-15/resumes/netic-cybernetic-labs--software-engineer-infrastructure--befcca4d.docx",
+ "output_status": "builder/2026-11-15/status/netic-cybernetic-labs--software-engineer-infrastructure--befcca4d.json",
+ "output_answers": "builder/2026-11-15/answers/netic-cybernetic-labs--software-engineer-infrastructure--befcca4d.json",
+ "output_cover_letter": "builder/2026-11-15/cover_letters/netic-cybernetic-labs--software-engineer-infrastructure--befcca4d.docx",
+ "job_link": "https://jobs.ashbyhq.com/netic/178a50d3-f3e8-4031-829f-ce6d6f3ed245",
+ "apply_link": "https://jobs.ashbyhq.com/netic/178a50d3-f3e8-4031-829f-ce6d6f3ed245/application",
+ "company_size": "small",
+ "company_size_basis": "26 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (26 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] When can you start a new role?",
+  "[ANSWER, required] Are you able to work from our SF office five days per week?",
+  "[ANSWER, required] What's the most interesting paper, blog post, or documentation you've read in the past month?",
+  "[ANSWER, required] What percentage of time do you generally enjoy spending coding?",
+  "[ANSWER, required] What technical domain do you prefer to work in and have most expertise with?  (options: Front End | Full Stack | Back End | Infrastructure | Database Operations / SRE | Low-Level Systems Development | Distributed Systems | AI / ML)",
+  "[ANSWER, optional] What are your compensation expectations for this role?",
+  "[ANSWER, optional] Additional Information",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, required] Are you over the age of 18?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] LinkedIn",
+  "[PROFILE, optional] Github",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Location"
+ ]
+}

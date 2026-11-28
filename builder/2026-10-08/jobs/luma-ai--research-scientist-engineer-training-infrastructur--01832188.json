@@ -1,0 +1,166 @@
+{
+ "job_id": "luma-ai--research-scientist-engineer-training-infrastructur--01832188",
+ "date_folder": "2026-10-08",
+ "key": "ashby:d2ecd718-6ba4-42a4-a067-e5f8c4c8bb1d",
+ "company": "Luma AI",
+ "title": "Research Scientist / Engineer – Training Infrastructure",
+ "url": "https://jobs.ashbyhq.com/lumaai/d2ecd718-6ba4-42a4-a067-e5f8c4c8bb1d",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": true,
+ "locations": [
+  "Redwood City, CA",
+  "Redwood City, California",
+  "Remote, US",
+  "Remote, EU",
+  "New York, NY",
+  "Remote, INT",
+  "Seattle, WA",
+  "London, UK"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "cuda",
+  "distributed systems",
+  "distributed training",
+  "docker",
+  "gpu",
+  "linux",
+  "networking",
+  "node.js",
+  "optimization",
+  "pytorch",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$195K – $395K • Offers Equity",
+ "posted_at": "2026-10-08T14:40:33Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "You'll build the distributed systems that train Luma's large-scale multimodal models across thousands of GPUs, so researchers can focus on innovation on top of reliable, efficient, scalable infrastructure.\n\nThis is hard PyTorch, CUDA, and distributed-systems work — advanced parallelism, training stability, and utilization across massive clusters. It fits an engineer who's solved real problems training foundation models at scale. If you haven't worked at the level of FSDP and multi-node training, this is the wrong depth.\n\nWhat You'll Own\n\n - Design, implement, and optimize efficient distributed training systems for models across thousands of GPUs.\n\n - Research and implement advanced parallelization (FSDP, Tensor Parallel, Pipeline Parallel, Expert Parallel).\n\n - Build monitoring, visualization, and debugging tools for large-scale training runs.\n\n - Optimize training stability, convergence, and resource utilization across massive clusters.\n\nFirst 90 Days\n\nOne way the first 90 could unfold.\n\n - Days 1–30 — Immerse & Diagnose: Learn the current training stack and where stability and utilization hurt at scale.\n\n - Days 30–60 — Ship & Validate: Land a parallelization or stability improvement that measurably helps a real training run.\n\n - Days 60–90 — Scale & Systemize: Build the monitoring and tooling that keeps large runs reliable and efficient.\n\nWhat You Bring\n\n - Extensive distributed PyTorch training and parallelisms in foundation-model training.\n\n - Deep understanding of GPU clusters, networking, and storage systems.\n\n - Familiarity with communication libraries (NCCL, MPI) and distributed-system optimization.\n\nNice to Have\n\n - Strong Linux systems administration and scripting.\n\n - Experience managing training runs across 100+ GPUs.\n\n - Experience with containerization, orchestration, and cloud infrastructure.\n\nAbout Luma: Luma's mission is to build unified general intelligence that can generate, understand, and operate in the physical world. We believe multimodality is critical for intelligence — the next step beyond language models comes from vision. Luma is an equal opportunity employer.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/lumaai/d2ecd718-6ba4-42a4-a067-e5f8c4c8bb1d/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Contact Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you open to relocation?",
+    "required": false,
+    "type": "ValueSelect",
+    "options": [
+     "N/A - I am already based in the required location.",
+     "Yes - I can relocate.",
+     "No - I am looking for remote only."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Want our monthly talent newsletter?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Portfolio/GitHub/Website",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you discover us?",
+    "required": false,
+    "type": "MultiValueSelect",
+    "options": [
+     "Referred by a Luma AI team member",
+     "Luma AI Website",
+     "I've used Luma products before",
+     "LinkedIn",
+     "Github",
+     "X/Twitter",
+     "Discord",
+     "Luma Hosted Event (e.g. Dinner)",
+     "External Event (e.g. Conference)",
+     "Reddit",
+     "University/College Job Board",
+     "University/College Event",
+     "Podcast",
+     "News"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-26T04:04:44Z"
+ },
+ "output_resume": "builder/2026-10-08/resumes/luma-ai--research-scientist-engineer-training-infrastructur--01832188.docx",
+ "output_status": "builder/2026-10-08/status/luma-ai--research-scientist-engineer-training-infrastructur--01832188.json",
+ "output_answers": "builder/2026-10-08/answers/luma-ai--research-scientist-engineer-training-infrastructur--01832188.json",
+ "output_cover_letter": "builder/2026-10-08/cover_letters/luma-ai--research-scientist-engineer-training-infrastructur--01832188.docx",
+ "job_link": "https://jobs.ashbyhq.com/lumaai/d2ecd718-6ba4-42a4-a067-e5f8c4c8bb1d",
+ "apply_link": "https://jobs.ashbyhq.com/lumaai/d2ecd718-6ba4-42a4-a067-e5f8c4c8bb1d/application",
+ "company_size": "small",
+ "company_size_basis": "10 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (10 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Contact Number",
+  "[ANSWER, optional] Are you open to relocation?  (options: N/A - I am already based in the required location. | Yes - I can relocate. | No - I am looking for remote only.)",
+  "[ANSWER, optional] Want our monthly talent newsletter?",
+  "[ANSWER, optional] How did you discover us?  (options: Referred by a Luma AI team member | Luma AI Website | I've used Luma products before | LinkedIn | Github | X/Twitter | Discord | Luma Hosted Event (e.g. Dinner) | External Event (e.g. Conference) | Reddit | University/College Job Board | University/College Event | Podcast | News)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location",
+  "[PROFILE, optional] LinkedIn URL",
+  "[PROFILE, optional] Portfolio/GitHub/Website"
+ ]
+}

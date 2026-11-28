@@ -1,0 +1,155 @@
+{
+ "job_id": "character-ai--research-engineer-ai-safety-alignment--90fcd31e",
+ "date_folder": "older",
+ "key": "ashby:a7ddb640-466f-4a1f-9a94-7465006aad05",
+ "company": "Character AI",
+ "title": "Research Engineer, AI Safety & Alignment",
+ "url": "https://jobs.ashbyhq.com/character/a7ddb640-466f-4a1f-9a94-7465006aad05",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "Redwood City, CA",
+  "Redwood City, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "data pipelines",
+  "docker",
+  "fine-tuning",
+  "gpu",
+  "kubernetes",
+  "llm",
+  "machine learning",
+  "reinforcement learning",
+  "system design",
+  "transformers"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$225K – $400K • Offers Equity",
+ "posted_at": "2025-10-03T21:34:52Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "ABOUT THE ROLE AND TEAM\n\nJoining us as a Research Engineer, you'll be at the forefront of tackling one of the most critical challenges in AI today: safety and alignment. Your work will be pivotal in understanding and mitigating the risks of advanced AI, conducting foundational research to make our models safer, and solving the core technical problems of AI alignment—ensuring our models behave in accordance with human values and intentions.\n\nThe Safety team is dedicated to pioneering and implementing techniques that make our models more robust, honest, and harmless. As a Research Engineer, you will bridge the gap between theoretical research and practical application, writing high-quality code to test hypotheses and integrating successful safety solutions directly into our products. Your research will not only protect millions of users but also contribute to the broader scientific community's understanding of how to build safe, beneficial AI.\n\n\n\n\nWHAT YOU'LL DO\n\n - Develop and implement novel evaluation methodologies and metrics to assess the safety and alignment of large language models.\n\n - Research and develop cutting-edge techniques for model alignment, value learning, and interpretability.\n\n - Conduct adversarial testing to proactively uncover potential vulnerabilities and failure modes in our models.\n\n - Analyze and mitigate biases, toxicity, and other harmful behaviors in large language models through techniques like reinforcement learning from human feedback (RLHF) and fine-tuning.\n\n - Collaborate with engineering and product teams to translate safety research into practical, scalable solutions and best practices.\n\n - Stay abreast of the latest advancements in AI safety research and contribute to the academic community through publications and presentations.\n   \n\n\nWHO YOU ARE\n\n - Hold a PhD (or equivalent experience) in a relevant field such as Computer Science, Machine Learning, or a related discipline.\n\n - Write clear and clean production-facing and training code\n\n - Experience working with GPUs (training, serving, debugging)\n\n - Experience with data pipelines and data infrastructure\n\n - Strong understanding of modern machine learning techniques, particularly transformers and reinforcement learning, with a focus on their safety implications.\n\n - Are passionate about the responsible development of AI and dedicated to solving complex safety challenges.\n   \n\n\nNICE TO HAVE\n\n - Experience with product experimentation and A/B testing\n\n - Experience training large models in a distributed setting\n\n - Familiarity with ML deployment and orchestration (Kubernetes, Docker, cloud)\n\n - Experience with explainable AI (XAI) and interpretability techniques.\n\n - Have research in AI safety, alignment, ethics, or a related area.\n\n - Knowledge of the broader societal and ethical implications of AI, including policy and governance.\n\n - Publications in relevant academic journals or conferences in the field of machine learning\n\n\n\n\n\n\nABOUT CHARACTER.AI\n\nCharacter.AI http://Character.AI empowers people to connect, learn and tell stories through interactive entertainment. Over 20 million people visit Character.AI http://Character.AI every month, using our technology to supercharge their creativity and imagination. Our platform lets users engage with tens of millions of characters, enjoy unlimited conversations, and embark on infinite adventures.\n\n\nIn just two years, we achieved unicorn status and were honored as Google Play's AI App of the Year—a testament to our innovative technology and visionary approach.\n\n\nJoin us and be a part of establishing this new entertainment paradigm while shaping the future of Consumer AI!\n\n\nAt Character, we value diversity and welcome applicants from all backgrounds. As an equal opportunity employer, we firmly uphold a non-discrimination policy based on race, religion, national origin, gender, sexual orientation, age, veteran status, or disability. Your unique perspectives are vital to our success.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/character/a7ddb640-466f-4a1f-9a94-7465006aad05/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin Profile",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you open to working in a hybrid setup, with 3 days/week onsite at our Redwood City office?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "When could you start working?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you authorized to work lawfully in the US?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No",
+     "Complicated - would want to discuss"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about Character AI?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Linkedin",
+     "Indeed",
+     "Glassdoor",
+     "Referral",
+     "Character Careers Page",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Why are you interested in working at Character AI?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "[Optional] What is one feature you would be excited to add or improve?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-26T16:07:56Z"
+ },
+ "output_resume": "builder/older/resumes/character-ai--research-engineer-ai-safety-alignment--90fcd31e.docx",
+ "output_status": "builder/older/status/character-ai--research-engineer-ai-safety-alignment--90fcd31e.json",
+ "output_answers": "builder/older/answers/character-ai--research-engineer-ai-safety-alignment--90fcd31e.json",
+ "output_cover_letter": "builder/older/cover_letters/character-ai--research-engineer-ai-safety-alignment--90fcd31e.docx",
+ "job_link": "https://jobs.ashbyhq.com/character/a7ddb640-466f-4a1f-9a94-7465006aad05",
+ "apply_link": "https://jobs.ashbyhq.com/character/a7ddb640-466f-4a1f-9a94-7465006aad05/application",
+ "company_size": "small",
+ "company_size_basis": "13 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (13 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you open to working in a hybrid setup, with 3 days/week onsite at our Redwood City office?  (options: Yes | No)",
+  "[ANSWER, required] When could you start working?",
+  "[ANSWER, required] Are you authorized to work lawfully in the US?  (options: Yes | No | Complicated - would want to discuss)",
+  "[ANSWER, required] How did you hear about Character AI?  (options: Linkedin | Indeed | Glassdoor | Referral | Character Careers Page | Other)",
+  "[ANSWER, required] Why are you interested in working at Character AI?",
+  "[ANSWER, optional] [Optional] What is one feature you would be excited to add or improve?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Linkedin Profile",
+  "[PROFILE, required] Resume"
+ ]
+}

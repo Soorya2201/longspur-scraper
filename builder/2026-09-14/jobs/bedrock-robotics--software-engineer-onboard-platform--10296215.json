@@ -1,0 +1,131 @@
+{
+ "job_id": "bedrock-robotics--software-engineer-onboard-platform--10296215",
+ "date_folder": "2026-09-14",
+ "key": "ashby:1871fdc6-6eba-4397-8725-c4e5c036ab54",
+ "company": "Bedrock Robotics",
+ "title": "Software Engineer, Onboard Platform",
+ "url": "https://jobs.ashbyhq.com/bedrock-robotics/1871fdc6-6eba-4397-8725-c4e5c036ab54",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 77,
+ "priority_company": true,
+ "locations": [
+  "San Francisco, CA",
+  "San Francisco, California",
+  "New York, NY"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "algorithms",
+  "c++",
+  "cuda",
+  "embedded",
+  "evaluation",
+  "gpu",
+  "linux",
+  "machine learning",
+  "python",
+  "robotics",
+  "rust"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-09-14T15:58:58Z",
+ "first_seen": "2026-10-05T21:56:58Z",
+ "job_description": "JOIN THE TEAM BRINGING AUTONOMY TO THE BUILT WORLD\n\n\nAt Bedrock, we're moving AI out of the lab and onto real job sites. Our team includes veterans who helped launch Waymo, scaled Segment to a $3.2B acquisition, and grew Uber Freight to $5B in revenue. We retrofit the heavy equipment contractors already own, starting with excavators, so experienced crews can safely take on more projects and deliver more of the critical infrastructure our society needs.\n\nIn August 2026, Bedrock-equipped excavators began doing fully autonomous, paid work on live commercial job sites. We've more than doubled our customer base since 2025, and our machines now work with contractors across the South, Midwest, and Mid-Atlantic\n\nIn October 2026, we raised a $600M Series C co-led by CapitalG and Emergence Capital, bringing our total funding to nearly $1B. We're using it to put more autonomous machines to work, build the field and operations teams behind every deployment, and expand into new machine types and job-site tasks.\n\nThis is where algorithms meet steel-toed boots. You'll work alongside construction veterans and world-class engineers to solve physical-world problems that simulations can't touch. If you're ready to do meaningful work on hard problems, we'd love to have you join us.\n\n\nTHE ROLE\n\nThe Onboard Infrastructure team builds the software foundation Bedrock's autonomous machines run on, the layer giving Bedrock the ability to scale across multiple machines, variations, models and environments. Our software keeps every machine working reliably hours from the nearest engineer, in harsh environments and on lossy connectivity, doing real work on billion-dollar projects.\n\n\n\nWe're looking for Senior and Staff Software Engineers to architect, build, and own major areas of our onboard platform, from the OS, drivers, and system services up through the runtime frameworks our autonomy stack is built on. You'll take these systems from first bring-up through reliable operation in the field, keeping the platform fast, secure, and dependable at fleet scale.\n\n\n\nIn this role, you will:\n\n - Bring up next-generation compute and sensors as we expand to new machine types\n\n - Develop the core system services that keep a fleet running reliably: software updates, lifecycle management, data logging, health monitoring, and connectivity\n\n - Architect and develop the onboard runtime and middleware for execution, communication, configuration, and observability that let autonomy teams move fast and ship to multiple machine types\n\n - Optimize and benchmark onboard system performance across CPU, GPU, and memory for mixed-criticality, real-time workloads\n\n - Expand diagnostics and observability across the onboard stack, enabling a small team to keep a growing fleet healthy\n\n - Build internal tools, frameworks, and test infrastructure that accelerate development and validation across engineering\n\n - Lean into AI and agents, from automating development workflows to fleet analysis, triage, troubleshooting, and more.\n\n\n\n\nREQUIRED QUALIFICATIONS\n\n - Experience building and shipping embedded systems in robotics, automotive, drones, or other high-performance embedded contexts\n\n - Strong programming skills in a systems language such as C++ or Rust, plus fluency in Python for scripting and analysis\n\n - Solid foundation building software on Linux-based systems, with the versatility to work up and down the stack, from services and applications to performance tuning and system internals\n\n - Comfortable developing, automating, and debugging across the hardware/software boundary\n\n - Track record of leading projects, driving design decisions, and working effectively across hardware, autonomy, and platform teams\n\n\n\n\nPREFERRED QUALIFICATIONS\n\n - Hands-on work with real-world sensing systems, including cameras, lidar, GPS/GNSS, IMUs, radar, or other fielded sensors\n\n - Background in OTA, security, connectivity, telemetry, diagnostics, or other production-hardening areas for connected fleets\n\n - Familiarity with the NVIDIA Jetson ecosystem, including optimizing ML inference and other GPU workloads on embedded compute (e.g., CUDA, TensorRT)\n\n - Experience with Rust in production or performance-critical systems\n\n - Prior work on safety-critical systems\n\nBedrock Robotics is an Equal Opportunity Employer\n\nWe’re committed to building a diverse and inclusive workplace. We consider all qualified applicants for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, age, disability, veteran status, genetic information, or any other protected characteristic.\n\nReasonable Accommodations\n\nWe want our hiring process to be accessible to everyone. If you need an accommodation to participate in the application or interview process, please let your recruiter know so we can support you.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/bedrock-robotics/1871fdc6-6eba-4397-8725-c4e5c036ab54/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please provide your phone number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Pleae provide your LinkedIn profile",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This role requires being in the office 3-4 days a week. Are you able to commute to this location?\"",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-11-26T04:05:10Z"
+ },
+ "output_resume": "builder/2026-09-14/resumes/bedrock-robotics--software-engineer-onboard-platform--10296215.docx",
+ "output_status": "builder/2026-09-14/status/bedrock-robotics--software-engineer-onboard-platform--10296215.json",
+ "output_answers": "builder/2026-09-14/answers/bedrock-robotics--software-engineer-onboard-platform--10296215.json",
+ "output_cover_letter": "builder/2026-09-14/cover_letters/bedrock-robotics--software-engineer-onboard-platform--10296215.docx",
+ "job_link": "https://jobs.ashbyhq.com/bedrock-robotics/1871fdc6-6eba-4397-8725-c4e5c036ab54",
+ "apply_link": "https://jobs.ashbyhq.com/bedrock-robotics/1871fdc6-6eba-4397-8725-c4e5c036ab54/application",
+ "company_size": "mid",
+ "company_size_basis": "63 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (63 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Please provide your phone number",
+  "[ANSWER, required] Pleae provide your LinkedIn profile",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you now or in the future require visa sponsorship to work in the United States?",
+  "[ANSWER, required] This role requires being in the office 3-4 days a week. Are you able to commute to this location?\"",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

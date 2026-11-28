@@ -1,0 +1,96 @@
+{
+ "job_id": "serval--security-engineer-corporate--8063052f",
+ "date_folder": "2026-10-06",
+ "key": "ashby:cd10722e-19f2-4691-b4fd-5df64670681f",
+ "company": "Serval",
+ "title": "Security Engineer, Corporate",
+ "url": "https://jobs.ashbyhq.com/Serval/cd10722e-19f2-4691-b4fd-5df64670681f",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 55,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [
+  "r"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "$200K – $325K • Offers Equity",
+ "posted_at": "2026-10-07T04:40:42Z",
+ "first_seen": "2026-11-04T01:22:27Z",
+ "job_description": "WHO WE ARE\n\nServal http://serval.com/ is the AI-native enterprise service management platform that automates the work legacy IT service management tools only track. Our AI agents build the automations that power employee support, then resolve requests against them instantly—helping teams across IT, HR, finance, legal, and beyond automate work within one governed platform.\n\nCompanies including Fox, Live Nation, Notion, Ramp, and Lucid Motors run on Serval. Headquartered in San Francisco, we’ve raised $277 million from investors including Sequoia Capital, Redpoint Ventures, First Round, General Catalyst, and Elad Gil, most recently a $150 million Series C at a $3 billion valuation.\n\nWe’re building a team that moves quickly, takes ownership, and wants to make a meaningful impact on how the world’s largest organizations work. Come help us build what’s next for enterprise service management.\n\n\n\n\nROLE OVERVIEW\n\nAs Corporate Security Lead, you'll build and scale the foundations of how Serval secures its workforce, devices, and the SaaS systems the company runs on. You will set the strategy and drive execution for endpoint security across our fleet, device trust, SaaS security posture, workforce identity, and corporate network access. You’ll make it easy for employees to do their jobs securely while keeping the corporate environment defensible against sophisticated adversaries.\n\nYou'll be a hands-on leader with deep technical credibility and strong operational instincts. You will build and mentor a team, partner closely with IT, Engineering, D&R and Infrastructure Security, and ensure that strong device posture, least-privilege access, and secure-by-default corporate systems are the path of least resistance for the people who work here.\n\n\n\n\nWHAT YOU'LL DO\n\n - Own endpoint security for our fleet, maintain hardened configuration baselines, endpoint detection and protection, full-disk encryption, patch and compliance posture, and centralized device management at scale.\n\n - Stand up and operate a device trust program so that only healthy, managed, and attested devices can reach corporate and production resources, with posture continuously verified as a condition of access.\n\n - Implement binary authorization and application controls on endpoints, allowlisting and execution policy that prevents unauthorized or untrusted software from running, with a workflow that scales without grinding engineering to a halt.\n\n - Build a SaaS Security Posture Management practice across the company's SaaS estate, securing configurations, monitoring for drift, and governing third-party application access, with particular focus on OAuth grant and integration governance against the corporate identity and productivity suite.\n\n - Own workforce identity and access, single sign-on, strong/phishing-resistant multi-factor authentication, and joiner/mover/leaver lifecycle, enforcing least privilege across corporate systems.\n\n - Lead corporate network security, including rollout of certificate-based, port-level network access control (e.g., 802.1x) across offices, and partnering with Infrastructure Security on zero-trust / mesh network access policies and ACLs.\n\n - Build, lead, and directly mentor a team spanning endpoint security, corporate/SaaS security, and identity, hiring and scaling these functions deliberately and proportionately as Serval grows.\n\n - Embed security into how the company works by design, partnering across IT, Engineering, and People teams so that secure defaults and paved roads are easier than the insecure alternative, and using Serval's own agents to automate corporate-security\n   \n   \n\n\nWHAT YOU'LL NEED\n\n - Have 10+ years in cybersecurity with deep expertise in corporate/enterprise security, endpoint security, and workforce identity.\n\n - Have deep, hands-on expertise securing and managing a Mac-native fleet, MDM, configuration management, hardening, and endpoint protection on macOS.\n\n - Have built or operated device trust, binary authorization / application allowlisting, and SaaS security posture management programs in a fast-moving environment.\n\n - Have strong command of workforce identity (SSO, phishing-resistant MFA, lifecycle automation) and third-party OAuth application governance across a corporate identity and productivity suite.\n\n - Have experience rolling out certificate-based network access control (802.1x) and partnering on zero-trust / mesh network access policies and ACLs.\n\n - Have stellar leadership skills and a demonstrated history of driving durable, continuous improvements to programs, processes, and people.\n\n - Have strong engineering and automation instincts, comfortable scripting, building tooling, and treating corporate-security controls as code rather than one-off manual configuration.\n\n - Have deep experience building and leading endpoint, corporate/SaaS security, and identity teams.\n\n - Are mission-oriented, have unimpeachable integrity, and are passionate about securing a modern, high-trust workforce in a complex, fast-paced environment.\n\n\n\n\nWHAT WE OFFER\n\n - Impact: Be a key player in shaping the success of our product and company.\n\n - Growth: Build a fundamentally new AI product offering with the support of our experienced team and investors. Grow rapidly with the company.\n\n - Culture: Join a culture that values innovation, ownership, accountability, and fun.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Serval/cd10722e-19f2-4691-b4fd-5df64670681f/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you able and willing to work from our San Francisco HQ 5 days a week (or relocate if needed)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-11-25T10:40:17Z"
+ },
+ "output_resume": "builder/2026-10-06/resumes/serval--security-engineer-corporate--8063052f.docx",
+ "output_status": "builder/2026-10-06/status/serval--security-engineer-corporate--8063052f.json",
+ "output_answers": "builder/2026-10-06/answers/serval--security-engineer-corporate--8063052f.json",
+ "output_cover_letter": "builder/2026-10-06/cover_letters/serval--security-engineer-corporate--8063052f.docx",
+ "job_link": "https://jobs.ashbyhq.com/Serval/cd10722e-19f2-4691-b4fd-5df64670681f",
+ "apply_link": "https://jobs.ashbyhq.com/Serval/cd10722e-19f2-4691-b4fd-5df64670681f/application",
+ "company_size": "mid",
+ "company_size_basis": "69 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (69 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Are you able and willing to work from our San Francisco HQ 5 days a week (or relocate if needed)?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn"
+ ]
+}

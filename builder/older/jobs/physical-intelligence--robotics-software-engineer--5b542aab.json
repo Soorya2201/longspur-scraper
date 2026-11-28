@@ -1,0 +1,120 @@
+{
+ "job_id": "physical-intelligence--robotics-software-engineer--5b542aab",
+ "date_folder": "older",
+ "key": "ashby:f6bee7a7-57ae-4ec1-9276-ae3bcbdc7327",
+ "company": "Physical Intelligence",
+ "title": "Robotics Software Engineer",
+ "url": "https://jobs.ashbyhq.com/physicalintelligence/f6bee7a7-57ae-4ec1-9276-ae3bcbdc7327",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "algorithms",
+  "c++",
+  "distributed systems",
+  "gpu",
+  "linux",
+  "machine learning",
+  "networking",
+  "perception",
+  "python",
+  "robotics",
+  "rust",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [
+  "slam"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-01-06T03:37:16Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "Who We Are\n\nPhysical Intelligence is bringing general-purpose AI into the physical world. We are a group of engineers, scientists, roboticists, and company builders developing foundation models and learning algorithms to power the robots of today and the physically-actuated devices of the future.\n\nAchieving real-world performance requires extremely tight system latency, reliable sensor pipelines, and end-to-end engineering that makes perception and control loops work at real-time speeds.\n\nAs a Runtime Software Engineer, you’ll engineer the low-latency, high-throughput systems that underpin our physical intelligence model. You won’t be designing ML models - you’ll be the person who makes them run flawlessly in production, optimizing every layer from OS to camera pipeline to networking. You’ll collaborate closely with researchers, platform engineers, and robotics operators to identify bottlenecks and extract maximum performance from the entire system.\n\n\n\nThe Team\n\nThe Runtime team is responsible for building the core platform that Pi’s robots, sensors, and evaluation pipelines rely on. The team spans Linux systems engineering, camera and sensor pipelines, robot actuator controllers, networking, real-time IO, and performance tooling. They ensure our ML models and control systems operate under strict latency budgets and are robust under real-world conditions.\n\n\n\nIn This Role You Will\n\n-Own Real-Time Pipelines: Engineer low-latency, high-reliability sensor and actuator pipelines across Linux, drivers, and middleware.\n\n-Optimize System Performance: Profile and optimize across compute, I/O, memory, scheduling, networking, and storage to meet real-time constraints and increase throughput.\n\n-Build OS-Level Capabilities: Extend or modify Linux components, drivers, and scheduling to achieve deterministic behavior under load.\n\n-Streaming & Video Systems: Develop and optimize real-time video streaming systems where frame timing and packet scheduling matter.\n\n-Reliability & Debugging: Build tooling for profiling, tracing, and debugging timing issues across distributed systems and hardware interfaces.\n\n-Cross-Functional Collaboration: Work with researchers, hardware engineers, and operations teams to integrate optimized pipelines into production workflows.\n\n\n\nWhat We Hope You’ll Bring\n\n-Strong programming skills in C++, Rust, or Python, with experience building and optimizing production software.\n\n-Experience with Linux systems programming (syscalls, drivers, kernel parameters, scheduling, memory/IO subsystems).\n\n-Background in real-time or near–real-time systems, VR/AR, video pipelines, 3D engines, or streaming systems where latency budgets are strict.\n\n-Ability to optimize across the entire stack - kernel scheduling, drivers, networking, GPU/CPU workloads, video frameworks, and distributed components.\n\n-Experience with profiling tools (perf, tracing, eBPF, GPU profilers, network analyzers) and comfort diving into complex performance issues.\n\n-A mindset oriented around determinism, throughput, frame budgets, jitter minimization, and real-time correctness.\n\n-Ability to collaborate deeply with researchers and platform engineers to translate high-level model requirements into real-world system performance.\n\n\n\nBonus Points If You Have\n\n-Experience with VR/AR platforms or low-latency 3D engines.\n\n-Camera system expertise (synchronization, capture pipelines, codecs, GPU offload).\n\n-Streaming/video conferencing stack experience (WebRTC, real-time transport optimizations).\n\n-Background in robotics, autonomous systems, SLAM pipelines, or perception systems (implementation, not research).\n\n-Expertise in kernel-level engineering, device drivers, or high-performance networking.\n\n-Familiarity with distributed systems that process real-time data flows.\n\n\n\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/physicalintelligence/f6bee7a7-57ae-4ec1-9276-ae3bcbdc7327/application",
+  "questions": [
+   {
+    "label": "Github or  Website URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why do you want to work at π?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What're some examples of your extraordinary accomplishments?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-11-26T11:17:15Z"
+ },
+ "output_resume": "builder/older/resumes/physical-intelligence--robotics-software-engineer--5b542aab.docx",
+ "output_status": "builder/older/status/physical-intelligence--robotics-software-engineer--5b542aab.json",
+ "output_answers": "builder/older/answers/physical-intelligence--robotics-software-engineer--5b542aab.json",
+ "output_cover_letter": "builder/older/cover_letters/physical-intelligence--robotics-software-engineer--5b542aab.docx",
+ "job_link": "https://jobs.ashbyhq.com/physicalintelligence/f6bee7a7-57ae-4ec1-9276-ae3bcbdc7327",
+ "apply_link": "https://jobs.ashbyhq.com/physicalintelligence/f6bee7a7-57ae-4ec1-9276-ae3bcbdc7327/application",
+ "company_size": "small",
+ "company_size_basis": "45 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (45 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Why do you want to work at π?",
+  "[ANSWER, optional] What're some examples of your extraordinary accomplishments?",
+  "[PROFILE, optional] Github or  Website URL",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Linkedin"
+ ]
+}

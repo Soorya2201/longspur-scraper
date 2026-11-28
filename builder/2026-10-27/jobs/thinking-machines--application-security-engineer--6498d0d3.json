@@ -1,0 +1,141 @@
+{
+ "job_id": "thinking-machines--application-security-engineer--6498d0d3",
+ "date_folder": "2026-10-27",
+ "key": "ashby:7c8b01f8-8542-4cb4-9701-5578960cda3b",
+ "company": "Thinking Machines",
+ "title": "Application Security Engineer",
+ "url": "https://jobs.ashbyhq.com/ThinkingMachines/7c8b01f8-8542-4cb4-9701-5578960cda3b",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "backend",
+  "ci/cd",
+  "llm",
+  "machine learning",
+  "python",
+  "rest apis",
+  "rust",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-27T16:24:28Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "ABOUT THINKING MACHINES\n\nThe mission of Thinking Machines is to build AI that extends human will and judgment. We are training frontier models with Inkling, developing Tinker to let people make models their own, and crafting interfaces that broaden human-AI communication. We believe the future worth building is human, and we're hiring people who want to build it.\n\n\n\n\nABOUT THE ROLE\n\nWe’re looking for a software engineer focused on making our products secure by default while supporting fast and ambitious product iteration. You’ll embed with product and research teams to bake security into design and development and to build tooling and automation that keep systems safe at scale.\n\n\n\n\nWHAT YOU’LL DO\n\n - Partner with product and research teams to embed security into the development lifecycle: threat modeling, design reviews, and secure defaults for new features.\n\n - Design and implement security controls across our product stack (authentication, authorization, session management, input validation, etc.).\n\n - Build and maintain security tooling and automation for engineers: secure frameworks and templates, CI/CD checks, dependency management, and vulnerability detection.\n\n - Collaborate with researchers to identify and mitigate AI-specific product risks, such as model abuse, prompt injection, data leakage, or misuse of capabilities.\n\n - Improve observability and detection for security-relevant events: access anomalies, abuse patterns, and suspicious behavior in production.\n   \n   \n\n\nSKILLS AND QUALIFICATIONS\n\nMinimum qualifications:\n\n - Bachelor’s degree or equivalent experience in computer science, engineering, or similar.\n\n - Proficiency in at least one backend language (we use Python or Rust).\n\n - Strong generalist software engineering background and ability to review production code for security risks.\n\n - Hands-on experience securing web apps and APIs especially auth flows, access control, secrets management, input validation, and data protection.\n\n - Familiarity with common vulnerability classes and prevention frameworks; experience hardening prototypes into production.\n\n - Comfort with modern cloud infrastructure and understanding how application concerns intersect with infrastructure.\n\n - Comfort operating across the stack and owning projects end-to-end.\n\n - Thrive in a highly collaborative environment involving many, different cross-functional partners and subject matter experts.\n\n - A bias for action with a mindset to take initiative to work across different stacks and different teams where you spot the opportunity to make sure something ships.\n\nPreferred qualifications — we encourage you to apply if you meet some but not all of these:\n\n - Experience securing AI‑powered products or working with ML/LLM APIs and their unique threat models.\n\n - Background in human-computer interaction, especially where security or trust plays a central role in the user experience.\n\n - Strong skills in rapid prototyping and iteration, with a habit of turning ad-hoc fixes into reusable patterns and tools.\n\n - Open‑source security work, bug bounty write‑ups, or published tooling.\n   \n   \n\n\nLOGISTICS\n\n - Location: This role is based in San Francisco, California. \n\n - Compensation: Depending on background, skills and experience, the expected annual salary range for this position is $300,000 - $350,000 USD.\n\n - Visa sponsorship: We sponsor visas. While we can't guarantee success for every candidate or role, if you're the right fit, we're committed to working through the visa process together.\n\n - Benefits: Thinking Machines offers generous health, dental, and vision benefits, unlimited PTO, paid parental leave, and relocation support as needed.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/ThinkingMachines/7c8b01f8-8542-4cb4-9701-5578960cda3b/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Role Title",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current Company",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Candidate Confidentiality Acknowledgment",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I agree",
+     "I do not agree"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-26T04:04:39Z"
+ },
+ "output_resume": "builder/2026-10-27/resumes/thinking-machines--application-security-engineer--6498d0d3.docx",
+ "output_status": "builder/2026-10-27/status/thinking-machines--application-security-engineer--6498d0d3.json",
+ "output_answers": "builder/2026-10-27/answers/thinking-machines--application-security-engineer--6498d0d3.json",
+ "output_cover_letter": "builder/2026-10-27/cover_letters/thinking-machines--application-security-engineer--6498d0d3.docx",
+ "job_link": "https://jobs.ashbyhq.com/ThinkingMachines/7c8b01f8-8542-4cb4-9701-5578960cda3b",
+ "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/7c8b01f8-8542-4cb4-9701-5578960cda3b/application",
+ "company_size": "mid",
+ "company_size_basis": "60 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (60 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Current Role Title",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, required] Candidate Confidentiality Acknowledgment  (options: I agree | I do not agree)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Current Company",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Website"
+ ]
+}

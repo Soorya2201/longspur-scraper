@@ -1,0 +1,259 @@
+{
+ "job_id": "etched--ia-research-engineer-intern--3b0f5cd7",
+ "date_folder": "2026-11-03",
+ "key": "ashby:05d67dff-a7a4-4ece-a809-3200d95e7440",
+ "company": "Etched",
+ "title": "IA Research Engineer Intern",
+ "url": "https://jobs.ashbyhq.com/Etched/05d67dff-a7a4-4ece-a809-3200d95e7440",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 83,
+ "priority_company": true,
+ "locations": [
+  "San Jose",
+  "San Jose, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "compilers",
+  "data pipelines",
+  "evaluation",
+  "fine-tuning",
+  "gpu",
+  "llm",
+  "rag",
+  "rest apis"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-04T02:39:25Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "About Etched\n\nEtched is building hardware for frontier intelligence. We co-design chips, racks, software, and manufacturing to deliver best-in-class throughput and latency across both prefill and decode workloads. Our first products are heavily focused on inference. Backed by hundreds of millions from top-tier investors and staffed by leading engineers, Etched is redefining the infrastructure layer for the fastest growing industry in history.\n\n\n\nJob Summary\n\nWe are seeking talented Spring ‘27 and Summer ‘27 IA Research Engineer interns to build the agents that accelerate how Etched produces frontier tokens. You will embed with our kernels team and work alongside our founders on agentic harnesses, tools, and evals that let agents do long-running engineering work people actually rely on. This role is for builders who thrive on ambiguity, have real product sense, and want to own problems end to end.\n\n\n\nKey responsibilities\n\n - Embed with our kernels team to find high-leverage bottlenecks and help turn them into tools engineers use every day.\n\n - Build and deploy LLM agents wired into our engineering workflows via tool-calling and MCP.\n\n - Help build execution environments where agents can verify their own work, with sandboxed access to simulators, compilers, profilers, and real hardware.\n\n - Ship internal products end to end, including the interfaces, data pipelines, and infrastructure behind them.\n\n - Design evals and track adoption to measure which tools are working and which aren’t.\n\n - Support special projects with the founders across the company.\n\n\n\nYou may be a good fit if you have\n\n - Progress towards a Bachelor’s, Master’s, or PhD degree in computer science, computer engineering, or a related field\n\n - Strong software engineering fundamentals and a record of shipping projects other people use\n\n - Built agents for multi-step tasks beyond calling an API: tool design, context management, evals, and failure analysis\n\n - Heavy use of coding agents, including reading their transcripts and changing the system when an agent is confidently wrong\n\n - High agency in unfamiliar domains, product sense, and extreme attention to detail\n\n\n\nStrong candidates may have some experience with\n\n - Chip development, GPU kernels, hardware, or manufacturing\n\n - Infrastructure, data engineering, or DevOps\n\n - Fine-tuning, RAG over technical data, or multi-agent orchestration\n\n - Hackathons, startups, or side projects with real users\n\nWe encourage you to apply even if you do not believe you meet every qualification.\n\n\n\nProgram details\n\n - 12-week paid internship\n\n - Daily lunch and dinner in our office\n\n - Based at our office in San Jose, CA\n\n - Direct mentorship from industry leaders and world-class engineers\n\n - Opportunity to work on one of the most important problems of our time\n\nFor any questions, contact internships@etched.com.\n\n\n\nHow we’re different\n\nEtched believes in the Bitter Lesson. We are the first inference-focused frontier AI system. Our addressable market is the entirety of inference, unlike many of our competitors.\n\n\n\nWe are a fully in-person team in San Jose (Santana Row), and greatly value engineering skills. We do not have boundaries between engineering and research, and we expect all of our technical staff to contribute to both and work across disciplines as needed.\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Etched/05d67dff-a7a4-4ece-a809-3200d95e7440/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub or Portfolio URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Which term(s) would you like to be considered for? ",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Winter (January - May)",
+     "Summer (May - August)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "YES: If you currently hold a valid work permit (such as OPT, CPT, or an existing H-1B transfer).",
+     "NO: If you do not have any active, legal authorization to work in the country right now."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require employer sponsorship for employment visa status (e.g., H-1B)?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "YES",
+     "NO"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "College or University",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Major or Field of Study",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current Program Type",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "PhD",
+     "Master's Degree",
+     "JD",
+     "MBA",
+     "Bachelor's Degree",
+     "High School",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Expected Graduation Date",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current GPA",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work in-person in San Jose this summer?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why do you want to join Etched?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please provide 2-3 bullet points showcasing exceptional ability.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you open to starting full-time immediately after your internship? (either graduated or willing to take time off from school)",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "SAT or ACT Score",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about Etched?",
+    "required": false,
+    "type": "ValueSelect",
+    "options": [
+     "LinkedIn",
+     "Company Website",
+     "Through a Friend",
+     "Referral",
+     "Twitter/X",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Is there anything else you'd like us to know?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 15,
+  "fetched_at": "2026-11-24T16:02:34Z"
+ },
+ "output_resume": "builder/2026-11-03/resumes/etched--ia-research-engineer-intern--3b0f5cd7.docx",
+ "output_status": "builder/2026-11-03/status/etched--ia-research-engineer-intern--3b0f5cd7.json",
+ "output_answers": "builder/2026-11-03/answers/etched--ia-research-engineer-intern--3b0f5cd7.json",
+ "output_cover_letter": "builder/2026-11-03/cover_letters/etched--ia-research-engineer-intern--3b0f5cd7.docx",
+ "job_link": "https://jobs.ashbyhq.com/Etched/05d67dff-a7a4-4ece-a809-3200d95e7440",
+ "apply_link": "https://jobs.ashbyhq.com/Etched/05d67dff-a7a4-4ece-a809-3200d95e7440/application",
+ "company_size": "mid",
+ "company_size_basis": "117 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (117 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Which term(s) would you like to be considered for?  (options: Winter (January - May) | Summer (May - August))",
+  "[ANSWER, required] Are you legally authorized to work in the United States?  (options: YES: If you currently hold a valid work permit (such as OPT, CPT, or an existing H-1B transfer). | NO: If you do not have any active, legal authorization to work in the country right now.)",
+  "[ANSWER, required] Will you now or in the future require employer sponsorship for employment visa status (e.g., H-1B)?  (options: YES | NO)",
+  "[ANSWER, required] College or University",
+  "[ANSWER, required] Major or Field of Study",
+  "[ANSWER, required] Current Program Type  (options: PhD | Master's Degree | JD | MBA | Bachelor's Degree | High School | Other)",
+  "[ANSWER, required] Expected Graduation Date",
+  "[ANSWER, optional] Current GPA",
+  "[ANSWER, required] Are you able to work in-person in San Jose this summer?",
+  "[ANSWER, required] Why do you want to join Etched?",
+  "[ANSWER, required] Please provide 2-3 bullet points showcasing exceptional ability.",
+  "[ANSWER, required] Are you open to starting full-time immediately after your internship? (either graduated or willing to take time off from school)",
+  "[ANSWER, required] SAT or ACT Score",
+  "[ANSWER, optional] How did you hear about Etched?  (options: LinkedIn | Company Website | Through a Friend | Referral | Twitter/X | Other)",
+  "[ANSWER, optional] Is there anything else you'd like us to know?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Preferred Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, optional] LinkedIn Profile URL",
+  "[PROFILE, optional] GitHub or Portfolio URL",
+  "[PROFILE, required] Resume"
+ ]
+}

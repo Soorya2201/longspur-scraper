@@ -1,0 +1,167 @@
+{
+ "job_id": "mistral-ai--research-engineer-reinforcement-learning-systems--aa74e8d8",
+ "date_folder": "2026-11-17",
+ "key": "ashby:74b8a9d7-f014-4a57-86aa-42be4896bf57",
+ "company": "Mistral AI",
+ "title": "Research Engineer, Reinforcement Learning Systems",
+ "url": "https://jobs.ashbyhq.com/mistral.ai/74b8a9d7-f014-4a57-86aa-42be4896bf57",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": true,
+ "locations": [
+  "Palo Alto",
+  "Palo Alto, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "ci/cd",
+  "distributed systems",
+  "full stack",
+  "machine learning",
+  "python",
+  "pytorch",
+  "reinforcement learning",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-17T17:49:40Z",
+ "first_seen": "2026-11-17T22:39:36Z",
+ "job_description": "ABOUT MISTRAL\n\nMistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms.\n\nWe are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited.\n\n\n\nAs a Research Engineer on the RL Systems team, you will help build the agentic platform we use to train and evaluate our models. Orchestral is the system our researchers rely on to run training and evaluation at scale — from the rollout engine that powers agentic workflows to the infrastructure that keeps their workloads running reliably. What you build becomes the foundation the whole science team works on.\n\nYour work will span the platform's core: the library, tooling, abstractions and rollout engine — including new capabilities like long-running tasks, subagents and RL features — and the machinery that runs data and jobs at scale, with a focus on resiliency, routing and request handling. You will own significant pieces end to end, from design to production.\n\nThis is a software engineering role rather than an ML or infrastructure-operations one: RL or PyTorch experience is not required, and you will spend your time building the platform, not operating it. You will be building a distributed RL system, with the scientists as your users.\n\n \n\n\nWHAT YOU WILL DO\n\n - Design and build the core of the Orchestral platform: the library, abstractions and tooling researchers use to train and evaluate models.\n\n - Build and evolve the rollout engine, shipping new capabilities such as long-running tasks and subagents.\n\n - Run Orchestral as a production system: keep training and evaluation workloads reliable at scale.\n\n - Improve how data and jobs flow through the platform as usage grows — scheduling, routing and request handling.\n\n - Treat researchers as your users: understand their workflows and turn recurring needs into robust, shared tooling.\n\n - Raise the bar on engineering quality across the platform: testing, code review, CI/CD, observability and documentation.\n\n - Contribute to open-source rollout-engine and agent-infrastructure projects where it benefits the platform.\n\n \n\n\nWHAT WE'RE LOOKING FOR\n\n - Experience directly building and debugging complex distributed systems at scale, with an emphasis on reliability and scalability.\n\n - Strong Python skills and solid software-design instincts: testing, code review, CI/CD.\n\n - A builder mindset: you have constructed systems from the ground up, not just operated polished ones.\n\n - A track record in small teams running complex systems at scale — for example in finance, crypto or ad tech.\n\n - Self-starter, low-ego and collaborative, with a product mindset toward your users.\n\n - Curiosity about ML and RL — this experience is not required, but a desire to learn is.\n\n\nNICE-TO-HAVES\n\n - Hands-on experience with Ray or similar distributed-computing frameworks.\n\n - Open-source contributions, especially to rollout-engine or agent-infrastructure projects such as SLIME, verl or PrimeRL.\n\n - Experience building or working with agentic workflows and environments.\n\n\n\n\nWHAT WE OFFER\n\nWe offer a comprehensive benefits package designed to support your well-being, growth, and work-life balance. Benefits vary by country and may include healthcare coverage, parental leave, retirement plans, relocation support, wellness programs, meal and transportation allowances, and other location-specific perks.\n\nFor the most up-to-date details on benefits available in your location, please refer to our Benefits page https://app.notion.com/p/mistralai/Benefits-at-Mistral-36e6ba59a7fe836b93dd01737fcc27ef?source=copy_link.\n\n\n\n\nPRIVACY POLICY\n\nYour privacy matters to us. You can learn more about how we handle your personal data in our Applicant Privacy Policy https://legal.mistral.ai/terms/applicant-privacy-policy.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/mistral.ai/74b8a9d7-f014-4a57-86aa-42be4896bf57/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Location",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Twitter",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Google Scholar",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Design Portfolio",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Anything you would like to share with us?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How many years of professional experience do you have?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "0-1",
+     "1-3",
+     "4+"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to commute to Palo Alto office 4 days a week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-11-25T00:24:21Z"
+ },
+ "output_resume": "builder/2026-11-17/resumes/mistral-ai--research-engineer-reinforcement-learning-systems--aa74e8d8.docx",
+ "output_status": "builder/2026-11-17/status/mistral-ai--research-engineer-reinforcement-learning-systems--aa74e8d8.json",
+ "output_answers": "builder/2026-11-17/answers/mistral-ai--research-engineer-reinforcement-learning-systems--aa74e8d8.json",
+ "output_cover_letter": "builder/2026-11-17/cover_letters/mistral-ai--research-engineer-reinforcement-learning-systems--aa74e8d8.docx",
+ "job_link": "https://jobs.ashbyhq.com/mistral.ai/74b8a9d7-f014-4a57-86aa-42be4896bf57",
+ "apply_link": "https://jobs.ashbyhq.com/mistral.ai/74b8a9d7-f014-4a57-86aa-42be4896bf57/application",
+ "company_size": "large",
+ "company_size_basis": "268 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (268 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Google Scholar",
+  "[ANSWER, optional] Design Portfolio",
+  "[ANSWER, optional] Anything you would like to share with us?",
+  "[ANSWER, required] How many years of professional experience do you have?  (options: 0-1 | 1-3 | 4+)",
+  "[ANSWER, required] Are you willing to commute to Palo Alto office 4 days a week?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, optional] Resume",
+  "[PROFILE, required] Current Location",
+  "[PROFILE, required] LinkedIn",
+  "[PROFILE, optional] Twitter",
+  "[PROFILE, optional] GitHub"
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "job_id": "apex-technology-inc--mission-security-engineer--0b4e79af",
+ "date_folder": "2026-11-02",
+ "key": "ashby:8baf633d-8e83-4ef1-9d3c-0f52fd1b6540",
+ "company": "Apex Technology, Inc.",
+ "title": "Mission Security Engineer",
+ "url": "https://jobs.ashbyhq.com/apex-technology-inc/8baf633d-8e83-4ef1-9d3c-0f52fd1b6540",
+ "job_status": "open",
+ "section": "masters",
+ "match_score": 85,
+ "priority_company": false,
+ "locations": [
+  "Los Angeles",
+  "Los Angeles, California "
+ ],
+ "location_tier": "ca",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "aws",
+  "azure",
+  "ci/cd",
+  "embedded",
+  "git",
+  "python",
+  "rest apis",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$162K – $198K • Offers Equity • Offers Bonus",
+ "posted_at": "2026-11-03T01:18:36Z",
+ "first_seen": "2026-10-12T00:52:49Z",
+ "job_description": "Spacecraft represent the most pressing unmet need across the entire aerospace industry. As more launch vehicles come online and the cost to orbit decreases, more companies launching payloads to space continue to emerge.\n\nFor the first time in history, this influx of payload companies combined with reduced launch costs has resulted in a massive increase in need for commercial spacecraft platforms, known as satellite buses. These buses hold the payloads of our customers and are flown on launch vehicles.\n\nApex manufactures these satellite buses at scale using a combination of software, vertical integration, and hardware that is designed for manufacturing. Our spacecraft enable the future of society: ranging from earth observation to communications and more.\n\nWe’d love for you to join us on our mission of providing humankind access to the galaxy beyond our planet. \n\n\n\n\nABOUT THE ROLE\n\nIn this position, you will own or contribute to the authorization posture of two systems: a space vehicle and a classified cloud mission operations environment. You will contribute to cyber engineering and produce RMF authorization documentation, build and sustain authorization packages, own the plan of action and milestones day to day, and run continuous monitoring. This is mission systems work throughout, not traditional enterprise IT security.\n\nWe are open to candidates from ISSE, SSE, ISSM, or ISSO backgrounds, and are hiring across levels: from new and recent graduates through senior engineering, officer, and manager experience.\n\nResponsibilities:\nMay include any or all of the following:\n\nAuthorization Ownership\n\n - Build and sustain authorization packages for both boundaries: system description, boundary definition, categorization, control selection and tailoring rationale, implementation statements, assessment coordination, and the residual risk picture carried to the AO.\n\n - Get assessors engaged early on our evidence-generation approach so generated artifacts are trusted before a package depends on them.\n\n - Own the POA&M.\n\n - Maintain the authorization system of record (eMASS or equivalent).\n\nSpace Vehicle Segment\n\n - Own the authorization boundary determination for the flight segment and the rationale that survives assessor scrutiny.\n\n - Categorize under CNSSI 1253 and defend overlay selection, treating the Space Platform Overlay as the starting place it is rather than a finished answer — pushing back where our onboard security capability exceeds what the published tailoring assumes.\n\n - Tailor the control baseline with per-control rationale, using Aerospace's Space Segment Cybersecurity Profile (TOR-2023-02161 Rev A) and SPARTA-linked tailoring, including arguing controls back in where our onboard capability exceeds what those baselines assumed.\n\n - Define the type-authorization for the bus and design how each vehicle off the line generates its own conformance evidence so fleet growth does not mean linear growth in assessment labor.\n\n - Derive verifiable security requirements from threat using SPARTA TTPs as the traceability key, owned by the software and mission integration engineers who will build and test against them.\n\n - Translate verification and production artifacts into assessment evidence and tell engineering early when what they produce will not satisfy an assessor.\n\n - Own the continuous monitoring story for a fielded fleet: security audit downlinked across contact windows, configuration drift across vehicles, and on-orbit software update as a recurring authorization event.\n\nClassified Cloud Mission Operations Environment\n\n - Define and document the authorization boundary for mission systems in classified cloud (AWS, Azure classified regions, or equivalent), including impact-level scoping and the seam with ground stations and the RF edge.\n\n - Own the control and evidence story for operator command authority: identity, role separation, least privilege, two-person integrity, non-repudiation, and complete audit of every command that reaches the vehicle.\n\n - Build and defend the control inheritance model and prove the customer-responsible set with live evidence rather than assertion, validating what the cloud service provider and the platform satisfy versus what remains customer responsibility for the mission-unique applications.\n\n - Implement controls as code, so infrastructure-as-code, policy-as-code, and pipeline configuration serve as the implementation and the evidence at once.\n\n - Make change control and continuous monitoring work at operations tempo, never putting a contact window at risk, positioned for the DoD transition toward the Cybersecurity Risk Management Construct (CSRMC) and continuous authorization.\n\n - Manage security incident reporting and coordination for the boundary.\n\nAutomation and Generation\n\n - Define what evidence you need and in what form.\n\n - Design the OSCAL-based evidence data model and the mapping layer that resolves a property assertion to control identifiers across 800-53, CNSSI 1253 baselines, overlays, and program-unique control sets.\n\n - Build the pipeline that renders SSP sections, assessment evidence, POA&M items, and continuous monitoring reports deterministically from pinned evidence snapshots.\n\n - Integrate with the authorization system of record (eMASS or equivalent) programmatically, so generated artifacts land where assessors actually look.\n\n - Use AI-assisted drafting and crosswalk tooling for control narratives, framework mappings, and monitoring summaries, with human review on anything an AO reads and full traceability from every statement to a source record.\n\n - Push toward controls whose satisfaction is demonstrated by system state rather than by narrative.\n\nRequired Qualifications\n\nAt Every Level\n\n - U.S. Citizenship (must possess the ability to access export-controlled data)\n\n - Active Top Secret clearance with SCI access and SAP eligibility strongly preferred\n\n - Experience with technical tooling: reading pipeline output, querying an API, interpreting scanner and configuration state\n\nEntry Level (1–3+ Years)\n\n - Bachelor's, master's, or PhD in systems engineering, computer science, cybersecurity, aerospace, or a related field\n\n - Clear experience with hands-on building via coursework, internships, research code, personal projects, CTFs, a co-op, or an early role and/or some exposure to RMF, security compliance, cloud, or software engineering\n\n - Willingness to learn RMF from the ground up, with a demonstrated ability to pick up a complicated technical domain quickly and hold a lot of detail without losing the thread\n\nSenior Level (5–10+ Years)\n\n - Strong experience in embedded/space systems or cloud infrastructure\n\n - Multiple systems taken to authorization in national security or DoD environments, with fluency in RMF as practiced: categorization under CNSSI 1253, overlay selection, tailoring rationale, assessment coordination, POA&M management, continuous monitoring, and reauthorization triggers\n\n - Ability to speak concretely about categorization, tailoring, assessment, and authorization, and to design, document, or test a report and determine whether it constitutes evidence that a control is satisfied\n\n - Direct experience with at least one accredited cloud environment and one non-traditional system such as embedded, weapons, platform IT, industrial, or space\n\nPreferred Qualifications\n\n - Experience with OSCAL, eMASS APIs, Xacta, controls-as-code, or continuous-controls-monitoring implementation \n\n - Skilled in Python, Go, or equivalent, in CI/CD, infrastructure-as-code, and Git-based workflows\n\n - Experience with continuous authorization, ongoing authorization, or cATO\n\n - Experience building with AI-assisted development\n\n - Understanding of Mission Operations including satellite command and control, mission planning, flight dynamics, telemetry processing, or multi-mission ground segments\n\n - Embedded or safety-critical background in space, automotive, or industrial control\n\n - Experience with SPARTA, NIST IR 8270 or IR 8401, CCSDS security standards, Space Platform Overlay, NASA/Space Force system protection standards, or space-system threat modeling\n\n - Experience with classified cloud accreditation at IL5/IL6 or IC equivalents, or accreditation under JSIG or ICD 703\n\n - Qualified, or able to qualify, under DoDM 8140.03 for a systems security engineering, security architecture, or Information Systems Security Manager work role. CISSP, CISSP-ISSEP, CISM, and SecurityX map well.\n\n\n\n#LI-RC1\n\n\nWHY JOIN APEX?\n\nApex believes in creating a work environment that you look forward to embracing every day. Our employees love working at Apex, and we want you to love it too. We're a fast-growing startup that has raised more than $500M in funding, and we invest heavily in our people from day one.\n\n\n\n\nWHAT WE OFFER FOR FULL-TIME EMPLOYEES:\n\n - Shared upside: Receive equity in Apex, letting you benefit from the work you create\n\n - Cash bonus eligibility: share in Apex’s success with eligibility for a performance-based cash bonus on top of your salary, rewarding the impact you make\n\n - Best-in-class healthcare: 100% company-paid medical, dental, and vision for you and your dependents, plus $100k life insurance at no cost\n\n - Comprehensive PTO package:  Starting at 15 days vacation, growing to 20+ days annually, plus 10 paid holidays\n\n - Competitive 401(k) plan: Generous matching - 100% match on first 3%, 50% on next 2%\n\n - 8 weeks paid parental leave: Plus childcare reimbursement up to $350/day for work-related travel\n\n - Daily catered lunch and unlimited snacks: To keep you fueled throughout the day\n\n - Vibrant community: Monthly office socials, pickleball tournaments, run club, and gatherings for you and your family\n\n - Your dream desk setup: All the tools you need to be your most productive self\n\n - World-class Playa Vista office: With the benefit of in-person collaboration with amazing coworkers and flexibility to integrate work and life\n\n - Real impact opportunity: Work alongside experts from aerospace, new space, and other cutting-edge industries to make a lasting difference\n\n\n\n\nADDITIONAL INFORMATION: \n\nCompensation ranges are set by role, level, location, and alignment with market data. A candidate's specific level and base pay are determined case by case and may vary with job-related skills, education, experience, technical capabilities, and internal equity. Beyond base salary, full-time hires are also eligible for long-term incentives in the form of stock options, along with medical, dental, and vision coverage and a 401(k) retirement plan.\n\n\n\n\nITAR REQUIREMENTS\n\nApex's work is governed by U.S. export control laws, including the International Traffic in Arms Regulations (ITAR) and the Export Administration Regulations (EAR). To be eligible for this role, applicants must either (1) qualify as a U.S. Person, meaning a U.S. citizen or national, a lawful permanent resident (green card holder), a refugee admitted under 8 U.S.C. § 1157, or an individual granted asylum under 8 U.S.C. § 1158, or (2) be able to obtain the required export authorizations from the U.S. Department of State, the U.S. Department of Commerce, or another applicable U.S. government agency. You can learn more about ITAR here https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&sys_id=24d528fddbfc930044f9ff621f961987.\n\n\n\n\nEQUAL OPPORTUNITY EMPLOYER\n\nApex Technology, Inc. is an Equal Opportunity Employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. Candidates and employees are always evaluated based on merit, qualifications, and performance. We will never discriminate on the basis of race, color, gender, national origin, ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability, or any other legally protected status.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/apex-technology-inc/8baf633d-8e83-4ef1-9d3c-0f52fd1b6540/application",
+  "questions": [
+   {
+    "label": "Full Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Employer",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "This role is subject to U.S. export control regulations and requires U.S. Person status (citizen, green card holder, etc.). Are you a U.S. Person?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you currently hold an active U.S. Top Secret security clearance?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why are you interested in working at Apex?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Additional Information: Paste your cover letter or anything else you would like to share. ",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 5,
+  "fetched_at": "2026-11-24T03:41:04Z"
+ },
+ "output_resume": "builder/2026-11-02/resumes/apex-technology-inc--mission-security-engineer--0b4e79af.docx",
+ "output_status": "builder/2026-11-02/status/apex-technology-inc--mission-security-engineer--0b4e79af.json",
+ "output_answers": "builder/2026-11-02/answers/apex-technology-inc--mission-security-engineer--0b4e79af.json",
+ "output_cover_letter": "builder/2026-11-02/cover_letters/apex-technology-inc--mission-security-engineer--0b4e79af.docx",
+ "job_link": "https://jobs.ashbyhq.com/apex-technology-inc/8baf633d-8e83-4ef1-9d3c-0f52fd1b6540",
+ "apply_link": "https://jobs.ashbyhq.com/apex-technology-inc/8baf633d-8e83-4ef1-9d3c-0f52fd1b6540/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Current Employer",
+  "[ANSWER, required] This role is subject to U.S. export control regulations and requires U.S. Person status (citizen, green card holder, etc.). Are you a U.S. Person?",
+  "[ANSWER, required] Do you currently hold an active U.S. Top Secret security clearance?",
+  "[ANSWER, optional] Why are you interested in working at Apex?",
+  "[ANSWER, optional] Additional Information: Paste your cover letter or anything else you would like to share.",
+  "[PROFILE, required] Full Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, optional] GitHub URL"
+ ]
+}

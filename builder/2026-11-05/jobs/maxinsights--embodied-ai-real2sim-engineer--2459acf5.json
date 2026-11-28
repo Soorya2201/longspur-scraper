@@ -1,0 +1,124 @@
+{
+ "job_id": "maxinsights--embodied-ai-real2sim-engineer--2459acf5",
+ "date_folder": "2026-11-05",
+ "key": "ashby:577d6de0-faf3-4fd0-8f09-a1d77b65c3d5",
+ "company": "Maxinsights",
+ "title": "Embodied AI Real2Sim Engineer",
+ "url": "https://jobs.ashbyhq.com/maxinsights/577d6de0-faf3-4fd0-8f09-a1d77b65c3d5",
+ "job_status": "no longer listed",
+ "section": "no_yoe",
+ "match_score": 70,
+ "priority_company": false,
+ "locations": [
+  "Santa Clara",
+  "Santa Clara, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c++",
+  "evaluation",
+  "perception",
+  "python",
+  "reinforcement learning",
+  "robotics",
+  "time series"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-11-05T22:49:17Z",
+ "first_seen": "2026-11-05T23:02:55Z",
+ "job_description": "JOB DESCRIPTION:\n\nCore Objective: Build the digital pipeline from the real world to simulation space. Reconstruct and calibrate visual and physical properties of robots, objects and scenes, and deliver SimReady interactive assets to reduce the sim-to-real gap, supporting algorithm training, simulation evaluation and policy transfer to real hardware.\n\n \n\n\nRESPONSIBILITIES\n\n 1. Own the end-to-end Real2Sim workflow based on Isaac Sim, MuJoCo, Genesis, Blender and other simulation platforms, including 3D reconstruction, appearance reconstruction, dynamic identification, calibration of contact, friction and inertia parameters, to align dynamic and perceptual behaviors between simulation and real robots.\n\n 2. Create, validate and iterate SimReady assets following USD / URDF / MJCF standards. Configure joints, collision shapes, mass/inertia, joint limits, semantic labels and affordance properties for robots and interactive objects, to achieve physical parameter calibration of simulation assets, ensuring stable usability in simulation training.\n\n 3. Process multi-modal real-world captured data: camera calibration, point cloud & mesh processing, texture and PBR material calibration. Leverage 3DGS / NeRF and related reconstruction methods to digitize real scenes and export assets compatible with simulation engines.\n\n 4. Develop automated tools for calibration, data processing and asset quality inspection. Document asset specifications, calibration workflows and evaluation metrics to improve pipeline throughput and sim-real alignment accuracy.\n\n 5. Collaborate with perception, robot learning, simulation engine and hardware teams, design quantitative sim-real benchmark experiments, identify simulation bias, and continuously improve calibration protocols and asset standards for closed-loop data iteration.\n\n 6. Design excitation trajectories for robot system identification, collect time-series dynamic data from physical robots, calibrate and reproduce non-ideal dynamic behaviors including nonlinear joint friction and transmission backlash.\n\n \n\n\nREQUIREMENTS\n\n\nMUST-HAVE\n\n 1. Proficiency in at least one simulation/graphics tool such as Isaac Sim, MuJoCo, Genesis or Blender, with solid understanding of computer graphics and rigid-body dynamics. Familiar with physics simulation engines such as PhysX and Newton.\n\n 2. Hands-on experience with Real2Sim pipelines and SimReady asset standards; capable of independently building, configuring and validating robot or object assets including joint setup and physical property tuning.\n\n 3. Knowledge of 3D reconstruction, camera imaging, point cloud processing and camera calibration; fundamental understanding of system identification, parameter calibration and contact/friction models for physical simulation. Familiar with PBR rendering and material creation.\n\n 4. Ability to decompose requirements, implement technical solutions, run comparative experiments and root-cause sim-real mismatches from visual reconstruction or physical simulation.\n\n 5. Capable of designing dynamic system identification experiments, analyzing measured hardware data, and quantifying sim-real errors introduced by nonlinear dynamics.\n\n \n\n\nNICE-TO-HAVE\n\n 1. Proven track record delivering Real2Sim projects, especially for robotic arms, dexterous hands or humanoid robots.\n\n 2. Deep familiarity with USD / URDF / MJCF, experience building asset libraries and automated asset validation pipelines.\n\n 3. Skilled in Python / C++ for calibration scripts, engine extensions and data processing tools.\n\n 4. Experience with 3DGS, NeRF, PBR reconstruction and photogrammetry.\n\n 5. Background in system identification, excitation trajectory design, dynamic parameter estimation and contact model tuning.\n\n 6. Understanding of Sim2Real, reinforcement learning and embodied AI closed-loop systems.\n\n 7. Experience with motion capture, multi-sensor calibration and real robot hardware experiments.\n\n 8. Familiar with nonlinear friction models such as LuGre and Stribeck, with experience modeling and tuning joint hysteresis and backlash.\n\n\nDEFAULT BENEFITS:\n\n - Health insurance\n\n - Vision care\n\n - Dental coverage \n\n - 401(k)\n\n - Paid holidays \n\n - PTO (Paid Time Off)\n\n - Sick leave",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/maxinsights/577d6de0-faf3-4fd0-8f09-a1d77b65c3d5/application",
+  "questions": [
+   {
+    "label": "Full Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Application Date",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where did you hear about us?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to commute/relocate to Santa Clara, CA, USA?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "In 2 - 4 sentences, please write a brief explanation of why you are interested in this role.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-05T23:03:26Z"
+ },
+ "output_resume": "builder/2026-11-05/resumes/maxinsights--embodied-ai-real2sim-engineer--2459acf5.docx",
+ "output_status": "builder/2026-11-05/status/maxinsights--embodied-ai-real2sim-engineer--2459acf5.json",
+ "output_answers": "builder/2026-11-05/answers/maxinsights--embodied-ai-real2sim-engineer--2459acf5.json",
+ "output_cover_letter": "builder/2026-11-05/cover_letters/maxinsights--embodied-ai-real2sim-engineer--2459acf5.docx",
+ "job_link": "https://jobs.ashbyhq.com/maxinsights/577d6de0-faf3-4fd0-8f09-a1d77b65c3d5",
+ "apply_link": "https://jobs.ashbyhq.com/maxinsights/577d6de0-faf3-4fd0-8f09-a1d77b65c3d5/application",
+ "company_size": "small",
+ "company_size_basis": "17 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (17 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Application Date",
+  "[ANSWER, required] Where did you hear about us?",
+  "[ANSWER, required] Are you willing to commute/relocate to Santa Clara, CA, USA?",
+  "[ANSWER, required] In 2 - 4 sentences, please write a brief explanation of why you are interested in this role.",
+  "[PROFILE, required] Full Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone Number",
+  "[PROFILE, required] Resume"
+ ],
+ "job_status_note": "Removed from the README (closed, or it no longer passes the filters). Kept here because the builder already worked on it."
+}

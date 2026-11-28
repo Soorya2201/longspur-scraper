@@ -1,0 +1,120 @@
+{
+ "job_id": "composio--forward-deployed-engineering-internship-fall-2026---fba06571",
+ "date_folder": "older",
+ "key": "ashby:6b742321-a1e6-46d7-88d1-103bae44df23",
+ "company": "Composio",
+ "title": "Forward Deployed Engineering Internship (Fall 2026 & Winter 2027)",
+ "url": "https://jobs.ashbyhq.com/composio/6b742321-a1e6-46d7-88d1-103bae44df23",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 80,
+ "priority_company": false,
+ "locations": [
+  "sf",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "databases",
+  "git",
+  "kubernetes",
+  "linux"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-14T03:11:20Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "At Composio, we are building infrastructure that allows agents to communicate with the tools you use for work including Github, Gmail, Notion, Salesforce, etc. We are a lean team of engineers wrangling problems from context to search, that help us provide the most capable bridge between your agents and your tools.\n\n \n\nWe raised a $25M Series A from Lightspeed https://lsvp.com/stories/investing-in-composio-building-the-backbone-of-ai-agent-intelligence/ with some incredible angels like Guillermo Rauch (CEO of Vercel), Dharmesh Shah (CTO of Hubspot), Gokul Rajaram. Beginning of this year we 3x our ARR with customers like Google, AWS, Mercor, Mintlify, Glean and Emergent.\n\n\n\nrunning stateful agent infrastructure inside someone else's cluster is new territory. as our FDE intern, you'll help define what reliable, repeatable on-prem agent deployment looks like across customers running us in their own environments.\n\n\n\n\nWHAT YOU'LL DO?\n\n - get hands-on with the on-prem lifecycle: helm charts, upgrades, the weekly release train, rollback paths.\n\n - help pull diverged customer forks back onto one supported chart, with guardrails.\n\n - contribute to onboarding so a new customer deploys in days, not weeks.\n\n - debug across the stack: temporal workflows, k8s init ordering, storage, auth-refresh pipelines.\n\n - support the security surface: CVE triage, patching, RCAs.\n\n\n\"MUST HAVES\"\n\nif you are very good, nothing is a must per-se\n\n - you've built in environments you don't fully control — homelab, VPC, self-hosted — and like figuring out why systems break.\n\n - curious about kubernetes and helm; you want to go deep.\n\n - ai native — you've built with language models and have opinions on agents and MCP\n\n - comfortable in linux; you can write a clear RCA.\n\n - human — you build trust and admit what you don't know.\n\nBONUS: temporal, Postgres, cloud secret managers, self-hosted delivery (kots/airgap), open source or hackathon wins.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/composio/6b742321-a1e6-46d7-88d1-103bae44df23/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Complete the Takehome",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Your GitHub",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Your LinkedIn",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Your Personal Website",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Any other relevant information?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-11-24T16:34:01Z"
+ },
+ "output_resume": "builder/older/resumes/composio--forward-deployed-engineering-internship-fall-2026---fba06571.docx",
+ "output_status": "builder/older/status/composio--forward-deployed-engineering-internship-fall-2026---fba06571.json",
+ "output_answers": "builder/older/answers/composio--forward-deployed-engineering-internship-fall-2026---fba06571.json",
+ "output_cover_letter": "builder/older/cover_letters/composio--forward-deployed-engineering-internship-fall-2026---fba06571.docx",
+ "job_link": "https://jobs.ashbyhq.com/composio/6b742321-a1e6-46d7-88d1-103bae44df23",
+ "apply_link": "https://jobs.ashbyhq.com/composio/6b742321-a1e6-46d7-88d1-103bae44df23/application",
+ "company_size": "small",
+ "company_size_basis": "30 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (30 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Complete the Takehome",
+  "[ANSWER, required] Your GitHub",
+  "[ANSWER, required] Your LinkedIn",
+  "[ANSWER, optional] Your Personal Website",
+  "[ANSWER, optional] Any other relevant information?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

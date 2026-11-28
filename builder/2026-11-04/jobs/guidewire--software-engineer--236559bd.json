@@ -1,0 +1,64 @@
+{
+ "job_id": "guidewire--software-engineer--236559bd",
+ "date_folder": "2026-11-04",
+ "key": "workday:wd5:15376",
+ "company": "Guidewire",
+ "title": "Software Engineer",
+ "url": "https://wd5.myworkdaysite.com/recruiting/guidewire/external/job/United-States---Exton-PA/Software-Engineer_JR_15376-1",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 72,
+ "priority_company": false,
+ "locations": [
+  "United States - Exton, PA"
+ ],
+ "location_tier": "us_pay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "tion Technology, or a related technical field and one year of software engineering experience.",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "agents",
+  "algorithms",
+  "aws",
+  "ci/cd",
+  "databases",
+  "distributed systems",
+  "docker",
+  "git",
+  "java",
+  "kubernetes",
+  "networking",
+  "optimization"
+ ],
+ "jd_skills_missing_from_resume": [
+  "kotlin",
+  "terraform"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-04T08:00:00Z",
+ "first_seen": "2026-11-07T16:03:07Z",
+ "job_description": "Summary\n\nJoin Guidewire's Cloud Data Platform (CDP) team, a group dedicated to building and operating our enterprise-grade, cloud-native data and analytics platform for P&C insurers. The team builds and operates the platform foundation that CDP's data and analytics services run on: the integration and service-intelligence APIs that hold CDP metadata and orchestrate multi-tenant service deployment, the infrastructure-as-code provisioning that onboards single-tenant services across many AWS accounts and regions, the CI/CD orchestration used by CDP projects, and the observability services (logging, metrics, health monitoring) that keep the platform reliable. Our collaborative, innovative environment values curiosity, technical excellence, and a passion for solving complex challenges.\n\nAs a Software Engineer, you will design and develop scalable platform services, cloud automation, and infrastructure as code in the public cloud. We seek expertise in AWS, Python, and IaC-based infrastructure automation to help us deliver transformative innovation and operational excellence. This is an opportunity to shape the future of insurance technology, working on projects that drive measurable value and efficiency for our customers and support Guidewire's mission to transform the industry through AI, cloud, and data platform adoption.\n\nJob Description\n\nWhat you'll do\n\n• Design, build, and operate platform services and integration APIs — in Python — that provide CDP metadata, service-health status, and service intelligence, and that orchestrate multi-tenant service deployment and the registration of data products.\n\n• Develop and maintain infrastructure as code (IaC) to provision and manage CDP platform infrastructure (IAM, networking, compute, serverless, data stores) across multiple AWS accounts and regions.\n\n• Automate single-tenant service onboarding and monitoring and observability provisioning (monitoring agents, serverless collectors) for CDP environments.\n\n• Build event-driven, serverless automation on AWS (Lambda, S3, API Gateway) — for example registry systems that automatically track and index environment and infrastructure configurations.\n\n• Own CI/CD orchestration for CDP projects: GitHub Actions–based automation, as well as TeamCity pipelines authored in Kotlin DSL and shared metarunners.\n\n• Build and operate CDP's observability platform services — log aggregation, metrics collection, heartbeat/health monitoring, and Elasticsearch/Kibana (Elastic Cloud) content managed as code.\n\n• Build, publish, and maintain the Docker images and containerized workloads (ECS/EKS) that support CDP infrastructure and logging needs.\n\n• Practice AI-assisted, spec-driven development: capture intent in requirements, design, task, and architecture decision documents; maintain durable steering context; and apply AI tooling throughout the software development lifecycle to drive productivity and quality.\n\n• Collaborate with cross-functional teams to deliver secure, efficient, and innovative solutions that align with Guidewire's product and customer goals, and participate in the full software development lifecycle, from requirements gathering to deployment and monitoring.\n\n• Support team members, fostering a culture of continuous learning and technical excellence.\n\n• At Guidewire, we foster a culture of curiosity, innovation, and responsible use of AI—empowering our teams to continuously leverage emerging technologies and data-driven insights to enhance productivity and outcomes.\n\nWhat you'll bring\n\nRequired\n\n• Bachelor’s / Master's or foreign equivalent degree in Computer Science, Computer Engineering, Information Technology, or a related technical field and one year of software engineering experience.\n\n• Demonstrated ability to embrace AI and apply it to your current role — including AI-assisted development workflows — as well as data-driven insights to drive innovation, productivity, and continuous improvement.\n\n• Excellent programming skills in Python; experience with Go, Java, or Kotlin is also valuable.\n\n• Hands-on experience with AWS services such as Lambda, S3, IAM, API Gateway, ECS/EKS, RDS/Aurora, and CloudWatch.\n\n• Experience designing, building, and operating CI/CD pipelines (GitHub Actions, TeamCity, or similar).\n\n• Comfortable working with Docker, container orchestration (ECS or Kubernetes/EKS), and Git/GitHub; familiarity with Jira.\n\n• Understanding of distributed systems and reliability concepts (availability, durability, fault tolerance) and of algorithms, data structures, and performance optimization.\n\n• Eagerness to learn new technologies and a passion for innovation.\n\nPreferred\n\n• Proven experience building and operating cloud infrastructure with Terraform and/or Terragrunt, ideally across multiple AWS accounts and regions.\n\n• Experience managing Elasticsearch/Kibana (Elastic Cloud) or other search/observability stacks as code.\n\n• SQL skills and experience with relational databases (e.g., Aurora PostgreSQL), including schema migrations.\n\n• Experience with serverless and event-driven architectures in production.\n\n• Experience in the insurance or SaaS industry, or familiarity with Guidewire Cloud.\n\nYour Impact\n\nWe believe in clarity and setting you up for success. In your first six months, you'll collaborate with talented engineers to deliver new capabilities and enhancements for Guidewire's cloud-native data platform, directly supporting our priorities of operational excellence and transformative innovation. You'll help automate tenant onboarding, strengthen the platform's CI/CD and observability foundations, improve platform reliability, and drive measurable value for our customers. Your work will influence the future of insurance technology, empower customers with actionable insights, and contribute to Guidewire's mission of delivering secure, scalable, and innovative solutions worldwide.\n\nThe US base salary range for this full-time position is $86,000 - $164,000. Your base pay will depend on your experience, skills, education, training, and location among other factors. All full-time positions or part-time roles working 30 hours or more a week at Guidewire are eligible for benefits that support their health and well-being including health, dental, and vision insurance, paid time off, and a company sponsored retirement plan. In addition, some roles may be eligible for the annual company bonus plan, commissions, and/or long term incentive awards which are contingent on a variety of factors including, but not limited to, company and employee performance.\n\nAbout Guidewire\n\nGuidewire is the platform P&C insurers trust to engage, innovate, and grow efficiently. We combine digital, core, analytics, and AI to deliver our platform as a cloud service. More than 540+ insurers in 40 countries, from new ventures to the largest and most complex in the world, run on Guidewire.\n\nAs a partner to our customers, we continually evolve to enable their success. We are proud of our unparalleled implementation track record with 1600+ successful projects, supported by the largest R&D team and partner ecosystem in the industry. Our Marketplace provides hundreds of applications that accelerate integration, localization, and innovation.\n\nFor more information, please visit www.guidewire.com and follow us on Twitter: @Guidewire_PandC.\n\nGuidewire Software, Inc. is proud to be an equal opportunity and affirmative action employer. We are committed to an inclusive workplace, and believe that a diversity of perspectives, abilities, and cultures is a key to our success. Qualified applicants will receive consideration without regard to race, color, ancestry, religion, sex, national origin, citizenship, marital status, age, sexual orientation, gender identity, gender expression, veteran status, or disability. All offers are contingent upon passing a criminal history and other background checks where it's applicable to the position.\n\nGuidewire is proud to be a disability inclusive employer. We are committed to providing individualized accommodations and support to candidates for any part of our hiring process. If you think you may need disability-related accommodations, please email EmployAbility at accommodations-gw@employ-ability.org.uk, our disability partner, or schedule a call with an EmployAbility expert (calendar booking slot) for a confidential conversation.",
+ "application": {
+  "status": "unavailable",
+  "source": "workday",
+  "apply_url": "https://wd5.myworkdaysite.com/recruiting/guidewire/external/job/United-States---Exton-PA/Software-Engineer_JR_15376-1",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "Workday shows its questions only after sign-in"
+ },
+ "output_resume": "builder/2026-11-04/resumes/guidewire--software-engineer--236559bd.docx",
+ "output_status": "builder/2026-11-04/status/guidewire--software-engineer--236559bd.json",
+ "output_answers": "builder/2026-11-04/answers/guidewire--software-engineer--236559bd.json",
+ "output_cover_letter": "builder/2026-11-04/cover_letters/guidewire--software-engineer--236559bd.docx",
+ "job_link": "https://wd5.myworkdaysite.com/recruiting/guidewire/external/job/United-States---Exton-PA/Software-Engineer_JR_15376-1",
+ "apply_link": "https://wd5.myworkdaysite.com/recruiting/guidewire/external/job/United-States---Exton-PA/Software-Engineer_JR_15376-1",
+ "company_size": "large",
+ "company_size_basis": "enterprise hiring system (workday)",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (enterprise hiring system (workday))",
+ "application_questions": [
+  "Application form not available here (Workday shows its questions only after sign-in). Open apply_link to see the questions."
+ ]
+}

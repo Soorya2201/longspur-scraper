@@ -1,0 +1,91 @@
+{
+ "job_id": "doppel--software-engineer-infrastructure--b4677554",
+ "date_folder": "older",
+ "key": "ashby:aba5c986-7e85-4f79-8553-e85634400b78",
+ "company": "Doppel",
+ "title": "Software Engineer, Infrastructure",
+ "url": "https://jobs.ashbyhq.com/Doppel/aba5c986-7e85-4f79-8553-e85634400b78",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 74,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California",
+  "New York"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "kubernetes",
+  "security",
+  "system design",
+  "testing"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [],
+ "salary": "$150K – $400K • Offers Equity",
+ "posted_at": "2025-09-12T16:57:09Z",
+ "first_seen": "2026-10-15T23:57:31Z",
+ "job_description": "Why Join Doppel\n\nDoppel is building the future of social engineering defense. Our AI-native platform uses agentic AI to protect executives, employees, customers, and brands from phishing, impersonation, fraud, and other AI-powered threats across digital channels. We help some of the world’s most recognized brands detect and dismantle attacker infrastructure while strengthening employee resilience through threat-informed training and simulation. By unifying Digital Risk Protection,  Human Risk Management and Email Security, Doppel connects threats into a real-time intelligence graph to power faster disruption, smarter defense, and modern security awareness at scale.\n\nBacked by leading investors including Andreessen Horowitz and Bessemer Venture Partners, and trusted by leading enterprises, Doppel is a rapidly growing Series C startup building the future of social engineering defense. Our team combines deep cybersecurity expertise, operational rigor, and startup velocity to solve some of the internet’s most urgent trust and safety challenges.\n\nWhat We're Building\n\nWe're building the AI-native social engineering defense platform.\n\nThis means we're designing scalable systems that monitor billions of domains, social media accounts, apps, dark web forums, etc., and leverage AI agents to identify and neutralize digital threats.\n\nWhat We're Looking For\n\nWe’re looking for an experienced backend engineer to build out the infrastructure required to rapidly scale up our engineering organization. A few examples of the work we’ve done recently:\n\n - Built self-hosted Elasticsearch infrastructure on Kubernetes, enabling real-time search across millions of alerts and associated metadata.\n\n - Defined core infrastructure using Terraform (IaC), allowing reproducible, version-controlled environments and faster onboarding for new engineers.\n\n - Stood up a dedicated staging environment, enabling safer releases, feature validation, and automated integration testing before production rollouts.\n\n - Introduced observability and tracing (metrics, logging, distributed tracing), improving our ability to debug performance issues and maintain reliability at scale.\n\nWhat We Offer\n\n🚀 A mission-driven culture with low ego, high ownership, deep customer obsession, and exceptional talent density\n\n🍽️ Free lunch and dinner in the office\n\n🌴 Flexible PTO\n\n✈️ Quarterly team offsites\n\n\n\n\nJOIN DOPPEL\n\nDoppel is the first platform built to dismantle digital deception at scale. We scan over 150 billion entities daily and deploy continuously adaptive AI SOC agents, paired with expert human analysts, to uncover and disrupt the infrastructure behind phishing, impersonation, and online fraud before attacks can spread. Our Threat Grid turns every customer signal into shared intelligence, making each disruption smarter, faster, and more effective.\n\n\n\nWe’re not just another cybersecurity company. We’re defining the future of social engineering defense, where trust is protected, and deception becomes unprofitable. Backed by top-tier investors and trusted by some of the world’s most recognized brands, Doppel is growing fast. If you’re driven to solve real-world problems with bold technology, we’d love to meet you.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Doppel/aba5c986-7e85-4f79-8553-e85634400b78/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn profile URL ",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-11-27T13:17:19Z"
+ },
+ "output_resume": "builder/older/resumes/doppel--software-engineer-infrastructure--b4677554.docx",
+ "output_status": "builder/older/status/doppel--software-engineer-infrastructure--b4677554.json",
+ "output_answers": "builder/older/answers/doppel--software-engineer-infrastructure--b4677554.json",
+ "output_cover_letter": "builder/older/cover_letters/doppel--software-engineer-infrastructure--b4677554.docx",
+ "job_link": "https://jobs.ashbyhq.com/Doppel/aba5c986-7e85-4f79-8553-e85634400b78",
+ "apply_link": "https://jobs.ashbyhq.com/Doppel/aba5c986-7e85-4f79-8553-e85634400b78/application",
+ "company_size": "small",
+ "company_size_basis": "22 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (22 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn profile URL"
+ ]
+}

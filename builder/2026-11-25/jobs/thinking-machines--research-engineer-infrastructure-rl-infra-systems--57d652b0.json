@@ -1,0 +1,145 @@
+{
+ "job_id": "thinking-machines--research-engineer-infrastructure-rl-infra-systems--57d652b0",
+ "date_folder": "2026-11-25",
+ "key": "ashby:c09f086c-b34b-4d34-b1fb-e5672c666dd8",
+ "company": "Thinking Machines",
+ "title": "Research Engineer, Infrastructure, RL Infra / Systems",
+ "url": "https://jobs.ashbyhq.com/ThinkingMachines/c09f086c-b34b-4d34-b1fb-e5672c666dd8",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "algorithms",
+  "deep learning",
+  "distributed training",
+  "evaluation",
+  "jax",
+  "kubernetes",
+  "machine learning",
+  "optimization",
+  "pytorch",
+  "reinforcement learning",
+  "robotics",
+  "statistics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-25T22:43:44Z",
+ "first_seen": "2026-11-26T04:03:39Z",
+ "job_description": "ABOUT THINKING MACHINES\n\nThe mission of Thinking Machines is to build AI that extends human will and judgment. We are training frontier models with Inkling, developing Tinker to let people make models their own, and crafting interfaces that broaden human-AI communication. We believe the future worth building is human, and we're hiring people who want to build it.\n\n\n\n\nABOUT THE ROLE\n\nWe’re looking for an infrastructure research engineer to design and build the core systems that enable scalable, efficient training of large models through reinforcement learning.\n\nThis role sits at the intersection of research and large-scale systems engineering: a builder who understands both the algorithms behind RL and the realities of distributed training and inference at scale. You’ll wear many hats, from optimizing rollout and reward pipelines to enhancing reliability, observability, and orchestration, collaborating closely with researchers and infra teams to make reinforcement learning stable, fast, and production-ready.\n\nNote: This is an \"evergreen role\" that we keep open on an on-going basis to express interest. We receive many applications, and there may not always be an immediate role that aligns perfectly with your experience and skills. Still, we encourage you to apply. We continuously review applications and reach out to applicants as new opportunities open. You are welcome to reapply if you get more experience, but please avoid applying more than once every 6 months. You may also find that we put up postings for singular roles for separate, project or team specific needs. In those cases, you're welcome to apply directly in addition to an evergreen role.\n\n\n\n\nWHAT YOU’LL DO\n\n - Design, build, and optimize the infrastructure that powers large-scale reinforcement learning and post-training workloads.\n\n - Improve the reliability and scalability of RL training pipeline, distributed RL workloads, and training throughput.\n\n - Develop shared monitoring and observability tools to ensure high uptime, debuggability, and reproducibility for RL systems.\n\n - Collaborate with researchers to translate algorithmic ideas into production-grade training pipelines.\n\n - Build evaluation and benchmarking infrastructure that measures model progress on helpfulness, safety, and factuality.\n\n - Publish and share learnings through internal documentation, open-source libraries, or technical reports that advance the field of scalable AI infrastructure.\n   \n   \n\n\nSKILLS AND QUALIFICATIONS\n\nMinimum qualifications:\n\n - Bachelor’s degree or equivalent experience in computer science, electrical engineering, statistics, machine learning, physics, robotics, or similar.\n\n - Strong engineering skills, ability to contribute performant, maintainable code and debug in complex codebases\n\n - Understanding of deep learning frameworks (e.g., PyTorch, JAX) and their underlying system architectures.\n\n - Thrive in a highly collaborative environment involving many, different cross-functional partners and subject matter experts.\n\n - A bias for action with a mindset to take initiative to work across different stacks and different teams where you spot the opportunity to make sure something ships.\n\nPreferred qualifications — we encourage you to apply if you meet some but not all of these:\n\n - Experience training or supporting large-scale language models with tens of billions of parameters or more.\n\n - Experience working with reinforcement learning workloads (e.g., PPO, DPO, RLHF, or reward modeling).\n\n - Background in high-performance or reliability engineering — distributed training frameworks and cluster orchestration (Kubernetes, Slurm).\n\n - Familiarity with monitoring and observability tools (Prometheus, Grafana, OpenTelemetry).\n\n - Contributions to large-scale ML research or infrastructure, open-source frameworks, or internal performance optimization efforts.\n   \n   \n\n\nLOGISTICS\n\n - Location: This role is based in San Francisco, California. \n\n - Compensation: Depending on background, skills and experience, the expected annual salary range for this position is $400,000 - $500,000 USD.\n\n - Visa sponsorship: We sponsor visas. While we can't guarantee success for every candidate or role, if you're the right fit, we're committed to working through the visa process together.\n\n - Benefits: Thinking Machines offers generous health, dental, and vision benefits, unlimited PTO, paid parental leave, and relocation support as needed.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/ThinkingMachines/c09f086c-b34b-4d34-b1fb-e5672c666dd8/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Role Title",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current Company",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Candidate Confidentiality Acknowledgment",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I agree",
+     "I do not agree"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-26T04:04:26Z"
+ },
+ "output_resume": "builder/2026-11-25/resumes/thinking-machines--research-engineer-infrastructure-rl-infra-systems--57d652b0.docx",
+ "output_status": "builder/2026-11-25/status/thinking-machines--research-engineer-infrastructure-rl-infra-systems--57d652b0.json",
+ "output_answers": "builder/2026-11-25/answers/thinking-machines--research-engineer-infrastructure-rl-infra-systems--57d652b0.json",
+ "output_cover_letter": "builder/2026-11-25/cover_letters/thinking-machines--research-engineer-infrastructure-rl-infra-systems--57d652b0.docx",
+ "job_link": "https://jobs.ashbyhq.com/ThinkingMachines/c09f086c-b34b-4d34-b1fb-e5672c666dd8",
+ "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/c09f086c-b34b-4d34-b1fb-e5672c666dd8/application",
+ "company_size": "mid",
+ "company_size_basis": "60 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (60 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Current Role Title",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, required] Candidate Confidentiality Acknowledgment  (options: I agree | I do not agree)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Current Company",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Website"
+ ]
+}

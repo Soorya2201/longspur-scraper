@@ -1,0 +1,125 @@
+{
+ "job_id": "tensordyne--systems-performance-modeling-engineer--fded6ffe",
+ "date_folder": "older",
+ "key": "greenhouse:8841923002",
+ "company": "Tensordyne",
+ "title": "Systems Performance Modeling Engineer",
+ "url": "https://job-boards.greenhouse.io/tensordyne/jobs/8841923002",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 73,
+ "priority_company": true,
+ "locations": [
+  "Sunnyvale, CA",
+  "San Jose, California, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "algorithms",
+  "c++",
+  "distributed systems",
+  "evaluation",
+  "generative ai",
+  "gpu",
+  "inference optimization",
+  "llm",
+  "machine learning",
+  "networking",
+  "python"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-09-23T23:22:13Z",
+ "first_seen": "2026-11-27T13:03:14Z",
+ "job_description": "About Tensordyne:\n\nArtificial intelligence (AI) is transforming our world. It can perform cognitive functions that previously only humans could do, such as perceiving interactions across different modalities and environments - with the ability to quickly learn and then solve complex problems. Tensordyne is an AI system solution company that builds very high-performance, low-power generative AI inference systems. Our mission, through the creation of custom silicon, hardware and software, is to enable multimodal Generative AI inference acceleration at scale, with safe, sustainable, high-performance systems for our hyperscaler and neocloud data center customers. We are at the leading edge of advancing the latest research and product improvements for generative Al inference solutions that will make Al even more advantageous for compelling new generative AI applications. Tensordyne is a well funded, fast-paced startup company with headquarters in both Sunnyvale, CA, and Munich, Germany. We also have many talented team members working remotely across North America and Europe. We take care of our people and their families with comprehensive benefits, competitive compensation, flexible spending options, and recognition programs, because building category-defining technology starts with a healthy, supported team. Come join us as we shape the future of multimodal generative artificial intelligence!\n\nAbout the Role\n\nWe are looking for a Systems Performance Modeling Engineer to build the models and tools that predict how generative AI inference workloads perform on Tensordyne systems, from a single accelerator up through rack, pod, and cluster scale. This is a hands-on engineering role for someone who likes writing simulator code, running experiments, and digging into why a prediction and a measurement don't match.\n\nWorking closely with our architects and the silicon, hardware, networking, and software teams, you'll capture workload behavior, extend simulation and analytical models of our silicon, interconnect, and multi-hop fabrics, and validate them against real hardware. You'll be comfortable moving across the stack, from the model graph through collectives to the network fabric, to track down where performance is going.\n\nWhat You'll Do\n\n• Implement and extend simulation-based performance models for multimodal generative AI inference at rack, pod, and cluster scale, covering compute, memory, collective communication, and network fabric.\n\n• Model how serving strategies (tensor, pipeline, and expert parallelism, prefill/decode disaggregation, batching, and KV-cache placement) interact with Tensordyne silicon and fabric topology, and measure the effect on latency, throughput, and cost per token.\n\n• Build trace-capture and replay tooling that records real execution from our inference runtime and replays it under hypothetical silicon, system, and network configurations.\n\n• Model collective communication on multi-hop scale-out fabrics, including implementing custom collective algorithms designed for our topology.\n\n• Run calibration experiments on Tensordyne hardware as systems come up, compare them against model predictions, and fix the sources of error.\n\n• Run design-space sweeps and write up clear analyses that architects and engineering teams use in ASIC, fabric, and system configuration decisions.\n\n• Produce performance projections that support product and customer discussions.\n\n• Keep the modeling codebase fast, tested, and reproducible so other engineers can run it themselves.\n\nWhat We're Looking For\n\n• Hands-on experience building performance models, simulators, or analytical tools for ML workloads, distributed systems, or computer architecture.\n\n• Solid understanding of distributed ML execution, including parallelism strategies, collective communication (All-Reduce, All-Gather, All-to-All, etc.), and how they scale.\n\n• Working knowledge of system architecture across compute, memory, interconnect, and networking, and the ability to reason about bottlenecks between them.\n\n• Experience comparing model predictions against real measurements, and debugging where they diverge.\n\n• Strong programming skills in C++ and Python, with clean, testable, maintainable code.\n\n• Ability to take a loosely defined performance question, break it into experiments, and deliver results with minimal hand-holding.\n\n• Clear written and verbal communication, especially when presenting data and trade-offs to other engineers.\n\n• MS or higher in Computer Science, Computer Engineering, Electrical Engineering, or a related field.\n\nNice to Have\n\n• Familiarity with LLM inference serving: batching, KV-cache management, disaggregated prefill/decode, and latency/throughput trade-offs.\n\n• Experience modeling or benchmarking collective communication libraries (NCCL, RCCL, or similar) on real clusters.\n\n• Background in data center or HPC networking: topologies, RDMA/RoCE, and congestion behavior.\n\n• Experience profiling ML workloads on accelerators (GPUs, TPUs, or custom ASICs).\n\n• Exposure to hardware/software co-design or early-stage architecture evaluation.\n\n• Publications or open-source contributions in ML systems, architecture, or networking.\n\nTensordyne's culture was built on the following values\n\n• Put people first. We only succeed when our people succeed.\n\n• Ethics and integrity always; Being open, honest, and respectful of everyone.\n\n• Think Big. Be ambitious and have audacious goals of global scale.\n\n• Aim for excellence. Quality and excellence count in everything we do.\n\n• Own it and get it done. Results matter!\n\n• Make each person better together, than they would be as an individual.\n\n• Embrace each others’ differences, and embrace that there will be differences.\n\nTensordyne is an equal opportunity employer. We believe that a diverse team is better at tackling complex problems and coming up with innovative solutions. All qualified applicants will receive consideration for employment without regard to age, color, gender identity or expression, marital status, national origin, disability, protected veteran status, race, religion, pregnancy, sexual orientation, or any other characteristic protected by applicable laws, regulations and ordinances.\n\nA note to Recruitment Agencies: Please don’t reach out to Tensordyne employees or leaders about our roles -- we’ve got it covered. We don’t accept unsolicited agency resumes and we are not responsible for any fees related to unsolicited resumes. Thank you for your understanding.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/tensordyne/jobs/8841923002",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 1,
+  "fetched_at": "2026-11-27T12:57:28Z"
+ },
+ "output_resume": "builder/older/resumes/tensordyne--systems-performance-modeling-engineer--fded6ffe.docx",
+ "output_status": "builder/older/status/tensordyne--systems-performance-modeling-engineer--fded6ffe.json",
+ "output_answers": "builder/older/answers/tensordyne--systems-performance-modeling-engineer--fded6ffe.json",
+ "output_cover_letter": "builder/older/cover_letters/tensordyne--systems-performance-modeling-engineer--fded6ffe.docx",
+ "job_link": "https://job-boards.greenhouse.io/tensordyne/jobs/8841923002",
+ "apply_link": "https://job-boards.greenhouse.io/tensordyne/jobs/8841923002",
+ "company_size": "small",
+ "company_size_basis": "26 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (26 open roles on its careers board); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, optional] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website"
+ ]
+}

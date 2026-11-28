@@ -1,0 +1,185 @@
+{
+ "job_id": "preference-model--member-of-technical-staff-ml-infrastructure-engine--5d14a90a",
+ "date_folder": "2026-11-10",
+ "key": "ashby:9822e369-8936-4baa-adf4-87dd6f9059ac",
+ "company": "Preference Model",
+ "title": "Member of Technical Staff - ML Infrastructure Engineer, RL Post-training",
+ "url": "https://jobs.ashbyhq.com/Preference-Model/9822e369-8936-4baa-adf4-87dd6f9059ac",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 80,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "aws",
+  "data pipelines",
+  "distributed systems",
+  "distributed training",
+  "docker",
+  "evaluation",
+  "gcp",
+  "jax",
+  "kubernetes",
+  "llm",
+  "machine learning"
+ ],
+ "jd_skills_missing_from_resume": [
+  "ray"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "$200K – $350K • Offers Equity",
+ "posted_at": "2026-11-11T02:51:18Z",
+ "first_seen": "2026-11-11T08:33:17Z",
+ "job_description": "ABOUT US\n\nPreference Model is a superintelligence data research company. We build RL environments for training capable, better-aligned superintelligences.\n\nAlmost every aspect of how a model behaves is shaped by the reward signals it's trained on. The biggest problem with AIs today is that they don't always do what we intend. Sometimes that's because they aren't capable enough, and sometimes it's because they aren't aligned. Both problems come down to the training objectives.\n\nWe're trying to address both of these issues in the most direct, highest leverage way available to us, which today means researching how to build RL environments better, not just for the AIs of today but for the AIs as they will be when they outsmart us.\n\nOver the past year, we've built RL environments for several frontier labs, and we're backed by $16M in seed funding led by a16z. Our founding team has previous experience on Anthropic’s data team building data infrastructure, and datasets behind Claude.\n\n\n\n\nABOUT THE ROLE\n\nFrontier research moves only as fast as its infrastructure permits. Building solid infrastructure is foundational to our mission of pushing self-directed learning as far as it can go. \n\nWe are looking for Senior ML Infrastructure Engineers to build the infrastructure and systems that power the frontier of post-training on large language models. This role involves building scalable infrastructure to enable high-throughput systems and shape how our research is run, bringing us closer to models that can train themselves on what they aren't yet good at.\n\n \n\n\nWHAT YOU WILL DO\n\n - Design, build, and scale the compute, scheduling, and data infrastructure that powers post-training research on our in-house RL environments\n\n - Develop and maintain core ML framework primitives and internal tooling that researchers rely on daily, accelerating reproducible experimentation and reducing time from idea to result\n\n - Build evaluation and benchmarking infrastructure, monitoring, logging, and debugging tooling, and automated testing and deployment systems, so failures are caught early and infrastructure stays reliable as it scales\n\n - Partner directly with Research Engineers to translate research needs into infrastructure requirements, and ship fast in response to their feedback\n   \n\n\nWHAT WE ARE LOOKING FOR\n\n - Strong software engineering fundamentals and hands-on experience building production-grade LLM inference and training infrastructure (ideally from the ground up)\n\n - Experience building LLM training/inference internals such as transformers, distributed training, and working on inference libraries like vLLM, SGLang, Megatron\n\n - Experience working on RL training frameworks like Slime, veRL, Ray Train, SkyRL, Miles\n\n - Significant experience and understanding of distributed systems principles, and have hands-on experience with cloud platforms (AWS, GCP) and container orchestration (Kubernetes), building systems for high-throughput, low-latency workloads\n\n - Have experience with data engineering tools and building robust, scalable data pipelines\n\n - Proficiency in core ML frameworks such as PyTorch or JAX\n\n - Can balance production rigor with the pace of fast-moving research, and communicate infrastructure tradeoffs clearly to researchers who aren't infra specialists\n\n\n\n\nWHAT WE OFFER:\n\n - Competitive cash and equity compensation (>90th percentile)\n\n - Ownership and autonomy in a fast moving startup environment\n\n - Opportunity to work alongside senior and staff engineers from frontier labs and infrastructure companies, plus top ML engineers\n\n - Health, vision, dental, benefits\n\n - 401K match\n\n - Lunch provided everyday onsite\n\n - Weekly snack orders\n\n - Visa sponsorship & relocation support available\n\n\n\nWe value diverse perspectives and experiences. If you're excited about this role but don't check every box, we still encourage you to apply.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Preference-Model/9822e369-8936-4baa-adf4-87dd6f9059ac/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Github URL",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you currently legally authorized to work in the country/city for which this job is posted?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now, or in the future, require visa sponsorship to work in the country/city for which this job is posted?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If yes, what visa do you need support with?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "H1B Transfer",
+     "OPT (F1 or STEM)",
+     "TN Visa",
+     "O1 Visa",
+     "Other",
+     "None, I am a citizen or permanent resident"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Why are you interested in Preference Model and what we do?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What's something you  excel at that you can teach us?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What RL Training framework have you directly worked on (not just used)?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about your performance optimization work on LLMs. What size of model have you optimized?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 8,
+  "fetched_at": "2026-11-26T04:04:33Z"
+ },
+ "output_resume": "builder/2026-11-10/resumes/preference-model--member-of-technical-staff-ml-infrastructure-engine--5d14a90a.docx",
+ "output_status": "builder/2026-11-10/status/preference-model--member-of-technical-staff-ml-infrastructure-engine--5d14a90a.json",
+ "output_answers": "builder/2026-11-10/answers/preference-model--member-of-technical-staff-ml-infrastructure-engine--5d14a90a.json",
+ "output_cover_letter": "builder/2026-11-10/cover_letters/preference-model--member-of-technical-staff-ml-infrastructure-engine--5d14a90a.docx",
+ "job_link": "https://jobs.ashbyhq.com/Preference-Model/9822e369-8936-4baa-adf4-87dd6f9059ac",
+ "apply_link": "https://jobs.ashbyhq.com/Preference-Model/9822e369-8936-4baa-adf4-87dd6f9059ac/application",
+ "company_size": "small",
+ "company_size_basis": "6 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (6 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you currently legally authorized to work in the country/city for which this job is posted?",
+  "[ANSWER, required] Will you now, or in the future, require visa sponsorship to work in the country/city for which this job is posted?",
+  "[ANSWER, required] If yes, what visa do you need support with?  (options: H1B Transfer | OPT (F1 or STEM) | TN Visa | O1 Visa | Other | None, I am a citizen or permanent resident)",
+  "[ANSWER, required] Why are you interested in Preference Model and what we do?",
+  "[ANSWER, required] What's something you  excel at that you can teach us?",
+  "[ANSWER, required] What RL Training framework have you directly worked on (not just used)?",
+  "[ANSWER, required] Tell us about your performance optimization work on LLMs. What size of model have you optimized?",
+  "[ANSWER, required] How did you hear about us?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Github URL"
+ ]
+}

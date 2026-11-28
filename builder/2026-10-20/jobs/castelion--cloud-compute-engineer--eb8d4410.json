@@ -1,0 +1,253 @@
+{
+ "job_id": "castelion--cloud-compute-engineer--eb8d4410",
+ "date_folder": "2026-10-20",
+ "key": "greenhouse:4459221009",
+ "company": "Castelion",
+ "title": "Cloud Compute Engineer",
+ "url": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4459221009",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 67,
+ "priority_company": false,
+ "locations": [
+  "19951 Mariner Ave, Torance, CA 90503",
+  "Allen, TX",
+  "716 South Greenville, Suite 160, Allen, TX 75002"
+ ],
+ "location_tier": "ca",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "azure",
+  "ci/cd",
+  "data pipelines",
+  "distributed training",
+  "gpu",
+  "kubernetes",
+  "machine learning",
+  "networking",
+  "optimization",
+  "python",
+  "pytorch",
+  "rest apis"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-20T18:54:26Z",
+ "first_seen": "2026-11-19T00:20:41Z",
+ "job_description": "Why Castelion, Why Now\n\nCastelion is moving incredibly fast to develop and deliver advanced defense systems at a time when execution matters more than ever. We believe focus, ownership, and excellence are decisive advantages - and we're building a world-class team to turn bold ideas into real capability.\n\nThis is a rare opportunity to join at an early stage, where you'll have significant ownership, collaborate with exceptional teammates, and make a direct, measurable impact on our mission and the future of the company - regardless of your function.\n\nCloud Compute Engineer\n\nCastelion is seeking a Cloud Compute Engineer to build and own the Seeker Team’s scalable cloud compute platform for data processing, simulation, calibration, and machine learning. You will move compute-intensive workflows from individual laptops and one-off scripts into a shared, automated, and reliable platform that supports multiple engineering teams.\n\nWorking across data processing, ML training, and test infrastructure, you will build distributed compute systems, optimize Python workloads, and integrate simulation and regression testing into CI/CD pipelines. This is a hands-on role with significant impact on engineering productivity, data-processing speed, and the scalability of Castelion’s seeker development.\n\nResponsibilities\n\n• Build a shared compute platform: Develop and operate distributed compute infrastructure supporting batch processing, custom jobs, simulation, calibration, preprocessing, and ML training.\n\n• Automate data processing: Build event-driven workflows that automatically process newly ingested data, including flight-test and chamber calibration data.\n\n• Scale compute-intensive workloads: Enable scalable ML training, Foxglove RDL preprocessing, data preparation, replay, and other user-submitted jobs.\n\n• Integrate compute with CI/CD: Enable simulation and regression tests to run automatically in CI/CD pipelines, expanding test coverage beyond standard runner limitations.\n\n• Optimize performance and cost: Profile and improve Python workloads, data flows, memory usage, concurrency, and resource utilization—not just the underlying infrastructure.\n\n• Improve the developer experience: Provide simple interfaces, APIs, or SDKs for engineers to submit, monitor, debug, and rerun jobs without managing infrastructure manually.\n\n• Ensure reliability and observability: Implement logging, metrics, alerting, job traceability, and cost monitoring to make failures easy to diagnose and recover from.\n\n• Enable reproducible workflows: Track code versions, inputs, configurations, and outputs so compute jobs can be reliably reproduced and audited.\n\n• Support large-scale data movement: Design efficient approaches to storage, data transfer, caching, partitioning, and preprocessing.\n\n• Drive adoption across teams: Work directly with engineers to understand their workflows and establish consistent compute patterns across unclassified and classified networks.\n\nBasic Qualifications\n\n• Experience building and operating distributed compute platforms used by multiple engineering teams.\n\n• Strong Python skills, including profiling, concurrency, memory management, and performance optimization.\n\n• Production experience with Ray and Kubernetes.\n\n• Experience designing batch-processing, event-driven, and user-submitted job systems.\n\n• Experience with Azure compute, storage, networking, identity, and monitoring services.\n\n• Demonstrated ability to optimize application code and data pipelines for performance, reliability, and cost.\n\n• Experience implementing observability, automated job recovery, and reproducible processing workflows.\n\n• Ability to build simple developer interfaces and work directly with users to automate complex workflows.\n\nPreferred Skills and Experience\n\n• Strong PyTorch experience, including distributed training, data loading, checkpointing, and GPU utilization.\n\n• Experience scaling ML training across large datasets and distributed compute resources.\n\n• Experience integrating simulation and regression workloads into CI/CD pipelines.\n\n• Familiarity with large-scale engineering datasets, flight-test data, calibration, or scientific computing workflows.\n\n• Experience building compute platforms that support both classified and unclassified environments.\n\n• Experience improving processing throughput and turnaround time through workload optimization and infrastructure scaling.\n\nCastelion offers a generous benefits package. Please refer to the bottom of our Careers page for more details.\n\nOther Duties\n\nPlease note this job description is not designed to cover or contain a comprehensive listing of activities, duties or responsibilities that are required of the employee for this job. Duties, responsibilities and activities may change at any time with or without notice.\n\nAdditional Eligibility Requirements\n\nThis position may require access to classified information or restricted U.S. Government sites, systems, or information, as determined by the Company and/or applicable U.S. Government requirements. If the position is so designated, your employment in the role may be contingent upon your ability to obtain and maintain the required U.S. Government security clearance or other government authorization, and to satisfy any citizenship or other eligibility requirements imposed by applicable law, regulation, executive order, or government contract requirements. You will be notified if and when such requirements apply.\n\nAffirmative Action/EEO Statement\n\nCastelion is an Equal Opportunity Employer. We are committed to providing equal employment opportunities to all applicants and employees without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, genetic information, protected veteran status, or any other characteristic protected by applicable federal, state, or local law.\n\nCastelion is committed to providing reasonable accommodations to qualified individuals with disabilities throughout the application and hiring process. If you require a reasonable accommodation to complete an application, participate in the interview process, or otherwise participate in the hiring process, please contact hr@castelion.com. Requests for accommodation will be considered on an individual basis and handled in accordance with applicable law.\n\nCastelion is committed to fostering a workplace where employment decisions are based on qualifications, business needs, and the ability to perform the essential functions of the role, with or without reasonable accommodation.\n\nEAR/ITAR Requirements\n\nThis position requires access to export-controlled information, and as such, employment (or hiring of a contractor) is contingent upon the candidate’s ability to access all applicable export-controlled information without additional export licensing being required by the Bureau of Industry and Security and/or the Directorate of Defense Trade Controls.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4459221009",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Portfolio (if applicable)",
+    "required": false,
+    "type": "input_file",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you hear about Castelion?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Google Search ",
+     "LinkedIn ",
+     "BuiltIn ",
+     "Castelion Career Page",
+     "Networking Event ",
+     "University Event",
+     "Glassdoor",
+     "Castelion Social Media ",
+     "Castelion Employee",
+     "Other "
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If Other, specify",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to work onsite at the location specified for this role?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to relocate for this role? (if applicable)",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "EXPORT CONTROLS: This position may require access to information and technology subject to U.S. export controls. Are you a U.S. person, defined as a U.S. citizen or national, lawful permanent resident (Green Card holder), refugee admitted under 8 U.S.C. § 1157, or asylee admitted under 8 U.S.C. § 1158?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If (f) Other, please explain",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "U.S. Work Authorization: Are you legally authorized to work in the United States without requiring current or future employer sponsorship?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have a current clearance?",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "TS/SCI CI Poly",
+     "TS/SCI",
+     "Top Secret",
+     "Secret",
+     "Expired Clearance",
+     "Not Applicable"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 8,
+  "fetched_at": "2026-11-26T04:04:40Z"
+ },
+ "output_resume": "builder/2026-10-20/resumes/castelion--cloud-compute-engineer--eb8d4410.docx",
+ "output_status": "builder/2026-10-20/status/castelion--cloud-compute-engineer--eb8d4410.json",
+ "output_answers": "builder/2026-10-20/answers/castelion--cloud-compute-engineer--eb8d4410.json",
+ "output_cover_letter": "builder/2026-10-20/cover_letters/castelion--cloud-compute-engineer--eb8d4410.docx",
+ "job_link": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4459221009",
+ "apply_link": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4459221009",
+ "company_size": "large",
+ "company_size_basis": "271 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (271 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] How did you hear about Castelion?  (options: Google Search  | LinkedIn  | BuiltIn  | Castelion Career Page | Networking Event  | University Event | Glassdoor | Castelion Social Media  | Castelion Employee | Other )",
+  "[ANSWER, optional] If Other, specify",
+  "[ANSWER, required] Are you willing to work onsite at the location specified for this role?  (options: Yes | No)",
+  "[ANSWER, optional] Are you willing to relocate for this role? (if applicable)  (options: Yes | No)",
+  "[ANSWER, required] EXPORT CONTROLS: This position may require access to information and technology subject to U.S. export controls. Are you a U.S. person, defined as a U.S. citizen or national, lawful permanent resident (Green Card holder), refugee admitted under 8 U.S.C. § 1157, or asylee admitted under 8 U.S.C. § 1158?  (options: Yes | No)",
+  "[ANSWER, optional] If (f) Other, please explain",
+  "[ANSWER, required] U.S. Work Authorization: Are you legally authorized to work in the United States without requiring current or future employer sponsorship?  (options: Yes | No)",
+  "[ANSWER, optional] Do you have a current clearance?  (options: TS/SCI CI Poly | TS/SCI | Top Secret | Secret | Expired Clearance | Not Applicable)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] Portfolio (if applicable)",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
+ ]
+}

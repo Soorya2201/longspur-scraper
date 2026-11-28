@@ -1,0 +1,58 @@
+{
+ "job_id": "tesla--rust-security-engineer-energy-products-software--a4d0b191",
+ "date_folder": "2026-11-19",
+ "key": "firecrawl:https://www.tesla.com/careers/search/job/rust-security-engineer-energy-products-software-290567",
+ "company": "Tesla",
+ "title": "Rust Security Engineer, Energy Products Software",
+ "url": "https://www.tesla.com/careers/search/job/rust-security-engineer-energy-products-software-290567",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": true,
+ "locations": [
+  "Bay Area, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "c",
+  "c++",
+  "compilers",
+  "embedded",
+  "llm",
+  "optimization",
+  "rust",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": null,
+ "first_seen": "2026-11-19T14:59:23Z",
+ "job_description": "# Build your Career at Tesla\n\n![Tesla Careers Hero](https://digitalassets.tesla.com/inside-tesla/image/upload/v1742235844/careers-search-hero-high_brwmo4.avif)\n\n[Go to search](https://www.tesla.com/careers/search/)\n\n# Rust Security Engineer, Energy Products Software\n\n| Job Category | Energy Engineering |\n| Location | Palo Alto, California |\n| Req. ID | 290567 |\n| Job Type | Full-time |\n\n**What to Expect**\n\nTesla Energy's software platform provides real-time monitoring, optimization, and control for Powerwall, Megapack, Solar Roof, Supercharger, Autobidder, and Virtual Power Plants. A growing share of that platform is written in Rust, from cloud services to software running on hardware at utility-scale sites.\n\nWe are hiring a Security Engineer to be our Rust security expert. Rust's type system rules out whole classes of memory bugs. It does not rule out panics, integer overflow, unsound unsafe code, logic errors, or a malicious dependency. You will close those gaps by putting together the layers of assurance Rust offers (lints, compiler checks, Miri, sanitizers, fuzzing, model checking with Kani, no-panic guarantees, and supply-chain controls) and building the infrastructure that applies them to every Rust service we ship. If you would rather prove a property of your code than hope a test caught the bug, this role is for you. Come secure the path that accelerates the world's transition to sustainable energy.\n\n**What You’ll Do**\n\n- Build a layered verification pipeline for our Rust code: lints, overflow and unsafe-code policies, Miri, sanitizers, fuzzing and property testing, Kani model checking, and no-panic checks\n- Own the CI that runs these checks on every change\n- Secure our Rust supply chain with cargo-vet, cargo-audit, and cargo-deny, and set the policy for bringing in new dependencies\n- Audit Rust code for vulnerabilities, focusing on unsafe blocks, FFI with C and C++, parsing of untrusted input, panics, and authorization logic. Track findings through to a fix\n- Write fuzz targets and Kani proof harnesses for our most critical code, and teach service teams to write their own\n- Formally verify our most critical application and services, using tools and languages like Lean, Verus, TLA+ , etc.\n- Use LLMs and agentic tools to scale the work: auditing code, triaging tool output, and drafting harnesses and fuzz targets\n- Be the team's Rust security expert\n- Take part in design reviews, threat modeling, and architecture work across the platform\n- Maintain the values of the team which include engineering excellence, curiosity, a bias for action, self-awareness, inclusivity, and vulnerability\n\n\n**What You’ll Bring**\n\n- Experience and curiosity writing and shipping Rust. You understand ownership, lifetimes, Send and Sync, and the invariants unsafe code has to uphold\n- Some experience with any of: Miri, Kani or other Rust verification tools, sanitizers, cargo-fuzz or AFL, property testing, Clippy configuration, and supply-chain tooling\n- Experience building developer tooling and CI pipelines that other engineers depend on\n- A security mindset: you read code looking for what can go wrong, reason about attack surface, and can explain why a bug matters\n- Clear writing and a habit of teaching. Much of your impact will come from raising the bar for the engineers around you\n- Curiosity, and the drive to dig into problems and tools you haven't seen before\n- Nice to have: contributions to Rust security tooling or RustSec advisories, formal methods (Verus, Creusot, Prusti, TLA+), embedded or no\\_std Rust, CTFs or vulnerability research\n\n**Compensation and Benefits**\n\nBenefits\n\nAlong with competitive pay, as a full-time Tesla employee, you are eligible for the following benefits at day 1 of hire:\n\n- Medical plans > plan options with $0 payroll deduction\n- Family-building, fertility, adoption and surrogacy benefits\n- Dental (including orthodontic coverage) and vision plans, both have options with a $0 paycheck contribution\n- Company Paid (Health Savings Accounts) HSA Contribution when enrolled in the High-Deductible medical plan with HSA\n- Healthcare and Dependent Care Flexible Spending Accounts (FSA)\n- 401(k) with employer match, Employee Stock Purchase Plans, and other financial benefits\n- Company paid Basic Life, AD&D\n- Short-term and long-term disability insurance (90 day waiting period)\n- Employee Assistance Program\n- Sick and Vacation time (Flex time for salary positions, Accrued hours for Hourly positions), and Paid Holidays\n- Back-up childcare and parenting support resources\n- Voluntary benefits to include: critical illness, hospital indemnity, accident insurance, theft & legal services, and pet insurance\n- Weight Loss and Tobacco Cessation Programs\n- Tesla Babies program\n- Commuter benefits\n- Employee discounts and perks program\n- Earned Wage Access: Real-time pay access paid daily, subject to eligibility and schedule (applicable for below Sr. Managers levels)\n\nExpected Compensation\n\n$160,000 - $276,000/annual salary + cash and stock awards + benefits\n\nPay offered may vary depending on multiple individualized factors, including market location, job-related knowledge, skills, and experience. The total compensation package for this position may also include other elements dependent on the position offered. Details of participation in these benefit plans will be provided if an employee receives an offer of employment.\n\nTesla is an Equal Opportunity employer. All qualified applicants will receive consideration for employment without regard to any factor, including veteran status and disability status, protected by applicable federal, state or local laws.\n\nTesla is also committed to working with and providing reasonable accommodations to individuals with disabilities. Please let your recruiter know if you need an accommodation at any point during the interview process.\n\nFor quick access to screen reading technology compatible with this site [click here to download a free compatible screen reader](https://chrome.google.com/webstore/detail/chromevox/kgejglhpjiefppelpmljglcjbhoiplfn) (free step by step [tutorial can be found here](http://www.chromevox.com/tutorial)). Please contact [ADA@tesla.com](mailto:ADA@tesla.com) for ADA related questions or to request ADA accommodations.\n\nPrivacy is a top priority for Tesla. We build it into our products and view it as an essential part of our business. To understand more about the data we collect and process as part of your application, please view our [Tesla Talent Privacy Notice](https://digitalassets.tesla.com/tesla-contents/image/upload/Tesla-Talent-Privacy-Notice-%28Global%29).",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://www.tesla.com/careers/search/job/rust-security-engineer-energy-products-software-290567",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/2026-11-19/resumes/tesla--rust-security-engineer-energy-products-software--a4d0b191.docx",
+ "output_status": "builder/2026-11-19/status/tesla--rust-security-engineer-energy-products-software--a4d0b191.json",
+ "output_answers": "builder/2026-11-19/answers/tesla--rust-security-engineer-energy-products-software--a4d0b191.json",
+ "output_cover_letter": "builder/2026-11-19/cover_letters/tesla--rust-security-engineer-energy-products-software--a4d0b191.docx",
+ "job_link": "https://www.tesla.com/careers/search/job/rust-security-engineer-energy-products-software-290567",
+ "apply_link": "https://www.tesla.com/careers/search/job/rust-security-engineer-energy-products-software-290567",
+ "company_size": "large",
+ "company_size_basis": "enterprise hiring system (firecrawl)",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (enterprise hiring system (firecrawl))",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}

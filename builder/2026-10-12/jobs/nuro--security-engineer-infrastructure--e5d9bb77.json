@@ -1,0 +1,219 @@
+{
+ "job_id": "nuro--security-engineer-infrastructure--e5d9bb77",
+ "date_folder": "2026-10-12",
+ "key": "greenhouse:7702403",
+ "company": "Nuro",
+ "title": "Security Engineer, Infrastructure",
+ "url": "https://nuro.ai/careersitem?gh_jid=7702403",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 80,
+ "priority_company": true,
+ "locations": [
+  "Mountain View, California (HQ)",
+  "Nuro HQ - Mountain View, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c++",
+  "embedded",
+  "gcp",
+  "kubernetes",
+  "python",
+  "security",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-12T22:52:49Z",
+ "first_seen": "2026-10-12T23:04:21Z",
+ "job_description": "Who We Are\n\nNuro is a self-driving technology company on a mission to make autonomy accessible to all. Founded in 2016, Nuro is building the world’s most scalable driver, combining cutting-edge AI with automotive-grade hardware. Nuro licenses its core technology, the Nuro Driver™, to support a wide range of applications, from robotaxis and commercial fleets to personally owned vehicles. With technology proven over years of self-driving deployments, Nuro gives the automakers and mobility platforms a clear path to AVs at commercial scale, empowering a safer, richer, and more connected future.\n\nAbout the Role\n\nAs an Infrastructure Security Engineer, you will increase the security of Nuro’s core infrastructure used to develop and operate our autonomous delivery service. You will need to leverage your technical skills to create cross-functional strategic outcomes for Nuro. You will need to use good engineering judgment when evaluating and fixing both real and theoretical vulnerabilities. You work closely with development teams and can build systems. Your work contributes directly to the safety and security of the people in the communities we operate in. You’re a collaborative thinker with an ownership mindset, and thrive in fast-paced and collaborative environments. As a member of Nuro’s Security team, you will work on projects that impact all areas of security, from offensive testing to detection and response.\n\nAbout the Work\n\n• Assess and secure Nuro and protect user data.\n\n• Evaluate and verify engineering teams' vulnerability remediations (PR review or other evaluations)\n\n• Design and build security tooling and infrastructure for use Nuro’s engineers\n\n• Design and implement core security infrastructure like authentication and authorization systems, pipelines and automation for security incident detection and response, PKI, and others\n\nAbout You\n\n• Expert in one or more core domains: Securely using a public cloud, securing corporate networks and endpoints, or application security\n\n• Software development skills, preferably in Python, Go, or C++\n\n• You have start-up DNA: You have demonstrated an ability to thrive in the ambiguity of a dynamic, start-up environment or have the DNA to do so\n\n• Excellent communication, presentation, interpersonal, and analytical skills; the ability to communicate complex interaction concepts and risks clearly and persuasively in a highly eng-driven environment\n\nBonus Points\n\n• Demonstrated ability to exploit vulnerabilities, e.g., winning or placing in Capture the Flags, 0-Days/CVEs, or conference talks on security research.\n\n• Experience with:\n\n• Reverse Engineering software using IDA Pro, Ghidra, Radare, Frida, or other tools\n\n• Software or hardware development\n\n• Developing Systems Engineering requirements and verification statements\n\n• Attacking embedded, real-time, safety, or flight-critical systems\n\n• CAN, Automotive Ethernet, or other vehicle buses\n\n• Physical security assessments\n\n• Automotive systems, especially autonomous vehicles\n\n• Building, evaluating, designing, and shipping hardware products\n\n• Scaling Kubernetes and/or Google Cloud security best practices\n\nAt Nuro, your base pay is one part of your total compensation package. For this position, the reasonably expected base pay range is between $160,360 and $240,540 for the level at which this job has been scoped. Your base pay will depend on several factors, including your experience, qualifications, education, location, and skills. In the event that you are considered for a different level, a higher or lower pay range would apply. This position is also eligible for an annual performance bonus, equity, and a competitive benefits package.\n\nAt Nuro, we celebrate differences and are committed to a diverse workplace that fosters inclusion and psychological safety for all employees. Nuro is proud to be an equal opportunity employer and expressly prohibits any form of workplace discrimination based on race, color, religion, gender, sexual orientation, gender identity or expression, national origin, age, genetic information, disability, veteran status, or any other legally protected characteristics.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://nuro.ai/careersitem?gh_jid=7702403",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you authorized to work in the country in which you are applying?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now, or will you in the future, require sponsorship for employment in the country which you are applying?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "This position is hybrid and requires 3 days a week in office, including Thursdays in our Mountain View, CA headquarters and the remaining 2 days in either Mountain View or our San Francisco, CA office. Are you able to meet this requirement?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-24T14:36:38Z"
+ },
+ "output_resume": "builder/2026-10-12/resumes/nuro--security-engineer-infrastructure--e5d9bb77.docx",
+ "output_status": "builder/2026-10-12/status/nuro--security-engineer-infrastructure--e5d9bb77.json",
+ "output_answers": "builder/2026-10-12/answers/nuro--security-engineer-infrastructure--e5d9bb77.json",
+ "output_cover_letter": "builder/2026-10-12/cover_letters/nuro--security-engineer-infrastructure--e5d9bb77.docx",
+ "job_link": "https://nuro.ai/careersitem?gh_jid=7702403",
+ "apply_link": "https://nuro.ai/careersitem?gh_jid=7702403",
+ "company_size": "mid",
+ "company_size_basis": "107 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (107 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Are you authorized to work in the country in which you are applying?  (options: Yes | No)",
+  "[ANSWER, required] Do you now, or will you in the future, require sponsorship for employment in the country which you are applying?  (options: Yes | No)",
+  "[ANSWER, required] This position is hybrid and requires 3 days a week in office, including Thursdays in our Mountain View, CA headquarters and the remaining 2 days in either Mountain View or our San Francisco, CA office. Are you able to meet this requirement?  (options: Yes | No)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

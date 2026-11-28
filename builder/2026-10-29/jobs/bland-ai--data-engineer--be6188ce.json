@@ -1,0 +1,112 @@
+{
+ "job_id": "bland-ai--data-engineer--be6188ce",
+ "date_folder": "2026-10-29",
+ "key": "ashby:b9784fd8-1cc7-44fc-8fb7-78792c24e9f5",
+ "company": "Bland AI",
+ "title": "Data Engineer",
+ "url": "https://jobs.ashbyhq.com/bland/b9784fd8-1cc7-44fc-8fb7-78792c24e9f5",
+ "job_status": "no longer listed",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "data pipelines",
+  "python",
+  "rest apis",
+  "sql"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$120K – $180K • Offers Equity",
+ "posted_at": "2026-10-29T18:57:41Z",
+ "first_seen": "2026-10-29T19:43:08Z",
+ "job_description": "DATA ENGINEER, INTERNAL PLATFORM\n\nLocation: San Francisco, CA\n\n\nABOUT BLAND\n\nAt Bland.com http://Bland.com, our goal is to empower enterprises to make AI-phone agents at scale. Based out of San Francisco, we're a quickly growing team striving to change the way customers interact with businesses. We've raised $100 million from Silicon Valley's finest; including Emergence Capital, Scale Venture Partners, YC, the founders of Twilio, Affirm, ElevenLabs, and many more.\n\nThe Internal Platform Team builds the systems Bland runs on: revenue, finance, HR, security, and operations. We've already shipped internal apps for billing, commissions, sales reporting, and marketing attribution. As the company scales, we make sure the business behind the product scales with it.\n\n\n\n\nTHE ROLE\n\nAs a Data Engineer on the Internal Platform Team, you'll help build the backbone of how Bland runs itself. You're not just writing pipelines, you're designing the single source of truth every team at Bland makes decisions from. Your work decides whether leadership trusts the numbers, or spends the week reconciling spreadsheets.\n\nYou'll start by taking control of our data and designing the warehouse from the ground up. From there, the role grows into the APIs, automation, internal tools, and AI agents that run on top of it. The work spans finance, sales, marketing, ops, and security, so it's never one-dimensional. \n\nYou'll work directly with our internal platform lead, and your opinions will shape how we build, what we prioritize, and where the platform goes next.\n\n\n\n\nWHAT YOU’LL DO\n\n - Take control of the data: Design our warehouse from the ground up. You decide how data lands, how it's modeled, and how the company comes to trust it.\n\n - Unify every source: Bring in billing, contracts, usage, CRM, and marketing data with incremental imports, backfills, and full historical tracking.\n\n - Define the shared language: Build the customer mappings and shared models for contracts, billing, usage, sales, and marketing that every team works from.\n\n - Keep it honest: Own pipeline monitoring, data-quality checks, access controls, performance, and cost.\n\n - Then build on top of it: Reporting views for dashboards, context for internal AI agents, and the APIs, automation, and internal tools the company needs next.\n\n\n\n\nTHE TYPES OF PROBLEMS TO OWN\n\n - One customer, many shapes: A customer has three product orgs, two billing accounts, and several sales opportunities. Connect them without double-counting revenue or losing their history.\n\n - Contract vs. reality: The contract says quarterly billing, but the system generated monthly invoices. Catch it, and show finance exactly what needs correcting.\n\n - Rewinding the pipeline: A deal's amount, owner, and close date have all changed. Reconstruct what the pipeline looked like at the end of last quarter.\n\n - Two apps, two numbers: Find which assumptions differ, and land on a shared definition without throwing out legitimate exceptions.\n\n - AI that gets it right: When an employee asks an internal agent about a customer, it should answer with accurate, current data that the employee is allowed to see.\n\n\n\n\nWHO WE’RE LOOKING FOR\n\n - You want to own the whole thing: You'd rather design a system end to end and watch the company run on it than polish one small piece of someone else's.\n\n - You run toward ambiguity: Hand you a messy problem and you'll investigate it on your own and carry it through to something that works.\n\n - Wrong numbers keep you up at night: You test edge cases, reconcile outputs, and retest after every change.\n\n - You build with AI, and you own the result: You can explain your code, defend your decisions, and prove it works.\n\n - You follow through: You take feedback and close the loop on corrections.\n\n - Strong fundamentals: Strong SQL, plus the ability to build services and integrations in Python or another general-purpose language.\n\n - You've shipped: Meaningful technical work through a job, an internship, or a substantial project.\n\n\n\n\nBONUS POINTS IF YOU HAVE\n\n - Experience with financial reconciliation, customer identity, or production data pipelines. If so, tell us about a specific problem you solved and how you verified the outcome.\n\n\n\n\nHOW WE WORK\n\nWe work hard, and we move fast. What you ship here gets used right away, so you'll see the impact in days, not quarters. Finance closes the month faster, sales trusts its pipeline, and leadership makes calls on numbers you built.\n\nWe're also deeply collaborative. You'll work side by side with engineering, finance, sales, and ops, and you'll always have teammates to think through a problem with. Everyone pitches in, shares context openly, and wants each other to win.\n\n\n\n\nBENEFITS AND PAY\n\n - Healthcare, dental, vision, all the good stuff\n\n - Meaningful equity in a fast-growing company\n\n - Every tool you need to succeed\n\n - Beautiful office in Levi's Plaza, SF with rooftop views\n\nIf you don't have the perfect experience that is fine! We're a bunch of drop-outs and hackers. Working at a start-up is really hard. We work a lot and we figure things out on the fly.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/bland/b9784fd8-1cc7-44fc-8fb7-78792c24e9f5/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where are you located?",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Linkedin?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "What’s a habit you have that your friends would make fun of? (Be specific. We value authenticity over polish)",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When was the last time you caught your own mistake before anyone else did? What was the mistake, and what did you change afterward? (Be specific. We value authenticity over polish)",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-10-29T19:43:47Z"
+ },
+ "output_resume": "builder/2026-10-29/resumes/bland-ai--data-engineer--be6188ce.docx",
+ "output_status": "builder/2026-10-29/status/bland-ai--data-engineer--be6188ce.json",
+ "output_answers": "builder/2026-10-29/answers/bland-ai--data-engineer--be6188ce.json",
+ "output_cover_letter": "builder/2026-10-29/cover_letters/bland-ai--data-engineer--be6188ce.docx",
+ "job_link": "https://jobs.ashbyhq.com/bland/b9784fd8-1cc7-44fc-8fb7-78792c24e9f5",
+ "apply_link": "https://jobs.ashbyhq.com/bland/b9784fd8-1cc7-44fc-8fb7-78792c24e9f5/application",
+ "company_size": "small",
+ "company_size_basis": "16 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (16 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Where are you located?",
+  "[ANSWER, required] What’s a habit you have that your friends would make fun of? (Be specific. We value authenticity over polish)",
+  "[ANSWER, required] When was the last time you caught your own mistake before anyone else did? What was the mistake, and what did you change afterward? (Be specific. We value authenticity over polish)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Linkedin?"
+ ],
+ "job_status_note": "Removed from the README (closed, or it no longer passes the filters). Kept here because the builder already worked on it."
+}

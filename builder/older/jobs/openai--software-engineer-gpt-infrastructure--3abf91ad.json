@@ -1,0 +1,171 @@
+{
+ "job_id": "openai--software-engineer-gpt-infrastructure--3abf91ad",
+ "date_folder": "older",
+ "key": "ashby:f3ddd41c-541f-485e-90d6-86c26e018e9f",
+ "company": "OpenAI",
+ "title": "Software Engineer, GPT Infrastructure",
+ "url": "https://jobs.ashbyhq.com/openai/f3ddd41c-541f-485e-90d6-86c26e018e9f",
+ "job_status": "closed",
+ "section": "no_yoe",
+ "match_score": 88,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California",
+  "Seattle"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "c++",
+  "compilers",
+  "cuda",
+  "distributed systems",
+  "docker",
+  "evaluation",
+  "gpu",
+  "linux",
+  "machine learning",
+  "networking"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$293K – $385K • Offers Equity",
+ "posted_at": "2026-04-27T19:55:27Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "About the Team\nThe GPT Infrastructure team builds systems that turn advances in model inference and optimization into reliable production capabilities. We enable OpenAI workloads to be qualified and optimized across new accelerator platforms without requiring a one-off port and tuning effort for every hardware target.\nOur work spans distributed systems, model execution, compilers and runtimes, performance engineering, secure partner integrations, evaluation systems, and developer tooling. We build the infrastructure that makes optimization workflows automated, reproducible, and trustworthy.\n\n\nAbout the Role\nWe are seeking a software engineer to help build the platform that qualifies and optimizes inference workloads across heterogeneous compute environments.\nYou will develop both OpenAI-hosted services and secure partner-side software for running long-lived optimization workflows. These workflows generate candidate kernels, runtime configurations, and serving-stack changes; compile and execute them on target hardware; verify their correctness; measure their performance; and use the results to guide further optimization.\n\n\nYou will work across model architecture, distributed execution, compilers, runtimes, networking, and accelerator systems. A central part of the role is turning research prototypes and one-off hardware bring-up efforts into reliable, reusable infrastructure with clear contracts, reproducible results, strong observability, and well-defined security boundaries.\nKey Responsibilities\n\n - Design, build, and operate APIs and control-plane services for long-running workload qualification and optimization campaigns, including scheduling, retries, checkpointing, resource budgets, and observability.\n\n - Build secure partner-side execution and evaluation software that can compile, run, verify, profile, and benchmark candidate artifacts on accelerator hardware.\n\n - Integrate model workloads, hardware profiles, compiler toolchains, runtimes, serving engines, and distributed-execution backends into a repeatable platform.\n\n - Develop correctness and performance evaluation systems spanning output fidelity, latency, throughput, memory footprint, accelerator utilization, communication efficiency, scaling behavior, and cost efficiency.\n\n - Automate the generation, evaluation, and improvement of kernels, runtime configurations, parallelization strategies, and serving-stack changes.\n\n - Diagnose performance and correctness issues across model code, kernels, compilers, runtimes, memory systems, networking, collective communication, and hardware.\n\n - Build artifact-management, provenance, regression-testing, and qualification workflows for kernels, binaries, configurations, evaluation results, and deployment reports.\n\n - Turn experimental research workflows into reliable product surfaces with clear interfaces, actionable failure modes, and strong developer ergonomics.\n\n - Collaborate with Research, Inference Engineering, Runtime and Compiler teams, Infrastructure, Security, Product, and Strategic Partnerships to onboard and optimize new compute platforms.\n\n - Drive technical architecture and execution across ambiguous initiatives spanning OpenAI systems and partner environments.\n\nQualifications\n\n - Strong software engineering experience building distributed systems, infrastructure platforms, production services, developer platforms, or orchestration systems.\n\n - Proficiency in one or more systems-oriented languages such as Python, C++, Go, or Rust.\n\n - Experience designing and operating APIs, job orchestration systems, durable workflows, or large-scale backend services.\n\n - Strong understanding of Linux, networking, storage, containers, distributed execution, and modern infrastructure architectures.\n\n - Ability to reason about model execution and diagnose problems across software and hardware boundaries.\n\n - Experience using profiling, tracing, benchmarking, and measurement to guide engineering decisions.\n\n - Strong ownership and the ability to work effectively across research, engineering, security, product, and external-partner teams.\n\nPreferred Skills\n\n - Experience with AI infrastructure, model inference, distributed ML systems, or inference-serving platforms.\n\n - Familiarity with GPU or accelerator architecture, memory hierarchies, interconnects, collective communication, and distributed model execution.\n\n - Experience with compilers, runtimes, kernels, or performance engineering using technologies such as CUDA, ROCm, Triton, LLVM, or MLIR.\n\n - Familiarity with inference engines or serving systems such as vLLM, SGLang, Triton Inference Server, or comparable internal systems.\n\n - Experience with model partitioning, sharding, tensor or expert parallelism, and compute–communication tradeoffs.\n\n - Experience building remote-execution systems, secure partner-facing infrastructure, evaluation harnesses, or artifact pipelines.\n\n - Experience with automated optimization, search systems, coding agents, or evaluator-driven systems that iteratively improve kernels or runtime configurations.\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity. \n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n\nTo notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.\n\nOpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\n\nAt OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/openai/f3ddd41c-541f-485e-90d6-86c26e018e9f/application",
+  "questions": [
+   {
+    "label": "Legal Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Preferred Name (if applicable)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where are you currently located?",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When can you start a new role?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you authorized to work in the country where the job is located?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in this country?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work from our US office three days per week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Additional Information",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Applicant Arbitration Agreement Acknowledgement",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "I acknowledge that I have opened, read, and understood the Arbitration Agreement. I understand that by submitting my application, I am agreeing to be bound by the terms of the Arbitration Agreement."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "I hereby certify that I have not knowingly withheld any information that might adversely affect my chances for employment and that the answers given by me are true and correct to the best of my knowledge. I further certify that I, the undersigned applicant, have personally completed this application. I understand that, to the extent permitted by applicable law, any omission or misstatement of material fact on this application or on any document used to secure employment shall be grounds for rejection of this application or for immediate discharge if I am employed, regardless of the time elapsed before discovery. ",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "I confirm I have read the above."
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 9,
+  "fetched_at": "2026-11-19T04:50:25Z"
+ },
+ "output_resume": "builder/older/resumes/openai--software-engineer-gpt-infrastructure--3abf91ad.docx",
+ "output_status": "builder/older/status/openai--software-engineer-gpt-infrastructure--3abf91ad.json",
+ "output_answers": "builder/older/answers/openai--software-engineer-gpt-infrastructure--3abf91ad.json",
+ "output_cover_letter": "builder/older/cover_letters/openai--software-engineer-gpt-infrastructure--3abf91ad.docx",
+ "job_link": "https://jobs.ashbyhq.com/openai/f3ddd41c-541f-485e-90d6-86c26e018e9f",
+ "apply_link": "https://jobs.ashbyhq.com/openai/f3ddd41c-541f-485e-90d6-86c26e018e9f/application",
+ "company_size": "large",
+ "company_size_basis": "FAANG+",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (FAANG+)",
+ "application_questions": [
+  "[ANSWER, required] Legal Name",
+  "[ANSWER, required] Where are you currently located?",
+  "[ANSWER, required] When can you start a new role?",
+  "[ANSWER, required] Are you authorized to work in the country where the job is located?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in this country?",
+  "[ANSWER, required] Are you able to work from our US office three days per week?",
+  "[ANSWER, optional] Additional Information",
+  "[ANSWER, required] Applicant Arbitration Agreement Acknowledgement  (options: I acknowledge that I have opened, read, and understood the Arbitration Agreement. I understand that by submitting my application, I am agreeing to be bound by the terms of the Arbitration Agreement.)",
+  "[ANSWER, required] I hereby certify that I have not knowingly withheld any information that might adversely affect my chances for employment and that the answers given by me are true and correct to the best of my knowledge. I further certify that I, the undersigned applicant, have personally completed this application. I understand that, to the extent permitted by applicable law, any omission or misstatement of material fact on this application or on any document used to secure employment shall be grounds for rejection of this application or for immediate discharge if I am employed, regardless of the time elapsed before discovery.  (options: I confirm I have read the above.)",
+  "[PROFILE, optional] Preferred Name (if applicable)",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Phone Number"
+ ]
+}

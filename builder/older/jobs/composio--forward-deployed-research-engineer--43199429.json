@@ -1,0 +1,81 @@
+{
+ "job_id": "composio--forward-deployed-research-engineer--43199429",
+ "date_folder": "older",
+ "key": "ashby:018e087b-d1cf-4761-8fbd-fc3f2e5aac81",
+ "company": "Composio",
+ "title": "Forward Deployed Research Engineer",
+ "url": "https://jobs.ashbyhq.com/composio/018e087b-d1cf-4761-8fbd-fc3f2e5aac81",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "sf",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "embedded",
+  "evaluation",
+  "git",
+  "python",
+  "rest apis",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-06-17T02:42:01Z",
+ "first_seen": "2026-10-09T07:22:32Z",
+ "job_description": "At Composio, we are building infrastructure that allows agents to communicate with the tools you use for work including Github, Gmail, Notion, Salesforce, etc. We are a small team of engineers wrangling problems from context to search, that help us provide the most capable bridge between your agents and your tools. We raised a $25M Series A from Lightspeed https://lsvp.com/stories/investing-in-composio-building-the-backbone-of-ai-agent-intelligence/ with angels like Guillermo Rauch (CEO of Vercel), Dharmesh Shah (CTO of Hubspot), and Gokul Rajaram. We've 3x'd our ARR this year, and our customers range from your friends in the YC batch to Wabi, Glean, Zoom and many more.\n\nthe action layer for AI agents is the least-solved part of the stack. this role works at that frontier: embedded with the customers pushing hardest, turning open research questions into tools their agents use, shipping the code yourself.\n\nTHE FRONTIER YOU'LL WORK ON\n\n• turning an 800-endpoint enterprise API into a tool surface a model can navigate. tool granularity, composite tools, description engineering, scope design. no textbook exists; you write it in production.\n\n• building the evals that tell us an agent picked the right tool. the field has no good answer; your harnesses become ours.\n\n• working directly with the engineers defining what agents can do, and feeding what breaks back into the product.\n\nWHAT YOU'LL DO?\n\n• own enterprise accounts end to end: discovery, spec, implementation, QA, release.\n\n• ship production code in our toolkit monorepo and customer SDKs: custom and composite tools, schema and scope changes, per-customer patches.\n\n• turn large enterprise APIs into agent-usable tool surfaces, and build the evals that prove the model picks the right tool.\n\n• QA toolkits, and build the harnesses that make QA repeatable instead of artisanal.\n\n• run weekly customer syncs: the summaries, ETAs, and escalations that keep an engagement coherent.\n\n• operate per-customer tool-patching as self-service, not escalation.\n\n• dogfood Composio on your own workflows.\n\n\"MUST HAVES\"\n\nif you are very good, nothing is a must per-se\n\n• applied integration engineering\n\n– you ship production code, not demos.\n\n– you live in enterprise APIs and auth: OAuth 2.0, consent models, scope design, multi workspace tokens. you know the edge cases from scars.\n\n– you make architecture calls under pressure and defend them to a customer's principal engineers.\n\n• customer technical ownership\n\n– you've taken a named enterprise account from first call to live.– you turn vague asks into specs, and push back when the ask is wrong.\n\n• ai native\n\n– you have built with the language models.\n\n– you have built for the language models, and treat the agent-tool interface as an open research problem.\n\n• taste - finger feel for good developer experience.\n\n• typist - you explain complex ideas clearly under deadline.\n\n• human - you build trust and admit what you don't know.\n\nOPTIONAL\n\n• years of Python in production (Typescript a plus).\n\n• API platform, iPaaS, or integration-heavy background.\n\n• prior FDE / solutions-architect role selling to big tech.\n\n• frontier output: MCP servers, tool-use evals, agent-tooling writeups.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/composio/018e087b-d1cf-4761-8fbd-fc3f2e5aac81/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-11-21T03:30:25Z"
+ },
+ "output_resume": "builder/older/resumes/composio--forward-deployed-research-engineer--43199429.docx",
+ "output_status": "builder/older/status/composio--forward-deployed-research-engineer--43199429.json",
+ "output_answers": "builder/older/answers/composio--forward-deployed-research-engineer--43199429.json",
+ "output_cover_letter": "builder/older/cover_letters/composio--forward-deployed-research-engineer--43199429.docx",
+ "job_link": "https://jobs.ashbyhq.com/composio/018e087b-d1cf-4761-8fbd-fc3f2e5aac81",
+ "apply_link": "https://jobs.ashbyhq.com/composio/018e087b-d1cf-4761-8fbd-fc3f2e5aac81/application",
+ "company_size": "small",
+ "company_size_basis": "30 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (30 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

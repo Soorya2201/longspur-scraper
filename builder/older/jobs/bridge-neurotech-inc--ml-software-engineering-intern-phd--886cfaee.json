@@ -1,0 +1,114 @@
+{
+ "job_id": "bridge-neurotech-inc--ml-software-engineering-intern-phd--886cfaee",
+ "date_folder": "older",
+ "key": "ashby:50041fa1-417b-4269-8675-8c8746ed93bf",
+ "company": "Bridge Neurotech, Inc.",
+ "title": "ML Software Engineering Intern (PhD)",
+ "url": "https://jobs.ashbyhq.com/bridgeneurotech/50041fa1-417b-4269-8675-8c8746ed93bf",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "Redwood City",
+  "Redwood City, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "deep learning",
+  "gpu",
+  "jax",
+  "machine learning",
+  "perception",
+  "python",
+  "pytorch",
+  "tensorflow"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-12T23:26:43Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "ABOUT BRIDGE NEUROTECH\n\nBridge Neurotech is building a non-invasive functional ultrasound imaging (fUSI) platform with AI-based neural decoding for brain-computer interface applications. We are a seed-stage neurotechnology company developing technology that has the potential to transform how we interact with the human brain.\n\n\nABOUT THE ROLE\n\nWe are looking for a PhD student in machine learning or a related field to join Bridge for a six-month internship or co-op, working on the models and infrastructure behind our neural decoding pipeline: from raw functional ultrasound acquisition through image reconstruction, preprocessing, and decoding.\n\nRecent work has shown that brain activity can be mapped into the latent spaces of pretrained deep learning models to reconstruct visual perception and continuous language. This has been demonstrated with fMRI, in research settings. Our work is to bring these techniques to functional ultrasound: a modality with superior spatial and temporal resolution, portability, and a path to consumer deployment.\n\nYou will own a well-scoped project from open question to result, working closely with our ML/AI Engineering Lead.\n\n\nWHAT YOU’LL DO\n\n - Design, implement, train, and evaluate models for one part of the pipeline: fUSI reconstruction, signal preprocessing, or downstream decoding.\n\n - Run the experiments: form and test hypotheses about why a model is not learning, design ablations, and tune architectures, losses, and training schedules.\n\n - Extend models to new data regimes, for example 2D to 3D volumetric data, new probes, or new subjects, and build the preprocessing needed to train on them.\n\n - Contribute to our training and evaluation infrastructure: experiment tracking, metrics, and the regression checks that tell us when a model is actually better.\n\n - Debug numerical and performance problems, for example NaNs under mixed precision, silent shape bugs, and GPU memory ceilings.\n\n - Work directly with our imaging scientists and neuroscientists to understand where the data comes from and what its artifacts mean.\n\n - Reproduce results from the literature that matter to our roadmap, and present what you find to the team.\n\n\nWHO YOU ARE\n\nRequired\n\n - Currently enrolled in a PhD program in machine learning, computer science, electrical engineering, computational neuroscience, physics, or a related field.\n\n - Available full time for six months.\n\n - Strong Python and hands-on PyTorch development (or an equivalent framework such as JAX or TensorFlow).\n\n - Experience taking a model from a paper or a prototype to something that trains reliably on real data.\n\n - Comfort with large numerical datasets and memory-mapped arrays.\n\n - Solid grounding in first principles, for example linear algebra and signal processing.\n\n - Good software engineering practices: version control, testing, and code review.\n\n - Self-directed and self-motivated, with the ability to execute on a goal rather than a step-by-step guide.\n\nNice to have\n\n - Experience with neural operators (FNO), implicit neural representations, or physics-informed machine learning architectures.\n\n - Exposure to neural decoding, brain-computer interfaces, or neuroimaging data.\n\n - Experience with mixed-precision or multi-GPU training.\n\n - Publications at machine learning or neuroscience venues, or contributions to open-source machine learning tooling.\n\n\nWHAT WE OFFER\n\n - A six-month project with real ownership, scoped with you around our decoding roadmap.\n\n - Mentorship from our ML/AI Engineering Lead, and direct collaboration with leading clinicians and neuroscientists at top-tier academic institutions.\n\n - Work on a modality early enough that the tooling does not exist yet. Much of what you build will be the first of its kind.\n\nBridge Neurotech is an equal opportunity employer. We encourage candidates of all backgrounds to apply.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/bridgeneurotech/50041fa1-417b-4269-8675-8c8746ed93bf/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Github ",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why are you a good fit for this role?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-11-24T16:02:50Z"
+ },
+ "output_resume": "builder/older/resumes/bridge-neurotech-inc--ml-software-engineering-intern-phd--886cfaee.docx",
+ "output_status": "builder/older/status/bridge-neurotech-inc--ml-software-engineering-intern-phd--886cfaee.json",
+ "output_answers": "builder/older/answers/bridge-neurotech-inc--ml-software-engineering-intern-phd--886cfaee.json",
+ "output_cover_letter": "builder/older/cover_letters/bridge-neurotech-inc--ml-software-engineering-intern-phd--886cfaee.docx",
+ "job_link": "https://jobs.ashbyhq.com/bridgeneurotech/50041fa1-417b-4269-8675-8c8746ed93bf",
+ "apply_link": "https://jobs.ashbyhq.com/bridgeneurotech/50041fa1-417b-4269-8675-8c8746ed93bf/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Why are you a good fit for this role?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, optional] Github",
+  "[PROFILE, optional] Website"
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "job_id": "etched--research-engineer-rl-frontiers--6cbfa99d",
+ "date_folder": "2026-10-20",
+ "key": "ashby:5e24c2af-4911-43be-b961-9396d40ad473",
+ "company": "Etched",
+ "title": "Research Engineer, RL Frontiers",
+ "url": "https://jobs.ashbyhq.com/Etched/5e24c2af-4911-43be-b961-9396d40ad473",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 84,
+ "priority_company": true,
+ "locations": [
+  "San Jose",
+  "San Jose, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "evaluation",
+  "inference optimization",
+  "pytorch",
+  "systems programming",
+  "transformers",
+  "vllm"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-21T05:53:14Z",
+ "first_seen": "2026-10-21T07:44:27Z",
+ "job_description": "JOB SUMMARY\n\nEtched is building AI systems that accelerate its own development. As a Research Engineer on the RL Frontiers team, you will train our proprietary frontier models to automate kernel development, ASIC engineering, production pipelines, and 3-D hardware operating systems.\n\nYou will use our proprietary simulators and environments to create custom data mixes and post-train models to SOTA performance on our hardest engineering tasks.\n\n\nKEY RESPONSIBILITIES\n\n - Own the post-training stack completely end to end.\n\n - Build RL environments with ASIC, kernel, and supercomputing engineers, rewarded by simulation, formal tools, tests, and hardware measurements.\n\n - Create custom data mixes that unlock frontier performance on relevant tasks.\n\n - Create benchmarks that drive real productivity in the models and avoid reward hacking\n\n\nYOU MAY BE A GOOD FIT IF YOU\n\n - Have hands-on post-training experience, including SFT and RL (e.g., PPO, GRPO), and have shipped models people used.\n\n - Have taken a model from bad to good on a task it wasn’t built for, ideally with scarce data, for example as an early post-training hire at an applied AI company.\n\n - Are a strong PyTorch and distributed-training engineer who reads the rollouts and checks the numbers before trusting a result.\n\n - Understand the systems side of RL well enough to make the loop faster and cheaper, not just better.\n\n - Are entrepreneurial and make good calls under compute and data constraints. Former founders are a plus.\n\n\nSTRONG CANDIDATES MAY ALSO HAVE EXPERIENCE WITH\n\n - RL or post-training frameworks (e.g., verl, OpenRLHF, TRL, prime-rl) or inference engines (vLLM, SGLang).\n\n - Agentic, multi-turn RL with verifiable rewards.\n\n - Distillation and training small, specialized models for production.\n\n - ASIC design or verification, accelerator kernels, or large-scale compute infrastructure.\n\n\nBENEFITS\n\n - Medical, dental, and vision packages with generous premium coverage\n   \n   - $500 per month credit for waiving medical benefits\n\n - Housing subsidy of $2,500 per month for those living within walking distance of the office\n\n - Relocation support for those moving to San Jose (Santana Row)\n\n - Various wellness benefits covering fitness, mental health, and more\n\n - Daily lunch and dinner in our office\n\n - Unlimited compute budget subject to ROI justification\n\n\nBASE COMPENSATION RANGE\n\n - $400K+\n\n - Plus Significant Equity\n\n\nHOW WE’RE DIFFERENT\n\nEtched believes in the Bitter Lesson. We are the first inference-focused frontier AI system, betting early on transformer and transformer-like architectures and on increasing model sizes. Our addressable market is the entirety of inference, unlike many of our competitors.\n\nWe are a fully in-person team in San Jose (Santana Row), and greatly value engineering skills. We do not have boundaries between engineering and research, and we expect all of our technical staff to contribute to both and work across disciplines as needed.\n\n\nABOUT ETCHED\n\nEtched is building hardware for frontier intelligence. We co-design chips, racks, software, and manufacturing to deliver best-in-class throughput and latency across both prefill and decode workloads. Our first products are heavily focused on inference. Backed by hundreds of millions from top-tier investors and staffed by leading engineers, Etched is redefining the infrastructure layer for the fastest growing industry in history.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Etched/5e24c2af-4911-43be-b961-9396d40ad473/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred  Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you hear about this role?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "YES: If you currently hold a valid work permit (such as OPT, CPT, or an existing H-1B transfer).",
+     "NO: If you do not have any active, legal authorization to work in the country right now."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require employer sponsorship for employment visa status (e.g., H-1B)?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "YES",
+     "NO"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-26T04:04:40Z"
+ },
+ "output_resume": "builder/2026-10-20/resumes/etched--research-engineer-rl-frontiers--6cbfa99d.docx",
+ "output_status": "builder/2026-10-20/status/etched--research-engineer-rl-frontiers--6cbfa99d.json",
+ "output_answers": "builder/2026-10-20/answers/etched--research-engineer-rl-frontiers--6cbfa99d.json",
+ "output_cover_letter": "builder/2026-10-20/cover_letters/etched--research-engineer-rl-frontiers--6cbfa99d.docx",
+ "job_link": "https://jobs.ashbyhq.com/Etched/5e24c2af-4911-43be-b961-9396d40ad473",
+ "apply_link": "https://jobs.ashbyhq.com/Etched/5e24c2af-4911-43be-b961-9396d40ad473/application",
+ "company_size": "mid",
+ "company_size_basis": "117 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (117 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Preferred  Name",
+  "[ANSWER, required] How did you hear about this role?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?  (options: YES: If you currently hold a valid work permit (such as OPT, CPT, or an existing H-1B transfer). | NO: If you do not have any active, legal authorization to work in the country right now.)",
+  "[ANSWER, required] Will you now or in the future require employer sponsorship for employment visa status (e.g., H-1B)?  (options: YES | NO)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

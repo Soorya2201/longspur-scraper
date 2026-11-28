@@ -1,0 +1,126 @@
+{
+ "job_id": "krea--fullstack-engineer--3e224f00",
+ "date_folder": "older",
+ "key": "ashby:fcdfd930-1fa1-4496-b67e-59e3656c32d8",
+ "company": "Krea",
+ "title": "Fullstack Engineer",
+ "url": "https://jobs.ashbyhq.com/krea/fcdfd930-1fa1-4496-b67e-59e3656c32d8",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 70,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "backend",
+  "databases",
+  "evaluation",
+  "frontend",
+  "full stack",
+  "git",
+  "gpu",
+  "javascript",
+  "kubernetes",
+  "machine learning",
+  "node.js"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-19T18:49:58Z",
+ "first_seen": "2026-10-15T23:57:31Z",
+ "job_description": "ABOUT KREA\n\nAt Krea, we are building next-generation AI creative tools. \n\nWe're dedicated to making AI intuitive and controllable for creatives - our mission is to build tools that empower human creativity, not replace it. We believe AI is a new medium that allows us to express ourselves through various formats - text, images, video, sound, and even 3D. We're building better, smarter, and more controllable tools to harness this medium. We recently took this a step forward with the launch of Krea 2 https://www.krea.ai/blog/krea-2-image-model, our first foundation model, built completely from scratch for aesthetic diversity and stylistic control, and with Krea 3 https://www.krea.ai/blog/introducing-krea-3 - our new image editing model which recently landed at #4 on every benchmarking arena, only behind ChatGPT 2.5 models and above all Google models.\n\nWe've raised over $83M and are backed by world-class investors such as a16z, Bain Capital, and Abstract. We work full-time and in-person at our waterfront office in San Francisco. We care about creativity: our team includes musicians, designers, visual artists, and engineers.\n\n \n\nSome examples of things you will do:\n\n - Build and maintain APIs and UI flows for web + mobile in Svelte/SvelteKit, TypeScript\n\n - Design interactive, responsive front-end experiences—drag-and-drop, real-time canvas polish, smooth and responsive UI animations\n\n - Optimize frontend performance: minimize render latency, profile UI with virtual DOM techniques, deliver seamless WebSocket image streams\n\n - Design and maintain backend services (Node), DB models (Postgres + Redis caching/pooling)\n\n - Kickstart a Public API project to serve Krea AI models to millions of developers\n\n - Diagnose HTTP/3 and WebSocket related issues both on the client side and the server side\n\n - Drive real-time image & video generation pipelines via low-latency APIs\n\n - Improve observability and alerting using OpenTelemetry tools\n\n - Implement enterprise features: Audit Logs, SAML/SSO, SCIM provisioning\n\n - Bonus: Scale our infra architecture through deep understanding of our AWS EKS GPU clusters or Kubernetes operators\n\nStrong candidates may have experience with the following:\n\n - Solid full-stack JS/TS engineer with frontend focus—component design, UI state, animations, client performance\n\n - Experience with SvelteKit or similar frameworks, real-time UI via WebSockets\n\n - Comfortable designing APIs, database schemas, caching strategies\n\n - Familiar with infra and scale: Kubernetes, Postgres, Redis, observability stacks\n\n - Side projects or open‑source contributions in UI/infra are plus\n\n - Bonus: prior work on enterprise auth features, GPU workloads, ML or image/video pipelines\n\nStack:\n\n - Frontend: Svelte/SvelteKit\n\n - Backend: Node + TypeScript, Postgres, Redis\n\n - Realtime: WebSockets, HTTP/3\n\n - Infra: AWS EKS GPU clusters, Kubernetes\n\n - Observability: Prometheus, OpenTelemetry, Axiom/HyperDX\n\n - Tools: GitHub, Slack, Notion\n\n\nWHAT WE OFFER\n\n - Team: Work alongside a world-class team building the future of AI creative tooling\n\n - Impact: Significant scope and company-wide impact\n\n - Competitive compensation: generous salary & equity packages\n\n - Health & wellness: 100% health & 99% dental/vision insurance premiums covered for employees, health FSA accounts, & long-term disability coverage\n\n - Time off: Flexible PTO policy\n\n - Financial planning: 401k with a 4% company-sponsored match\n\n - Meals in the office: breakfast, lunch, dinner - you name it, we'll cover it\n\n - Transit: Ubers covered to & from the office\n\n - Sponsorship: We're open to sponsoring international visas where we can (e.g., STEM OPT, OPT, H-1B, O-1, E-3).\n\n - And more!\n\nPlease note the above benefits & perks are for full-time employees",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/krea/fcdfd930-1fa1-4496-b67e-59e3656c32d8/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you require visa sponsorship?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you available to work full-time in-person in SF?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about the most challenging project you worked on.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How does your background or future goals align with Krea?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Share relevant links from your work or portfolio.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-11-27T13:17:02Z"
+ },
+ "output_resume": "builder/older/resumes/krea--fullstack-engineer--3e224f00.docx",
+ "output_status": "builder/older/status/krea--fullstack-engineer--3e224f00.json",
+ "output_answers": "builder/older/answers/krea--fullstack-engineer--3e224f00.json",
+ "output_cover_letter": "builder/older/cover_letters/krea--fullstack-engineer--3e224f00.docx",
+ "job_link": "https://jobs.ashbyhq.com/krea/fcdfd930-1fa1-4496-b67e-59e3656c32d8",
+ "apply_link": "https://jobs.ashbyhq.com/krea/fcdfd930-1fa1-4496-b67e-59e3656c32d8/application",
+ "company_size": "small",
+ "company_size_basis": "14 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (14 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Do you require visa sponsorship?",
+  "[ANSWER, optional] Are you available to work full-time in-person in SF?",
+  "[ANSWER, required] Tell us about the most challenging project you worked on.",
+  "[ANSWER, required] How does your background or future goals align with Krea?",
+  "[ANSWER, required] Share relevant links from your work or portfolio.",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "job_id": "hudson-river-trading--software-engineer-c--aa0c0591",
+ "date_folder": "older",
+ "key": "greenhouse:7392942",
+ "company": "Hudson River Trading",
+ "title": "Software Engineer – C++",
+ "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=7392942",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 75,
+ "priority_company": false,
+ "locations": [
+  "Austin, TX, United States; Chicago, Illinois, United States; London, United Kingdom; New York, NY, United States"
+ ],
+ "location_tier": "tx",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "• 1+ years of professional work experience",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c++",
+  "distributed systems",
+  "linux",
+  "networking",
+  "system design",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2025-11-12T23:50:03Z",
+ "first_seen": "2026-11-02T16:16:47Z",
+ "job_description": "At Hudson River Trading (HRT), C++ is at the center of our live trading systems and research infrastructure. Our C++ engineers build the highly performant, fault-tolerant systems that power trading across global markets. HRT’s distributed system is on the Pareto frontier of latency and throughput, giving you limitless opportunity to leverage your deep knowledge of C++, OS internals, CPU architecture, and networking hardware and protocols. You’ll work side-by-side with researchers, traders, and hardware specialists, implementing solutions where every microsecond matters.\n\nOur bottom-up approach to projects and our highly collaborative environment empower talented engineers to make significant contributions and see their impact daily. At HRT, you'll be challenged to solve complex problems in a fast-paced, highly competitive industry, surrounded by some of the brightest minds in the field.\n\nC++ Engineers at HRT work on a wide variety of projects. Examples include:\n\n• Develop and optimize infrastructure for market data, order entry and execution logic, spanning tens of asset classes including options, equities, futures, crypto, and fixed income.\n\n• Design fault-tolerant, low-latency systems for live trading, including encoding/prioritization of data over WAN links and recovery from hardware failures.\n\n• Profile and improve performance-critical code for both throughput and latency in production environments.\n\n• Build and maintain infrastructure that drives products including client-facing wholesale and SDP platforms, distributed network filesystems, and scalable research workflows.\n\n• Write software that interfaces with specialized hardware such as FPGAs and ASICs used in trading systems.\n\nProfile\n\n• You’re one of the top devs in your current organization, as measured by productivity, technical capability, and helpfulness to other devs.\n\n• You are capable of solving complex engineering problems independently and providing technical advice for others in areas of your expertise.\n\n• You can make progress on long-term architectural projects while troubleshooting smaller tasks and bug fixes with agility.\n\n• You can describe software designs at a high level (the abstract interface), low level (step-by-step algorithm), or anywhere in between.\n\n• You are always looking for ways to make systems better.\n\nQualifications\n\n• 1+ years of professional work experience\n\n• Bachelor's degree in Computer Science, Computer Engineering, or related field\n\n• Superior design, debugging, and problem solving skills\n\n• Advanced C++ experience is required, daily use preferred\n\n• Knowledge of UNIX operating systems (we use Linux), system/processor performance, and network communication\n\nThe estimated base salary range for this position is 200,000 to 300,000 USD per year (or local equivalent). The base pay offered may vary depending on multiple individualized factors, including location, job-related knowledge, skills, and experience. This role will also be eligible for discretionary performance-based bonuses and a competitive benefits package.\n\nCulture\n\nHudson River Trading (HRT) brings a scientific approach to trading financial products. We have built one of the world's most sophisticated computing environments for research and development. Our researchers are at the forefront of innovation in the world of algorithmic trading.\n\nAt HRT we welcome a variety of expertise: mathematics and computer science, physics and engineering, media and tech. We’re a community of self-starters who are motivated by the excitement of being at the cutting edge of automation in every part of our organization—from trading, to business operations, to recruiting and beyond. We value openness and transparency, and celebrate great ideas from HRT veterans and new hires alike. At HRT we’re friends and colleagues – whether we are sharing a meal, playing the latest board game, or writing elegant code. We embrace a culture of togetherness that extends far beyond the walls of our office.\n\nFeel like you belong at HRT? Our goal is to find the best people and bring them together to do great work in a place where everyone is valued. HRT is proud of our diverse staff; we have offices all over the globe and benefit from our varied and unique perspectives. HRT is an equal opportunity employer; so whoever you are we’d love to get to know you.\n\nPlease be advised: Use of AI tools by an applicant during interviews or assessments is strictly prohibited, unless otherwise instructed or agreed upon. We employ various methods to evaluate the authenticity of candidate responses. If we determine that AI assistance was used by an applicant during an interview or an assessment, we reserve the right to immediately end the interview or assessment, disqualify the applicant’s candidacy and/or rescind any job offers extended.\n\nYou can review our Global Applicant Privacy Notice, which explains how we process applicant information.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=7392942",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Have you interviewed with HRT in the past?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your pronouns?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about HRT?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Career Fair",
+     "Conference",
+     "Tech Talk",
+     "A friend or family member at HRT",
+     "HRT Recruiter",
+     "Job Posting (Handshake, Indeed, Glassdoor, LinkedIn, Builtin)",
+     "HRT Career Site",
+     "Agency Recruiter",
+     "Social Media",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you heard about us from a friend or family member at HRT, please enter their full name below.",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which HRT office listed in the job posting are you applying to?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Austin",
+     "Boulder",
+     "Chicago",
+     "Dublin",
+     "Hong Kong",
+     "London",
+     "Mumbai",
+     "New York",
+     "Shanghai",
+     "Singapore"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Would you consider opportunities in other HRT offices? Select any additional locations where you are open to working. Our recruiting team may reference this for future or alternative roles.",
+    "required": false,
+    "type": "multi_value_multi_select",
+    "options": [
+     "Austin",
+     "Boulder",
+     "Chicago",
+     "Dublin",
+     "Hong Kong",
+     "London",
+     "Miami",
+     "Mumbai",
+     "New York",
+     "Shanghai",
+     "Singapore"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you previously worked for Hudson River Trading or its affiliates?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now, or will you in the future, need sponsorship from an employer in order to obtain, extend or renew your authorization to work in the country this job is posted in?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 8,
+  "fetched_at": "2026-11-24T03:41:19Z"
+ },
+ "output_resume": "builder/older/resumes/hudson-river-trading--software-engineer-c--aa0c0591.docx",
+ "output_status": "builder/older/status/hudson-river-trading--software-engineer-c--aa0c0591.json",
+ "output_answers": "builder/older/answers/hudson-river-trading--software-engineer-c--aa0c0591.json",
+ "output_cover_letter": "builder/older/cover_letters/hudson-river-trading--software-engineer-c--aa0c0591.docx",
+ "job_link": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=7392942",
+ "apply_link": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=7392942",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Have you interviewed with HRT in the past?  (options: Yes | No)",
+  "[ANSWER, optional] What are your pronouns?",
+  "[ANSWER, required] How did you hear about HRT?  (options: Career Fair | Conference | Tech Talk | A friend or family member at HRT | HRT Recruiter | Job Posting (Handshake, Indeed, Glassdoor, LinkedIn, Builtin) | HRT Career Site | Agency Recruiter | Social Media | Other)",
+  "[ANSWER, required] If you heard about us from a friend or family member at HRT, please enter their full name below.",
+  "[ANSWER, required] Which HRT office listed in the job posting are you applying to?  (options: Austin | Boulder | Chicago | Dublin | Hong Kong | London | Mumbai | New York | Shanghai | Singapore)",
+  "[ANSWER, optional] Would you consider opportunities in other HRT offices? Select any additional locations where you are open to working. Our recruiting team may reference this for future or alternative roles.  (options: Austin | Boulder | Chicago | Dublin | Hong Kong | London | Miami | Mumbai | New York | Shanghai | Singapore)",
+  "[ANSWER, required] Have you previously worked for Hudson River Trading or its affiliates?  (options: Yes | No)",
+  "[ANSWER, required] Do you now, or will you in the future, need sponsorship from an employer in order to obtain, extend or renew your authorization to work in the country this job is posted in?  (options: Yes | No)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
+ ]
+}

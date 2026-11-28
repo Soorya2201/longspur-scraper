@@ -1,0 +1,119 @@
+{
+ "job_id": "etched--forward-deployed-systems-engineer--47adb215",
+ "date_folder": "2026-10-28",
+ "key": "ashby:37798f2c-d2d8-4911-bd5a-41b0f6f7c238",
+ "company": "Etched",
+ "title": "Forward Deployed Systems Engineer",
+ "url": "https://jobs.ashbyhq.com/Etched/37798f2c-d2d8-4911-bd5a-41b0f6f7c238",
+ "job_status": "closed",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": true,
+ "locations": [
+  "San Jose",
+  "San Jose, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "embedded",
+  "linux",
+  "networking",
+  "system design",
+  "transformers"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "$150K – $240K • Plus Significant Equity",
+ "posted_at": "2026-10-28T18:09:16Z",
+ "first_seen": "2026-10-28T22:40:47Z",
+ "job_description": "About Etched\n\nEtched is building hardware for frontier intelligence. We co-design chips, racks, software, and manufacturing to deliver best-in-class throughput and latency across both prefill and decode workloads. Our first products are heavily focused on inference. Backed by hundreds of millions from top-tier investors and staffed by leading engineers, Etched is redefining the infrastructure layer for the fastest growing industry in history.\n\n\n\nJob Summary\nAs a Forward Deployed Systems Engineer (Datacenter), you will work hands-on in large-scale datacenter environments to bring up, validate, and debug Etched accelerator-based systems. You’ll own customer deployment execution end-to-end, solve complex hardware/software/networking issues under real-world constraints, and build the tooling and processes that make deployments scalable and repeatable.\n\n\n\nKey Responsibilities\n\nTechnical problem solving & diagnostics\n\n - Drive deployments with customers and internal teams to identify risks and establish success criteria\n\n - Debug and resolve system-level issues across hardware, firmware, drivers, Linux OS, and networking stacks\n\n - Perform root-cause analysis on field issues and partner with internal engineering teams to reproduce issues and ship fixes\n\n - Build and maintain diagnostics, monitoring/telemetry, and dashboards to improve visibility into system health\n\nFirmware & system updates\n\n - Coordinate firmware updates, hotfixes, and configuration changes to improve reliability and unblock customer deployments\n\n - Manage update rollouts with minimal downtime and clear communication to customers and internal teams\n\nDocumentation & knowledge management\n\n - Create and maintain deployment runbooks, escalation playbooks, known-issues documentation, and field service guides\n\n - Capture structured learnings from deployments and convert them into repeatable processes\n\nCross-functional collaboration\n\n - Partner with firmware/software/hardware engineering teams to drive reliability improvements\n\n - Collaborate with Deployment, RMA, Sustaining Engineering, and Support teams to ensure smooth handoffs and long-term supportability\n\nProcess improvement & scaling\n\n - Improve deployment workflows, metrics, and best practices to reduce deployment risk, time, and cost\n\n - Identify patterns across deployments and drive process/tooling improvements that scale across customers\n   \n\n\n\nYou may be a good fit if you have\n\n - Bachelor’s degree in Computer Science, Electrical Engineering, Computer Engineering, or a related field (or equivalent practical experience)\n\n - Experience supporting datacenter customers in systems, networking, AI infrastructure, or field engineering roles\n\n - Deep experience with Linux/Unix installation, configuration, debugging, and performance tuning\n\n - Strong networking fundamentals including TCP/IP, RDMA, and low-latency Ethernet\n   Hands-on experience with high-speed networking such as 100GbE / 400GbE\n\n - Strong ability to diagnose performance and integration issues across hardware + OS + networking layers\n   BMC experience, telemetry/monitoring systems, RMA/failure analysis exposure\n\n - Travel up to 30% to customer sites for deployments, on-site debugging, and launch support\n\n\n\nBenefits\n\n - Medical, dental, and vision packages with generous premium coverage\n   \n   - $500 per month credit for waiving medical benefits\n\n - Housing subsidy of $2,500 per month for those living within walking distance of the office\n\n - Relocation support for those moving to San Jose (Santana Row)\n\n - Various wellness benefits covering fitness, mental health, and more\n\n - Daily lunch and dinner in our office\n\n - Unlimited compute budget subject to ROI justification\n\n\n\nHow we’re different\n\nEtched believes in the Bitter Lesson http://www.incompleteideas.net/IncIdeas/BitterLesson.html. We are the first inference-focused frontier AI system, betting early on transformer and transformer-like architectures and on increasing model sizes. Our addressable market is the entirety of inference, unlike many of our competitors.\n\n\n\nWe are a fully in-person team in San Jose (Santana Row), and greatly value engineering skills. We do not have boundaries between engineering and research, and we expect all of our technical staff to contribute to both and work across disciplines as needed.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Etched/37798f2c-d2d8-4911-bd5a-41b0f6f7c238/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred  Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you hear about this role?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "YES: If you currently hold a valid work permit (such as OPT, CPT, or an existing H-1B transfer).",
+     "NO: If you do not have any active, legal authorization to work in the country right now."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require employer sponsorship for employment visa status (e.g., H-1B)?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "YES",
+     "NO"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-19T04:50:05Z"
+ },
+ "output_resume": "builder/2026-10-28/resumes/etched--forward-deployed-systems-engineer--47adb215.docx",
+ "output_status": "builder/2026-10-28/status/etched--forward-deployed-systems-engineer--47adb215.json",
+ "output_answers": "builder/2026-10-28/answers/etched--forward-deployed-systems-engineer--47adb215.json",
+ "output_cover_letter": "builder/2026-10-28/cover_letters/etched--forward-deployed-systems-engineer--47adb215.docx",
+ "job_link": "https://jobs.ashbyhq.com/Etched/37798f2c-d2d8-4911-bd5a-41b0f6f7c238",
+ "apply_link": "https://jobs.ashbyhq.com/Etched/37798f2c-d2d8-4911-bd5a-41b0f6f7c238/application",
+ "company_size": "mid",
+ "company_size_basis": "117 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (117 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Preferred  Name",
+  "[ANSWER, required] How did you hear about this role?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?  (options: YES: If you currently hold a valid work permit (such as OPT, CPT, or an existing H-1B transfer). | NO: If you do not have any active, legal authorization to work in the country right now.)",
+  "[ANSWER, required] Will you now or in the future require employer sponsorship for employment visa status (e.g., H-1B)?  (options: YES | NO)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

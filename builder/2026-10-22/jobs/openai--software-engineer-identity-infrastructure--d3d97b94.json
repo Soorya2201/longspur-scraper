@@ -1,0 +1,176 @@
+{
+ "job_id": "openai--software-engineer-identity-infrastructure--d3d97b94",
+ "date_folder": "2026-10-22",
+ "key": "ashby:551b0d0d-46c2-42fb-bb05-46e2fba8d4db",
+ "company": "OpenAI",
+ "title": "Software Engineer, Identity Infrastructure",
+ "url": "https://jobs.ashbyhq.com/openai/551b0d0d-46c2-42fb-bb05-46e2fba8d4db",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 84,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California",
+  "New York City",
+  "Seattle"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "distributed systems",
+  "networking",
+  "python",
+  "rest apis",
+  "rust",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$230K – $325K • Offers Equity",
+ "posted_at": "2026-10-22T16:41:00Z",
+ "first_seen": "2026-10-22T17:16:20Z",
+ "job_description": "About the Team\n\nThe Identity Infrastructure Engineering team builds the identity and access systems that OpenAI’s researchers, engineers, and internal teams rely on to protect critical systems and data.\n\nWe partner with Research, Applied Engineering, Infrastructure, IT, and Security to make secure access practical across cloud and internal environments.\n\nAbout the Role\n\nWe’re looking for a hands-on software engineer to design and build high-scale, high-throughput secure access proxies and the distributed systems behind them. These are tier-zero services: researchers, engineers, and agents depend on them to reach critical infrastructure safely and reliably.\n\nYou’ll work at the intersection of networking, distributed systems, and infrastructure security, building the serving paths and control-plane integrations that connect identities to resources. Teleport is a core part of the current platform; the role also includes credential brokers, policy enforcement, and developer-facing integrations.\n\nYou’ll own the services you build from design and implementation through production. That means understanding human, agent, and workload traffic, improving throughput and tail latency, making authorization decisions auditable, and designing for safe multi-region rollout and recovery. We’re looking for someone who can turn a demanding security requirement into software that works well at scale and is straightforward for other engineers to use.\n\nIn this role, you will:\n\n - Design and implement secure access proxies, gateways, and credential brokers that provide narrowly scoped, auditable access to infrastructure and internal services while reducing standing privileges..\n\n - Integrate identity and access policy across clients, proxies, and target systems so approved permissions take effect promptly and access expires or is revoked when required. Ensure correct behavior when policy is stale or sessions remain active.\n\n - Build observability that explains the end-to-end access path: latency, errors, saturation, authorization decisions, and identity attribution, without leaking credentials.\n\n - Engineer safe multi-region rollouts, canaries, rollback, failover, and recovery. Validate changes with realistic test environments, load tests, and failure testing.\n\n - Keep core access services reliable, performant, and maintainable. Own production support, maintenance, upgrades, and incident recovery; ship durable fixes that reduce recurring failures, alert noise, and manual work.\n\n - Make secure access easy to adopt through reusable APIs, client tooling, diagnostics, and self-service workflows. Lead migrations that preserve critical workflows, with tested rollback and recovery paths and clear ownership across Infrastructure, Security, and SRE.\n\nYou might thrive in this role if you: \n\n - Have built and operated production backend, proxy, networking, or infrastructure services with demanding scale or availability requirements.\n\n - Have practical networking depth and can reason about HTTP, TCP, TLS, DNS, routing, and load balancing across real request paths.\n\n - Can explain how you handled performance bottlenecks, partial failures, multi-region deployment, or a difficult production change in a system you personally built.\n\n - Understand authentication, authorization, least privilege, trust boundaries, credential handling, and the consequences of an access-control failure.\n\n - Have strong software engineering fundamentals and experience with Go, Rust, Python, or similar languages.\n\n - Use tests, profiling, telemetry, and reproducible experiments to debug across system boundaries and verify correctness, performance, and recovery.\n\n - Make practical scope decisions, communicate tradeoffs clearly, and follow through from code to production. Teleport or comparable access-platform experience is helpful; strong engineering and production ownership matter more than knowing every tool.\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity. \n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI’s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n\nTo notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.\n\nOpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\n\nAt OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/openai/551b0d0d-46c2-42fb-bb05-46e2fba8d4db/application",
+  "questions": [
+   {
+    "label": "Legal Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Preferred Name (if applicable)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where are you currently located?",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When can you start a new role?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you authorized to work in the country where the job is located?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in this country?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work from our San Francisco office three days per week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Additional Information",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Applicant Arbitration Agreement Acknowledgement",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "I acknowledge that I have opened, read, and understood the Arbitration Agreement. I understand that by submitting my application, I am agreeing to be bound by the terms of the Arbitration Agreement."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "I hereby certify that I have not knowingly withheld any information that might adversely affect my chances for employment and that the answers given by me are true and correct to the best of my knowledge. I further certify that I, the undersigned applicant, have personally completed this application. I understand that, to the extent permitted by applicable law, any omission or misstatement of material fact on this application or on any document used to secure employment shall be grounds for rejection of this application or for immediate discharge if I am employed, regardless of the time elapsed before discovery. ",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "I confirm I have read the above."
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 9,
+  "fetched_at": "2026-11-27T04:35:12Z"
+ },
+ "output_resume": "builder/2026-10-22/resumes/openai--software-engineer-identity-infrastructure--d3d97b94.docx",
+ "output_status": "builder/2026-10-22/status/openai--software-engineer-identity-infrastructure--d3d97b94.json",
+ "output_answers": "builder/2026-10-22/answers/openai--software-engineer-identity-infrastructure--d3d97b94.json",
+ "output_cover_letter": "builder/2026-10-22/cover_letters/openai--software-engineer-identity-infrastructure--d3d97b94.docx",
+ "job_link": "https://jobs.ashbyhq.com/openai/551b0d0d-46c2-42fb-bb05-46e2fba8d4db",
+ "apply_link": "https://jobs.ashbyhq.com/openai/551b0d0d-46c2-42fb-bb05-46e2fba8d4db/application",
+ "company_size": "large",
+ "company_size_basis": "FAANG+",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (FAANG+)",
+ "application_questions": [
+  "[ANSWER, required] Legal Name",
+  "[ANSWER, required] Where are you currently located?",
+  "[ANSWER, required] When can you start a new role?",
+  "[ANSWER, required] Are you authorized to work in the country where the job is located?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in this country?",
+  "[ANSWER, required] Are you able to work from our San Francisco office three days per week?",
+  "[ANSWER, optional] Additional Information",
+  "[ANSWER, required] Applicant Arbitration Agreement Acknowledgement  (options: I acknowledge that I have opened, read, and understood the Arbitration Agreement. I understand that by submitting my application, I am agreeing to be bound by the terms of the Arbitration Agreement.)",
+  "[ANSWER, required] I hereby certify that I have not knowingly withheld any information that might adversely affect my chances for employment and that the answers given by me are true and correct to the best of my knowledge. I further certify that I, the undersigned applicant, have personally completed this application. I understand that, to the extent permitted by applicable law, any omission or misstatement of material fact on this application or on any document used to secure employment shall be grounds for rejection of this application or for immediate discharge if I am employed, regardless of the time elapsed before discovery.  (options: I confirm I have read the above.)",
+  "[PROFILE, optional] Preferred Name (if applicable)",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, optional] LinkedIn"
+ ]
+}

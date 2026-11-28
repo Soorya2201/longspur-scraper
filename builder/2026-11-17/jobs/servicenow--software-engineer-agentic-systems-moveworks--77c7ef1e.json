@@ -1,0 +1,65 @@
+{
+ "job_id": "servicenow--software-engineer-agentic-systems-moveworks--77c7ef1e",
+ "date_folder": "2026-11-17",
+ "key": "smartrecruiters:744000162190099",
+ "company": "ServiceNow",
+ "title": "Software Engineer, Agentic Systems - Moveworks",
+ "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162190099-software-engineer-agentic-systems-moveworks",
+ "job_status": "closed",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "Mountain View, CALIFORNIA, US"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 0.0,
+ "yoe_evidence": "• 0-2+ years building production backend/infrastructure systems",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "databases",
+  "distributed systems",
+  "kafka",
+  "llm",
+  "machine learning",
+  "nlp",
+  "optimization",
+  "python",
+  "redis",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [
+  "grpc"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-11-18T00:35:19Z",
+ "first_seen": "2026-11-18T04:58:11Z",
+ "job_description": "Who we are\n\nMoveworks is the Agentic AI Assistant platform that empowers the entire workforce.\n\nOur platform enables employees to converse with all of their business systems through natural language to quickly find answers and automate tasks. Powered by the world's most advanced LLMs, our proprietary models, and a sophisticated Agentic AI platform, we're transforming how work gets done by allowing AI to take initiative, streamline complex workflows, and continuously learn and adapt.\n\nMoveworks is trusted by over 5.5 million employees at more than 350 of the world’s largest companies, including 10% of the Fortune 500, to automate everyday tasks and streamline business operations. Recognized on the Forbes Cloud 100 and AI 50 lists, Moveworks was also named one of Fast Company’s 2025 Most Innovative Companies and Inc’s Best in Business, in the Best in Innovation category. Moveworks was also recognized at Microsoft’s 2025 Partner of the Year and in 2024, received the AI Breakthrough Award.\n\nIn December 2025, Moveworks was acquired by ServiceNow, marking a pivotal milestone in our journey to create a single front door to work for all business systems. By combining ServiceNow’s leading workflow automation with Moveworks’ Reasoning Engine and natural language capabilities, we deliver the AI platform for every person and every workflow. Built to go beyond basic summaries to deliver meaningful business impact. Together, our AI acts across enterprise systems to turn conversations into completed work.\n\nBy joining our team, you’ll be at the forefront of the AI transformation, backed by the global scale of ServiceNow and the agility of a high-growth company. We are looking for world-class talent to help us extend agentic AI to every employee across every corner of the business.\n\nCome join us!\n\nServiceNow\n\nIt all started in sunny San Diego, California in 2004 when a visionary engineer, Fred Luddy, saw the potential to transform how we work. Fast forward to today — ServiceNow stands as a global market leader, bringing innovative AI-enhanced technology to over 8,100 customers, including 85% of the Fortune 500®. Our intelligent cloud-based platform seamlessly connects people, systems, and processes to empower organizations to find smarter, faster, and better ways to work. But this is just the beginning of our journey. Join us as we pursue our purpose to make the world work better for everyone.\nThe Role\n\nWe're building the runtime infrastructure that powers Moveworks' AI agents — the systems that orchestrate, execute, and deliver agent responses to millions of enterprise users in real time. This is not an ML role. This is a distributed systems engineering role at the heart of the agentic AI wave.\n\nOur AI agents can plan, execute multi-step workflows, call tools, wait on human input, and resume — all while maintaining correctness, observability, and low latency. The systems that make this possible are what you'll build and own.\n\nWhat you get to do in this role:\n\n• Agent orchestration engine — A state machine that manages long-running agent sessions, coordinating planning, execution, and user interaction across multiple LLM calls and tool invocations\n\n• Distributed session management — Lease-based ownership using DynamoDB conditional writes, heartbeat protocols, and crash recovery via checkpointing\n\n• Event-driven message pipeline — SQS FIFO queues for ordered delivery, Kafka consumers for event processing, and real-time streaming via gRPC and Socket.IO\n\n• Structured concurrency — Python asyncio TaskGroups running multiple concurrent tasks per session (message polling, lease heartbeats, output publishing, orchestrator execution) with fail-fast semantics and graceful cancellation\n\n• Observability infrastructure — OpenTelemetry instrumentation, distributed trace context propagation across async boundaries, custom span lifecycle management for sessions that span minutes\n\n• Caching and state layers — Redis, DynamoDB KV stores with per-org/per-bot scoping, batch read optimization, and hot-reload configuration\nTo be successful in this role you have:\n\nYou should have deep experience in at least 3 of these areas:\n\n• Distributed systems: consistency models, idempotency, exactly-once delivery, distributed locking/leasing\n\n• Concurrent/async programming: Python asyncio, Go goroutines, structured concurrency, cancellation handling\n\n• Event-driven architectures: message queues (SQS, Kafka), pub/sub, backpressure, delivery guarantees\n\n• Database systems for infrastructure: DynamoDB (conditional writes, transactions), Redis (connection pooling, pub/sub)\n\n• Observability: OpenTelemetry, distributed tracing, span context propagation, Prometheus metrics\n\n• gRPC/protobuf: streaming RPCs, service interface design, error handling patterns\n\nRequired:\n\n• 0-2+ years building production backend/infrastructure systems\n\n• Strong in Python or Go (ideally both)\n\n• Experience designing and operating systems that handle real traffic at scale\n\n• Comfort with ambiguity — these are novel problems without textbook solutions\nWork Personas\n\nWe approach our distributed world of work with flexibility and trust. Work personas (flexible, remote, or required in office) are categories that are assigned to ServiceNow employees depending on the nature of their work and their assigned work location. Learn more here. To determine eligibility for a work persona, ServiceNow may confirm the distance between your primary residence and the closest ServiceNow office using a third-party service.\n\nEqual Opportunity Employer\n\nServiceNow is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, creed, religion, sex, sexual orientation, national origin or nationality, ancestry, age, disability, gender identity or expression, marital status, veteran status, or any other category protected by law. In addition, all qualified applicants with arrest or conviction records will be considered for employment in accordance with legal requirements.\n\nAccommodations\n\nWe strive to create an accessible and inclusive experience for all candidates. If you require a reasonable accommodation to complete any part of the application process, or are unable to use this online application and need an alternative method to apply, please contact globaltalentss@servicenow.com for assistance.\n\nExport Control Regulations\n\nFor positions requiring access to controlled technology subject to export control regulations, including the U.S. Export Administration Regulations (EAR), ServiceNow may be required to obtain export control approval from government authorities for certain individuals. All employment is contingent upon ServiceNow obtaining any export license or other approval that may be required by relevant export control authorities.\n\nFrom Fortune. ©2025 Fortune Media IP Limited. All rights reserved. Used under license.",
+ "application": {
+  "status": "unavailable",
+  "source": "smartrecruiters",
+  "apply_url": "https://jobs.smartrecruiters.com/ServiceNow/744000162190099-software-engineer-agentic-systems-moveworks",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "SmartRecruiters screening questions are not public"
+ },
+ "output_resume": "builder/2026-11-17/resumes/servicenow--software-engineer-agentic-systems-moveworks--77c7ef1e.docx",
+ "output_status": "builder/2026-11-17/status/servicenow--software-engineer-agentic-systems-moveworks--77c7ef1e.json",
+ "output_answers": "builder/2026-11-17/answers/servicenow--software-engineer-agentic-systems-moveworks--77c7ef1e.json",
+ "output_cover_letter": "builder/2026-11-17/cover_letters/servicenow--software-engineer-agentic-systems-moveworks--77c7ef1e.docx",
+ "job_link": "https://jobs.smartrecruiters.com/ServiceNow/744000162190099-software-engineer-agentic-systems-moveworks",
+ "apply_link": "https://jobs.smartrecruiters.com/ServiceNow/744000162190099-software-engineer-agentic-systems-moveworks",
+ "company_size": "large",
+ "company_size_basis": "enterprise hiring system (smartrecruiters)",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (enterprise hiring system (smartrecruiters))",
+ "application_questions": [
+  "Application form not available here (SmartRecruiters screening questions are not public). Open apply_link to see the questions."
+ ]
+}

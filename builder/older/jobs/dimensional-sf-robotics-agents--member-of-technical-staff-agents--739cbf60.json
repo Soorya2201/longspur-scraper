@@ -1,0 +1,98 @@
+{
+ "job_id": "dimensional-sf-robotics-agents--member-of-technical-staff-agents--739cbf60",
+ "date_folder": "older",
+ "key": "ashby:942686e2-b53f-49ab-bda2-fb6c993dc605",
+ "company": "Dimensional (SF robotics/agents startup)",
+ "title": "Member of Technical Staff – Agents",
+ "url": "https://jobs.ashbyhq.com/dimensional/942686e2-b53f-49ab-bda2-fb6c993dc605",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 85,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California",
+  "Shenzhen"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "agents",
+  "computer vision",
+  "embeddings",
+  "evaluation",
+  "llm",
+  "optimization",
+  "perception",
+  "reinforcement learning",
+  "robotics",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-03-26T22:38:36Z",
+ "first_seen": "2026-11-24T15:05:59Z",
+ "job_description": "About Dimensional\n\nDimensional is building the foundation for physical intelligence in general-purpose robotics. We develop a unified framework that enables robots to perceive, reason, learn, and act across diverse real-world environments and embodiments. Dimensional’s mission is to make physical intelligence programmable, scalable, and accessible -- accelerating the development of generalist robots that can adapt, learn, and perform reliably in the real world.\n\nOur platform sits between robot hardware and AI models, providing a modular, composable architecture for training and deploying robotic intelligence at scale. By abstracting hardware differences and standardizing core capabilities—such as perception, spatial understanding, decision-making, and control—Dimensional allows developers and partners to build, transfer, and operate robotic skills efficiently across platforms.\n\n\n\nAbout The Role\n\nWe’re hiring an LLM Engineer to build intelligent agent systems that interact with real-world robotic platforms. This role sits at the intersection of cutting-edge agent development, multimodal reasoning, and production-grade software engineering.\n\nYou’ll help develop an advanced agent harness designed to rival leading coding agents like Claude Code and Codex, while leveraging the unique capabilities of Dimensional OS. Unlike traditional coding agents, our systems must reason over massive volumes of real-world sensor data, extract meaningful insights, and answer complex, context-dependent questions, all while efficiently managing context windows and maintaining performance across long-horizon tasks.\n\nWe're looking for engineers who thrive at the intersection of research and production, with the ability to experiment rapidly, solve complex technical challenges, and ship reliable systems, not just prototypes. You might be a former founder, an early engineer at an agent-focused startup, or someone deeply immersed in the modern agent ecosystem with exceptional software engineering fundamentals.\n\nA few examples of what you might work on\n\n - Evaluate agent performance by modeling real-world robotics scenarios in simulation environments such as MuJoCo and Habitat.\n\n - Develop advanced agent harnesses capable of processing massive volumes of sensor data while maintaining high performance across long trajectories.\n\n - Build multimodal reasoning and fact-finding systems that integrate point clouds, images, audio, and text to extract meaningful insights.\n\n - Design agent memory systems that preserve relevant information across runs, including memory migrations, context organization, and orchestration state management.\n\n - Develop holistic representations of 3D environments using scene reconstruction and spatial reasoning techniques, enabling agents to efficiently query, interpret, and reason about their surroundings.\n\nCore Responsibilities\n\n - Design, build, deploy, and maintain single-agent and multi-agent systems for real-world robotics applications.\n\n - Develop multimodal agent architectures capable of processing complex sensor data, understanding spatial environments, and interacting with robotic platforms.\n\n - Build and optimize agent harnesses, including context management, persistent memory systems, and agent orchestration.\n\n - Develop scalable systems for scene reconstruction, spatial reasoning, and efficient retrieval of information from complex environments.\n\n - Integrate agent systems into production robotics workflows, ensuring reliability, scalability, and performance.\n\n - Contribute high-quality, production-ready code to a large-scale, shared engineering codebase.\n\nWhat We're Looking For\n\n - Hands-on experience designing, building, and deploying LLM-powered agent systems, including single-agent and multi-agent architectures.\n\n - Strong software engineering fundamentals, with the ability to deliver reliable, scalable, production-quality code within complex, shared codebases.\n\n - Experience deploying and maintaining agent systems used by real customers, with an understanding of the technical challenges, failure modes, and performance bottlenecks that emerge at scale.\n\n - Experience with agent harness engineering, including agentic memory, context management, orchestration, and long-horizon reasoning.\n\n - Ability to design rigorous evaluation frameworks, define quantitative success metrics, and systematically improve agent performance through experimentation and optimization.\n\n - Familiarity with modern agent frameworks and tooling, combined with strong product intuition and an understanding of how users interact with intelligent agents.\n\nBonus (not required)\n\n - Experience as an early-stage founder or engineer at an agent-focused or AI-native startup.\n\n - Deep familiarity with contemporary agent research, frameworks, and emerging AI tooling.\n\n - Proven experience translating experimental or research-driven AI systems into production environments.\n\n - Experience working with robotics sensor data, including LiDAR, point clouds, joint states, spatial representations, and feature embeddings.\n\n - Familiarity with scene reconstruction, 3D computer vision, or robotics simulation environments such as MuJoCo and Habitat.\n\n - Experience with reinforcement learning, automated evaluation, or optimization techniques for improving agent performance.\n\nDimensional is an equal opportunity employer committed to diversity and inclusion, supporting all applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, Veteran status, or other legally protected characteristics.\n\n \n\nAt Dimensional, accessibility is a fundamental human right. By welcoming diverse perspectives, we help you build a career where you feel you belong.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/dimensional/942686e2-b53f-49ab-bda2-fb6c993dc605/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred Location",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "San Francisco",
+     "Shenzhen",
+     "Open to both"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-11-24T15:07:02Z"
+ },
+ "output_resume": "builder/older/resumes/dimensional-sf-robotics-agents--member-of-technical-staff-agents--739cbf60.docx",
+ "output_status": "builder/older/status/dimensional-sf-robotics-agents--member-of-technical-staff-agents--739cbf60.json",
+ "output_answers": "builder/older/answers/dimensional-sf-robotics-agents--member-of-technical-staff-agents--739cbf60.json",
+ "output_cover_letter": "builder/older/cover_letters/dimensional-sf-robotics-agents--member-of-technical-staff-agents--739cbf60.docx",
+ "job_link": "https://jobs.ashbyhq.com/dimensional/942686e2-b53f-49ab-bda2-fb6c993dc605",
+ "apply_link": "https://jobs.ashbyhq.com/dimensional/942686e2-b53f-49ab-bda2-fb6c993dc605/application",
+ "company_size": "small",
+ "company_size_basis": "12 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (12 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Preferred Location  (options: San Francisco | Shenzhen | Open to both)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

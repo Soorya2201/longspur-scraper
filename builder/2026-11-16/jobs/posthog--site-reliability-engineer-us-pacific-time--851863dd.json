@@ -1,0 +1,142 @@
+{
+ "job_id": "posthog--site-reliability-engineer-us-pacific-time--851863dd",
+ "date_folder": "2026-11-16",
+ "key": "ashby:1464036f-94d5-4dbd-aef8-fe99246a26d4",
+ "company": "PostHog",
+ "title": "Site Reliability Engineer (US - Pacific time)",
+ "url": "https://jobs.ashbyhq.com/PostHog/1464036f-94d5-4dbd-aef8-fe99246a26d4",
+ "job_status": "no longer listed",
+ "section": "no_yoe",
+ "match_score": 62,
+ "priority_company": false,
+ "locations": [
+  "Remote (US)"
+ ],
+ "location_tier": "remote_us",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "ci/cd",
+  "databases",
+  "git",
+  "kubernetes",
+  "linux",
+  "networking",
+  "node.js",
+  "sql"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-16T19:33:02Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "ABOUT POSTHOG\n\nPostHog is your product’s context layer. It ingests and stores your analytics, errors, replays, and business data so you and your agents can query and act on it.\n\nWe launched out of Y Combinator's W20 cohort https://posthog.com/handbook/story. We've since shipped more than a dozen products, including:\n\n - A suite of analytics and observability tools, including product analytics https://posthog.com/product-analytics, replay vision https://posthog.com/replay-vision, AI observability https://posthog.com/ai-observability, and error tracking https://posthog.com/error-tracking\n\n - PostHog MCP https://posthog.com/mcp for users and their agents to query and act on their product and business data\n\n - Data warehouse https://posthog.com/context-warehouse/managed-warehouse so users can query product and customer data together using custom SQL insights.\n\nWe are:\n\n 1. Product-led. More than 500K organizations have installed PostHog, mostly driven by word-of-mouth. We have intensely strong product-market fit.\n\n 2. Default alive https://paulgraham.com/aord.html. Revenue is growing incredibly quickly, and we're very efficient. We raise money to push ambition and grow faster, not to keep the lights on.\n\n 3. Well-funded. We've raised more than $180m from some of the world's top investors. We're set up for a long, ambitious journey.\n\nWe're focused on building an awesome product for end users, hiring exceptional teammates, shipping fast, and being as weird as possible https://posthog.com/deskhog. \n\n \n\n\nTHINGS WE CARE ABOUT\n\n - Transparency: Everyone can read about our roadmap, how we pay (or even let go of) people, our strategy, and how we work, in our public company handbook https://posthog.com/handbook. Internally, we share revenue, notes and slides from board meetings, and fundraising plans, so everyone has the context they need to make good decisions.\n\n - Autonomy: We don’t tell anyone what to do. Everyone chooses what to work on next based on what's going to have the biggest impact on our customers, and what they find interesting and motivating to work on. Engineers lead product teams https://posthog.com/handbook/wide-company and make product decisions https://posthog.com/handbook/which-products. Teams are flexible and easy to change when needed.\n\n - Shipping fast: Why not now? https://posthog.com/handbook/values#why-not-now We want to build a lot of products; we can't do that shipping at a normal pace. We've built the company around small teams – autonomous, highly-efficient groups of cracked engineers https://posthog.com/founders/cracked-manifesto who can outship much larger companies because they own their products end-to-end.\n\n - Time for building: Nothing gets shipped in a meeting. We're a natively remote company. We default to async communication – PRs > Issues > Slack. Tuesdays and Thursdays are meeting-free days https://posthog.com/handbook/company/culture#were-on-the-makers-schedule, and we prioritize heads down building time over perfect coordination. This will be the most productive job you've ever had.\n\n - Being weird: Weird means redesigning an already world-class website for the 5th time. It means shipping literally every product that relates to customer data. It means building an objectively unnecessary developer toy https://posthog.com/deskhog with dubious shareholder value. Doing weird stuff is a competitive advantage. And it's fun.\n\n\nWHO WE'RE LOOKING FOR\n\nWe’re looking for people (in the US/Canada - GMT -8 to GMT -6)  that like deep ownership of production systems, people that are not afraid of working with stateful infrastructure and love working in AWS, VMs, automation, and making messy systems reliable.\n\nIn general we seek SRE’s who are:\n\n - Enthusiastic drivers. We need proactive people that can fully own projects and get them done, and know to get help when needed. \"Are we there yet?\" is the wrong question.\n\n - Optimistic problem solvers. Things get hard here sometimes, whether it's scaling, shipping complex products, handling a stream of support requests, or trying to ship something that touches multiple teams. We need people who won't get disheartened, and will collaborate, iterate, and ship their way out of anything.\n\n - Grown ups. We’re an international bunch of weirdos, but one thing unites us: everyone is kind, considerate, and professional towards each other. This isn't about age or experience https://posthog.com/handbook/company/grown-ups, it's about being low-ego, flexible, and respectful.\n\n - Genuine builders. PostHog is full of people who just love building stuff, people who would still be building software even if there wasn't a paycheck at the end. If this sounds like you, we should talk.\n\n\nWHAT YOU'LL BE DOING\n\nYou won’t be in a typical  “keep the lights on” SRE role. The work is about turning a fast-growing, stateful system into a predictable, well-automated platform. (provisioning, scaling, rebalancing, recovery)\nThat means reducing operational stress, designing safe automation for traffic-heavy workloads, and building the tooling and patterns that let the system scale without scaling human effort. \n\nYou'll work on the kind of problems that only show up at large scale (petabytes of data, thousands of cores, constant ingestion) across a multi-region, multi-account AWS platform running many services on Kubernetes.\n\n - Operating EKS clusters across several environments with Karpenter autoscaling, Cilium networking, and ArgoCD-driven GitOps deployments\n\n - Managing and evolving a multi AWS account organization,  provisioning, networking, access control, and cross-account connectivity\n\n - Maintaining the Terraform/Terragrunt IaC platform - modules, automated plan-on-PR / apply-on-merge pipelines, and safe patterns for shared infrastructure\n\n - Improving operational tooling around deploys, schema changes, backups, restores, and incident response\n\n - Reducing operational load by identifying repeat pain points and eliminating them through code and self-healing automation\n\n - Optimizing cloud spend as you go\n\n - Participating in on-call and incident response, with a strong focus on making incidents rarer over time\n\nYou'll have room to design and automate, not just respond to alerts. You should join this team if you like deep ownership of production systems and enjoy building the platform layer that everything else runs on.\n\n\n\nREQUIREMENTS\n\n - Deep hands-on experience with Kubernetes in production (EKS preferred). You've debugged node pressure, networking issues, and deployment failures at scale (thousands of nodes)\n\n - Strong experience operating production infrastructure on AWS. Not just one account, but understanding organizational boundaries, IAM, and networking between many\n\n - Experience automating infrastructure using Terraform or Terragrunt at scale, including module design and state management\n\n - Solid understanding of Linux systems (disk, memory, networking, failure modes)\n\n - Experience supporting stateful systems (databases, queues, storage systems, etc.)\n\n - Ability to debug and reason about performance and reliability issues in production\n\n - You're comfortable owning systems end-to-end, including on-call responsibilities\n\nYou don't need to be an expert in every system we run on day one. But you do need to enjoy owning complex infrastructure and learning how the pieces fit together.\n\n\n\n\nNICE TO HAVE\n\n - Experience with GitOps workflows (ArgoCD) and CI/CD pipelines (GitHub Actions)\n\n - Experience with building AI agent-enabled base-level infra services for teams that move fast\n\n - Familiarity with multi-region infrastructure and the consistency/availability tradeoffs that come with it\n\nWe are committed to ensuring a fair and accessible interview process. If you need any accommodations or adjustments, please let us know.\n\n\n\n#LI-DNI",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/PostHog/1464036f-94d5-4dbd-aef8-fe99246a26d4/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub Handle",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover letter",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Portfolio/Personal  website",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Where are you located? ",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you require sponsorship to work in your desired location?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-26T04:04:36Z"
+ },
+ "output_resume": "builder/2026-11-16/resumes/posthog--site-reliability-engineer-us-pacific-time--851863dd.docx",
+ "output_status": "builder/2026-11-16/status/posthog--site-reliability-engineer-us-pacific-time--851863dd.json",
+ "output_answers": "builder/2026-11-16/answers/posthog--site-reliability-engineer-us-pacific-time--851863dd.json",
+ "output_cover_letter": "builder/2026-11-16/cover_letters/posthog--site-reliability-engineer-us-pacific-time--851863dd.docx",
+ "job_link": "https://jobs.ashbyhq.com/PostHog/1464036f-94d5-4dbd-aef8-fe99246a26d4",
+ "apply_link": "https://jobs.ashbyhq.com/PostHog/1464036f-94d5-4dbd-aef8-fe99246a26d4/application",
+ "company_size": "small",
+ "company_size_basis": "9 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (9 open roles on its careers board); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover letter",
+  "[ANSWER, optional] How did you hear about us?",
+  "[ANSWER, required] Where are you located?",
+  "[ANSWER, required] Do you require sponsorship to work in your desired location?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] GitHub Handle",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Portfolio/Personal  website"
+ ],
+ "job_status_note": "Removed from the README (closed, or it no longer passes the filters). Kept here because the builder already worked on it."
+}

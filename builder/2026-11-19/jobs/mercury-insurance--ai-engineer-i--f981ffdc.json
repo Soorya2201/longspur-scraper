@@ -1,0 +1,65 @@
+{
+ "job_id": "mercury-insurance--ai-engineer-i--f981ffdc",
+ "date_folder": "2026-11-19",
+ "key": "icims:7485",
+ "company": "Mercury Insurance",
+ "title": "AI Engineer I",
+ "url": "https://careers-mercuryinsurance.icims.com/jobs/7485/job",
+ "job_status": "closed",
+ "section": "masters",
+ "match_score": 84,
+ "priority_company": false,
+ "locations": [
+  "UNAVAILABLE, CA, US"
+ ],
+ "location_tier": "ca",
+ "yoe_required_min": 2.0,
+ "yoe_evidence": "• Typically requires 2 years of relevant experience in AI native analytics",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "ci/cd",
+  "data pipelines",
+  "git",
+  "javascript",
+  "llm",
+  "python",
+  "rag",
+  "rest apis",
+  "sql",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [
+  "dbt"
+ ],
+ "warnings": [
+  "asks 2+ yrs"
+ ],
+ "salary": "",
+ "posted_at": "2026-11-20T05:00:00Z",
+ "first_seen": "2026-11-20T22:05:21Z",
+ "job_description": "Overview\n\nJoin an amazing team that is consistently recognized for our achievements and culture, including our most recent Forbes award of being one of America's Best Midsize Employers for 2026!\n\nPosition Summary:\n\nWe're hiring an Artificial Intelligence (AI) Engineer I to help build and maintain our metric intelligence platform: the agents, skills, and backend services that turn governed business metrics into automated analysis for teams across the company.\n\nThis position is part of the Enterprise Data Services Division--we own the company's metric definitions, the semantic layer that serves them, and an AI-powered analytics platform built on top. Metric logic lives in version-controlled code; agents and applications read from it rather than reinventing it.\n\nThis is an engineering role, not a prompt-writing role. Most of the platform's skills are deterministic Python, with AI agents orchestrating them. You'll spend more time making things correct, tested, and reliable than making them clever.\n\nGeo-Salary Information\n\nAn in-person interview may be required during the hiring process\n\nState specific pay scales for this role are as follows:\n\n$83,670.00 to $161,815.00 (NJ, NY, WA, HI, AK, MD, CT, RI, MA)\n\n$76,064 to $147,104 (NV, OR, AZ, CO, WY, TX, ND, MN, MO, IL, WI, FL, GA, MI, OH, VA, PA, DE, VT, NH, ME)\n\n$68,457 to $132,394 (UT, ID, MT, NM, SD, NE, KS, OK, IA, AR, LA, MS, AL, TN, KY, IN, SC, NC, WV)\n\nIn CA: Typical hiring range is $98,194 - $153,428\n\nThe expected base salary for this position will vary depending on a number of factors, including relevant experience, skills and location.\n\nResponsibilities\n\nEssential Job Functions:\n\nAgents and skills management\n\n• Build, test, and maintain the Python skills and AI agents that run on the platform.\n\n• Keep a clean skills catalog: versioning, documentation, ownership, and retiring skills that are no longer used.\n\n• Build evaluation and regression checks (test sets, validators, output-format rules) so agent quality is consistent from run to run.\n\n• Monitor agent usage, cost, and failures, and fix the root cause rather than the symptom.\n\nPlatform backend maintenance\n\n• Maintain the platform's agent runtime, built on a TypeScript agent framework (Mastra): agent workflows, tool definitions, memory, and model configuration.\n\n• Maintain MCP (Model Context Protocol) servers and connectors that link agents to the warehouse, semantic layer, BI tools, and other company systems.\n\n• Keep the platform's API services, scheduled jobs, and data pipelines healthy; handle framework, SDK, and model version upgrades.\n\n• Triage and resolve failed jobs, broken connectors, data-quality alerts, and user-reported issues.\n\n• Improve CI/CD, logging, and monitoring so problems surface before users find them.\n\n• Write runbooks so any teammate can operate the platform.\n\nData foundation (working knowledge)\n\n• Understand how the gold data layer and semantic models feed the platform, and make small, reviewed changes to them.\n\n• Work with the metric tree, the map of how business metrics drive each other, to connect new metrics and their relationships to the platform.\n\n• Trace a number from the platform back to its source data when something looks wrong.\n\nQualifications\n\nEducation:\n\nMinimum\n\n• Bachelor’s degree in a relevant quantitative, technical, engineering, or business-related field, or equivalent combination of education and experience.\n\nPreferred\n\n• Masters Degree in a quantitative field\n\n• CS, engineering, math, or stats degree preferred\n\nExperience:\n\nMinimum\n\n• Typically requires 2 years of relevant experience in AI native analytics\n\nPreferred\n\n• Experience with native AI implementations in Insurance industry\n\nKnowledge and Skills:\n\nProgramming\n\n• Python: writes, tests, and debugs modular code independently. Deterministic Python\n\n• TypeScript/JavaScript: can read and change an existing backend codebase. Mastra is TS-based, so this is required.\n\n• SQL: joins, aggregations, and window functions against a warehouse; can sanity-check a metric's output.\n\nLLM and agent fundamentals\n\n• Has built at least one working LLM application end to end, such as a tool-calling agent, a RAG app, or an MCP server. A shipped side project counts.\n\n• Understands prompts versus tools versus retrieval, context limits, and why agent output is nondeterministic.\n\n• Has an instinct for evaluation: tests agent output against expected answers instead of eyeballing it.\n\nEngineering hygiene\n\n• Daily use of Git and GitHub: branches, PRs, code review\n\n• Works with REST or JSON APIs and reads API documentation without direct supervision\n\nData and domain basics (concepts only)\n\n• Understands what a semantic layer, dimension, and metric are, and how they differ from raw tables\n\n• Can read a dbt model and YAML config and follow the lineage\n\nAbout the Company\n\nWhy choose a career at Mercury?\n\nAt Mercury, we have been guided by our purpose to help people reduce risk and overcome unexpected events for more than 60 years. We are one team with a common goal to help others. Everyone needs insurance and we can’t imagine a world without it.\n\nOur team will encourage you to grow, make time to have fun, and work together to make great things happen. We embrace the strengths and values of each team member. We believe in having diverse perspectives where everyone is included, to serve customers from all walks of life.\n\nWe care about our people, and we mean it. We reward our talented professionals with a competitive salary, bonus potential, and a variety of benefits to help our team members reach their health, retirement, and professional goals.\n\nLearn more about us here: https://www.mercuryinsurance.com/about/careers\n\n#LI-DS1\n\n#LI-Remote\n\nPerks and Benefits\n\nWe offer many great benefits, including:\n\n• Competitive compensation\n\n• Flexibility to work from anywhere in the United States for most positions\n\n• Paid time off (vacation time, sick time, 9 paid Company holidays, volunteer hours)\n\n• Incentive bonus programs (potential for holiday bonus, referral bonus, and performance-based bonus)\n\n• Medical, dental, vision, life, and pet insurance\n\n• 401 (k) retirement savings plan with company match\n\n• Engaging work environment\n\n• Promotional opportunities\n\n• Education assistance\n\n• Professional and personal development opportunities\n\n• Company recognition program\n\n• Health and wellbeing resources, including free mental wellbeing therapy/coaching sessions, child and eldercare resources, and more\n\nMercury Insurance is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, status as a protected veteran, or any other characteristic protected by federal, state, or local law.\n\nMercury is committed to working with and providing reasonable accommodations for qualified individuals with disabilities who need assistance with the application and/or employment consideration process. If you require an accommodation, you may contact us by sending an e-mail to recruiting@mercuryinsurance.com. Please include your name, contact information, and a description of your requested accommodation in your message.\n\nPay Range\nUSD $83,670.00 - USD $161,815.00 /Yr.",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://careers-mercuryinsurance.icims.com/jobs/7485/job",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/2026-11-19/resumes/mercury-insurance--ai-engineer-i--f981ffdc.docx",
+ "output_status": "builder/2026-11-19/status/mercury-insurance--ai-engineer-i--f981ffdc.json",
+ "output_answers": "builder/2026-11-19/answers/mercury-insurance--ai-engineer-i--f981ffdc.json",
+ "output_cover_letter": "builder/2026-11-19/cover_letters/mercury-insurance--ai-engineer-i--f981ffdc.docx",
+ "job_link": "https://careers-mercuryinsurance.icims.com/jobs/7485/job",
+ "apply_link": "https://careers-mercuryinsurance.icims.com/jobs/7485/job",
+ "company_size": "mid",
+ "company_size_basis": "61 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (61 open roles on its careers board)",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}

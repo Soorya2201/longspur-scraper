@@ -1,0 +1,227 @@
+{
+ "job_id": "biohub--research-engineer-ai--56f3ff47",
+ "date_folder": "older",
+ "key": "greenhouse:7793665",
+ "company": "Biohub",
+ "title": "Research Engineer, AI",
+ "url": "https://job-boards.greenhouse.io/biohub/jobs/7793665",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "Redwood City, CA (Hybrid)",
+  "CZ Biohub Network"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "deep learning",
+  "evaluation",
+  "gpu",
+  "llm",
+  "reinforcement learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-04-08T21:09:43Z",
+ "first_seen": "2026-10-15T23:57:31Z",
+ "job_description": "Biohub is the first large-scale initiative bringing frontier AI models, massive compute, and frontier experimental capabilities under one roof. We're building a general-purpose system to accelerate scientific discovery, integrating frontier AI models, biological foundation models, and lab capabilities, with the ultimate goal of curing disease. Our technology powers scientists around the world, translating AI capabilities into tools that accelerate research everywhere.\n\nBiohub operates one of the largest AI compute clusters dedicated to biology, spanning three frontier research institutes with some of the world's leading biologists. We're not a startup trying to find product-market fit, and we're not a pharma company optimizing a pipeline. We're building frontier AI for fundamental science, as open science, at a scale no one else is doing. This is a unique moment for scientific acceleration. The problems are among the hardest and most impactful problems you can choose to work on, and we move at a pace that meets this moment.\n\nOur research spans:\n\n• Frontier molecular modeling, from protein language models (e.g., ESM) to structure prediction (e.g., ESMFold) and beyond.\n\n• Scaled biological foundation models trained on some of the largest GPU clusters dedicated to science\n\n• Imaging foundation models trained across the world's largest microscopy datasets\n\n• Reasoning and agentic systems that connect frontier LLMs with biological foundation models\n\n• Mechanistic interpretability of biological foundation models: extracting new biological knowledge directly from model weights\n\n• Scientific data at unprecedented scale: AI systems to collect, curate, and learn from some of the richest biological datasets ever assembled\n\nJoin Our Team!\n\nAs a Research Engineer, you'll build the models and systems that define what AI can do in biology: foundation models, reasoning, reinforcement learning, and multi-agent systems at frontier scale.\n\nWhat You'll Do\n\n• Build on and advance the AI systems at the frontier of biology to accelerate science\n\n• Design novel model architectures and scale pre-training pipelines for our biology foundation models.\n\n• Build post-training systems that drive biological discovery: RL, reward modeling, reasoning, and multi-agent orchestration for long-horizon scientific tasks.\n\n• Design evaluation frameworks and AI systems with scientists across Biohub and beyond, grounded in real biological outcomes and real world impact.\n\n• Engage the wider scientific community through impactful publications, open-source releases, and collaborations worldwide.\n\nWhat You'll Bring\n\n• Significant experience building and scaling deep learning systems, ideally in research-driven environments\n\n• Strong engineering and scientific fundamentals\n\n• Comfort with ambiguity, rapid iteration, and loosely-defined research problems\n\n• Strong communication skills across technical and scientific audiences\n\nCompensation\n\nThe future anticipated Redwood City, CA, and New York City, NY base pay range for a role in this field is $214,000 to $375,000 annually. Final compensation is based on the level at which you are hired. Actual placement in range is based on job-related skills and experience, as evaluated throughout the interview process.\n\nBenefits for the Whole You\n\nWe’re thankful to have an incredible team behind our work. To honor their commitment, we offer a wide range of benefits to support the people who make all we do possible.\n\n• Provides a generous employer match on employee 401(k) contributions to support planning for the future.\n\n• Paid time off to volunteer at an organization of your choice.\n\n• Funding for select family-forming benefits.\n\n• Relocation support for employees who need assistance moving\n\nPlease note that applying to this opportunity does not guarantee that we will be in touch with you regarding our opportunities. Our recruiting team will contact you if your experience aligns with the skills we seek for future open positions. We will keep your interest on file, contact you as opportunities arise, and send you information about the exciting work we are doing at Biohub. You can opt out at any time!\n\n#LI-Hybrid",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/biohub/jobs/7793665",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you currently eligible to work in the United States of America?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now or in the future require visa sponsorship to continue working in the United States?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about our organization?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Referral",
+     "LinkedIn",
+     "Glassdoor",
+     "Social media",
+     "Events",
+     "News article",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If 'Other', please specify how you heard about our organization:",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have we met you at one of our events? If so, which one(s)?",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "Tech Talks",
+     "Sponsored Meetups",
+     "Sponsored Conferences",
+     "University Events / Career Fairs",
+     "None"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Would you like to be invited to our recruiting events and receive information about our work? You’ll have the option to opt out at any time.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Reasonable Accommodation, Data Privacy, Background Check and Artificial Intelligence Usage Notice.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes, I have read and acknowledged the Reasonable Accommodation, Data Privacy, Background Check and Artificial Intelligence Usage Notices."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 8,
+  "fetched_at": "2026-11-27T13:17:10Z"
+ },
+ "output_resume": "builder/older/resumes/biohub--research-engineer-ai--56f3ff47.docx",
+ "output_status": "builder/older/status/biohub--research-engineer-ai--56f3ff47.json",
+ "output_answers": "builder/older/answers/biohub--research-engineer-ai--56f3ff47.json",
+ "output_cover_letter": "builder/older/cover_letters/biohub--research-engineer-ai--56f3ff47.docx",
+ "job_link": "https://job-boards.greenhouse.io/biohub/jobs/7793665",
+ "apply_link": "https://job-boards.greenhouse.io/biohub/jobs/7793665",
+ "company_size": "small",
+ "company_size_basis": "17 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (17 open roles on its careers board); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Are you currently eligible to work in the United States of America?  (options: Yes | No)",
+  "[ANSWER, required] Do you now or in the future require visa sponsorship to continue working in the United States?  (options: Yes | No)",
+  "[ANSWER, required] How did you hear about our organization?  (options: Referral | LinkedIn | Glassdoor | Social media | Events | News article | Other)",
+  "[ANSWER, optional] If 'Other', please specify how you heard about our organization:",
+  "[ANSWER, required] Have we met you at one of our events? If so, which one(s)?  (options: Tech Talks | Sponsored Meetups | Sponsored Conferences | University Events / Career Fairs | None)",
+  "[ANSWER, required] Would you like to be invited to our recruiting events and receive information about our work? You’ll have the option to opt out at any time.  (options: Yes | No)",
+  "[ANSWER, required] Reasonable Accommodation, Data Privacy, Background Check and Artificial Intelligence Usage Notice.  (options: Yes, I have read and acknowledged the Reasonable Accommodation, Data Privacy, Background Check and Artificial Intelligence Usage Notices.)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
+ ]
+}

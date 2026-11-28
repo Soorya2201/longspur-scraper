@@ -1,0 +1,224 @@
+{
+ "job_id": "lexington-medical-inc--embedded-software-engineer--a5bb8497",
+ "date_folder": "older",
+ "key": "greenhouse:5419363008",
+ "company": "Lexington Medical, Inc.",
+ "title": "Embedded Software Engineer",
+ "url": "https://job-boards.greenhouse.io/lexingtonmedical/jobs/5419363008",
+ "job_status": "open",
+ "section": "masters",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "Bedford, MA"
+ ],
+ "location_tier": "us_pay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "• One or more years of relevant experience, including internships or co-ops with substant",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "c",
+  "c++",
+  "embedded",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-09-09T14:21:20Z",
+ "first_seen": "2026-11-04T01:22:27Z",
+ "job_description": "As an Embedded Software Engineer at Lexington Medical, you will write and debug the firmware that drives a surgical stapler, C and C++ on ARM Cortex-M microcontrollers controlling the motors, sensors, and mechanisms inside the device. This is an early-career role for an engineer who has already done real embedded work in an internship or co-op and wants to keep building hardware-driven products rather than move away from the hardware. Because the electrical and mechanical engineers who designed the board and the mechanism sit in the same building in Bedford, you debug at the bench with the people who can change either one.\n\nAbout Lexington Medical\n\nLexington Medical is a medical device company designing and manufacturing surgical stapling technology at our headquarters in Bedford, Massachusetts, just outside Boston. Our AEON™ Endostapler is an FDA-cleared, minimally invasive surgical stapler used in operating rooms around the world. With engineering, manufacturing, and quality working closely together, engineers stay close to the product and see their work move from an idea through prototyping, testing, manufacturing, and ultimately into the operating room.\n\nAbout the Role\n\nAs an Embedded Software Engineer at Lexington Medical, you will contribute to the development, testing, and integration of embedded firmware in the AEON™ surgical stapling platform and the products behind it. You will implement and debug low-level drivers and communication interfaces (SPI, I2C, CAN, UART, USB) as well as the application logic that commands and monitors electromechanical subsystems, then take that firmware to the bench and prove it works against real hardware. You will work day to day with embedded, electrical, mechanical, and systems engineers, particularly during hardware bring-up, when firmware, board, and mechanism all meet for the first time.\n\nYou will also learn how software gets built for a Class II medical device. That means writing code that can be reviewed and traced, documenting requirements, design decisions, and test results to satisfy FDA design controls and IEC 62304, and supporting verification and validation through bench and system-level testing. Our teams are small, so you will own real modules early and have direct access to the engineers making the design decisions around them.\n\nResponsibilities\n\n• Design, implement, and test embedded firmware running on ARM Cortex-M or equivalent microcontroller-based systems in C and C++.\n\n• Develop and integrate low-level drivers and communication interfaces, including SPI, I2C, CAN, UART, and USB.\n\n• Build and debug the application-layer logic that controls and monitors electromechanical systems, including motor control and sensor feedback.\n\n• Work with electrical and mechanical engineers on hardware bring-up, debugging, and system integration, confirming that firmware interacts correctly with motors, sensors, and physical mechanisms.\n\n• Debug at the bench using oscilloscopes, logic analyzers, and JTAG or SWD hardware debuggers, and isolate whether a failure is in firmware, hardware, or the mechanism.\n\n• Participate in code reviews and design discussions, and apply the modular, maintainable firmware patterns the team uses.\n\n• Support verification and validation activities through bench testing and system-level testing.\n\n• Document software requirements, design decisions, and test results in alignment with FDA design controls and IEC 62304 expectations.\n\n• Contribute to firmware quality, reliability, and traceability as the platform matures.\n\nQualifications\n\n• Bachelor's or Master's degree in Computer Science, Electrical Engineering, Computer Engineering, Robotics, or a related discipline.\n\n• One or more years of relevant experience, including internships or co-ops with substantial hands-on embedded or hardware-focused work.\n\n• Experience writing and debugging embedded C or C++.\n\n• Comfortable working with microcontrollers, hardware-level debugging tools, and lab equipment.\n\n• Exposure to real-time or bare-metal embedded systems.\n\n• Familiarity with communication protocols such as SPI, I2C, UART, or CAN.\n\n• Hands-on experience with robotics, motor control, sensors, or electromechanical systems, through internships, academic projects, or personal projects.\n\n• Experience with an RTOS such as FreeRTOS, or with writing firmware under IEC 62304 or FDA design controls, is a plus.\n\nWhat Success Looks Like\n\n• Within your first three to six months, you own a driver or firmware module end to end, from implementation through bench verification, and the team trusts your test results.\n\n• By one year, you can take a new board revision from power-on to working firmware, and you catch real problems in other engineers’ code reviews.\n\n• The engineers who work alongside you can pick up your firmware and your documentation without asking you what it does.\n\nLocation & Work Arrangement\n\nThis position is based at our headquarters in Bedford, Massachusetts, in the Greater Boston area, and is an on-site role.\n\nVisit our Candidate Journey page to learn what to expect from our hiring process.\n\nSalary Range\n\n$80,000—$110,000 USD",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/lexingtonmedical/jobs/5419363008",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you authorized to work in the US?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "At any time, now or in the future, will you require visa sponsorship to work in the US?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What degree are you currently pursuing or have completed, and in what field. Include graduation month and year.",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What was the range of your undergraduate GPA, based on 4.0 scale?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "3.9 or above",
+     "3.6-3.8",
+     "Below 3.6"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 5,
+  "fetched_at": "2026-11-25T10:40:18Z"
+ },
+ "output_resume": "builder/older/resumes/lexington-medical-inc--embedded-software-engineer--a5bb8497.docx",
+ "output_status": "builder/older/status/lexington-medical-inc--embedded-software-engineer--a5bb8497.json",
+ "output_answers": "builder/older/answers/lexington-medical-inc--embedded-software-engineer--a5bb8497.json",
+ "output_cover_letter": "builder/older/cover_letters/lexington-medical-inc--embedded-software-engineer--a5bb8497.docx",
+ "job_link": "https://job-boards.greenhouse.io/lexingtonmedical/jobs/5419363008",
+ "apply_link": "https://job-boards.greenhouse.io/lexingtonmedical/jobs/5419363008",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Are you authorized to work in the US?  (options: Yes | No)",
+  "[ANSWER, required] At any time, now or in the future, will you require visa sponsorship to work in the US?  (options: Yes | No)",
+  "[ANSWER, required] What degree are you currently pursuing or have completed, and in what field. Include graduation month and year.",
+  "[ANSWER, required] What was the range of your undergraduate GPA, based on 4.0 scale?  (options: 3.9 or above | 3.6-3.8 | Below 3.6)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, optional] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

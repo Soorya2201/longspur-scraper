@@ -1,0 +1,4973 @@
+# Companies Longspur crawls directly. Add one entry per company.
+#
+#   ats: greenhouse | lever | ashby | smartrecruiters   -> id = the board slug from the careers URL
+#        workday   -> host / tenant / site from https://<host>/<site> (e.g. nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite)
+#        microsoft | google | apple | amazon | tiktok     -> custom crawlers for those career sites
+#        jsonld    -> any other site: list_urls + link_pattern (reads schema.org JobPosting on each job page)
+#        simplify  -> the SimplifyJobs New-Grad feed (keeps coverage for companies not listed here)
+#   enabled: false  -> keep the entry but skip it
+#   priority: true  -> 🎯 priority company: crawled first and listed first in every README section
+#                      (data/companies_of_interest.txt is the human-readable version of this list)
+#
+# Every greenhouse/lever/ashby/workday entry below was verified live on 2026-10-05: the board responded
+# and the board name / job content matched the company. Known look-alike boards that were ruled out:
+# greenhouse/archer (a vet clinic), greenhouse/figure (Figure Lending), greenhouse/tubi, lever/linkedin, warp (two different companies).
+
+# --- Feed -------------------------------------------------------------------
+- name: a16z speedrun talent network
+  ats: speedrun
+  priority: true
+  # Firecrawl plan: 1,000 credits a billing period, paced by firecrawl.py so all of them get spent, evenly:
+  # a refresh at least every 24h, earlier (but not before min_hours) when the day's share has room.
+  every_hours: 24
+  min_hours: 6
+  detail_budget: 10
+  queries: [new grad, early career, entry level]
+- name: Simplify New-Grad feed
+  ats: simplify
+
+# === 🎯 PRIORITY COMPANIES (your list + AI Infra Summit 2026) ===============
+- name: AllSpice
+  ats: ashby
+  id: allspice
+  priority: true
+- name: Abridge
+  ats: ashby
+  id: abridge
+  priority: true
+- name: Accenture
+  ats: workday
+  host: accenture.wd103.myworkdayjobs.com
+  tenant: accenture
+  site: AccentureCareers
+  priority: true
+- name: Airbnb
+  ats: greenhouse
+  id: airbnb
+  priority: true
+- name: Amazon
+  ats: amazon
+  max_results: 5000
+  priority: true
+- name: Ambarella
+  ats: workday
+  host: ambarella.wd108.myworkdayjobs.com
+  tenant: ambarella
+  site: Ambarella
+  priority: true
+- name: AMD
+  ats: jibe
+  host: careers.amd.com
+  locations:
+  - California
+  - Texas
+  job_url: https://careers.amd.com/careers-home/jobs/{slug}
+  priority: true
+- name: Anthropic
+  ats: greenhouse
+  id: anthropic
+  priority: true
+- name: Apple
+  ats: apple
+  # The whole US list (~4,400 roles, ~220 pages); the location filter keeps CA / TX. Regional slugs
+  # such as santa-clara-valley-cupertino-SCV only cover a small subset of Cupertino roles.
+  max_pages: 260
+  locations:
+  - united-states-USA
+  priority: true
+- name: Applied Intuition
+  ats: ashby
+  id: applied
+  priority: true
+- name: AppLovin
+  ats: greenhouse
+  id: applovin
+  priority: true
+- name: Arista Networks
+  ats: smartrecruiters
+  id: aristanetworks
+  priority: true
+- name: Astera Labs
+  ats: greenhouse
+  id: asteralabs
+  priority: true
+- name: AT&T
+  ats: workday
+  host: att.wd1.myworkdayjobs.com
+  tenant: att
+  site: ATTGeneral
+  priority: true
+- name: AT&T (college)
+  ats: workday
+  host: att.wd1.myworkdayjobs.com
+  tenant: att
+  site: ATTcollege
+  priority: true
+- name: Atoms
+  ats: greenhouse
+  id: atoms
+  priority: true
+- name: Axelera AI
+  ats: ashby
+  id: axelera
+  priority: true
+- name: Axiado
+  ats: smartrecruiters
+  id: axiado
+  priority: true
+- name: Azul
+  ats: lever
+  id: azul
+  priority: true
+- name: Backblaze
+  ats: greenhouse
+  id: backblaze
+  priority: true
+- name: Baya Systems
+  ats: greenhouse
+  id: bayasystems
+  priority: true
+- name: Bedrock Robotics
+  ats: ashby
+  id: bedrock-robotics
+  priority: true
+- name: Booz Allen Hamilton
+  ats: workday
+  host: bah.wd1.myworkdayjobs.com
+  tenant: bah
+  site: BAH_Jobs
+  priority: true
+- name: Brex
+  ats: greenhouse
+  id: brex
+  priority: true
+- name: Cadence
+  ats: workday
+  host: cadence.wd1.myworkdayjobs.com
+  tenant: cadence
+  site: External_Careers
+  priority: true
+- name: Cerebras
+  ats: ashby
+  id: cerebras
+  priority: true
+- name: Checkr
+  ats: greenhouse
+  id: checkr
+  priority: true
+- name: Ciena
+  ats: workday
+  host: ciena.wd5.myworkdayjobs.com
+  tenant: ciena
+  site: Careers
+  priority: true
+- name: CIQ
+  ats: greenhouse
+  id: ciq
+  priority: true
+- name: Clockwork.io
+  ats: greenhouse
+  id: clockworksystems
+  priority: true
+- name: Cloudflare
+  ats: greenhouse
+  id: cloudflare
+  priority: true
+- name: Cockroach Labs
+  ats: greenhouse
+  id: cockroachlabs
+  priority: true
+- name: Coder
+  ats: ashby
+  id: coder
+  priority: true
+- name: Cognition
+  ats: ashby
+  id: cognition
+  priority: true
+- name: Cohere
+  ats: ashby
+  id: cohere
+  priority: true
+- name: Cornelis Networks
+  ats: bamboohr
+  id: cornelisnetworks
+  priority: true
+- name: Crusoe
+  ats: ashby
+  id: crusoe
+  priority: true
+- name: Cursor (Anysphere)
+  ats: ashby
+  id: cursor
+  priority: true
+- name: d-Matrix
+  ats: ashby
+  id: d-matrix
+  priority: true
+- name: Databricks
+  ats: greenhouse
+  id: databricks
+  priority: true
+- name: Datadog
+  ats: greenhouse
+  id: datadog
+  priority: true
+- name: Delos Data
+  ats: ashby
+  id: delos-data
+  priority: true
+- name: EdgeCortix
+  ats: bamboohr
+  id: edgecortix
+  priority: true
+- name: ElevenLabs
+  ats: ashby
+  id: elevenlabs
+  priority: true
+- name: Equinix
+  ats: workday
+  host: equinix.wd1.myworkdayjobs.com
+  tenant: equinix
+  site: External
+  priority: true
+- name: Etched
+  ats: ashby
+  id: etched
+  priority: true
+- name: Faire
+  ats: greenhouse
+  id: faire
+  priority: true
+- name: Fiddler AI
+  ats: ashby
+  id: fiddler-ai
+  priority: true
+- name: Figma
+  ats: greenhouse
+  id: figma
+  priority: true
+- name: FuriosaAI
+  ats: greenhouse
+  id: furiosaai
+  priority: true
+- name: General Motors
+  ats: workday
+  host: generalmotors.wd5.myworkdayjobs.com
+  tenant: generalmotors
+  site: Careers_GM
+  priority: true
+- name: Generalist AI
+  ats: ashby
+  id: generalist
+  priority: true
+- name: Glean
+  ats: greenhouse
+  id: gleanwork
+  priority: true
+- name: Google
+  ats: google
+  location:
+  - California, USA
+  - Texas, USA
+  levels:
+  - EARLY
+  - MID
+  max_pages: 120
+  priority: true
+- name: GridCARE
+  ats: ashby
+  id: gridcare
+  priority: true
+- name: Harvey
+  ats: ashby
+  id: harvey
+  priority: true
+- name: Hebbia
+  ats: ashby
+  id: hebbia-ai
+  priority: true
+- name: HeyGen
+  ats: greenhouse
+  id: heygen
+  priority: true
+- name: HPE
+  ats: workday
+  host: hpe.wd5.myworkdayjobs.com
+  tenant: hpe
+  site: Jobsathpe
+  priority: true
+- name: Imbue
+  ats: greenhouse
+  id: imbue
+  priority: true
+- name: Intel
+  ats: workday
+  host: intel.wd1.myworkdayjobs.com
+  tenant: intel
+  site: External
+  priority: true
+- name: Johnson Controls
+  ats: workday
+  host: jci.wd5.myworkdayjobs.com
+  tenant: jci
+  site: JCI
+  priority: true
+- name: JPMorgan Chase
+  ats: oracle
+  host: jpmc.fa.oraclecloud.com
+  site: CX_1001
+  job_url: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/{id}
+  priority: true
+- name: Kentik
+  ats: greenhouse
+  id: kentik
+  priority: true
+- name: Keysight
+  ats: jibe
+  host: jobs.keysight.com
+  job_url: https://jobs.keysight.com/jobs/{slug}
+  priority: true
+- name: Lambda
+  ats: ashby
+  id: lambda
+  priority: true
+- name: Lightfield
+  ats: ashby
+  id: lightfield
+  priority: true
+- name: Lightmatter
+  ats: greenhouse
+  id: lightmatter
+  priority: true
+- name: Liquid AI
+  ats: ashby
+  id: liquid-ai
+  priority: true
+- name: Luma AI
+  ats: ashby
+  id: lumaai
+  priority: true
+- name: Make Rain
+  ats: lever
+  id: make-rain
+  priority: true
+- name: Marvell
+  ats: workday
+  host: marvell.wd1.myworkdayjobs.com
+  tenant: marvell
+  site: MarvellCareers
+  priority: true
+- name: Mercor
+  ats: ashby
+  id: mercor
+  priority: true
+- name: Meshy
+  ats: ashby
+  id: meshy
+  priority: true
+- name: Meta
+  ats: firecrawl
+  list_urls:
+  # Each search page lists only ~10 jobs, so targeted searches; Simplify also carries Meta's new-grad roles.
+  - https://www.metacareers.com/jobsearch?q=university%20grad&offices[0]=Menlo%20Park%2C%20CA&offices[1]=Sunnyvale%2C%20CA&offices[2]=Burlingame%2C%20CA&offices[3]=San%20Francisco%2C%20CA&roles[0]=Full%20time%20employment
+  - https://www.metacareers.com/jobsearch?q=machine%20learning&offices[0]=Menlo%20Park%2C%20CA&offices[1]=Sunnyvale%2C%20CA&offices[2]=Burlingame%2C%20CA&offices[3]=San%20Francisco%2C%20CA&roles[0]=Full%20time%20employment
+  link_pattern: /profile/job_details/\d+$
+  every_hours: 24
+  min_hours: 6
+  detail_budget: 6
+  priority: true
+- name: Micas Networks
+  ats: greenhouse
+  id: micasnetworks
+  priority: true
+- name: Micron
+  ats: workday
+  host: micron.wd1.myworkdayjobs.com
+  tenant: micron
+  site: External
+  priority: true
+- name: Microsoft
+  ats: microsoft
+  host: apply.careers.microsoft.com
+  domain: microsoft.com
+  locations:
+  - California
+  - Texas
+  priority: true
+- name: MinIO
+  ats: greenhouse
+  id: minio
+  priority: true
+- name: Mirantis
+  ats: smartrecruiters
+  id: mirantis
+  priority: true
+- name: Mission Critical Group
+  ats: smartrecruiters
+  id: missioncriticalgroup
+  priority: true
+- name: Mistral AI
+  ats: ashby
+  id: mistral.ai
+  priority: true
+- name: Multiverse Computing
+  ats: teamtailor
+  host: multiversecomputing.teamtailor.com
+  priority: true
+- name: Netflix
+  ats: eightfold
+  host: explore.jobs.netflix.net
+  domain: netflix.com
+  location: California
+  priority: true
+- name: Nokia
+  ats: oracle
+  host: fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com
+  site: CX_1
+  job_url: https://jobs.nokia.com/en/sites/CX_1/job/{id}
+  priority: true
+- name: Nuro
+  ats: greenhouse
+  id: nuro
+  priority: true
+- name: NVIDIA
+  ats: workday
+  host: nvidia.wd5.myworkdayjobs.com
+  tenant: nvidia
+  site: NVIDIAExternalCareerSite
+  priority: true
+- name: NXP Semiconductors
+  ats: workday
+  host: nxp.wd3.myworkdayjobs.com
+  tenant: nxp
+  site: careers
+  priority: true
+- name: OpenAI
+  ats: ashby
+  id: openai
+  priority: true
+- name: Options Technology
+  ats: ashby
+  id: options-it
+  priority: true
+- name: Oracle
+  ats: oracle
+  host: eeho.fa.us2.oraclecloud.com
+  site: CX_45001
+  job_url: https://careers.oracle.com/en/sites/jobsearch/job/{id}
+  priority: true
+- name: Palantir
+  ats: lever
+  id: palantir
+  priority: true
+- name: Path Robotics
+  ats: greenhouse
+  id: pathrobotics
+  priority: true
+- name: Perplexity
+  ats: ashby
+  id: perplexity
+  priority: true
+- name: Positron AI
+  ats: rippling
+  id: positron
+  priority: true
+- name: Pure Storage (Everpure)
+  ats: greenhouse
+  id: purestorage
+  priority: true
+- name: PwC
+  ats: workday
+  host: pwc.wd3.myworkdayjobs.com
+  tenant: pwc
+  site: US_Experienced_Careers
+  priority: true
+- name: PwC (entry level)
+  ats: workday
+  host: pwc.wd3.myworkdayjobs.com
+  tenant: pwc
+  site: US_Entry_Level_Careers
+  priority: true
+- name: Quadric
+  ats: ashby
+  id: quadric
+  priority: true
+- name: Qualcomm
+  ats: pcsx
+  host: careers.qualcomm.com
+  domain: qualcomm.com
+  locations:
+  - California
+  - Texas
+  priority: true
+- name: Ramp
+  ats: ashby
+  id: ramp
+  priority: true
+- name: Red Hat
+  ats: workday
+  host: redhat.wd5.myworkdayjobs.com
+  tenant: redhat
+  site: jobs
+  priority: true
+- name: Replit
+  ats: ashby
+  id: replit
+  priority: true
+- name: Rivian and VW Group Technology
+  ats: ashby
+  id: rivianvw.tech
+  priority: true
+- name: RunPod
+  ats: ashby
+  id: runpod
+  priority: true
+- name: Salesforce
+  ats: workday
+  host: salesforce.wd12.myworkdayjobs.com
+  tenant: salesforce
+  site: External_Career_Site
+  priority: true
+- name: Salience Labs
+  ats: ashby
+  id: salience-labs
+  priority: true
+- name: SambaNova
+  ats: greenhouse
+  id: sambanovasystems
+  priority: true
+- name: Samsung
+  ats: workday
+  host: sec.wd3.myworkdayjobs.com
+  tenant: sec
+  site: Samsung_Careers
+  priority: true
+- name: Samsung Semiconductor
+  ats: greenhouse
+  id: samsungsemiconductor
+  priority: true
+- name: Scale AI
+  ats: greenhouse
+  id: scaleai
+  priority: true
+- name: Scality
+  ats: lever
+  id: scality
+  priority: true
+- name: Sierra
+  ats: ashby
+  id: sierra
+  priority: true
+- name: SiFive
+  ats: workday
+  host: sifive.wd1.myworkdayjobs.com
+  tenant: sifive
+  site: sifivecareers
+  priority: true
+- name: Similarweb
+  ats: greenhouse
+  id: similarweb
+  priority: true
+- name: Snowflake
+  ats: ashby
+  id: snowflake
+  priority: true
+- name: Solidigm
+  ats: smartrecruiters
+  id: solidigm
+  priority: true
+- name: Spectro Cloud   # moved from Teamtailor to Rippling (2026-11-27)
+  ats: rippling
+  id: spectrocloud
+  priority: true
+- name: STACK Infrastructure
+  ats: workday
+  host: stackinfra.wd108.myworkdayjobs.com
+  tenant: stackinfra
+  site: STACK_AMER
+  priority: true
+- name: Stripe
+  ats: greenhouse
+  id: stripe
+  priority: true
+- name: Teleport
+  ats: ashby
+  id: goteleport
+  priority: true
+- name: Tensordyne
+  ats: greenhouse
+  id: tensordyne
+  priority: true
+- name: Tenstorrent
+  ats: greenhouse
+  id: tenstorrent
+  priority: true
+- name: Tesla
+  ats: firecrawl
+  # The unfiltered search shows only the newest ~80 of Tesla's US jobs (mostly technicians and sales);
+  # keyword searches return ~80 engineering roles each, and the URL slug screens out senior/intern ones for free.
+  list_urls:
+  - https://www.tesla.com/careers/search/?query=software%20engineer&site=US
+  - https://www.tesla.com/careers/search/?query=machine%20learning&site=US
+  link_pattern: /careers/search/job/[a-z0-9-]+-\d+$
+  every_hours: 24
+  min_hours: 6
+  detail_budget: 8
+  priority: true
+- name: Together AI
+  ats: greenhouse
+  id: togetherai
+  priority: true
+- name: TransGrid Energy
+  ats: ashby
+  id: transgrid-energy
+  priority: true
+- name: Twitch
+  ats: greenhouse
+  id: twitch
+  priority: true
+- name: Upscale AI
+  ats: lever
+  id: upscale-ai
+  priority: true
+- name: Vapi
+  ats: ashby
+  id: vapi
+  priority: true
+- name: vCluster
+  ats: ashby
+  id: vclusterlabs
+  priority: true
+- name: Verda (DataCrunch)
+  ats: teamtailor
+  host: jobs.verda.com
+  priority: true
+- name: VIAVI Solutions
+  ats: workday
+  host: viavisolutions.wd1.myworkdayjobs.com
+  tenant: viavisolutions
+  site: careers
+  priority: true
+- name: Viridien
+  ats: workday
+  host: cgg.wd103.myworkdayjobs.com
+  tenant: cgg
+  site: ViridienCareers
+  priority: true
+- name: Waymo
+  ats: greenhouse
+  id: waymo
+  priority: true
+- name: Weaviate
+  ats: ashby
+  id: weaviate
+  priority: true
+- name: Western Digital
+  ats: smartrecruiters
+  id: WesternDigital
+  priority: true
+- name: Zoox
+  ats: lever
+  id: zoox
+  priority: true
+
+# === Other companies ==========================================================
+- name: Applied Materials
+  ats: workday
+  host: amat.wd1.myworkdayjobs.com
+  tenant: amat
+  site: External
+- name: Adobe
+  ats: workday
+  host: adobe.wd5.myworkdayjobs.com
+  tenant: adobe
+  site: external_experienced
+- name: Affirm
+  ats: greenhouse
+  id: affirm
+- name: Airtable
+  ats: greenhouse
+  id: airtable
+- name: Alchemy
+  ats: ashby
+  id: alchemy
+- name: Ambience
+  ats: ashby
+  id: ambiencehealthcare
+- name: Analog Devices
+  ats: workday
+  host: analogdevices.wd1.myworkdayjobs.com
+  tenant: analogdevices
+  site: External
+- name: Anduril
+  ats: greenhouse
+  id: andurilindustries
+- name: Anyscale
+  ats: ashby
+  id: anyscale
+- name: Arize
+  ats: greenhouse
+  id: arizeai
+- name: Asana
+  ats: greenhouse
+  id: asana
+- name: Autodesk
+  ats: workday
+  host: autodesk.wd1.myworkdayjobs.com
+  tenant: autodesk
+  site: Ext
+- name: Baseten
+  ats: ashby
+  id: baseten
+- name: Benchling
+  ats: ashby
+  id: benchling
+- name: Bland AI
+  ats: ashby
+  id: bland
+- name: Block
+  ats: greenhouse
+  id: block
+- name: Boeing
+  ats: workday
+  host: boeing.wd1.myworkdayjobs.com
+  tenant: boeing
+  site: EXTERNAL_CAREERS
+- name: Broadcom
+  ats: workday
+  host: broadcom.wd1.myworkdayjobs.com
+  tenant: broadcom
+  site: External_Career
+- name: Calm
+  ats: greenhouse
+  id: calm
+- name: Capital One
+  ats: workday
+  host: capitalone.wd12.myworkdayjobs.com
+  tenant: capitalone
+  site: Capital_One
+- name: Carta
+  ats: greenhouse
+  id: carta
+- name: Character AI
+  ats: ashby
+  id: character
+- name: Chevron
+  ats: workday
+  host: chevron.wd5.myworkdayjobs.com
+  tenant: chevron
+  site: jobs
+- name: Chime
+  ats: greenhouse
+  id: chime
+- name: Chroma
+  ats: ashby
+  id: trychroma
+- name: Cisco
+  ats: workday
+  host: cisco.wd5.myworkdayjobs.com
+  tenant: cisco
+  site: Cisco_Careers
+- name: Coinbase
+  ats: greenhouse
+  id: coinbase
+- name: Confluent
+  ats: ashby
+  id: confluent
+  enabled: false   # 2026-11-24: board empty; careers.confluent.io now redirects to IBM careers (covered by the IBM crawler)
+- name: Cresta
+  ats: greenhouse
+  id: cresta
+- name: Decagon
+  ats: ashby
+  id: decagon
+- name: Discord
+  ats: greenhouse
+  id: discord
+- name: Disney
+  ats: workday
+  host: disney.wd5.myworkdayjobs.com
+  tenant: disney
+  site: disneycareer
+- name: DoorDash
+  ats: greenhouse
+  id: doordashusa
+- name: Dropbox
+  ats: greenhouse
+  id: dropbox
+- name: eBay
+  ats: workday
+  host: ebay.wd5.myworkdayjobs.com
+  tenant: ebay
+  site: apply
+- name: Elastic
+  ats: greenhouse
+  id: elastic
+- name: Ema
+  ats: ashby
+  id: ema
+- name: Expedia
+  ats: workday
+  host: expedia.wd108.myworkdayjobs.com
+  tenant: expedia
+  site: search
+- name: Figure AI
+  ats: greenhouse
+  id: figureai
+- name: Fireworks AI
+  ats: ashby
+  id: fireworks
+- name: Fivetran
+  ats: greenhouse
+  id: fivetran
+- name: Flexport
+  ats: greenhouse
+  id: flexport
+- name: Genentech
+  ats: workday
+  host: roche.wd3.myworkdayjobs.com
+  tenant: roche
+  site: roche-ext
+- name: Gilead
+  ats: workday
+  host: gilead.wd1.myworkdayjobs.com
+  tenant: gilead
+  site: gileadcareers
+- name: GitLab
+  ats: greenhouse
+  id: gitlab
+- name: Graphcore
+  ats: greenhouse
+  id: graphcore
+- name: Gusto
+  ats: greenhouse
+  id: gusto
+- name: Headway
+  ats: ashby
+  id: headway
+- name: Hightouch
+  ats: ashby
+  id: hightouch
+- name: HP
+  ats: workday
+  host: hp.wd5.myworkdayjobs.com
+  tenant: hp
+  site: ExternalCareerSite
+- name: Ideogram
+  ats: ashby
+  id: ideogram
+- name: Illumina
+  ats: workday
+  host: illumina.wd1.myworkdayjobs.com
+  tenant: illumina
+  site: illumina-careers
+- name: Instacart
+  ats: greenhouse
+  id: instacart
+- name: KLA
+  ats: workday
+  host: kla.wd1.myworkdayjobs.com
+  tenant: kla
+  site: Search
+- name: Kodiak
+  ats: greenhouse
+  id: kodiak
+- name: Labelbox
+  ats: greenhouse
+  id: labelbox
+- name: LangChain
+  ats: ashby
+  id: langchain
+- name: Lattice
+  ats: greenhouse
+  id: lattice
+- name: Linear
+  ats: ashby
+  id: linear
+- name: Lucid Motors
+  ats: greenhouse
+  id: lucidmotors
+- name: Lyft
+  ats: greenhouse
+  id: lyft
+- name: Mastercard
+  ats: workday
+  host: mastercard.wd1.myworkdayjobs.com
+  tenant: mastercard
+  site: CorporateCareers
+- name: May Mobility
+  ats: greenhouse
+  id: maymobility
+- name: Mercury
+  ats: greenhouse
+  id: mercury
+- name: Modal
+  ats: ashby
+  id: modal
+- name: MongoDB
+  ats: greenhouse
+  id: mongodb
+- name: Motional
+  ats: greenhouse
+  id: motional
+- name: Motorola Solutions
+  ats: workday
+  host: motorolasolutions.wd5.myworkdayjobs.com
+  tenant: motorolasolutions
+  site: Careers
+- name: Navan
+  ats: greenhouse
+  id: tripactions
+- name: Neuralink
+  ats: greenhouse
+  id: neuralink
+- name: Nextdoor
+  ats: greenhouse
+  id: nextdoor
+- name: Northrop Grumman
+  ats: workday
+  host: ngc.wd1.myworkdayjobs.com
+  tenant: ngc
+  site: Northrop_Grumman_External_Site
+- name: Notion
+  ats: ashby
+  id: notion
+- name: Observe AI
+  ats: greenhouse
+  id: observeai
+- name: Okta
+  ats: greenhouse
+  id: okta
+- name: OpenSea
+  ats: ashby
+  id: opensea
+- name: PayPal
+  ats: workday
+  host: paypal.wd1.myworkdayjobs.com
+  tenant: paypal
+  site: jobs
+- name: Peloton
+  ats: greenhouse
+  id: peloton
+- name: Physical Intelligence
+  ats: ashby
+  id: physicalintelligence
+- name: Pika
+  ats: ashby
+  id: pika
+- name: Pinecone
+  ats: ashby
+  id: pinecone
+- name: Pinterest
+  ats: greenhouse
+  id: pinterest
+- name: Plaid
+  ats: ashby
+  id: plaid
+- name: Poolside
+  ats: ashby
+  id: poolside
+- name: PostHog
+  ats: ashby
+  id: posthog
+- name: Quora
+  ats: ashby
+  id: quora
+- name: Rad AI
+  ats: ashby
+  id: radai
+- name: Rain AI
+  ats: ashby
+  id: rain
+- name: Reddit
+  ats: greenhouse
+  id: reddit
+- name: Reflection AI
+  ats: ashby
+  id: reflectionai
+- name: Ripple
+  ats: greenhouse
+  id: ripple
+- name: Robinhood
+  ats: greenhouse
+  id: robinhood
+- name: Roblox
+  ats: greenhouse
+  id: roblox
+- name: Rubrik
+  ats: greenhouse
+  id: rubrik
+- name: Runway
+  ats: ashby
+  id: runway
+- name: Samsara
+  ats: greenhouse
+  id: samsara
+- name: Saronic
+  ats: ashby
+  id: saronic
+- name: ServiceNow
+  ats: smartrecruiters
+  id: ServiceNow
+- name: Sesame
+  ats: ashby
+  id: sesame
+- name: Shield AI
+  ats: ashby
+  id: shield        # moved from Lever (0 postings) to Ashby, 681 postings on 2026-11-24
+- name: Skydio
+  ats: ashby
+  id: skydio
+- name: Snap
+  ats: workday
+  host: snapchat.wd1.myworkdayjobs.com
+  tenant: snapchat
+  site: snap
+- name: Snorkel AI
+  ats: greenhouse
+  id: snorkelai
+  priority: true
+- name: SoFi
+  ats: greenhouse
+  id: sofi
+- name: Sony
+  ats: workday
+  host: sonyglobal.wd1.myworkdayjobs.com
+  tenant: sonyglobal
+  site: SonyGlobalCareers
+- name: SpaceX
+  ats: greenhouse
+  id: spacex
+- name: Strava
+  ats: ashby
+  id: strava
+- name: Suno
+  ats: ashby
+  id: suno
+- name: Supabase
+  ats: ashby
+  id: supabase
+- name: Synthesia
+  ats: ashby
+  id: synthesia
+  priority: true
+- name: Temporal
+  ats: ashby
+  id: temporal
+- name: Tensorwave
+  ats: ashby
+  id: tensorwave
+- name: Thermo Fisher
+  ats: workday
+  host: thermofisher.wd5.myworkdayjobs.com
+  tenant: thermofisher
+  site: ThermoFisherCareers
+- name: Thinking Machines
+  ats: ashby
+  id: thinkingmachines
+- name: TikTok
+  ats: tiktok
+  enabled: false   # excluded by request (also listed in profile.yaml exclude_companies)
+  location_codes:
+  - CT_1103355
+  - CT_75
+  - CT_94
+- name: Twilio
+  ats: greenhouse
+  id: twilio
+- name: Typeface
+  ats: greenhouse
+  id: typeface
+- name: Unstructured
+  ats: ashby
+  id: unstructured
+- name: Vanta
+  ats: ashby
+  id: vanta
+- name: Vercel
+  ats: greenhouse
+  id: vercel
+- name: Verkada
+  ats: greenhouse
+  id: verkada
+- name: Visa
+  ats: workday
+  host: visa.wd5.myworkdayjobs.com
+  tenant: visa
+  site: Visa
+- name: Wayve
+  ats: ashby
+  id: wayve
+- name: Wealthfront
+  ats: lever
+  id: wealthfront
+- name: Workday
+  ats: workday
+  host: workday.wd5.myworkdayjobs.com
+  tenant: workday
+  site: Workday
+- name: World Labs
+  ats: ashby
+  id: worldlabs
+- name: Writer
+  ats: ashby
+  id: writer
+- name: xAI (SpaceX AI)
+  ats: greenhouse
+  id: xai
+- name: Zip
+  ats: ashby
+  id: zip
+- name: Zipline
+  ats: greenhouse
+  id: flyzipline
+- name: Zoom
+  ats: workday
+  host: zoom.wd5.myworkdayjobs.com
+  tenant: zoom
+  site: Zoom
+
+# === Added from docs/COVERAGE.md (seen only through feeds; verified live 2026-10-09) =======
+- name: AeroVironment
+  ats: workday
+  host: avav.wd1.myworkdayjobs.com
+  tenant: avav
+  site: avav
+- name: Astranis
+  ats: greenhouse
+  id: astranis
+- name: Axos Bank
+  ats: workday
+  host: axos.wd5.myworkdayjobs.com
+  tenant: axos
+  site: Axos
+- name: Cadence (new-grad site)
+  ats: workday
+  host: cadence.wd1.myworkdayjobs.com
+  tenant: cadence
+  site: University_Talent_NCG
+- name: Chalk
+  ats: ashby
+  id: chalk
+- name: CHAOS Industries
+  ats: greenhouse
+  id: chaosindustries
+- name: Collaborative Robotics
+  ats: ashby
+  id: cobot
+- name: Color
+  ats: ashby
+  id: color-health
+- name: Composio
+  ats: ashby
+  id: composio
+- name: CoStar Group
+  ats: workday
+  host: costar.wd1.myworkdayjobs.com
+  tenant: costar
+  site: CoStarCareers
+- name: Deepgram
+  ats: ashby
+  id: deepgram
+  priority: true
+- name: Evolver
+  ats: greenhouse
+  id: evolver
+- name: Faros AI
+  ats: ashby
+  id: faros-ai
+- name: Field AI
+  ats: lever
+  id: field-ai
+- name: Firetiger
+  ats: ashby
+  id: firetiger
+  enabled: false   # Ashby board removed (404 since Nov; no Greenhouse/Ashby board found 2026-11-27)
+- name: ID.me (university)
+  ats: greenhouse
+  id: idmeuniversityrecruiting
+- name: Mach Industries
+  ats: greenhouse
+  id: machindustries
+- name: Netic (Cybernetic Labs)
+  ats: ashby
+  id: netic
+- name: Harmonic
+  ats: ashby
+  id: Harmonic
+- name: Preference Model
+  ats: ashby
+  id: Preference-Model
+  priority: true
+- name: Tebra
+  ats: greenhouse
+  id: tebra
+- name: NewsBreak
+  ats: greenhouse
+  id: newsbreak
+- name: Solace Health
+  ats: ashby
+  id: solace
+- name: True Anomaly
+  ats: greenhouse
+  id: trueanomalyinc
+
+# === 🤠 Texas startups & mid-size (Austin, Dallas-Fort Worth, Houston, San Antonio) ==========
+# Verified live on 2026-10-08. Texas-heavy companies already listed above (SpaceX, Saronic, Shield AI,
+# Tesla, Oracle, AMD, ...) now also return their Texas roles because profile.yaml has include_texas: true.
+# Not crawled yet: Firefly Aerospace (ClearCompany), Jasper and Mythic (public boards removed), Dell, Indeed, H-E-B, Charles Schwab (iCIMS / own sites).
+- name: Alert Media
+  ats: greenhouse
+  id: alertmedia
+- name: Alkami
+  ats: workday
+  host: alkami.wd12.myworkdayjobs.com
+  tenant: alkami
+  site: Alkami
+- name: Ambiq
+  ats: greenhouse
+  id: ambiqmicroinc
+- name: Apptronik
+  ats: greenhouse
+  id: apptronik
+- name: Arrive Logistics
+  ats: lever
+  id: arrivelogistics
+- name: Avathon (SparkCognition)
+  ats: greenhouse
+  id: avathon
+- name: Axiom Space
+  ats: workday
+  host: axiomspace.wd5.myworkdayjobs.com
+  tenant: axiomspace
+  site: External_Career_Site
+- name: Baker Hughes
+  ats: workday
+  host: bakerhughes.wd5.myworkdayjobs.com
+  tenant: bakerhughes
+  site: BakerHughes
+- name: Base Power
+  ats: ashby
+  id: base-power
+- name: Bazaarvoice
+  ats: lever
+  id: bazaarvoice
+- name: Bestow
+  ats: ashby
+  id: bestow
+- name: CesiumAstro
+  ats: lever
+  id: CesiumAstro
+- name: Cognite
+  ats: greenhouse
+  id: cognite
+- name: Corva
+  ats: rippling
+  id: corva
+- name: Digital Turbine
+  ats: workday
+  host: digitalturbine.wd501.myworkdayjobs.com
+  tenant: digitalturbine
+  site: Digital_Turbine_External_Careers
+- name: Everly Health
+  ats: lever
+  id: everlywell
+- name: Fervo Energy
+  ats: greenhouse
+  id: fervoenergy
+- name: Homeward
+  ats: greenhouse
+  id: homeward
+- name: Hyliion
+  ats: greenhouse
+  id: hyliion
+- name: Intuitive Machines (Lanteris Space)
+  ats: workday
+  host: intuitivemachines.wd115.myworkdayjobs.com
+  tenant: intuitivemachines
+  site: lanterisspace
+- name: Kpler
+  ats: lever
+  id: kpler
+- name: Literati
+  ats: ashby
+  id: literati
+- name: Match Group
+  ats: lever
+  id: matchgroup
+- name: Pariveda
+  ats: ashby
+  id: pariveda
+- name: Q2
+  ats: workday
+  host: q2ebanking.wd5.myworkdayjobs.com
+  tenant: q2ebanking
+  site: Q2
+- name: Self Financial
+  ats: greenhouse
+  id: selffinancial
+- name: Silicon Labs
+  ats: workday
+  host: silabs.wd1.myworkdayjobs.com
+  tenant: silabs
+  site: SiliconlabsCareers
+- name: SolarWinds
+  ats: greenhouse
+  id: solarwinds
+- name: Tecovas
+  ats: greenhouse
+  id: tecovas
+- name: Texas Instruments
+  ats: oracle
+  host: edbz.fa.us2.oraclecloud.com
+  site: CX
+  job_url: https://careers.ti.com/en/sites/CX/job/{id}
+- name: Toyota Connected
+  ats: greenhouse
+  id: toyotaconnected
+- name: Toyota North America
+  ats: workday
+  host: toyota.wd503.myworkdayjobs.com
+  tenant: toyota
+  site: TMNA
+- name: USAA
+  ats: workday
+  host: usaa.wd1.myworkdayjobs.com
+  tenant: usaa
+  site: USAAJOBSWD
+- name: Valkyrie
+  ats: rippling
+  id: valkyrie
+- name: Wheel
+  ats: ashby
+  id: wheel
+- name: Bot Auto
+  ats: greenhouse
+  id: botauto
+- name: CACI
+  ats: workday
+  host: caci.wd1.myworkdayjobs.com
+  tenant: caci
+  site: external
+- name: Citi
+  ats: workday
+  host: citi.wd5.myworkdayjobs.com
+  tenant: citi
+  site: 2
+- name: Fidelity Investments
+  ats: workday
+  host: fmr.wd1.myworkdayjobs.com
+  tenant: fmr
+  site: FidelityCareers
+- name: Gartner
+  ats: workday
+  host: gartner.wd5.myworkdayjobs.com
+  tenant: gartner
+  site: EXT
+- name: Kyndryl
+  ats: workday
+  host: kyndryl.wd5.myworkdayjobs.com
+  tenant: kyndryl
+  site: KyndrylProfessionalCareers
+
+# === Added 2026-10-12: companies that were missing from every source ===========
+# Found by diffing community new-grad trackers (vanshb03/New-Grad-2027, speedyapply) and live job
+# boards against this file + data/all_jobs.csv. Every board below answered with live postings on
+# 2026-10-12 (Augment Code's board is live but empty). 🎯 = big Bay Area employers + AI infra / inference.
+# Not crawlable yet: Contextual AI (board loads client-side), Wanderlog + StarSling (YC-only, 0 open roles),
+# Grammarly (now Superhuman, already arrives via Simplify).
+
+# --- Big Bay Area employers ---------------------------------------------------
+- name: Uber
+  ats: oracle               # jobs.uber.com applies through Oracle Recruiting: its REST API is free and complete
+  host: iaziqy.fa.ocs.oraclecloud.com
+  site: UberCareers
+  job_url: https://jobs.uber.com/en/jobs/{id}/
+  priority: true
+- name: LinkedIn
+  ats: smartrecruiters
+  id: LinkedIn3
+  priority: true
+- name: Atlassian
+  ats: atlassian
+  priority: true
+- name: Rippling
+  ats: rippling
+  id: rippling
+  priority: true
+- name: Sentry
+  ats: ashby
+  id: sentry
+  priority: true
+- name: SingleStore
+  ats: greenhouse
+  id: singlestore
+  priority: true
+- name: IBM
+  ats: ibm
+  priority: true
+  # Every IBM role is checked on its own full posting (read through Firecrawl, longspur/sources/ibm.py); no
+  # company-wide sponsorship rule. Postings checked on 2026-11-20 (128608, 125236) said no sponsorship.
+  detail_budget: 80
+- name: Synopsys
+  ats: jsonld
+  list_urls:
+  - https://careers.synopsys.com/search-jobs/California
+  - https://careers.synopsys.com/search-jobs/California?p=2
+  - https://careers.synopsys.com/search-jobs/California?p=3
+  - https://careers.synopsys.com/search-jobs/California?p=4
+  - https://careers.synopsys.com/search-jobs/California?p=5
+  - https://careers.synopsys.com/search-jobs/Texas
+  link_pattern: /job/[^/]+/[^/]+/44408/\d+
+  max_jobs: 150
+  priority: true
+- name: Arm
+  ats: jsonld               # TalentBrew site: /search-jobs/<city> lists that city's roles first
+  list_urls:
+  - https://careers.arm.com/search-jobs/San%20Jose
+  - https://careers.arm.com/search-jobs/San%20Jose?p=2
+  - https://careers.arm.com/search-jobs/Austin
+  - https://careers.arm.com/search-jobs/Austin?p=2
+  link_pattern: /job/[^/]+/[^/]+/33099/\d+
+  max_jobs: 150
+  priority: true
+- name: Lam Research
+  ats: pcsx
+  host: lamresearch.eightfold.ai
+  domain: lamresearch.com
+  locations:
+  - California
+  - Texas
+  priority: true
+- name: Sandisk
+  ats: firecrawl            # Avature search renders client-side
+  list_urls:
+  - https://avature.sandisk.com/Careers/SearchJobs
+  link_pattern: /Careers/JobDetail/[^/]+/\d+$
+  every_hours: 72
+  min_hours: 24
+  detail_budget: 4
+  priority: true
+- name: Nutanix
+  ats: jobvite
+  id: nutanix
+  priority: true
+- name: Zscaler
+  ats: greenhouse
+  id: zscaler
+  priority: true
+- name: Cohesity
+  ats: workday
+  host: cohesity.wd5.myworkdayjobs.com
+  tenant: cohesity
+  site: Cohesity_Careers
+  priority: true
+- name: Electronic Arts
+  ats: avature
+  list_url: https://jobs.ea.com/en_US/careers/SearchJobs/?listFilterMode=1
+  pages: 8
+  priority: true
+- name: Walmart
+  ats: workday
+  host: walmart.wd504.myworkdayjobs.com
+  tenant: walmart
+  site: WalmartExternal
+  priority: true
+- name: Retool
+  ats: gem
+  id: retool
+  priority: true
+- name: Unity
+  ats: workday
+  host: unitytech.wd1.myworkdayjobs.com
+  tenant: unitytech
+  site: Unity
+  priority: true
+
+# --- AI infra, inference, training ------------------------------------------
+- name: CoreWeave
+  ats: greenhouse
+  id: coreweave
+  priority: true
+- name: MatX
+  ats: ashby
+  id: matx
+  priority: true
+- name: Lightning AI
+  ats: greenhouse
+  id: lightningai
+  priority: true
+- name: Krea
+  ats: ashby
+  id: krea
+  priority: true
+- name: Cartesia
+  ats: ashby
+  id: cartesia
+  priority: true
+- name: Prime Intellect
+  ats: ashby
+  id: primeintellect
+  priority: true
+- name: Letta
+  ats: ashby
+  id: letta
+  priority: true
+- name: Parallel Web Systems
+  ats: ashby
+  id: parallel
+  priority: true
+- name: Exa
+  ats: ashby
+  id: exa
+  priority: true
+- name: Factory
+  ats: ashby
+  id: factory
+  priority: true
+- name: Elicit
+  ats: ashby
+  id: elicit
+  priority: true
+- name: LiteLLM
+  ats: ashby
+  id: litellm
+  priority: true
+- name: Browserbase
+  ats: greenhouse
+  id: browserbaseinc   # moved from Ashby (404) to Greenhouse, checked 2026-11-24
+  priority: true
+- name: E2B
+  ats: ashby
+  id: e2b
+  priority: true
+- name: Groq
+  ats: gem
+  id: groq
+  priority: true
+- name: SiMa.ai
+  ats: jobvite
+  id: simaai
+  priority: true
+- name: Ayar Labs
+  ats: firecrawl            # WordPress page; job links carry the id in ?jobID=
+  list_urls:
+  - https://ayarlabs.com/careers/
+  link_pattern: /careers/job/\?jobID=
+  keep_query: true
+  every_hours: 72
+  min_hours: 24
+  detail_budget: 5
+  priority: true
+- name: Modular
+  ats: gem
+  id: modular
+  priority: true
+- name: Hugging Face
+  ats: workable
+  id: huggingface
+  priority: true
+- name: Fal
+  ats: ashby
+  id: fal-ai
+  priority: true
+- name: Periodic Labs
+  ats: ashby
+  id: periodic-labs
+  priority: true
+- name: Augment Code
+  ats: greenhouse
+  id: augmentcomputing
+  priority: true
+
+# --- Robotics and autonomy ----------------------------------------------------
+- name: Waabi
+  ats: lever
+  id: waabi
+- name: 1X
+  ats: ashby
+  id: 1x
+- name: Dyna Robotics
+  ats: ashby
+  id: dyna-robotics
+- name: The Bot Company
+  ats: ashby
+  id: thebotcompany
+- name: Archer Aviation
+  ats: greenhouse
+  id: archer56
+- name: Dexterity
+  ats: lever
+  id: dexterity
+- name: Aurora Innovation
+  ats: firecrawl            # aurora.tech renders its job list client-side
+  list_urls:
+  - https://aurora.tech/careers
+  link_pattern: /careers/[0-9a-f-]{36}$
+  every_hours: 72
+  min_hours: 24
+  detail_budget: 4
+- name: PlusAI
+  ats: lever
+  id: plus-2
+
+# --- AI apps and startups with new-grad postings ------------------------------
+- name: Candid Health
+  ats: ashby
+  id: candidhealth
+- name: Persona
+  ats: ashby
+  id: persona
+- name: Parafin
+  ats: ashby
+  id: parafin
+- name: Profound
+  ats: ashby
+  id: profound
+- name: Mandolin
+  ats: ashby
+  id: mandolin
+- name: N1
+  ats: ashby
+  id: n1
+- name: Eventual
+  ats: ashby
+  id: eventualcomputing
+- name: Eluvio
+  ats: workable
+  id: eluvio
+- name: Handshake
+  ats: ashby
+  id: handshake
+- name: Gamma
+  ats: ashby
+  id: gamma
+- name: Distyl AI
+  ats: ashby
+  id: distyl
+- name: Doppel
+  ats: ashby
+  id: doppel
+- name: Hex
+  ats: ashby
+  id: hex
+- name: Greptile
+  ats: ashby
+  id: greptile
+- name: Lila Sciences
+  ats: greenhouse
+  id: lilasciences
+- name: Arc Institute
+  ats: greenhouse
+  id: arcinstitute
+- name: Biohub
+  ats: greenhouse
+  id: biohub
+- name: Hayden AI
+  ats: ashby
+  id: haydenai
+- name: Obsidian Security
+  ats: greenhouse
+  id: obsidiansecurity
+- name: Speak
+  ats: ashby
+  id: speak
+- name: Tavus
+  ats: ashby
+  id: tavus
+- name: Descript
+  ats: greenhouse
+  id: descript
+- name: Mintlify
+  ats: ashby
+  id: mintlify
+- name: Render
+  ats: ashby
+  id: render
+- name: OpenEvidence
+  ats: ashby
+  id: openevidence
+- name: QuinStreet
+  ats: greenhouse
+  id: quinstreet
+
+# --- Rest of California and Texas ---------------------------------------------
+- name: StubHub
+  ats: greenhouse
+  id: stubhubinc
+- name: Freeform
+  ats: greenhouse
+  id: freeformfuturecorp
+- name: General Matter
+  ats: greenhouse
+  id: generalmatter
+- name: Esri
+  ats: greenhouse
+  id: esri
+- name: Dexcom
+  ats: workday
+  host: dexcom.wd1.myworkdayjobs.com
+  tenant: dexcom
+  site: Dexcom
+- name: Syntiant
+  ats: workable
+  id: syntiant
+- name: Revionics
+  ats: workday
+  host: aptos.wd108.myworkdayjobs.com
+  tenant: aptos
+  site: Revionics
+- name: Striveworks
+  ats: greenhouse
+  id: striveworks
+- name: RTX
+  ats: workday
+  host: globalhr.wd5.myworkdayjobs.com
+  tenant: globalhr
+  site: REC_RTX_Ext_Gateway
+- name: Epsilon
+  ats: jibe
+  host: careers.publicisgroupe.com
+  keywords: epsilon
+  locations:
+  - Texas
+  - California
+- name: Lodestar
+  ats: greenhouse
+  id: lodestarspace
+
+# --- Your own sites (generic crawler) -----------------------------------------
+# - name: Example Co
+#   ats: jsonld
+#   list_urls: ["https://example.com/careers?location=california"]
+#   link_pattern: '/careers/jobs/[0-9]+'
+#   max_jobs: 150
+
+- name: BCG
+  ats: phenom               # careers.bcg.com (Phenom over Workday); BCG X posts Forward Deployed AI Engineer / AI Scientist
+  base: https://careers.bcg.com/global/en
+  keywords: [forward deployed, AI engineer, AI scientist, data scientist, machine learning, software engineer, BCG X]
+  priority: true
+
+# === 🌏 INTERNATIONAL NEW-GRAD EMPLOYERS (added 2026-11-04) ===========================================
+# Companies that both posted US new-grad roles in the last 2 years (SimplifyJobs) and filed 20+ certified H-1B LCAs
+# in FY2024-FY2026 (DOL OFLC disclosure data), with a California new-grad posting, that until now reached Longspur only
+# through the Simplify feed. Boards taken from the companies' own apply links and verified live. Outsourcing/staffing
+# firms and defense-only employers left out.
+- name: "Hewlett Packard Enterprise"   # H-1B FY24-26: 1601, CA new-grad posts: 31
+  ats: workday
+  host: hpe.wd5.myworkdayjobs.com
+  tenant: hpe
+  site: acjobsite
+  scope: us
+- name: "Palo Alto Networks"   # H-1B FY24-26: 1501, CA new-grad posts: 33
+  ats: workday
+  host: paloaltonetworks.wd5.myworkdayjobs.com
+  tenant: paloaltonetworks
+  site: panwexternalcareers
+  scope: us
+- name: "Amgen"   # H-1B FY24-26: 1218, CA new-grad posts: 13
+  ats: workday
+  host: amgen.wd1.myworkdayjobs.com
+  tenant: amgen
+  site: careers
+  scope: us
+- name: "Cadence Design Systems"   # H-1B FY24-26: 784, CA new-grad posts: 21
+  ats: workday
+  host: cadence.wd1.myworkdayjobs.com
+  tenant: cadence
+  site: External_Careers
+  scope: us
+- name: "Thermo Fisher Scientific"   # H-1B FY24-26: 609, CA new-grad posts: 3
+  ats: workday
+  host: thermofisher.wd5.myworkdayjobs.com
+  tenant: thermofisher
+  site: ThermoFisherCareers
+  scope: us
+- name: "Fortinet"   # H-1B FY24-26: 429, CA new-grad posts: 12
+  ats: oracle
+  host: edel.fa.us2.oraclecloud.com
+  site: CX_2001
+  scope: us
+- name: "Pure Storage"   # H-1B FY24-26: 373, CA new-grad posts: 3
+  ats: greenhouse
+  id: purestorage
+- name: "Sony Interactive Entertainment"   # H-1B FY24-26: 366, CA new-grad posts: 2
+  ats: greenhouse
+  id: sonyinteractiveentertainmentglobal
+- name: "American Express"   # H-1B FY24-26: 313, CA new-grad posts: 4
+  ats: oracle
+  host: egug.fa.us2.oraclecloud.com
+  site: CX_1
+  scope: us
+- name: "Ingram Micro"   # H-1B FY24-26: 234, CA new-grad posts: 3
+  ats: workday
+  host: ingrammicro.wd5.myworkdayjobs.com
+  tenant: ingrammicro
+  site: IngramMicro
+  scope: us
+- name: "Stryker"   # H-1B FY24-26: 218, CA new-grad posts: 3
+  ats: workday
+  host: stryker.wd1.myworkdayjobs.com
+  tenant: stryker
+  site: StrykerCareers
+  scope: us
+- name: "Crowdstrike"   # H-1B FY24-26: 208, CA new-grad posts: 3
+  ats: workday
+  host: crowdstrike.wd5.myworkdayjobs.com
+  tenant: crowdstrike
+  site: crowdstrikecareers
+  scope: us
+- name: "Saviynt"   # H-1B FY24-26: 207, CA new-grad posts: 1
+  ats: lever
+  id: saviynt
+- name: "Renesas Electronics"   # H-1B FY24-26: 200, CA new-grad posts: 1
+  ats: smartrecruiters
+  id: RenesasElectronics
+- name: "Veeva Systems"   # H-1B FY24-26: 199, CA new-grad posts: 1
+  ats: lever
+  id: veeva
+- name: "Aptiv"   # H-1B FY24-26: 169, CA new-grad posts: 4
+  ats: workday
+  host: aptiv.wd5.myworkdayjobs.com
+  tenant: aptiv
+  site: aptiv_careers
+  scope: us
+- name: "Flextronics International"   # H-1B FY24-26: 157, CA new-grad posts: 1
+  ats: workday
+  host: flextronics.wd1.myworkdayjobs.com
+  tenant: flextronics
+  site: Careers
+  scope: us
+- name: "Johnson & Johnson"   # H-1B FY24-26: 155, CA new-grad posts: 3
+  ats: workday
+  host: jj.wd5.myworkdayjobs.com
+  tenant: jj
+  site: JJ
+  scope: us
+- name: "Symbotic"   # H-1B FY24-26: 154, CA new-grad posts: 1
+  ats: workday
+  host: symbotic.wd504.myworkdayjobs.com
+  tenant: symbotic
+  site: Symbotic
+  scope: us
+- name: "PTC"   # H-1B FY24-26: 153, CA new-grad posts: 1
+  ats: workday
+  host: ptc.wd1.myworkdayjobs.com
+  tenant: ptc
+  site: ptc
+  scope: us
+- name: "Edwards Lifesciences"   # H-1B FY24-26: 152, CA new-grad posts: 5
+  ats: workday
+  host: edwards.wd5.myworkdayjobs.com
+  tenant: edwards
+  site: edwardscareers
+  scope: us
+- name: "Sigma"   # H-1B FY24-26: 135, CA new-grad posts: 1
+  ats: greenhouse
+  id: sigmacomputing
+- name: "Agilent Technologies"   # H-1B FY24-26: 131, CA new-grad posts: 2
+  ats: workday
+  host: agilent.wd5.myworkdayjobs.com
+  tenant: agilent
+  site: Agilent_Student_Careers
+  scope: us
+- name: "Insulet Corporation"   # H-1B FY24-26: 128, CA new-grad posts: 1
+  ats: workday
+  host: insulet.wd5.myworkdayjobs.com
+  tenant: insulet
+  site: insuletcareers
+  scope: us
+- name: "Thomson Reuters"   # H-1B FY24-26: 126, CA new-grad posts: 1
+  ats: workday
+  host: thomsonreuters.wd5.myworkdayjobs.com
+  tenant: thomsonreuters
+  site: External_Career_Site
+  scope: us
+- name: "Proofpoint"   # H-1B FY24-26: 121, CA new-grad posts: 2
+  ats: workday
+  host: proofpoint.wd5.myworkdayjobs.com
+  tenant: proofpoint
+  site: proofpointcareers
+  scope: us
+- name: "Early Warning"   # H-1B FY24-26: 115, CA new-grad posts: 2
+  ats: workday
+  host: earlywarning.wd5.myworkdayjobs.com
+  tenant: earlywarning
+  site: earlywarningcareers
+  scope: us
+- name: "RingCentral"   # H-1B FY24-26: 112, CA new-grad posts: 1
+  ats: workday
+  host: ringcentral.wd1.myworkdayjobs.com
+  tenant: ringcentral
+  site: RingCentral_Careers
+  scope: us
+- name: "Altera"   # H-1B FY24-26: 110, CA new-grad posts: 2
+  ats: workday
+  host: altera.wd1.myworkdayjobs.com
+  tenant: altera
+  site: altera
+  scope: us
+- name: "WeRide"   # H-1B FY24-26: 101, CA new-grad posts: 2
+  ats: lever
+  id: weride
+- name: "Entegris"   # H-1B FY24-26: 98, CA new-grad posts: 2
+  ats: workday
+  host: entegris.wd1.myworkdayjobs.com
+  tenant: entegris
+  site: entegriscareers
+  scope: us
+- name: "xAI"   # H-1B FY24-26: 92, CA new-grad posts: 5
+  ats: greenhouse
+  id: xai
+- name: "Turo"   # H-1B FY24-26: 91, CA new-grad posts: 1
+  ats: workday
+  host: turo.wd12.myworkdayjobs.com
+  tenant: turo
+  site: Turo_careers
+  scope: us
+- name: "Williams-Sonoma"   # H-1B FY24-26: 89, CA new-grad posts: 1
+  ats: oracle
+  host: ehac.fa.us6.oraclecloud.com
+  site: CX_1
+  scope: us
+- name: "Exelixis"   # H-1B FY24-26: 89, CA new-grad posts: 5
+  ats: workday
+  host: exelixis.wd1.myworkdayjobs.com
+  tenant: exelixis
+  site: exel
+  scope: us
+- name: "ADT"   # H-1B FY24-26: 87, CA new-grad posts: 2
+  ats: oracle
+  host: fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com
+  site: CX_1
+  scope: us
+- name: "HNTB"   # H-1B FY24-26: 82, CA new-grad posts: 1
+  ats: workday
+  host: hntb.wd5.myworkdayjobs.com
+  tenant: hntb
+  site: hntb_careers
+  scope: us
+- name: "Hologic"   # H-1B FY24-26: 77, CA new-grad posts: 1
+  ats: oracle
+  host: ebwb.fa.us2.oraclecloud.com
+  site: CX
+  scope: us
+- name: "AVEVA"   # H-1B FY24-26: 77, CA new-grad posts: 3
+  ats: workday
+  host: aveva.wd3.myworkdayjobs.com
+  tenant: aveva
+  site: AVEVA_careers
+  scope: us
+- name: "Allstate Insurance Company"   # H-1B FY24-26: 75, CA new-grad posts: 1
+  ats: workday
+  host: allstate.wd5.myworkdayjobs.com
+  tenant: allstate
+  site: allstate_careers
+  scope: us
+- name: "Onto Innovation"   # H-1B FY24-26: 68, CA new-grad posts: 3
+  ats: workday
+  host: onto.wd1.myworkdayjobs.com
+  tenant: onto
+  site: onto_careers
+  scope: us
+- name: "Marsh"   # H-1B FY24-26: 67, CA new-grad posts: 1
+  ats: workday
+  host: mmc.wd1.myworkdayjobs.com
+  tenant: mmc
+  site: mmc
+  scope: us
+- name: "BlackRock"   # H-1B FY24-26: 65, CA new-grad posts: 2
+  ats: workday
+  host: blackrock.wd1.myworkdayjobs.com
+  tenant: blackrock
+  site: BlackRock_Professional
+  scope: us
+- name: "Chamberlain Group"   # H-1B FY24-26: 65, CA new-grad posts: 1
+  ats: workday
+  host: chamberlain.wd1.myworkdayjobs.com
+  tenant: chamberlain
+  site: Chamberlain_Group
+  scope: us
+- name: "Jade Global"   # H-1B FY24-26: 63, CA new-grad posts: 1
+  ats: workday
+  host: jadeglobal.wd5.myworkdayjobs.com
+  tenant: jadeglobal
+  site: jade_careers
+  scope: us
+- name: "Monolithic Power Systems"   # H-1B FY24-26: 58, CA new-grad posts: 2
+  ats: workday
+  host: monolithicpower.wd12.myworkdayjobs.com
+  tenant: monolithicpower
+  site: MPS_Careers
+  scope: us
+- name: "FormFactor"   # H-1B FY24-26: 56, CA new-grad posts: 1
+  ats: workday
+  host: formfactor.wd1.myworkdayjobs.com
+  tenant: formfactor
+  site: FFI-Careers
+  scope: us
+- name: "Coherent"   # H-1B FY24-26: 55, CA new-grad posts: 3
+  ats: oracle
+  host: hcwp.fa.us2.oraclecloud.com
+  site: CX_1
+  scope: us
+- name: "Masimo"   # H-1B FY24-26: 50, CA new-grad posts: 1
+  ats: oracle
+  host: egcu.fa.us6.oraclecloud.com
+  site: CX
+  scope: us
+- name: "Loyola Marymount University"   # H-1B FY24-26: 49, CA new-grad posts: 1
+  ats: workday
+  host: lmu.wd1.myworkdayjobs.com
+  tenant: lmu
+  site: careers
+  scope: us
+- name: "Novartis"   # H-1B FY24-26: 49, CA new-grad posts: 2
+  ats: workday
+  host: novartis.wd3.myworkdayjobs.com
+  tenant: novartis
+  site: Novartis_Careers
+  scope: us
+- name: "Rio Tinto"   # H-1B FY24-26: 48, CA new-grad posts: 1
+  ats: workday
+  host: riotinto.wd3.myworkdayjobs.com
+  tenant: riotinto
+  site: riotinto_careers
+  scope: us
+- name: "Anysphere"   # H-1B FY24-26: 48, CA new-grad posts: 1
+  ats: ashby
+  id: cursor
+- name: "Toyota Research Institute"   # H-1B FY24-26: 44, CA new-grad posts: 1
+  ats: lever
+  id: tri
+- name: "Econic Partners"   # H-1B FY24-26: 44, CA new-grad posts: 1
+  ats: workday
+  host: econicpartners.wd501.myworkdayjobs.com
+  tenant: econicpartners
+  site: econicpartnerscareers
+  scope: us
+- name: "Think Academy International Education"   # H-1B FY24-26: 43, CA new-grad posts: 2
+  ats: greenhouse
+  id: thinkacademyus
+- name: "Resmed"   # H-1B FY24-26: 41, CA new-grad posts: 2
+  ats: workday
+  host: resmed.wd3.myworkdayjobs.com
+  tenant: resmed
+  site: ResMed_External_Careers
+  scope: us
+- name: "Clorox"   # H-1B FY24-26: 37, CA new-grad posts: 1
+  ats: workday
+  host: clorox.wd1.myworkdayjobs.com
+  tenant: clorox
+  site: InviteClorox
+  scope: us
+- name: "Arlo Technologies"   # H-1B FY24-26: 36, CA new-grad posts: 1
+  ats: workday
+  host: arlo.wd12.myworkdayjobs.com
+  tenant: arlo
+  site: External_Careers
+  scope: us
+- name: "Intuitive Surgical"   # H-1B FY24-26: 35, CA new-grad posts: 5
+  ats: smartrecruiters
+  id: Intuitive
+- name: "Alation"   # H-1B FY24-26: 34, CA new-grad posts: 2
+  ats: workday
+  host: alation.wd503.myworkdayjobs.com
+  tenant: alation
+  site: ExternalSite
+  scope: us
+- name: "Perplexity AI"   # H-1B FY24-26: 33, CA new-grad posts: 5
+  ats: ashby
+  id: Perplexity
+- name: "PGIM"   # H-1B FY24-26: 33, CA new-grad posts: 3
+  ats: workday
+  host: pru.wd5.myworkdayjobs.com
+  tenant: pru
+  site: pgim_careers
+  scope: us
+- name: "RH"   # H-1B FY24-26: 32, CA new-grad posts: 1
+  ats: oracle
+  host: hcqq.fa.us2.oraclecloud.com
+  site: CX_5004
+  scope: us
+- name: "Skechers"   # H-1B FY24-26: 31, CA new-grad posts: 2
+  ats: workday
+  host: skechers.wd5.myworkdayjobs.com
+  tenant: skechers
+  site: One-career-site
+  scope: us
+- name: "Cubic"   # H-1B FY24-26: 27, CA new-grad posts: 2
+  ats: workday
+  host: cubic.wd1.myworkdayjobs.com
+  tenant: cubic
+  site: cubic_global_careers
+  scope: us
+- name: "Rakuten International"   # H-1B FY24-26: 26, CA new-grad posts: 1
+  ats: workday
+  host: rakuten.wd1.myworkdayjobs.com
+  tenant: rakuten
+  site: RakutenAmericas
+  scope: us
+- name: "TaylorMade Golf"   # H-1B FY24-26: 25, CA new-grad posts: 2
+  ats: workday
+  host: taylormadegolf.wd5.myworkdayjobs.com
+  tenant: taylormadegolf
+  site: taylormadegolf
+  scope: us
+- name: "Beghou Consulting"   # H-1B FY24-26: 25, CA new-grad posts: 1
+  ats: lever
+  id: beghouconsulting
+- name: "Solar Turbines"   # H-1B FY24-26: 25, CA new-grad posts: 2
+  ats: workday
+  host: cat.wd5.myworkdayjobs.com
+  tenant: cat
+  site: solarturbines
+  scope: us
+- name: "Elekta"   # H-1B FY24-26: 22, CA new-grad posts: 1
+  ats: workday
+  host: elekta.wd3.myworkdayjobs.com
+  tenant: elekta
+  site: Elekta_Careers
+  scope: us
+- name: "Kioxia"   # H-1B FY24-26: 22, CA new-grad posts: 1
+  ats: smartrecruiters
+  id: Kioxia
+- name: "Tokyo Electron"   # H-1B FY24-26: 21, CA new-grad posts: 1
+  ats: workday
+  host: tel.wd3.myworkdayjobs.com
+  tenant: tel
+  site: tel-careers
+  scope: us
+- name: "Tandem Diabetes Care"   # H-1B FY24-26: 21, CA new-grad posts: 3
+  ats: workday
+  host: tandemdiabetes.wd12.myworkdayjobs.com
+  tenant: tandemdiabetes
+  site: tandemdiabetes
+  scope: us
+- name: "23andMe"   # H-1B FY24-26: 21, CA new-grad posts: 1
+  ats: workday
+  host: 23andme.wd5.myworkdayjobs.com
+  tenant: 23andme
+  site: 23
+  scope: us
+  enabled: false   # Workday site answers 403 to every request (2026-11-27)
+- name: "Hot Topic"   # H-1B FY24-26: 21, CA new-grad posts: 1
+  ats: lever
+  id: hottopic
+- name: "Analytical Mechanics Associates"   # H-1B FY24-26: 20, CA new-grad posts: 3
+  ats: workday
+  host: amainc.wd12.myworkdayjobs.com
+  tenant: amainc
+  site: ama_careers
+  scope: us
+
+- name: Microchip Technology   # H-1B FY24-26 + CA new-grad posts (Workday on myworkdaysite.com)
+  ats: workday
+  host: wd5.myworkdaysite.com
+  tenant: microchiphr
+  site: External
+  scope: us
+- name: Guidewire
+  ats: workday
+  host: wd5.myworkdaysite.com
+  tenant: guidewire
+  site: external
+  scope: us
+- name: Avnet
+  ats: workday
+  host: wd1.myworkdaysite.com
+  tenant: avnet
+  site: External
+  scope: us
+- name: Roku              # greenhouse behind weareroku.com
+  ats: greenhouse
+  id: roku
+- name: C3.ai
+  ats: greenhouse
+  id: c3iot
+- name: Aviatrix
+  ats: greenhouse
+  id: aviatrix
+- name: DigiCert
+  ats: greenhouse
+  id: digicert
+- name: CelLink
+  ats: greenhouse
+  id: cellink
+- name: Peak Energy
+  ats: greenhouse
+  id: peakenergy
+- name: Rivian            # Jibe (iCIMS) site with the public /api/jobs endpoint
+  ats: jibe
+  host: careers.rivian.com
+  locations: [California]
+- name: Viasat
+  ats: jibe
+  host: careers.viasat.com
+  locations: [California]
+- name: PDF Solutions
+  ats: jibe
+  host: careers.pdf.com
+  locations: [California]
+- name: Blackhawk Network
+  ats: jibe
+  host: blackhawknetwork.jibeapply.com
+  locations: [California]
+
+
+# === 🌏 INTERNATIONAL NEW-GRAD EMPLOYERS, part 2 (added 2026-11-05): the rest of data/intl_newgrad_employers.csv ==
+# Same list (US new-grad postings in the last 2 years + 20+ H-1B LCAs FY2024-26), every company that still reached
+# Longspur only through Simplify and whose board could be read and verified live. Workday / Oracle sites are
+# crawled US-wide (scope: us) so roles outside CA/TX/remote get the 💵 $100k check; defense contractors left out.
+- name: "Morgan Stanley"   # H-1B FY24-26: 2531, new-grad posts: 26 (CA 0)
+  ats: workday
+  host: ms.wd5.myworkdayjobs.com
+  tenant: ms
+  site: External
+  scope: us
+- name: "Ford Motor Company"   # H-1B FY24-26: 2450, new-grad posts: 9 (CA 0)
+  ats: oracle
+  host: efds.fa.em5.oraclecloud.com
+  site: CX_1
+  scope: us
+- name: "Cummins"   # H-1B FY24-26: 2169, new-grad posts: 30 (CA 0)
+  ats: oracle
+  host: fa-espx-saasfaprod1.fa.ocs.oraclecloud.com
+  site: CX_1
+  scope: us
+- name: "Barclays"   # H-1B FY24-26: 1697, new-grad posts: 5 (CA 0)
+  ats: workday
+  host: barclays.wd3.myworkdayjobs.com
+  tenant: barclays
+  site: External_Career_Site_Barclays
+  scope: us
+- name: "Mayo Clinic"   # H-1B FY24-26: 1438, new-grad posts: 2 (CA 0)
+  ats: oracle
+  host: fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com
+  site: CX_1
+  scope: us
+- name: "Charles Schwab"   # H-1B FY24-26: 1399, new-grad posts: 29 (CA 1)
+  ats: icims
+  host: career-schwab.icims.com
+- name: "T-Mobile"   # H-1B FY24-26: 1144, new-grad posts: 33 (CA 0)
+  ats: workday
+  host: tmobile.wd1.myworkdayjobs.com
+  tenant: tmobile
+  site: External
+  scope: us
+- name: "Caterpillar"   # H-1B FY24-26: 916, new-grad posts: 25 (CA 0)
+  ats: workday
+  host: cat.wd5.myworkdayjobs.com
+  tenant: cat
+  site: CaterpillarCareers
+  scope: us
+- name: "St. Jude Children's Research Hospital"   # H-1B FY24-26: 903, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: stjude.wd1.myworkdayjobs.com
+  tenant: stjude
+  site: stjude
+  scope: us
+- name: "Medtronic"   # H-1B FY24-26: 813, new-grad posts: 26 (CA 0)
+  ats: workday
+  host: medtronic.wd1.myworkdayjobs.com
+  tenant: medtronic
+  site: redeploymentmedtroniccareers
+  scope: us
+- name: "Humana"   # H-1B FY24-26: 784, new-grad posts: 6 (CA 0)
+  ats: workday
+  host: humana.wd5.myworkdayjobs.com
+  tenant: humana
+  site: humana_external_career_site
+  scope: us
+- name: "Truist Bank"   # H-1B FY24-26: 780, new-grad posts: 18 (CA 0)
+  ats: workday
+  host: truist.wd1.myworkdayjobs.com
+  tenant: truist
+  site: Careers
+  scope: us
+- name: "Vanguard"   # H-1B FY24-26: 712, new-grad posts: 39 (CA 0)
+  ats: workday
+  host: vanguard.wd5.myworkdayjobs.com
+  tenant: vanguard
+  site: contractors_restricted
+  scope: us
+- name: "Bristol Myers Squibb"   # H-1B FY24-26: 702, new-grad posts: 7 (CA 1)
+  ats: workday
+  host: bristolmyerssquibb.wd5.myworkdayjobs.com
+  tenant: bristolmyerssquibb
+  site: bms
+  scope: us
+- name: "Yahoo"   # H-1B FY24-26: 684, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: ouryahoo.wd5.myworkdayjobs.com
+  tenant: ouryahoo
+  site: careers
+  scope: us
+- name: "Emory University"   # H-1B FY24-26: 674, new-grad posts: 5 (CA 0)
+  ats: icims
+  host: staff-emory.icims.com
+- name: "WSP"   # H-1B FY24-26: 673, new-grad posts: 9 (CA 0)
+  ats: oracle
+  host: emit.fa.ca3.oraclecloud.com
+  site: CX_2001
+  scope: us
+- name: "University of Chicago"   # H-1B FY24-26: 665, new-grad posts: 23 (CA 0)
+  ats: workday
+  host: uchicago.wd5.myworkdayjobs.com
+  tenant: uchicago
+  site: External
+  scope: us
+- name: "Memorial Sloan Kettering Cancer Center"   # H-1B FY24-26: 665, new-grad posts: 6 (CA 0)
+  ats: workday
+  host: msk.wd108.myworkdayjobs.com
+  tenant: msk
+  site: MSKCC_Careers_Primary
+  scope: us
+- name: "Equifax"   # H-1B FY24-26: 652, new-grad posts: 15 (CA 0)
+  ats: workday
+  host: equifax.wd5.myworkdayjobs.com
+  tenant: equifax
+  site: UR_External
+  scope: us
+- name: "AbbVie"   # H-1B FY24-26: 627, new-grad posts: 19 (CA 1)
+  ats: smartrecruiters
+  id: AbbVie
+- name: "RELX"   # H-1B FY24-26: 603, new-grad posts: 20 (CA 1)
+  ats: workday
+  host: relx.wd3.myworkdayjobs.com
+  tenant: relx
+  site: relx
+  scope: us
+- name: "Brillio"   # H-1B FY24-26: 597, new-grad posts: 2 (CA 0)
+  ats: lever
+  id: brillio-2
+- name: "Akamai Technologies"   # H-1B FY24-26: 593, new-grad posts: 4 (CA 0)
+  ats: oracle
+  host: fa-extu-saasfaprod1.fa.ocs.oraclecloud.com
+  site: CX_1
+  scope: us
+- name: "UT Southwestern Medical Center"   # H-1B FY24-26: 585, new-grad posts: 6 (CA 0)
+  ats: taleo
+  host: utsw.taleo.net
+  section: "2"
+  location: "Dallas, TX"
+- name: "Texas A&M International University"   # H-1B FY24-26: 579, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: tamus.wd1.myworkdayjobs.com
+  tenant: tamus
+  site: TAMIU_Student_Employment
+  scope: us
+- name: "Regeneron Pharmaceuticals"   # H-1B FY24-26: 577, new-grad posts: 5 (CA 0)
+  ats: workday
+  host: regeneron.wd1.myworkdayjobs.com
+  tenant: regeneron
+  site: Careers
+  scope: us
+- name: "Yale University"   # H-1B FY24-26: 575, new-grad posts: 4 (CA 0)
+  ats: workday
+  host: yale.wd1.myworkdayjobs.com
+  tenant: yale
+  site: terminated_layoff_external_career_site
+  scope: us
+- name: "Ohio State University"   # H-1B FY24-26: 573, new-grad posts: 18 (CA 0)
+  ats: workday
+  host: osu.wd1.myworkdayjobs.com
+  tenant: osu
+  site: OSUCareers
+  scope: us
+- name: "Duke University"   # H-1B FY24-26: 570, new-grad posts: 11 (CA 0)
+  ats: successfactors
+  base: https://careers.duke.edu
+- name: "Chewy"   # H-1B FY24-26: 555, new-grad posts: 4 (CA 0)
+  ats: workday
+  host: wd5.myworkdaysite.com
+  tenant: chewy
+  site: External
+  scope: us
+- name: "Intercontinental Exchange"   # H-1B FY24-26: 551, new-grad posts: 6 (CA 0)
+  ats: icims
+  host: careers-ice.icims.com
+- name: "Nordstrom"   # H-1B FY24-26: 532, new-grad posts: 14 (CA 0)
+  ats: workday
+  host: nordstrom.wd501.myworkdayjobs.com
+  tenant: nordstrom
+  site: nordstrom_careers
+  scope: us
+- name: "University of Virginia"   # H-1B FY24-26: 522, new-grad posts: 3 (CA 0)
+  ats: workday
+  host: uva.wd1.myworkdayjobs.com
+  tenant: uva
+  site: uvastudentjobs
+  scope: us
+- name: "Honeywell"   # H-1B FY24-26: 514, new-grad posts: 18 (CA 0)
+  ats: oracle
+  host: ibqbjb.fa.ocs.oraclecloud.com
+  site: Honeywell
+  scope: us
+- name: "University of Southern California"   # H-1B FY24-26: 511, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: usc.wd5.myworkdayjobs.com
+  tenant: usc
+  site: ExternalUSCCareers
+  scope: us
+  priority: true
+  # 🎓 USC rules: every software / research-tech staff role (CARC, ISI, ICT, ITS, Keck, labs), not only titles the
+  # global filter knows, up to 3 years asked; postdocs, faculty and clinical roles left out.
+  titles: '\b(research (programmer|engineer|scientist|computer scientist|software\w*|computing|data|developer|analyst)|programmer|programmer analyst|software|developer|engineer i\b|data (scientist|engineer|analyst)|machine learning|artificial intelligence|\bai\b|\bml\b|biostatistician|statistician|bioinformatic\w*|informatics|computational|hpc|high[- ]performance|research computing|fpga|eda|systems (administrator|engineer)|cloud|devops|database|gis|network engineer)\b'
+  exclude_titles: '\b(post-?doc\w*|postdoctoral|faculty|professor|lecturer|instructor|nurse|clinical|patient|speech|dental|pharmac\w*|physician|therap\w*|laboratory assistant)\b'
+  seniority: '\b(senior|sr\.?|staff|principal|lead|manager|director|head|chief|vice president|vp|fellow|iii|iv|v)\b'
+  max_yoe: 3
+- name: USC CS newsletter
+  ats: usc
+  feed: newsletter
+  priority: true
+  # 🎓 CS@USC newsletter "Job/Research Opportunities": lab RA / student-worker / developer roles (MS-eligible).
+  titles: '.'
+  allow_part_time: true
+  seniority: '\b(director|chief|vice president|professor|faculty)\b'
+- name: USC ISI student positions
+  ats: usc
+  feed: isi
+  priority: true
+  # 🎓 studentjobs.isi.edu: directed-research and paid student-worker positions for USC MS students.
+  titles: '.'
+  allow_part_time: true
+  seniority: '\b(director|chief|vice president|professor|faculty)\b'
+- name: "IQVIA"   # H-1B FY24-26: 483, new-grad posts: 5 (CA 0)
+  ats: workday
+  host: iqvia.wd1.myworkdayjobs.com
+  tenant: iqvia
+  site: IQVIA
+  scope: us
+- name: "Harvard University"   # H-1B FY24-26: 464, new-grad posts: 8 (CA 0)
+  ats: smartrecruiters
+  id: HarvardUniversity
+- name: "Citizens Financial Group"   # H-1B FY24-26: 463, new-grad posts: 12 (CA 0)
+  ats: oracle
+  host: hcgn.fa.us2.oraclecloud.com
+  site: CX_1
+  scope: us
+- name: "Northwell Health"   # H-1B FY24-26: 452, new-grad posts: 2 (CA 0)
+  ats: oracle
+  host: eppr.fa.us2.oraclecloud.com
+  site: CX_2
+  scope: us
+- name: "Arizona State University"   # H-1B FY24-26: 441, new-grad posts: 4 (CA 0)
+  ats: workday
+  host: asuep.wd5.myworkdayjobs.com
+  tenant: asuep
+  site: ASUEP
+  scope: us
+- name: "University of Miami"   # H-1B FY24-26: 440, new-grad posts: 8 (CA 0)
+  ats: workday
+  host: umiami.wd1.myworkdayjobs.com
+  tenant: umiami
+  site: UMCareerStaff
+  scope: us
+- name: "University of Rochester"   # H-1B FY24-26: 434, new-grad posts: 17 (CA 0)
+  ats: workday
+  host: rochester.wd5.myworkdayjobs.com
+  tenant: rochester
+  site: UR_Staff
+  scope: us
+- name: "Cornell University"   # H-1B FY24-26: 429, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: cornell.wd1.myworkdayjobs.com
+  tenant: cornell
+  site: cornellpositions
+  scope: us
+- name: "Northern Trust"   # H-1B FY24-26: 425, new-grad posts: 5 (CA 0)
+  ats: workday
+  host: ntrs.wd1.myworkdayjobs.com
+  tenant: ntrs
+  site: northerntrust
+  scope: us
+- name: "University of Wisconsin System"   # H-1B FY24-26: 424, new-grad posts: 4 (CA 0)
+  ats: workday
+  host: wisconsin.wd1.myworkdayjobs.com
+  tenant: wisconsin
+  site: UW_Comprehensives
+  scope: us
+- name: "Pennsylvania State University"   # H-1B FY24-26: 417, new-grad posts: 95 (CA 0)
+  ats: workday
+  host: psu.wd1.myworkdayjobs.com
+  tenant: psu
+  site: PSU_Staff
+  scope: us
+- name: "Lawrence Berkeley National Laboratory"   # H-1B FY24-26: 414, new-grad posts: 11 (CA 11)
+  ats: taleo
+  host: lbl.taleo.net
+  section: "5"
+  location: "Berkeley, CA"
+- name: "University of Texas at Austin"   # H-1B FY24-26: 413, new-grad posts: 34 (CA 0)
+  ats: workday
+  host: utaustin.wd1.myworkdayjobs.com
+  tenant: utaustin
+  site: UTstaff
+  scope: us
+- name: "Cotiviti"   # H-1B FY24-26: 412, new-grad posts: 7 (CA 0)
+  ats: icims
+  host: careers-cotiviti.icims.com
+- name: "F5"   # H-1B FY24-26: 385, new-grad posts: 4 (CA 0)
+  ats: workday
+  host: ffive.wd5.myworkdayjobs.com
+  tenant: ffive
+  site: f5jobs
+  scope: us
+- name: "Spotify"   # H-1B FY24-26: 367, new-grad posts: 4 (CA 0)
+  ats: lever
+  id: spotify
+- name: "TransUnion"   # H-1B FY24-26: 364, new-grad posts: 4 (CA 0)
+  ats: workday
+  host: transunion.wd5.myworkdayjobs.com
+  tenant: transunion
+  site: TransUnion
+  scope: us
+- name: "Cardinal Health"   # H-1B FY24-26: 363, new-grad posts: 3 (CA 0)
+  ats: workday
+  host: cardinalhealth.wd1.myworkdayjobs.com
+  tenant: cardinalhealth
+  site: EXT
+  scope: us
+- name: "Best Buy"   # H-1B FY24-26: 360, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: bestbuycanada.wd3.myworkdayjobs.com
+  tenant: bestbuycanada
+  site: BestBuyCA_Career
+  scope: us
+- name: "LexisNexis Risk Solutions"   # H-1B FY24-26: 350, new-grad posts: 16 (CA 0)
+  ats: workday
+  host: relx.wd3.myworkdayjobs.com
+  tenant: relx
+  site: RiskSolutions
+  scope: us
+- name: "McKesson"   # H-1B FY24-26: 350, new-grad posts: 3 (CA 0)
+  ats: workday
+  host: mckesson.wd3.myworkdayjobs.com
+  tenant: mckesson
+  site: External_Careers
+  scope: us
+- name: "Beth Israel Deaconess Medical Center"   # H-1B FY24-26: 320, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: bilh.wd1.myworkdayjobs.com
+  tenant: bilh
+  site: External
+  scope: us
+- name: "Liberty Mutual"   # H-1B FY24-26: 316, new-grad posts: 5 (CA 0)
+  ats: icims
+  host: careers-libertymutual.icims.com
+- name: "West Virginia University"   # H-1B FY24-26: 311, new-grad posts: 1 (CA 0)
+  ats: taleo
+  host: wvu.taleo.net
+  section: "faculty"
+  location: "Morgantown, WV"
+- name: "Jefferies"   # H-1B FY24-26: 292, new-grad posts: 3 (CA 0)
+  ats: oracle
+  host: hdid.fa.us2.oraclecloud.com
+  site: CX_1
+  scope: us
+- name: "University of Maryland - College Park"   # H-1B FY24-26: 289, new-grad posts: 14 (CA 0)
+  ats: workday
+  host: umd.wd1.myworkdayjobs.com
+  tenant: umd
+  site: UMCP
+  scope: us
+- name: "Medical College of Wisconsin"   # H-1B FY24-26: 285, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: mcw.wd503.myworkdayjobs.com
+  tenant: mcw
+  site: ExternalCareers
+  scope: us
+- name: "LPL Financial Holdings"   # H-1B FY24-26: 282, new-grad posts: 6 (CA 0)
+  ats: workday
+  host: lplfinancial.wd1.myworkdayjobs.com
+  tenant: lplfinancial
+  site: university
+  scope: us
+- name: "7-Eleven"   # H-1B FY24-26: 279, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: my7elevenhr.wd12.myworkdayjobs.com
+  tenant: my7elevenhr
+  site: Careers
+  scope: us
+- name: "SS&C"   # H-1B FY24-26: 272, new-grad posts: 7 (CA 0)
+  ats: workday
+  host: ssctech.wd1.myworkdayjobs.com
+  tenant: ssctech
+  site: ssctechnologies
+  scope: us
+- name: "Southwest Airlines"   # H-1B FY24-26: 265, new-grad posts: 9 (CA 0)
+  ats: workday
+  host: swa.wd1.myworkdayjobs.com
+  tenant: swa
+  site: external
+  scope: us
+- name: "PNC Financial Services"   # H-1B FY24-26: 262, new-grad posts: 37 (CA 0)
+  ats: workday
+  host: pnc.wd5.myworkdayjobs.com
+  tenant: pnc
+  site: External
+  scope: us
+- name: "Asurion"   # H-1B FY24-26: 260, new-grad posts: 2 (CA 1)
+  ats: workday
+  host: asurion.wd5.myworkdayjobs.com
+  tenant: asurion
+  site: asurioncareers_us
+  scope: us
+- name: "Worldpay"   # H-1B FY24-26: 257, new-grad posts: 5 (CA 0)
+  ats: workday
+  host: worldpay.wd5.myworkdayjobs.com
+  tenant: worldpay
+  site: Worldpay_External_Careers_Site
+  scope: us
+- name: "Niagara Bottling"   # H-1B FY24-26: 254, new-grad posts: 4 (CA 4)
+  ats: workday
+  host: niagarawater.wd5.myworkdayjobs.com
+  tenant: niagarawater
+  site: niagara
+  scope: us
+- name: "Blue Yonder"   # H-1B FY24-26: 245, new-grad posts: 3 (CA 0)
+  ats: workday
+  host: jda.wd5.myworkdayjobs.com
+  tenant: jda
+  site: JDA_Careers
+  scope: us
+- name: "GAP"   # H-1B FY24-26: 243, new-grad posts: 7 (CA 4)
+  ats: workday
+  host: gapinc.wd1.myworkdayjobs.com
+  tenant: gapinc
+  site: GAPINC
+  scope: us
+- name: "Idexcel"   # H-1B FY24-26: 243, new-grad posts: 1 (CA 0)
+  ats: smartrecruiters
+  id: Idexcel3
+- name: "Vanderbilt University"   # H-1B FY24-26: 240, new-grad posts: 4 (CA 0)
+  ats: oracle
+  host: ecsr.fa.us2.oraclecloud.com
+  site: CX_1
+  scope: us
+- name: "M&T Bank"   # H-1B FY24-26: 239, new-grad posts: 12 (CA 0)
+  ats: workday
+  host: mtb.wd5.myworkdayjobs.com
+  tenant: mtb
+  site: Campus
+  scope: us
+- name: "Copart"   # H-1B FY24-26: 238, new-grad posts: 1 (CA 1)
+  ats: workday
+  host: copart.wd12.myworkdayjobs.com
+  tenant: copart
+  site: copart
+  scope: us
+- name: "Macy's"   # H-1B FY24-26: 236, new-grad posts: 2 (CA 0)
+  ats: oracle
+  host: ebwh.fa.us2.oraclecloud.com
+  site: CX_1001
+  scope: us
+- name: "Ameriprise Financial"   # H-1B FY24-26: 227, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: ameriprise.wd5.myworkdayjobs.com
+  tenant: ameriprise
+  site: Ameriprise
+  scope: us
+- name: "Qorvo"   # H-1B FY24-26: 226, new-grad posts: 4 (CA 0)
+  ats: successfactors
+  base: https://careers.qorvo.com
+- name: "Marriott International"   # H-1B FY24-26: 219, new-grad posts: 6 (CA 0)
+  ats: oracle
+  host: ejwl.fa.us2.oraclecloud.com
+  site: CX
+  scope: us
+- name: "Sherwin-Williams"   # H-1B FY24-26: 216, new-grad posts: 4 (CA 0)
+  ats: oracle
+  host: ejhp.fa.us6.oraclecloud.com
+  site: CX_2
+  scope: us
+- name: "Blackstone"   # H-1B FY24-26: 216, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: blackstone.wd1.myworkdayjobs.com
+  tenant: blackstone
+  site: bx_external_site
+  scope: us
+- name: "Paccar"   # H-1B FY24-26: 214, new-grad posts: 3 (CA 0)
+  ats: successfactors
+  base: https://jobs.paccar.com
+- name: "ABB"   # H-1B FY24-26: 213, new-grad posts: 3 (CA 0)
+  ats: workday
+  host: abb.wd3.myworkdayjobs.com
+  tenant: abb
+  site: external_career_page
+  scope: us
+- name: "Rocket Mortgage"   # H-1B FY24-26: 211, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: quickenloans.wd5.myworkdayjobs.com
+  tenant: quickenloans
+  site: rocket_careers
+  scope: us
+- name: "Western Union"   # H-1B FY24-26: 210, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: westernunion.wd5.myworkdayjobs.com
+  tenant: westernunion
+  site: WesternUnionJobs
+  scope: us
+- name: "AutoZone"   # H-1B FY24-26: 210, new-grad posts: 1 (CA 0)
+  ats: oracle
+  host: egud.fa.us2.oraclecloud.com
+  site: CX_1
+  scope: us
+- name: "University of Kansas Medical Center"   # H-1B FY24-26: 209, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: kumc.wd5.myworkdayjobs.com
+  tenant: kumc
+  site: kumc-jobs
+  scope: us
+- name: "Stanley Black & Decker"   # H-1B FY24-26: 206, new-grad posts: 16 (CA 0)
+  ats: workday
+  host: sbdinc.wd1.myworkdayjobs.com
+  tenant: sbdinc
+  site: Stanley_Black_Decker_Career_Site
+  scope: us
+- name: "Embry-Riddle Aeronautical University"   # H-1B FY24-26: 204, new-grad posts: 3 (CA 0)
+  ats: workday
+  host: embryriddle.wd1.myworkdayjobs.com
+  tenant: embryriddle
+  site: External
+  scope: us
+- name: "Rockwell Automation"   # H-1B FY24-26: 202, new-grad posts: 7 (CA 0)
+  ats: workday
+  host: rockwellautomation.wd1.myworkdayjobs.com
+  tenant: rockwellautomation
+  site: External_Rockwell_Automation
+  scope: us
+- name: "Zebra Technologies"   # H-1B FY24-26: 196, new-grad posts: 19 (CA 0)
+  ats: workday
+  host: zebra.wd501.myworkdayjobs.com
+  tenant: zebra
+  site: Zebra_careers
+  scope: us
+- name: "Brown University"   # H-1B FY24-26: 195, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: brown.wd5.myworkdayjobs.com
+  tenant: brown
+  site: staff-careers-brown
+  scope: us
+- name: "Northeastern University"   # H-1B FY24-26: 194, new-grad posts: 9 (CA 0)
+  ats: workday
+  host: northeastern.wd1.myworkdayjobs.com
+  tenant: northeastern
+  site: careers
+  scope: us
+- name: "McDonald's"   # H-1B FY24-26: 193, new-grad posts: 3 (CA 0)
+  ats: successfactors
+  base: https://jobs.mcdonalds.com
+- name: "Athena Health"   # H-1B FY24-26: 193, new-grad posts: 4 (CA 0)
+  ats: workday
+  host: athenahealth.wd1.myworkdayjobs.com
+  tenant: athenahealth
+  site: External
+  scope: us
+- name: "Hitachi Energy"   # H-1B FY24-26: 193, new-grad posts: 4 (CA 0)
+  ats: workday
+  host: hitachi.wd1.myworkdayjobs.com
+  tenant: hitachi
+  site: hitachi
+  scope: us
+- name: "Dow Chemical Company"   # H-1B FY24-26: 192, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: dow.wd1.myworkdayjobs.com
+  tenant: dow
+  site: ExternalCareers
+  scope: us
+- name: "REI Systems"   # H-1B FY24-26: 192, new-grad posts: 2 (CA 0)
+  ats: icims
+  host: careers-reisystems.icims.com
+- name: "Pfizer"   # H-1B FY24-26: 191, new-grad posts: 19 (CA 0)
+  ats: workday
+  host: pfizer.wd1.myworkdayjobs.com
+  tenant: pfizer
+  site: internaljobs
+  scope: us
+- name: "Mass General Brigham"   # H-1B FY24-26: 190, new-grad posts: 27 (CA 0)
+  ats: workday
+  host: massgeneralbrigham.wd1.myworkdayjobs.com
+  tenant: massgeneralbrigham
+  site: mgbexternal
+  scope: us
+- name: "Sanofi"   # H-1B FY24-26: 186, new-grad posts: 3 (CA 0)
+  ats: workday
+  host: sanofi.wd3.myworkdayjobs.com
+  tenant: sanofi
+  site: SanofiCareers
+  scope: us
+- name: "Schweitzer Engineering Laboratories"   # H-1B FY24-26: 185, new-grad posts: 12 (CA 0)
+  ats: workday
+  host: selinc.wd1.myworkdayjobs.com
+  tenant: selinc
+  site: SEL
+  scope: us
+- name: "Cleveland Clinic"   # H-1B FY24-26: 184, new-grad posts: 7 (CA 0)
+  ats: workday
+  host: ccf.wd1.myworkdayjobs.com
+  tenant: ccf
+  site: ClevelandClinicCareers
+  scope: us
+- name: "STV"   # H-1B FY24-26: 184, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: stvinc.wd5.myworkdayjobs.com
+  tenant: stvinc
+  site: stv
+  scope: us
+- name: "CCC Intelligent Solutions"   # H-1B FY24-26: 184, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: cccis.wd1.myworkdayjobs.com
+  tenant: cccis
+  site: broadbean_external
+  scope: us
+- name: "TriNet"   # H-1B FY24-26: 183, new-grad posts: 2 (CA 0)
+  ats: oracle
+  host: fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com
+  site: CX_1
+  scope: us
+- name: "Marlabs"   # H-1B FY24-26: 180, new-grad posts: 2 (CA 0)
+  ats: smartrecruiters
+  id: MarlabsInc1
+- name: "Trimble"   # H-1B FY24-26: 172, new-grad posts: 3 (CA 0)
+  ats: workday
+  host: trimble.wd1.myworkdayjobs.com
+  tenant: trimble
+  site: TrimbleCareers
+  scope: us
+- name: "Turner & Townsend"   # H-1B FY24-26: 168, new-grad posts: 8 (CA 1)
+  ats: smartrecruiters
+  id: TurnerTownsend
+- name: "Remitly"   # H-1B FY24-26: 166, new-grad posts: 4 (CA 0)
+  ats: workday
+  host: remitly.wd5.myworkdayjobs.com
+  tenant: remitly
+  site: Remitly_Careers
+  scope: us
+- name: "DaVita"   # H-1B FY24-26: 163, new-grad posts: 15 (CA 1)
+  ats: workday
+  host: davita.wd1.myworkdayjobs.com
+  tenant: davita
+  site: DKC_External
+  scope: us
+- name: "Samsung Research America"   # H-1B FY24-26: 161, new-grad posts: 1 (CA 1)
+  ats: greenhouse
+  id: samsungresearchamericainternship
+- name: "University of Mississippi Medical Center"   # H-1B FY24-26: 160, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: ummc.wd5.myworkdayjobs.com
+  tenant: ummc
+  site: UMCCareers
+  scope: us
+- name: "Invesco"   # H-1B FY24-26: 157, new-grad posts: 4 (CA 0)
+  ats: workday
+  host: invesco.wd1.myworkdayjobs.com
+  tenant: invesco
+  site: IVZ
+  scope: us
+- name: "University of Arkansas"   # H-1B FY24-26: 155, new-grad posts: 21 (CA 0)
+  ats: workday
+  host: uasys.wd5.myworkdayjobs.com
+  tenant: uasys
+  site: uasys
+  scope: us
+- name: "Emory Healthcare"   # H-1B FY24-26: 154, new-grad posts: 5 (CA 0)
+  ats: icims
+  host: non-clinical-emory.icims.com
+- name: "University of Louisville"   # H-1B FY24-26: 148, new-grad posts: 3 (CA 0)
+  ats: workday
+  host: uofl.wd1.myworkdayjobs.com
+  tenant: uofl
+  site: UofLCareerSite
+  scope: us
+- name: "Blue Cross Blue Shield of Michigan"   # H-1B FY24-26: 147, new-grad posts: 4 (CA 0)
+  ats: oracle
+  host: ejko.fa.us2.oraclecloud.com
+  site: CX_3
+  scope: us
+- name: "The Jackson Laboratory"   # H-1B FY24-26: 145, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: thejacksonlaboratory.wd503.myworkdayjobs.com
+  tenant: thejacksonlaboratory
+  site: External_JAX
+  scope: us
+- name: "NCR Voyix"   # H-1B FY24-26: 143, new-grad posts: 7 (CA 0)
+  ats: workday
+  host: ncr.wd1.myworkdayjobs.com
+  tenant: ncr
+  site: ext_us
+  scope: us
+- name: "Texas A&M AgriLife Research"   # H-1B FY24-26: 142, new-grad posts: 3 (CA 0)
+  ats: workday
+  host: tamus.wd1.myworkdayjobs.com
+  tenant: tamus
+  site: AgriLife_Research_External
+  scope: us
+- name: "Ryder System"   # H-1B FY24-26: 142, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: ryder.wd5.myworkdayjobs.com
+  tenant: ryder
+  site: RyderCareers
+  scope: us
+- name: "The Home Depot"   # H-1B FY24-26: 141, new-grad posts: 33 (CA 0)
+  ats: workday
+  host: homedepot.wd5.myworkdayjobs.com
+  tenant: homedepot
+  site: careerdepot
+  scope: us
+- name: "ServiceTitan"   # H-1B FY24-26: 141, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: servicetitan.wd1.myworkdayjobs.com
+  tenant: servicetitan
+  site: ServiceTitan
+  scope: us
+- name: "MultiCare Health System"   # H-1B FY24-26: 140, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: multicare.wd1.myworkdayjobs.com
+  tenant: multicare
+  site: multicare
+  scope: us
+- name: "BJ's Wholesale Club"   # H-1B FY24-26: 139, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: bjswholesaleclub.wd1.myworkdayjobs.com
+  tenant: bjswholesaleclub
+  site: BJsCareers
+  scope: us
+- name: "Jabil"   # H-1B FY24-26: 136, new-grad posts: 54 (CA 0)
+  ats: workday
+  host: jabil.wd5.myworkdayjobs.com
+  tenant: jabil
+  site: Jabil_Careers
+  scope: us
+- name: "CDW Corporation"   # H-1B FY24-26: 136, new-grad posts: 3 (CA 0)
+  ats: workday
+  host: cdw.wd5.myworkdayjobs.com
+  tenant: cdw
+  site: careers
+  scope: us
+- name: "PepsiCo"   # H-1B FY24-26: 132, new-grad posts: 3 (CA 0)
+  ats: icims
+  host: uscareers-pepsico.icims.com
+- name: "Genuine Parts Company"   # H-1B FY24-26: 131, new-grad posts: 11 (CA 0)
+  ats: workday
+  host: genpt.wd1.myworkdayjobs.com
+  tenant: genpt
+  site: Careers
+  scope: us
+- name: "Super Micro Computer"   # H-1B FY24-26: 131, new-grad posts: 17 (CA 15)
+  ats: successfactors
+  base: https://jobs.supermicro.com
+- name: "Lennox International"   # H-1B FY24-26: 131, new-grad posts: 2 (CA 0)
+  ats: icims
+  host: uscareers-lennox.icims.com
+- name: "Corewell Health"   # H-1B FY24-26: 128, new-grad posts: 5 (CA 0)
+  ats: workday
+  host: spectrumhealth.wd5.myworkdayjobs.com
+  tenant: spectrumhealth
+  site: CorewellHealthCareers
+  scope: us
+- name: "Geosyntec Consultants"   # H-1B FY24-26: 125, new-grad posts: 4 (CA 0)
+  ats: icims
+  host: careers-geosyntec.icims.com
+- name: "Molina Healthcare"   # H-1B FY24-26: 124, new-grad posts: 4 (CA 0)
+  ats: oracle
+  host: hckd.fa.us2.oraclecloud.com
+  site: CX_1
+  scope: us
+- name: "University of Central Florida"   # H-1B FY24-26: 124, new-grad posts: 5 (CA 0)
+  ats: workday
+  host: ucf.wd1.myworkdayjobs.com
+  tenant: ucf
+  site: careers
+  scope: us
+- name: "Klaviyo"   # H-1B FY24-26: 124, new-grad posts: 3 (CA 0)
+  ats: greenhouse
+  id: klaviyo   # campus board empty on 2026-11-24; main board has the new-grad roles too
+- name: "Rochester Institute of Technology"   # H-1B FY24-26: 122, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: rit.wd12.myworkdayjobs.com
+  tenant: rit
+  site: careers
+  scope: us
+- name: "Itron"   # H-1B FY24-26: 121, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: itron.wd5.myworkdayjobs.com
+  tenant: itron
+  site: Early_Careers
+  scope: us
+- name: "Integrity"   # H-1B FY24-26: 118, new-grad posts: 5 (CA 1)
+  ats: workday
+  host: integritymarketing.wd1.myworkdayjobs.com
+  tenant: integritymarketing
+  site: Integrity
+  scope: us
+- name: "Philips"   # H-1B FY24-26: 117, new-grad posts: 4 (CA 0)
+  ats: workday
+  host: philips.wd3.myworkdayjobs.com
+  tenant: philips
+  site: jobs-and-careers
+  scope: us
+- name: "Etsy"   # H-1B FY24-26: 116, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: etsy.wd5.myworkdayjobs.com
+  tenant: etsy
+  site: Etsy_Careers
+  scope: us
+- name: "The Children's Mercy Hospital"   # H-1B FY24-26: 115, new-grad posts: 1 (CA 0)
+  ats: icims
+  host: jobs-childrensmercykc.icims.com
+- name: "Utah State University"   # H-1B FY24-26: 115, new-grad posts: 3 (CA 0)
+  ats: icims
+  host: careers-usu.icims.com
+- name: "Arrow Electronics"   # H-1B FY24-26: 114, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: arrow.wd1.myworkdayjobs.com
+  tenant: arrow
+  site: ac
+  scope: us
+- name: "HealthEdge"   # H-1B FY24-26: 113, new-grad posts: 1 (CA 0)
+  ats: icims
+  host: careers-healthedge.icims.com
+- name: "Regions Bank"   # H-1B FY24-26: 112, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: regions.wd5.myworkdayjobs.com
+  tenant: regions
+  site: regions_careers
+  scope: us
+- name: "ICF International"   # H-1B FY24-26: 110, new-grad posts: 11 (CA 0)
+  ats: workday
+  host: icf.wd5.myworkdayjobs.com
+  tenant: icf
+  site: icfexternal_career_site
+  scope: us
+- name: "Unisys"   # H-1B FY24-26: 110, new-grad posts: 3 (CA 0)
+  ats: workday
+  host: unisys.wd5.myworkdayjobs.com
+  tenant: unisys
+  site: External
+  scope: us
+- name: "WGU"   # H-1B FY24-26: 109, new-grad posts: 6 (CA 0)
+  ats: workday
+  host: wgu.wd5.myworkdayjobs.com
+  tenant: wgu
+  site: External
+  scope: us
+- name: "CSC"   # H-1B FY24-26: 105, new-grad posts: 2 (CA 0)
+  ats: oracle
+  host: hczw.fa.us2.oraclecloud.com
+  site: CX_1001
+  scope: us
+- name: "HUB International"   # H-1B FY24-26: 103, new-grad posts: 5 (CA 0)
+  ats: workday
+  host: hubinternational.wd1.myworkdayjobs.com
+  tenant: hubinternational
+  site: HUBInternational
+  scope: us
+- name: "Morningstar"   # H-1B FY24-26: 102, new-grad posts: 6 (CA 0)
+  ats: workday
+  host: morningstar.wd5.myworkdayjobs.com
+  tenant: morningstar
+  site: Morningstar
+  scope: us
+- name: "Ohiohealth"   # H-1B FY24-26: 101, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: ohiohealth.wd5.myworkdayjobs.com
+  tenant: ohiohealth
+  site: ohiohealthjobs
+  scope: us
+- name: "Procore Technologies"   # H-1B FY24-26: 99, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: procore.wd12.myworkdayjobs.com
+  tenant: procore
+  site: Procore_External_Careers
+  scope: us
+- name: "Bloom Energy"   # H-1B FY24-26: 98, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: bloomenergy.wd1.myworkdayjobs.com
+  tenant: bloomenergy
+  site: bloomenergycareers
+  scope: us
+- name: "SailPoint"   # H-1B FY24-26: 97, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: sailpoint.wd1.myworkdayjobs.com
+  tenant: sailpoint
+  site: SailPoint
+  scope: us
+- name: "Smith+Nephew"   # H-1B FY24-26: 96, new-grad posts: 3 (CA 0)
+  ats: workday
+  host: smithnephew.wd5.myworkdayjobs.com
+  tenant: smithnephew
+  site: External
+  scope: us
+- name: "Daimler Truck"   # H-1B FY24-26: 94, new-grad posts: 23 (CA 0)
+  ats: workday
+  host: dtna.wd5.myworkdayjobs.com
+  tenant: dtna
+  site: dtna_affiliate
+  scope: us
+- name: "BP"   # H-1B FY24-26: 94, new-grad posts: 16 (CA 0)
+  ats: workday
+  host: bpinternational.wd3.myworkdayjobs.com
+  tenant: bpinternational
+  site: bpEarlyCareers
+  scope: us
+- name: "Moderna"   # H-1B FY24-26: 94, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: modernatx.wd1.myworkdayjobs.com
+  tenant: modernatx
+  site: M_tx
+  scope: us
+- name: "Michael Baker International"   # H-1B FY24-26: 93, new-grad posts: 2 (CA 0)
+  ats: oracle
+  host: ebxs.fa.us2.oraclecloud.com
+  site: CX_2
+  scope: us
+- name: "Neuberger Berman"   # H-1B FY24-26: 93, new-grad posts: 4 (CA 0)
+  ats: workday
+  host: nb.wd1.myworkdayjobs.com
+  tenant: nb
+  site: NBCareers
+  scope: us
+- name: "Highmark Health"   # H-1B FY24-26: 93, new-grad posts: 7 (CA 4)
+  ats: workday
+  host: highmarkhealth.wd1.myworkdayjobs.com
+  tenant: highmarkhealth
+  site: highmark
+  scope: us
+- name: "SRI International"   # H-1B FY24-26: 92, new-grad posts: 9 (CA 3)
+  ats: icims
+  host: careers-sri.icims.com
+- name: "Bose"   # H-1B FY24-26: 91, new-grad posts: 4 (CA 0)
+  ats: workday
+  host: boseallaboutme.wd503.myworkdayjobs.com
+  tenant: boseallaboutme
+  site: Bose_Careers
+  scope: us
+- name: "S&P Global"   # H-1B FY24-26: 91, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: spgi.wd5.myworkdayjobs.com
+  tenant: spgi
+  site: SPGI_Careers
+  scope: us
+- name: "Ecolab"   # H-1B FY24-26: 90, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: ecolab.wd1.myworkdayjobs.com
+  tenant: ecolab
+  site: ecolab_external
+  scope: us
+- name: "Choice Hotels"   # H-1B FY24-26: 89, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: choicehotels.wd5.myworkdayjobs.com
+  tenant: choicehotels
+  site: External
+  scope: us
+- name: "Tyson Foods"   # H-1B FY24-26: 88, new-grad posts: 10 (CA 0)
+  ats: workday
+  host: tysonfoods.wd5.myworkdayjobs.com
+  tenant: tysonfoods
+  site: TSN
+  scope: us
+- name: "Uline"   # H-1B FY24-26: 88, new-grad posts: 11 (CA 0)
+  ats: workday
+  host: uline.wd1.myworkdayjobs.com
+  tenant: uline
+  site: Uline_Careers
+  scope: us
+- name: "Corning"   # H-1B FY24-26: 88, new-grad posts: 7 (CA 0)
+  ats: successfactors
+  base: https://corningjobs.corning.com
+- name: "Silicon Laboratories"   # H-1B FY24-26: 88, new-grad posts: 6 (CA 0)
+  ats: workday
+  host: silabs.wd1.myworkdayjobs.com
+  tenant: silabs
+  site: SiliconlabsCareers
+  scope: us
+- name: "University of Wyoming"   # H-1B FY24-26: 88, new-grad posts: 2 (CA 0)
+  ats: oracle
+  host: eeik.fa.us2.oraclecloud.com
+  site: CX_1
+  scope: us
+- name: "Vizient"   # H-1B FY24-26: 87, new-grad posts: 9 (CA 0)
+  ats: workday
+  host: vizient.wd1.myworkdayjobs.com
+  tenant: vizient
+  site: Vizient_Careers
+  scope: us
+- name: "Nationwide Children's Hospital"   # H-1B FY24-26: 85, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: nationwidechildrens.wd5.myworkdayjobs.com
+  tenant: nationwidechildrens
+  site: NCHCareers
+  scope: us
+- name: "blend360"   # H-1B FY24-26: 84, new-grad posts: 2 (CA 0)
+  ats: smartrecruiters
+  id: Blend360
+- name: "University of Nevada, Las Vegas"   # H-1B FY24-26: 84, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: nshe.wd1.myworkdayjobs.com
+  tenant: nshe
+  site: unlv-external
+  scope: us
+- name: "University of Nevada, Reno"   # H-1B FY24-26: 83, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: nshe.wd1.myworkdayjobs.com
+  tenant: nshe
+  site: UNR-external
+  scope: us
+- name: "Lear"   # H-1B FY24-26: 83, new-grad posts: 1 (CA 0)
+  ats: successfactors
+  base: https://jobs.lear.com
+- name: "CDK Global"   # H-1B FY24-26: 82, new-grad posts: 3 (CA 0)
+  ats: workday
+  host: cdk.wd1.myworkdayjobs.com
+  tenant: cdk
+  site: CDK
+  scope: us
+- name: "OCLC"   # H-1B FY24-26: 81, new-grad posts: 4 (CA 0)
+  ats: workday
+  host: oclc.wd1.myworkdayjobs.com
+  tenant: oclc
+  site: OCLC_Careers
+  scope: us
+- name: "Cintas"   # H-1B FY24-26: 80, new-grad posts: 2 (CA 0)
+  ats: successfactors
+  base: https://careers.cintas.com
+- name: "Clearwater Analytics"   # H-1B FY24-26: 79, new-grad posts: 7 (CA 0)
+  ats: workday
+  host: clearwateranalytics.wd1.myworkdayjobs.com
+  tenant: clearwateranalytics
+  site: Clearwater_Analytics_Careers
+  scope: us
+- name: "Syneos Health"   # H-1B FY24-26: 79, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: syneoshealth.wd12.myworkdayjobs.com
+  tenant: syneoshealth
+  site: Syneos_Health_External_Site
+  scope: us
+- name: "CHS"   # H-1B FY24-26: 77, new-grad posts: 1 (CA 0)
+  ats: successfactors
+  base: https://careers.chsinc.com
+- name: "NRG Energy"   # H-1B FY24-26: 75, new-grad posts: 35 (CA 2)
+  ats: successfactors
+  base: https://careers.nrgenergy.com/SMARTHOMES
+- name: "W.W. Grainger"   # H-1B FY24-26: 75, new-grad posts: 1 (CA 0)
+  ats: successfactors
+  base: https://jobs.grainger.com/ImperialSupplies
+- name: "Concord"   # H-1B FY24-26: 71, new-grad posts: 1 (CA 0)
+  ats: icims
+  host: careers-concord.icims.com
+- name: "PPG Industries"   # H-1B FY24-26: 71, new-grad posts: 4 (CA 0)
+  ats: workday
+  host: ppg.wd5.myworkdayjobs.com
+  tenant: ppg
+  site: PPG_CAREERS
+  scope: us
+- name: "Elsevier"   # H-1B FY24-26: 70, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: relx.wd3.myworkdayjobs.com
+  tenant: relx
+  site: ElsevierJobs
+  scope: us
+- name: "Gannett Fleming"   # H-1B FY24-26: 70, new-grad posts: 2 (CA 0)
+  ats: icims
+  host: careers-gannettfleming.icims.com
+- name: "Regal Rexnord"   # H-1B FY24-26: 69, new-grad posts: 6 (CA 0)
+  ats: workday
+  host: regalrexnord.wd1.myworkdayjobs.com
+  tenant: regalrexnord
+  site: careers
+  scope: us
+- name: "Allegiant Air"   # H-1B FY24-26: 69, new-grad posts: 4 (CA 0)
+  ats: lever
+  id: allegiantair
+- name: "Sanford Health"   # H-1B FY24-26: 69, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: sanford.wd5.myworkdayjobs.com
+  tenant: sanford
+  site: sanfordhealth
+  scope: us
+- name: "Comscore"   # H-1B FY24-26: 68, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: comscore.wd5.myworkdayjobs.com
+  tenant: comscore
+  site: External
+  scope: us
+- name: "Globus Medical"   # H-1B FY24-26: 67, new-grad posts: 10 (CA 0)
+  ats: workday
+  host: globusmedical.wd5.myworkdayjobs.com
+  tenant: globusmedical
+  site: GMED_Careers
+  scope: us
+- name: "AspenTech"   # H-1B FY24-26: 66, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: aspentech.wd5.myworkdayjobs.com
+  tenant: aspentech
+  site: aspentech
+  scope: us
+- name: "Denso"   # H-1B FY24-26: 66, new-grad posts: 5 (CA 0)
+  ats: oracle
+  host: hcwt.fa.us2.oraclecloud.com
+  site: CX
+  scope: us
+- name: "Mizuho Securities USA"   # H-1B FY24-26: 66, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: mizuho.wd1.myworkdayjobs.com
+  tenant: mizuho
+  site: mizuhoamericas
+  scope: us
+- name: "Everest"   # H-1B FY24-26: 66, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: everestre.wd5.myworkdayjobs.com
+  tenant: everestre
+  site: careers
+  scope: us
+- name: "INTEGRIS Health"   # H-1B FY24-26: 66, new-grad posts: 1 (CA 0)
+  ats: oracle
+  host: ertr.fa.us2.oraclecloud.com
+  site: CX_3001
+  scope: us
+- name: "Unum"   # H-1B FY24-26: 65, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: unum.wd1.myworkdayjobs.com
+  tenant: unum
+  site: external
+  scope: us
+- name: "Guidehouse"   # H-1B FY24-26: 65, new-grad posts: 16 (CA 0)
+  ats: workday
+  host: guidehouse.wd1.myworkdayjobs.com
+  tenant: guidehouse
+  site: external
+  scope: us
+- name: "City of Philadelphia"   # H-1B FY24-26: 65, new-grad posts: 2 (CA 0)
+  ats: smartrecruiters
+  id: CityofPhiladelphia
+- name: "FORTNA"   # H-1B FY24-26: 65, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: mhs.wd1.myworkdayjobs.com
+  tenant: mhs
+  site: careers
+  scope: us
+- name: "Symphony"   # H-1B FY24-26: 65, new-grad posts: 1 (CA 0)
+  ats: smartrecruiters
+  id: SymphonyCorp1
+- name: "Sensata"   # H-1B FY24-26: 63, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: sensata.wd1.myworkdayjobs.com
+  tenant: sensata
+  site: Sensata-Careers
+  scope: us
+- name: "Mercury Insurance"   # H-1B FY24-26: 62, new-grad posts: 7 (CA 2)
+  ats: icims
+  host: careers-mercuryinsurance.icims.com
+- name: "Newrez"   # H-1B FY24-26: 62, new-grad posts: 4 (CA 0)
+  ats: workday
+  host: newrez.wd1.myworkdayjobs.com
+  tenant: newrez
+  site: NRZ
+  scope: us
+- name: "Acxiom"   # H-1B FY24-26: 61, new-grad posts: 4 (CA 0)
+  ats: workday
+  host: acxiomllc.wd5.myworkdayjobs.com
+  tenant: acxiomllc
+  site: AcxiomUSA
+  scope: us
+- name: "Entergy"   # H-1B FY24-26: 61, new-grad posts: 9 (CA 0)
+  ats: successfactors
+  base: https://jobs.entergy.com
+- name: "Simons Foundation"   # H-1B FY24-26: 61, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: simonsfoundation.wd1.myworkdayjobs.com
+  tenant: simonsfoundation
+  site: simonsfoundationcareers
+  scope: us
+- name: "Auto Club Group"   # H-1B FY24-26: 61, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: acg.wd1.myworkdayjobs.com
+  tenant: acg
+  site: Careers
+  scope: us
+- name: "Radix Trading"   # H-1B FY24-26: 60, new-grad posts: 1 (CA 0)
+  ats: greenhouse
+  id: radixuniversity
+- name: "Royal Bank of Canada"   # H-1B FY24-26: 60, new-grad posts: 5 (CA 0)
+  ats: workday
+  host: rbc.wd3.myworkdayjobs.com
+  tenant: rbc
+  site: rbcglobal1
+  scope: us
+- name: "GRAIL"   # H-1B FY24-26: 60, new-grad posts: 1 (CA 0)
+  ats: lever
+  id: grailbio
+- name: "American Electric Power"   # H-1B FY24-26: 59, new-grad posts: 18 (CA 0)
+  ats: workday
+  host: aep.wd1.myworkdayjobs.com
+  tenant: aep
+  site: AEPCareerSite
+  scope: us
+- name: "Waters"   # H-1B FY24-26: 59, new-grad posts: 3 (CA 1)
+  ats: icims
+  host: uscareers-waters.icims.com
+- name: "3M"   # H-1B FY24-26: 59, new-grad posts: 4 (CA 0)
+  ats: workday
+  host: 3m.wd1.myworkdayjobs.com
+  tenant: 3m
+  site: Search
+  scope: us
+- name: "Florida Gulf Coast University"   # H-1B FY24-26: 59, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: fgcu.wd5.myworkdayjobs.com
+  tenant: fgcu
+  site: eaglejobs
+  scope: us
+- name: "Brown Brothers Harriman"   # H-1B FY24-26: 58, new-grad posts: 3 (CA 0)
+  ats: workday
+  host: bbh.wd5.myworkdayjobs.com
+  tenant: bbh
+  site: BBH
+  scope: us
+- name: "Santander"   # H-1B FY24-26: 58, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: santander.wd3.myworkdayjobs.com
+  tenant: santander
+  site: SantanderCareers
+  scope: us
+- name: "Nestle"   # H-1B FY24-26: 57, new-grad posts: 2 (CA 0)
+  ats: successfactors
+  base: https://jobdetails.nestle.com
+- name: "Florida Atlantic University"   # H-1B FY24-26: 56, new-grad posts: 3 (CA 0)
+  ats: workday
+  host: fau.wd1.myworkdayjobs.com
+  tenant: fau
+  site: FAU
+  scope: us
+- name: "Ann & Robert H. Lurie Children\u2019s Hospital of Chicago"   # H-1B FY24-26: 56, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: luriechildrens.wd1.myworkdayjobs.com
+  tenant: luriechildrens
+  site: externalportal
+  scope: us
+- name: "Howard University"   # H-1B FY24-26: 56, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: howard.wd1.myworkdayjobs.com
+  tenant: howard
+  site: HU
+  scope: us
+- name: "Worcester Polytechnic Institute"   # H-1B FY24-26: 56, new-grad posts: 5 (CA 0)
+  ats: workday
+  host: wpi.wd5.myworkdayjobs.com
+  tenant: wpi
+  site: WPI_External_Career_Site
+  scope: us
+- name: "AHEAD"   # H-1B FY24-26: 56, new-grad posts: 7 (CA 0)
+  ats: lever
+  id: thinkahead
+- name: "Global Payments"   # H-1B FY24-26: 56, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: tsys.wd1.myworkdayjobs.com
+  tenant: tsys
+  site: tsys
+  scope: us
+- name: "LMI"   # H-1B FY24-26: 55, new-grad posts: 9 (CA 3)
+  ats: icims
+  host: careers-lmi.icims.com
+- name: "Belk"   # H-1B FY24-26: 55, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: belk.wd1.myworkdayjobs.com
+  tenant: belk
+  site: careers-collegecampus
+  scope: us
+- name: "Brigham Young University"   # H-1B FY24-26: 55, new-grad posts: 5 (CA 0)
+  ats: workday
+  host: byu.wd1.myworkdayjobs.com
+  tenant: byu
+  site: byu-careers
+  scope: us
+- name: "Shure"   # H-1B FY24-26: 54, new-grad posts: 1 (CA 0)
+  ats: icims
+  host: careersus-shure.icims.com
+- name: "Andersen Corporation"   # H-1B FY24-26: 54, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: andersen.wd12.myworkdayjobs.com
+  tenant: andersen
+  site: Andersen_External_Career_Site
+  scope: us
+- name: "Stevens Institute of Technology"   # H-1B FY24-26: 53, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: stevens.wd5.myworkdayjobs.com
+  tenant: stevens
+  site: External
+  scope: us
+- name: "Vertex"   # H-1B FY24-26: 53, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: vertexinc.wd1.myworkdayjobs.com
+  tenant: vertexinc
+  site: VertexInc
+  scope: us
+- name: "Sentara Health"   # H-1B FY24-26: 53, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: sentara.wd1.myworkdayjobs.com
+  tenant: sentara
+  site: SCS
+  scope: us
+- name: "ConocoPhillips"   # H-1B FY24-26: 53, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: conocophillips.wd1.myworkdayjobs.com
+  tenant: conocophillips
+  site: External
+  scope: us
+- name: "GE Vernova"   # H-1B FY24-26: 52, new-grad posts: 49 (CA 0)
+  ats: workday
+  host: gevernova.wd5.myworkdayjobs.com
+  tenant: gevernova
+  site: only_confidential_executive_recruiting
+  scope: us
+- name: "StoneX Group"   # H-1B FY24-26: 52, new-grad posts: 4 (CA 0)
+  ats: icims
+  host: careers-stonex.icims.com
+- name: "Omnicell"   # H-1B FY24-26: 52, new-grad posts: 1 (CA 0)
+  ats: oracle
+  host: elrj.fa.us2.oraclecloud.com
+  site: CX_9001
+  scope: us
+- name: "CrossCountry Consulting"   # H-1B FY24-26: 52, new-grad posts: 3 (CA 0)
+  ats: lever
+  id: crosscountry-consulting
+- name: "Xylem"   # H-1B FY24-26: 51, new-grad posts: 5 (CA 0)
+  ats: workday
+  host: xylem.wd5.myworkdayjobs.com
+  tenant: xylem
+  site: xylem-careers
+  scope: us
+- name: "Adient"   # H-1B FY24-26: 51, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: adient.wd3.myworkdayjobs.com
+  tenant: adient
+  site: External
+  scope: us
+- name: "Nissan"   # H-1B FY24-26: 50, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: alliance.wd3.myworkdayjobs.com
+  tenant: alliance
+  site: nissanjobs
+  scope: us
+- name: "Snap Finance"   # H-1B FY24-26: 50, new-grad posts: 6 (CA 0)
+  ats: workday
+  host: snapfinance.wd1.myworkdayjobs.com
+  tenant: snapfinance
+  site: snap_external_careers
+  scope: us
+- name: "Republic Services"   # H-1B FY24-26: 50, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: republic.wd5.myworkdayjobs.com
+  tenant: republic
+  site: Republic
+  scope: us
+- name: "ServiceLink"   # H-1B FY24-26: 50, new-grad posts: 1 (CA 0)
+  ats: icims
+  host: careers-svclnk.icims.com
+- name: "Cricut"   # H-1B FY24-26: 50, new-grad posts: 2 (CA 0)
+  ats: smartrecruiters
+  id: Cricut
+- name: "Banner Health"   # H-1B FY24-26: 50, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: bannerhealth.wd108.myworkdayjobs.com
+  tenant: bannerhealth
+  site: Careers
+  scope: us
+- name: "Brandeis University"   # H-1B FY24-26: 49, new-grad posts: 3 (CA 0)
+  ats: workday
+  host: brandeis.wd5.myworkdayjobs.com
+  tenant: brandeis
+  site: Jobs
+  scope: us
+- name: "Winsupply"   # H-1B FY24-26: 49, new-grad posts: 1 (CA 0)
+  ats: smartrecruiters
+  id: Winsupply1
+- name: "Texas A&M University - Corpus Christi"   # H-1B FY24-26: 48, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: tamus.wd1.myworkdayjobs.com
+  tenant: tamus
+  site: TAMUCC_External
+  scope: us
+- name: "HD Supply"   # H-1B FY24-26: 48, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: hdsupply.wd1.myworkdayjobs.com
+  tenant: hdsupply
+  site: External
+  scope: us
+- name: "World Kinect"   # H-1B FY24-26: 48, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: wfscorp.wd5.myworkdayjobs.com
+  tenant: wfscorp
+  site: wfscareers
+  scope: us
+- name: "Elanco"   # H-1B FY24-26: 48, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: elanco.wd5.myworkdayjobs.com
+  tenant: elanco
+  site: External_Career
+  scope: us
+- name: "Eversource Energy"   # H-1B FY24-26: 47, new-grad posts: 4 (CA 0)
+  ats: workday
+  host: eversource.wd1.myworkdayjobs.com
+  tenant: eversource
+  site: ExternalSite
+  scope: us
+- name: "ACI Worldwide "   # H-1B FY24-26: 47, new-grad posts: 1 (CA 0)
+  ats: oracle
+  host: ebwg.fa.us2.oraclecloud.com
+  site: CX
+  scope: us
+- name: "Wellmark"   # H-1B FY24-26: 46, new-grad posts: 9 (CA 0)
+  ats: smartrecruiters
+  id: WellmarkInc
+- name: "CHA Consulting"   # H-1B FY24-26: 45, new-grad posts: 2 (CA 0)
+  ats: icims
+  host: jobs-challp.icims.com
+- name: "Nasdaq"   # H-1B FY24-26: 44, new-grad posts: 6 (CA 0)
+  ats: workday
+  host: nasdaq.wd1.myworkdayjobs.com
+  tenant: nasdaq
+  site: Global_External_Site
+  scope: us
+- name: "University Corporation for Atmospheric Research"   # H-1B FY24-26: 44, new-grad posts: 5 (CA 0)
+  ats: workday
+  host: ucar.wd5.myworkdayjobs.com
+  tenant: ucar
+  site: UCAR_Careers
+  scope: us
+- name: "Lennar"   # H-1B FY24-26: 44, new-grad posts: 3 (CA 0)
+  ats: workday
+  host: lennar.wd1.myworkdayjobs.com
+  tenant: lennar
+  site: Lennar_Jobs
+  scope: us
+- name: "Metropolitan State University of Denver"   # H-1B FY24-26: 44, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: msudenver.wd1.myworkdayjobs.com
+  tenant: msudenver
+  site: MSUDenver
+  scope: us
+- name: "Kenco Management Services"   # H-1B FY24-26: 43, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: kencogroup.wd12.myworkdayjobs.com
+  tenant: kencogroup
+  site: kenco
+  scope: us
+- name: "The Wonderful Company"   # H-1B FY24-26: 43, new-grad posts: 1 (CA 0)
+  ats: smartrecruiters
+  id: TheWonderfulCompany
+- name: "Allegro MicroSystems"   # H-1B FY24-26: 43, new-grad posts: 3 (CA 0)
+  ats: workday
+  host: allegromicro.wd5.myworkdayjobs.com
+  tenant: allegromicro
+  site: allegrocareers
+  scope: us
+- name: "Priceline"   # H-1B FY24-26: 43, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: priceline.wd1.myworkdayjobs.com
+  tenant: priceline
+  site: Priceline
+  scope: us
+- name: "VF"   # H-1B FY24-26: 42, new-grad posts: 3 (CA 0)
+  ats: workday
+  host: vfc.wd5.myworkdayjobs.com
+  tenant: vfc
+  site: vfc_careers
+  scope: us
+- name: "Kodiak Robotics"   # H-1B FY24-26: 42, new-grad posts: 1 (CA 0)
+  ats: greenhouse
+  id: kodiak
+- name: "Kroll"   # H-1B FY24-26: 42, new-grad posts: 1 (CA 0)
+  ats: oracle
+  host: hcxs.fa.us2.oraclecloud.com
+  site: CX_1
+  scope: us
+- name: "The Coca-Cola Company"   # H-1B FY24-26: 42, new-grad posts: 7 (CA 0)
+  ats: workday
+  host: coke.wd1.myworkdayjobs.com
+  tenant: coke
+  site: coca-cola-careers
+  scope: us
+- name: "Aledade"   # H-1B FY24-26: 42, new-grad posts: 2 (CA 0)
+  ats: lever
+  id: aledade
+- name: "Gilbane Building Company"   # H-1B FY24-26: 42, new-grad posts: 2 (CA 0)
+  ats: icims
+  host: careers-gilbaneco.icims.com
+- name: "VML"   # H-1B FY24-26: 42, new-grad posts: 2 (CA 0)
+  ats: greenhouse
+  id: map
+- name: "Horizon media"   # H-1B FY24-26: 41, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: horizonmedia.wd1.myworkdayjobs.com
+  tenant: horizonmedia
+  site: CareerOpportunities
+  scope: us
+- name: "Walleye Capital"   # H-1B FY24-26: 41, new-grad posts: 2 (CA 0)
+  ats: greenhouse
+  id: walleyecapital-external-students
+- name: "Gemini"   # H-1B FY24-26: 41, new-grad posts: 1 (CA 0)
+  ats: greenhouse
+  id: gemini
+- name: "Rambus"   # H-1B FY24-26: 41, new-grad posts: 5 (CA 3)
+  ats: icims
+  host: careers-rambus.icims.com
+- name: "Appalachian Regional Healthcare"   # H-1B FY24-26: 41, new-grad posts: 1 (CA 0)
+  ats: icims
+  host: careers-arh.icims.com
+- name: "PROS Holdings, Inc."   # H-1B FY24-26: 40, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: pros.wd5.myworkdayjobs.com
+  tenant: pros
+  site: pros_careers
+  scope: us
+- name: "Wood"   # H-1B FY24-26: 39, new-grad posts: 1 (CA 0)
+  ats: oracle
+  host: ehif.fa.em2.oraclecloud.com
+  site: CX_1
+  scope: us
+- name: "American University"   # H-1B FY24-26: 38, new-grad posts: 9 (CA 0)
+  ats: workday
+  host: american.wd1.myworkdayjobs.com
+  tenant: american
+  site: au
+  scope: us
+- name: "Centific"   # H-1B FY24-26: 38, new-grad posts: 7 (CA 0)
+  ats: workday
+  host: centific.wd1.myworkdayjobs.com
+  tenant: centific
+  site: Centific_Global
+  scope: us
+  priority: true
+- name: "Trend Micro"   # H-1B FY24-26: 38, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: trendmicro.wd3.myworkdayjobs.com
+  tenant: trendmicro
+  site: External
+  scope: us
+- name: "J.Crew"   # H-1B FY24-26: 37, new-grad posts: 5 (CA 0)
+  ats: workday
+  host: jcrew.wd1.myworkdayjobs.com
+  tenant: jcrew
+  site: jcrewcareers
+  scope: us
+- name: "Prairie View A&M University"   # H-1B FY24-26: 37, new-grad posts: 5 (CA 0)
+  ats: workday
+  host: tamus.wd1.myworkdayjobs.com
+  tenant: tamus
+  site: pvamu_external
+  scope: us
+- name: "Veolia"   # H-1B FY24-26: 37, new-grad posts: 1 (CA 0)
+  ats: smartrecruiters
+  id: VeoliaEnvironnementSA
+- name: "Worldscape Technology"   # H-1B FY24-26: 37, new-grad posts: 1 (CA 0)
+  ats: lever
+  id: worldscape-technology
+- name: "PRA Group"   # H-1B FY24-26: 36, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: pra.wd1.myworkdayjobs.com
+  tenant: pra
+  site: PRA_Careers
+  scope: us
+- name: "Light & Wonder"   # H-1B FY24-26: 35, new-grad posts: 10 (CA 0)
+  ats: workday
+  host: lnw.wd5.myworkdayjobs.com
+  tenant: lnw
+  site: lightwonderexternalcareers
+  scope: us
+- name: "Global Lending Services"   # H-1B FY24-26: 35, new-grad posts: 6 (CA 0)
+  ats: lever
+  id: glsllc
+- name: "Deluxe"   # H-1B FY24-26: 35, new-grad posts: 5 (CA 0)
+  ats: workday
+  host: deluxe.wd5.myworkdayjobs.com
+  tenant: deluxe
+  site: USA_CAN
+  scope: us
+- name: "The New School"   # H-1B FY24-26: 34, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: newschool.wd1.myworkdayjobs.com
+  tenant: newschool
+  site: external
+  scope: us
+- name: "PowerSchool Group"   # H-1B FY24-26: 34, new-grad posts: 1 (CA 0)
+  ats: icims
+  host: careers-powerschool.icims.com
+- name: "Wex"   # H-1B FY24-26: 33, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: wexinc.wd5.myworkdayjobs.com
+  tenant: wexinc
+  site: WEXInc
+  scope: us
+- name: "CrossCountry Mortgage"   # H-1B FY24-26: 33, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: crosscountrymortgage.wd1.myworkdayjobs.com
+  tenant: crosscountrymortgage
+  site: CCMCareers
+  scope: us
+- name: "Civil & Environmental Consultants"   # H-1B FY24-26: 33, new-grad posts: 2 (CA 0)
+  ats: icims
+  host: careers-cecinc.icims.com
+- name: "Kroll Bond Rating Agency"   # H-1B FY24-26: 33, new-grad posts: 1 (CA 0)
+  ats: greenhouse
+  id: krollbondratingagency
+- name: "LeanTaaS"   # H-1B FY24-26: 33, new-grad posts: 1 (CA 0)
+  ats: lever
+  id: leantaas
+- name: "Bloomberg Industry Group"   # H-1B FY24-26: 32, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: bloomberg.wd1.myworkdayjobs.com
+  tenant: bloomberg
+  site: Bloombergindustrygroup_External_Career_Site
+  scope: us
+- name: "Protiviti"   # H-1B FY24-26: 31, new-grad posts: 5 (CA 0)
+  ats: workday
+  host: roberthalf.wd1.myworkdayjobs.com
+  tenant: roberthalf
+  site: ProtivitiNA
+  scope: us
+- name: "AMERICAN SYSTEMS"   # H-1B FY24-26: 31, new-grad posts: 15 (CA 2)
+  ats: icims
+  host: careers-americansystems.icims.com
+- name: "Phillips 66"   # H-1B FY24-26: 31, new-grad posts: 1 (CA 0)
+  ats: successfactors
+  base: https://careers.phillips66.com
+- name: "Texas A&M Transportation Institute"   # H-1B FY24-26: 31, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: tamus.wd1.myworkdayjobs.com
+  tenant: tamus
+  site: TTI_External
+  scope: us
+- name: "Wawa"   # H-1B FY24-26: 31, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: wawa.wd1.myworkdayjobs.com
+  tenant: wawa
+  site: careers
+  scope: us
+- name: "Tarleton State University"   # H-1B FY24-26: 30, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: tamus.wd1.myworkdayjobs.com
+  tenant: tamus
+  site: TARLETON_External
+  scope: us
+- name: "Exponent"   # H-1B FY24-26: 30, new-grad posts: 4 (CA 0)
+  ats: icims
+  host: careers-exponent.icims.com
+- name: "Procter & Gamble"   # H-1B FY24-26: 30, new-grad posts: 13 (CA 0)
+  ats: workday
+  host: pg.wd5.myworkdayjobs.com
+  tenant: pg
+  site: 1000
+  scope: us
+- name: "University of St. Thomas"   # H-1B FY24-26: 30, new-grad posts: 2 (CA 0)
+  ats: icims
+  host: studentemployment-stthomas.icims.com
+- name: "Underwriters Laboratories"   # H-1B FY24-26: 30, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: ulse.wd5.myworkdayjobs.com
+  tenant: ulse
+  site: ulricareers
+  scope: us
+- name: "PointClickCare"   # H-1B FY24-26: 30, new-grad posts: 1 (CA 0)
+  ats: lever
+  id: pointclickcare
+- name: "Prime Therapeutics"   # H-1B FY24-26: 30, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: primetherapeutics.wd1.myworkdayjobs.com
+  tenant: primetherapeutics
+  site: PrimeTherapeuticsCareers
+  scope: us
+- name: "Maven Securities"   # H-1B FY24-26: 29, new-grad posts: 8 (CA 0)
+  ats: greenhouse
+  id: mavensecuritiesholdingltd
+- name: "Sumitomo Pharma America"   # H-1B FY24-26: 29, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: sumitomopharma.wd5.myworkdayjobs.com
+  tenant: sumitomopharma
+  site: smpa
+  scope: us
+- name: "Hyster-Yale Materials Handling"   # H-1B FY24-26: 29, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: hysteryale.wd1.myworkdayjobs.com
+  tenant: hysteryale
+  site: hyster-yalecareers
+  scope: us
+- name: "LivaNova"   # H-1B FY24-26: 29, new-grad posts: 5 (CA 0)
+  ats: workday
+  host: livanova.wd5.myworkdayjobs.com
+  tenant: livanova
+  site: search
+  scope: us
+- name: "Conagra Brands"   # H-1B FY24-26: 29, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: conagrabrands.wd1.myworkdayjobs.com
+  tenant: conagrabrands
+  site: Careers_US
+  scope: us
+- name: "American Bureau of Shipping"   # H-1B FY24-26: 29, new-grad posts: 1 (CA 0)
+  ats: oracle
+  host: hbbq.fa.us2.oraclecloud.com
+  site: CX_1
+  scope: us
+- name: "Jain Global"   # H-1B FY24-26: 29, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: jainglobal.wd5.myworkdayjobs.com
+  tenant: jainglobal
+  site: ExternalSite
+  scope: us
+- name: "Starr Insurance"   # H-1B FY24-26: 28, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: starrcompanies.wd1.myworkdayjobs.com
+  tenant: starrcompanies
+  site: careers
+  scope: us
+- name: "BlueCross BlueShield of South Carolina"   # H-1B FY24-26: 28, new-grad posts: 12 (CA 0)
+  ats: workday
+  host: ourhrconnect.wd501.myworkdayjobs.com
+  tenant: ourhrconnect
+  site: SCBlues
+  scope: us
+- name: "Emerson Electric"   # H-1B FY24-26: 27, new-grad posts: 23 (CA 0)
+  ats: oracle
+  host: hdjq.fa.us2.oraclecloud.com
+  site: CX_1
+  scope: us
+- name: "QVC Group"   # H-1B FY24-26: 27, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: qvc.wd5.myworkdayjobs.com
+  tenant: qvc
+  site: QRG
+  scope: us
+- name: "Albertsons"   # H-1B FY24-26: 27, new-grad posts: 18 (CA 2)
+  ats: oracle
+  host: eofd.fa.us6.oraclecloud.com
+  site: CX_1001
+  scope: us
+- name: "AG Technologies"   # H-1B FY24-26: 27, new-grad posts: 4 (CA 0)
+  ats: smartrecruiters
+  id: AGTechnologies1
+- name: "Health Research"   # H-1B FY24-26: 27, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: healthresearch.wd1.myworkdayjobs.com
+  tenant: healthresearch
+  site: hri_careers
+  scope: us
+- name: "Baptist Health"   # H-1B FY24-26: 27, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: bhs.wd1.myworkdayjobs.com
+  tenant: bhs
+  site: careers
+  scope: us
+- name: "WellSky"   # H-1B FY24-26: 26, new-grad posts: 10 (CA 0)
+  ats: workday
+  host: wellsky.wd1.myworkdayjobs.com
+  tenant: wellsky
+  site: WellSkyCareers
+  scope: us
+- name: "Vertiv"   # H-1B FY24-26: 26, new-grad posts: 28 (CA 0)
+  ats: oracle
+  host: egup.fa.us2.oraclecloud.com
+  site: CX
+  scope: us
+- name: "Nucor"   # H-1B FY24-26: 26, new-grad posts: 4 (CA 1)
+  ats: successfactors
+  base: https://jobs.nucor.com
+- name: "Signify"   # H-1B FY24-26: 26, new-grad posts: 3 (CA 0)
+  ats: workday
+  host: lighting.wd3.myworkdayjobs.com
+  tenant: lighting
+  site: jobs-and-careers
+  scope: us
+- name: "Azenta"   # H-1B FY24-26: 26, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: azenta.wd1.myworkdayjobs.com
+  tenant: azenta
+  site: AzentaJobs
+  scope: us
+- name: "CHEP"   # H-1B FY24-26: 26, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: brambles.wd5.myworkdayjobs.com
+  tenant: brambles
+  site: Brambles_Careers
+  scope: us
+- name: "Stefanini"   # H-1B FY24-26: 26, new-grad posts: 1 (CA 0)
+  ats: smartrecruiters
+  id: Stefanini1
+- name: "Dominion Energy"   # H-1B FY24-26: 25, new-grad posts: 8 (CA 0)
+  ats: successfactors
+  base: https://careers.dominionenergy.com
+- name: "Uhaul"   # H-1B FY24-26: 25, new-grad posts: 6 (CA 0)
+  ats: workday
+  host: uhaul.wd1.myworkdayjobs.com
+  tenant: uhaul
+  site: UhaulJobs
+  scope: us
+- name: "S&C Electric Company"   # H-1B FY24-26: 25, new-grad posts: 2 (CA 0)
+  ats: oracle
+  host: ejia.fa.us6.oraclecloud.com
+  site: CX_1001
+  scope: us
+- name: "Polaris"   # H-1B FY24-26: 25, new-grad posts: 3 (CA 0)
+  ats: workday
+  host: polaris.wd5.myworkdayjobs.com
+  tenant: polaris
+  site: PolarisJobs
+  scope: us
+- name: "Houlihan Lokey"   # H-1B FY24-26: 25, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: hl.wd1.myworkdayjobs.com
+  tenant: hl
+  site: Campus
+  scope: us
+- name: "PDI Technologies"   # H-1B FY24-26: 25, new-grad posts: 1 (CA 0)
+  ats: lever
+  id: pditechnologies
+- name: "ZOLL Medical"   # H-1B FY24-26: 24, new-grad posts: 5 (CA 0)
+  ats: workday
+  host: zoll.wd5.myworkdayjobs.com
+  tenant: zoll
+  site: ZOLLMedicalCorp
+  scope: us
+- name: "Benefis Health System"   # H-1B FY24-26: 24, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: benefis.wd1.myworkdayjobs.com
+  tenant: benefis
+  site: bhs
+  scope: us
+- name: "Solenis"   # H-1B FY24-26: 24, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: solenis.wd1.myworkdayjobs.com
+  tenant: solenis
+  site: Solenis
+  scope: us
+- name: "MatrixCare"   # H-1B FY24-26: 24, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: resmed.wd3.myworkdayjobs.com
+  tenant: resmed
+  site: MatrixCare_External_Careers
+  scope: us
+- name: "Axcelis Technologies"   # H-1B FY24-26: 24, new-grad posts: 4 (CA 0)
+  ats: workday
+  host: axcelis.wd1.myworkdayjobs.com
+  tenant: axcelis
+  site: axcelis
+  scope: us
+- name: "Illuminate USA"   # H-1B FY24-26: 24, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: illuminateusa.wd503.myworkdayjobs.com
+  tenant: illuminateusa
+  site: Illuminate_Careers
+  scope: us
+- name: "Bank of Montreal"   # H-1B FY24-26: 23, new-grad posts: 7 (CA 0)
+  ats: workday
+  host: bmo.wd3.myworkdayjobs.com
+  tenant: bmo
+  site: External
+  scope: us
+- name: "Airgas"   # H-1B FY24-26: 23, new-grad posts: 4 (CA 0)
+  ats: workday
+  host: airliquidehr.wd3.myworkdayjobs.com
+  tenant: airliquidehr
+  site: airgasexternalcareer
+  scope: us
+- name: "Ascensus"   # H-1B FY24-26: 23, new-grad posts: 3 (CA 0)
+  ats: workday
+  host: ascensushr.wd1.myworkdayjobs.com
+  tenant: ascensushr
+  site: ascensuscareers
+  scope: us
+- name: "Topcon Positioning"   # H-1B FY24-26: 23, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: topcon.wd1.myworkdayjobs.com
+  tenant: topcon
+  site: TopconPositioningCareers
+  scope: us
+- name: "FLSmidth"   # H-1B FY24-26: 23, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: flsmidth.wd3.myworkdayjobs.com
+  tenant: flsmidth
+  site: FLS_Global
+  scope: us
+- name: "Allison Transmission"   # H-1B FY24-26: 22, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: allisontransmission.wd1.myworkdayjobs.com
+  tenant: allisontransmission
+  site: ATI-External
+  scope: us
+- name: "Scientific Games"   # H-1B FY24-26: 22, new-grad posts: 18 (CA 0)
+  ats: workday
+  host: sglottery.wd5.myworkdayjobs.com
+  tenant: sglottery
+  site: ScientificGamesExternalCareers
+  scope: us
+- name: "Albany Medical College"   # H-1B FY24-26: 22, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: albanymed.wd5.myworkdayjobs.com
+  tenant: albanymed
+  site: albany_med
+  scope: us
+- name: "doTERRA"   # H-1B FY24-26: 22, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: doterra.wd1.myworkdayjobs.com
+  tenant: doterra
+  site: doTERRACareers
+  scope: us
+- name: "ExxonMobil"   # H-1B FY24-26: 22, new-grad posts: 5 (CA 0)
+  ats: successfactors
+  base: https://jobs.exxonmobil.com
+- name: "Albemarle"   # H-1B FY24-26: 22, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: albemarle.wd5.myworkdayjobs.com
+  tenant: albemarle
+  site: External
+  scope: us
+- name: "Vanasse Hangen Brustlin"   # H-1B FY24-26: 22, new-grad posts: 2 (CA 0)
+  ats: icims
+  host: careers-vhb.icims.com
+- name: "Encova"   # H-1B FY24-26: 22, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: encova.wd1.myworkdayjobs.com
+  tenant: encova
+  site: Search
+  scope: us
+- name: "Resideo"   # H-1B FY24-26: 22, new-grad posts: 1 (CA 0)
+  ats: oracle
+  host: ehtl.fa.us6.oraclecloud.com
+  site: CX
+  scope: us
+- name: "eClerx"   # H-1B FY24-26: 22, new-grad posts: 1 (CA 0)
+  ats: oracle
+  host: fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com
+  site: CX_1
+  scope: us
+- name: "Columbia Sportswear Company"   # H-1B FY24-26: 21, new-grad posts: 8 (CA 0)
+  ats: workday
+  host: columbiasportswearcompany.wd5.myworkdayjobs.com
+  tenant: columbiasportswearcompany
+  site: CSC_Careers
+  scope: us
+- name: "Ivy Tech Community College"   # H-1B FY24-26: 21, new-grad posts: 4 (CA 0)
+  ats: workday
+  host: ivytech.wd1.myworkdayjobs.com
+  tenant: ivytech
+  site: ivy_tech_careers
+  scope: us
+- name: "Piper Sandler"   # H-1B FY24-26: 21, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: pipersandler.wd501.myworkdayjobs.com
+  tenant: pipersandler
+  site: Piper_Sandler_Careers
+  scope: us
+- name: "Flexera"   # H-1B FY24-26: 21, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: flexerasoftware.wd1.myworkdayjobs.com
+  tenant: flexerasoftware
+  site: FlexeraSoftware
+  scope: us
+- name: "Texas Capital Bank"   # H-1B FY24-26: 20, new-grad posts: 4 (CA 0)
+  ats: workday
+  host: texascapitalbank.wd12.myworkdayjobs.com
+  tenant: texascapitalbank
+  site: Careers
+  scope: us
+- name: "Centric Brands"   # H-1B FY24-26: 20, new-grad posts: 1 (CA 0)
+  ats: icims
+  host: careers-centricbrands.icims.com
+- name: "Valmet"   # H-1B FY24-26: 20, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: valmet.wd103.myworkdayjobs.com
+  tenant: valmet
+  site: external
+  scope: us
+- name: "ONEOK"   # H-1B FY24-26: 20, new-grad posts: 2 (CA 0)
+  ats: workday
+  host: oneok.wd1.myworkdayjobs.com
+  tenant: oneok
+  site: ONEOK
+  scope: us
+- name: "Wood Mackenzie"   # H-1B FY24-26: 20, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: woodmac.wd3.myworkdayjobs.com
+  tenant: woodmac
+  site: woodmaccareers
+  scope: us
+- name: "Criteo"   # H-1B FY24-26: 20, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: criteo.wd3.myworkdayjobs.com
+  tenant: criteo
+  site: Criteo_Career_Site
+  scope: us
+- name: "World Wide Professional Solutions"   # H-1B FY24-26: 20, new-grad posts: 1 (CA 0)
+  ats: lever
+  id: wwprosolutions
+- name: "ABC Supply"   # H-1B FY24-26: 20, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: abcsupply.wd1.myworkdayjobs.com
+  tenant: abcsupply
+  site: abcsupplycareers
+  scope: us
+- name: "MSI Express"   # H-1B FY24-26: 20, new-grad posts: 1 (CA 0)
+  ats: workday
+  host: msiexpress.wd5.myworkdayjobs.com
+  tenant: msiexpress
+  site: MSI_Express_External_Careers
+  scope: us
+
+# === 💸 RECENTLY FUNDED (Oct–Nov 2026) + robotics, US only — boards verified live 2026-11-03 ===
+# Look-alike boards ruled out: ashby/warp (an HR company), ashby/icon, ashby/ultra (a pouch brand),
+# ashby/origin* and ashby/minerva (other companies), ashby/multiply*, greenhouse/foundry, greenhouse/athena.
+- name: Serval
+  ats: ashby
+  id: serval
+- name: Trajectory
+  ats: ashby
+  id: trajectory
+- name: Broccoli AI
+  ats: ashby
+  id: broccoli
+- name: Dream
+  ats: ashby
+  id: dreamhq
+- name: Reliable Robotics
+  ats: ashby
+  id: reliable-robotics
+- name: Foundry Robotics
+  ats: ashby
+  id: foundry-robotics
+- name: Eka Robotics
+  ats: ashby
+  id: ekarobotics
+- name: Warp Sciences
+  ats: ashby
+  id: warp-sciences
+- name: Maxinsights
+  ats: ashby
+  id: maxinsights
+- name: Mecka
+  ats: ashby
+  id: mecka.ai
+- name: Parallel Systems
+  ats: greenhouse
+  id: parallel
+- name: Formic
+  ats: greenhouse
+  id: formic
+- name: FORT Robotics
+  ats: greenhouse
+  id: fortrobotics
+- name: Multiply Labs
+  ats: lever
+  id: multiplylabs
+- name: Origin
+  ats: workable
+  id: origin-10x
+- name: Ultra Robotics
+  ats: gem
+  id: ultra
+
+# === 🌇 LOS ANGELES AREA (LA / Long Beach / Santa Monica / El Segundo / Culver City ...) =====================
+# Added 2026-11-18 from every company with LA-area roles in data/all_jobs.csv + the Simplify feed, plus well-known
+# LA tech companies. Each board was checked live and has LA-area postings (or is an LA-headquartered company).
+# Already crawled elsewhere in this file: Snap, SpaceX, Disney (incl. Hulu), Netflix, TikTok, Amazon, Google,
+# Northrop Grumman, Boeing, Sony, Roku, StubHub, Anduril, Saronic, ServiceTitan, HeyGen, Match Group, DoorDash.
+- name: Rocket Lab
+  ats: greenhouse
+  id: rocketlab
+- name: Relativity Space
+  ats: greenhouse
+  id: relativity
+- name: Vast
+  ats: greenhouse
+  id: vast
+- name: Varda Space Industries
+  ats: greenhouse
+  id: vardaspace
+- name: Inversion Space
+  ats: greenhouse
+  id: inversionspace
+- name: K2 Space
+  ats: greenhouse
+  id: k2spacecorporation
+- name: Space Kinetic
+  ats: greenhouse
+  id: spacekinetic
+- name: Voyager Technologies
+  ats: greenhouse
+  id: voyagertechnologiesinc
+- name: Castelion
+  ats: greenhouse
+  id: castelioncorporation
+- name: Neros Technologies
+  ats: greenhouse
+  id: nerostechnologies
+- name: Epirus
+  ats: greenhouse
+  id: epirus
+- name: Divergent
+  ats: greenhouse
+  id: divergent
+- name: Faraday Future
+  ats: greenhouse
+  id: faradayfuture
+- name: Skyryse
+  ats: greenhouse
+  id: skyryse
+- name: Arbor Energy
+  ats: greenhouse
+  id: arborenergy
+- name: Redwood Materials
+  ats: greenhouse
+  id: redwoodmaterials
+- name: D3
+  ats: greenhouse
+  id: d3
+- name: Riot Games
+  ats: greenhouse
+  id: riotgames
+- name: Scopely
+  ats: greenhouse
+  id: scopely
+- name: ZipRecruiter
+  ats: greenhouse
+  id: ziprecruiter
+- name: UJET
+  ats: greenhouse
+  id: ujet
+- name: Thrive Market
+  ats: greenhouse
+  id: thrivemarket
+- name: Boulevard
+  ats: greenhouse
+  id: boulevard
+- name: Northwood Space
+  ats: ashby
+  id: northwoodspace
+- name: Oratomic
+  ats: ashby
+  id: oratomic
+- name: Rainmaker
+  ats: ashby
+  id: rainmaker
+- name: Picogrid
+  ats: ashby
+  id: picogrid
+- name: Oligo Space
+  ats: ashby
+  id: oligo
+- name: Standard Subsea
+  ats: ashby
+  id: standardsubsea
+- name: Serve Robotics
+  ats: ashby
+  id: serverobotics
+- name: GrayMatter Robotics
+  ats: ashby
+  id: graymatter-robotics
+- name: SIFT
+  ats: ashby
+  id: siftstack
+- name: Commure
+  ats: ashby
+  id: commure
+- name: GoodRx
+  ats: ashby
+  id: goodrx
+- name: TRM Labs
+  ats: ashby
+  id: trm-labs
+- name: Lightspark
+  ats: ashby
+  id: lightspark
+- name: Zefr
+  ats: ashby
+  id: zefr
+- name: Fuel Cycle
+  ats: ashby
+  id: fuel-cycle
+- name: Tapcart
+  ats: ashby
+  id: tapcart
+- name: Revel
+  ats: ashby
+  id: revel
+- name: Prelim
+  ats: ashby
+  id: prelim
+- name: Hermeus
+  ats: lever
+  id: hermeus
+- name: CX2
+  ats: lever
+  id: cx2
+- name: System1
+  ats: lever
+  id: system1
+- name: Jam City
+  ats: lever
+  id: jamcity
+- name: ChowNow
+  ats: lever
+  id: chownow
+- name: Agate Software
+  ats: lever
+  id: agatesoftware
+- name: Warner Bros. Discovery
+  ats: workday
+  host: warnerbros.wd5.myworkdayjobs.com
+  tenant: warnerbros
+  site: global
+- name: Capital Group
+  ats: workday
+  host: capgroup.wd1.myworkdayjobs.com
+  tenant: capgroup
+  site: capitalgroupcareers
+- name: Universal Music Group
+  ats: workday
+  host: umusic.wd5.myworkdayjobs.com
+  tenant: umusic
+  site: UMGUS
+
+# === 🧭 HANDSHAKE SOFTWARE EMPLOYERS + REMAINING LA-AREA COMPANIES (added 2026-11-19) ===================
+# From the 412 Handshake 'Internet & Software' employers and data/la_companies.csv: boards found by
+# longspur/find_boards.py (job links we already held, verified board names, or the company's careers page)
+# and checked live. IT-services / staffing / AI-gig / defense employers were left out on purpose.
+- name: "AirDNA"
+  ats: lever
+  id: airdna
+- name: "Analytic Partners"
+  ats: lever
+  id: analyticpartners
+- name: "Ancestry"
+  ats: workday
+  host: ancestry.wd501.myworkdayjobs.com
+  tenant: ancestry
+  site: Careers
+- name: "Angi"
+  ats: ashby
+  id: angi
+- name: "Avela"
+  ats: greenhouse
+  id: avela
+- name: "Babylist"
+  ats: greenhouse
+  id: babylist
+- name: "BrightEdge"
+  ats: lever
+  id: brightedge
+- name: "Connection"
+  ats: icims
+  host: careers-connection.icims.com
+- name: "David AI"
+  ats: ashby
+  id: david-ai
+- name: "Direct Supply"
+  ats: workday
+  host: directsupply.wd501.myworkdayjobs.com
+  tenant: directsupply
+  site: direct-supply-careers
+- name: "DMSi"
+  ats: greenhouse
+  id: dmsi
+- name: "Epic Games"
+  ats: greenhouse
+  id: epicgames
+- name: "Epiq"
+  ats: workday
+  host: epiqsystems.wd503.myworkdayjobs.com
+  tenant: epiqsystems
+  site: Epiq_Careers
+- name: "EverQuote"
+  ats: greenhouse
+  id: everquote
+- name: "FICO"
+  ats: workday
+  host: fico.wd1.myworkdayjobs.com
+  tenant: fico
+  site: external
+- name: "Firework"
+  ats: lever
+  id: fireworkhq
+- name: "FIRY"
+  ats: greenhouse
+  id: firy
+- name: "Five9"
+  ats: greenhouse
+  id: five9
+- name: "Grant Street Group"
+  ats: lever
+  id: grantstreet
+- name: "Intapp"
+  ats: workday
+  host: intapp.wd1.myworkdayjobs.com
+  tenant: intapp
+  site: Intapp
+- name: "LogicMonitor"
+  ats: greenhouse
+  id: logicmonitor
+- name: "Momentive Software"
+  ats: workday
+  host: momentive.wd1.myworkdayjobs.com
+  tenant: momentive
+  site: MC
+- name: "NetDocuments"
+  ats: greenhouse
+  id: netdocuments
+- name: "Netsmart"
+  ats: workday
+  host: ntst.wd1.myworkdayjobs.com
+  tenant: ntst
+  site: careers
+- name: "Perfect Venue"
+  ats: ashby
+  id: perfect-venue
+- name: "Reachdesk"
+  ats: greenhouse
+  id: reachdesk
+- name: "Signpost"
+  ats: greenhouse
+  id: signpost
+- name: "SimVentions"
+  ats: icims
+  host: careers-simventions.icims.com
+- name: "SpotOn"
+  ats: ashby
+  id: spoton
+- name: "SPS Commerce"
+  ats: workday
+  host: spscommerce.wd108.myworkdayjobs.com
+  tenant: spscommerce
+  site: SPS
+- name: "Submittable"
+  ats: greenhouse
+  id: submittable
+- name: "Toast"
+  ats: greenhouse
+  id: toast
+- name: "Togetherwork"
+  ats: greenhouse
+  id: togetherwork
+- name: "Topline Pro"
+  ats: ashby
+  id: topline-pro
+- name: "Toshiba Global Commerce Solutions, Inc."
+  ats: greenhouse
+  id: toshibaglobalcommercesolutions
+- name: "Viget"
+  ats: lever
+  id: viget
+- name: "Zillow"
+  ats: workday
+  host: zillow.wd5.myworkdayjobs.com
+  tenant: zillow
+  site: Zillow_Group_External
+- name: "Radiant"
+  ats: ashby
+  id: radiant-industries
+- name: "SCAN"
+  ats: workday
+  host: scanhealthplan.wd108.myworkdayjobs.com
+  tenant: scanhealthplan
+  site: scancareers
+- name: "Mattel"
+  ats: smartrecruiters
+  id: MattelInc
+- name: "National Research Group"
+  ats: icims
+  host: careers-nrgmr.icims.com
+- name: "NBCUniversal"
+  ats: smartrecruiters
+  id: NBCUniversal3
+- name: "PlanetArt"
+  ats: workable
+  id: planetart
+- name: "RoviSys"
+  ats: icims
+  host: careers-rovisys.icims.com
+- name: "Bellwether"
+  ats: lever
+  id: bellwetheram-2
+- name: "Blue Shield of California"
+  ats: oracle
+  host: ecge.fa.us2.oraclecloud.com
+  site: CX_1003
+  job_url: https://ecge.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/{id}
+- name: "Canvas Worldwide"
+  ats: lever
+  id: canvasww
+- name: "Deluxe Media"
+  ats: workday
+  host: bydeluxe.wd5.myworkdayjobs.com
+  tenant: bydeluxe
+  site: Deluxe_External
+- name: "Electro Rent"
+  ats: icims
+  host: careers-electrorent.icims.com
+- name: "iHeartMedia"
+  ats: workday
+  host: iheartmedia.wd5.myworkdayjobs.com
+  tenant: iheartmedia
+  site: External_iHM
+- name: "PerkinElmer"
+  ats: workday
+  host: newperkinelmer.wd1.myworkdayjobs.com
+  tenant: newperkinelmer
+  site: External
+- name: "Restaurant Technologies"
+  ats: workday
+  host: restauranttechnologies.wd5.myworkdayjobs.com
+  tenant: restauranttechnologies
+  site: RT
+- name: "Sphere Entertainment"
+  ats: greenhouse
+  id: sphereentertainment
+- name: "WME"
+  ats: workday
+  host: wmeimg.wd1.myworkdayjobs.com
+  tenant: wmeimg
+  site: WME
+- name: "PIMCO"
+  ats: workday
+  host: pimco.wd1.myworkdayjobs.com
+  tenant: pimco
+  site: pimco-careers
+- name: "Cox"
+  ats: workday
+  host: cox.wd1.myworkdayjobs.com
+  tenant: cox
+  site: Cox_External_Career_Site_1
+- name: "TP-Link Systems"
+  ats: workable
+  id: tp-link-usa-corp
+- name: "Canon"
+  ats: icims
+  host: external-canoncareers.icims.com
+- name: "Crowe"
+  ats: workday
+  host: crowe.wd12.myworkdayjobs.com
+  tenant: crowe
+  site: external_careers
+- name: "Danaher"
+  ats: workday
+  host: danaher.wd1.myworkdayjobs.com
+  tenant: danaher
+  site: danaherjobs
+- name: "Pacific Life"
+  ats: workday
+  host: pacificlife.wd1.myworkdayjobs.com
+  tenant: pacificlife
+  site: PacificLifeCareers
+- name: "Synchrony Financial"
+  ats: workday
+  host: synchronyfinancial.wd5.myworkdayjobs.com
+  tenant: synchronyfinancial
+  site: University
+- name: "Arcadis"
+  ats: oracle
+  host: ebcs.fa.em2.oraclecloud.com
+  site: CX_1
+  job_url: https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/{id}
+- name: "CAPTRUST"
+  ats: icims
+  host: careers-captrust.icims.com
+- name: "Collectors"
+  ats: workday
+  host: collectorsuniverse.wd1.myworkdayjobs.com
+  tenant: collectorsuniverse
+  site: collectors
+- name: "Easy Street Capital"
+  ats: lever
+  id: easystreetcap
+- name: "Fujifilm"
+  ats: icims
+  host: uscareers-fujifilm.icims.com
+- name: "Intertek"
+  ats: oracle
+  host: hcog.fa.em2.oraclecloud.com
+  site: CX_1
+  job_url: https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/{id}
+- name: "MKS Instruments"
+  ats: workday
+  host: mksinst.wd1.myworkdayjobs.com
+  tenant: mksinst
+  site: MKSCareersUniversity
+- name: "NV5 Global"
+  ats: icims
+  host: careers-nv5.icims.com
+- name: "Tevora"
+  ats: lever
+  id: tevora
+- name: "HubSpot"
+  ats: greenhouse
+  id: hubspotjobs
+- name: "GoDaddy"
+  ats: greenhouse
+  id: godaddy
+
+# === 🌴🤠 California & Texas new-grad employers (added 2026-11-23; every board checked live that day) =====
+- name: Ally
+  ats: workday
+  host: ally.wd1.myworkdayjobs.com
+  tenant: ally
+  site: Ally
+- name: Frost Bank
+  ats: workday
+  host: frostbank.wd5.myworkdayjobs.com
+  tenant: frostbank
+  site: External
+- name: Cirrus Logic
+  ats: greenhouse
+  id: cirruslogic
+- name: Bungie
+  ats: greenhouse
+  id: bungie
+- name: Thumbtack
+  ats: ashby
+  id: thumbtack
+- name: Dimensional (SF robotics/agents startup)
+  ats: ashby
+  id: dimensional
+- name: The Aerospace Corporation
+  ats: workday
+  host: aero.wd5.myworkdayjobs.com
+  tenant: aero
+  site: external
+- name: Blue Origin
+  ats: workday
+  host: blueorigin.wd5.myworkdayjobs.com
+  tenant: blueorigin
+  site: blueorigin
+- name: GlobalFoundries
+  ats: workday
+  host: globalfoundries.wd1.myworkdayjobs.com
+  tenant: globalfoundries
+  site: External
+- name: Nextracker (Nextpower)
+  ats: workday
+  host: nextracker.wd5.myworkdayjobs.com
+  tenant: nextracker
+  site: nextpower_careers
+- name: ZT Systems
+  ats: workday
+  host: connect.wd1.myworkdayjobs.com
+  tenant: connect
+  site: ztsystemscareers
+- name: KBR
+  ats: workday
+  host: kbr.wd5.myworkdayjobs.com
+  tenant: kbr
+  site: KBR_Careers
+- name: Fiserv
+  ats: workday
+  host: fiserv.wd5.myworkdayjobs.com
+  tenant: fiserv
+  site: ext
+- name: Leidos
+  ats: workday
+  host: leidos.wd5.myworkdayjobs.com
+  tenant: leidos
+  site: External
+- name: Parsons
+  ats: workday
+  host: parsons.wd5.myworkdayjobs.com
+  tenant: parsons
+  site: search
+- name: Travelers
+  ats: workday
+  host: travelers.wd5.myworkdayjobs.com
+  tenant: travelers
+  site: External
+- name: BD
+  ats: workday
+  host: bdx.wd1.myworkdayjobs.com
+  tenant: bdx
+  site: EXTERNAL_CAREER_SITE_USA
+- name: Synchrony
+  ats: workday
+  host: synchronyfinancial.wd5.myworkdayjobs.com
+  tenant: synchronyfinancial
+  site: careers
+- name: State Street
+  ats: workday
+  host: statestreet.wd1.myworkdayjobs.com
+  tenant: statestreet
+  site: Global
+- name: RSM
+  ats: workday
+  host: rsm.wd1.myworkdayjobs.com
+  tenant: rsm
+  site: RSMCareers
+- name: Centric Software
+  ats: workday
+  host: centricsoftware.wd501.myworkdayjobs.com
+  tenant: centricsoftware
+  site: Centric
+- name: Fannie Mae
+  ats: workday
+  host: fanniemae.wd1.myworkdayjobs.com
+  tenant: fanniemae
+  site: FannieMaeCareers
+- name: Sierra Space
+  ats: workday
+  host: sierraspace.wd1.myworkdayjobs.com
+  tenant: sierraspace
+  site: Sierra_Space_External_Career_Site
+- name: T. Rowe Price
+  ats: workday
+  host: troweprice.wd5.myworkdayjobs.com
+  tenant: troweprice
+  site: TRowePrice
+- name: Evolent
+  ats: workday
+  host: evolent.wd1.myworkdayjobs.com
+  tenant: evolent
+  site: External
+- name: Cigna
+  ats: workday
+  host: cigna.wd5.myworkdayjobs.com
+  tenant: cigna
+  site: cignacareers
+- name: Draper
+  ats: workday
+  host: draper.wd5.myworkdayjobs.com
+  tenant: draper
+  site: Draper_Careers
+- name: Verizon
+  ats: workday
+  host: verizon.wd12.myworkdayjobs.com
+  tenant: verizon
+  site: verizon-careers
+- name: Guggenheim (campus)
+  ats: workday
+  host: guggenheim.wd1.myworkdayjobs.com
+  tenant: guggenheim
+  site: Guggenheim_Careers_Campus
+- name: PJT Partners (students)
+  ats: workday
+  host: pjtpartners.wd1.myworkdayjobs.com
+  tenant: pjtpartners
+  site: Students
+- name: JLL
+  ats: workday
+  host: jll.wd1.myworkdayjobs.com
+  tenant: jll
+  site: jllcareers
+- name: Invesco (early careers)
+  ats: workday
+  host: invesco.wd1.myworkdayjobs.com
+  tenant: invesco
+  site: IVZearlycareers
+- name: Marathon Petroleum
+  ats: workday
+  host: mpc.wd1.myworkdayjobs.com
+  tenant: mpc
+  site: MPCCareers
+- name: Apex Fintech Solutions
+  ats: workday
+  host: peak6group.wd1.myworkdayjobs.com
+  tenant: peak6group
+  site: apexfintechsolutions
+- name: HNTB (university)
+  ats: workday
+  host: hntb.wd5.myworkdayjobs.com
+  tenant: hntb
+  site: HNTB_University_Careers
+- name: Chevron (university)
+  ats: workday
+  host: chevron.wd5.myworkdayjobs.com
+  tenant: chevron
+  site: University
+- name: Amentum
+  ats: workday
+  host: pae.wd1.myworkdayjobs.com
+  tenant: pae
+  site: amentum_careers
+- name: Shell (US)
+  ats: workday
+  host: shell.wd3.myworkdayjobs.com
+  tenant: shell
+  site: ShellCareers
+- name: Hilcorp Energy
+  ats: workday
+  host: hec.wd5.myworkdayjobs.com
+  tenant: hec
+  site: Hilcorp_Energy_Company
+- name: Salesforce (new grad)
+  ats: workday
+  host: salesforce.wd12.myworkdayjobs.com
+  tenant: salesforce
+  site: Futureforce_NewGradRoles
+- name: Cadence (university)
+  ats: workday
+  host: cadence.wd1.myworkdayjobs.com
+  tenant: cadence
+  site: Univ_Careers
+- name: KLA (university)
+  ats: workday
+  host: kla.wd1.myworkdayjobs.com
+  tenant: kla
+  site: UR
+
+# === 🛰️ Remote-hiring AI companies (Grace Gong "On My Radar" No.298, added 2026-11-26; boards checked live) ===
+# Also on that list and already crawled above (now priority): Positron AI, ElevenLabs, Mercor, Deepgram, Sierra,
+# Cohere, Prime Intellect, Atoms, Snorkel AI, Synthesia, OpenAI, Centific.
+# Not crawlable yet (no public job API): micro1 (own apply form), CNTXT AI (cntxt.tech/career), Model ML (YC job board).
+- name: Venice.ai
+  ats: greenhouse
+  id: veniceai
+  priority: true
+- name: XDOF
+  ats: ashby
+  id: xdof
+  priority: true
+- name: LiveKit
+  ats: ashby
+  id: livekit
+  priority: true
+- name: Runware
+  ats: workable
+  id: runware
+  priority: true
+- name: Triomics
+  ats: ashby
+  id: triomics
+  priority: true
+- name: Wonderful (AI agents)
+  ats: ashby
+  id: wonderful
+  priority: true
+- name: OpenArt
+  ats: ashby
+  id: openart
+  priority: true
+- name: Lovable
+  ats: ashby
+  id: lovable
+  priority: true
+- name: Omilia
+  ats: workable
+  id: omilia-natural-language-solutions-ua-ltd
+  priority: true
+- name: Parloa
+  ats: ashby
+  id: parloa
+  priority: true
+- name: SuperAnnotate
+  ats: lever
+  id: superannotate
+  priority: true
+- name: Turing
+  ats: greenhouse
+  id: turing
+  priority: true
+- name: Muck Rack
+  ats: greenhouse
+  id: muckrack
+  priority: true
+- name: Andela
+  ats: ashby
+  id: andela
+  priority: true

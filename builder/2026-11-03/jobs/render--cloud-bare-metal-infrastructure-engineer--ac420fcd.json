@@ -1,0 +1,174 @@
+{
+ "job_id": "render--cloud-bare-metal-infrastructure-engineer--ac420fcd",
+ "date_folder": "2026-11-03",
+ "key": "ashby:a22230e6-803d-4e2e-82f8-ff5f500cdc3d",
+ "company": "Render",
+ "title": "Cloud - Bare Metal Infrastructure Engineer",
+ "url": "https://jobs.ashbyhq.com/render/a22230e6-803d-4e2e-82f8-ff5f500cdc3d",
+ "job_status": "no longer listed",
+ "section": "no_yoe",
+ "match_score": 80,
+ "priority_company": false,
+ "locations": [
+  "San Francisco HQ",
+  "SF or Remote (US/Canada)",
+  "Remote: United States",
+  "Remote: Canada"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "embedded",
+  "full stack",
+  "kubernetes",
+  "linux",
+  "llm",
+  "networking",
+  "python",
+  "rest apis",
+  "security",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$230K – $290K • Offers Equity",
+ "posted_at": "2026-11-04T00:15:46Z",
+ "first_seen": "2026-11-04T01:22:27Z",
+ "job_description": "At Render, we’re building the modern cloud platform for developers creating AI-native, full-stack, multi-service applications. Our mission is to eliminate the tradeoff between the power of hyperscalers and the simplicity of developer-friendly platforms—so teams can ship fast, scale reliably, and focus on their product, not infrastructure.\n\nUnlike complex hyperscalers or ephemeral edge/serverless solutions, Render offers a developer-first experience with persistent compute, dynamic autoscaling, built-in orchestration, and observability, allowing teams to launch, scale, and manage real-world applications without writing infrastructure code or managing servers. Whether you're building LLM-powered applications, scalable SaaS products, or async processing pipelines, Render empowers teams to move fast and scale confidently from MVP to millions of users.\n\nOur platform is trusted by over 7 million developers worldwide and continues to grow rapidly. In February 2026, we raised an additional $100M in Series C financing, bringing our total funding to $260M, to accelerate our vision of making cloud infrastructure both powerful and intuitive—designed for the speed of modern AI development.\n\nWe’re a diverse and talented team that values craft, velocity, and user experience. If you’re excited to help shape the future of the intelligent cloud and empower developers everywhere, we’d love to hear from you.\n\n\n\n\nAPPLYING TO RENDER\n\nWe're seeking candidates who possess high integrity, humility, and an insatiable drive to learn. Through reasoned discussions and continuous feedback, we strive to improve both individually and collectively. We foster an environment of mutual trust and respect, empowering effective debate to achieve the best outcomes for our customers and team.\n\nWe especially encourage members of underrepresented groups in the tech community to apply and understand that not all successful candidates will meet each requirement listed.\n\nOur interview process is unique to each role, and we value the candidate experience just as much as our customer experience. We hope your conversations with us reflect a thoughtful process that is illuminative, enjoyable, and respectful of your time.\n\n\n\n\nABOUT THE ROLE\n\nMost infrastructure engineers never get to build a cloud from the metal up. At Render, you will. Developers and businesses around the world run their apps on Render, and we are building our own bare metal footprint to give them better performance and economics. You'll help take our first colocation site from an empty cage to production workloads, then scale that foundation as we expand our physical presence to thousands of hosts over the coming years.\n\nYou'll join a small, experienced team with real ownership. You'll partner closely with network engineering and our Kubernetes platform team, and the decisions you make now will become the template for every site that follows.\n\n\n\n\nWHAT YOU'LL DO\n\n - Take our first colocation site from empty cage to production workloads, then scale what you build as we grow to more sites and thousands of hosts\n\n - Design how servers go from the loading dock to production with minimal human touch: netboot, imaging, BMC-driven discovery, and host identity\n\n - Partner with network engineering on what the fleet needs from the network, from out-of-band management to production connectivity\n\n - Build the interface our Kubernetes platform team uses to request capacity, see host health, and coordinate maintenance, so consuming bare metal feels as easy as consuming cloud\n\n - Own the fleet's source of truth for hardware, software, and the physical environment\n\n - Automate the full server lifecycle, from burn-in and acceptance testing through remediation, staged firmware rollout, and RMA\n\n - Build automation like a production system, with guardrails on destructive actions and designs that survive site-level failure\n\n - Shape the technical and operational direction of our bare metal platform, from build-vs-buy decisions to how we operate thousands of hosts, and help hire the team that runs it\n\n\nWHAT WE'RE LOOKING FOR\n\n - Hands-on experience building and operating automation for bare metal fleets in datacenters or colocation\n\n - Both sides of the work: time with physical hardware and colo providers, and modern, software-driven fleet management\n\n - Strong Go or Python, and experience designing systems with reconciliation loops and idempotent, failure-tolerant actions\n\n - Depth below the abstraction: you know what your tools are doing under the hood and can debug them when they fail\n\n - Experience operating through real failures, such as bad hardware batches, flapping BMCs, or a rollout you had to halt\n\n - Deep Linux knowledge and solid networking fundamentals (DHCP, PXE, DNS, BGP)\n\n - Working knowledge of Kubernetes, enough to design the interface between the fleet and the clusters that run on it\n\n - Clear communication, comfort with ambiguity, and the willingness to push back on a plan when something doesn't add up\n\n\nNICE-TO-HAVES\n\n - Operating bare metal fleets at a scale of thousands of hosts\n\n - Experience on a bare metal or datacenter build-out from its early days\n\n - Running a hybrid environment, or moving workloads between public cloud and owned hardware\n\n - DCIM/IPAM tools such as NetBox or Nautobot, or provisioning stacks such as Ironic/Metal3, Tinkerbell, or MAAS\n\n - Building reconcilers or state machines for physical infrastructure\n\n - Hardware depth: component diagnostics, burn-in tooling, firmware, or Redfish and IPMI at fleet scale\n\n - Building internal platforms or APIs used by other infrastructure teams\n\n - Based near our colocation sites, or able to visit them regularly\n\nIf this role excites you but you don’t meet every single requirement, we’d still love to hear from you—your unique experience might be just what we need.\n\n\n\n\nBENEFITS\n\n - 4 weeks of paid vacation.\n\n - 14 weeks of fully paid parental leave for all parents to bond with a newly born, adopted, or fostered child. We will also work with you to create a supportive plan of return.\n\n - Long-term disability, life insurance, and 401K plans.\n\n - 100% employer-paid medical coverage and 99% employer-paid dental and vision coverage for you and a dependent. FSAs and HSAs are available as well.\n\n - Monthly lifestyle stipend for wellness, mental health and therapy, hobbies, etc.\n\n - Monthly cell phone and internet subsidy.\n\n - Commuter benefits for Renders in the Bay Area, and home office stipends for remote Renders.\n\n - Continuous learning benefits & related support.\n\nThis position is generally not eligible for new visa sponsorship. At Render's discretion, the business may sponsor existing visa transfers. Applicants who require sponsorship must receive business authorization.\n\nRender is an equal-opportunity employer. We know that employing a team rich in diverse thoughts, experiences, and opinions allows our employees, product, and community to flourish. We make all employment decisions including hiring, evaluation, termination, promotional, and training opportunities, without regard to race, religion, color, sex, age, national origin, ancestry, sexual orientation, physical handicap, mental disability, medical condition, disability, gender or identity or expression, pregnancy or pregnancy-related condition, marital status, height and/or weight.\n\nWe will ensure that individuals with disabilities are provided reasonable accommodation to participate in the job application or interview process, to perform essential job functions, and to receive other benefits and privileges of employment. Please contact us to request accommodation.\n\nWe encourage all who are interested to apply. We can't wait to hear from you!\n\nRender — CCPA Applicant Privacy Notice https://drive.google.com/file/d/1wKr9IejoT5McFrs9I2mahQnf6AFwb3z2/view\n\nRender — GDPR Applicant Privacy Notice https://drive.google.com/file/d/1_8jtyXQ1HdRdTdQn9sZ7n-R-zAGBmsFa/view",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/render/a22230e6-803d-4e2e-82f8-ff5f500cdc3d/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Pronouns",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States of America?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship for employment in the United States of America?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about Render?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Company blog or announcement",
+     "Employee referral",
+     "Event or conference",
+     "Fundraising announcement",
+     "GitHub or open-source project",
+     "KubeCon 2026",
+     "LinkedIn",
+     "Recruiter outreach",
+     "RenderATL — August 2026",
+     "Render careers page",
+     "Online community (Slack, Discord, Reddit, etc.)",
+     "Press or media coverage",
+     "Search engine (Google, etc.)",
+     "Other"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 5,
+  "fetched_at": "2026-11-18T04:58:49Z"
+ },
+ "output_resume": "builder/2026-11-03/resumes/render--cloud-bare-metal-infrastructure-engineer--ac420fcd.docx",
+ "output_status": "builder/2026-11-03/status/render--cloud-bare-metal-infrastructure-engineer--ac420fcd.json",
+ "output_answers": "builder/2026-11-03/answers/render--cloud-bare-metal-infrastructure-engineer--ac420fcd.json",
+ "output_cover_letter": "builder/2026-11-03/cover_letters/render--cloud-bare-metal-infrastructure-engineer--ac420fcd.docx",
+ "job_link": "https://jobs.ashbyhq.com/render/a22230e6-803d-4e2e-82f8-ff5f500cdc3d",
+ "apply_link": "https://jobs.ashbyhq.com/render/a22230e6-803d-4e2e-82f8-ff5f500cdc3d/application",
+ "company_size": "small",
+ "company_size_basis": "37 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (37 open roles on its careers board); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Pronouns",
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Are you legally authorized to work in the United States of America?",
+  "[ANSWER, required] Will you now or in the future require visa sponsorship for employment in the United States of America?",
+  "[ANSWER, required] How did you hear about Render?  (options: Company blog or announcement | Employee referral | Event or conference | Fundraising announcement | GitHub or open-source project | KubeCon 2026 | LinkedIn | Recruiter outreach | RenderATL — August 2026 | Render careers page | Online community (Slack, Discord, Reddit, etc.) | Press or media coverage | Search engine (Google, etc.) | Other)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Location",
+  "[PROFILE, optional] Website",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, required] Resume"
+ ],
+ "job_status_note": "Removed from the README (closed, or it no longer passes the filters). Kept here because the builder already worked on it."
+}

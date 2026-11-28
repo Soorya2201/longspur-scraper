@@ -1,0 +1,205 @@
+{
+ "job_id": "the-voleon-group--data-scientist--200c9f9d",
+ "date_folder": "older",
+ "key": "ashby:397d52ad-d965-4475-b869-a8de53600d9a",
+ "company": "The Voleon Group",
+ "title": "Data Scientist",
+ "url": "https://jobs.ashbyhq.com/voleon/397d52ad-d965-4475-b869-a8de53600d9a",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": false,
+ "locations": [
+  "Berkeley, CA",
+  "Berkeley, California",
+  "Remote, United States",
+  "New York City, NY"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "- 1+ years of applied end-to-end industry experience, including internships work",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "airflow",
+  "bash",
+  "ci/cd",
+  "git",
+  "linux",
+  "machine learning",
+  "pandas",
+  "sql",
+  "statistics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$150K – $190K • Offers Bonus",
+ "posted_at": "2026-04-17T01:45:14Z",
+ "first_seen": "2026-10-12T00:52:49Z",
+ "job_description": "Voleon is a technology company that applies state-of-the-art AI and machine learning techniques to real-world problems in finance. For nearly two decades, we have led our industry and worked at the frontier of applying AI/ML to investment management. We have become a multibillion-dollar asset manager, and we have ambitious goals for the future.\n\n\n\nYour colleagues will include internationally recognized experts in artificial intelligence and machine learning research as well as highly experienced finance and technology professionals. In addition to our enriching and collegial working environment, we offer highly competitive compensation and benefits packages, technology talks by our experts, a beautiful modern office, daily catered lunches, and more.\n\n\n\nAs a Data Scientist, you will be responsible for harvesting insights from a complex array of data. Your role will involve data curation, analysis, interpretation, visualization, and communication of your findings to members of the research staff and executive leadership.  This role is a means to make a difference: as a machine learning company, data insights are essential to our business.  \n\n\n\n\nRESPONSIBILITIES\n\n - Design and implement systems to ensure data correctness and monitor data health in data stores and live feeds\n\n - Proactively identify abnormal production behavior and communicate them clearly to relevant stakeholders\n\n - Perform extemporaneous analyses on research and production trading systems with leadership   \n\n - Harness financial expertise and statistical analysis to gain actionable insights into our production trading and research systems\n\n - Design and implement analysis pipelines that automate those analyses found to be valuable for ongoing monitoring\n\n\n\n\nREQUIREMENTS\n\n - 1+ years of applied end-to-end industry experience, including internships working with complex datasets, including curation, querying, aggregation, exploratory data analysis, and visualization\n\n - Experience using statistical methods to analyze data, identify patterns, conduct root cause analysis, discover insights, and recommend solutions\n\n - Ability to frame and answer questions mathematically\n\n - Ability to infer useful forward-looking directions from results of retrospective analysis\n\n - Fluency in managing, processing, and visualizing tabular data using a combination of SQL, Pandas, and R\n\n - Basic software development skills and experience with bash, linux/unix, and git\n\n - Ability to refine requirements from ambiguous requests to produce reports demonstrating excellence in communication\n\n - Bachelor’s degree in a quantitative discipline (statistics, biostatistics, data science, computer science, or a related field)\n\n\n\n\nPREFERRED QUALIFICATIONS\n\n - Master’s degree in a quantitative discipline\n\n - Prior industry experience or displayed interest in finance, such as related academic projects, coursework in financial engineering, or industry internships \n\n - Experience developing in a production-facing environment and familiarity with standard concepts and tooling, e.g., CI/CD, git, Airflow\n\n\n\n\n“FRIENDS OF VOLEON” CANDIDATE REFERRAL PROGRAM\n\nIf you have a great candidate in mind for this role and would like to have the potential to earn $7,500 if your referred candidate is successfully hired and employed by The Voleon Group, please use this form https://voleon.com/referrals/ to submit your referral. For more details regarding eligibility, terms and conditions please make sure to review the Voleon Referral Bonus Program https://voleon.com/assets/Voleon-Referral-Bonus-Program.pdf.\n\n\n\n\nEQUAL OPPORTUNITY EMPLOYER\n\nThe Voleon Group is an Equal Opportunity employer. Applicants are considered without regard to race, color, religion, creed, national origin, age, sex, gender, marital status, sexual orientation and identity, genetic information, veteran status, citizenship, or any other factors prohibited by local, state, or federal law.\n\n \n\n#LI-MD1",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/voleon/397d52ad-d965-4475-b869-a8de53600d9a/application",
+  "questions": [
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Full Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred Location",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Berkeley, CA",
+     "New York, NY",
+     "Remote"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Current Company",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Portfolio",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Other",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Target Start Date",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Data Scientist Responsibilities",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I confirm."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Unix Experience",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I confirm."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If you require sponsorship now or in the future, please provide more detail.",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 8,
+  "fetched_at": "2026-11-24T03:41:23Z"
+ },
+ "output_resume": "builder/older/resumes/the-voleon-group--data-scientist--200c9f9d.docx",
+ "output_status": "builder/older/status/the-voleon-group--data-scientist--200c9f9d.json",
+ "output_answers": "builder/older/answers/the-voleon-group--data-scientist--200c9f9d.json",
+ "output_cover_letter": "builder/older/cover_letters/the-voleon-group--data-scientist--200c9f9d.docx",
+ "job_link": "https://jobs.ashbyhq.com/voleon/397d52ad-d965-4475-b869-a8de53600d9a",
+ "apply_link": "https://jobs.ashbyhq.com/voleon/397d52ad-d965-4475-b869-a8de53600d9a/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Preferred Location  (options: Berkeley, CA | New York, NY | Remote)",
+  "[ANSWER, optional] Other",
+  "[ANSWER, optional] Target Start Date",
+  "[ANSWER, required] Data Scientist Responsibilities  (options: I confirm.)",
+  "[ANSWER, required] Unix Experience  (options: I confirm.)",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you now or in the future require visa sponsorship?",
+  "[ANSWER, optional] If you require sponsorship now or in the future, please provide more detail.",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Full Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone Number",
+  "[PROFILE, required] Current Location",
+  "[PROFILE, optional] Current Company",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] GitHub",
+  "[PROFILE, optional] Portfolio"
+ ]
+}

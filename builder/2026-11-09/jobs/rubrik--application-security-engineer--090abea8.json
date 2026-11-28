@@ -1,0 +1,199 @@
+{
+ "job_id": "rubrik--application-security-engineer--090abea8",
+ "date_folder": "2026-11-09",
+ "key": "greenhouse:8366954",
+ "company": "Rubrik",
+ "title": "Application Security Engineer",
+ "url": "https://www.rubrik.com/company/careers/departments/job.8366954?gh_jid=8366954",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "Palo Alto, CA",
+  "Palo Alto, CA, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "azure",
+  "ci/cd",
+  "data pipelines",
+  "docker",
+  "evaluation",
+  "gcp",
+  "git",
+  "javascript",
+  "llm",
+  "python"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-09T17:34:04Z",
+ "first_seen": "2026-11-09T20:24:40Z",
+ "job_description": "About the team:\n\nThe Application Security team believes software should be secure because of how it was built, not because someone checked it afterwards. We set the security standards that everything Rubrik builds has to meet, and we build the controls that make those standards the default. We cover any team that builds, generates, or assembles software or automation that runs against Rubrik or customer data. That includes Engineering product code, IT-built tooling, data pipelines, low-code automation, and anything produced by AI coding agents. Other teams handle triaging vulnerabilities and chasing remediation. Our measure of success is the risk we eliminate by design, not the number of vulnerabilities found later.\n\nAbout the role:\n\nYou will do hands-on work across our four focus areas: Standards, Secure Architecture and Design, Preventative Controls, Adoption and Enablement. You will own defined pieces of this work, with guidance from senior engineers, and you will be measured on the outcomes below rather than on activity. The team is small, so you will also be expected to automate repetitive work, using AI tools where they help. You are not expected to know all of this on day one. We are looking for people who have started working in this space and want to learn and grow at speed.\n\nWhat you'll do:\n\n• Build and maintain the preventative controls in development pipelines, including secrets prevention, dependency and artifact policy, and scan configuration as code.\n\n• With guidance from senior engineers, work with development teams to establish what needs to be scanned, ensure accurate scans policies and that the results can be trusted.\n\n• Help write security standards specific enough to test and build the automated checks that show whether teams conform to them.\n\n• Ensure agent-generated code conforms to the highest security standards and controls through defining and implementing guardrails for AI coding agents.\n\n• Support design reviews and threat modeling for applications, build tooling and internal platforms.\n\n• Enable the team to scale at speed through automation of repetitive tasks, standards checks and review support.\n\nWhat Success Looks Like:\n\nBy the end of your first year, we would expect:\n\n• The controls you built or maintain are enforced in the pipeline and reported by organization.\n\n• The teams you worked with have accurate scan configuration, comprehensive coverage that matches the standard, with no unknown gaps.\n\n• The standards you helped write have automated checks, so conformance is measured and not self-attested.\n\n• Agent-generated code is covered by the same standards and controls as other code.\n\n• The repetitive team work you automated no longer needs manual effort, and the team's time has moved to higher-value work.\n\nExperience you'll need:\n\n• BS or MS in Computer Science, Information Technology, or a related field, or equivalent experience.\n\n• Can write and maintain tooling in Python and at least one of Go, TypeScript, or JavaScript.\n\n• Working knowledge of CI/CD pipelines, Buildkite, Jenkins, Git workflows, and containers.\n\n• Basic grounding in application security: OWASP Top 10, threat modeling, secrets management, and software supply chain risk.\n\n• Practical experience using AI tools such as Claude or Claude Code to build or automate real work, and the judgment to check the output before trusting it.\n\n• Clear writing and speaking, and a willingness to learn fast in an area that changes every few months.\n\nPreferred qualifications:\n\n• You have built an automation or AI-assisted workflow that replaced manual work and you can explain how you checked that its output was right. Claude skills, agents and MCP servers count.\n\n• You have set up or tested controls on an AI coding agent or assistant (permissions, sandboxing, hooks, tool restrictions), and you can describe the risk each one reduced, such as prompt injection, excessive agency, data exfiltration, or a malicious MCP server.\n\n• You have written evals, test cases, or review checks that caught bad LLM output before it was used.\n\n• You have put a security check into a CI/CD pipeline (secrets scanning, SAST, SCA, or dependency and artifact policy).\n\n• Working knowledge of AWS, GCP, or Azure.\n\nThe minimum and maximum base salaries for this role are posted below; additionally, the role is eligible for bonus potential, equity and benefits. The range displayed reflects the minimum and maximum target for new hire salaries for the role based on U.S. location. Within the range, the salary offered will be determined by work location and additional factors, including job-related skills, experience, and relevant education or training.\n\nUS Pay Range\n\n$124,200—$186,200 USD\n\nJoin Us in Securing and Accelerating the World's AI Transformation\n\nRubrik (NYSE: RBRK) is the Security and AI Operations Company, delivering one platform built at the intersection of data, identity, and AI. The platform enables agentic cyber resilience and trusted AI operations for enterprises worldwide, built to recover before disruption strikes and stay a step ahead, so security is never the reason ambition stalls.\n\nLinkedin | X (formerly Twitter) | Instagram | Rubrik.com\n\nInclusion @ Rubrik\n\nAt Rubrik, we are dedicated to fostering a culture where people from all backgrounds are valued, feel they belong, and believe they can succeed. Our commitment to inclusion is at the heart of our mission to secure the world’s data.\n\nOur goal is to hire and promote the best talent, regardless of background. We continually review our hiring practices to ensure fairness and strive to create an environment where every employee has equal access to opportunities for growth and excellence. We believe in empowering everyone to bring their authentic selves to work and achieve their fullest potential.\n\nOur inclusion strategy focuses on three core areas of our business and culture:\n\n•\n\nOur Company: We are committed to building a merit-based organization that offers equal access to growth and success for all employees globally. Your potential is limitless here.\n\n•\n\nOur Culture: We strive to create an inclusive atmosphere where individuals from all backgrounds feel a strong sense of belonging, can thrive, and do their best work. Your contributions help us innovate and break boundaries.\n\n•\n\nOur Communities: We are dedicated to expanding our engagement with the communities we operate in, creating opportunities for underrepresented talent and driving greater innovation for our clients. Your impact extends beyond Rubrik, contributing to safer and stronger communities.\n\nEqual Opportunity Employer/Veterans/Disabled\n\nRubrik is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, genetic information, protected veteran status, or any other status protected by applicable law. Rubrik provides equal employment opportunities to employees and applicants in all terms and conditions of employment, including recruiting, hiring, promotion, compensation, training, leave, and termination.\n\nRubrik provides reasonable accommodations to qualified applicants and employees with disabilities in accordance with applicable law. If you need an accommodation to participate in the application process or to perform your job, please contact hr@rubrik.com. Accommodations may include changes to the application process, documents in an alternate format, a sign language interpreter, or specialized equipment.\n\nEEO IS THE LAW\n\nNOTIFICATION OF EMPLOYEE RIGHTS UNDER FEDERAL LABOR LAWS",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://www.rubrik.com/company/careers/departments/job.8366954?gh_jid=8366954",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 1,
+  "fetched_at": "2026-11-24T03:41:03Z"
+ },
+ "output_resume": "builder/2026-11-09/resumes/rubrik--application-security-engineer--090abea8.docx",
+ "output_status": "builder/2026-11-09/status/rubrik--application-security-engineer--090abea8.json",
+ "output_answers": "builder/2026-11-09/answers/rubrik--application-security-engineer--090abea8.json",
+ "output_cover_letter": "builder/2026-11-09/cover_letters/rubrik--application-security-engineer--090abea8.docx",
+ "job_link": "https://www.rubrik.com/company/careers/departments/job.8366954?gh_jid=8366954",
+ "apply_link": "https://www.rubrik.com/company/careers/departments/job.8366954?gh_jid=8366954",
+ "company_size": "large",
+ "company_size_basis": "231 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (231 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, optional] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

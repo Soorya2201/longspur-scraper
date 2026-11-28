@@ -1,0 +1,145 @@
+{
+ "job_id": "livekit--research-engineer-reinforcement-learning--1a05ce35",
+ "date_folder": "older",
+ "key": "ashby:b0c02c3f-790f-4cd8-960d-220800d35367",
+ "company": "LiveKit",
+ "title": "Research Engineer (Reinforcement Learning)",
+ "url": "https://jobs.ashbyhq.com/livekit/b0c02c3f-790f-4cd8-960d-220800d35367",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": true,
+ "locations": [
+  "North America",
+  "EMEA"
+ ],
+ "location_tier": "us_pay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "data pipelines",
+  "distributed training",
+  "evaluation",
+  "fine-tuning",
+  "gpu",
+  "python",
+  "reinforcement learning",
+  "vllm"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$135K – $300K • Offers Equity",
+ "posted_at": "2026-08-18T22:07:52Z",
+ "first_seen": "2026-11-26T23:26:01Z",
+ "job_description": "ABOUT LIVEKIT \n\nLiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, and observe agents in production. Founded in 2021, LiveKit powers voice AI applications for OpenAI, xAI, Salesforce, Coursera, Spotify, and thousands of others, collectively facilitating billions of calls each year.\n\n\n\n\nABOUT THIS ROLE\n\nWe are looking for an exceptional engineer to build post-training at LiveKit. Our agents run over voice and increasingly over text channels like SMS and chat, and the interesting problems show up over long horizons: staying useful across many sessions, working with context that accumulates over time, and using tools reliably in the middle of a live conversation.\n\n\n\n\nWHAT YOU'LL DO\n\n - Build the environments and verifiers our models train against\n\n - Own the synthetic data pipeline, from generation through the quality gates\n\n - Run training experiments end to end, and explain what moved the model\n\n - Build the evaluations a release has to clear\n\n - Choose and adapt open-weight base models for our tasks\n\n - Make trained behavior hold up for voice and text agents alike\n\n - Ship models into production and keep improving them on real usage\n\n\n\n\nWHO YOU ARE\n\n - A strong Python engineer\n\n - Have carried a model from raw data through to production\n\n - Treat data as the product: coverage, diversity, leakage\n\n - Assume a model will exploit a weak reward, and design against it\n\n - Comfortable with GPUs and honest about their limits\n\n - Know when to train, and when not to\n\n - Comfortable working collaboratively in a remote environment\n\n\n\n\nNICE TO HAVE\n\n - Experience with post-training: fine-tuning, reward design, or reinforcement learning such as GRPO\n\n - RL and fine-tuning frameworks such as TRL, verl, or OpenRLHF, or a training loop you wrote yourself\n\n - Fast rollouts with vLLM or SGLang, multi-GPU training with FSDP\n\n - Training tool-using or multi-turn agents\n\n - Execution sandboxes, verifiers, eval harnesses, or tooling other engineers depend on\n\n - Open-weight families such as Qwen or Llama, LoRA and similar\n\n\n\n\nOUR COMMITMENT TO YOU\n\n - The opportunity to shape the brand of a fast-growing developer platform\n\n - Collaboration with a small, senior team that deeply values craft and creativity\n\n - Competitive salary and equity package\n\n - Health, dental, and vision benefits\n\n - Flexible vacation policy\n\n\n\nLiveKit is an equal opportunity employer and does not discriminate on the basis of any characteristic protected by applicable law. If you require a reasonable accommodation during the application or interview process, please contact recruiting@livekit.io.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/livekit/b0c02c3f-790f-4cd8-960d-220800d35367/application",
+  "questions": [
+   {
+    "label": "Full Legal Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Preferred Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you legally authorized to work in the US (or country of your residence)?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Would you now or in the future require sponsorship support?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about you and why you're excited to apply to this specific role at LiveKit",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about a project you're proud of! ",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Github Link or Linkedin Link",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you contribute to open source repos?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-26T23:26:37Z"
+ },
+ "output_resume": "builder/older/resumes/livekit--research-engineer-reinforcement-learning--1a05ce35.docx",
+ "output_status": "builder/older/status/livekit--research-engineer-reinforcement-learning--1a05ce35.json",
+ "output_answers": "builder/older/answers/livekit--research-engineer-reinforcement-learning--1a05ce35.json",
+ "output_cover_letter": "builder/older/cover_letters/livekit--research-engineer-reinforcement-learning--1a05ce35.docx",
+ "job_link": "https://jobs.ashbyhq.com/livekit/b0c02c3f-790f-4cd8-960d-220800d35367",
+ "apply_link": "https://jobs.ashbyhq.com/livekit/b0c02c3f-790f-4cd8-960d-220800d35367/application",
+ "company_size": "small",
+ "company_size_basis": "30 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (30 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Full Legal Name",
+  "[ANSWER, required] Are you legally authorized to work in the US (or country of your residence)?  (options: Yes | No)",
+  "[ANSWER, required] Would you now or in the future require sponsorship support?  (options: Yes | No)",
+  "[ANSWER, required] Tell us about you and why you're excited to apply to this specific role at LiveKit",
+  "[ANSWER, required] Tell us about a project you're proud of!",
+  "[ANSWER, required] Do you contribute to open source repos?",
+  "[PROFILE, required] Preferred Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Github Link or Linkedin Link"
+ ]
+}

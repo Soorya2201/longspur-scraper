@@ -1,0 +1,151 @@
+{
+ "job_id": "mercor--research-engineer-intern-environments-data-and-pos--23dde044",
+ "date_folder": "2026-10-27",
+ "key": "ashby:049bd532-6fb7-4ae6-85a1-788dd31a14ca",
+ "company": "Mercor",
+ "title": "Research Engineer Intern - Environments, Data and Post-Training",
+ "url": "https://jobs.ashbyhq.com/mercor/049bd532-6fb7-4ae6-85a1-788dd31a14ca",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 84,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "algorithms",
+  "backend",
+  "databases",
+  "evaluation",
+  "llm",
+  "machine learning",
+  "rest apis",
+  "sql",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$70 per hour",
+ "posted_at": "2026-10-27T23:21:20Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "ABOUT MERCOR\n\n\n\nMercor’s mission is to organize human intelligence for the AI economy. We build the infrastructure that enables frontier AI labs and enterprises to train, evaluate, and improve AI on real-world professional work. More than five million experts have joined our network, and we pay out over $5 million daily for their knowledge and expertise.\n\nWe built our training and evaluation infrastructure alongside the world’s leading AI labs. Now, we’re bringing those capabilities to enterprises across industries, enabling them to train, evaluate, and improve AI using their own expertise and standards. Our APEX benchmarks measure how AI performs on economically valuable work, while our enterprise evaluations and post-training capabilities turn those insights into measurable improvements across real-world workflows.\n\nOur work sits at the intersection of frontier AI, human expertise, and real-world application. We’re solving problems few companies have encountered, with the opportunity to influence what the world’s most advanced AI systems become capable of doing. We’re looking for people who bring different perspectives, take ownership, exercise sound judgment, and hold themselves to an exceptionally high standard. You’ll have the opportunity to do consequential work alongside talented colleagues who challenge one another, collaborate openly, and share a commitment to excellence.\n\nMercor is profitable and recently raised a $750 million Series D at a $20 billion valuation. We work in person five days a week in San Francisco, New York, and London.\n\n\n\n\nABOUT THE ROLE\n\nAs a Research Engineer at Mercor, you’ll work at the intersection of engineering and applied AI research. You’ll contribute directly to post-training and RLVR, synthetic data generation, and large-scale evaluation workflows that meaningfully impact frontier language models.\n\nYour work will be used to train large language models to master tool use, agentic behavior, and real-world reasoning in real-world production environments. You’ll shape rewards, run post-training experiments, and build scalable systems that improve model performance. You’ll help design and evaluate datasets, create scalable data augmentation pipelines, and build rubrics and evaluators that push the boundaries of what LLMs can learn.\n\n\nWHAT YOU’LL DO\n\n - Work on post-training and RLVR pipelines to understand how datasets, rewards, and training strategies impact model performance.\n\n - Design and run reward-shaping experiments and algorithmic improvements (e.g., GRPO, DAPO) to improve LLM tool-use, agentic behavior, and real-world reasoning.\n\n - Quantify data usability, quality, and performance uplift on key benchmarks.\n\n - Build and maintain data generation and augmentation pipelines that scale with training needs.\n\n - Create and refine rubrics, evaluators, and scoring frameworks that guide training and evaluation decisions.\n\n - Build and operate LLM evaluation systems, benchmarks, and metrics at scale.\n\n - Collaborate closely with AI researchers, applied AI teams, and experts producing training data.\n\n - Operate in a fast-paced, experimental research environment with rapid iteration cycles and high ownership.\n\n\nWHAT WE’RE LOOKING FOR\n\n - Strong applied research background, with a focus on post-training and/or model evaluation.\n\n - Strong coding proficiency and hands-on experience working with machine learning models.\n\n - Strong understanding of data structures, algorithms, backend systems, and core engineering fundamentals.\n\n - Familiarity with APIs, SQL/NoSQL databases, and cloud platforms.\n\n - Ability to reason deeply about model behavior, experimental results, and data quality.\n\n - Excitement to work in person in San Francisco, five days a week (with optional remote Saturdays), and thrive in a high-intensity, high-ownership environment.\n\n\nNICE TO HAVE\n\n - Real-world post-training team experience in industry (highest priority).\n\n - Publications at top-tier conferences (NeurIPS, ICML, ACL).\n\n - Experience training models or evaluating model performance.\n\n - Experience in synthetic data generation, LLM evaluations, or RL-style workflows.\n\n - Work samples, artifacts, or code repositories demonstrating relevant skills.\n\n\nBENEFITS\n\n - Health Benefits eligible at 30+ hours a week\n\n -  Overtime eligible at 1.5x from 40 to 55 hours; 2x over 55 hours-week. \n\n - $1.5K monthly stipend for meals\n\n - Relocation & Housing Support\n\n - Free Equinox membership\n\n - $200 monthly laundry reimbursement\n\n - $200 monthly personal wellness reimbursement\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/mercor/049bd532-6fb7-4ae6-85a1-788dd31a14ca/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where are you currently located?",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you require work sponsorship now and/or in the future?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Mercor follows an on-site work culture. Are you willing to work in the office Monday-Friday?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your earliest potential start date?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you located in  San Francisco or NYC, and/or willing to relocate?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which office are you applying to? (Select both if appropriate)",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "San Francisco HQ - 181 Fremont Street",
+     "New York City - 1 World Trade"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-11-24T16:02:40Z"
+ },
+ "output_resume": "builder/2026-10-27/resumes/mercor--research-engineer-intern-environments-data-and-pos--23dde044.docx",
+ "output_status": "builder/2026-10-27/status/mercor--research-engineer-intern-environments-data-and-pos--23dde044.json",
+ "output_answers": "builder/2026-10-27/answers/mercor--research-engineer-intern-environments-data-and-pos--23dde044.json",
+ "output_cover_letter": "builder/2026-10-27/cover_letters/mercor--research-engineer-intern-environments-data-and-pos--23dde044.docx",
+ "job_link": "https://jobs.ashbyhq.com/mercor/049bd532-6fb7-4ae6-85a1-788dd31a14ca",
+ "apply_link": "https://jobs.ashbyhq.com/mercor/049bd532-6fb7-4ae6-85a1-788dd31a14ca/application",
+ "company_size": "mid",
+ "company_size_basis": "109 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (109 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Where are you currently located?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you require work sponsorship now and/or in the future?",
+  "[ANSWER, required] Mercor follows an on-site work culture. Are you willing to work in the office Monday-Friday?",
+  "[ANSWER, required] What is your earliest potential start date?",
+  "[ANSWER, required] Are you located in  San Francisco or NYC, and/or willing to relocate?",
+  "[ANSWER, required] Which office are you applying to? (Select both if appropriate)  (options: San Francisco HQ - 181 Fremont Street | New York City - 1 World Trade)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn URL"
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "job_id": "true-talent-solutions-partners--founding-engineer-early-career--4eddb15c",
+ "date_folder": "2026-10-17",
+ "key": "ashby:0608fdc1-59cb-4689-a105-14d769af651f",
+ "company": "True Talent Solutions Partners",
+ "title": "Founding Engineer, Early Career",
+ "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/0608fdc1-59cb-4689-a105-14d769af651f",
+ "job_status": "no longer listed",
+ "section": "grad",
+ "match_score": 72,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 0.0,
+ "yoe_evidence": "- 0 to 5 years of software engineering experience, including internships, with backe",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "data pipelines",
+  "fine-tuning",
+  "full stack",
+  "machine learning",
+  "rust",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [
+  "distributed systems"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-18T03:48:06Z",
+ "first_seen": "2026-10-18T04:42:46Z",
+ "job_description": "ABOUT THE ROLE\n\nJoin a founding engineering team at an early-stage cybersecurity startup building infrastructure to monitor and secure enterprise AI systems. You will own work across the platform, from data ingestion to real-time detection, and help shape its technical direction while working closely with enterprise customers.\n\n\nWHAT YOU'LL DO\n\n - Build and ship end-to-end features for enterprise deployments, iterating quickly as customer needs emerge.\n\n - Develop data pipelines that ingest high-volume telemetry from endpoint, network, identity, and AI systems.\n\n - Design real-time detection and policy enforcement for emerging risks in AI agents.\n\n - Work directly with customers during evaluations and deployments, including delivering features during active engagements.\n\n - Train and evaluate small models for low-latency decisions based on behavioral patterns.\n\n - Test models and agents for prompt injection, tool misuse, data exposure, and scope drift.\n\n - Contribute to platform architecture and technical direction.\n\n\nWHAT WE'RE LOOKING FOR\n\n - 0 to 5 years of software engineering experience, including internships, with backend or full-stack production deployment experience.\n\n - Strong backend and systems fundamentals, including distributed systems, infrastructure, or streaming data pipelines.\n\n - Experience at a startup, along with evidence of shipping production systems in high-caliber engineering environments.\n\n - Experience with Go or Rust, cloud infrastructure, real-time data systems, or security integrations.\n\n - Interest or experience in cybersecurity, security engineering, adversarial testing, applied machine learning, model fine-tuning, or post-training.\n\n - Customer-facing engineering experience, quantitative problem-solving, or competitive programming experience is a plus.\n\n\nCOMPENSATION & BENEFITS\n\nBase salary: $160,000 to $300,000 annually. Visa sponsorship is available.\n\n\nLOCATION\n\nOn-site in San Francisco, California, United States.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/0608fdc1-59cb-4689-a105-14d769af651f/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you have work authorization for the country this role is based in?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-10-18T04:43:14Z"
+ },
+ "output_resume": "builder/2026-10-17/resumes/true-talent-solutions-partners--founding-engineer-early-career--4eddb15c.docx",
+ "output_status": "builder/2026-10-17/status/true-talent-solutions-partners--founding-engineer-early-career--4eddb15c.json",
+ "output_answers": "builder/2026-10-17/answers/true-talent-solutions-partners--founding-engineer-early-career--4eddb15c.json",
+ "output_cover_letter": "builder/2026-10-17/cover_letters/true-talent-solutions-partners--founding-engineer-early-career--4eddb15c.docx",
+ "job_link": "https://jobs.ashbyhq.com/true-talent-solutions-partners/0608fdc1-59cb-4689-a105-14d769af651f",
+ "apply_link": "https://jobs.ashbyhq.com/true-talent-solutions-partners/0608fdc1-59cb-4689-a105-14d769af651f/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Do you have work authorization for the country this role is based in?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn Profile URL"
+ ],
+ "job_status_note": "Removed from the README (closed, or it no longer passes the filters). Kept here because the builder already worked on it."
+}

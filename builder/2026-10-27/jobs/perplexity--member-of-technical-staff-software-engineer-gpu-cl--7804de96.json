@@ -1,0 +1,148 @@
+{
+ "job_id": "perplexity--member-of-technical-staff-software-engineer-gpu-cl--7804de96",
+ "date_folder": "2026-10-27",
+ "key": "ashby:886f4ab3-e691-45ed-b2db-069edf6f5413",
+ "company": "Perplexity",
+ "title": "Member of Technical Staff (Software Engineer, GPU Cluster Infrastructure)",
+ "url": "https://jobs.ashbyhq.com/Perplexity/886f4ab3-e691-45ed-b2db-069edf6f5413",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 80,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California",
+  "Remote (United States)",
+  "Toronto",
+  "Seattle",
+  "New York City"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "c++",
+  "cuda",
+  "distributed systems",
+  "distributed training",
+  "gcp",
+  "gpu",
+  "kubernetes",
+  "llm",
+  "machine learning",
+  "networking",
+  "node.js"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [],
+ "salary": "$250K – $485K • Offers Commission",
+ "posted_at": "2026-10-28T02:47:30Z",
+ "first_seen": "2026-11-24T16:01:49Z",
+ "job_description": "Perplexity serves hundreds of millions of queries a month, and every one of them fans out into multiple AI inference requests running in real time. Behind that sits a large GPU fleet spread across several cloud providers. Today, our inference engineers and researchers build models while also managing networking, securing capacity, and operating the underlying GPU clusters, responsibilities we want a dedicated platform team to own. Your job is to take ownership of that infrastructure and hide its complexity behind a unified, self-serve platform for running training and inference workloads.\n\n\n\n\nRESPONSIBILITIES\n\n - Build a self-serve compute platform. Design and own the systems that let inference engineers and researchers launch training jobs and operate inference services without managing GPU provisioning, cluster configuration, or provider-specific infrastructure.\n\n - Operate the GPU fleet. Own provisioning, lifecycle management, reliability, and capacity integration across providers, giving teams a consistent way to use compute regardless of where it runs.\n\n - Solve for GPU scarcity. Build the scheduling and placement logic that finds available capacity across providers, packs it efficiently, and gets the right workload onto the right hardware under real constraints.\n\n - Support two very different workloads. Keep long-running distributed training jobs healthy while simultaneously guaranteeing the availability and latency of production inference services on the same fleet.\n\n - Own the Kubernetes for GPU orchestration. Write the operators and CRDs, and manage many clusters across providers so the platform behaves the same everywhere we run.\n\n - Make failure boring. Build the fault tolerance, autoscaling, and observability that keep the fleet utilized and let workloads survive node loss, provider hiccups, and capacity shifts without human intervention.\n\n - Set technical direction across teams. Partner with inference and cloud infrastructure engineers to turn operational constraints into a coherent platform architecture and roadmap.\n\n\n\n\nQUALIFICATIONS\n\nWe expect you to have real depth in most of these:\n\n - Deep Kubernetes experience — custom operators, CRDs, and multi-cluster federation, not just running kubectl apply.\n\n - You've managed GPU clusters at scale: NVIDIA hardware, CUDA, and the networking that makes them fast (InfiniBand or RoCE).\n\n - You've orchestrated compute across multiple clouds (CoreWeave, AWS, GCP, or similar) and understand how different each one really is.\n\n - Strong distributed systems fundamentals: scheduling, resource allocation, and fault tolerance under load.\n\n - You write infrastructure and systems-level code in Go, Rust or C++.\n\n - You've supported both long-running training jobs and high-availability inference services, and you know why they pull infrastructure in opposite directions.\n\n - You own problems end-to-end and do well when the path forward isn't laid out for you.\n\n\n\n\nADDITIONAL EXPERIENCE WE VALUE\n\n - Inference serving stacks: vLLM, SGLang, or TensorRT-LLM.\n\n - Slurm or other HPC schedulers.\n\n - GPU kernel work in CUDA or Triton — not required, but notable.\n\n - High-speed interconnects: InfiniBand, RoCE, or RDMA in production.\n\n - Observability for ML workloads: Prometheus, Grafana, or Weights & Biases.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Perplexity/886f4ab3-e691-45ed-b2db-069edf6f5413/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to come into the office four days per week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are the most interesting aspects of Perplexity that you are excited to work on?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How do you use AI in your day-to-day work? What are some of the underappreciated benefits and/or pain points of your favorite AI tools?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Exercise Submission (Shared URL)",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-11-24T16:02:39Z"
+ },
+ "output_resume": "builder/2026-10-27/resumes/perplexity--member-of-technical-staff-software-engineer-gpu-cl--7804de96.docx",
+ "output_status": "builder/2026-10-27/status/perplexity--member-of-technical-staff-software-engineer-gpu-cl--7804de96.json",
+ "output_answers": "builder/2026-10-27/answers/perplexity--member-of-technical-staff-software-engineer-gpu-cl--7804de96.json",
+ "output_cover_letter": "builder/2026-10-27/cover_letters/perplexity--member-of-technical-staff-software-engineer-gpu-cl--7804de96.docx",
+ "job_link": "https://jobs.ashbyhq.com/Perplexity/886f4ab3-e691-45ed-b2db-069edf6f5413",
+ "apply_link": "https://jobs.ashbyhq.com/Perplexity/886f4ab3-e691-45ed-b2db-069edf6f5413/application",
+ "company_size": "mid",
+ "company_size_basis": "150 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (150 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, required] Are you able to come into the office four days per week?",
+  "[ANSWER, required] What are the most interesting aspects of Perplexity that you are excited to work on?",
+  "[ANSWER, required] How do you use AI in your day-to-day work? What are some of the underappreciated benefits and/or pain points of your favorite AI tools?",
+  "[ANSWER, required] Exercise Submission (Shared URL)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location"
+ ]
+}

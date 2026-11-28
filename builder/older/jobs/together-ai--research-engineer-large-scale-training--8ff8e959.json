@@ -1,0 +1,230 @@
+{
+ "job_id": "together-ai--research-engineer-large-scale-training--8ff8e959",
+ "date_folder": "older",
+ "key": "greenhouse:5199554007",
+ "company": "Together AI",
+ "title": "Research Engineer, Large-Scale Training",
+ "url": "https://job-boards.greenhouse.io/togetherai/jobs/5199554007",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 86,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "cuda",
+  "deep learning",
+  "distributed training",
+  "evaluation",
+  "fine-tuning",
+  "gpu",
+  "machine learning",
+  "nlp",
+  "node.js",
+  "python",
+  "pytorch",
+  "reinforcement learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-07-30T16:52:05Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "About the Role\n\nThe Model Shaping team at Together AI works on products and research for tailoring open foundation models to downstream applications. We build services that allow machine learning developers to choose the best models for their tasks and further improve these models using domain-specific data. In addition, we develop new methods for more efficient model training and evaluation, drawing inspiration from a broad spectrum of ideas across machine learning, natural language processing, and ML systems.\n\nAs a Research Engineer on the Scaling Team within Model Shaping, you will turn cutting-edge research on efficient foundation model training into robust, high-performance systems. You will profile and optimize Together's training infrastructure, identify performance bottlenecks across the stack, and implement state-of-the-art techniques from both the research literature and our own scientists in production environments.\n\nYour work will directly shape the fine-tuning experience of Together's customers. You will rapidly bring newly released open-source models onto the Model Shaping platform, ensuring they train efficiently and reliably across diverse customer workloads. Working closely with Research Scientists, you will also build the experimental infrastructure that accelerates research and enables validated ideas to be deployed reliably at scale.\n\nResponsibilities\n\n• Design, implement, and optimize core components of Together's large-scale training infrastructure.\n\n• Integrate new model architectures, validate training correctness and convergence, and optimize performance for production fine-tuning workloads.\n\n• Profile distributed training workloads to identify and eliminate bottlenecks across compute, memory, and communication.\n\n• Design and execute experiments to validate performance hypotheses and benchmark new approaches against state-of-the-art methods.\n\n• Partner closely with Research Scientists to productionize novel training methods and contribute to publications and open-source releases.\n\n• Rapidly enable support for newly released open-source foundation models on the Together platform.\n\n• Build and maintain experimental infrastructure that accelerates research while ensuring production-quality reliability and scalability.\n\nRequirements\n\n• Demonstrated ability to independently take ambiguous performance or infrastructure problems from investigation through deployment.\n\n• Strong programming skills in Python and PyTorch, with an emphasis on writing efficient, maintainable code.\n\n• Hands-on experience training or fine-tuning large neural networks in multi-GPU or multi-node environments.\n\n• Solid understanding of ML systems fundamentals, including GPU architecture, mixed-precision training, and distributed training paradigms such as data, tensor, pipeline, or expert parallelism.\n\n• Strong communication skills and the ability to collaborate effectively with both researchers and engineers.\n\n• Passion for staying current with advances in AI research and applying them to real-world systems.\n\n• Excitement about translating cutting-edge research into production systems that deliver customer impact.\n\nNice to Have\n\n• Experience writing optimized NVIDIA GPU kernels using CUDA or Triton, or implementing communication collectives with technologies such as NCCL or NVSHMEM.\n\n• Experience with large-scale training frameworks such as FSDP, DeepSpeed, Megatron-LM, or custom distributed training systems.\n\n• Experience optimizing distributed training for compute efficiency, memory efficiency, or scalability.\n\n• Experience running and managing large-scale GPU experiments, including scheduling, monitoring, and fault tolerance.\n\n• Contributions to widely used open-source ML or ML systems projects.\n\n• Experience building or operating ML products or managed services used by external customers.\n\nAbout Together AI\n\nTogether AI, the AI Native Cloud, is purpose-built for AI engineers. AI application developers get high-performance inference that scales reliably, fine-tuning and reinforcement learning for creating frontier-level specialized models, and pre-training at massive scale for fully custom intelligence, all around a marketplace of leading open models that teams can run, adapt, and own. Trusted by Cursor, Decagon, ElevenLabs, Salesforce, and Zoom, Together serves 400+ trillion tokens a month.\n\nCompensation\n\nWe offer competitive compensation, startup equity, health insurance, and other benefits. The US base salary range for this full-time position is $200,000 - $290,000. Our salary ranges are determined by location, level and role. Individual compensation will be determined by experience, skills, and job-related knowledge.\n\nApplication Policy\n\nPlease read each role carefully and apply to the position best suited to you. Candidates are limited to 6 applications within a 90-day period, and applications beyond that limit will be automatically rejected. You may apply to additional roles 90 days after your last application.\n\nEqual Opportunity\n\nTogether AI is an Equal Opportunity Employer and is proud to offer equal employment opportunity to everyone regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, veteran status, and more.\n\nPlease see our privacy policy at https://www.together.ai/privacy",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/togetherai/jobs/5199554007",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you willing to work four days per week in our San Francisco office?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the country where the job is located?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes, I am currently legally authorized to work in the country where the jobs is located.",
+     "No, I am not currently legally authorized to work in the country where the job is located."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require company sponsorship to retain or extend your work authorization in the country where the job is located?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes, I will require immigration sponsorship now to legally work in the country where the job is located.",
+     "Yes, I will require immigration sponsorship in the future to legally work in the country where the job is located.",
+     "No, I do not and will not require immigration sponsorship to legally work in the country where the job is located."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-26T11:16:04Z"
+ },
+ "output_resume": "builder/older/resumes/together-ai--research-engineer-large-scale-training--8ff8e959.docx",
+ "output_status": "builder/older/status/together-ai--research-engineer-large-scale-training--8ff8e959.json",
+ "output_answers": "builder/older/answers/together-ai--research-engineer-large-scale-training--8ff8e959.json",
+ "output_cover_letter": "builder/older/cover_letters/together-ai--research-engineer-large-scale-training--8ff8e959.docx",
+ "job_link": "https://job-boards.greenhouse.io/togetherai/jobs/5199554007",
+ "apply_link": "https://job-boards.greenhouse.io/togetherai/jobs/5199554007",
+ "company_size": "mid",
+ "company_size_basis": "80 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (80 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Are you willing to work four days per week in our San Francisco office?",
+  "[ANSWER, required] Are you legally authorized to work in the country where the job is located?  (options: Yes, I am currently legally authorized to work in the country where the jobs is located. | No, I am not currently legally authorized to work in the country where the job is located.)",
+  "[ANSWER, required] Will you now or in the future require company sponsorship to retain or extend your work authorization in the country where the job is located?  (options: Yes, I will require immigration sponsorship now to legally work in the country where the job is located. | Yes, I will require immigration sponsorship in the future to legally work in the country where the job is located. | No, I do not and will not require immigration sponsorship to legally work in the country where the job is located.)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] Website",
+  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

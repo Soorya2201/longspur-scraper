@@ -1,0 +1,123 @@
+{
+ "job_id": "cursor-anysphere--software-engineer-compute-infra--64337e82",
+ "date_folder": "2026-11-09",
+ "key": "ashby:bb1e7f02-d30c-49fa-8d67-9a35ecc59462",
+ "company": "Cursor (Anysphere)",
+ "title": "Software Engineer, Compute Infra",
+ "url": "https://jobs.ashbyhq.com/cursor/bb1e7f02-d30c-49fa-8d67-9a35ecc59462",
+ "job_status": "closed",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": true,
+ "locations": [
+  "San Francisco, CA",
+  "San Francisco, CA",
+  "New York, NY"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "kubernetes",
+  "linux",
+  "networking",
+  "reinforcement learning",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-11-10T00:11:17Z",
+ "first_seen": "2026-11-10T12:48:33Z",
+ "job_description": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.\n\nSpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.\n\nSOFTWARE ENGINEER, COMPUTE INFRA\n\nAs a Software Engineer on Compute Infra at SpaceXSI, you'll build the sandbox infrastructure that gives every agent its own VM. These VMs power coding agents, Grok Bot, reinforcement learning, and more. We operate one of the largest sets of sandbox clusters in the world, at millions of CPU cores, across third- and first-party datacenters. You'll own developing a cloud for agents, including the virtualization layer (Firecracker and Cloud Hypervisor microVMs), control plane scaling, and the networking/connectivity layer on top.\n\n\n\nRESPONSIBILITIES:\n\n - Rearchitect the control plane and scheduler to support 1 million concurrent VMs per cluster\n\n - Build a ublk block device that can dedupe, lazy load, and efficiently snapshot VM data\n\n - Design an egress proxy and network isolation to securely filter, monitor, and route agent traffic\n\n - Design resilient systems that can operate across a mixture of cloud and on-premise datacenters\n   \n   \n\nBASIC QUALIFICATIONS:\n\n - Bachelor's degree in computer science, engineering, math, or scientific discipline; OR 2+ years of professional experience building software in lieu of a degree\n   \n   \n\nPREFERRED SKILLS AND EXPERIENCE:\n\n - Experience building compute orchestration (e.g. Kubernetes, Mesos)\n\n - Experience building and operating large fleets of VMs or isolated sandboxes\n\n - Experience with the Linux kernel and virtualization technologies\n\n - Interest in the infrastructure primitives that future agents will require\n   \n   \n\nADDITIONAL REQUIREMENTS:\n\n - Onsite role: must be able to work in person at the San Francisco or New York office\n   \n   \n\nCOMPENSATION AND BENEFITS:\n\nThe annual compensation range for this role is listed below.\n\nAnnual Salary:\n\n$140,000 - $225,000 USD\n\nYour actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.\n\nBase salary is just one part of our total rewards package at SpaceXSI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short & long-term disability insurance, life insurance, and various other discounts and perks.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/cursor/bb1e7f02-d30c-49fa-8d67-9a35ecc59462/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub Profile",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please write a short note on a project you're proud of:",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship to work in the country where this position is located?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Has someone at Cursor or Graphite referred you for this role? If so, please include their email here",
+    "required": false,
+    "type": "Email",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-10T12:49:11Z"
+ },
+ "output_resume": "builder/2026-11-09/resumes/cursor-anysphere--software-engineer-compute-infra--64337e82.docx",
+ "output_status": "builder/2026-11-09/status/cursor-anysphere--software-engineer-compute-infra--64337e82.json",
+ "output_answers": "builder/2026-11-09/answers/cursor-anysphere--software-engineer-compute-infra--64337e82.json",
+ "output_cover_letter": "builder/2026-11-09/cover_letters/cursor-anysphere--software-engineer-compute-infra--64337e82.docx",
+ "job_link": "https://jobs.ashbyhq.com/cursor/bb1e7f02-d30c-49fa-8d67-9a35ecc59462",
+ "apply_link": "https://jobs.ashbyhq.com/cursor/bb1e7f02-d30c-49fa-8d67-9a35ecc59462/application",
+ "company_size": "mid",
+ "company_size_basis": "87 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (87 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Please write a short note on a project you're proud of:",
+  "[ANSWER, required] Will you now or in the future require visa sponsorship to work in the country where this position is located?",
+  "[ANSWER, optional] Has someone at Cursor or Graphite referred you for this role? If so, please include their email here",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Resume",
+  "[PROFILE, optional] LinkedIn URL",
+  "[PROFILE, optional] GitHub Profile"
+ ]
+}

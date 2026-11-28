@@ -1,0 +1,489 @@
+{
+ "job_id": "wonderschool--early-career-software-engineer-applied-ai--c1cdc50d",
+ "date_folder": "older",
+ "key": "greenhouse:6359139003",
+ "company": "Wonderschool",
+ "title": "Early Career Software Engineer – Applied AI",
+ "url": "https://job-boards.greenhouse.io/wonderschool/jobs/6359139003",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 86,
+ "priority_company": false,
+ "locations": [
+  "San Francisco"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "The first five years of a child’s life are critical for nurturing brain development for su",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "gcp",
+  "javascript",
+  "langchain",
+  "machine learning",
+  "nlp",
+  "python",
+  "pytorch",
+  "rag",
+  "scikit-learn",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2025-02-10T23:01:55Z",
+ "first_seen": "2026-10-12T00:52:49Z",
+ "job_description": "About Wonderschool\n\nWonderschool is harnessing the power of technology to provide comprehensive support to childcare providers operating out of their homes as well as in the government and non-profit sectors. Our products enable childcare providers to create high-quality environments and meet the demands of their business, while also helping parents in need of childcare solutions through the creation of an accessible marketplace.\n\nWe are seeking a highly skilled and motivated Early Career Software Engineer to join our team. As the Early Career Software Engineer, you will play a crucial role in leading our software development initiatives, working with a talented team to create innovative solutions. Your expertise in delivery of high-quality software will be essential in driving the development of our cutting-edge applications.\n\nRole Overview\n\nWe are seeking an Early Career Software Engineer with an interest in applied AI to join our growing team. This is a unique opportunity to work in a fast-paced, purpose-driven environment where you can apply your technical skills to create meaningful impact in the childcare ecosystem. You’ll collaborate with cross-functional teams to build scalable, AI-driven solutions that empower childcare providers and improve parent experiences. This position is on site in our office in Rincon Hill, San Francisco, 5-6 days a week to allow for collaboration.\n\nKey Responsibilities\n\n• Design, develop, and maintain robust software solutions with a focus on integrating AI capabilities.\n\n• Collaborate with product managers, designers, and engineers to define requirements and implement innovative features.\n\n• Design and Development of AI Agents: Build modular, task-specific AI agents capable of natural language understanding, dialogue management, and action execution using frameworks such as LangChain or Rasa.\n\n• Debug and troubleshoot technical issues to ensure platform stability.\n\n• Stay current with emerging technologies and best practices in software engineering and AI.\n\nRequired Qualifications\n\n• Bachelor’s degree in Computer Science, Engineering, or related field.\n\n• Strong foundation in programming languages (e.g., Python, JavaScript, or TypeScript).\n\n• Familiarity with AI/ML concepts and frameworks (e.g., TensorFlow, PyTorch, Scikit-learn).\n\n• Basic understanding of cloud platforms like Google Cloud Platform and AWS.\n\n• Excellent communication skills and ability to work in a collaborative, in-person environment.\n\nNice-to-Have Skills\n\n• Strong understanding of machine learning principles, including model development, evaluation, and deployment for real-world applications.\n\n• Retrieval-Augmented Generation (RAG) Pipelines: Design and deploy RAG pipelines by integrating retrievers with generative models to enable contextual, real-time responses using vectorized knowledge bases.\n\n• Continuous Learning: Incorporate user feedback loops and data augmentation techniques to iteratively improve the performance and relevance of AI agents and RAG pipelines.\n\nWhat We Offer\n\n• Compensation: Expected salary range is $100K–$120K annually, based on experience and location.\n\n• Health Benefits: 100% coverage for employee premiums and 80% for dependents.\n\n• Wellness: Flexible PTO, mental wellness days, and reimbursements for wellness initiatives.\n\n• Parental Leave: Competitive policies eligible after six months of employment.\n\n• Work Environment: 5-6 days a week in our office in Rincon Hill, San Francisco, with lunch covered.\n\nWonderschool’s mission is to ensure every child has access to child care that helps them realize their potential. We are doing this by building a suite of tools to support passionate early care and education professionals to start and run quality and sustainable child care programs. Our tools allow providers to easily manage their students, parents, and school all from one dashboard. Our community allows providers to seek advice, support, and a sense of belonging with a group of like-minded peers.\n\nFor parents, our marketplace allows parents to easily search for schools, schedule visits, enroll their children, and make payments.\n\nThe first five years of a child’s life are critical for nurturing brain development for success in school and beyond. All children deserve access to a care situation that will allow them to grow into healthy, lifelong learners. By leading a revolution where all children are able to get access to an environment to develop these skills, we can create drastic changes to neighborhoods and societies as a whole.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/wonderschool/jobs/6359139003",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Github or Website",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "What is your current position?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your current company?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently authorized to work in the United States?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now, or will you in the future, require sponsorship to work in the United States?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work in our Rincon Hill, San Francisco office 5-6 days a week?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to spend a significant portion of your time (up to 50%) working directly with customers through support tickets and calls to inform the AI systems you build, and can you share specific examples where you’ve worked outside traditional engineering responsibilities or why this type of work appeals to you?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What experience do you have using tools like Claude Code, OpenClaw, or similar AI-assisted development environments?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Where did you attend undergad?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What did you get your undergrad degree in?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What startup or founder experience do you have?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Describe a system you've built, either online or offline. Or even a video game.",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What types of early childhood experience do you have?",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "Direct teaching or care for ages 0–5",
+     "Owned or operated a child care program",
+     "Supported child care providers or their businesses",
+     "Built or sold child care software or services",
+     "Child care licensing, subsidy, policy, or government work",
+     "Other",
+     "None"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How many employees did the smallest company you worked at have while you were there?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Smallest-company headcount — anything else to add?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What was that company's name?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How long did you work there, in months?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tenure length — anything else to add?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "In 1–2 sentences, what makes you a fit for this role?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your current location?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "SF",
+     "Oakland",
+     "Berkeley",
+     "Upper Peninsula",
+     "Lower Peninsula",
+     "Greater East Bay",
+     "Marin",
+     "San Jose",
+     "Greater Bay Area",
+     "outside Bay Area not willing to relocate",
+     "outside Bay Area willing to relocate"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Current location — anything else to add?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where did you attend and graduate from your undergraduate studies?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What was your undergraduate major?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Did you attend graduate school? If so, where?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What was your graduate major?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which of these fields have you worked in?",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "Private equity",
+     "Investment banking",
+     "Consulting",
+     "None"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Fields worked in — anything else to add?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What was the main reason for a short tenure in a prior role?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Reduction in force",
+     "Fit",
+     "Other",
+     "N/A"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Short tenure — anything else to add?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What did you build or try to build, and what happened?",
+    "required": false,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Has software you built or helped build generated more than $100 in sales?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure",
+     "Have not built or helped build software."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Software sales — anything else to add?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Can you work Monday–Friday in our San Francisco office, often on Saturdays, and be available Sundays when needed for child care customer events? This is a highly collaborative, in-person role.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "Under certain circumstances",
+     "I’d like to learn more before deciding",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "SF office schedule — anything else to add?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Can you generally work 9am–7pm, including occasional late customer meetings or deadlines and work lunches or dinners? Wonderschool covers travel home when you work late.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "Under certain circumstances",
+     "I’d like to learn more before deciding",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Work hours — anything else to add?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 34,
+  "fetched_at": "2026-11-24T03:41:21Z"
+ },
+ "output_resume": "builder/older/resumes/wonderschool--early-career-software-engineer-applied-ai--c1cdc50d.docx",
+ "output_status": "builder/older/status/wonderschool--early-career-software-engineer-applied-ai--c1cdc50d.json",
+ "output_answers": "builder/older/answers/wonderschool--early-career-software-engineer-applied-ai--c1cdc50d.json",
+ "output_cover_letter": "builder/older/cover_letters/wonderschool--early-career-software-engineer-applied-ai--c1cdc50d.docx",
+ "job_link": "https://job-boards.greenhouse.io/wonderschool/jobs/6359139003",
+ "apply_link": "https://job-boards.greenhouse.io/wonderschool/jobs/6359139003",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] What is your current position?",
+  "[ANSWER, required] What is your current company?",
+  "[ANSWER, required] Are you currently authorized to work in the United States?  (options: Yes | No)",
+  "[ANSWER, required] Do you now, or will you in the future, require sponsorship to work in the United States?  (options: Yes | No)",
+  "[ANSWER, required] Are you able to work in our Rincon Hill, San Francisco office 5-6 days a week?",
+  "[ANSWER, required] Are you willing to spend a significant portion of your time (up to 50%) working directly with customers through support tickets and calls to inform the AI systems you build, and can you share specific examples where you’ve worked outside traditional engineering responsibilities or why this type of work appeals to you?",
+  "[ANSWER, required] What experience do you have using tools like Claude Code, OpenClaw, or similar AI-assisted development environments?",
+  "[ANSWER, required] Where did you attend undergad?",
+  "[ANSWER, required] What did you get your undergrad degree in?",
+  "[ANSWER, required] What startup or founder experience do you have?",
+  "[ANSWER, required] Describe a system you've built, either online or offline. Or even a video game.",
+  "[ANSWER, required] What types of early childhood experience do you have?  (options: Direct teaching or care for ages 0–5 | Owned or operated a child care program | Supported child care providers or their businesses | Built or sold child care software or services | Child care licensing, subsidy, policy, or government work | Other | None)",
+  "[ANSWER, optional] How many employees did the smallest company you worked at have while you were there?",
+  "[ANSWER, optional] Smallest-company headcount — anything else to add?",
+  "[ANSWER, optional] What was that company's name?",
+  "[ANSWER, optional] How long did you work there, in months?",
+  "[ANSWER, optional] Tenure length — anything else to add?",
+  "[ANSWER, required] In 1–2 sentences, what makes you a fit for this role?",
+  "[ANSWER, required] What is your current location?  (options: SF | Oakland | Berkeley | Upper Peninsula | Lower Peninsula | Greater East Bay | Marin | San Jose | Greater Bay Area | outside Bay Area not willing to relocate | outside Bay Area willing to relocate)",
+  "[ANSWER, optional] Where did you attend and graduate from your undergraduate studies?",
+  "[ANSWER, optional] What was your undergraduate major?",
+  "[ANSWER, optional] Did you attend graduate school? If so, where?",
+  "[ANSWER, optional] What was your graduate major?",
+  "[ANSWER, required] Which of these fields have you worked in?  (options: Private equity | Investment banking | Consulting | None)",
+  "[ANSWER, optional] Fields worked in — anything else to add?",
+  "[ANSWER, required] What was the main reason for a short tenure in a prior role?  (options: Reduction in force | Fit | Other | N/A)",
+  "[ANSWER, optional] Short tenure — anything else to add?",
+  "[ANSWER, optional] What did you build or try to build, and what happened?",
+  "[ANSWER, required] Has software you built or helped build generated more than $100 in sales?  (options: Yes | No | Not sure | Have not built or helped build software.)",
+  "[ANSWER, optional] Software sales — anything else to add?",
+  "[ANSWER, required] Can you work Monday–Friday in our San Francisco office, often on Saturdays, and be available Sundays when needed for child care customer events? This is a highly collaborative, in-person role.  (options: Yes | Under certain circumstances | I’d like to learn more before deciding | No)",
+  "[ANSWER, optional] SF office schedule — anything else to add?",
+  "[ANSWER, required] Can you generally work 9am–7pm, including occasional late customer meetings or deadlines and work lunches or dinners? Wonderschool covers travel home when you work late.  (options: Yes | Under certain circumstances | I’d like to learn more before deciding | No)",
+  "[ANSWER, optional] Work hours — anything else to add?",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, required] Github or Website",
+  "[PROFILE, optional] Current location — anything else to add?",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

@@ -1,0 +1,251 @@
+{
+ "job_id": "koddi--associate-security-engineer--2ccbeeef",
+ "date_folder": "2026-11-23",
+ "key": "greenhouse:8944767002",
+ "company": "Koddi",
+ "title": "Associate Security Engineer",
+ "url": "https://job-boards.greenhouse.io/koddi/jobs/8944767002",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 78,
+ "priority_company": false,
+ "locations": [
+  "Fort Worth, Texas"
+ ],
+ "location_tier": "tx",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "azure",
+  "bash",
+  "ci/cd",
+  "docker",
+  "git",
+  "kubernetes",
+  "linux",
+  "networking",
+  "python",
+  "rest apis",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-23T17:59:01Z",
+ "first_seen": "2026-11-24T03:40:32Z",
+ "job_description": "About Koddi\n\nWe are a global technology company with software and services that help top digital marketplaces effectively monetize their first-party audiences through industry-leading commerce media technology and strategy. Our enterprise platforms leverage first-party data to drive marketplace revenue and profit by improving user experience and target shoppers throughout the purchase path. Koddi’s platforms enable any advertiser, any marketplace, in any industry to increase awareness, generate demand, and drive revenue. We are committed to driving innovation and growth in the commerce media space.\n\nAs part of that commitment, we’ve launched Koddi Academy, a learning platform designed to provide expert knowledge, competitive insights, and practical strategies for thriving in this fast-growing industry. Explore our latest certification course, to deepen your expertise and stay ahead in the evolving world of commerce media.\n\nYou can also sign up for our waiting list to be notified when new courses are released. Get started today at Koddi Academy.\n\nAssociate Security Engineering Cohort - Start date February 15th, 2027.\n\nKoddi is excited to announce a Security Engineering training program geared toward recent graduates with Computer Science, Cybersecurity, Information Technology, or related degrees, as well as recent grads who have completed relevant bootcamps.\n\nThe Koddi Cohort Program is an intensive 8-week training program that provides hands-on experience across core areas of Security Engineering at Koddi. In addition to technical training we provide instructor-led and self-paced leadership development opportunities.\n\nProgram Highlights:\n\n• Gain hands-on security experience across a broad technology stack spanning AWS, Azure, Kubernetes, applications, data platforms, and automated software delivery.\n\n• Work alongside experienced security, infrastructure, and software engineers, learning how they investigate problems, evaluate tradeoffs, and secure production systems.\n\n• Experience the pace of a growing commerce media company, with real engineering challenges, short feedback cycles, and opportunities to put new skills into practice.\n\n• Learn how security supports the reliability and performance of distributed platforms serving major brands and retailers.\n\n• Contribute to meaningful security improvements, share findings, and present your work to technical teams.\n\n• Develop communication and leadership skills through workshops, executive mentorship, and peer support.\n\nPlease check out our KIP landing page for more information on the program.\n\nWhat you'll Do:\n\n• Work with security, platform, and application engineers to investigate issues and deliver security improvements with guidance from experienced teammates.\n\n• Help implement security controls across AWS and Azure, Kubernetes clusters, cloud networks, and supporting services.\n\n• Support vulnerability scanning, investigate findings, and work with engineers to prioritize and track remediation.\n\n• Contribute to security practices across Terraform infrastructure, GitHub workflows, CI/CD pipelines, and container deployments.\n\n• Help review access permissions, service identities, and secrets management across cloud and engineering systems.\n\n• Investigate alerts and logs using tools such as Datadog and CloudWatch, and assist with incident investigations.\n\n• Participate in threat modeling and risk assessments for applications, APIs, and data flows.\n\n• Write scripts and small tools that automate security checks and reduce repetitive work.\n\n• Learn through technical discussions, code reviews, and collaborative troubleshooting; apply feedback as you take on more responsibility.\n\n• Document findings, decisions, and procedures so other teams can use what you learn.\n\nWhat You'll Bring:\n\n• A Bachelor’s or Master’s degree in Computer Science, Cybersecurity, Information Technology, or a related field, or completion of a relevant bootcamp by February 15th, 2027.\n\n• Hands-on experience from internships, coursework, personal projects, capture-the-flag competitions, or security labs.\n\n• Foundational knowledge of networking and security concepts such as IAM, encryption, and common application vulnerabilities.\n\n• Familiarity with at least one scripting or programming language, such as Python, Bash, or Go, and basic comfort with Git and the Linux/Unix command line.\n\n• Curiosity about how applications, infrastructure, networks, and data systems fit together—and a willingness to explore unfamiliar technologies.\n\n• A methodical approach to problem-solving: ask questions, test assumptions, investigate evidence, and explain what you find.\n\n• Readiness to learn at a fast pace, apply feedback, communicate blockers early, and follow through on your work.\n\n• An eagerness to work alongside experienced engineers, contribute your own ideas, and learn from different technical specialties.\n\n• Exposure to cloud platforms, containers, infrastructure as code, or security tools is a plus; expertise across the stack is not expected.\n\n• Availability to work onsite Monday–Friday in Fort Worth during the program and full-time afterward.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/koddi/jobs/8944767002",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "I consent to have my personal data disclosed to other Momentum Group entities to be considered for all open positions that fit my profile",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "I have read and understand Koddi’s job applicant privacy notice (click on the link below to review)",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment (e.g., H-1B visa, green card)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your expected graduation date, or when will you complete your bootcamp?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "December 2025",
+     "May 2026",
+     "December 2026",
+     "May 2027"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What was your field of study?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "The program requires you to be onsite (Mon-Fri) in our Fort Worth office for the duration of the program, Are you able to accommodate this?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 8,
+  "fetched_at": "2026-11-24T03:41:00Z"
+ },
+ "output_resume": "builder/2026-11-23/resumes/koddi--associate-security-engineer--2ccbeeef.docx",
+ "output_status": "builder/2026-11-23/status/koddi--associate-security-engineer--2ccbeeef.json",
+ "output_answers": "builder/2026-11-23/answers/koddi--associate-security-engineer--2ccbeeef.json",
+ "output_cover_letter": "builder/2026-11-23/cover_letters/koddi--associate-security-engineer--2ccbeeef.docx",
+ "job_link": "https://job-boards.greenhouse.io/koddi/jobs/8944767002",
+ "apply_link": "https://job-boards.greenhouse.io/koddi/jobs/8944767002",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] I consent to have my personal data disclosed to other Momentum Group entities to be considered for all open positions that fit my profile  (options: Yes | No)",
+  "[ANSWER, required] I have read and understand Koddi’s job applicant privacy notice (click on the link below to review)  (options: Yes)",
+  "[ANSWER, required] Are you legally authorized to work in the United States?  (options: Yes | No)",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment (e.g., H-1B visa, green card)?  (options: Yes | No)",
+  "[ANSWER, required] What is your expected graduation date, or when will you complete your bootcamp?  (options: December 2025 | May 2026 | December 2026 | May 2027)",
+  "[ANSWER, required] What was your field of study?",
+  "[ANSWER, required] The program requires you to be onsite (Mon-Fri) in our Fort Worth office for the duration of the program, Are you able to accommodate this?  (options: Yes | No)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

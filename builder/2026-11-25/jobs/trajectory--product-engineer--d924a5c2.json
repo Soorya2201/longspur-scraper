@@ -1,0 +1,103 @@
+{
+ "job_id": "trajectory--product-engineer--d924a5c2",
+ "date_folder": "2026-11-25",
+ "key": "ashby:ef255af1-3528-4358-a082-c3790e2fbace",
+ "company": "Trajectory",
+ "title": "Product Engineer",
+ "url": "https://jobs.ashbyhq.com/trajectory/ef255af1-3528-4358-a082-c3790e2fbace",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "evaluation",
+  "frontend",
+  "full stack",
+  "rest apis"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-25T16:28:47Z",
+ "first_seen": "2026-11-25T20:57:32Z",
+ "job_description": "Build the product where anyone with expertise trains their own intelligence. Today that takes a builder and a benchmark. We're heading to a product where a lawyer or a banker describes what good looks like, and the platform does the research for them.\n\n\n\n\nABOUT TRAJECTORY\n\nTrajectory is a research and product lab building the platform for continual learning, where agents get smarter with every interaction.\n\nAI is the most capable software ever built, and the least able to learn. Every correction and edit that happens in a product evaporates at the next session. Our platform turns the signal already sitting in product usage into continuously post-trained models, and lets anyone train a large-scale model with just a few agent prompts. We just launched self-serve and work with Harvey, Rogo, Decagon, and NVIDIA.\n\nOur researchers worked on Gemini 3 at DeepMind and GPT-4o at OpenAI, and our product team comes from Apple Vision Pro, Netflix, and Stripe. We've raised $60M in a Sequoia-led Series A, alongside Conviction, Bessemer, NVIDIA, Jeff Dean, and Fei-Fei Li.\n\n\n\n\nTHE ROLE\n\nTrajectory makes it simple to train a model on production data. You can do it from the web app, with one click to train and evaluate and a live view of every run, or by connecting a coding agent and doing the same thing with a couple of prompts. As a Product Engineer, you'll build both of those interfaces, and both should be equally clean.\n\nYou'll iterate quickly on feedback from the customers we work with every week, and work directly with our researchers to bring new research paradigms from a customer demo into the mainline product.\n\n\n\n\nWHAT YOU'LL DO\n\n - Build the platform frontend: training and eval flows, run monitoring, model comparison, and the in-platform agent.\n\n - Design and own the agent SDK and its abstractions, so customers and coding agents can do everything the UI can.\n\n - Ship fast against real customer feedback, and tell customer-specific requests apart from things that belong in the product.\n\n - Partner with researchers to turn new methods into product features.\n\n - Hold a high bar for craft in both the pixels and the API surface.\n\n\n\n\nWHO YOU ARE\n\n - Strong full-stack engineer with real product taste. You care how things look and feel, and how they read in code.\n\n - You've shipped high-quality product to real users, or designed SDKs and developer primitives people love to use.\n\n - Comfortable working directly with customers and turning ambiguous feedback into shipped work.\n\n - You build with AI daily and are curious about how models are trained.\n\n - You move quickly and own problems end to end.\n\n\n\n\nNICE TO HAVE\n\n - You've worked at a product company known for craft, or on a widely used SDK or API.\n\n - Experience with data-dense interfaces, observability, or developer tools.\n\n - Founding or early engineer at a 0→1 AI product.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/trajectory/ef255af1-3528-4358-a082-c3790e2fbace/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Portfolio / Website",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-11-25T20:58:34Z"
+ },
+ "output_resume": "builder/2026-11-25/resumes/trajectory--product-engineer--d924a5c2.docx",
+ "output_status": "builder/2026-11-25/status/trajectory--product-engineer--d924a5c2.json",
+ "output_answers": "builder/2026-11-25/answers/trajectory--product-engineer--d924a5c2.json",
+ "output_cover_letter": "builder/2026-11-25/cover_letters/trajectory--product-engineer--d924a5c2.docx",
+ "job_link": "https://jobs.ashbyhq.com/trajectory/ef255af1-3528-4358-a082-c3790e2fbace",
+ "apply_link": "https://jobs.ashbyhq.com/trajectory/ef255af1-3528-4358-a082-c3790e2fbace/application",
+ "company_size": "small",
+ "company_size_basis": "10 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (10 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Portfolio / Website",
+  "[PROFILE, required] Resume"
+ ]
+}

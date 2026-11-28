@@ -1,0 +1,276 @@
+{
+ "job_id": "zipline--embedded-software-engineer-validation--a2d205a7",
+ "date_folder": "older",
+ "key": "greenhouse:7848909003",
+ "company": "Zipline",
+ "title": "Embedded Software Engineer, Validation",
+ "url": "https://www.zipline.com/open-roles/7848909003?gh_jid=7848909003",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "Ann Arbor, Michigan, USA; South San Francisco, California, USA",
+  "South San Francisco, California, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "ci/cd",
+  "embedded",
+  "linux",
+  "networking",
+  "python",
+  "robotics",
+  "rust",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-10T16:15:23Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "About Zipline\n\nZipline is the world’s largest and most experienced drone delivery service. We are on a mission to serve all humans equally by ensuring access to food, medicine and essential goods anytime, anywhere. We design, build, and operate the world’s largest autonomous logistics system, delivering critical supplies quickly and reliably. Today, Zipline operates on four continents, makes a delivery somewhere in the world every 30 seconds, and has completed millions of deliveries to date, including blood, vaccines, medical supplies, food, and retail products.\n\nOur customers include the world’s largest and most prominent healthcare systems, governments, retailers, restaurants and global businesses who rely on us to save lives, reduce emissions, increase economic opportunity, and provide delivery from point A to point B as fast as possible. The drone is only 15% of what we’ve built to enable seamless, reliable, global operations.\n\nOur system strengthens supply chains, reduces congestion, and gives people time back. With more than 140 million commercial autonomous miles safely flown, Zipline is redefining access to healthcare, consumer products, and food across the globe.\n\nWe operate at a global scale and are looking for practical problem solvers who thrive on real-world challenges and rapid growth. Our team is motivated by building systems that have a direct, meaningful impact on people’s lives and by scaling the future of logistics. We are seeking people who sculpt from first principles, enjoy facing adversity, and can do the impossible at record breaking speeds.\n\nAbout You and The Role\n\nWe are looking for an Embedded Software Engineer to build the automated validation systems that ensure the reliability of the embedded platform powering autonomous aircraft operating in safety-critical environments.\n\nThis role sits within the Embedded Platform team, which develops the foundational middleware and infrastructure used throughout the flight software stack. Our systems provide critical capabilities including interprocess communication (IPC), logging and observability, communication bridges, over-the-air (OTA) software updates, and live telemetry between aircraft and cloud services.\n\nAs an Embedded Software Validation Engineer, you will design and build the simulation and hardware-in-the-loop (HIL) infrastructure used to validate these platform services. Working closely with software engineers across the Flight Software organization, you will develop comprehensive automated test scenarios that verify functionality, performance, reliability, and fault tolerance before software reaches an aircraft.\n\nThis is a software engineering role focused on building scalable validation infrastructure, not manual testing.\n\nWhat You'll Do\n\n• Design, implement, and maintain automated validation infrastructure for embedded platform software\n\n• Build simulation and hardware-in-the-loop (HIL) test environments that exercise platform services under realistic operating conditions\n\n• Develop automated test scenarios covering core platform capabilities including:\n\n• interprocess communication (IPC)\n\n• logging and observability\n\n• communication bridges\n\n• over-the-air (OTA) update systems\n\n• live telemetry and cloud connectivity\n\n• Design tests that validate functionality, reliability, performance, and behavior under fault conditions\n\n• Develop stress, endurance, regression, and fault-injection test suites for distributed embedded systems\n\n• Partner closely with Embedded Platform engineers throughout the software development lifecycle to improve testability and define validation strategies during feature design\n\n• Build tooling for automated test orchestration, execution, reporting, and dashboards\n\n• Contribute to continuous integration pipelines and automated validation workflows\n\n• Investigate failures across simulation, HIL, and production environments to identify root causes\n\n• Occasionally contribute improvements to production embedded software that increase reliability, observability, or testability\n\n• Build automated validation infrastructure that enables engineers to rapidly verify platform changes with confidence\n\n• Increase coverage of simulation and HIL testing across the Embedded Platform stack\n\n• Identify reliability and performance issues before they reach flight hardware\n\n• Improve the observability and testability of core middleware through close collaboration with platform engineers\n\n• Enable the Flight Software organization to move faster while maintaining the reliability expected of safety-critical systems\n\nWhat You'll Bring\n\nRequired\n\n• Experience developing embedded or systems software\n\n• Professional experience with Rust, Python, or similar programming languages\n\n• Experience working with embedded Linux systems\n\n• Strong understanding of systems-level concepts including:\n\n• concurrency\n\n• networking\n\n• interprocess communication\n\n• distributed or multi-process systems\n\n• Experience designing automated test frameworks or validation infrastructure\n\n• Strong debugging and problem-solving skills across software and hardware boundaries\n\n• Ability to collaborate closely with software engineers to improve system quality and testability\n\nPreferred\n\n• Experience building Hardware-in-the-Loop (HIL) or simulation-based validation systems\n\n• Experience in safety-critical or high-reliability industries such as aerospace, automotive, robotics, industrial systems, or medical devices\n\n• Experience with autonomous systems or robotics\n\n• Experience validating distributed embedded systems\n\n• Familiarity with OTA update systems, observability platforms, or telemetry infrastructure\n\n• Experience with performance testing, stress testing, fault injection, or resilience testing\n\n• Experience building automated test orchestration, dashboards, and reporting systems\n\n• Familiarity with CI/CD systems for embedded software development\n\nYou enjoy understanding how complex systems behave and are motivated by building the infrastructure that makes them more reliable. You see testing as an engineering discipline, not a separate phase of development, and enjoy writing software that uncovers subtle system interactions before they become production problems. You are comfortable working across embedded software, simulation, hardware, and automation, and you enjoy collaborating with engineers to design systems that are both robust and testable.\n\nWhat Else You Need To Know\n\nThe starting cash ranges for this role is $160,000 - $250,000. Please note that this is a target, starting cash range for a candidate who meets the minimum qualifications for this role. The final cash pay for this role will depend on a variety of factors, including a specific candidate's experience, qualifications, skills, working location, and projected impact. The total compensation package for this role may also include: equity compensation; discretionary annual or performance bonuses; sales incentives; benefits such as medical, dental and vision insurance; paid time off; and more. This position may be hired at one of three levels based on the candidate’s experience, skills, and demonstrated scope:\n\n• Software Engineer II: $160,000 - $190,000\n\n• Senior Software Engineer: $190,000 - $220,000\n\n• Staff Software Engineer: $220,000 - $250,000\n\nZipline is an equal opportunity employer and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws or our own sensibilities.\n\nWe value diversity at Zipline and welcome applications from those who are traditionally underrepresented in tech. If you like the sound of this position but are not sure if you are the perfect fit, please apply!\n\nVoluntary Self-Identification\n\nFor government reporting purposes, we ask candidates to respond to the below self-identification survey. Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring process or thereafter. Any information that you do provide will be recorded and maintained in a confidential file.\n\nAs set forth in Zipline ’s Equal Employment Opportunity policy, we do not discriminate on the basis of any protected group status under any applicable law.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://www.zipline.com/open-roles/7848909003?gh_jid=7848909003",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Tell us how you heard about Zipline and this job!",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Google Search",
+     "Word of Mouth or Referrals",
+     "LinkedIn",
+     "SkillBridge",
+     "Glassdoor",
+     "Indeed",
+     "Handshake",
+     "BuiltIn",
+     "Social Media (Facebook, Whatsapp, Instagram, Twitter, etc.)",
+     "YouTube or News",
+     "Partner Organization (event, content, etc.)",
+     "Zipline Investors",
+     "University Careers Fair Event",
+     "Event at Zipline",
+     "Other Job Board",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you authorized to work for Zipline in the United States without sponsorship now?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No",
+     "I don't know"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you authorized to work for Zipline in the United States without sponsorship in the future?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No",
+     "I don't know"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you open to working onsite in either San Francisco, CA or Ann Arbor, MI? If so, which location do you prefer. If not, what is your preferred working arrangement?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Voluntary Self-Identification - Veteran",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I am not a protected veteran",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I don't wish to answer"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Voluntary Self Identification  - Disability",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes, I have a disability, or have had one in the past",
+     "No, I do not have a disability, and have not had one in the past",
+     "I do not want to answer"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 7,
+  "fetched_at": "2026-11-26T11:15:59Z"
+ },
+ "output_resume": "builder/older/resumes/zipline--embedded-software-engineer-validation--a2d205a7.docx",
+ "output_status": "builder/older/status/zipline--embedded-software-engineer-validation--a2d205a7.json",
+ "output_answers": "builder/older/answers/zipline--embedded-software-engineer-validation--a2d205a7.json",
+ "output_cover_letter": "builder/older/cover_letters/zipline--embedded-software-engineer-validation--a2d205a7.docx",
+ "job_link": "https://www.zipline.com/open-roles/7848909003?gh_jid=7848909003",
+ "apply_link": "https://www.zipline.com/open-roles/7848909003?gh_jid=7848909003",
+ "company_size": "large",
+ "company_size_basis": "317 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (317 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Tell us how you heard about Zipline and this job!  (options: Google Search | Word of Mouth or Referrals | LinkedIn | SkillBridge | Glassdoor | Indeed | Handshake | BuiltIn | Social Media (Facebook, Whatsapp, Instagram, Twitter, etc.) | YouTube or News | Partner Organization (event, content, etc.) | Zipline Investors | University Careers Fair Event | Event at Zipline | Other Job Board | Other)",
+  "[ANSWER, required] Are you authorized to work for Zipline in the United States without sponsorship now?  (options: Yes | No | I don't know)",
+  "[ANSWER, required] Are you authorized to work for Zipline in the United States without sponsorship in the future?  (options: Yes | No | I don't know)",
+  "[ANSWER, required] Are you open to working onsite in either San Francisco, CA or Ann Arbor, MI? If so, which location do you prefer. If not, what is your preferred working arrangement?",
+  "[ANSWER, optional] Voluntary Self-Identification - Veteran  (options: I am not a protected veteran | I identify as one or more of the classifications of a protected veteran | I don't wish to answer)",
+  "[ANSWER, optional] Voluntary Self Identification  - Disability  (options: Yes, I have a disability, or have had one in the past | No, I do not have a disability, and have not had one in the past | I do not want to answer)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] Website",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

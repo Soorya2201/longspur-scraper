@@ -1,0 +1,143 @@
+{
+ "job_id": "thinking-machines--research-engineer-infrastructure-training-systems--63df3db3",
+ "date_folder": "older",
+ "key": "ashby:9dabecde-1bdb-47c6-b943-ff7b0526657c",
+ "company": "Thinking Machines",
+ "title": "Research Engineer, Infrastructure, Training Systems",
+ "url": "https://jobs.ashbyhq.com/ThinkingMachines/9dabecde-1bdb-47c6-b943-ff7b0526657c",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 85,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "algorithms",
+  "compilers",
+  "deep learning",
+  "distributed training",
+  "gpu",
+  "jax",
+  "networking",
+  "pytorch",
+  "rust"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-04T17:06:42Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "ABOUT THINKING MACHINES\n\nThe mission of Thinking Machines is to build AI that extends human will and judgment. We are training frontier models with Inkling, developing Tinker to let people make models their own, and crafting interfaces that broaden human-AI communication. We believe the future worth building is human, and we're hiring people who want to build it.\n\n\n\n\nABOUT THE ROLE\n\nFrontier model training depends on systems that can keep large accelerator clusters working efficiently and reliably through runs lasting days or weeks. We’re looking for engineers to build and improve those systems, working closely with researchers on the infrastructure behind large-scale pre-training and mid-training.\n\nThe work spans the training stack: dividing models across accelerators, improving numerical and hardware efficiency, coordinating distributed workloads, and recovering from failures without losing valuable training time. You might optimize FP4/FP8 training, implement a parallelism strategy, remove a communication bottleneck, or make a large training workload more reliable.\n\nWe’re especially interested in two complementary areas:\n\nDistributed Training: Build and optimize the frameworks, runtimes and workflows that make large-scale model training possible. Relevant experience includes FSDP, sharded model and optimizer states, expert or context parallelism, distributed checkpointing, training-job scheduling, and improvements to model FLOPs utilization.\n\nCommunication / Collectives: Build and optimize the communication systems that connect accelerators during training. Relevant experience includes NCCL or equivalent runtimes, collective algorithms, topology-aware communication, communication/computation overlap, and fault-tolerant training.\n\nYou do not need to specialize in both areas. We value depth in a difficult subsystem, the ability to reason across the training stack, and a track record of turning that understanding into working systems.\n\nOur training systems stack is written in Rust. Prior Rust experience is helpful, but strong systems engineers who are interested in learning it are encouraged to apply.\n\n\nWHAT YOU’LL DO\n\n - Design, implement and operate distributed training infrastructure that scales across thousands of GPUs and nodes.\n\n - Improve training throughput, accelerator utilization and time to train by diagnosing bottlenecks across compute, memory, networking and storage.\n\n - Develop parallelism strategies, runtime components, communication primitives or workload orchestration that support evolving model architectures.\n\n - Make long-running training jobs more reliable through better observability, checkpointing, failure diagnosis and recovery.\n\n - Work closely with researchers to understand new workloads, test systems changes and measure their effect on training performance and correctness.\n\n - Build reusable, maintainable frameworks and libraries that make experimentation faster and training more reproducible.\n\n - Share useful findings through documentation, open-source contributions or technical reports.\n\nYour focus will depend on your strengths and the problems the team needs to solve.\n\n\nWHAT WE’RE LOOKING FOR\n\n - Strong engineering skills: you write performant, maintainable code and can debug complex systems.\n\n - Hands-on experience building, optimizing or operating distributed model-training infrastructure, with a clear understanding of your personal contributions.\n\n - Depth in at least one relevant area, such as distributed training frameworks, parallelism, GPU communication, low-precision training, runtime systems or training-workload orchestration.\n\n - Understanding of deep learning frameworks such as PyTorch or JAX and the systems beneath them.\n\n - The ability to investigate problems across subsystem boundaries and independently carry a solution through implementation and validation.\n\n - A collaborative approach to working with researchers and engineers, including clear communication about evidence, uncertainty and tradeoffs.\n\n - A bachelor’s degree in a relevant technical field or equivalent practical experience.\n\nWe welcome engineers at different career stages. Technical contribution and judgment matter more than a particular title or number of years.\n\n\nEXPERIENCE THAT COULD BE ESPECIALLY RELEVANT\n\nWe encourage you to apply if some, rather than all, of these describe your work:\n\n - Implementing or improving FSDP, ZeRO, tensor, pipeline, expert, context or sequence parallelism.\n\n - Improving training MFU, throughput, memory efficiency or cost through profiling, mixed precision, FP4/FP8, kernels or compiler work.\n\n - Developing NCCL or equivalent communication runtimes, collective algorithms, or topology-aware communication.\n\n - Improving distributed checkpointing, restart behavior, fault tolerance or training stability.\n\n - Building scheduling or runtime infrastructure for large, long-running model-training workloads.\n\n - Contributing substantial features to projects such as PyTorch, XLA, Megatron-LM, DeepSpeed or related infrastructure.\n\nWe’re interested in what you built, the scale and constraints you worked with, how you diagnosed problems, and what improved as a result.\n\n\nLOGISTICS\n\nLocation: San Francisco, California.\n\nCompensation: Depending on background, skills and experience, the expected annual salary range for this position is $400,000 - $500,000 USD.\n\nVisa sponsorship: We sponsor visas. While we can’t guarantee success for every candidate or role, if you’re the right fit, we’re committed to working through the visa process together.\n\nBenefits: Generous health, dental and vision benefits, unlimited PTO, paid parental leave, and relocation support as needed.\n\nApplication note: This is an evergreen role, and we continuously review applications as opportunities arise. There may not always be an immediate opening aligned with your experience. Please avoid applying more than once every six months; you are welcome to apply separately to a specific team or project opening.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/ThinkingMachines/9dabecde-1bdb-47c6-b943-ff7b0526657c/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Role Title",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current Company",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Candidate Confidentiality Acknowledgment",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I agree",
+     "I do not agree"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-26T11:16:03Z"
+ },
+ "output_resume": "builder/older/resumes/thinking-machines--research-engineer-infrastructure-training-systems--63df3db3.docx",
+ "output_status": "builder/older/status/thinking-machines--research-engineer-infrastructure-training-systems--63df3db3.json",
+ "output_answers": "builder/older/answers/thinking-machines--research-engineer-infrastructure-training-systems--63df3db3.json",
+ "output_cover_letter": "builder/older/cover_letters/thinking-machines--research-engineer-infrastructure-training-systems--63df3db3.docx",
+ "job_link": "https://jobs.ashbyhq.com/ThinkingMachines/9dabecde-1bdb-47c6-b943-ff7b0526657c",
+ "apply_link": "https://jobs.ashbyhq.com/ThinkingMachines/9dabecde-1bdb-47c6-b943-ff7b0526657c/application",
+ "company_size": "mid",
+ "company_size_basis": "60 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (60 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Current Role Title",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, required] Candidate Confidentiality Acknowledgment  (options: I agree | I do not agree)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Current Company",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Website"
+ ]
+}

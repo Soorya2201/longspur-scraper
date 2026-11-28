@@ -1,0 +1,125 @@
+{
+ "job_id": "reflection-ai--member-of-technical-staff-data-ingestion-engineer--02f24efb",
+ "date_folder": "older",
+ "key": "ashby:d85b167c-10cb-4ae6-b792-09afe8a6d3c2",
+ "company": "Reflection AI",
+ "title": "Member of Technical Staff, Data Ingestion Engineer",
+ "url": "https://jobs.ashbyhq.com/reflectionai/d85b167c-10cb-4ae6-b792-09afe8a6d3c2",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 80,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA",
+  "San Francisco, California",
+  "London",
+  "New York, NY"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "distributed systems",
+  "llm",
+  "security",
+  "spark"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-06-19T09:42:40Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "OUR MISSION\n\nReflection is a research lab making intelligence open and accessible for everyone to use, customize, and build on. We build open models that let anyone control their intelligence and help shape the future of AI. Our mission: make intelligence open and accessible to all.\n\n\n\n\nABOUT THE ROLE\n\nData is playing an increasingly crucial role at the frontier of AI innovation. Many of the most meaningful advances in recent years have come not from new architectures, but from better data.\n\n\n\nAs a member of the Data Team, your mission is to build and operate the ingestion systems that turn the open web and other large-scale data sources into reliable, well-structured corpora for training frontier models. You will own the machinery that acquires, extracts, normalizes, versions, and delivers data to our pre-training pipelines. You’ll work directly with world-class researchers to close the loop between what we collect and how it impacts model performance.\n\n\n\nThis role is ideal for engineers who love building robust distributed systems, but who also want to run experiments, reason about tradeoffs in data acquisition, and iterate quickly based on measurable impact.\n\n\n\nWorking closely with our pre-training and data quality teams, you will:\n\n - Build and operate large-scale data ingestion systems for pre-training, including web crawling, extraction, and dataset delivery\n\n - Run experiments to evaluate crawling strategies, extraction methods, and ingestion tradeoffs\n\n - Analyze ingested data to identify gaps, redundancy, and areas to improve\n\n - Build ingestion pipelines that scale reliably across large data campaigns\n\n - Develop specialized crawlers for high-priority data sources\n\n - Review code, debug production issues, and continuously improve ingestion infrastructure\n\n\n\n\nABOUT YOU:\n\n - Curious about how training data influences model capabilities, and can iterate quickly based on measurable downstream impact\n\n - Able to collaborate tightly across functions: researchers, infra, operations, and external partners.\n\n - Enjoy working in a hybrid research–engineering role\n\n\n\n\nSKILLS AND QUALIFICATIONS:\n\n - Experience building web crawling, data ingestion, or large-scale data acquisition systems using Ray, Beam, Spark, or similar technologies.\n\n - Familiarity with how LLMs are trained and evaluated, and an intuition for what makes data useful for training\n\n - Comfortable working with very large datasets (multi-TB to PB scale) and building systems that are observable, testable, and maintainable\n\n - Comfortable designing experiments and using data to guide system improvements\n\n - Excellent communication skills. You can explain system behavior. You consider and communicate tradeoffs clearly\n\n\n\n\nWHAT WE OFFER:\n\nWe believe that to make intelligence open and accessible to all, you need to start at the foundation. Joining Reflection means building from the ground up as part of a talent-dense team. You will help define our future as a company, and help define the future of open foundational models.\n\nWe want you to do the most impactful work of your career with the confidence that you and the people you care about most are supported.\n\n - Top-tier compensation: Salary and equity structured to recognize and retain our talent globally.\n\n - Stock options: Everyone who joins and contributes to Reflection's success gets to share in the upside through stock options.\n\n - Health & wellness: Comprehensive medical, dental, vision, and life, with an annual wellness allowance.\n\n - Meals: Lunch and dinner are provided in the office daily.\n\n - Life & family: 22 weeks paid parental leave for all new birthing and non-birthing parents, including adoptive and surrogate journeys.\n\n - Vacation days: Unlimited paid time off in the U.S. and 30 days in the U.K.\n\n - Sponsorship support: We sponsor visas to help exceptional talent join our team and support long-term immigration pathways where applicable.\n\n - Team building: We have regular off-sites, happy hours, and team celebrations.\n\nExport Control Notice: This position may require access to technology or source code subject to the U.S. Export Administration Regulations. Any offer of employment for this role may be conditioned on the Company's ability to provide the candidate with access to such technology or source code in compliance with applicable U.S. export control laws, which may require the Company to seek government authorization.\n\n\n\nEqual Employment Opportunity Statement\nReflection AI is an equal opportunity employer. We do not discriminate on the basis of race, color, religion, sex (including pregnancy), sexual orientation, gender identity or expression, national origin, ancestry, age, marital status, disability, genetic information, veteran or military status, or any other characteristic protected by applicable law. We encourage applicants from all backgrounds to apply.\n\nWe provide reasonable accommodations throughout the hiring process for applicants with disabilities, pregnancy-related limitations, or religious needs. If you need an accommodation, contact us at accommodations@reflection.ai.\n\nWe will consider for employment qualified applicants with arrest and conviction records in accordance with applicable law, including the San Francisco Fair Chance Ordinance and the California Fair Chance Act.\n\n\n\nCandidate and Employee Privacy Notice: We collect and process personal data about applicants for the purposes described in our Candidate and Employee Privacy Notice https://cdn.sanity.io/files/irpbdun9/production/ee08c38bf22bd45a3f3a81f6a7abddb9210726b7.pdf",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/reflectionai/d85b167c-10cb-4ae6-b792-09afe8a6d3c2/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Office location of choice",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "New York",
+     "San Francisco",
+     "London",
+     "Washington, D.C."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States or the United Kingdom?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship (e.g., a work visa) to work in the United States or the United Kingdom?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How soon can you start full-time?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-11-26T11:16:17Z"
+ },
+ "output_resume": "builder/older/resumes/reflection-ai--member-of-technical-staff-data-ingestion-engineer--02f24efb.docx",
+ "output_status": "builder/older/status/reflection-ai--member-of-technical-staff-data-ingestion-engineer--02f24efb.json",
+ "output_answers": "builder/older/answers/reflection-ai--member-of-technical-staff-data-ingestion-engineer--02f24efb.json",
+ "output_cover_letter": "builder/older/cover_letters/reflection-ai--member-of-technical-staff-data-ingestion-engineer--02f24efb.docx",
+ "job_link": "https://jobs.ashbyhq.com/reflectionai/d85b167c-10cb-4ae6-b792-09afe8a6d3c2",
+ "apply_link": "https://jobs.ashbyhq.com/reflectionai/d85b167c-10cb-4ae6-b792-09afe8a6d3c2/application",
+ "company_size": "small",
+ "company_size_basis": "41 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (41 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Office location of choice  (options: New York | San Francisco | London | Washington, D.C.)",
+  "[ANSWER, required] Are you legally authorized to work in the United States or the United Kingdom?",
+  "[ANSWER, required] Will you now or in the future require sponsorship (e.g., a work visa) to work in the United States or the United Kingdom?",
+  "[ANSWER, required] How soon can you start full-time?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn URL"
+ ]
+}

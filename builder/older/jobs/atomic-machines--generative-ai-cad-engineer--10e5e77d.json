@@ -1,0 +1,296 @@
+{
+ "job_id": "atomic-machines--generative-ai-cad-engineer--10e5e77d",
+ "date_folder": "older",
+ "key": "greenhouse:4038127009",
+ "company": "Atomic Machines",
+ "title": "Generative AI CAD Engineer",
+ "url": "https://job-boards.greenhouse.io/atomicmachines/jobs/4038127009",
+ "job_status": "open",
+ "section": "masters",
+ "match_score": 75,
+ "priority_company": false,
+ "locations": [
+  "Emeryville, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "algorithms",
+  "compilers",
+  "generative ai",
+  "machine learning",
+  "optimization",
+  "python",
+  "rest apis",
+  "rust"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2025-10-14T02:31:18Z",
+ "first_seen": "2026-10-12T00:52:49Z",
+ "job_description": "Atomic Machines is building the Matter Compiler™, the first in a new class of AI-native, all-digital manufacturing systems that build working machines directly from code. The Matter Compiler (MC) is aimed at micro-machines: motors and gears the size of a grain of sand, robots small enough to work inside the body, cooling built directly into the chips that run AI, and the many devices like them that have been waiting on a way to build them. Its first product is PrimeSwitch™, an electromechanical power relay the size of a button battery that carries 150 amps continuous current and opens in 50 microseconds, about a thousand times faster than a conventional contactor. Founded by Jeff Holden — serial entrepreneur, ex-Amazon SVP and Uber’s first Chief Product Officer — the company has raised $250 million to date.\n\nAtomic Machines is based in the San Francisco Bay Area, with offices in Emeryville and Santa Clara.\n\nAbout this role\n\nAs a Generative AI CAD Engineer, you can shape our CAD/automation workflows by developing generative and programmatic CAD pipelines that transform design specifications into manufacturable micro-device assemblies. You'll collaborate closely with our AI, Modeling & Simulation, and Design engineers to build systems that automatically explore, assemble, and optimize designs from a library of components. You will join a tight cross-functional team dedicated to pushing the limits of computational design.\n\nThis position is onsite in our Emeryville, CA office, with openness to an occasional work-from-home arrangement when needed.\n\nWhen referring to the compensation band below, keep in mind that it can vary depending on the candidate's experience and level. This posting is not associated with a specific level, but it spans Junior, Senior, and Staff levels, i.e. L4 to L6. The level will be defined upon application. We actively encourage recent graduates, PhDs, and postdocs to apply. A strong research record can substitute for industry experience, and we will consider strong Junior candidates who are excited to grow into a leadership role.\n\nWhat You'll Do:\n\n• Develop GenAI-driven workflows for CAD generation and automated design exploration.\n\n• Build CAD workflows that programmatically construct, modify, and evaluate 3D assemblies.\n\n• Create and maintain a library of parametric components for generative design exploration and training.\n\n• Curate and parse large sets of CAD models with product, manufacturing, and tolerance information into both standardized APIs and batchable datasets for training generative models.\n\nWhat You'll Need:\n\nRequired\n\n• Knowledge of AI-based CAD generation, generative models for 3D geometry, or generative design algorithms, demonstrated through coursework, research, publications, or substantial projects.\n\n• Proficiency in interacting with CAD or geometry tooling via APIs (Python, Rust, or other relevant languages).\n\n• Familiarity with CAD interoperability standards (STEP, IGES, JT, GLTF, or similar).\n\n• Experience with NURBS and B-Rep.\n\n• Bachelor's, Master's, or PhD degree in Computer Science, Machine Learning, Computational Design, Mechanical Engineering, Aerospace Engineering, Applied Math, or a related field. Recent graduates are welcome.\n\nNice to have\n\n• Strong background in programmatic CAD workflows or programmatic 3D geometry (e.g., with Onshape API, SolidWorks API, Fusion API, CadQuery, Build123d, FreeCAD, or similar).\n\n• Experience with CAD manipulation and parametrization, including scripting and automation.\n\n• Experience with geometric modeling kernels (e.g., OpenCascade, Parasolid).\n\n• Experience with implicit geometric representations (SDFs, neural fields, occupancy networks).\n\n• Experience with meshing, especially for simulation or manufacturing purposes.\n\n• Experience with Model-Based Definitions.\n\n• Experience with simulation-in-the-loop design, shape optimization, or topology optimization workflows.\n\n• Contributions to open-source CAD, geometry, or 3D ML libraries.\n\nThe compensation for this position also includes equity and benefits.\n\nSalary Range\n\n$210,000—$260,000 USD\n\nAtomic Machines is an equal opportunity employer that values diversity and does not discriminate based on characteristics protected by applicable law. We are committed to an inclusive interview experience, including for individuals with disabilities. To request an accommodation, contact rc@atomicmachines.com. To help our recruiting team manage application volume and respond to candidates more efficiently, Atomic Machines may use AI-assisted tools.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/atomicmachines/jobs/4038127009",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current Location",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Company/University",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub URL",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Portfolio URL",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Google Scholar URL",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This position is 100 % onsite in our office, Monday – Friday. Can you commit to working from the office each day?*",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally allowed to work in the United States?*",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status?*",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Which CAD platforms and APIs have you interfaced with?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you developed or worked on systems that create or modify designs automatically?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If yes, how many years of experience do you have working directly with CAD automation or computational geometry in a professional setting?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If yes, describe a project where you automated or parametrized CAD geometry using scripting. What tools and languages did you use?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If yes, how many years of experience (if any) do you have developing or using algorithms for geometric reasoning — such as automatically or programmatically detecting how parts can mate, fit, or interact?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you developed or worked on generative CAD workflows?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If yes, how large (how many data points) were your training datasets?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If yes, what models did you use?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Describe one task or workflow you’ve changed by using AI in the last 3 months. What did it look like before, what do you do now (tools and steps), and what changed as a result? If AI isn’t part of your work today, tell us why and what you’d try first.",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 14,
+  "fetched_at": "2026-11-24T03:41:19Z"
+ },
+ "output_resume": "builder/older/resumes/atomic-machines--generative-ai-cad-engineer--10e5e77d.docx",
+ "output_status": "builder/older/status/atomic-machines--generative-ai-cad-engineer--10e5e77d.json",
+ "output_answers": "builder/older/answers/atomic-machines--generative-ai-cad-engineer--10e5e77d.json",
+ "output_cover_letter": "builder/older/cover_letters/atomic-machines--generative-ai-cad-engineer--10e5e77d.docx",
+ "job_link": "https://job-boards.greenhouse.io/atomicmachines/jobs/4038127009",
+ "apply_link": "https://job-boards.greenhouse.io/atomicmachines/jobs/4038127009",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, optional] Google Scholar URL",
+  "[ANSWER, required] This position is 100 % onsite in our office, Monday – Friday. Can you commit to working from the office each day?*  (options: Yes | No)",
+  "[ANSWER, required] Are you legally allowed to work in the United States?*  (options: Yes | No)",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status?*  (options: Yes | No)",
+  "[ANSWER, required] Which CAD platforms and APIs have you interfaced with?",
+  "[ANSWER, required] Have you developed or worked on systems that create or modify designs automatically?  (options: Yes | No)",
+  "[ANSWER, required] If yes, how many years of experience do you have working directly with CAD automation or computational geometry in a professional setting?",
+  "[ANSWER, required] If yes, describe a project where you automated or parametrized CAD geometry using scripting. What tools and languages did you use?",
+  "[ANSWER, required] If yes, how many years of experience (if any) do you have developing or using algorithms for geometric reasoning — such as automatically or programmatically detecting how parts can mate, fit, or interact?",
+  "[ANSWER, required] Have you developed or worked on generative CAD workflows?  (options: Yes | No)",
+  "[ANSWER, required] If yes, how large (how many data points) were your training datasets?",
+  "[ANSWER, required] If yes, what models did you use?",
+  "[ANSWER, required] Describe one task or workflow you’ve changed by using AI in the last 3 months. What did it look like before, what do you do now (tools and steps), and what changed as a result? If AI isn’t part of your work today, tell us why and what you’d try first.",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] Current Location",
+  "[PROFILE, optional] Current Company/University",
+  "[PROFILE, optional] LinkedIn URL",
+  "[PROFILE, optional] GitHub URL",
+  "[PROFILE, optional] Portfolio URL",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
+ ]
+}

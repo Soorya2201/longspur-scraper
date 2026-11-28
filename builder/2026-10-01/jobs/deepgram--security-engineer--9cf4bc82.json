@@ -1,0 +1,143 @@
+{
+ "job_id": "deepgram--security-engineer--9cf4bc82",
+ "date_folder": "2026-10-01",
+ "key": "ashby:89c0ef18-7433-4c0e-b136-4b03f326c86f",
+ "company": "Deepgram",
+ "title": "Security Engineer",
+ "url": "https://jobs.ashbyhq.com/Deepgram/89c0ef18-7433-4c0e-b136-4b03f326c86f",
+ "job_status": "closed",
+ "section": "no_yoe",
+ "match_score": 80,
+ "priority_company": false,
+ "locations": [
+  "USA - Remote"
+ ],
+ "location_tier": "remote_us",
+ "yoe_required_min": 0.0,
+ "yoe_evidence": "pers have used Deepgram to process more than 200,000 years of audio. Every day, more of the world’s conversations with AI run on",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "ci/cd",
+  "docker",
+  "embedded",
+  "git",
+  "gpu",
+  "kubernetes",
+  "linux",
+  "machine learning",
+  "mlops",
+  "python"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [],
+ "salary": "$150K – $245K • Offers Equity • Offers Bonus • Multiple Ranges",
+ "posted_at": "2026-10-01T18:57:11Z",
+ "first_seen": "2026-10-15T23:57:31Z",
+ "job_description": "COMPANY OVERVIEW\n\nDeepgram is bringing the world’s most natural interface, voice, to the technology we use every day. Our speech models and real-time infrastructure power AI systems that keep up with the way people actually speak. More than 5,000 organizations run conversational voice AI on Deepgram in production, including Twilio, Cloudflare, Sierra, Decagon, Vapi, Cresta, Granola, and Jack in the Box.\n\n\n\nThe Deepgram Voice Agent Platform brings together speech-to-text, text-to-speech and speech-to-speech, with voice-native foundation models available through cloud APIs or self-hosted and on-premises deployments. Built for accuracy, low latency and cost efficiency, Deepgram makes high-quality voice experiences practical to build and run at scale. More than 650,000 developers have used Deepgram to process more than 200,000 years of audio. Every day, more of the world’s conversations with AI run on our models.\n\n\n\nOperating Principles:\n\nDeepgram is a research company that productizes as fast as possible. Four Operating Principles shape how we think, decide, and work together:\n\n 1. Compress before you communicate. You think it through first, then lead with the bottom line.\n\n 2. Resist entropy. You question what already exists before adding more process or tools.\n\n 3. Solve the category. You fix recurring problems at the source, not one case at a time.\n\n 4. Work at the frontier. You go after problems no one has solved yet.\n\nWe look for people who already work this way, and these principles shape how we grow and evaluate our team.\n\n\n\n\nAI-FIRST BY DEFAULT\n\nWe build AI that millions of people talk to, and we run the company the same way. AI is how we centralize work here, and is core to how we operate.\n\n\n\nThat means more than using the tools. We expect you to:\n\n\n\n - Build, not just use. Design your own workflows and agents, and use AI to remove whole categories of work instead of doing the same work faster.\n\n - Own the output. AI can speed up the work. It doesn’t make anyone less accountable for it. You understand, verify, and stand behind everything you share, including what an agent produces for you.\n\n - Spend the time you get back at the frontier. The capacity AI creates goes toward problems no one has solved yet.\n\n - Keep pace. Models and tools change every month, and so will your work. You adopt what’s new quickly and drop what no longer earns its place.\n\n\n\nWe judge AI by what it helps you deliver and whether you stand behind the result, not by how often you use it. In interviews, expect to walk us through a workflow you built and where you drew the line between AI and your own judgment.\n\n\n\n\nTHE OPPORTUNITY\n\n\n\nDeepgram is looking for a Security Engineer to build and automate the technical controls behind our security program. Most of our infrastructure is bare metal in colocation datacenters — GPU-intensive, running containerized workloads on Docker, managed with Ansible, and shipped through CI/CD on GitHub Actions — with AWS used for overflow capacity and a small set of services. Our engineering culture is high-trust and fast-moving. That means controls have to be delivered as code, be reproducible, and produce their own audit evidence — anything that depends on someone remembering to do it manually will not survive.\n\n\n\nYou will own real surface area: host hardening and configuration management across the fleet, vulnerability and patch management, penetration testing, container security, detection and response, CI/CD and supply chain security, and the engineering work behind our SOC 2, PCI DSS, and ISO 27001 obligations. You will also be expected to use AI and agentic tooling aggressively to punch above your weight on a small team, and to help us secure the AI systems we build and the AI tools we adopt internally.\n\n\n\nThis is the hands-on technical seat. A GRC and Security Compliance Lead owns policy authorship, security questionnaires, and the auditor relationship; you own the controls themselves and the evidence they generate, and you give that role the technical answers it needs.\n\nThis role reports to the Director of Information Security.\n\n\n\nNote: as reflected on our published compensation ranges, we are open on level. Strong mid-level and senior candidates are both in scope, and we will calibrate title, scope, and compensation to demonstrated experience.\n\n\n\n\nABOUT DEEPGRAM\n\nDeepgram builds foundational voice AI — speech-to-text, text-to-speech, and voice agent infrastructure — used by enterprises and developers to build production voice applications at scale. Our models are trained and served on our own infrastructure, and we offer hosted, dedicated single-tenant, and self-hosted deployment options so customers can meet their own data residency and retention requirements. Learn more at deepgram.com http://deepgram.com.\n\n\nRESPONSIBILITIES\n\n - Build, deploy, and maintain security controls across our bare-metal fleet and AWS footprint — access management, network segmentation and firewalling, encryption and secrets management, logging and detection coverage, endpoint security, and vulnerability management.\n\n - Own configuration management and host hardening as code with Ansible, so baselines are reproducible across hundreds of Linux hosts and drift is detectable rather than merely documented.\n\n - Secure containerized workloads: Docker image build pipelines, registry scanning, runtime hardening and detection, and secrets management.\n\n - Run vulnerability management end to end — discovery, prioritization by real exploitability rather than raw CVSS, driving remediation with engineering teams, and reporting on it.\n\n - Own patch and update management as a program: the server fleet, the endpoint fleet, base images, OS and package updates, firmware where it matters, and dependency upgrades. Set and hold patch SLAs, track exceptions, and automate the routine cases so they do not depend on anyone remembering.\n\n - Own the penetration testing lifecycle: scoping and vendor selection, scheduling, triaging findings into engineering work with real owners and dates, verifying fixes on retest, and producing the summary we can share with customers.\n\n - Write detections, tune out noise, and take part in incident response. Improve log, telemetry, and security-agent coverage where we are blind.\n\n - Run periodic log and access reviews as a standing control, and automate the collection so each cycle produces its own evidence rather than a scramble.\n\n - Automate compliance evidence collection for SOC 2, PCI DSS, and ISO 27001, and support audit fieldwork on technical questions — the GRC lead owns the auditor relationship and the narrative; you own the systems that make the evidence true and repeatable.\n\n - Harden GitHub Actions CI/CD and the software supply chain: dependency and secret scanning, action pinning, SBOM, artifact and image signing, least-privilege OIDC in place of long-lived credentials.\n\n - Apply AI and agentic tooling to security work — triage, evidence gathering, code review, detection engineering — and help secure how the rest of the company uses AI.\n\n - Provide the technical input behind customer-facing security work: questionnaire and architecture answers, penetration test summaries, and hardening guidance for customers running Deepgram self-hosted.\n\n\nSKILLS NEEDED\n\n - Solid experience in security engineering or infrastructure engineering with a security focus — enough that you have owned controls in production, not just recommended them.\n\n - Deep Linux. You should be comfortable hardening, debugging, and reasoning about a large fleet of physical Linux hosts — users and sudo, SSH, systemd, kernel and package updates, host firewalls, and what a host-based agent is actually doing.\n\n - Ansible at fleet scale is required. You automate first and document second.\n\n - Strong scripting. Python and/or Go, plus real shell competence.\n\n - Production experience securing Docker containers and the pipelines that build them.\n\n - Hands-on experience securing GitHub and GitHub Actions: branch protection, CODEOWNERS, workflow permissions, secrets, and third-party action risk.\n\n - Experience running vulnerability and patch management as an ongoing program — including the unglamorous part, which is getting other teams to actually ship the fix.\n\n - Experience managing third-party penetration tests from the inside: scoping them well, and turning a report into closed engineering work rather than a PDF in a folder.\n\n - Hands-on involvement in at least one formal audit — ISO 27001, PCI DSS, or SOC 2 — as the engineer producing and defending evidence, not only as a reader of the report.\n\n - Comfortable using AI coding and agentic tools in daily work, and clear-eyed about their risks: prompt injection, secret leakage, and supply chain exposure.\n\n - Pragmatic. Controls that block shipping without a proportionate risk reduction get routed around, and we would rather you name the trade-off than pretend it does not exist.\n\n\nNICE TO HAVE\n\n - Datacenter or colocation experience: network segmentation, out-of-band management (IPMI/BMC), physical and vendor controls.\n\n - Detection engineering or SIEM/HIDS ownership at scale (for example Wazuh, OSSEC, Elastic).\n\n - Secrets management with HashiCorp Vault.\n\n - AWS security (IAM, SCPs, VPC) and Terraform.\n\n - Kubernetes security.\n\n - Offensive security background: penetration testing or red teaming.\n\n - PCI DSS work inside a cardholder data environment.\n\n - Ownership of a secure SDLC program.\n\n - Experience with GPU infrastructure, ML platforms, or multi-tenant inference workloads.\n\n - Certifications such as OSCP, GIAC, CISSP, or AWS Security Specialty.\n\nNotice: We're aware of individuals impersonating Deepgram recruiters. All legitimate Deepgram recruiting communication comes from an @deepgram.com http://deepgram.com email address. If you've received a message claiming to be Deepgram, please forward it to careers@deepgram.com.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/deepgram/89c0ef18-7433-4c0e-b136-4b03f326c86f/application",
+  "questions": [
+   {
+    "label": "Full Legal Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred Last Name (if applicable)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Home Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the country where this role is located?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship to work in the country where this role is located?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-11-06T07:01:15Z"
+ },
+ "output_resume": "builder/2026-10-01/resumes/deepgram--security-engineer--9cf4bc82.docx",
+ "output_status": "builder/2026-10-01/status/deepgram--security-engineer--9cf4bc82.json",
+ "output_answers": "builder/2026-10-01/answers/deepgram--security-engineer--9cf4bc82.json",
+ "output_cover_letter": "builder/2026-10-01/cover_letters/deepgram--security-engineer--9cf4bc82.docx",
+ "job_link": "https://jobs.ashbyhq.com/Deepgram/89c0ef18-7433-4c0e-b136-4b03f326c86f",
+ "apply_link": "https://jobs.ashbyhq.com/deepgram/89c0ef18-7433-4c0e-b136-4b03f326c86f/application",
+ "company_size": "small",
+ "company_size_basis": "40 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (40 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Full Legal Name",
+  "[ANSWER, optional] Preferred Last Name (if applicable)",
+  "[ANSWER, required] Home Location",
+  "[ANSWER, required] Are you legally authorized to work in the country where this role is located?",
+  "[ANSWER, required] Will you now or in the future require visa sponsorship to work in the country where this role is located?",
+  "[PROFILE, required] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn"
+ ]
+}

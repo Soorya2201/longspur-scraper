@@ -1,0 +1,98 @@
+{
+ "job_id": "generalist-ai--applied-scientist--83d35c09",
+ "date_folder": "2026-10-28",
+ "key": "ashby:c3dd1d5e-3189-4a20-bba0-7ae45b91bc95",
+ "company": "Generalist AI",
+ "title": "Applied Scientist",
+ "url": "https://jobs.ashbyhq.com/generalist/c3dd1d5e-3189-4a20-bba0-7ae45b91bc95",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": true,
+ "locations": [
+  "San Francisco Bay Area (San Mateo)",
+  "San Mateo, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "evaluation",
+  "fine-tuning",
+  "machine learning",
+  "robotics",
+  "statistics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-10-28T18:28:07Z",
+ "first_seen": "2026-10-23T00:44:16Z",
+ "job_description": "\nABOUT GENERALIST\n\nAt Generalist, we are on a mission to build general intelligence for the physical world and make it useful to everyone. We believe the industries and homes of the future will depend on humans and machines working together in new ways. Robots can help us build more and get more done.\n\nWe build embodied foundation models, starting with a focus on dexterity. This requires advancing the frontiers of data, models, and hardware, to enable robots to intelligently interact with the physical world.\n\nThe company embraces both large-scale AI and robotics as core to its DNA. Our team of researchers, roboticists, and company builders come from OpenAI, Boston Dynamics, Google DeepMind, and other frontier labs—with a track record of shipping AI breakthroughs. Before Generalist, we pioneered large embodied multimodal models and vision-language-action models (PaLM-E, https://research.google/blog/palm-e-an-embodied-multimodal-language-model/ RT-2 https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action/, Gemini Robotics https://deepmind.google/models/gemini-robotics/), launched and scaled ChatGPT https://chatgpt.com/ and GPT-4 https://openai.com/index/gpt-4-research/ to hundreds of millions of users, engineered the foundations of autonomous driving, built next-generation robots (Atlas https://bostondynamics.com/atlas/, Spot https://bostondynamics.com/products/spot/, Stretch https://bostondynamics.com/products/stretch/) and pushed the limits of what they can do (from parkour https://www.youtube.com/watch?v=tF4DML7FIWk to manipulation https://bostondynamics.com/blog/large-behavior-models-atlas-find-new-footing/, and testing robustness https://www.youtube.com/watch?v=aFuA50H9uek).\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.\n\n\nABOUT THE ROLE\n\nApplied Scientists own the mastery of new frontier model capabilities. This includes developing post-training recipes for learning a wide range of dexterous tasks — from pushing the frontiers of science lab automation, to generalizing manufacturing and warehouse logistics, to designing open-ended evaluations that challenge what the models can do, and more. You are responsible for hill-climbing broad sets of manipulation capabilities until they are robust, general, and reusable across multiple applications. This role is a hybrid of research, engineering, and operations, and we expect excellence in all three areas.\n\nThis is an empirical, model science-first role. You will define what \"good\" looks like for a capability, build the evaluations that measure it, run experiments across model variants and data recipes, analyze the results, and drive the post-training loop. You will leverage post-training, data, task design, and rigorous experimentation, to compound model capabilities: anything mastered for one application can become a strength of the foundation model for entire industries.\n\n\n\nYOU'LL BE RESPONSIBLE FOR:\n\n - Owning end-to-end improvement of target capabilities, from baseline performance to mastery\n\n - Designing task suites and evaluation protocols that faithfully capture what research, science partners, and customers need, and that generalize beyond any single deployment\n\n - Coordinating data collection, training and fine-tuning models, sweeping data mixtures and configurations, and orchestrating large-scale evaluations\n\n - Running rigorous experimental analysis across model variants — isolating variables, quantifying statistical confidence, and diagnosing failure modes from rollout data\n\n - Using the stack in new ways rather than redesigning it — and when a capability is fundamentally restricted, you'll work with the pretraining and post-training teams to improve the model\n\n\nYOU MIGHT THRIVE IN THIS ROLE IF YOU:\n\n - Are comfortable with data analysis at scale: slicing roll out logs, computing metrics, visualizing results, and investigating what happened and why\n\n - Care deeply about evaluation, benchmarking, and failure analysis — and are continuously diligent in the face of seemingly repetitive, but subtly changing task evaluations\n\n - Enjoy rapid iteration with real-world feedback loops, and are willing to get hands-on with robots and physical task setups when the experiment demands it\n\n - Are motivated by making capabilities work for real applications\n\n - Can communicate findings clearly to both research teams and partner-facing teams\n\n - Have a strong background in machine learning and/or robot learning (e.g. a PhD in a relevant area)",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/generalist/c3dd1d5e-3189-4a20-bba0-7ae45b91bc95/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Anything Else",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-11-27T13:16:52Z"
+ },
+ "output_resume": "builder/2026-10-28/resumes/generalist-ai--applied-scientist--83d35c09.docx",
+ "output_status": "builder/2026-10-28/status/generalist-ai--applied-scientist--83d35c09.json",
+ "output_answers": "builder/2026-10-28/answers/generalist-ai--applied-scientist--83d35c09.json",
+ "output_cover_letter": "builder/2026-10-28/cover_letters/generalist-ai--applied-scientist--83d35c09.docx",
+ "job_link": "https://jobs.ashbyhq.com/generalist/c3dd1d5e-3189-4a20-bba0-7ae45b91bc95",
+ "apply_link": "https://jobs.ashbyhq.com/generalist/c3dd1d5e-3189-4a20-bba0-7ae45b91bc95/application",
+ "company_size": "small",
+ "company_size_basis": "41 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (41 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Anything Else",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn URL"
+ ]
+}

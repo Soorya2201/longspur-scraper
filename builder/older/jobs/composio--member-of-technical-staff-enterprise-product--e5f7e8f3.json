@@ -1,0 +1,82 @@
+{
+ "job_id": "composio--member-of-technical-staff-enterprise-product--e5f7e8f3",
+ "date_folder": "older",
+ "key": "ashby:58cd02c6-31d4-4f61-9cdf-66f49b3dff0e",
+ "company": "Composio",
+ "title": "Member of Technical Staff, Enterprise Product",
+ "url": "https://jobs.ashbyhq.com/composio/58cd02c6-31d4-4f61-9cdf-66f49b3dff0e",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": false,
+ "locations": [
+  "sf",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "databases",
+  "evaluation",
+  "git",
+  "kubernetes",
+  "python",
+  "rest apis",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-07-02T23:03:50Z",
+ "first_seen": "2026-10-09T07:22:32Z",
+ "job_description": "At Composio, we are building infrastructure that allows agents to communicate with the tools you use for work including Github, Gmail, Notion, Salesforce, etc.  We raised a $25M Series A from Lightspeed https://lsvp.com/stories/investing-in-composio-building-the-backbone-of-ai-agent-intelligence/ with angels like Guillermo Rauch (CEO of Vercel), Dharmesh Shah (CTO of Hubspot), and Gokul Rajaram. We've 3x'd our ARR this year, and our customers range from your friends in the YC batch to Wabi, Glean, Zoom and many more.\n\nEnterprise Product sits where the hardest customer workflows become durable product. You will work directly with enterprise customers and FDE, turn ambiguous asks into product primitives, and ship the code that makes the next customer easier than the last.\n\nWHAT YOU'LL WORK ON\n\n1. Turn large enterprise APIs into agent-usable tool surfaces: tool granularity, composite tools, descriptions, scopes, auth, and evals.\n\n2. Productize repeated FDE work into self-service patching, QA harnesses, deployment paths, admin controls, docs, and guardrails.\n\n3. Make enterprise deployments repeatable across hosted, VPC, on-prem, regulated, and BYOK environments.\n\n4. Build the product layer that lets Composio scale from bespoke enterprise engagements to repeatable enterprise motion.\n\nWHAT YOU'LL DO\n\n• Own enterprise product surfaces end to end: discovery, spec, design, implementation, QA, release, adoption, and iteration.\n\n• Ship production code across toolkits, SDKs, auth and scope flows, admin surfaces, deployment tooling, and customer-facing enterprise features.\n\n• Work with FDE, customers, and core engineering to convert field pain into crisp product requirements and shipped primitives.\n\n• Build evals and QA loops that prove enterprise workflows are reliable, not just demo-ready.\n\n• Write the specs, docs, launch notes, and customer-facing updates that make the work easy to adopt.\n\n\"MUST HAVES\"\n\nif you are very good, nothing is a must per se\n\n• Product-minded engineer: you turn messy workflows into clean product, then ship the code.\n\n• Enterprise integration depth: OAuth, consent, scopes, service accounts, webhooks, rate limits, and strange API behavior do not scare you.\n\n• Customer ownership: you can take a named customer or product surface from first conversation to live usage.\n\n• AI native: you have built with language models, built for language models, and have opinions on agents, MCP, evals, and tool choice.\n\n•  Systems judgment: you think in rollout paths, rollback paths, security exposure, version skew, and maintainability.\n\n• Clear writer: your specs, docs, and customer updates earn trust under deadline.\n\nOPTIONAL\n\n• Python in production; TypeScript a plus.\n\n• API platform, iPaaS, developer tools, infra, or integration-heavy background.\n\n• Prior FDE, solutions architect, sales engineer, or enterprise product engineering role.\n\n• Kubernetes, Helm, Temporal, Postgres, Replicated, cloud secret managers, or packaged self-hosted delivery.\n\n• Security and compliance exposure: SOC 2, Vanta-style programs, questionnaires, CVE triage, or RCAs.\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/composio/58cd02c6-31d4-4f61-9cdf-66f49b3dff0e/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-11-21T03:30:23Z"
+ },
+ "output_resume": "builder/older/resumes/composio--member-of-technical-staff-enterprise-product--e5f7e8f3.docx",
+ "output_status": "builder/older/status/composio--member-of-technical-staff-enterprise-product--e5f7e8f3.json",
+ "output_answers": "builder/older/answers/composio--member-of-technical-staff-enterprise-product--e5f7e8f3.json",
+ "output_cover_letter": "builder/older/cover_letters/composio--member-of-technical-staff-enterprise-product--e5f7e8f3.docx",
+ "job_link": "https://jobs.ashbyhq.com/composio/58cd02c6-31d4-4f61-9cdf-66f49b3dff0e",
+ "apply_link": "https://jobs.ashbyhq.com/composio/58cd02c6-31d4-4f61-9cdf-66f49b3dff0e/application",
+ "company_size": "small",
+ "company_size_basis": "30 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (30 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}
