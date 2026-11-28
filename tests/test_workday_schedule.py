@@ -261,3 +261,29 @@ def test_a_resting_shard_keeps_the_cached_result_and_does_not_count_as_a_refusal
     c2["_wd_refresh"] = True
     with pytest.raises(wd.Deferred):
         wd.fetch(c2, ctx)
+
+
+def test_mac_backs_off_tenants_that_keep_refusing():
+    import time as _t
+    from longspur.sources import workday as wd
+
+    class Cache(dict):
+        def get(self, k):
+            return dict.get(self, k)
+
+    never = {"name": "Never", "ats": "workday", "host": "never.wd3.myworkdayjobs.com", "site": "x"}
+    seen = {"name": "Seen", "ats": "workday", "host": "seen.wd3.myworkdayjobs.com", "site": "x"}
+    fresh = {"name": "Fresh", "ats": "workday", "host": "fresh.wd3.myworkdayjobs.com", "site": "x"}
+    now = _t.time()
+    cache = Cache({
+        wd._state_key(never): {"refusals": 12, "tried": now - 3 * 86400},                 # tried 3 days ago
+        wd._state_key(seen): {"refusals": 6, "tried": now - 3 * 86400, "at": now - 9 * 86400, "jobs": [],
+                              "failed": "429"},                                            # answered before
+        wd._state_key(fresh): {"refusals": 1, "tried": now - 3600},
+    })
+    prof = {"limits": {"workday_every_hours": 20}}
+    out = wd.plan([never, seen, fresh], cache, prof, lambda c: False, skip_refusers=False, mac_backoff=True)
+    assert out["backed_off"] == 1
+    assert not never["_wd_refresh"] and seen["_wd_refresh"] and fresh["_wd_refresh"]
+    wd.plan([never, seen, fresh], cache, prof, lambda c: False, skip_refusers=False, mac_backoff=False)
+    assert never["_wd_refresh"]

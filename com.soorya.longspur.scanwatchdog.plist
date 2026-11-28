@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.soorya.longspur.scanwatchdog</string>
+  <key>ProgramArguments</key>
+  <array><string>/bin/bash</string><string>/Users/soorya/longspur-scraper/scripts/scan_watchdog.sh</string></array>
+  <key>StartCalendarInterval</key><dict><key>Minute</key><integer>47</integer></dict>
+  <key>StandardErrorPath</key><string>/Users/soorya/Library/Logs/longspur-scan-watchdog.log</string>
+</dict>
+</plist>

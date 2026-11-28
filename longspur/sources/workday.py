@@ -191,21 +191,29 @@ def adopt_shared(companies: list, cache, path: Path = SHARED) -> int:
     return n
 
 
-def plan(companies: list, cache, profile: dict, is_big, skip_refusers: bool = True) -> dict:
+def plan(companies: list, cache, profile: dict, is_big, skip_refusers: bool = True,
+         mac_backoff: bool = False) -> dict:
     """Mark which Workday tenants refresh in this scan (entry['_wd_refresh']). Returns counts for the log.
 
     skip_refusers: a tenant that refused this machine `workday_refusals_to_skip` scans in a row (Workday blocks
     GitHub's IPs for whole shards such as wd3 / wd103) is left to the Mac's daily refresh and only re-tried here
-    every `workday_refuser_retry_days`, so it stops eating this scan's slots. The Mac passes False."""
+    every `workday_refuser_retry_days`, so it stops eating this scan's slots. The Mac passes False.
+
+    mac_backoff (the Mac's refresh): a tenant refused `workday_mac_refusals_to_back_off` times in a row is retried
+    only every `workday_mac_retry_days_never` days (never answered) or `workday_mac_retry_days_seen` days (has
+    answered before); one success resets the count. Its last good result stays shared meanwhile."""
     adopted = adopt_shared(companies, cache)
     lim = profile.get("limits", {}) or {}
     every = float(lim.get("workday_every_hours", 24)) * 3600
     per_scan = int(lim.get("workday_per_scan", 45))
     max_refusals = int(lim.get("workday_refusals_to_skip", 3))
     retry_after = float(lim.get("workday_refuser_retry_days", 3)) * 86400
+    mac_refusals = int(lim.get("workday_mac_refusals_to_back_off", 4))
+    mac_retry_never = float(lim.get("workday_mac_retry_days_never", 7)) * 86400
+    mac_retry_seen = float(lim.get("workday_mac_retry_days_seen", 2)) * 86400
     now = time.time()
     wd = [c for c in companies if c.get("ats") == "workday"]
-    due, mac_only = [], 0
+    due, mac_only, backed_off = [], 0, 0
     for c in wd:
         st = cache.get(_state_key(c)) or {}
         c["_wd_refresh"] = False
@@ -213,14 +221,24 @@ def plan(companies: list, cache, profile: dict, is_big, skip_refusers: bool = Tr
             c["_wd_mac_only"] = True
             mac_only += 1
             continue
+        if mac_backoff and st.get("refusals", 0) >= mac_refusals:
+            # The Mac too: a tenant that keeps refusing it (wd3 tenants that reject this client) is tried weekly,
+            # or every couple of days if it has answered before, instead of costing every run minutes of waits.
+            wait = mac_retry_seen if st.get("at") else mac_retry_never
+            if now - st.get("tried", 0) < wait:
+                backed_off += 1
+                continue
         if "jobs" not in st or now - st.get("at", 0) >= every or st.get("failed"):
             due.append((c, st))
     # never fetched or failed last time, then FAANG+ / priority, then the stalest
     due.sort(key=lambda cs: ("jobs" in cs[1] and not cs[1].get("failed"), not is_big(cs[0]), cs[1].get("at", 0)))
     for rank, (c, _st) in enumerate(due[:per_scan]):
         c["_wd_refresh"], c["_wd_rank"] = True, rank
-    return {"workday": len(wd), "from_mac": adopted, "left_to_mac": mac_only, "due": len(due),
-            "refreshing": min(len(due), per_scan)}
+    out = {"workday": len(wd), "from_mac": adopted, "left_to_mac": mac_only, "due": len(due),
+           "refreshing": min(len(due), per_scan)}
+    if mac_backoff:
+        out["backed_off"] = backed_off
+    return out
 
 
 def _dump(jobs):

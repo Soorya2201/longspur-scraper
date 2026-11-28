@@ -155,6 +155,9 @@ limits:
   workday_429_waits: [15, 40] # seconds to wait after a 429 before retrying; then that company is skipped this scan
   workday_429_waits_ci: []    # on GitHub Actions: no waiting (Workday refuses its IPs; the Mac refreshes twice a day)
   workday_shard_rest_after_ci: 3  # on GitHub: after 3 refusals in a row on a shard, leave the rest of it to the Mac
+  workday_mac_refusals_to_back_off: 4  # Mac: a tenant that refused 4 times in a row (wd3 tenants that reject
+  workday_mac_retry_days_never: 7      #   this client) is retried weekly if it never answered,
+  workday_mac_retry_days_seen: 2       #   every 2 days if it has; one success resets the count
   # Max rows per day table in the README's 🗂️ New Openings by Day.
   readme_rows_per_day: 150
   # Rows shown per README section (within the age window).

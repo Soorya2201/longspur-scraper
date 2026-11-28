@@ -65,7 +65,8 @@ def refresh(minutes: float = 75, every_hours: float = 20, only=None,
     lim.update(workday_every_hours=every_hours, workday_per_scan=len(tenants), workday_max_minutes=minutes)
     wd.configure({**profile, "limits": lim})
     plan = wd.plan(tenants, cache, {**profile, "limits": lim},
-                   lambda c: is_faang(c["name"], profile) or bool(c.get("priority")), skip_refusers=False)
+                   lambda c: is_faang(c["name"], profile) or bool(c.get("priority")), skip_refusers=False,
+                   mac_backoff=not only)  # a named --only run tries those tenants regardless
     todo = sorted((c for c in tenants if c.get("_wd_refresh")), key=lambda c: c.get("_wd_rank", 0))
     log.info("Workday local refresh: %s", plan)
     fetchers, ok, failed = registry(), [], []
