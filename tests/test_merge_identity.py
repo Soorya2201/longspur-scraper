@@ -30,3 +30,16 @@ def test_fuzzy_title_match_still_merges_when_one_side_has_no_identity():
     a = _job("amazon", "https://www.amazon.jobs/en/jobs/1/a", "Data Engineer I", "1")
     b = _job("otherfeed", "https://example.com/careers/data-engineer", "Data Engineer I", "zz")
     assert len(M.merge([({"name": "Amazon", "ats": "amazon"}, [a]), ({"name": "f", "ats": "simplify"}, [b])])) == 1
+
+
+def test_oracle_careers_and_cloud_links_are_one_role():
+    from longspur.models import alias_key
+    a = alias_key("https://careers.oracle.com/en/sites/jobsearch/job/346357")
+    b = alias_key("https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346357")
+    c = alias_key("https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/346357")
+    assert a == b == "oraclecx:eeho:346357" and c != a
+
+
+def test_apple_bare_us_city_passes_us_check():
+    from longspur import locations as loc
+    assert loc.is_us(["Orlando, United States"]) and loc.classify(["Cupertino, United States"]) == "bay"

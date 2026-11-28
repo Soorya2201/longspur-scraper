@@ -97,6 +97,12 @@ def alias_key(url: str):
     m = "amazon.jobs" in host and re.search(r"/jobs/(\d+)", path)
     if m:
         return f"amazon:{m.group(1)}"
+    # Oracle Recruiting Cloud: <tenant>.fa.<dc>.oraclecloud.com/.../job/N; Oracle's own careers.oracle.com is
+    # its eeho tenant. The id is per tenant, so the tenant is part of the alias.
+    m = (host.endswith(".oraclecloud.com") or host == "careers.oracle.com") and re.search(r"/job/(\d+)", path)
+    if m:
+        tenant = "eeho" if host == "careers.oracle.com" else host.split(".")[0]
+        return f"oraclecx:{tenant}:{m.group(1)}"
     m = "google.com" in host and re.search(r"/jobs/results/(\d+)", path)
     if m:
         return f"google:{m.group(1)}"

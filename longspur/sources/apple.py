@@ -6,6 +6,7 @@ config: {ats: apple, locations: [santa-clara-valley-cupertino-SCV, culver-city-C
 from __future__ import annotations
 
 import json
+import logging
 import re
 from datetime import datetime
 
@@ -15,6 +16,9 @@ from ..text import html_to_text
 from . import pmap
 
 HYD = re.compile(r'__staticRouterHydrationData = JSON\.parse\((".*?")\);', re.S)
+
+
+log = logging.getLogger(__name__)
 
 
 def _hydration(url):
@@ -35,10 +39,14 @@ def fetch(company: dict, ctx) -> list:
             for r in s.get("searchResults") or []:
                 if r["positionId"] not in seen:
                     seen.add(r["positionId"])
+                    r["_us"] = slug.endswith("-USA")
                     results.append(r)
 
     def names(r):
-        return [l.get("name", "") for l in r.get("locations", [])]
+        # Apple's US search names bare cities ("Orlando", "Boulder"); say they're in the US so the 💵 FAANG+
+        # rule can keep roles outside CA / TX (an unknown bare city used to fail the US check and be dropped).
+        out = [l.get("name", "") for l in r.get("locations", [])]
+        return [f"{n}, United States" if r.get("_us") and n and "," not in n else n for n in out]
 
     candidates = [r for r in results if ctx.prefilter(r.get("postingTitle", ""), names(r), company["name"])]
 
@@ -54,8 +62,18 @@ def fetch(company: dict, ctx) -> list:
             ctx.cache.put(key, **rec)
         return r, rec
 
+    # The detail budget limits page fetches, not roles: a role whose details are cached costs no request, so
+    # only uncached ones count. (Truncating the whole list to the budget silently dropped Apple's 500+th role.)
+    def cached(r):
+        rec = ctx.cache.get(f"apple:{r['positionId']}")
+        return bool(rec and "d" in rec)
+    budget = int(company.get("detail_budget", ctx.detail_budget))
+    fresh = [r for r in candidates if not cached(r)]
+    todo = [r for r in candidates if cached(r)] + fresh[:budget]
+    if len(fresh) > budget:
+        log.info("Apple: %d roles wait for the next scan's detail budget", len(fresh) - budget)
     jobs = []
-    for r, rec in pmap(detail, candidates[: ctx.detail_budget], workers=4):
+    for r, rec in pmap(detail, todo, workers=4):
         posted = None
         if r.get("postDateInGMT"):
             try:

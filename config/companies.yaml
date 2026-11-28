@@ -72,6 +72,7 @@
   # The whole US list (~4,400 roles, ~220 pages); the location filter keeps CA / TX. Regional slugs
   # such as santa-clara-valley-cupertino-SCV only cover a small subset of Cupertino roles.
   max_pages: 260
+  detail_budget: 900   # new role pages read per scan (cached ones are free); ~1,000 roles pass the title filter
   locations:
   - united-states-USA
   priority: true
