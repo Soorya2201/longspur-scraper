@@ -1,0 +1,93 @@
+{
+ "job_id": "clera--software-engineer-video-pipeline--c4b1ffa6",
+ "date_folder": "2026-11-28",
+ "key": "ashby:5a972000-6f75-4e8b-9513-3e13aac3c83a",
+ "company": "Clera",
+ "title": "Software Engineer, Video Pipeline",
+ "url": "https://jobs.ashbyhq.com/Clera/5a972000-6f75-4e8b-9513-3e13aac3c83a",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 72,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "backend",
+  "computer vision",
+  "machine learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$225K – $330K",
+ "posted_at": "2026-11-28T17:14:17Z",
+ "first_seen": "2026-11-28T19:06:27Z",
+ "job_description": "ABOUT THE ROLE\n\nOwn the video pipeline end to end, from technician camera capture through processing and delivery of clips and inspection reports. You will build reliable systems for real-world service environments, where connectivity and video quality can be unpredictable, and use direct user feedback to improve the product.\n\n\nWHAT YOU'LL DO\n\n - Build resilient video ingestion that supports unreliable Wi-Fi, resumable uploads, and device interruptions.\n\n - Scale video processing from capture through delivery of finished clips.\n\n - Integrate vision and language models to identify technician findings and draft inspection summaries from footage.\n\n - Own backend processing, job state management, and monitoring, tracking turnaround time, failure rates, and output quality.\n\n - Keep findings traceable to source footage and straightforward to correct before they reach customers.\n\n - Observe technicians and service advisors at work, then translate their workflows into product improvements.\n\n - Help recruit and mentor engineers as the team grows.\n\n\nWHAT WE'RE LOOKING FOR\n\n - Hands-on experience building and operating a production system, including through a side project with real users; new graduates with strong projects are welcome.\n\n - Strong backend engineering skills and experience deploying backend systems, particularly for candidates with an ML or computer vision background.\n\n - Video processing at scale is a plus; languages and frameworks are flexible.\n\n - Experience observing users and changing a product based on what you learn.\n\n - Pragmatic product judgment, comfort working with ambiguous real-world data, and the ability to learn new skills when a project requires it.\n\n - Early-stage experience is useful, and automotive experience is not required.\n\n\nCOMPENSATION & BENEFITS\n\nBase salary: $225,000 to $330,000 annually, plus stock options. Visa sponsorship policy was not provided.\n\n\nLOCATION\n\nOn-site in San Francisco, California.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Clera/5a972000-6f75-4e8b-9513-3e13aac3c83a/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you have work authorization to work in that country?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-11-28T19:07:25Z"
+ },
+ "output_resume": "builder/2026-11-28/resumes/clera--software-engineer-video-pipeline--c4b1ffa6.docx",
+ "output_status": "builder/2026-11-28/status/clera--software-engineer-video-pipeline--c4b1ffa6.json",
+ "output_answers": "builder/2026-11-28/answers/clera--software-engineer-video-pipeline--c4b1ffa6.json",
+ "output_cover_letter": "builder/2026-11-28/cover_letters/clera--software-engineer-video-pipeline--c4b1ffa6.docx",
+ "job_link": "https://jobs.ashbyhq.com/Clera/5a972000-6f75-4e8b-9513-3e13aac3c83a",
+ "apply_link": "https://jobs.ashbyhq.com/Clera/5a972000-6f75-4e8b-9513-3e13aac3c83a/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Do you have work authorization to work in that country?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn"
+ ]
+}
