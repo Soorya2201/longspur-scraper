@@ -274,8 +274,14 @@ def main(argv=None):
     # They arrive in the nationwide pool (Greenhouse / Lever / Ashby and the Ashby board sweep).
     pool = [(j, j.company) for j in ctx.market] + list(ctx.sweep.get("us_pay", []))
     feed_origins = {c["name"] for c in companies if c["ats"] in ("simplify", "speedrun")}
+    # a feed's copy is filed under its own key: find it by the posting's alias too (Oracle's careers.oracle.com
+    # link vs the oraclecloud.com link Simplify uses)
+    kept_alias = {alias_key(j.url): k for k, (j, o, _v, _t) in kept.items() if o in feed_origins and alias_key(j.url)}
     for job, origin in pool:
         key = job.key
+        ak = alias_key(job.url)
+        if key not in kept and ak in kept_alias:
+            key = kept_alias[ak]
         # a feed's copy of the same role (Simplify, often without pay) may already have failed the 💵 check:
         # this crawl's copy carries the posted pay, so it still gets its turn. If the feed's copy was kept, our
         # own crawl's copy replaces it (posted pay, full description, our link) and is marked 🔁, exactly as a
