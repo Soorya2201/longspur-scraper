@@ -93,6 +93,13 @@
     "kind": "custom"
    },
    {
+    "label": "Are you able to start full-time internship immediately?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "Are you willing to work onsite full-time in Carson, CA?",
     "required": true,
     "type": "Boolean",
@@ -118,8 +125,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 5,
-  "fetched_at": "2026-11-24T16:33:58Z"
+  "custom_question_count": 6,
+  "fetched_at": "2026-11-28T12:11:49Z"
  },
  "output_resume": "builder/older/resumes/graymatter-robotics--ai-research-intern-foundation-models-immediate-sta--f8f8da92.docx",
  "output_status": "builder/older/status/graymatter-robotics--ai-research-intern-foundation-models-immediate-sta--f8f8da92.json",
@@ -134,6 +141,7 @@
  "application_questions": [
   "[ANSWER, optional] Cover Letter",
   "[ANSWER, required] Please share your publication link",
+  "[ANSWER, required] Are you able to start full-time internship immediately?",
   "[ANSWER, required] Are you willing to work onsite full-time in Carson, CA?",
   "[ANSWER, required] This role requires eligibility for U.S. security clearance at various levels (Confidential, Secret, or Top Secret) due to the nature of the work. One of the key requirements for obtaining security clearance is U.S. citizenship. Do you meet the eligibility criteria to obtain security clearance in the United States?",
   "[ANSWER, required] Interview Recording Consent  (options: Yes, I consent to be recorded | Opt out of recording)",

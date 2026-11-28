@@ -88,6 +88,13 @@
     "kind": "custom"
    },
    {
+    "label": "Phone number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
     "label": "Interview Recording Consent",
     "required": false,
     "type": "ValueSelect",
@@ -100,7 +107,7 @@
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 3,
-  "fetched_at": "2026-11-26T04:05:26Z"
+  "fetched_at": "2026-11-28T12:11:49Z"
  },
  "output_resume": "builder/older/resumes/pelico--fullstack-software-engineer-adk--60ebba19.docx",
  "output_status": "builder/older/status/pelico--fullstack-software-engineer-adk--60ebba19.json",
@@ -120,6 +127,7 @@
   "[PROFILE, required] Email",
   "[PROFILE, required] Resume",
   "[PROFILE, optional] Location",
-  "[PROFILE, required] LinkedIn Profile"
+  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, required] Phone number"
  ]
 }

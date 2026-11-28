@@ -50,11 +50,46 @@
     "type": "File",
     "options": [],
     "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Github",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Tell us about the most exceptional thing you've built",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are you looking for in your next role?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why LiteLLM?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 0,
-  "fetched_at": "2026-11-21T07:49:02Z"
+  "custom_question_count": 3,
+  "fetched_at": "2026-11-28T12:11:58Z"
  },
  "output_resume": "builder/older/resumes/litellm--forward-deployed-engineer-new-grad--d9f701ee.docx",
  "output_status": "builder/older/status/litellm--forward-deployed-engineer-new-grad--d9f701ee.json",
@@ -67,8 +102,13 @@
  "cover_letter_needed": "no",
  "cover_letter_reason": "small company (17 open roles on its careers board); form says cover letter is not asked",
  "application_questions": [
+  "[ANSWER, required] Tell us about the most exceptional thing you've built",
+  "[ANSWER, required] What are you looking for in your next role?",
+  "[ANSWER, required] Why LiteLLM?",
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
-  "[PROFILE, required] Resume"
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Github"
  ]
 }
