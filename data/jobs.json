@@ -1,5 +1,5 @@
 {
- "data_changed_at": 1795897557.9593093,
+ "data_changed_at": 1795902917.046966,
  "jobs": {
   "amazon:10406284": {
    "auth": null,
@@ -15241,7 +15241,7 @@
    "posted_at": 1793907449.926,
    "priority": false,
    "salary": "",
-   "score": 53,
+   "score": 54,
    "sponsorship": "",
    "status": "open",
    "title": "Member of Technical Staff - Intern",
@@ -124602,10 +124602,10 @@
   "ibm:142303": {
    "auth": [
     "mention",
-    "sponsorship not verified",
-    "IBM's feed sends only a teaser and the full posting isn't read yet: sponsorship not verified"
+    "mentions sponsorship / citizenship",
+    "IBM is also committed to compliance with all fair employment practices regarding citizenship and immigration status."
    ],
-   "bucket": "grad",
+   "bucket": "masters",
    "closed_at": null,
    "company": "IBM",
    "first_seen": 1795250898.06218,
@@ -124613,15 +124613,26 @@
    "locations": [
     "Cambridge, US, United States"
    ],
-   "masters": false,
-   "matched_skills": [],
+   "masters": true,
+   "matched_skills": [
+    "algorithms",
+    "computer vision",
+    "deep learning",
+    "embeddings",
+    "git",
+    "machine learning",
+    "nlp",
+    "pytorch",
+    "reinforcement learning",
+    "tensorflow"
+   ],
    "missing_skills": [],
    "origin": "IBM",
-   "phd": false,
+   "phd": true,
    "posted_at": null,
    "priority": true,
    "salary": "",
-   "score": 42,
+   "score": 83,
    "sponsorship": "",
    "status": "open",
    "title": "Research Scientist - AI foundations",
@@ -125340,7 +125351,7 @@
     "IBM's feed sends only a teaser and the full posting isn't read yet: sponsorship not verified"
    ],
    "bucket": "no_yoe",
-   "closed_at": null,
+   "closed_at": 1795902917.046966,
    "company": "IBM",
    "first_seen": 1795867186.1480353,
    "loc_tier": "tx",
@@ -125357,7 +125368,7 @@
    "salary": "",
    "score": 38,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "Data Engineer-Data Platforms",
    "url": "https://careers.ibm.com/careers/JobDetail?jobId=144288",
    "via_simplify": false,
@@ -152838,6 +152849,37 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "oracle:797875": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Albertsons",
+   "first_seen": 1795902917.046966,
+   "loc_tier": "bay",
+   "locations": [
+    "Berkeley, CA, United States"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "frontend"
+   ],
+   "missing_skills": [],
+   "origin": "Albertsons",
+   "phd": false,
+   "posted_at": 1795824000.0,
+   "priority": false,
+   "salary": "",
+   "score": 33,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Front End Entry Level",
+   "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/797875",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "oracle:85560": {
    "auth": null,
    "bucket": "masters",
@@ -162359,7 +162401,7 @@
    "posted_at": 1791603636,
    "priority": false,
    "salary": "",
-   "score": 87,
+   "score": 86,
    "sponsorship": "Other",
    "status": "open",
    "title": "Founding Software Engineer",
@@ -180818,23 +180860,20 @@
    ],
    "masters": false,
    "matched_skills": [
-    "data pipelines",
-    "python",
-    "spark",
-    "sql",
-    "system design"
+    "system design",
+    "testing"
    ],
    "missing_skills": [],
    "origin": "Conagra Brands",
    "phd": false,
-   "posted_at": 1794816000.0,
+   "posted_at": 1795420800.0,
    "priority": false,
    "salary": "",
-   "score": 75,
+   "score": 37,
    "sponsorship": "",
    "status": "open",
-   "title": "Forward Deployed Engineer, Palantir",
-   "url": "https://conagrabrands.wd1.myworkdayjobs.com/Careers_US/job/Omaha-Nebraska/Forward-Deployed-Engineer--Palantir_Req-040139",
+   "title": "SAP Systems Analyst",
+   "url": "https://conagrabrands.wd1.myworkdayjobs.com/Careers_US/job/Omaha-Nebraska/SAP-Systems-Analyst_Req-040146",
    "via_simplify": false,
    "warnings": [],
    "yoe_min": null,
@@ -189810,6 +189849,39 @@
    "yoe_min": 0.0,
    "yoe_preferred": null,
    "yoe_snippet": "Creative Problem Solver: 0\u20132 years of experience with a portfolio of projects (professional or"
+  },
+  "workday:iqvia:R1553768": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "IQVIA",
+   "first_seen": 1795902917.046966,
+   "loc_tier": "us_pay",
+   "locations": [
+    "Columbia, Maryland, United States of America",
+    "Columbia, Maryland, United States of America"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "agents",
+    "system design"
+   ],
+   "missing_skills": [],
+   "origin": "IQVIA",
+   "phd": false,
+   "posted_at": 1795507200.0,
+   "priority": false,
+   "salary": "",
+   "score": 36,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Product Analyst",
+   "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Columbia-Maryland-United-States-of-America/Product-Analyst_R1553768",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": 1.0,
+   "yoe_preferred": null,
+   "yoe_snippet": "\u2022 1-3 years of experience as a Scrum Master and/or Business Analyst in an Agile e"
   },
   "workday:iqvia:R1562238": {
    "auth": null,
