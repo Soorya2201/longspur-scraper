@@ -35,118 +35,24 @@
  "first_seen": "2026-11-24T16:01:49Z",
  "job_description": "Role Type: External Research Affiliate / Think Tank Contributor\nLocation: South Florida preferred\nAffiliation: Local university-based Masters or PhD researcher or postdoctoral AI researcher working under faculty direction\nOrganization: Brightstar.AI http://Brightstar.AI\n\nRole Summary\n\nBrightstar.AI http://Brightstar.AI is seeking a full-time or recently graduated Masters or PhD-level Applied AI Engineer Intern – Advancing Agent Quality with a strong research mindset, affiliated with a leading (South Florida) university, to contribute to its AI Think Tank and to the hands-on build-out of Brightstar’s proprietary AI systems. The intern will pair academic rigor with applied engineering: building the evaluation environments, automated raters, and diagnostic tooling that establish — with evidence rather than impression — whether an agent is reliable enough to put in front of operators, executives, and investors.\n\nThe first concrete assignment is the AI Twin Board, Brightstar’s proprietary board-simulation product, where the intern will help build the evaluation harness end to end: realistic task suites, calibrated LLM judge, failure-mode diagnostics, and the data flywheel that feeds improvements back into the agents themselves. The AI Twin Board is the starting point, not the full scope — as Brightstar’s AI portfolio expands, the same quality discipline will be applied to other agentic systems, internal platforms, and portfolio-company deployments.\n\nWorking in coordination with university professors and research leaders, the intern will also bring up-to-date knowledge of the fast-evolving AI landscape — especially large language models, reasoning systems, emerging model capabilities, and the societal implications of advanced AI — and help translate what current and next-generation systems may enable over the next six months to three years into Brightstar’s evaluation standards and Think Tank point of view.\n\nKey Responsibilities\n\n· Design, build, and scale realistic agent environments and task suites that reflect how Brightstar’s agents are actually used — board-level deliberation, research synthesis, diligence workflows, and multi-step tool use.\n\n· Develop agentic LLM judge, calibrate them against human expert evaluation, and benchmark Brightstar agents against leading frontier models.\n\n· Build trajectory-analysis frameworks and diagnostic tooling that root-cause agent failure modes — passivity, hallucination, persona drift, brittle tool execution — and feed fixes back into agent prompts, harnesses, and architecture.\n\n· Enable agents to generate and iterate on their own verifiers (automated test cases, checklists, ground-truth sets) to support effective exploration and iterative problem-solving.\n\n· Harvest multi-turn interaction trajectories into high-quality datasets and reward signals that support fine-tuning and post-training of the models Brightstar relies on.\n\n· Contribute to the AI Twin Board build-out as the initial focus, and extend the same evaluation approach to other Brightstar AI initiatives as the roadmap grows.\n\n· Contribute frontier AI research perspectives to the Brightstar.AI http://Brightstar.AI Think Tank as part of weekly review sessions and select strategic discussions.\n\n· Review relevant research papers, conference findings, and publications from leading AI institutions and labs as inputs to the Think Tank knowledge base and to Brightstar’s evaluation methodology.\n\n· Help interpret academic and technical developments for a business and investment audience, including implications for industry transformation and applied AI opportunities.\n\nMinimum Qualifications\n\n· Currently enrolled in a Masters or PhD program — or serving as a postdoctoral or early-career academic researcher — in Artificial Intelligence, Machine Learning, Computer Science, Computational Linguistics, or a related field.\n\n· 1 years of research, project, or professional experience with LLMs or Agents.\n\n· 2 year of experience with machine learning and deep learning.\n\n· Experience in software engineering and cloud-based development.\n\n· Experience with agent builders, e.g. OpenSDK, OpenAI Agent Builder, etc.\n\n· Able to communicate complex technical concepts clearly to non-technical executive audiences.\n\nPreferred Qualifications\n\n· In-depth knowledge of machine learning algorithms, including supervised learning and reinforcement learning.\n\n· Hands-on experience building LLM or agent evaluation systems — autoraters, human-evaluation pipelines, benchmark design, or evaluation infrastructure.\n\n· Experience with multi-agent orchestration, retrieval-augmented generation, and tool-use / function-calling reliability.\n\n· Active research or publications in LLMs, reasoning systems, model behavior, AI safety, or the societal impact of advanced AI systems.\n\n· Strong research discipline, intellectual curiosity, and the ability to separate meaningful signal from AI hype.\n\n· Affiliated with a (South Florida) university and working under the supervision of a faculty member or professor, or recent graduate.\n\nWhy This Role Matters\n\nBrightstar.AI http://Brightstar.AI’s Think Tank is intended to provide systematic forward-looking intelligence on where AI may create value, where it may disrupt industries, and how firms can better anticipate what may work tomorrow rather than only what worked yesterday. Masters and PhD-level Applied AI Engineers are a critical part of that model, bringing academic depth, frontier perspective, and analytical rigor into the Think Tank’s quarterly insights and longer-term point of view. Moreover, this role extends beyond research to focus on the practical application of AI in terms of AI Twin Board technology, which we see as a key differentiator in our research approach and value creation methodology.",
  "application": {
-  "status": "ok",
-  "source": "ashby",
-  "apply_url": "https://jobs.ashbyhq.com/brightstar-ai/a72ffc7e-38ba-4d7c-8d08-cac6b9974024/application",
-  "questions": [
-   {
-    "label": "Name",
-    "required": true,
-    "type": "String",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Email",
-    "required": true,
-    "type": "Email",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Phone",
-    "required": true,
-    "type": "Phone",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "LinkedIn",
-    "required": true,
-    "type": "String",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Resume",
-    "required": true,
-    "type": "File",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Are you legally authorized to work in the United States?",
-    "required": true,
-    "type": "Boolean",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "Will you now or in the future require visa sponsorship to work in the United States?",
-    "required": true,
-    "type": "Boolean",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "Are you able to work from Miami, FL?",
-    "required": true,
-    "type": "ValueSelect",
-    "options": [
-     "Yes, and I currently live in the Miami Area.",
-     "Yes, and while I do not currently live in the Miami Area, I am open to relocation.",
-     "No or Other. Please add more details in the \"Anything else\" section below."
-    ],
-    "kind": "custom"
-   },
-   {
-    "label": "How did you hear about this opportunity?",
-    "required": true,
-    "type": "ValueSelect",
-    "options": [
-     "Blog or news article",
-     "Company website",
-     "Current employee",
-     "Event",
-     "LinkedIn",
-     "Other",
-     "Podcast",
-     "Search engine"
-    ],
-    "kind": "custom"
-   },
-   {
-    "label": "Anything else? (Optional)",
-    "required": false,
-    "type": "LongText",
-    "options": [],
-    "kind": "custom"
-   }
-  ],
-  "cover_letter": "not_asked",
-  "custom_question_count": 5,
-  "fetched_at": "2026-11-24T16:02:55Z"
+  "status": "unavailable",
+  "note": "Ashby returned no application form",
+  "questions": [],
+  "cover_letter": "unknown",
+  "custom_question_count": 0,
+  "fetched_at": "2026-11-28T12:01:15Z"
  },
  "output_resume": "builder/older/resumes/brightstar-ai--applied-ai-engineer-intern-advancing-agent-quality--1e1d1ff8.docx",
  "output_status": "builder/older/status/brightstar-ai--applied-ai-engineer-intern-advancing-agent-quality--1e1d1ff8.json",
  "output_answers": "builder/older/answers/brightstar-ai--applied-ai-engineer-intern-advancing-agent-quality--1e1d1ff8.json",
  "output_cover_letter": "builder/older/cover_letters/brightstar-ai--applied-ai-engineer-intern-advancing-agent-quality--1e1d1ff8.docx",
  "job_link": "https://jobs.ashbyhq.com/brightstar-ai/a72ffc7e-38ba-4d7c-8d08-cac6b9974024",
- "apply_link": "https://jobs.ashbyhq.com/brightstar-ai/a72ffc7e-38ba-4d7c-8d08-cac6b9974024/application",
+ "apply_link": "https://jobs.ashbyhq.com/brightstar-ai/a72ffc7e-38ba-4d7c-8d08-cac6b9974024",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
  "application_questions": [
-  "[ANSWER, required] Are you legally authorized to work in the United States?",
-  "[ANSWER, required] Will you now or in the future require visa sponsorship to work in the United States?",
-  "[ANSWER, required] Are you able to work from Miami, FL?  (options: Yes, and I currently live in the Miami Area. | Yes, and while I do not currently live in the Miami Area, I am open to relocation. | No or Other. Please add more details in the \"Anything else\" section below.)",
-  "[ANSWER, required] How did you hear about this opportunity?  (options: Blog or news article | Company website | Current employee | Event | LinkedIn | Other | Podcast | Search engine)",
-  "[ANSWER, optional] Anything else? (Optional)",
-  "[PROFILE, required] Name",
-  "[PROFILE, required] Email",
-  "[PROFILE, required] Phone",
-  "[PROFILE, required] LinkedIn",
-  "[PROFILE, required] Resume"
+  "Application form not available here (Ashby returned no application form). Open apply_link to see the questions."
  ]
 }
