@@ -134,17 +134,6 @@
     "kind": "profile"
    },
    {
-    "label": "DisabilityStatus",
-    "required": false,
-    "type": "multi_value_single_select",
-    "options": [
-     "I do not want to answer",
-     "No, I do not have a disability and have not had one in the past",
-     "Yes, I have a disability, or have had one in the past"
-    ],
-    "kind": "eeo"
-   },
-   {
     "label": "VeteranStatus",
     "required": false,
     "type": "multi_value_single_select",
@@ -185,7 +174,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 5,
-  "fetched_at": "2026-11-21T03:30:19Z"
+  "fetched_at": "2026-11-28T12:21:59Z"
  },
  "output_resume": "builder/older/resumes/bot-auto--software-engineer-vcu-vehicle-control-unit--47dd6cfa.docx",
  "output_status": "builder/older/status/bot-auto--software-engineer-vcu-vehicle-control-unit--47dd6cfa.json",
@@ -210,7 +199,6 @@
   "[PROFILE, required] Resume/CV",
   "[PROFILE, optional] LinkedIn Profile",
   "[PROFILE, optional] Website",
-  "[EEO - do not auto-answer, optional] DisabilityStatus  (options: I do not want to answer | No, I do not have a disability and have not had one in the past | Yes, I have a disability, or have had one in the past)",
   "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
   "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
   "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"

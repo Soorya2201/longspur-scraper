@@ -53,9 +53,9 @@
     "kind": "profile"
    },
    {
-    "label": "Resume",
+    "label": "Phone Number",
     "required": true,
-    "type": "File",
+    "type": "Phone",
     "options": [],
     "kind": "profile"
    },
@@ -65,11 +65,25 @@
     "type": "String",
     "options": [],
     "kind": "profile"
+   },
+   {
+    "label": "Portfolio / Website",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
    }
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 0,
-  "fetched_at": "2026-11-25T10:40:21Z"
+  "fetched_at": "2026-11-28T12:22:27Z"
  },
  "output_resume": "builder/older/resumes/trajectory--member-of-technical-staff-research--12565945.docx",
  "output_status": "builder/older/status/trajectory--member-of-technical-staff-research--12565945.json",
@@ -84,7 +98,9 @@
  "application_questions": [
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
-  "[PROFILE, required] Resume",
-  "[PROFILE, optional] LinkedIn"
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Portfolio / Website",
+  "[PROFILE, required] Resume"
  ]
 }

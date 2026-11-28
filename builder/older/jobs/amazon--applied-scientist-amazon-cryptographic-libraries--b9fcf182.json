@@ -1,0 +1,57 @@
+{
+ "job_id": "amazon--applied-scientist-amazon-cryptographic-libraries--b9fcf182",
+ "date_folder": "older",
+ "key": "amazon:10524924",
+ "company": "Amazon",
+ "title": "Applied Scientist, Amazon Cryptographic Libraries",
+ "url": "https://www.amazon.jobs/en/jobs/10524924/applied-scientist-amazon-cryptographic-libraries",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 79,
+ "priority_company": true,
+ "locations": [
+  "Seattle, Washington, USA"
+ ],
+ "location_tier": "us_pay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "algorithms",
+  "aws",
+  "c",
+  "machine learning",
+  "optimization",
+  "rust",
+  "security",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-09-01T00:00:00Z",
+ "first_seen": "2026-11-28T12:20:50Z",
+ "job_description": "The Amazon Cryptographic Libraries (ACL) team builds the cryptography that AWS services and a growing open-source community depend on, including AWS-LC, our FIPS-validated open-source libcrypto. As an Applied Scientist on the team, your primary focus will be formal verification: building machine-checked proofs that cryptographic implementations are correct. You will also contribute to algorithm implementation, assembly level optimization, and the adoption of post-quantum cryptography. You will work alongside senior scientists on the team, building deep expertise in an environment where your proofs and code ship to effectively every AWS service. This is a role where an early-career scientist gets both rigorous mentorship and immediate production-scale impact.\n\nKey job responsibilities\n\n- Develop and maintain machine-checked proofs of correctness for cryptographic implementations in AWS-LC, working alongside senior scientists. This is the core of the role.\n\n- Specify the functional behavior of low-level cryptographic code (C, assembly) in formal notation and verify it using interactive theorem provers (HOL Light, Isabelle/HOL, or similar).\n\n- Apply formal methods, program analysis, and rigorous testing to raise the assurance bar of a security-critical, widely deployed codebase.\n\n- Contribute to the implementation and optimization of cryptographic algorithms, including post-quantum constructions (ML-KEM, ML-DSA, SLH-DSA), for production use.\n\n- Collaborate with SDEs, security engineers, and partner teams to translate verified implementations into production-grade, FIPS-validated software.\n\n- Grow your expertise through publications, open-source contributions, and engagement with the broader formal-methods and cryptographic research communities.\n\nA day in the life\n\nYou take a cryptographic algorithm that needs to be provably correct. Working with a senior scientist or an ARG partner, you write the formal specification of its behavior, develop the proof in an interactive theorem prover, and iterate until the machine checks it end to end. Some days you are debugging a proof obligation that does not discharge; other days you are reading a paper on a new verification technique or helping refine an algorithm implementation so it is both fast and amenable to proof. Your proofs back code that is validated for FIPS and deployed across AWS, so you operate at an assurance bar most scientists never encounter this early in their career.\n\nAbout the team\n\nACL owns AWS-LC (Amazon's FIPS-validated libcrypto), the Amazon Corretto Crypto Provider (ACCP), and managed third-party cryptographic libraries, the cryptographic foundation under nearly every AWS service and a growing set of external open-source projects. Applied Scientists on the team own algorithm-level and assembly performance work and partner deeply with Amazon's Automated Reasoning Group on formal verification. The team has senior scientists who actively mentor and collaborate, so an early-career scientist gets both research depth and production-scale reach from day one.\nBasic Qualifications\n- PhD or equivalent research experience, or PhD\n\n- Experience in any of the following areas: mathematical logic, formal verification, satisfiability solving (eg SAT/SMT), mechanical theorem proving, model checking, or program analysis\nPreferred Qualifications\n- Hands-on experience with an interactive theorem prover (HOL Light, Isabelle/HOL, Lean, Coq, or Verus)\n\n- Experience specifying or verifying low-level software (machine code, C, or assembly)\n\n- Familiarity with cryptographic primitives and their implementations\n\n- Low-level or systems programming experience in C, Rust, or assembly\n\n- Familiarity with post-quantum cryptography (lattice-based, code-based, or hash-based schemes)\n\nAmazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.\n\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.\n\nThe base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.\n\nUSA, WA, Seattle - 142,800.00 - 193,200.00 USD annually",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://www.amazon.jobs/en/jobs/10524924/applied-scientist-amazon-cryptographic-libraries",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/older/resumes/amazon--applied-scientist-amazon-cryptographic-libraries--b9fcf182.docx",
+ "output_status": "builder/older/status/amazon--applied-scientist-amazon-cryptographic-libraries--b9fcf182.json",
+ "output_answers": "builder/older/answers/amazon--applied-scientist-amazon-cryptographic-libraries--b9fcf182.json",
+ "output_cover_letter": "builder/older/cover_letters/amazon--applied-scientist-amazon-cryptographic-libraries--b9fcf182.docx",
+ "job_link": "https://www.amazon.jobs/en/jobs/10524924/applied-scientist-amazon-cryptographic-libraries",
+ "apply_link": "https://www.amazon.jobs/en/jobs/10524924/applied-scientist-amazon-cryptographic-libraries",
+ "company_size": "large",
+ "company_size_basis": "FAANG+",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (FAANG+)",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}

@@ -171,11 +171,20 @@
      "I have read and agree to the Snowflake Candidate Privacy Notice."
     ],
     "kind": "custom"
+   },
+   {
+    "label": "Interview Work Product and Confidential Information Acknowledgment",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "I acknowledge and agree to the above."
+    ],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 11,
-  "fetched_at": "2026-11-21T07:48:58Z"
+  "custom_question_count": 12,
+  "fetched_at": "2026-11-28T12:22:01Z"
  },
  "output_resume": "builder/older/resumes/snowflake--post-doctoral-ai-researcher-2-year-fixed-term--2d28d466.docx",
  "output_status": "builder/older/status/snowflake--post-doctoral-ai-researcher-2-year-fixed-term--2d28d466.json",
@@ -199,6 +208,7 @@
   "[ANSWER, required] Have you ever been directly employed by (1) any government or military entity, state-owned enterprise, or publicly-funded institution, or (2) a government contractor in a role that recommended Snowflake as part of Government procurement?",
   "[ANSWER, required] In any materials you submit, you may redact or remove age-identifying information such as age, date of birth, or dates of school attendance or graduation. You will not be penalized for redacting or removing this information.  (options: I Acknowledge)",
   "[ANSWER, required] Snowflake will process your personal information in accordance with the Snowflake Candidate Privacy Notice.  (options: I have read and agree to the Snowflake Candidate Privacy Notice.)",
+  "[ANSWER, required] Interview Work Product and Confidential Information Acknowledgment  (options: I acknowledge and agree to the above.)",
   "[PROFILE, required] Full Name",
   "[PROFILE, required] Email",
   "[PROFILE, required] Phone Number",
