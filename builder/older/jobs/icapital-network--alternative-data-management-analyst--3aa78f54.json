@@ -78,13 +78,6 @@
     "kind": "custom"
    },
    {
-    "label": "What is your full legal name?",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "custom"
-   },
-   {
     "label": "Are you legally eligible to work in the country where this role is located?",
     "required": true,
     "type": "multi_value_single_select",
@@ -115,14 +108,14 @@
     "kind": "custom"
    },
    {
-    "label": "If \"Employee Referral\" was selected for \"How did you hear about this job?\" please type the full name of the referring employee. If not, please type in \"N/A\".",
+    "label": "What is your desired base salary expectation? Please specify the amount and currency.",
     "required": true,
     "type": "input_text",
     "options": [],
     "kind": "custom"
    },
    {
-    "label": "What is your desired base salary expectation? Please specify the amount and currency.",
+    "label": "What is your desired bonus expectation? Please specify the amount and currency.",
     "required": true,
     "type": "input_text",
     "options": [],
@@ -136,20 +129,10 @@
     "kind": "custom"
    },
    {
-    "label": "How did you hear about this job?",
+    "label": "What forms of deferred compensation do you currently have (e.g., unpaid or deferred bonus, equity, or other long‑term incentive plans)? Please provide as much detail as possible.\n\nIf no form of deferred compensation exists, please input N/A for this question.",
     "required": true,
-    "type": "multi_value_single_select",
-    "options": [
-     "Built In",
-     "eFinancialCareers",
-     "Employee Referral",
-     "Fairygodboss",
-     "Glassdoor",
-     "Indeed",
-     "LinkedIn",
-     "Other",
-     "WayUp"
-    ],
+    "type": "textarea",
+    "options": [],
     "kind": "custom"
    },
    {
@@ -179,6 +162,37 @@
     "kind": "custom"
    },
    {
+    "label": "How did you hear about this job?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Built In",
+     "eFinancialCareers",
+     "Employee Referral",
+     "Fairygodboss",
+     "Glassdoor",
+     "Indeed",
+     "LinkedIn",
+     "Other",
+     "WayUp"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If \"Employee Referral\" was selected for \"How did you hear about this job?\" please type the full name of the referring employee. If not, please type in \"N/A\".",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your full legal name?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "What is your LinkedIn profile URL? If applicable, please share the link.",
     "required": false,
     "type": "input_text",
@@ -189,20 +203,6 @@
     "label": "What is your personal website or online portfolio? If applicable, please share the link.",
     "required": false,
     "type": "input_text",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "What is your desired bonus expectation? Please specify the amount and currency.",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "What forms of deferred compensation do you currently have (e.g., unpaid or deferred bonus, equity, or other long‑term incentive plans)? Please provide as much detail as possible.\n\nIf no form of deferred compensation exists, please input N/A for this question.",
-    "required": true,
-    "type": "textarea",
     "options": [],
     "kind": "custom"
    },
@@ -230,7 +230,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 15,
-  "fetched_at": "2026-11-24T15:06:53Z"
+  "fetched_at": "2026-11-28T11:48:56Z"
  },
  "output_resume": "builder/older/resumes/icapital-network--alternative-data-management-analyst--3aa78f54.docx",
  "output_status": "builder/older/status/icapital-network--alternative-data-management-analyst--3aa78f54.json",
@@ -244,20 +244,20 @@
  "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
  "application_questions": [
   "[ANSWER, optional] Cover Letter",
-  "[ANSWER, required] What is your full legal name?",
   "[ANSWER, required] Are you legally eligible to work in the country where this role is located?  (options: Yes | No)",
   "[ANSWER, required] Do you currently require any type of visa sponsorship for employment?  (options: Yes | No)",
   "[ANSWER, required] Do you require any type of visa sponsorship for employment in the future (i.e. student visa transfer to H1B, etc)?  (options: Yes | No)",
-  "[ANSWER, required] If \"Employee Referral\" was selected for \"How did you hear about this job?\" please type the full name of the referring employee. If not, please type in \"N/A\".",
   "[ANSWER, required] What is your desired base salary expectation? Please specify the amount and currency.",
+  "[ANSWER, required] What is your desired bonus expectation? Please specify the amount and currency.",
   "[ANSWER, required] What is your desired total annual compensation when considering an equity award? Please specify the amount and currency.",
-  "[ANSWER, required] How did you hear about this job?  (options: Built In | eFinancialCareers | Employee Referral | Fairygodboss | Glassdoor | Indeed | LinkedIn | Other | WayUp)",
+  "[ANSWER, required] What forms of deferred compensation do you currently have (e.g., unpaid or deferred bonus, equity, or other long‑term incentive plans)? Please provide as much detail as possible.\n\nIf no form of deferred compensation exists, please input N/A for this question.",
   "[ANSWER, required] Are you subject to any form of Garden Leave or a Non-Compete Agreement? \n\nIf yes, please provide detail below.",
   "[ANSWER, required] iCapital is an office-first culture, as such all employees are required to work in the office Monday-Thursday, with the flexibility to work remotely on Friday, depending on the department. Please review the job description before applying, to identify the specified location/s for the role.  (options: Boca Raton, FL | Boston, MA | Colorado Springs, CO | Des Moines, IA | Greenwich, CT | Jacksonville, FL | Miami, FL | New York, NY | Princeton, NJ | Salt Lake City, UT | Stamford, CT)",
+  "[ANSWER, required] How did you hear about this job?  (options: Built In | eFinancialCareers | Employee Referral | Fairygodboss | Glassdoor | Indeed | LinkedIn | Other | WayUp)",
+  "[ANSWER, required] If \"Employee Referral\" was selected for \"How did you hear about this job?\" please type the full name of the referring employee. If not, please type in \"N/A\".",
+  "[ANSWER, required] What is your full legal name?",
   "[ANSWER, optional] What is your LinkedIn profile URL? If applicable, please share the link.",
   "[ANSWER, optional] What is your personal website or online portfolio? If applicable, please share the link.",
-  "[ANSWER, required] What is your desired bonus expectation? Please specify the amount and currency.",
-  "[ANSWER, required] What forms of deferred compensation do you currently have (e.g., unpaid or deferred bonus, equity, or other long‑term incentive plans)? Please provide as much detail as possible.\n\nIf no form of deferred compensation exists, please input N/A for this question.",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Preferred First Name",
