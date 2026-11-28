@@ -7,32 +7,17 @@
  "url": "https://job-boards.greenhouse.io/vertexservicepartners/jobs/4517555009",
  "job_status": "open",
  "section": "grad",
- "match_score": 88,
+ "match_score": 48,
  "priority_company": false,
  "locations": [
   "Charlotte, NC"
  ],
  "location_tier": "us_grad",
- "yoe_required_min": 0.0,
- "yoe_evidence": "• You have 0–2 years of professional software, data, or AI engineering experienc",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
  "masters_mentioned": false,
- "resume_skills_matched": [
-  "agents",
-  "azure",
-  "ci/cd",
-  "databases",
-  "full stack",
-  "git",
-  "javascript",
-  "llm",
-  "machine learning",
-  "node.js",
-  "python",
-  "rag"
- ],
- "jd_skills_missing_from_resume": [
-  "dbt"
- ],
+ "resume_skills_matched": [],
+ "jd_skills_missing_from_resume": [],
  "warnings": [],
  "salary": "",
  "posted_at": "2026-11-20T21:03:47Z",
@@ -187,6 +172,46 @@
     "kind": "custom"
    },
    {
+    "label": "Are you able to work in Charlotte, NC on a hybrid schedule?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Can you code in Python?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you led a project, and not simply been a member of the team?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you worked with APIs before?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
     "label": "DisabilityStatus",
     "required": false,
     "type": "multi_value_single_select",
@@ -237,8 +262,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 11,
-  "fetched_at": "2026-11-21T03:30:12Z"
+  "custom_question_count": 15,
+  "fetched_at": "2026-11-28T03:30:45Z"
  },
  "output_resume": "builder/2026-11-20/resumes/vertex-service-partners--junior-ai-engineer--7122e0e6.docx",
  "output_status": "builder/2026-11-20/status/vertex-service-partners--junior-ai-engineer--7122e0e6.json",
@@ -262,6 +287,10 @@
   "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status?  (options: Yes | No)",
   "[ANSWER, optional] If you chose referral, QR code, or other, please specify who/how here:",
   "[ANSWER, required] How did you hear about this opportunity?  (options: Employee referral | Business Card (QR Code) | Company website | Job board (Indeed, LinkedIn, etc.) | Social media | Recruiting agency | Other)",
+  "[ANSWER, required] Are you able to work in Charlotte, NC on a hybrid schedule?  (options: Yes | No)",
+  "[ANSWER, required] Can you code in Python?  (options: Yes | No)",
+  "[ANSWER, required] Have you led a project, and not simply been a member of the team?  (options: Yes | No)",
+  "[ANSWER, required] Have you worked with APIs before?  (options: Yes | No)",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Preferred First Name",
