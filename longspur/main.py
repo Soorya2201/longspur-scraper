@@ -152,11 +152,14 @@ def merge(raw_by_entry):
                 # found by two routes. But two postings with different job IDs on an ATS are different roles:
                 # SpaceX's "New Graduate Engineer, Software (Starfall)" / "(Starship)" / "(Starlink)" all
                 # normalise to one title, and this merge used to keep one and drop the rest.
-                me = ats_identity(j.url)
+                # The alias counts as an identity too: Amazon / Apple / Google links carry no ATS id, so two
+                # Amazon roles both titled "Software Development Engineer, Early Career 2027" were merged into
+                # one and the second dropped (its Simplify copy then showed as "missed by our crawler").
+                me = ats_identity(j.url) or alias_key(j.url)
                 for cand in ((merged.get(fuzzy[fk]) if fk in fuzzy else None),
                              (merged.get(alias[ak]) if ak in alias else None)):
                     if cand:
-                        other = ats_identity(cand[0].url)
+                        other = ats_identity(cand[0].url) or alias_key(cand[0].url)
                         if me and other and me != other:
                             continue
                         hit = cand
@@ -270,20 +273,36 @@ def main(argv=None):
     # it is for new grads, join the README.
     # They arrive in the nationwide pool (Greenhouse / Lever / Ashby and the Ashby board sweep).
     pool = [(j, j.company) for j in ctx.market] + list(ctx.sweep.get("us_pay", []))
+    feed_origins = {c["name"] for c in companies if c["ats"] in ("simplify", "speedrun")}
     for job, origin in pool:
         key = job.key
         # a feed's copy of the same role (Simplify, often without pay) may already have failed the 💵 check:
-        # this crawl's copy carries the posted pay, so it still gets its turn
-        if key in kept or is_blocked(job.company, profile):
+        # this crawl's copy carries the posted pay, so it still gets its turn. If the feed's copy was kept, our
+        # own crawl's copy replaces it (posted pay, full description, our link) and is marked 🔁, exactly as a
+        # direct crawl wins over the feeds in merge(). Without this, out-of-state roles such as Anduril's
+        # Colorado / Massachusetts ones showed as "missed by our crawler" although we had fetched them.
+        prev = kept.get(key)
+        if (prev and prev[1] not in feed_origins) or is_blocked(job.company, profile):
             continue
         us_loc = loc.us_tier(job, profile)
         if not us_loc:
             continue
         v = classify(job, gate)
         if not v.keep:
+            # our crawl read the full posting and it fails (e.g. "no visa sponsorship"): the feed's copy, which
+            # often has no description, passed only for lack of it, so it goes too
+            if prev and job.description and not origin.startswith("sweep:"):
+                del kept[key]
+                drops[v.reason] = drops.get(v.reason, 0) + 1
             continue
         if origin.startswith("sweep:") and not sweep_gate(job.title, v)[0]:
             continue
+        if prev:
+            fed = prev[0]
+            job.via_simplify = job.via_simplify or fed.via_simplify
+            job.listed_elsewhere = True
+            job.sponsorship = job.sponsorship or fed.sponsorship
+            job.description = job.description or fed.description
         kept[key] = (job, origin, v, us_loc)
 
     # Entry-level roles elsewhere in the US (Greenhouse / Lever / Ashby only): counted in the weekly

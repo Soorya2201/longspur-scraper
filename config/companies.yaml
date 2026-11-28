@@ -457,6 +457,10 @@
   site: CX_45001
   job_url: https://careers.oracle.com/en/sites/jobsearch/job/{id}
   priority: true
+  # Oracle's new-grad hiring is mostly Nashville / Seattle / Austin, not California: search the whole US site
+  # (CA / TX roles are kept as usual, the rest go through the 💵 / 🗽 rules).
+  scope: us
+  keywords: [undergrad, new grad, software engineer, machine learning, data]
 - name: Palantir
   ats: lever
   id: palantir

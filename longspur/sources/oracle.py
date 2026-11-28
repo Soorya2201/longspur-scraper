@@ -47,11 +47,9 @@ def fetch(company: dict, ctx) -> list:
               if re.match(rf"^({states}),", f.get("Name", ""))]
     reqs = {}
     scope_us = company.get("scope") == "us"
-    if scope_us:
-        ca_ids = []
-    for fid in ca_ids:
+    for fid in ca_ids:   # every California (/ Texas) role, as before
         reqs.update(search(f",selectedLocationsFacet={fid}", int(company.get("max_jobs", 5000))))
-    if not ca_ids:  # no state facet exposed: fall back to keyword searches
+    if scope_us or not ca_ids:  # whole-US keyword searches (scope: us), or no state facet exposed
         for kw in company.get("keywords", DEFAULT_KEYWORDS):
             reqs.update(search(f',keyword="{kw}"', int(company.get("max_per_keyword", 200))))
 
