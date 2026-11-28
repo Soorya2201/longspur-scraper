@@ -63,11 +63,18 @@
     "type": "LongText",
     "options": [],
     "kind": "custom"
+   },
+   {
+    "label": "Are you a U.S. person as defined under ITAR?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 1,
-  "fetched_at": "2026-11-21T07:48:51Z"
+  "custom_question_count": 2,
+  "fetched_at": "2026-11-28T03:57:28Z"
  },
  "output_resume": "builder/2026-10-28/resumes/isembard--forward-deployed-engineer--ae930d55.docx",
  "output_status": "builder/2026-10-28/status/isembard--forward-deployed-engineer--ae930d55.json",
@@ -81,6 +88,7 @@
  "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
   "[ANSWER, optional] Why Isembard?",
+  "[ANSWER, required] Are you a U.S. person as defined under ITAR?",
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
   "[PROFILE, required] Resume"

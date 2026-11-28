@@ -7,17 +7,29 @@
  "url": "https://job-boards.greenhouse.io/edmentum/jobs/6255572004",
  "job_status": "open",
  "section": "grad",
- "match_score": 48,
+ "match_score": 79,
  "priority_company": false,
  "locations": [
   "Bloomington, MN"
  ],
- "location_tier": "us_grad",
- "yoe_required_min": null,
- "yoe_evidence": "",
+ "location_tier": "us_pay",
+ "yoe_required_min": 0.0,
+ "yoe_evidence": "ld, or equivalent experience, and bring 0–2 years of professional software engineering experience.",
  "masters_mentioned": false,
- "resume_skills_matched": [],
- "jd_skills_missing_from_resume": [],
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "ci/cd",
+  "databases",
+  "frontend",
+  "git",
+  "information retrieval",
+  "object-oriented design",
+  "testing"
+ ],
+ "jd_skills_missing_from_resume": [
+  "c#"
+ ],
  "warnings": [],
  "salary": "",
  "posted_at": "2026-11-11T20:31:18Z",
@@ -177,7 +189,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 8,
-  "fetched_at": "2026-11-26T04:04:32Z"
+  "fetched_at": "2026-11-28T03:56:49Z"
  },
  "output_resume": "builder/2026-11-11/resumes/edmentum--software-engineer-1--3cb1aaeb.docx",
  "output_status": "builder/2026-11-11/status/edmentum--software-engineer-1--3cb1aaeb.json",

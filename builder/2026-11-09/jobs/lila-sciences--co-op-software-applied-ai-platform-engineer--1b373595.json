@@ -94,7 +94,7 @@
     "kind": "custom"
    },
    {
-    "label": "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)?",
+    "label": "Are you currently enrolled in a Bachelor's, Master's, or PhD program in Computer Science, Software Engineering, or a related field?",
     "required": true,
     "type": "multi_value_single_select",
     "options": [
@@ -115,6 +115,16 @@
    },
    {
     "label": "Are you able to work in the specified job location, or are you willing to relocate for this position?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)?",
     "required": true,
     "type": "multi_value_single_select",
     "options": [
@@ -162,8 +172,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 6,
-  "fetched_at": "2026-11-24T16:02:29Z"
+  "custom_question_count": 7,
+  "fetched_at": "2026-11-28T03:56:59Z"
  },
  "output_resume": "builder/2026-11-09/resumes/lila-sciences--co-op-software-applied-ai-platform-engineer--1b373595.docx",
  "output_status": "builder/2026-11-09/status/lila-sciences--co-op-software-applied-ai-platform-engineer--1b373595.json",
@@ -177,9 +187,10 @@
  "cover_letter_reason": "mid company (114 open roles on its careers board)",
  "application_questions": [
   "[ANSWER, optional] Cover Letter",
-  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)?  (options: Yes | No)",
+  "[ANSWER, required] Are you currently enrolled in a Bachelor's, Master's, or PhD program in Computer Science, Software Engineering, or a related field?  (options: Yes | No)",
   "[ANSWER, required] Do you currently reside within the continental United States?  (options: Yes | No)",
   "[ANSWER, required] Are you able to work in the specified job location, or are you willing to relocate for this position?  (options: Yes | No)",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)?  (options: Yes | No)",
   "[ANSWER, required] Why Lila, why this role, and why at this moment in your life?",
   "[ANSWER, required] Privacy Notice  (options: I have read and acknowledge the privacy notice below)",
   "[PROFILE, required] First Name",

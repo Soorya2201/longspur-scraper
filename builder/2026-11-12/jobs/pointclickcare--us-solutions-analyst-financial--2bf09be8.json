@@ -142,6 +142,13 @@
     "kind": "custom"
    },
    {
+    "label": "Have you worked in long-term care or healthcare? If so, tell me about your exposure to claims, Medicare or Medicaid billing, or working with government payers.",
+    "required": false,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "Gender Identity",
     "required": false,
     "type": "radio",
@@ -213,8 +220,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 11,
-  "fetched_at": "2026-11-24T16:02:27Z"
+  "custom_question_count": 12,
+  "fetched_at": "2026-11-28T03:56:49Z"
  },
  "output_resume": "builder/2026-11-12/resumes/pointclickcare--us-solutions-analyst-financial--2bf09be8.docx",
  "output_status": "builder/2026-11-12/status/pointclickcare--us-solutions-analyst-financial--2bf09be8.json",
@@ -232,6 +239,7 @@
   "[ANSWER, required] Do you have experience in Customer Support with a SaaS technology?  (options: Yes | No)",
   "[ANSWER, required] How did you hear about us?",
   "[ANSWER, required] Do you have experience working in the healthcare industry? In what capacity?",
+  "[ANSWER, optional] Have you worked in long-term care or healthcare? If so, tell me about your exposure to claims, Medicare or Medicaid billing, or working with government payers.",
   "[ANSWER, optional] Gender Identity  (options: Female | Male | Gender non-binary | Not Listed | Prefer not to disclose)",
   "[ANSWER, optional] Do you identify as a member of the LGBTQ+ Community?  (options: Yes | No | Prefer not to disclose)",
   "[ANSWER, optional] Race/Ethnicity  (options: Hispanic or Latine: A person of Cuban, Mexican, Puerto Rican, South or Central American, or other Spanish culture or origin, regardless of race. | Native American/Alaskan Native (not Hispanic or Latino: A person having origins in any of the original peoples of North and South America (including Central America) and who maintain tribal affiliation or community attachment. | Indigenous Peoples (Canada) | Asian (not Hispanic or Latino): A person having origins in any of the original peoples of the Far East, Southeast Asia or the Indian subcontinent, including, for example, Cambodia, China, India, Japan, Korea, Malaysia, Pakistan, the Philippine Islands, Thailand, and Vietnam | Black or African American (not Hispanic or Latino): A person having origins in any of the black racial groups of Africa | Native Hawaiian or Other Pacific Islander (not Hispanic or Latino): A person having origins in any of the original peoples of Hawaii, Guam, Samoa or other Pacific Islands | White (not Hispanic or Latino): A person having origins in any of the original peoples of Europe, the Middle East, or North Africa | Two or more Races (not Hispanic or Latino) | Prefer not to disclose)",

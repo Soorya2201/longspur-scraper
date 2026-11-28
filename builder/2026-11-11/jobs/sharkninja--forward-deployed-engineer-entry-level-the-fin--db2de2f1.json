@@ -7,17 +7,31 @@
  "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4728305006",
  "job_status": "open",
  "section": "grad",
- "match_score": 48,
+ "match_score": 79,
  "priority_company": false,
  "locations": [
   "Needham, MA"
  ],
- "location_tier": "us_grad",
- "yoe_required_min": null,
- "yoe_evidence": "",
+ "location_tier": "us_pay",
+ "yoe_required_min": 0.0,
+ "yoe_evidence": "Typically 0–2 years of relevant experience, including internships, co-ops, acad",
  "masters_mentioned": false,
- "resume_skills_matched": [],
- "jd_skills_missing_from_resume": [],
+ "resume_skills_matched": [
+  "algorithms",
+  "databases",
+  "git",
+  "javascript",
+  "llm",
+  "machine learning",
+  "python",
+  "react",
+  "rest apis",
+  "snowflake",
+  "sql"
+ ],
+ "jd_skills_missing_from_resume": [
+  "dbt"
+ ],
  "warnings": [],
  "salary": "",
  "posted_at": "2026-11-11T14:20:23Z",
@@ -212,7 +226,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 10,
-  "fetched_at": "2026-11-26T04:04:33Z"
+  "fetched_at": "2026-11-28T03:56:50Z"
  },
  "output_resume": "builder/2026-11-11/resumes/sharkninja--forward-deployed-engineer-entry-level-the-fin--db2de2f1.docx",
  "output_status": "builder/2026-11-11/status/sharkninja--forward-deployed-engineer-entry-level-the-fin--db2de2f1.json",
