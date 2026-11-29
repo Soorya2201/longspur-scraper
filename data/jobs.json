@@ -1,5 +1,5 @@
 {
- "data_changed_at": 1795946045.3160632,
+ "data_changed_at": 1795949222.6870954,
  "jobs": {
   "amazon:10406284": {
    "auth": null,
@@ -29299,7 +29299,7 @@
    "posted_at": 1791224077.262,
    "priority": true,
    "salary": "$180K \u2013 $220K",
-   "score": 56,
+   "score": 55,
    "sponsorship": "",
    "status": "open",
    "title": "Product Marketer, Infrastructure",
@@ -36005,7 +36005,7 @@
    "posted_at": 1768763792.593,
    "priority": true,
    "salary": "$150K \u2013 $400K \u2022 Plus Significant Equity",
-   "score": 84,
+   "score": 83,
    "sponsorship": "",
    "status": "open",
    "title": "MTS, Inference Performance Visibility",
@@ -103747,7 +103747,7 @@
    "posted_at": 1788905540.0,
    "priority": false,
    "salary": "",
-   "score": 79,
+   "score": 80,
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineer Intern",
@@ -123799,7 +123799,7 @@
     "IBM's feed sends only a teaser and the full posting isn't read yet: sponsorship not verified"
    ],
    "bucket": "no_yoe",
-   "closed_at": 1795931772.5049412,
+   "closed_at": null,
    "company": "IBM",
    "first_seen": 1795250898.06218,
    "loc_tier": "tx",
@@ -123818,7 +123818,7 @@
    "salary": "",
    "score": 23,
    "sponsorship": "",
-   "status": "closed",
+   "status": "open",
    "title": "Quality Engineer-FullStack",
    "url": "https://careers.ibm.com/careers/JobDetail?jobId=143583",
    "via_simplify": false,
@@ -133418,7 +133418,7 @@
    "posted_at": 1790520632.343,
    "priority": false,
    "salary": "$40\u2013$60",
-   "score": 65,
+   "score": 64,
    "sponsorship": "",
    "status": "open",
    "title": "Robotics Research, Humanoid Manipulation Intern (Summer 2027) | PhD",
@@ -153548,6 +153548,41 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "simplify:2878fb2f-f01b-4b99-82a0-1d04fe1d03a2": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Garmin",
+   "first_seen": 1795949222.6870954,
+   "loc_tier": "us_grad",
+   "locations": [
+    "Yarmouth, ME"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "c",
+    "c++",
+    "java"
+   ],
+   "missing_skills": [
+    "c#"
+   ],
+   "origin": "Simplify New-Grad feed",
+   "phd": false,
+   "posted_at": 1787350830,
+   "priority": false,
+   "salary": "",
+   "score": 67,
+   "sponsorship": "Other",
+   "status": "open",
+   "title": "Software Engineer 1",
+   "url": "https://careers.garmin.com/jobs/19680?icims=1",
+   "via_simplify": true,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "simplify:28aae0c2-d80b-44a5-a6a7-7ecabb7e51af": {
    "auth": null,
    "bucket": "grad",
@@ -162314,7 +162349,7 @@
   "simplify:e1cd4fc3-d728-405c-a0f7-58d0fe6e36f8": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1795949222.6870954,
    "company": "Panasonic Holdings",
    "first_seen": 1791233512.506559,
    "loc_tier": "ca",
@@ -162344,7 +162379,7 @@
    "salary": "",
    "score": 84,
    "sponsorship": "Other",
-   "status": "open",
+   "status": "closed",
    "title": "Software Engineer - Full Stack",
    "url": "https://careers.na.panasonic.com/jobs/49874?icims=1",
    "via_simplify": true,
@@ -176086,26 +176121,41 @@
    "first_seen": 1795836580.5153885,
    "loc_tier": "bay",
    "locations": [
-    "Santa Clara, CA"
+    "Santa Clara, California, USA"
    ],
    "masters": false,
-   "matched_skills": [],
-   "missing_skills": [],
-   "origin": "Simplify New-Grad feed",
+   "matched_skills": [
+    "a/b testing",
+    "algorithms",
+    "aws",
+    "computer vision",
+    "databases",
+    "docker",
+    "generative ai",
+    "git",
+    "kubernetes",
+    "python",
+    "scala",
+    "spark"
+   ],
+   "missing_skills": [
+    "microservices"
+   ],
+   "origin": "CHEP",
    "phd": false,
-   "posted_at": 1795737600,
+   "posted_at": 1795766400.0,
    "priority": false,
    "salary": "",
-   "score": 52,
+   "score": 83,
    "sponsorship": "Other",
    "status": "open",
-   "title": "Software Developer - Applications",
-   "url": "https://brambles.wd5.myworkdayjobs.com/en-US/Brambles_Careers/job/Santa-Clara-California-USA/Software-Developer---Applications_JR25540",
+   "title": "Software Developer \u2013 Applications",
+   "url": "https://brambles.wd5.myworkdayjobs.com/Brambles_Careers/job/Santa-Clara-California-USA/Software-Developer---Applications_JR25540",
    "via_simplify": true,
    "warnings": [],
-   "yoe_min": null,
+   "yoe_min": 1.0,
    "yoe_preferred": null,
-   "yoe_snippet": ""
+   "yoe_snippet": "projects, as well as early-career developers with 1-3 years of experience"
   },
   "workday:bristolmyerssquibb:R1608005": {
    "auth": null,
@@ -189611,7 +189661,7 @@
    "auth": null,
    "bucket": "intern",
    "closed_at": null,
-   "company": "KLA",
+   "company": "KLA (university)",
    "first_seen": 1795566197.633944,
    "loc_tier": "bay",
    "locations": [
@@ -189629,7 +189679,7 @@
    "missing_skills": [
     "c#"
    ],
-   "origin": "KLA",
+   "origin": "KLA (university)",
    "phd": false,
    "posted_at": 1795420800.0,
    "priority": false,
@@ -189638,7 +189688,7 @@
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineering Intern",
-   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern_2642953-1",
+   "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2642953",
    "via_simplify": false,
    "warnings": [],
    "yoe_min": null,
