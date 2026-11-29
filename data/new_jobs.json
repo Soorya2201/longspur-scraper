@@ -1,52 +1,63 @@
 [
  {
-  "company": "IBM",
-  "title": "Quality Engineer-FullStack",
-  "url": "https://careers.ibm.com/careers/JobDetail?jobId=143583",
+  "company": "Meta",
+  "title": "Research Scientist, Machine Learning for Monetization (PhD)",
+  "url": "https://www.metacareers.com/profile/job_details/1747806499828365",
   "locations": [
-   "Dallas, US, United States"
+   "Bay Area, CA"
   ],
-  "loc_tier": "tx",
+  "loc_tier": "bay",
   "bucket": "no_yoe",
-  "score": 23,
+  "score": 80,
   "matched_skills": [
-   "full stack"
+   "algorithms",
+   "deep learning",
+   "git",
+   "gpu",
+   "inference optimization",
+   "information retrieval",
+   "machine learning",
+   "system design",
+   "transformers"
   ],
   "missing_skills": [],
   "yoe_min": null,
   "yoe_preferred": null,
   "yoe_snippet": "",
   "masters": false,
-  "phd": false,
-  "warnings": [],
-  "auth": [
-   "mention",
-   "sponsorship not verified",
-   "IBM's feed sends only a teaser and the full posting isn't read yet: sponsorship not verified"
+  "phd": true,
+  "warnings": [
+   "senior-leaning wording"
   ],
+  "auth": null,
   "via_simplify": false,
   "sponsorship": "",
   "salary": "",
   "posted_at": null,
-  "first_seen": 1795250898.06218,
+  "first_seen": 1794125379.439653,
   "status": "open",
   "closed_at": null,
-  "origin": "IBM",
+  "origin": "Meta",
   "priority": true,
-  "key": "ibm:143583"
+  "key": "firecrawl:https://www.metacareers.com/profile/job_details/1747806499828365"
  },
  {
-  "company": "Albertsons",
-  "title": "Front End Entry Level",
-  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/797885",
+  "company": "Trajectory",
+  "title": "Member of Technical Staff - Growth Engineer",
+  "url": "https://jobs.ashbyhq.com/trajectory/d9577512-d066-48b7-9754-ff18f31b9842",
   "locations": [
-   "San Diego, CA, United States"
+   "San Francisco",
+   "San Francisco, California"
   ],
-  "loc_tier": "ca",
-  "bucket": "grad",
-  "score": 29,
+  "loc_tier": "bay",
+  "bucket": "no_yoe",
+  "score": 82,
   "matched_skills": [
-   "frontend"
+   "agents",
+   "evaluation",
+   "machine learning",
+   "react",
+   "typescript"
   ],
   "missing_skills": [],
   "yoe_min": null,
@@ -59,44 +70,12 @@
   "via_simplify": false,
   "sponsorship": "",
   "salary": "",
-  "posted_at": 1795824000.0,
-  "first_seen": 1795910468.3544567,
+  "posted_at": 1795914390.115,
+  "first_seen": 1795917693.7824135,
   "status": "open",
   "closed_at": null,
-  "origin": "Albertsons",
+  "origin": "Trajectory",
   "priority": false,
-  "key": "oracle:797885"
- },
- {
-  "company": "Albertsons",
-  "title": "Front End Entry Level",
-  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/797882",
-  "locations": [
-   "Grand Prairie, TX, United States"
-  ],
-  "loc_tier": "tx",
-  "bucket": "grad",
-  "score": 29,
-  "matched_skills": [
-   "frontend"
-  ],
-  "missing_skills": [],
-  "yoe_min": null,
-  "yoe_preferred": null,
-  "yoe_snippet": "",
-  "masters": false,
-  "phd": false,
-  "warnings": [],
-  "auth": null,
-  "via_simplify": false,
-  "sponsorship": "",
-  "salary": "",
-  "posted_at": 1795824000.0,
-  "first_seen": 1795910468.3544567,
-  "status": "open",
-  "closed_at": null,
-  "origin": "Albertsons",
-  "priority": false,
-  "key": "oracle:797882"
+  "key": "ashby:d9577512-d066-48b7-9754-ff18f31b9842"
  }
 ]
