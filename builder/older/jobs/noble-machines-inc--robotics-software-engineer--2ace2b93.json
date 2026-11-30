@@ -1,13 +1,13 @@
 {
- "job_id": "noble-machines--robotics-software-engineer--2ace2b93",
+ "job_id": "noble-machines-inc--robotics-software-engineer--2ace2b93",
  "date_folder": "older",
  "key": "greenhouse:4396196009",
- "company": "Noble Machines",
+ "company": "Noble Machines, Inc",
  "title": "Robotics Software Engineer",
  "url": "https://job-boards.greenhouse.io/undercontrolroboticsinc/jobs/4396196009",
- "job_status": "closed",
- "section": "grad",
- "match_score": 87,
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
  "priority_company": false,
  "locations": [
   "Sunnyvale, CA"
@@ -97,16 +97,99 @@
     "type": "input_text",
     "options": [],
     "kind": "profile"
+   },
+   {
+    "label": "This role is fully onsite in Sunnyvale, CA. Do you currently live in the Bay Area, or are you willing to relocate before your start date?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "I live in the Bay Area",
+     "I'm willing to relocate",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Which best describes your hands-on experience with ROS or ROS 2?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Wrote or modified ROS 2 nodes on a project",
+     "Used ROS 1 on a project",
+     "Completed ROS tutorials or coursework only",
+     "No ROS experience"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you personally connected software to physical hardware (e.g., brought up a sensor, motor, or microcontroller, or communicated over CAN, serial, USB, or Ethernet)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes, on two or more projects",
+     "Yes, on one project",
+     "Only in simulation",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 1,
-  "fetched_at": "2026-10-30T23:53:30Z"
+  "custom_question_count": 5,
+  "fetched_at": "2026-11-30T17:59:42Z"
  },
- "output_resume": "builder/older/resumes/noble-machines--robotics-software-engineer--2ace2b93.docx",
- "output_status": "builder/older/status/noble-machines--robotics-software-engineer--2ace2b93.json",
- "output_answers": "builder/older/answers/noble-machines--robotics-software-engineer--2ace2b93.json",
- "output_cover_letter": "builder/older/cover_letters/noble-machines--robotics-software-engineer--2ace2b93.docx",
+ "output_resume": "builder/older/resumes/noble-machines-inc--robotics-software-engineer--2ace2b93.docx",
+ "output_status": "builder/older/status/noble-machines-inc--robotics-software-engineer--2ace2b93.json",
+ "output_answers": "builder/older/answers/noble-machines-inc--robotics-software-engineer--2ace2b93.json",
+ "output_cover_letter": "builder/older/cover_letters/noble-machines-inc--robotics-software-engineer--2ace2b93.docx",
  "job_link": "https://job-boards.greenhouse.io/undercontrolroboticsinc/jobs/4396196009",
  "apply_link": "https://job-boards.greenhouse.io/undercontrolroboticsinc/jobs/4396196009",
  "company_size": "unknown",
@@ -115,6 +198,10 @@
  "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
  "application_questions": [
   "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] This role is fully onsite in Sunnyvale, CA. Do you currently live in the Bay Area, or are you willing to relocate before your start date?  (options: I live in the Bay Area | I'm willing to relocate | No)",
+  "[ANSWER, required] Are you legally authorized to work in the United States?  (options: Yes | No)",
+  "[ANSWER, required] Which best describes your hands-on experience with ROS or ROS 2?  (options: Wrote or modified ROS 2 nodes on a project | Used ROS 1 on a project | Completed ROS tutorials or coursework only | No ROS experience)",
+  "[ANSWER, required] Have you personally connected software to physical hardware (e.g., brought up a sensor, motor, or microcontroller, or communicated over CAN, serial, USB, or Ethernet)?  (options: Yes, on two or more projects | Yes, on one project | Only in simulation | No)",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, optional] Preferred First Name",
@@ -122,6 +209,9 @@
   "[PROFILE, required] Phone",
   "[PROFILE, required] Resume/CV",
   "[PROFILE, optional] LinkedIn Profile",
-  "[PROFILE, optional] Website"
+  "[PROFILE, optional] Website",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
  ]
 }
