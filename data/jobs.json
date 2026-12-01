@@ -1,5 +1,5 @@
 {
- "data_changed_at": 1796082910.2710176,
+ "data_changed_at": 1796090135.271161,
  "jobs": {
   "amazon:10406284": {
    "auth": null,
@@ -8599,7 +8599,7 @@
   "apple:200676168": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1796090135.271161,
    "company": "Apple",
    "first_seen": 1791530552.5177994,
    "loc_tier": "tx",
@@ -8626,7 +8626,7 @@
    "salary": "",
    "score": 67,
    "sponsorship": "Other",
-   "status": "open",
+   "status": "closed",
    "title": "Frontend Engineer, EE&P - IS&T Early Career",
    "url": "https://jobs.apple.com/en-us/details/200676168/frontend-engineer-ee-p-is-t-early-career",
    "via_simplify": true,
@@ -14238,7 +14238,7 @@
   },
   "apple:200695350": {
    "auth": null,
-   "bucket": "no_yoe",
+   "bucket": "grad",
    "closed_at": null,
    "company": "Apple",
    "first_seen": 1796082910.2710176,
@@ -14262,12 +14262,12 @@
    "posted_at": 1796079233.0,
    "priority": true,
    "salary": "",
-   "score": 69,
-   "sponsorship": "",
+   "score": 74,
+   "sponsorship": "Other",
    "status": "open",
    "title": "Systems Software Engineer",
    "url": "https://jobs.apple.com/en-us/details/200695350/systems-software-engineer",
-   "via_simplify": false,
+   "via_simplify": true,
    "warnings": [],
    "yoe_min": 0.0,
    "yoe_preferred": null,
@@ -14855,6 +14855,37 @@
    "status": "open",
    "title": "Software Engineer, Photos QA Tools",
    "url": "https://jobs.apple.com/en-us/details/200696365/software-engineer-photos-qa-tools",
+   "via_simplify": false,
+   "warnings": [
+    "senior-leaning wording"
+   ],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
+  "apple:200697158": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Apple",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "bay",
+   "locations": [
+    "Cupertino, United States"
+   ],
+   "masters": false,
+   "matched_skills": [],
+   "missing_skills": [],
+   "origin": "Apple",
+   "phd": false,
+   "posted_at": 1796086330.0,
+   "priority": true,
+   "salary": "",
+   "score": 31,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Accessibility Software Quality Engineer - Physical & Motor Tools and Framework",
+   "url": "https://jobs.apple.com/en-us/details/200697158/accessibility-software-quality-engineer-physical-motor-tools-and-framework",
    "via_simplify": false,
    "warnings": [
     "senior-leaning wording"
@@ -19969,7 +20000,7 @@
    "posted_at": 1770759347.7,
    "priority": false,
    "salary": "",
-   "score": 83,
+   "score": 82,
    "sponsorship": "",
    "status": "open",
    "title": "Member of Technical Staff - Research Intern",
@@ -20503,7 +20534,7 @@
    "posted_at": 1779925511.194,
    "priority": false,
    "salary": "$170K \u2013 $245K \u2022 Offers Equity",
-   "score": 78,
+   "score": 77,
    "sponsorship": "",
    "status": "open",
    "title": "Distributed LLM Inference Engineer",
@@ -23856,7 +23887,7 @@
    "posted_at": 1788627125.063,
    "priority": false,
    "salary": "$114K \u2013 $131K \u2022 +Housing Stipend",
-   "score": 82,
+   "score": 83,
    "sponsorship": "",
    "status": "open",
    "title": "Rust Software Engineering Intern, Chip Design Tools - Summer",
@@ -24408,7 +24439,7 @@
   "ashby:2d4c1eef-2569-46e1-9924-23588d5c5e86": {
    "auth": null,
    "bucket": "intern",
-   "closed_at": null,
+   "closed_at": 1796090135.271161,
    "company": "Shield AI",
    "first_seen": 1795566197.633944,
    "loc_tier": "tx",
@@ -24432,7 +24463,7 @@
    "salary": "$35 \u2013 $75 per hour",
    "score": 63,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "2027 Summer Intern - Software Test Automation - 5796",
    "url": "https://jobs.ashbyhq.com/shield/2d4c1eef-2569-46e1-9924-23588d5c5e86",
    "via_simplify": false,
@@ -25339,6 +25370,43 @@
    "status": "open",
    "title": "Member of Technical Staff, Modeling",
    "url": "https://jobs.ashbyhq.com/cohere/3136a5a5-06fd-4c82-8b72-a43467e6b128",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
+  "ashby:31b2eb9b-4213-45f5-8fc4-2b51148460dd": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Parallel Web Systems",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "bay",
+   "locations": [
+    "Palo Alto",
+    "Palo Alto, California"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "agents",
+    "data pipelines",
+    "gcp",
+    "python",
+    "spark",
+    "sql"
+   ],
+   "missing_skills": [],
+   "origin": "Parallel Web Systems",
+   "phd": false,
+   "posted_at": 1796084139.655,
+   "priority": true,
+   "salary": "$150K \u2013 $300K \u2022 Offers Equity",
+   "score": 81,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Analytics Engineer",
+   "url": "https://jobs.ashbyhq.com/parallel/31b2eb9b-4213-45f5-8fc4-2b51148460dd",
    "via_simplify": false,
    "warnings": [],
    "yoe_min": null,
@@ -27605,7 +27673,7 @@
   "ashby:3b34eb10-25b0-4a97-bd6d-05fc90ad4981": {
    "auth": null,
    "bucket": "no_yoe",
-   "closed_at": null,
+   "closed_at": 1796090135.271161,
    "company": "OpenAI",
    "first_seen": 1792796368.2003212,
    "loc_tier": "us_pay",
@@ -27630,7 +27698,7 @@
    "salary": "$347K \u2013 $385K \u2022 Offers Equity",
    "score": 77,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "Software Engineer, Mobile Web \u2014 Dots",
    "url": "https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981",
    "via_simplify": false,
@@ -31541,7 +31609,7 @@
    "posted_at": 1787876419.018,
    "priority": false,
    "salary": "$114K \u2013 $131K \u2022 +Housing Stipend",
-   "score": 82,
+   "score": 83,
    "sponsorship": "",
    "status": "open",
    "title": "Rust Software Engineering Intern, Chip Design Tools - Winter",
@@ -32250,7 +32318,7 @@
   "ashby:52d3bc99-944f-4ed7-ae61-8ed5333fff1d": {
    "auth": null,
    "bucket": "masters",
-   "closed_at": null,
+   "closed_at": 1796090135.271161,
    "company": "Pangram Labs",
    "first_seen": 1792796368.2003212,
    "loc_tier": "us_pay",
@@ -32281,7 +32349,7 @@
    "salary": "$135K \u2013 $150K \u2022 Offers Equity",
    "score": 87,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "Machine Learning Engineer (Junior)",
    "url": "https://jobs.ashbyhq.com/pangramlabs/52d3bc99-944f-4ed7-ae61-8ed5333fff1d",
    "via_simplify": false,
@@ -33265,7 +33333,7 @@
    "posted_at": 1795392000,
    "priority": false,
    "salary": "",
-   "score": 79,
+   "score": 80,
    "sponsorship": "Other",
    "status": "open",
    "title": "Junior Software Developer",
@@ -35568,7 +35636,7 @@
    "posted_at": 1793157196.171,
    "priority": true,
    "salary": "$220K \u2013 $405K \u2022 Offers Equity",
-   "score": 78,
+   "score": 79,
    "sponsorship": "",
    "status": "open",
    "title": "Member of Technical Staff (Site Reliability Engineer, Cloud Infrastructure)",
@@ -36702,6 +36770,44 @@
    "yoe_min": null,
    "yoe_preferred": null,
    "yoe_snippet": ""
+  },
+  "ashby:649affe5-cec0-40f3-88cd-50d51ba48971": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Bland AI",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "bay",
+   "locations": [
+    "San Francisco",
+    "San Francisco, California"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "agents",
+    "backend",
+    "databases",
+    "python",
+    "rest apis",
+    "security",
+    "typescript"
+   ],
+   "missing_skills": [],
+   "origin": "Bland AI",
+   "phd": false,
+   "posted_at": 1796082756.116,
+   "priority": false,
+   "salary": "$120K \u2013 $180K \u2022 Offers Equity",
+   "score": 80,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Internal Platform Engineer",
+   "url": "https://jobs.ashbyhq.com/bland/649affe5-cec0-40f3-88cd-50d51ba48971",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": 1.0,
+   "yoe_preferred": null,
+   "yoe_snippet": "- You've shipped: You have 1+ years of professional software engineering experience, or equivalent experi"
   },
   "ashby:64e91bc4-b947-4ad0-9c84-ace029fb4cfa": {
    "auth": null,
@@ -44413,7 +44519,7 @@
    "posted_at": 1768001434.487,
    "priority": true,
    "salary": "$230K \u2013 $385K \u2022 Offers Equity",
-   "score": 80,
+   "score": 81,
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineer, Codex Enterprise",
@@ -46049,7 +46155,7 @@
    "posted_at": 1792025225.041,
    "priority": false,
    "salary": "",
-   "score": 82,
+   "score": 81,
    "sponsorship": "",
    "status": "open",
    "title": "Back-End Software Engineer (Co-op / extended internship)",
@@ -50542,7 +50648,7 @@
    "posted_at": 1781655347.564,
    "priority": false,
    "salary": "$200K \u2013 $300K \u2022 Offers Equity",
-   "score": 68,
+   "score": 69,
    "sponsorship": "",
    "status": "open",
    "title": "AI Researcher - Robot Learning",
@@ -54935,7 +55041,7 @@
    "posted_at": 1795646624.369,
    "priority": false,
    "salary": "",
-   "score": 83,
+   "score": 82,
    "sponsorship": "",
    "status": "open",
    "title": "Research Engineer, Infrastructure, RL Infra / Systems",
@@ -58489,7 +58595,7 @@
    "posted_at": 1795558672.252,
    "priority": true,
    "salary": "$347K \u2013 $445K \u2022 Offers Equity",
-   "score": 43,
+   "score": 44,
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineer, Backend \u2014 ChatGPT Voice",
@@ -61430,7 +61536,7 @@
   "ashby:df917175-f8fd-4c76-97c0-ffb90db57464": {
    "auth": null,
    "bucket": "no_yoe",
-   "closed_at": null,
+   "closed_at": 1796090135.271161,
    "company": "Liquid AI",
    "first_seen": 1795536109.2487228,
    "loc_tier": "bay",
@@ -61454,7 +61560,7 @@
    "salary": "",
    "score": 85,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "Member of Technical Staff - Post Training, Applied (Audio)",
    "url": "https://jobs.ashbyhq.com/liquid-ai/df917175-f8fd-4c76-97c0-ffb90db57464",
    "via_simplify": false,
@@ -67888,7 +67994,7 @@
   "ashby:fe95a1b5-de1a-4b7f-9637-eeddc4c31b1d": {
    "auth": null,
    "bucket": "no_yoe",
-   "closed_at": null,
+   "closed_at": 1796090135.271161,
    "company": "Persona",
    "first_seen": 1792705341.8886304,
    "loc_tier": "bay",
@@ -67908,7 +68014,7 @@
    "salary": "$100K \u2013 $110K \u2022 Offers Equity",
    "score": 44,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "Field Product Engineer",
    "url": "https://jobs.ashbyhq.com/persona/fe95a1b5-de1a-4b7f-9637-eeddc4c31b1d",
    "via_simplify": false,
@@ -69396,7 +69502,7 @@
   "eightfold:200065582": {
    "auth": null,
    "bucket": "masters",
-   "closed_at": 1795603166.057992,
+   "closed_at": null,
    "company": "Microsoft",
    "first_seen": 1794884985.934928,
    "loc_tier": "us_pay",
@@ -69423,12 +69529,12 @@
    ],
    "origin": "Microsoft",
    "phd": false,
-   "posted_at": 1794878135,
+   "posted_at": 1796079413,
    "priority": true,
    "salary": "",
    "score": 81,
    "sponsorship": "Other",
-   "status": "closed",
+   "status": "open",
    "title": "Software Engineer",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557053863",
    "via_simplify": true,
@@ -70383,7 +70489,7 @@
   "eightfold:203540": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1796090135.271161,
    "company": "Lam Research",
    "first_seen": 1792108651.1825807,
    "loc_tier": "bay",
@@ -70403,7 +70509,7 @@
    "salary": "",
    "score": 60,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "Product Engineer 1",
    "url": "https://careers.lamresearch.com/careers/job/1099555837703",
    "via_simplify": false,
@@ -71493,7 +71599,7 @@
   "firecrawl:https://www.tesla.com/careers/search/job/electrical-system-validation-engineer-body-controls-vehicle-software-289786": {
    "auth": null,
    "bucket": "no_yoe",
-   "closed_at": 1795868450.0010574,
+   "closed_at": null,
    "company": "Tesla",
    "first_seen": 1794613402.9165773,
    "loc_tier": "bay",
@@ -71516,7 +71622,7 @@
    "salary": "",
    "score": 81,
    "sponsorship": "",
-   "status": "closed",
+   "status": "open",
    "title": "Electrical System Validation Engineer, Body Controls, Vehicle Software",
    "url": "https://www.tesla.com/careers/search/job/electrical-system-validation-engineer-body-controls-vehicle-software-289786",
    "via_simplify": false,
@@ -71553,6 +71659,43 @@
    "status": "closed",
    "title": "Embedded Software Engineer, Body Controls Firmware",
    "url": "https://www.tesla.com/careers/search/job/embedded-software-engineer-body-controls-firmware--246760",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
+  "firecrawl:https://www.tesla.com/careers/search/job/forward-deployed-engineer-robotics-fleet-software--250588": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Tesla",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "tx",
+   "locations": [
+    "Texas"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "c++",
+    "linux",
+    "python",
+    "rest apis",
+    "robotics"
+   ],
+   "missing_skills": [
+    "c#"
+   ],
+   "origin": "Tesla",
+   "phd": false,
+   "posted_at": null,
+   "priority": true,
+   "salary": "",
+   "score": 67,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Forward Deployed Engineer, Robotics Fleet Software",
+   "url": "https://www.tesla.com/careers/search/job/forward-deployed-engineer-robotics-fleet-software--250588",
    "via_simplify": false,
    "warnings": [],
    "yoe_min": null,
@@ -71646,7 +71789,7 @@
   "firecrawl:https://www.tesla.com/careers/search/job/internship-distributed-systems-software-engineer-energy-engineering-winter-spring-2027-285508": {
    "auth": null,
    "bucket": "intern",
-   "closed_at": 1795868450.0010574,
+   "closed_at": null,
    "company": "Tesla",
    "first_seen": 1795566197.633944,
    "loc_tier": "bay",
@@ -71672,7 +71815,7 @@
    "salary": "",
    "score": 80,
    "sponsorship": "",
-   "status": "closed",
+   "status": "open",
    "title": "Internship, Distributed Systems Software Engineer, Energy Engineering (Winter/Spring 2027)",
    "url": "https://www.tesla.com/careers/search/job/internship-distributed-systems-software-engineer-energy-engineering-winter-spring-2027-285508",
    "via_simplify": false,
@@ -71684,7 +71827,7 @@
   "firecrawl:https://www.tesla.com/careers/search/job/internship-software-engineer-energy-engineering-winter-spring-2027-289796": {
    "auth": null,
    "bucket": "intern",
-   "closed_at": 1795868450.0010574,
+   "closed_at": null,
    "company": "Tesla",
    "first_seen": 1795566197.633944,
    "loc_tier": "bay",
@@ -71709,7 +71852,7 @@
    "salary": "",
    "score": 80,
    "sponsorship": "",
-   "status": "closed",
+   "status": "open",
    "title": "Internship, Software Engineer, Energy Engineering (Winter/Spring 2027)",
    "url": "https://www.tesla.com/careers/search/job/internship-software-engineer-energy-engineering-winter-spring-2027-289796",
    "via_simplify": false,
@@ -71721,7 +71864,7 @@
   "firecrawl:https://www.tesla.com/careers/search/job/internship-software-engineering-people-products-winter-spring-2027-284003": {
    "auth": null,
    "bucket": "intern",
-   "closed_at": 1795868450.0010574,
+   "closed_at": null,
    "company": "Tesla",
    "first_seen": 1795566197.633944,
    "loc_tier": "bay",
@@ -71748,7 +71891,7 @@
    "salary": "",
    "score": 80,
    "sponsorship": "",
-   "status": "closed",
+   "status": "open",
    "title": "Internship, Software Engineering, People Products (Winter/Spring 2027)",
    "url": "https://www.tesla.com/careers/search/job/internship-software-engineering-people-products-winter-spring-2027-284003",
    "via_simplify": false,
@@ -72245,7 +72388,7 @@
   "firecrawl:https://www.tesla.com/careers/search/job/rust-software-engineer-development-experience-283981": {
    "auth": null,
    "bucket": "no_yoe",
-   "closed_at": 1795868450.0010574,
+   "closed_at": null,
    "company": "Tesla",
    "first_seen": 1794613402.9165773,
    "loc_tier": "bay",
@@ -72268,7 +72411,7 @@
    "salary": "",
    "score": 78,
    "sponsorship": "",
-   "status": "closed",
+   "status": "open",
    "title": "Rust Software Engineer, Development Experience",
    "url": "https://www.tesla.com/careers/search/job/rust-software-engineer-development-experience-283981",
    "via_simplify": false,
@@ -74716,10 +74859,10 @@
    "loc_tier": "bay",
    "locations": [
     "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
-    "San Francisco, California, United States",
-    "Remote-Friendly US (Travel Required)",
-    "New York, New York, United States",
-    "Seattle, Washington, United States"
+    "USA",
+    "USA",
+    "USA",
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -74764,10 +74907,10 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY | Seattle, WA",
-    "San Francisco, California, United States",
-    "Remote-Friendly US (Travel Required)",
-    "New York, New York, United States",
-    "Seattle, Washington, United States"
+    "USA",
+    "USA",
+    "USA",
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -75290,7 +75433,7 @@
    "first_seen": 1791766369.8923566,
    "loc_tier": "bay",
    "locations": [
-    "San Mateo"
+    "San Mateo, CA"
    ],
    "masters": true,
    "matched_skills": [
@@ -75334,7 +75477,7 @@
    "first_seen": 1791766369.8923566,
    "loc_tier": "bay",
    "locations": [
-    "San Mateo "
+    "San Mateo, CA"
    ],
    "masters": true,
    "matched_skills": [
@@ -79829,8 +79972,8 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY",
-    "San Francisco, California, United States",
-    "New York, New York, United States"
+    "USA",
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -79877,9 +80020,9 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY | Seattle, WA",
-    "San Francisco, California, United States",
-    "New York, New York, United States",
-    "Seattle, Washington, United States"
+    "USA",
+    "USA",
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -80045,7 +80188,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -83519,7 +83662,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -83674,7 +83817,7 @@
    "loc_tier": "bay",
    "locations": [
     "New York City, NY; New York City, NY | Seattle, WA; San Francisco, CA",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -83717,7 +83860,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY | Seattle, WA",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -83876,7 +84019,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -85119,7 +85262,7 @@
    "first_seen": 1791766369.8923566,
    "loc_tier": "bay",
    "locations": [
-    "San Mateo "
+    "San Mateo, CA"
    ],
    "masters": true,
    "matched_skills": [
@@ -85459,11 +85602,11 @@
    "loc_tier": "bay",
    "locations": [
     "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",
-    "San Francisco, California, United States",
-    "Remote-Friendly US (Travel Required)",
-    "British Columbia, Canada",
-    "London, England, United Kingdom",
-    "Ontario, Canada"
+    "CAN",
+    "GBR",
+    "CAN",
+    "USA",
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -85506,11 +85649,11 @@
    "loc_tier": "bay",
    "locations": [
     "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",
-    "San Francisco, California, United States",
-    "Remote-Friendly US (Travel Required)",
-    "British Columbia, Canada",
-    "London, England, United Kingdom",
-    "Ontario, Canada"
+    "CAN",
+    "GBR",
+    "CAN",
+    "USA",
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -86044,7 +86187,7 @@
    "loc_tier": "bay",
    "locations": [
     "Remote-Friendly (Travel-Required) | San Francisco, CA | New York City, NY",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -86089,7 +86232,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | Seattle, WA",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -86346,7 +86489,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -86898,7 +87041,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY | Seattle, WA",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -87093,7 +87236,7 @@
    "first_seen": 1791766369.8923566,
    "loc_tier": "bay",
    "locations": [
-    "Pittsburgh, San Mateo "
+    "San Mateo, CA"
    ],
    "masters": true,
    "matched_skills": [
@@ -87789,7 +87932,7 @@
    "posted_at": 1790798378.0,
    "priority": false,
    "salary": "",
-   "score": 81,
+   "score": 80,
    "sponsorship": "",
    "status": "open",
    "title": "Flight Software Engineering Intern (Summer 2027)",
@@ -88069,7 +88212,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -89393,7 +89536,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -90711,7 +90854,7 @@
    "loc_tier": "bay",
    "locations": [
     "Boston, MA; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -90782,7 +90925,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY | Washington, DC",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -90822,7 +90965,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY | Washington, DC",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -90898,7 +91041,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -90940,7 +91083,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -90973,7 +91116,7 @@
   "greenhouse:5365131008": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1796090135.271161,
    "company": "Skild AI",
    "first_seen": 1791766369.8923566,
    "loc_tier": "bay",
@@ -91003,7 +91146,7 @@
    "salary": "",
    "score": 87,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "Full Stack Engineer (Frontend & Android Focus)",
    "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5365131008",
    "via_simplify": false,
@@ -91272,7 +91415,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -91313,7 +91456,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -91353,7 +91496,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -91514,10 +91657,10 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
-    "San Francisco, California, United States",
-    "New York, New York, United States",
-    "Seattle, Washington, United States",
-    "Washington, District of Columbia, United States"
+    "USA",
+    "USA",
+    "USA",
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -91643,7 +91786,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY | Seattle, WA",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -91682,7 +91825,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY | Seattle, WA",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -91749,7 +91892,7 @@
    "loc_tier": "bay",
    "locations": [
     "Bay Area, CA, United States of America",
-    "US - OR - Portland Metro - Remote"
+    "US - TX - Remote"
    ],
    "masters": false,
    "matched_skills": [
@@ -91992,7 +92135,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -92030,7 +92173,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY | Seattle, WA",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -92075,7 +92218,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY | Seattle, WA",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -92197,7 +92340,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY | Seattle, WA",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -92507,7 +92650,7 @@
    "first_seen": 1792039632.3973598,
    "loc_tier": "bay",
    "locations": [
-    "San Mateo "
+    "San Mateo, CA"
    ],
    "masters": true,
    "matched_skills": [
@@ -92739,7 +92882,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY | Seattle, WA",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -92786,7 +92929,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -92827,7 +92970,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -92914,7 +93057,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -92954,7 +93097,7 @@
    "loc_tier": "bay",
    "locations": [
     "Boston, MA; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -92993,7 +93136,7 @@
    "loc_tier": "bay",
    "locations": [
     "Remote-Friendly (Travel Required) | San Francisco, CA",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -93034,7 +93177,7 @@
    "loc_tier": "bay",
    "locations": [
     "Remote-Friendly (Travel Required) | San Francisco, CA",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -93107,7 +93250,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -93300,7 +93443,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -93346,7 +93489,7 @@
    "loc_tier": "bay",
    "locations": [
     "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": true,
    "matched_skills": [
@@ -93521,7 +93664,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -93679,7 +93822,7 @@
    "loc_tier": "bay",
    "locations": [
     "Remote-Friendly (Travel Required) | San Francisco, CA",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -93878,7 +94021,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -93961,7 +94104,7 @@
    "loc_tier": "bay",
    "locations": [
     "San Francisco, CA | New York City, NY | Seattle, WA",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -94125,7 +94268,7 @@
    "loc_tier": "bay",
    "locations": [
     "Boston, MA; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
-    "San Francisco, California, United States"
+    "USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -99645,7 +99788,7 @@
    "posted_at": 1791327411.0,
    "priority": false,
    "salary": "",
-   "score": 72,
+   "score": 71,
    "sponsorship": "",
    "status": "open",
    "title": "AI/ML PhD Intern (Summer 2027)",
@@ -100492,7 +100635,7 @@
    "posted_at": 1791338280.0,
    "priority": false,
    "salary": "",
-   "score": 72,
+   "score": 71,
    "sponsorship": "",
    "status": "open",
    "title": "AI/ML PhD Intern (Summer 2027)",
@@ -102131,7 +102274,7 @@
    "posted_at": 1790266721.0,
    "priority": false,
    "salary": "",
-   "score": 76,
+   "score": 77,
    "sponsorship": "Other",
    "status": "open",
    "title": "Software Engineer - New Grad",
@@ -102718,7 +102861,7 @@
    "posted_at": 1789410067.0,
    "priority": true,
    "salary": "",
-   "score": 79,
+   "score": 80,
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineer Intern- Engine-2027",
@@ -105479,7 +105622,7 @@
    "posted_at": 1790196215.0,
    "priority": false,
    "salary": "",
-   "score": 71,
+   "score": 72,
    "sponsorship": "Other",
    "status": "open",
    "title": "Software Engineer - New Grad",
@@ -106859,7 +107002,7 @@
    "posted_at": 1792785317.0,
    "priority": true,
    "salary": "",
-   "score": 80,
+   "score": 81,
    "sponsorship": "",
    "status": "open",
    "title": "2027 Summer Intern, MS/PhD, Software Engineer, ML Frameworks and Efficiency",
@@ -121425,6 +121568,76 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "greenhouse:8946371002": {
+   "auth": [
+    "mention",
+    "mentions sponsorship / citizenship",
+    "ITAR REQUIREMENTS: \u2022 To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee und"
+   ],
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "SpaceX",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "bay",
+   "locations": [
+    "Palo Alto, CA",
+    "Palo Alto, California, United States",
+    "New York, NY, USA"
+   ],
+   "masters": false,
+   "matched_skills": [],
+   "missing_skills": [],
+   "origin": "SpaceX",
+   "phd": false,
+   "posted_at": 1796085455.0,
+   "priority": false,
+   "salary": "",
+   "score": 32,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Fraud Analyst",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8946371002?gh_jid=8946371002",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
+  "greenhouse:8946373002": {
+   "auth": [
+    "mention",
+    "mentions sponsorship / citizenship",
+    "ITAR REQUIREMENTS: \u2022 To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee und"
+   ],
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "SpaceX",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "bay",
+   "locations": [
+    "Palo Alto, CA",
+    "Palo Alto, California, United States",
+    "New York, NY, USA"
+   ],
+   "masters": false,
+   "matched_skills": [],
+   "missing_skills": [],
+   "origin": "SpaceX",
+   "phd": false,
+   "posted_at": 1796083050.0,
+   "priority": false,
+   "salary": "",
+   "score": 35,
+   "sponsorship": "",
+   "status": "open",
+   "title": "KYC Analyst",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8946373002?gh_jid=8946373002",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": 1.0,
+   "yoe_preferred": null,
+   "yoe_snippet": "\u2022 1+ years of experience in KYC/AML, CIP/CDD, sanctions screening, or fraud oper"
+  },
   "greenhouse:8948735002": {
    "auth": [
     "mention",
@@ -122449,6 +122662,76 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "greenhouse:8955939002": {
+   "auth": [
+    "mention",
+    "mentions sponsorship / citizenship",
+    "ITAR REQUIREMENTS: \u2022 To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee und"
+   ],
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "SpaceX",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "bay",
+   "locations": [
+    "Palo Alto, California, United States",
+    "New York City, NY",
+    "New York, NY, USA"
+   ],
+   "masters": false,
+   "matched_skills": [],
+   "missing_skills": [],
+   "origin": "SpaceX",
+   "phd": false,
+   "posted_at": 1796085456.0,
+   "priority": false,
+   "salary": "",
+   "score": 32,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Fraud Analyst",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8955939002?gh_jid=8955939002",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
+  "greenhouse:8955960002": {
+   "auth": [
+    "mention",
+    "mentions sponsorship / citizenship",
+    "ITAR REQUIREMENTS: \u2022 To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee und"
+   ],
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "SpaceX",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "bay",
+   "locations": [
+    "Palo Alto, California, United States",
+    "New York City, NY",
+    "New York, NY, USA"
+   ],
+   "masters": false,
+   "matched_skills": [],
+   "missing_skills": [],
+   "origin": "SpaceX",
+   "phd": false,
+   "posted_at": 1796083051.0,
+   "priority": false,
+   "salary": "",
+   "score": 35,
+   "sponsorship": "",
+   "status": "open",
+   "title": "KYC Analyst",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8955960002?gh_jid=8955960002",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": 1.0,
+   "yoe_preferred": null,
+   "yoe_snippet": "\u2022 1+ years of experience in KYC/AML, CIP/CDD, sanctions screening, or fraud oper"
+  },
   "greenhouse:8957280002": {
    "auth": [
     "mention",
@@ -123109,7 +123392,7 @@
    "posted_at": 1795635534,
    "priority": false,
    "salary": "",
-   "score": 93,
+   "score": 94,
    "sponsorship": "Other",
    "status": "open",
    "title": "Software Engineer New Grad - Computing Platform",
@@ -123568,6 +123851,40 @@
    "yoe_min": 1.0,
    "yoe_preferred": 1.0,
    "yoe_snippet": "tion systems/IT, or an engineering discipline and 1+ years of professional experience in systems administration, Infrastructure"
+  },
+  "greenhouse:8966388002": {
+   "auth": [
+    "mention",
+    "mentions sponsorship / citizenship",
+    "ITAR REQUIREMENTS: \u2022 To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee und"
+   ],
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "SpaceX",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "bay",
+   "locations": [
+    "Palo Alto, California, United States",
+    "Memphis, TN"
+   ],
+   "masters": false,
+   "matched_skills": [],
+   "missing_skills": [],
+   "origin": "SpaceX",
+   "phd": false,
+   "posted_at": 1796088967.0,
+   "priority": false,
+   "salary": "",
+   "score": 41,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Software Engineer, Network Software & Services",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8966388002?gh_jid=8966388002",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
   },
   "ibm:125236": {
    "auth": [
@@ -124787,41 +125104,6 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
-  "ibm:143884": {
-   "auth": [
-    "mention",
-    "sponsorship not verified",
-    "IBM's feed sends only a teaser and the full posting isn't read yet: sponsorship not verified"
-   ],
-   "bucket": "no_yoe",
-   "closed_at": null,
-   "company": "IBM",
-   "first_seen": 1795836580.5153885,
-   "loc_tier": "tx",
-   "locations": [
-    "Dallas, US, United States"
-   ],
-   "masters": false,
-   "matched_skills": [
-    "frontend"
-   ],
-   "missing_skills": [],
-   "origin": "IBM",
-   "phd": false,
-   "posted_at": null,
-   "priority": true,
-   "salary": "",
-   "score": 35,
-   "sponsorship": "",
-   "status": "open",
-   "title": "Application Developer-Experience Front End",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=143884",
-   "via_simplify": false,
-   "warnings": [],
-   "yoe_min": null,
-   "yoe_preferred": null,
-   "yoe_snippet": ""
-  },
   "ibm:143920": {
    "auth": [
     "mention",
@@ -125187,41 +125469,6 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
-  "ibm:144968": {
-   "auth": [
-    "mention",
-    "sponsorship not verified",
-    "IBM's feed sends only a teaser and the full posting isn't read yet: sponsorship not verified"
-   ],
-   "bucket": "no_yoe",
-   "closed_at": null,
-   "company": "IBM",
-   "first_seen": 1795836580.5153885,
-   "loc_tier": "tx",
-   "locations": [
-    "Dallas, US, United States"
-   ],
-   "masters": false,
-   "matched_skills": [
-    "azure"
-   ],
-   "missing_skills": [],
-   "origin": "IBM",
-   "phd": false,
-   "posted_at": null,
-   "priority": true,
-   "salary": "",
-   "score": 23,
-   "sponsorship": "",
-   "status": "open",
-   "title": "Application Consultant-Azure Cloud",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=144968",
-   "via_simplify": false,
-   "warnings": [],
-   "yoe_min": null,
-   "yoe_preferred": null,
-   "yoe_snippet": ""
-  },
   "ibm:144972": {
    "auth": [
     "mention",
@@ -125229,7 +125476,7 @@
     "IBM's feed sends only a teaser and the full posting isn't read yet: sponsorship not verified"
    ],
    "bucket": "no_yoe",
-   "closed_at": 1795992777.0922747,
+   "closed_at": null,
    "company": "IBM",
    "first_seen": 1795452474.5730293,
    "loc_tier": "tx",
@@ -125246,7 +125493,7 @@
    "salary": "",
    "score": 37,
    "sponsorship": "",
-   "status": "closed",
+   "status": "open",
    "title": "Application Developer-Process Management (BPM)",
    "url": "https://careers.ibm.com/careers/JobDetail?jobId=144972",
    "via_simplify": false,
@@ -125387,41 +125634,6 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
-  "ibm:145084": {
-   "auth": [
-    "mention",
-    "sponsorship not verified",
-    "IBM's feed sends only a teaser and the full posting isn't read yet: sponsorship not verified"
-   ],
-   "bucket": "no_yoe",
-   "closed_at": null,
-   "company": "IBM",
-   "first_seen": 1795836580.5153885,
-   "loc_tier": "tx",
-   "locations": [
-    "Dallas, US, United States"
-   ],
-   "masters": false,
-   "matched_skills": [
-    "full stack"
-   ],
-   "missing_skills": [],
-   "origin": "IBM",
-   "phd": false,
-   "posted_at": null,
-   "priority": true,
-   "salary": "",
-   "score": 34,
-   "sponsorship": "",
-   "status": "open",
-   "title": "Application Developer-Red Hat Cloud FullStack",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=145084",
-   "via_simplify": false,
-   "warnings": [],
-   "yoe_min": null,
-   "yoe_preferred": null,
-   "yoe_snippet": ""
-  },
   "ibm:145086": {
    "auth": [
     "mention",
@@ -125553,39 +125765,6 @@
    "status": "closed",
    "title": "Application Developer-Azure Cloud FullStack",
    "url": "https://careers.ibm.com/careers/JobDetail?jobId=145160",
-   "via_simplify": false,
-   "warnings": [],
-   "yoe_min": null,
-   "yoe_preferred": null,
-   "yoe_snippet": ""
-  },
-  "ibm:145167": {
-   "auth": [
-    "mention",
-    "sponsorship not verified",
-    "IBM's feed sends only a teaser and the full posting isn't read yet: sponsorship not verified"
-   ],
-   "bucket": "no_yoe",
-   "closed_at": null,
-   "company": "IBM",
-   "first_seen": 1795836580.5153885,
-   "loc_tier": "bay",
-   "locations": [
-    "San Francisco, US, United States"
-   ],
-   "masters": false,
-   "matched_skills": [],
-   "missing_skills": [],
-   "origin": "IBM",
-   "phd": false,
-   "posted_at": null,
-   "priority": true,
-   "salary": "",
-   "score": 29,
-   "sponsorship": "",
-   "status": "open",
-   "title": "Application Consultant-Red Hat Cloud",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=145167",
    "via_simplify": false,
    "warnings": [],
    "yoe_min": null,
@@ -129702,7 +129881,7 @@
    "posted_at": 1793052658.216,
    "priority": false,
    "salary": "",
-   "score": 68,
+   "score": 67,
    "sponsorship": "",
    "status": "open",
    "title": "Robotics Intern, World Foundation Models",
@@ -131296,7 +131475,7 @@
    "posted_at": 1790520553.382,
    "priority": false,
    "salary": "$40\u2013$60",
-   "score": 65,
+   "score": 64,
    "sponsorship": "",
    "status": "open",
    "title": "Robotics Research, Humanoid Manipulation Intern (Spring 2027) | PhD",
@@ -131335,7 +131514,7 @@
    "posted_at": 1788287334.868,
    "priority": false,
    "salary": "$25\u2013$33",
-   "score": 77,
+   "score": 76,
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineering Intern (Modeling & Simulation) - Spring/Summer 2027",
@@ -133713,7 +133892,7 @@
   "lever:9bab7461-bf18-476c-93e8-d391d7f1b9f4": {
    "auth": null,
    "bucket": "no_yoe",
-   "closed_at": null,
+   "closed_at": 1796090135.271161,
    "company": "Analytic Partners",
    "first_seen": 1795532759.2137737,
    "loc_tier": "tx",
@@ -133737,7 +133916,7 @@
    "salary": "",
    "score": 67,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "Support Business Analyst",
    "url": "https://jobs.lever.co/analyticpartners/9bab7461-bf18-476c-93e8-d391d7f1b9f4",
    "via_simplify": false,
@@ -135722,7 +135901,7 @@
    "posted_at": 1788208899.879,
    "priority": true,
    "salary": "$137,000\u2013$207,000",
-   "score": 78,
+   "score": 79,
    "sponsorship": "",
    "status": "open",
    "title": "Embedded Software Engineer",
@@ -147368,7 +147547,7 @@
   "oracle:792871": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1796090135.271161,
    "company": "Albertsons",
    "first_seen": 1794457916.4161925,
    "loc_tier": "ca",
@@ -147387,7 +147566,7 @@
    "salary": "",
    "score": 29,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "Front End Entry Level",
    "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/792871",
    "via_simplify": false,
@@ -153101,6 +153280,68 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "oracle:798679": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Albertsons",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "bay",
+   "locations": [
+    "Fremont, CA, United States"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "frontend"
+   ],
+   "missing_skills": [],
+   "origin": "Albertsons",
+   "phd": false,
+   "posted_at": 1796083200.0,
+   "priority": false,
+   "salary": "",
+   "score": 33,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Front End Entry Level",
+   "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/798679",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
+  "oracle:798690": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Albertsons",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "ca",
+   "locations": [
+    "Rancho Mirage, CA, United States"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "frontend"
+   ],
+   "missing_skills": [],
+   "origin": "Albertsons",
+   "phd": false,
+   "posted_at": 1796083200.0,
+   "priority": false,
+   "salary": "",
+   "score": 29,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Front End Entry Level",
+   "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/798690",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "oracle:85560": {
    "auth": null,
    "bucket": "masters",
@@ -154826,7 +155067,7 @@
    "posted_at": 1795217778,
    "priority": false,
    "salary": "",
-   "score": 40,
+   "score": 41,
    "sponsorship": "Other",
    "status": "open",
    "title": "Research Engineer",
@@ -157850,7 +158091,7 @@
    "posted_at": 1793865113,
    "priority": false,
    "salary": "",
-   "score": 68,
+   "score": 69,
    "sponsorship": "Other",
    "status": "open",
    "title": "IT Reporting Analyst 1 - Reports & Labels",
@@ -160433,6 +160674,35 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "simplify:926eb7dd-2e96-43cb-ba4e-8098af3f4cc6": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Tenaska",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "tx",
+   "locations": [
+    "Irving, TX"
+   ],
+   "masters": false,
+   "matched_skills": [],
+   "missing_skills": [],
+   "origin": "Simplify New-Grad feed",
+   "phd": false,
+   "posted_at": 1796081842,
+   "priority": false,
+   "salary": "",
+   "score": 28,
+   "sponsorship": "Other",
+   "status": "open",
+   "title": "Settlement Reporting Analyst",
+   "url": "https://recruiting.ultipro.com/TEN1001TEINC/JobBoard/52989607-07f5-4be5-b6f7-1878fa879db5/OpportunityDetail?opportunityId=24d0c5e7-1915-4583-a00f-18ff44456330",
+   "via_simplify": true,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "simplify:93572b64-6a28-439a-89d6-02456d96879f": {
    "auth": null,
    "bucket": "grad",
@@ -160558,7 +160828,7 @@
    "posted_at": 1795132800,
    "priority": false,
    "salary": "",
-   "score": 81,
+   "score": 82,
    "sponsorship": "Other",
    "status": "open",
    "title": "Data Analyst - Operations Analysis & Performance",
@@ -160630,7 +160900,7 @@
   "simplify:970648e9-32d7-433b-b59d-9fba60e4eacf": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1796090135.271161,
    "company": "UCSF",
    "first_seen": 1795532759.2137737,
    "loc_tier": "bay",
@@ -160647,7 +160917,7 @@
    "salary": "",
    "score": 45,
    "sponsorship": "Other",
-   "status": "open",
+   "status": "closed",
    "title": "Research Data Analyst 1",
    "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7278",
    "via_simplify": true,
@@ -160706,7 +160976,7 @@
   "simplify:974e9408-ad44-4c67-b4b8-07978d66b732": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1796090135.271161,
    "company": "Sheetz",
    "first_seen": 1795532759.2137737,
    "loc_tier": "us_grad",
@@ -160726,7 +160996,7 @@
    "salary": "",
    "score": 47,
    "sponsorship": "Other",
-   "status": "open",
+   "status": "closed",
    "title": "Energy Analyst 1",
    "url": "https://jobs.sheetz.com/jobs/79862?icims=1&lang=en-us",
    "via_simplify": true,
@@ -161408,6 +161678,37 @@
    "status": "open",
    "title": "Data Analyst 1",
    "url": "https://tulane-ibqejb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2296",
+   "via_simplify": true,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
+  "simplify:a5b0c457-adcc-42d8-8b16-785d591a20d3": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "VAST Data",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "us_grad",
+   "locations": [
+    "Raleigh, NC"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "spark"
+   ],
+   "missing_skills": [],
+   "origin": "Simplify New-Grad feed",
+   "phd": false,
+   "posted_at": 1796083326,
+   "priority": true,
+   "salary": "",
+   "score": 38,
+   "sponsorship": "Other",
+   "status": "open",
+   "title": "Software Engineer New Grad",
+   "url": "https://www.comeet.com/jobs/vastdata/43.001/top-graduate-software-engineer----v-force---rtp/F1.261",
    "via_simplify": true,
    "warnings": [],
    "yoe_min": null,
@@ -162256,6 +162557,35 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "simplify:b4349e33-b12e-4057-8473-34b53b9b10d3": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Investure",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "us_grad",
+   "locations": [
+    "Charlottesville, VA"
+   ],
+   "masters": false,
+   "matched_skills": [],
+   "missing_skills": [],
+   "origin": "Simplify New-Grad feed",
+   "phd": false,
+   "posted_at": 1796083381,
+   "priority": false,
+   "salary": "",
+   "score": 40,
+   "sponsorship": "Other",
+   "status": "open",
+   "title": "Software Engineer - Generalist",
+   "url": "https://investure.bamboohr.com/careers/85/",
+   "via_simplify": true,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "simplify:b65e240a-f399-4061-8610-406adb24d562": {
    "auth": null,
    "bucket": "grad",
@@ -162539,7 +162869,7 @@
   "simplify:b9a9ef3f-b90a-467e-8fdb-3a2eedd155ab": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1796090135.271161,
    "company": "Intercontinental Exchange",
    "first_seen": 1796076311.7289977,
    "loc_tier": "us_grad",
@@ -162571,7 +162901,7 @@
    "salary": "",
    "score": 82,
    "sponsorship": "Other",
-   "status": "open",
+   "status": "closed",
    "title": "Associate Software Developer",
    "url": "https://careers-ice.icims.com/jobs/14039/job?mobile=true&needsRedirect=false",
    "via_simplify": true,
@@ -162758,7 +163088,7 @@
    "posted_at": 1791603636,
    "priority": false,
    "salary": "",
-   "score": 87,
+   "score": 86,
    "sponsorship": "Other",
    "status": "open",
    "title": "Founding Software Engineer",
@@ -164610,7 +164940,7 @@
   "simplify:ea459d56-dfe3-4724-b223-3585d6921435": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1796090135.271161,
    "company": "Waste Management",
    "first_seen": 1795532759.2137737,
    "loc_tier": "us_grad",
@@ -164627,7 +164957,7 @@
    "salary": "",
    "score": 29,
    "sponsorship": "Other",
-   "status": "open",
+   "status": "closed",
    "title": "Analyst 1 \u2013 Business Intelligence",
    "url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2355959",
    "via_simplify": true,
@@ -170156,6 +170486,48 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "smartrecruiters:744000164417609": {
+   "auth": null,
+   "bucket": "intern",
+   "closed_at": null,
+   "company": "Solidigm",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "bay",
+   "locations": [
+    "San Jose, CA, US"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "agents",
+    "algorithms",
+    "c",
+    "c++",
+    "deep learning",
+    "embedded",
+    "fine-tuning",
+    "jax",
+    "llm",
+    "machine learning",
+    "optimization",
+    "python"
+   ],
+   "missing_skills": [],
+   "origin": "Solidigm",
+   "phd": false,
+   "posted_at": 1796082644.033,
+   "priority": true,
+   "salary": "",
+   "score": 84,
+   "sponsorship": "",
+   "status": "open",
+   "title": "AI Software Engineer Intern",
+   "url": "https://jobs.smartrecruiters.com/Solidigm/744000164417609-ai-software-engineer-intern",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "smartrecruiters:78366121": {
    "auth": [
     "mention",
@@ -171850,6 +172222,44 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "successfactors:1402258400": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Super Micro Computer",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "bay",
+   "locations": [
+    "San Jose, California, United States"
+   ],
+   "masters": true,
+   "matched_skills": [
+    "c",
+    "c++",
+    "embedded",
+    "linux",
+    "networking",
+    "systems programming"
+   ],
+   "missing_skills": [],
+   "origin": "Super Micro Computer",
+   "phd": false,
+   "posted_at": null,
+   "priority": false,
+   "salary": "",
+   "score": 78,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Firmware Engineer",
+   "url": "https://jobs.supermicro.com/job/San-Jose-Firmware-Engineer-Cali/1402258400/",
+   "via_simplify": false,
+   "warnings": [
+    "senior-leaning wording"
+   ],
+   "yoe_min": 1.0,
+   "yoe_preferred": 1.0,
+   "yoe_snippet": "\u2022 Minimum 1+ years of experience in Linux programming."
+  },
   "successfactors:1409576100": {
    "auth": null,
    "bucket": "no_yoe",
@@ -172084,7 +172494,7 @@
    "posted_at": null,
    "priority": false,
    "salary": "",
-   "score": 75,
+   "score": 76,
    "sponsorship": "",
    "status": "open",
    "title": "Trading Desk Full Stack Developer",
@@ -172220,7 +172630,7 @@
   "successfactors:1430350500": {
    "auth": null,
    "bucket": "masters",
-   "closed_at": 1795180362.71379,
+   "closed_at": null,
    "company": "Super Micro Computer",
    "first_seen": 1795084758.3567533,
    "loc_tier": "bay",
@@ -172252,7 +172662,7 @@
    "salary": "",
    "score": 85,
    "sponsorship": "Other",
-   "status": "closed",
+   "status": "open",
    "title": "Software Engineer",
    "url": "https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1430350500/",
    "via_simplify": true,
@@ -173444,7 +173854,7 @@
    "posted_at": 1794902400.0,
    "priority": false,
    "salary": "",
-   "score": 69,
+   "score": 70,
    "sponsorship": "",
    "status": "open",
    "title": "Payments & Commercial Abuse Analyst",
@@ -177732,6 +178142,37 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "workday:blackstone:46429": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Blackstone",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "us_pay",
+   "locations": [
+    "Miami"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "data pipelines"
+   ],
+   "missing_skills": [],
+   "origin": "Blackstone",
+   "phd": false,
+   "posted_at": 1796025600.0,
+   "priority": false,
+   "salary": "",
+   "score": 26,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Blackstone Finance - Analyst",
+   "url": "https://blackstone.wd1.myworkdayjobs.com/BX_External_Site/job/Miami/Blackstone-Finance---Analyst_46429",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": 1.0,
+   "yoe_preferred": null,
+   "yoe_snippet": "\u2022 Minimum of 1 year of experience in job offered or related occupations required."
+  },
   "workday:bloomberg:142068": {
    "auth": null,
    "bucket": "grad",
@@ -179269,10 +179710,43 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "workday:cat:R0000407118": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Caterpillar",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "tx",
+   "locations": [
+    "Irving, Texas"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "embedded",
+    "perception",
+    "robotics"
+   ],
+   "missing_skills": [],
+   "origin": "Caterpillar",
+   "phd": false,
+   "posted_at": 1796025600.0,
+   "priority": false,
+   "salary": "",
+   "score": 64,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Autonomy Systems Engineer",
+   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Autonomy-Systems-Engineer_R0000407118",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "workday:cccis:0014859": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1796090135.271161,
    "company": "CCC Intelligent Solutions",
    "first_seen": 1795532759.2137737,
    "loc_tier": "us_grad",
@@ -179294,7 +179768,7 @@
    "salary": "",
    "score": 72,
    "sponsorship": "Other",
-   "status": "open",
+   "status": "closed",
    "title": "Financial Intelligence Analyst - Financial Intelligence",
    "url": "https://cccis.wd1.myworkdayjobs.com/broadbean_external/job/Chicago-Green-St-IL/Financial-Intelligence-Analyst_0014859",
    "via_simplify": true,
@@ -180494,7 +180968,7 @@
    "posted_at": 1794470400.0,
    "priority": false,
    "salary": "",
-   "score": 79,
+   "score": 80,
    "sponsorship": "",
    "status": "open",
    "title": "AI Infrastructure Technical Systems Engineer Hybrid",
@@ -182653,6 +183127,50 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "workday:crowdstrike:R30948": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Crowdstrike",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "remote_us",
+   "locations": [
+    "USA - Remote"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "a/b testing",
+    "agents",
+    "aws",
+    "ci/cd",
+    "data pipelines",
+    "databases",
+    "distributed systems",
+    "evaluation",
+    "frontend",
+    "full stack",
+    "llm",
+    "python"
+   ],
+   "missing_skills": [],
+   "origin": "Crowdstrike",
+   "phd": false,
+   "posted_at": 1796025600.0,
+   "priority": false,
+   "salary": "",
+   "score": 67,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Professional-Services-Technical-Operations-Engineer--Agentic-AI--Remote-_R30948",
+   "via_simplify": false,
+   "warnings": [
+    "senior-leaning wording"
+   ],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "workday:crowdstrike:R30953": {
    "auth": [
     "mention",
@@ -182691,7 +183209,7 @@
    "score": 69,
    "sponsorship": "",
    "status": "open",
-   "title": "CrowdStrike Platform Resident Consultant (Onsite- San Luis Obispo)",
+   "title": "CrowdStrike Platform Resident Consultant",
    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/CrowdStrike-Platform-Resident-Consultant--Onsite--San-Luis-Obispo-_R30953",
    "via_simplify": false,
    "warnings": [
@@ -182700,6 +183218,41 @@
    "yoe_min": 5.0,
    "yoe_preferred": null,
    "yoe_snippet": "\u2022 5+ years of experience with relevant security applications, which could includ"
+  },
+  "workday:crowdstrike:R31150": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Crowdstrike",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "remote_us",
+   "locations": [
+    "USA - Remote"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "a/b testing",
+    "distributed systems",
+    "linux",
+    "security",
+    "systems programming"
+   ],
+   "missing_skills": [],
+   "origin": "Crowdstrike",
+   "phd": false,
+   "posted_at": 1796025600.0,
+   "priority": false,
+   "salary": "",
+   "score": 64,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Intrusion Analyst (Remote)",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Intrusion-Analyst--Remote-_R31150-1",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
   },
   "workday:crowe:R": {
    "auth": null,
@@ -182813,7 +183366,7 @@
    "posted_at": 1791529200.0,
    "priority": false,
    "salary": "",
-   "score": 72,
+   "score": 71,
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineering Intern",
@@ -183202,6 +183755,35 @@
    "yoe_min": 0.0,
    "yoe_preferred": null,
    "yoe_snippet": "\u2022 0-1 year of relevant experience."
+  },
+  "workday:drivetime:R16755": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "DriveTime",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "us_grad",
+   "locations": [
+    "Tempe, AZ"
+   ],
+   "masters": false,
+   "matched_skills": [],
+   "missing_skills": [],
+   "origin": "Simplify New-Grad feed",
+   "phd": false,
+   "posted_at": 1795996800,
+   "priority": false,
+   "salary": "",
+   "score": 48,
+   "sponsorship": "Other",
+   "status": "open",
+   "title": "Data Scientist",
+   "url": "https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Data-Scientist_R16755-1",
+   "via_simplify": true,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
   },
   "workday:earlywarning:REQ2026933": {
    "auth": [
@@ -185514,6 +186096,35 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "workday:globalhr:01891149": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "RTX",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "us_grad",
+   "locations": [
+    "Cedar Rapids, IA"
+   ],
+   "masters": false,
+   "matched_skills": [],
+   "missing_skills": [],
+   "origin": "Simplify New-Grad feed",
+   "phd": false,
+   "posted_at": 1795996800,
+   "priority": false,
+   "salary": "",
+   "score": 48,
+   "sponsorship": "Other",
+   "status": "open",
+   "title": "Software Engineer 1",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Software-Engineer-I--Onsite-_01891149",
+   "via_simplify": true,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "workday:globusmedical:JR106494": {
    "auth": null,
    "bucket": "no_yoe",
@@ -185849,6 +186460,50 @@
    "warnings": [
     "senior-leaning wording"
    ],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
+  "workday:hitachi:R0152522": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Hitachi Energy",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "bay",
+   "locations": [
+    "Santa Clara, California, United States"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "agents",
+    "algorithms",
+    "c",
+    "c++",
+    "cuda",
+    "distributed systems",
+    "distributed training",
+    "evaluation",
+    "full stack",
+    "gpu",
+    "kubernetes",
+    "llm"
+   ],
+   "missing_skills": [
+    "tensorrt"
+   ],
+   "origin": "Hitachi Energy",
+   "phd": true,
+   "posted_at": 1796025600.0,
+   "priority": false,
+   "salary": "",
+   "score": 83,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Research Scientist, AI Infrastructure and Compute Systems",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Santa-Clara-California-United-States/Research-Scientist--AI-Infrastructure-and-Compute-Systems_R0152522",
+   "via_simplify": false,
+   "warnings": [],
    "yoe_min": null,
    "yoe_preferred": null,
    "yoe_snippet": ""
@@ -186971,7 +187626,7 @@
   "workday:homedepot:REQ198509": {
    "auth": null,
    "bucket": "masters",
-   "closed_at": null,
+   "closed_at": 1796090135.271161,
    "company": "The Home Depot",
    "first_seen": 1795836580.5153885,
    "loc_tier": "us_grad",
@@ -186998,7 +187653,7 @@
    "salary": "",
    "score": 86,
    "sponsorship": "Other",
-   "status": "open",
+   "status": "closed",
    "title": "Associate Data Scientist - Delivery Data Science",
    "url": "https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Associate-Data-Scientist---Delivery-Data-Science_Req198509",
    "via_simplify": true,
@@ -189704,7 +190359,7 @@
    "posted_at": 1792738800.0,
    "priority": true,
    "salary": "",
-   "score": 75,
+   "score": 74,
    "sponsorship": "",
    "status": "open",
    "title": "AI Hardware Engineering Intern",
@@ -190669,7 +191324,7 @@
   "workday:kbr:R2129634": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1796090135.271161,
    "company": "KBR",
    "first_seen": 1795836580.5153885,
    "loc_tier": "us_grad",
@@ -190686,7 +191341,7 @@
    "salary": "",
    "score": 48,
    "sponsorship": "Other",
-   "status": "open",
+   "status": "closed",
    "title": "Junior Army Fires Modeling and Simulation Developer",
    "url": "https://kbr.wd5.myworkdayjobs.com/KBR_Careers/job/Fort-Belvoir-Virginia/Entry-Level--Junior-Army-Fires-Modeling-and-Simulation-Developer_R2129634",
    "via_simplify": true,
@@ -191841,7 +192496,7 @@
    "posted_at": 1793257200.0,
    "priority": false,
    "salary": "",
-   "score": 79,
+   "score": 80,
    "sponsorship": "Other",
    "status": "open",
    "title": "System Software Engineer - Distributed Computing",
@@ -192854,11 +193509,11 @@
    "priority": true,
    "salary": "",
    "score": 87,
-   "sponsorship": "Other",
+   "sponsorship": "",
    "status": "open",
    "title": "Software/Firmware Engineer - Early Career",
    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933",
-   "via_simplify": true,
+   "via_simplify": false,
    "warnings": [],
    "yoe_min": 0.0,
    "yoe_preferred": null,
@@ -193910,6 +194565,35 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "workday:ms:JR047137": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Morgan Stanley",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "bay",
+   "locations": [
+    "Palo Alto, California, United States of America"
+   ],
+   "masters": false,
+   "matched_skills": [],
+   "missing_skills": [],
+   "origin": "Morgan Stanley",
+   "phd": false,
+   "posted_at": 1796025600.0,
+   "priority": false,
+   "salary": "",
+   "score": 30,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Registered Client Relationship Analyst",
+   "url": "https://ms.wd5.myworkdayjobs.com/External/job/Palo-Alto-California-United-States-of-America/Registered-Client-Relationship-Analyst_JR047137",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "workday:msk:103606": {
    "auth": null,
    "bucket": "no_yoe",
@@ -194552,7 +195236,7 @@
   "workday:ncr:R0159033": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1796090135.271161,
    "company": "NCR Voyix",
    "first_seen": 1795047641.792811,
    "loc_tier": "us_grad",
@@ -194582,7 +195266,7 @@
    "salary": "",
    "score": 78,
    "sponsorship": "Other",
-   "status": "open",
+   "status": "closed",
    "title": "Software Engineer 1",
    "url": "https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer---NCR-Voyix-for-Department-and-Specialty-Retail_R0159033",
    "via_simplify": true,
@@ -197395,52 +198079,6 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
-  "workday:paloaltonetworks:JR": {
-   "auth": [
-    "mention",
-    "mentions sponsorship / citizenship",
-    "Is role eligible for Immigration Sponsorship?: Yes"
-   ],
-   "bucket": "no_yoe",
-   "closed_at": null,
-   "company": "Palo Alto Networks",
-   "first_seen": 1791233512.506559,
-   "loc_tier": "bay",
-   "locations": [
-    "Santa Clara, United States of America"
-   ],
-   "masters": true,
-   "matched_skills": [
-    "agents",
-    "c",
-    "c++",
-    "distributed training",
-    "docker",
-    "evaluation",
-    "fine-tuning",
-    "inference optimization",
-    "java",
-    "llm",
-    "machine learning",
-    "mlops"
-   ],
-   "missing_skills": [],
-   "origin": "Palo Alto Networks",
-   "phd": false,
-   "posted_at": 1795593600.0,
-   "priority": false,
-   "salary": "",
-   "score": 87,
-   "sponsorship": "",
-   "status": "open",
-   "title": "Machine Learning Engineer \u2013 AI (Cybersecurity LLM Post-Training, Evals, and Environments)",
-   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Santa-Clara-United-States-of-America/Machine-Learning-Engineer---AI--Cybersecurity-LLM-Post-Training--Evals--and-Environments-_JR-025200",
-   "via_simplify": false,
-   "warnings": [],
-   "yoe_min": null,
-   "yoe_preferred": null,
-   "yoe_snippet": ""
-  },
   "workday:peak6group:JR105158": {
    "auth": null,
    "bucket": "no_yoe",
@@ -198762,41 +199400,41 @@
    "first_seen": 1793859709.2118042,
    "loc_tier": "tx",
    "locations": [
-    "Cypress Waters, Texas",
+    "Dallas, TX",
     "Detroit, MI"
    ],
    "masters": false,
    "matched_skills": [
-    "aws",
+    "agents",
     "backend",
-    "ci/cd",
     "docker",
-    "frontend",
-    "full stack",
-    "git",
-    "kubernetes",
+    "javascript",
+    "machine learning",
     "node.js",
-    "react",
-    "rest apis"
+    "rest apis",
+    "system design",
+    "typescript"
    ],
    "missing_skills": [
     "graphql"
    ],
    "origin": "Rocket Mortgage",
    "phd": false,
-   "posted_at": 1793952000.0,
+   "posted_at": 1793692800.0,
    "priority": false,
    "salary": "",
-   "score": 78,
+   "score": 76,
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineer I",
-   "url": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083975",
+   "url": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083895",
    "via_simplify": false,
-   "warnings": [],
-   "yoe_min": 1.0,
+   "warnings": [
+    "asks 2+ yrs"
+   ],
+   "yoe_min": 2.0,
    "yoe_preferred": null,
-   "yoe_snippet": "\u2022 1\u20133 years of professional experience in software development."
+   "yoe_snippet": "\u2022 2+ years of professional software development experience post-graduation"
   },
   "workday:r1rcm:R260000007542": {
    "auth": [
@@ -199616,7 +200254,7 @@
    "posted_at": 1792047600.0,
    "priority": true,
    "salary": "",
-   "score": 86,
+   "score": 87,
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineering SMTS / LMTS - AI Core (REMOTE)",
@@ -199904,7 +200542,7 @@
    "posted_at": 1793170800.0,
    "priority": true,
    "salary": "",
-   "score": 83,
+   "score": 84,
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineering, SMTS - Qualified",
@@ -200113,35 +200751,32 @@
   },
   "workday:sbdinc:REQ": {
    "auth": null,
-   "bucket": "grad",
+   "bucket": "no_yoe",
    "closed_at": null,
    "company": "Stanley Black & Decker",
    "first_seen": 1795782769.1781356,
-   "loc_tier": "remote_us",
+   "loc_tier": "us_pay",
    "locations": [
-    "Georgia USA - Remote",
-    "Atlanta, GA, United States"
+    "New Britain, CT, United States"
    ],
    "masters": false,
    "matched_skills": [],
    "missing_skills": [],
    "origin": "Stanley Black & Decker",
    "phd": false,
-   "posted_at": 1795593600.0,
+   "posted_at": 1795161600.0,
    "priority": false,
    "salary": "",
-   "score": 32,
+   "score": 27,
    "sponsorship": "Other",
    "status": "open",
-   "title": "Content & Experience Analyst",
-   "url": "https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Georgia-USA---Remote/Content---Experience-Analyst_REQ-1000053029",
+   "title": "Trade Compliance Analyst",
+   "url": "https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/New-Britain-CT-United-States/Trade-Compliance-Analyst_REQ-1000053771",
    "via_simplify": true,
-   "warnings": [
-    "asks 2+ yrs"
-   ],
-   "yoe_min": 2.0,
+   "warnings": [],
+   "yoe_min": 1.0,
    "yoe_preferred": null,
-   "yoe_snippet": "\u2022 2-3 years relevant experience in Sales, Marketing or Ecommerce"
+   "yoe_snippet": "\u2022 1-3 years of experience in international trade/customs environment required."
   },
   "workday:sbdinc:REQ-1000050683": {
    "auth": null,
@@ -201057,6 +201692,43 @@
    "yoe_preferred": null,
    "yoe_snippet": "\u2022 0+ years of work experience."
   },
+  "workday:stryker:R577959": {
+   "auth": [
+    "mention",
+    "mentions sponsorship / citizenship",
+    "\u2022 Provide brokers with accurate and timely information required for customs entry processing and import clearance."
+   ],
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Stryker",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "tx",
+   "locations": [
+    "Houston, Texas",
+    "Chicago, Illinois",
+    "Atlanta, Georgia",
+    "Miami, Florida",
+    "New York, New York"
+   ],
+   "masters": false,
+   "matched_skills": [],
+   "missing_skills": [],
+   "origin": "Stryker",
+   "phd": false,
+   "posted_at": 1796025600.0,
+   "priority": false,
+   "salary": "",
+   "score": 26,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Import/Export Analyst (Remote)",
+   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Chicago-Illinois/Import-Export-Analyst--Remote-_R577959",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": 1.0,
+   "yoe_snippet": "\u2022 Minimum 1 year of experience in import/export operations, customs brokerage, trade c"
+  },
   "workday:symbotic:R7014": {
    "auth": null,
    "bucket": "no_yoe",
@@ -201712,6 +202384,35 @@
    "yoe_min": null,
    "yoe_preferred": 2.0,
    "yoe_snippet": "Experience: 2 years required/ 4 years preferred"
+  },
+  "workday:thinkbrg:JR101279": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "BRG",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "us_grad",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "masters": false,
+   "matched_skills": [],
+   "missing_skills": [],
+   "origin": "Simplify New-Grad feed",
+   "phd": false,
+   "posted_at": 1795996800,
+   "priority": false,
+   "salary": "",
+   "score": 48,
+   "sponsorship": "Other",
+   "status": "open",
+   "title": "Junior Software Engineer",
+   "url": "https://thinkbrg.wd5.myworkdayjobs.com/en-US/BRG_External_Career_Site/job/Chicago-IL/Junior-Software-Engineer_JR101279",
+   "via_simplify": true,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
   },
   "workday:thomsonreuters:JREQ204694": {
    "auth": null,
@@ -205350,6 +206051,35 @@
    "title": "Audio AI Engineer",
    "url": "https://zoom.wd5.myworkdayjobs.com/Zoom/job/San-Jose-CA/Audio-AI-Engineer_R19753-1",
    "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
+  "workday:zoom:R19823": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Zoom",
+   "first_seen": 1796090135.271161,
+   "loc_tier": "us_grad",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "masters": false,
+   "matched_skills": [],
+   "missing_skills": [],
+   "origin": "Simplify New-Grad feed",
+   "phd": false,
+   "posted_at": 1793232000,
+   "priority": false,
+   "salary": "",
+   "score": 48,
+   "sponsorship": "Other",
+   "status": "open",
+   "title": "AI Engineer",
+   "url": "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1",
+   "via_simplify": true,
    "warnings": [],
    "yoe_min": null,
    "yoe_preferred": null,
