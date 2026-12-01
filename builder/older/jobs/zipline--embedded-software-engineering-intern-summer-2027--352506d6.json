@@ -1,0 +1,227 @@
+{
+ "job_id": "zipline--embedded-software-engineering-intern-summer-2027--352506d6",
+ "date_folder": "older",
+ "key": "greenhouse:7978843003",
+ "company": "Zipline",
+ "title": "Embedded Software Engineering Intern (Summer 2027)",
+ "url": "https://www.zipline.com/open-roles/7978843003?gh_jid=7978843003",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "South San Francisco, California, USA",
+  "South San Francisco, California, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c",
+  "c++",
+  "embedded",
+  "linux",
+  "perception",
+  "python",
+  "rest apis",
+  "rust",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-26T23:46:25Z",
+ "first_seen": "2026-12-01T21:38:32Z",
+ "job_description": "About Zipline\n\nZipline is the world’s largest and most experienced drone delivery service. We are on a mission to serve all humans equally by ensuring access to food, medicine and essential goods anytime, anywhere. We design, build, and operate the world’s largest autonomous logistics system, delivering critical supplies quickly and reliably. Today, Zipline operates on four continents, makes a delivery somewhere in the world every 30 seconds, and has completed millions of deliveries to date, including blood, vaccines, medical supplies, food, and retail products.\n\nOur customers include the world’s largest and most prominent healthcare systems, governments, retailers, restaurants and global businesses who rely on us to save lives, reduce emissions, increase economic opportunity, and provide delivery from point A to point B as fast as possible. The drone is only 15% of what we’ve built to enable seamless, reliable, global operations.\n\nOur system strengthens supply chains, reduces congestion, and gives people time back. With more than 140 million commercial autonomous miles safely flown, Zipline is redefining access to healthcare, consumer products, and food across the globe.\n\nWe operate at a global scale and are looking for practical problem solvers who thrive on real-world challenges and rapid growth. Our team is motivated by building systems that have a direct, meaningful impact on people’s lives and by scaling the future of logistics. We are seeking people who sculpt from first principles, enjoy facing adversity, and can do the impossible at record breaking speeds.\n\nAbout The Embedded Team\n\nZipline designs and operates the world’s largest drone delivery service providing access to critical medical supplies. Leading the way in drone delivery often means exceeding the capabilities of what’s available off the shelf, and as a result we need to engineer the majority of our system in-house. Doubling down on the reliability of our systems by writing embedded applications and drivers close to the hardware is a critical path to delivering to people whose lives will be meaningfully affected by smarter, more equitable access!\n\nWe trust our team, so we’ll trust you. We’ll help you (and you’ll help us) find an area of technical ownership that you can dive deep into to define system requirements, develop creative and simple solutions, and prove with testing and data that your system meets the rigors and edge-cases of real-world deployment. We are a team that is constantly learning to improve our systems, and ourselves, and we can’t wait for you to join us!\n\nAmong our current challenges:\n\n• Design and develop a software platform for the new P2 Zip and the world’s cutest Droid delivery and dock system\n\n• Scale our flight and distribution center software to allow upwards exponentially more deliveries per day\n\n• Prototype, test, and refine next generation flight and ground systems working alongside our mechanical and electrical engineering teams\n\n• Develop safe software architecture that will be deployed across the world\n\n• Develop perception solutions for any weather and any real world environment\n\n• Achieve safety and reliability goals beyond the current state of the art\n\nThe Role\n\nDo you love tinkering with mechanical and electrical devices and watching your code come to life? Does writing safety-critical low-level software intrigue you? Do you see your projects through from start to finish, regardless of what you’re working on?\n\nZipline is looking for interns to join our Embedded Systems team to advance our autonomous aircraft and ground systems. In this role, you will work alongside cross-functional partners to develop solutions to some of our trickiest problems.\n\nA lot goes into flying vital supplies autonomously, but doing so reliably and at scale is an even bigger challenge. From deploying embedded software to devices across the world, fault response and handling, launching & landing, all the way to integration with our customer’s physical & software systems, you will work with and learn from not only some of the most impressive embedded engineers in the field, but from a huge variety of our amazing Zipline team!\n\nWhat You'll Do\n\n• Embedded interns own a variety of big problems integral to our system! Examples of previous projects included:\n\n• Building an RF radio test setup to validate antenna performance of the flight compute at the production end-of-line. Responsibilities include owning the entire system—from RF signal injection, testing, and validation, to developing manufacturing software test suites, integrating with Hardware-in-the-Loop (HIL), and leveraging simulation to model and measure worst-case scenarios.\n\n• Develop firmware for a real-time coprocessor that manages high-frequency signals and I/O expansion for the Linux camera subsystem. Own the overall system design, contribute to board design revisions, and validate signal integrity, jitter, and clock alignment.\n\n• Building a high data rate voltage and current telemetry system that runs continuously in our RTOS using ADCs, I2C devices and GPIO interrupts. Testing this feature rigorously, deploying it to production globally, building data analysis tools to verify that the feature is working properly, and using this data to root-cause tricky failures to improve the reliability of our systems.\n\n• Rapidly iterating on the concept of a new perception system, integrating compute modules and sensor prototypes to fly a proof of concept ASAP and de-risk key aspects of the approach.\n\n• Working with operations teams to identify ways to improve our ground systems behavior to enable faster aircraft launch and landing. Prioritizing changes by obtaining engineering leadership buy-in, and implementing them by using a variety of bench-top and real flight-test methods to verify the code. Ultimately, rolling out the update to global operations!\n\nWhat You'll Bring\n\n• Demonstrated education and/or experience in Electrical Engineering, Computer Science, or Computer Engineering\n\n• You've designed, built and/or deployed electromechanical systems or robots, inside or outside the classroom\n\n• You’re comfortable working in one of C, C++, Python, or Rust, and have developed software for a real time operating system or embedded Linux\n\n• You are comfortable getting feedback so that you can learn to write code that is efficient, easy-to-read, well-tested, has friendly APIs, and incurs minimal technical debt\n\n• You’re familiar with basic electrical engineering concepts, such as reading schematics, debugging with an oscilloscope, and communication protocols (CAN, SPI, UART, etc)\n\n• You've had experience writing low level drivers for sensors and actuators, reading datasheets, and debugging hardware systems\n\n• Bonus for having experience with embedded camera interfaces (MIPI, GMSL2, etc.), ISP tuning, and camera sensor bringup\n\nWhat Else You Should Know\n\nOur internships are full-time positions, in-person at our South San Francisco office. We will host our Summer 2027 interns from (May/June - August/September).\n\nThe hourly rate for this internship is $54 per hour. Additional benefits may include relocation support, a housing stipend, overtime pay, paid sick time, and other benefits, where applicable and subject to local requirements.\n\nCandidates are limited to three (3) applications within a 30-day period.\n\nZipline is an equal opportunity employer and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws or our own sensibilities.\n\nWe value diversity at Zipline and welcome applications from those who are traditionally underrepresented in tech. If you like the sound of this position but are not sure if you are the perfect fit, please apply!\n\nZipline is also committed to providing reasonable accommodations to individuals with disabilities. Please let your point of contact at Zipline know if you require any accommodations throughout your interview process.\n\nVoluntary Self-Identification\n\nFor government reporting purposes, we ask candidates to respond to the below self-identification survey. Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring process or thereafter. Any information that you do provide will be recorded and maintained in a confidential file.\n\nAs set forth in Zipline ’s Equal Employment Opportunity policy, we do not discriminate on the basis of any protected group status under any applicable law.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://www.zipline.com/open-roles/7978843003?gh_jid=7978843003",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Tell us how you heard about Zipline and this job!",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Google Search",
+     "Word of Mouth or Referrals",
+     "LinkedIn",
+     "SkillBridge",
+     "Glassdoor",
+     "Indeed",
+     "Handshake",
+     "BuiltIn",
+     "Social Media (Facebook, Whatsapp, Instagram, Twitter, etc.)",
+     "YouTube or News",
+     "Partner Organization (event, content, etc.)",
+     "Zipline Investors",
+     "University Careers Fair Event",
+     "Event at Zipline",
+     "Other Job Board",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you available for a full-time onsite internship this summer (May/June - August/September)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Please share your GitHub and/ orPortfolio URL [optional]",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Your team is building a robot that is powered with a 35Ah battery. During testing, the robot will run for a maximum of 5 hours before running out of battery, interrupting testing. The team would like to have a better idea of when the robot is going to run out of battery and needs to be recharged. An electrical engineer on your team designs a board to help solve this, with an LTC2944 and a 0.3mohm sense resistor. You are tasked with writing the software to read the accumulated battery discharge, in mAh, at the highest resolution possible. What should register bits B[5:3] be set to, in hexadecimal? (please omit ‘0x’ from your answer) You will need to look up the datasheet to answer this question.",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "You have two tasks running on a Linux system with SCHED_FIFO scheduler enabled:\nTask A: SCHED_FIFO, high priority 90\nTask B: SCHED_FIFO, lower priority 70\nBoth tasks share access to a hardware buffer (e.g., a ring buffer for sensor data). Access is protected using a mutex.\nIf Task B locks the mutex first and Task A becomes runnable while Task B is still holding the lock, what happens? (1 sentence max)",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "List one or two projects you’ve worked on that best demonstrate your experience with embedded systems (3 sentences max).",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please provide details on your current work authorization status in the United States:",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "I am legally authorized to work for any employer in the United States",
+     "I require, or in the future will require sponsorship to obtain work authorization in the country in which this position is based (for example, F-1, TN, H-1B, etc.)",
+     "I am not currently authorized to work in the United States."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 8,
+  "fetched_at": "2026-12-01T21:39:36Z"
+ },
+ "output_resume": "builder/older/resumes/zipline--embedded-software-engineering-intern-summer-2027--352506d6.docx",
+ "output_status": "builder/older/status/zipline--embedded-software-engineering-intern-summer-2027--352506d6.json",
+ "output_answers": "builder/older/answers/zipline--embedded-software-engineering-intern-summer-2027--352506d6.json",
+ "output_cover_letter": "builder/older/cover_letters/zipline--embedded-software-engineering-intern-summer-2027--352506d6.docx",
+ "job_link": "https://www.zipline.com/open-roles/7978843003?gh_jid=7978843003",
+ "apply_link": "https://www.zipline.com/open-roles/7978843003?gh_jid=7978843003",
+ "company_size": "large",
+ "company_size_basis": "310 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (310 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Tell us how you heard about Zipline and this job!  (options: Google Search | Word of Mouth or Referrals | LinkedIn | SkillBridge | Glassdoor | Indeed | Handshake | BuiltIn | Social Media (Facebook, Whatsapp, Instagram, Twitter, etc.) | YouTube or News | Partner Organization (event, content, etc.) | Zipline Investors | University Careers Fair Event | Event at Zipline | Other Job Board | Other)",
+  "[ANSWER, required] Are you available for a full-time onsite internship this summer (May/June - August/September)?  (options: Yes | No)",
+  "[ANSWER, optional] Please share your GitHub and/ orPortfolio URL [optional]",
+  "[ANSWER, required] Your team is building a robot that is powered with a 35Ah battery. During testing, the robot will run for a maximum of 5 hours before running out of battery, interrupting testing. The team would like to have a better idea of when the robot is going to run out of battery and needs to be recharged. An electrical engineer on your team designs a board to help solve this, with an LTC2944 and a 0.3mohm sense resistor. You are tasked with writing the software to read the accumulated battery discharge, in mAh, at the highest resolution possible. What should register bits B[5:3] be set to, in hexadecimal? (please omit ‘0x’ from your answer) You will need to look up the datasheet to answer this question.",
+  "[ANSWER, required] You have two tasks running on a Linux system with SCHED_FIFO scheduler enabled:\nTask A: SCHED_FIFO, high priority 90\nTask B: SCHED_FIFO, lower priority 70\nBoth tasks share access to a hardware buffer (e.g., a ring buffer for sensor data). Access is protected using a mutex.\nIf Task B locks the mutex first and Task A becomes runnable while Task B is still holding the lock, what happens? (1 sentence max)",
+  "[ANSWER, required] List one or two projects you’ve worked on that best demonstrate your experience with embedded systems (3 sentences max).",
+  "[ANSWER, required] Please provide details on your current work authorization status in the United States:  (options: I am legally authorized to work for any employer in the United States | I require, or in the future will require sponsorship to obtain work authorization in the country in which this position is based (for example, F-1, TN, H-1B, etc.) | I am not currently authorized to work in the United States.)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
+ ]
+}

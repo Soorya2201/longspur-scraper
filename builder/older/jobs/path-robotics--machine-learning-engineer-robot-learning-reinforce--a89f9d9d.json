@@ -1,0 +1,220 @@
+{
+ "job_id": "path-robotics--machine-learning-engineer-robot-learning-reinforce--a89f9d9d",
+ "date_folder": "older",
+ "key": "greenhouse:8116143002",
+ "company": "Path Robotics",
+ "title": "Machine Learning Engineer - Robot Learning (Reinforcement Learning)",
+ "url": "https://boards.greenhouse.io/pathrobotics/jobs/8116143002?gh_jid=8116143002",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": true,
+ "locations": [
+  "Columbus, OH / San Francisco, CA",
+  "Columbus, Ohio, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "gpu",
+  "jax",
+  "machine learning",
+  "perception",
+  "python",
+  "pytorch",
+  "reinforcement learning",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2025-08-12T20:46:00Z",
+ "first_seen": "2026-12-01T21:38:32Z",
+ "job_description": "Build the Path Forward\n\nAt Path Robotics, we’re building the future of embodied intelligence. Our AI-driven systems enable robots to adapt, learn, and perform in the real world, closing the skilled labor gap and transforming industries. We go beyond traditional methods, combining perception, reasoning, and control to deliver field-ready AI that is risk-aware, reliable, and continuously improving through real-world use.\n\nBig, hard problems are our everyday work, and our team of intelligent, humble, and driven people make the impossible possible together.\n\nPath built its business on autonomous welding, with robots deployed at customer sites across North America. Now our Robot Learning team is building what comes next: a general-purpose robotic foundation model for manufacturing, trained at scale with reinforcement learning and deployed on real factory floors.\n\nWhy This Role\n\nBuild a foundation model for manufacturing: Manufacturing demands far more: heavy parts, precision measured in millimeters, and steps that can’t be undone once they’re done. No existing model meets that bar, so we’re building one. You’ll help create a model that learns from real factory data and can take on new tasks and new parts without being reprogrammed each time.\n\nScale RL: Imitation learning gets robots to human level. Our customers need more: faster cycle times, higher throughput, and precision humans can’t sustain. We’re scaling RL with massively parallel simulation, transferring policies to real industrial robots, and building toward one generalist model that learns from many specialist policies. You’ll work on open problems in RL and see the results run in production at customer sites.\n\nWhat You’ll Do\n\n• Train RL policies for high-precision manipulation in large-scale, GPU-parallel simulation.\n\n• Transfer policies from simulation to real industrial robots, using vision and force/torque sensing.\n\n• Scale from task-specific policies to generalist models that handle new parts without retraining.\n\n• Combine foundation models (VLAs, world models) with RL to solve long-horizon assembly tasks.\n\n• Deploy and evaluate policies on real robotic cells with customers, and use the results to improve the models.\n\nWho You Are\n\n• MS or PhD in Robotics, Computer Science, or a related field.\n\n• Hands-on experience applying RL to manipulation or contact-rich control.\n\n• Experience with sim-to-real transfer and GPU-parallel simulation (e.g., Isaac Lab, MuJoCo).\n\n• Experience deploying learned policies on physical robots.\n\n• Strong Python and PyTorch or JAX skills, including training at scale.\n\nWhy You'll Love It Here\n\n• Daily free lunch to keep you fueled and connected with the team\n\n• Flexible PTO so you can take the time you need, when you need it\n\n• Comprehensive medical, dental, and vision coverage\n\n• 6 weeks fully paid parental leave, plus an additional 6–8 weeks for birthing parents (12–14 weeks total)\n\n• 401(k) retirement plan through Empower\n\n• Generous employee referral bonuses—help us grow our team!\n\nWho We Are\n\nAt Path Robotics we love coming to work to solve interesting and tough challenges but also because our ideas are welcomed and valued. We encourage unique thinking and are dedicated to creating a diverse and inclusive environment. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity or expression, sexual orientation, national origin, genetics, disability, age, or veteran status.\n\nIf you require a reasonable accommodation to participate in the application process or any part of the hiring process, please contact HR@path-robotics.com. We are committed to providing equal access and will work with qualified individuals to ensure a fair and accessible hiring experience. We will respond to your request within 48 hours.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://boards.greenhouse.io/pathrobotics/jobs/8116143002?gh_jid=8116143002",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you willing to relocate to our corporate headquarters located in Columbus, Ohio?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the US?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you require employment sponsorship now or in the future?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-01T21:39:36Z"
+ },
+ "output_resume": "builder/older/resumes/path-robotics--machine-learning-engineer-robot-learning-reinforce--a89f9d9d.docx",
+ "output_status": "builder/older/status/path-robotics--machine-learning-engineer-robot-learning-reinforce--a89f9d9d.json",
+ "output_answers": "builder/older/answers/path-robotics--machine-learning-engineer-robot-learning-reinforce--a89f9d9d.json",
+ "output_cover_letter": "builder/older/cover_letters/path-robotics--machine-learning-engineer-robot-learning-reinforce--a89f9d9d.docx",
+ "job_link": "https://boards.greenhouse.io/pathrobotics/jobs/8116143002?gh_jid=8116143002",
+ "apply_link": "https://boards.greenhouse.io/pathrobotics/jobs/8116143002?gh_jid=8116143002",
+ "company_size": "mid",
+ "company_size_basis": "62 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (62 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Are you willing to relocate to our corporate headquarters located in Columbus, Ohio?  (options: Yes | No)",
+  "[ANSWER, required] Are you legally authorized to work in the US?  (options: Yes | No)",
+  "[ANSWER, required] Will you require employment sponsorship now or in the future?  (options: Yes | No)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

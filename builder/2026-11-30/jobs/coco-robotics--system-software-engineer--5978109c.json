@@ -1,0 +1,120 @@
+{
+ "job_id": "coco-robotics--system-software-engineer--5978109c",
+ "date_folder": "2026-11-30",
+ "key": "ashby:c7f03bf4-2a9a-4b34-acd4-e770ad326f64",
+ "company": "Coco Robotics",
+ "title": "System Software Engineer",
+ "url": "https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64/application?embed=true",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 84,
+ "priority_company": false,
+ "locations": [
+  "Palo Alto, CA",
+  "SF",
+  "LA",
+  "United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "role is open to new graduates and engineers with 1–3 years of experience.",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "backend",
+  "c++",
+  "docker",
+  "embedded",
+  "linux",
+  "optimization",
+  "robotics",
+  "rust"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-01T00:00:00Z",
+ "first_seen": "2026-12-01T21:38:32Z",
+ "job_description": "At Coco, we’re reimagining last-mile delivery with a fleet of robots built for the real world. Our mission is to make delivery more accessible, reliable, and sustainable—and robotics is at the heart of it all.\n\nAs a System Software Engineer on the robot software team, you’ll help build the core software that powers every Coco robot. You will help build and maintain the core operating system software of our robots, including Linux applications, sensor drivers / data collection, communication protocols and ROS-based applications. Your work ships to real robots on real sidewalks, and you’ll see its impact quickly. This role is open to new graduates and engineers with 1–3 years of experience.\n\nAbout the Team\n\nWe are the Robot Software team at Coco, responsible for the core software that runs our robot fleet. You'll join a team of engineers building embedded firmware, Linux system updates, ROS integration, and teleoperation support. You'll also work closely with partner teams, including electrical engineering, mechanical engineering, and backend services, to build an end-to-end delivery business powered by our robots.\n\nWhat You’ll Do\n\n - Work as part of a small team building the complete software stack for Coco robots\n\n - Build and maintain software across the robot, including\n   \n   - Embedded software / peripherals\n   \n   - Core Linux runtime\n   \n   - Docker applications\n   \n   - Backend communication protocols\n\n - Debug complex robotics systems in the field and in simulation\n\n - Collaborate with autonomy, hardware, and teleops teams to deliver production-ready systems\n\nBasic Qualifications\n\n - BS in Robotics, CS, CE, EE, or equivalent\n\n - Solid modern (C++11 and later) C++ fundamentals\n\n - Understanding of embedded Linux systems including process lifecycle, package management, and containers\n\n - Understanding of multi-process architectures (synchronization, inter process communication)\n\nPreferred Qualifications\n\n - Experience with sensor acquisition and drivers (IMU, Magnetometer, etc)\n\n - Experience with ROS2 or other robotics frameworks\n\n - Experience with Rust (multiple parts of our stack have already adopted Rust for package availability and stability reasons)\n\n - Understanding of system performance and power optimization",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why Coco?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about a project where your code interacted directly with hardware, Linux system internals, or a robot/device over a network. What problem did it solve, what did you personally own, and how did you measure success?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you authorized to work in the U.S.?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Yes",
+     "Require sponsorship of a work visa",
+     "Require transfer of a work visa"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-01T21:39:38Z"
+ },
+ "output_resume": "builder/2026-11-30/resumes/coco-robotics--system-software-engineer--5978109c.docx",
+ "output_status": "builder/2026-11-30/status/coco-robotics--system-software-engineer--5978109c.json",
+ "output_answers": "builder/2026-11-30/answers/coco-robotics--system-software-engineer--5978109c.json",
+ "output_cover_letter": "builder/2026-11-30/cover_letters/coco-robotics--system-software-engineer--5978109c.docx",
+ "job_link": "https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64/application?embed=true",
+ "apply_link": "https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Why Coco?",
+  "[ANSWER, required] Tell us about a project where your code interacted directly with hardware, Linux system internals, or a robot/device over a network. What problem did it solve, what did you personally own, and how did you measure success?",
+  "[ANSWER, required] Are you authorized to work in the U.S.?  (options: Yes | Require sponsorship of a work visa | Require transfer of a work visa)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Website",
+  "[PROFILE, required] Resume"
+ ]
+}

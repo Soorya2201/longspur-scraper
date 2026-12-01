@@ -1,0 +1,104 @@
+{
+ "job_id": "true-talent-solutions-partners--member-of-technical-staff-ml-systems--b9d47a0b",
+ "date_folder": "2026-12-01",
+ "key": "ashby:16c17d7d-5b44-4b85-8121-b41aac15c93f",
+ "company": "True Talent Solutions Partners",
+ "title": "Member of Technical Staff, ML Systems",
+ "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/16c17d7d-5b44-4b85-8121-b41aac15c93f",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "Menlo Park",
+  "Menlo Park, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "ce systems, or distributed systems, with at least one year of hands-on ML systems or GPU performance work in a current or recent",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "cuda",
+  "deep learning",
+  "diffusion",
+  "distributed systems",
+  "distributed training",
+  "evaluation",
+  "gpu",
+  "llm",
+  "machine learning",
+  "systems programming",
+  "triton",
+  "vllm"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [],
+ "salary": "$180K – $260K",
+ "posted_at": "2026-12-01T17:42:42Z",
+ "first_seen": "2026-12-01T21:38:32Z",
+ "job_description": "ABOUT THE ROLE\n\nJoin a technical team building high-performance training and inference systems for image, video, and world-model workloads. You will improve performance across the stack, from GPU kernels to distributed training and serving.\n\n\nWHAT YOU'LL DO\n\n - Optimize system and GPU performance for training and inference workloads.\n\n - Profile bottlenecks at the kernel, memory, system, and cluster levels using Nsight and related tools.\n\n - Implement low-level optimizations with CUDA and Triton.\n\n - Design and improve distributed training and inference engines for diffusion models.\n\n - Improve communication performance across GPUs and nodes using NCCL, RDMA, InfiniBand, RoCE, and disaggregated serving.\n\n - Build benchmarking and regression tools to maintain performance improvements in production.\n\n - Co-design kernels, runtimes, and models with hardware in mind.\n\n\nWHAT WE'RE LOOKING FOR\n\n - Two or more years of experience in deep learning training or inference systems, or distributed systems, with at least one year of hands-on ML systems or GPU performance work in a current or recent role.\n\n - Experience authoring core features in a training or inference framework, such as vLLM, SGLang, TensorRT-LLM, or Megatron.\n\n - Direct experience writing CUDA, CUTLASS, Triton, or PTX kernels for NVIDIA GPUs.\n\n - Strong machine learning and computer science fundamentals, with a degree in computer science or a related quantitative field.\n\n - Experience optimizing inference or training performance, including GPU kernels, runtimes, or distributed execution.\n\n - Experience with diffusion, video, image, or other multimodal workloads is relevant.\n\n\nCOMPENSATION & BENEFITS\n\nBase salary range: $180,000 to $260,000 annually. Visa sponsorship is available.\n\n\nLOCATION\n\nOn-site in Menlo Park, California, United States.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/16c17d7d-5b44-4b85-8121-b41aac15c93f/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you have work authorization for the country this role is based in?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-01T21:39:36Z"
+ },
+ "output_resume": "builder/2026-12-01/resumes/true-talent-solutions-partners--member-of-technical-staff-ml-systems--b9d47a0b.docx",
+ "output_status": "builder/2026-12-01/status/true-talent-solutions-partners--member-of-technical-staff-ml-systems--b9d47a0b.json",
+ "output_answers": "builder/2026-12-01/answers/true-talent-solutions-partners--member-of-technical-staff-ml-systems--b9d47a0b.json",
+ "output_cover_letter": "builder/2026-12-01/cover_letters/true-talent-solutions-partners--member-of-technical-staff-ml-systems--b9d47a0b.docx",
+ "job_link": "https://jobs.ashbyhq.com/true-talent-solutions-partners/16c17d7d-5b44-4b85-8121-b41aac15c93f",
+ "apply_link": "https://jobs.ashbyhq.com/true-talent-solutions-partners/16c17d7d-5b44-4b85-8121-b41aac15c93f/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Do you have work authorization for the country this role is based in?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn Profile URL"
+ ]
+}
