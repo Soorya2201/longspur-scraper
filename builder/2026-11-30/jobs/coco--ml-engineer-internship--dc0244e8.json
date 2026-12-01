@@ -1,0 +1,182 @@
+{
+ "job_id": "coco--ml-engineer-internship--dc0244e8",
+ "date_folder": "2026-11-30",
+ "key": "ashby:16c75d81-08af-4d95-8dfe-15fc0516b57a",
+ "company": "Coco",
+ "title": "ML Engineer Internship",
+ "url": "https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 79,
+ "priority_company": false,
+ "locations": [
+  "los angeles, CA",
+  "LA"
+ ],
+ "location_tier": "ca",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "algorithms",
+  "c++",
+  "computer vision",
+  "deep learning",
+  "fine-tuning",
+  "gpu",
+  "machine learning",
+  "perception",
+  "pytorch",
+  "reinforcement learning",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$300 – $400 per day • Estimated 8 hours a day",
+ "posted_at": "2026-11-30T18:12:45Z",
+ "first_seen": "2026-12-01T05:09:19Z",
+ "job_description": "At COCO Robotics, we are redefining the future of last-mile delivery through the power of Physical AI. Our fleet of autonomous delivery robots blends advanced robot learning, cutting-edge machine learning, and AI-driven perception and planning to create real-world impact in communities every day. By joining us, you’ll contribute to building intelligent robotic systems that don’t just operate in simulation, but transform the way goods move in the real world.\n\nAs an Engineering Intern, you will be immersed in projects at the intersection of robotics, AI, and real-world deployment. From improving the perception systems that allow our robots to safely navigate city sidewalks, to developing learning-based algorithms that make them more adaptive and efficient, you’ll see how AI research translates into tangible impact at scale. This is a rare chance to work on systems that are already out in the wild, delivering real value to businesses and customers.\n\nYou’ll also be mentored by world-class AI and robotics experts, gaining hands-on experience in a dynamic startup environment where curiosity, creativity, and technical rigor drive innovation. Whether you’re passionate about robot learning, computer vision, motion planning, or large-scale ML systems, you’ll have the opportunity to learn, experiment, and contribute directly to the future of autonomous delivery. \n\nPlease note this internship opportunity is mainly for undergrad/MS students already living in LA area. If everything goes well, the internship could be turned into a full-time engineer job. \n\nScope of Work:\n\n 1. Preparing video data and meta-data for ML model training\n\n 2. Training, fine-tuning, and improving ML models\n\n 3. Testing and deploying the trained ML models on the real COCO robot\n\nRequired/Preferred Competencies:\n\n 1. (Required) Solid experience in deep learning and computer vision (3D vision, cameras, object detection, image classification, etc)\n\n 2. (Required) Proficiency in PyTorch, C++, and GPU training, and knowledge in ROS system\n\n 3. (Preferred) Experience in mobile robots, autonomous driving, embodied robotic system like Nvidia Jetson\n\n 4. (Preferred) Experience in programming competitions, hackathon, and code contributions to open-source projects\n\n 5. (Preferred) Experience in simulation and reinforcement learning\n\nTime commitments and compensation:\n\n 1. Minimum six months if part-time (two-day-per-week below) or three months if full-time\n\n 2. Minimum two-day-per-week commitment\n    \n    - Live in LA area\n    \n    - Able to come to the HQ office in-person at least ONE DAY per week (near Venice beach)\n    \n    - Find time to work between the school days for another 8 hours\n\n 3. Compensation: $300 - $400 per day if part-time, or further determined if full-time",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why Coco",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you authorized to work in the U.S.?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes (US Citizen or Green Card Holder)",
+     "Require sponsorship of a work visa",
+     "Require transfer of a work visa"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "When will you be able to start working?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which form of time commitment are you seeking",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Minimum two-days-per-week (one day in-person and one day remote)",
+     "Full-time internship",
+     "I can commit more than two full days"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you are accepted for the internship, which priority will you put on this work?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "High priority: I will shift course works and end other lab/research project, and focus only on this work",
+     "Juggling: I have some other on-going research/lab project(s) and try to balance this work with other one.",
+     "Others: I need to think about how to balance the projects I have. "
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Which university are you currently studying?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "UCLA",
+     "USC",
+     "Caltech",
+     "CSU Campuses",
+     "UCI",
+     "Others"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Which year are you currently at or will get into this fall?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Freshman (1st year)",
+     "Sophomore (2nd year)",
+     "Junior (3rd year)",
+     "Senior (4th year)",
+     "Master's"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Reference",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 8,
+  "fetched_at": "2026-12-01T05:10:03Z"
+ },
+ "output_resume": "builder/2026-11-30/resumes/coco--ml-engineer-internship--dc0244e8.docx",
+ "output_status": "builder/2026-11-30/status/coco--ml-engineer-internship--dc0244e8.json",
+ "output_answers": "builder/2026-11-30/answers/coco--ml-engineer-internship--dc0244e8.json",
+ "output_cover_letter": "builder/2026-11-30/cover_letters/coco--ml-engineer-internship--dc0244e8.docx",
+ "job_link": "https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a",
+ "apply_link": "https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Why Coco",
+  "[ANSWER, required] Are you authorized to work in the U.S.?  (options: Yes (US Citizen or Green Card Holder) | Require sponsorship of a work visa | Require transfer of a work visa)",
+  "[ANSWER, required] When will you be able to start working?",
+  "[ANSWER, required] Which form of time commitment are you seeking  (options: Minimum two-days-per-week (one day in-person and one day remote) | Full-time internship | I can commit more than two full days)",
+  "[ANSWER, required] If you are accepted for the internship, which priority will you put on this work?  (options: High priority: I will shift course works and end other lab/research project, and focus only on this work | Juggling: I have some other on-going research/lab project(s) and try to balance this work with other one. | Others: I need to think about how to balance the projects I have. )",
+  "[ANSWER, required] Which university are you currently studying?  (options: UCLA | USC | Caltech | CSU Campuses | UCI | Others)",
+  "[ANSWER, required] Which year are you currently at or will get into this fall?  (options: Freshman (1st year) | Sophomore (2nd year) | Junior (3rd year) | Senior (4th year) | Master's)",
+  "[ANSWER, required] Reference",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Website",
+  "[PROFILE, required] Resume"
+ ]
+}

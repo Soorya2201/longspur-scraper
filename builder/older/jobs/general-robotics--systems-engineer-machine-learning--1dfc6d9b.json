@@ -1,0 +1,86 @@
+{
+ "job_id": "general-robotics--systems-engineer-machine-learning--1dfc6d9b",
+ "date_folder": "older",
+ "key": "ashby:1df8cd97-2a12-4f02-abf6-25549401b01b",
+ "company": "General Robotics",
+ "title": "Systems Engineer - Machine Learning",
+ "url": "https://jobs.ashbyhq.com/generalrobotics/1df8cd97-2a12-4f02-abf6-25549401b01b",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": false,
+ "locations": [
+  "Redmond, WA",
+  "Redmond, Washington"
+ ],
+ "location_tier": "us_pay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "- 1+ years of experience in ML infrastructure, model serving, or backend systems",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "azure",
+  "backend",
+  "cuda",
+  "docker",
+  "gcp",
+  "gpu",
+  "inference optimization",
+  "jax",
+  "kubernetes",
+  "machine learning",
+  "mlops"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-03-30T03:38:50Z",
+ "first_seen": "2026-12-01T05:09:19Z",
+ "job_description": "General Robotics is an AI research and deployment company building a platform for general robot intelligence. Our mission is to enable rapid, robust, and safe deployment of general intelligence for autonomous systems and robotics. We aspire to become the starting point for AI-powered autonomous systems across a diverse set of scenarios.\n\n\nPOSITION OVERVIEW\n\nWe are seeking an ML Engineer to join our team in Redmond, WA. We build and optimize the platform that serves ML models to robots in real-time — from perception and planning to foundation models — with a focus on low latency, high throughput, reliable and robust robot-to-cloud communication.\n\nWe are looking for strong candidates who have a background in ML infrastructure and model serving, with experience in areas like CUDA kernel programming; distributed serving frameworks; real-time streaming; and taking research models to production. By applying to this role, you will be considered for multiple teams, such as platform infrastructure, ML systems, and edge deployment.\n\n\nRESPONSIBILITIES\n\n - Integrate and productionize state-of-the-art ML models into our serving infrastructure, collaborating with research teams to bring new architectures from prototype to deployment.Contribute to infrastructure tooling that makes onboarding new models faster and more reliable.\n\n - Develop and maintain low-latency, high-throughput pipelines for ML model inference across robotics workloads.\n\n - Optimize GPU workloads and accelerate ML frameworks for real-time performance: data transfer, memory management, batching, serialization, and concurrent request handling.\n\n\nQUALIFICATIONS\n\n - Bachelor’s degree in Computer Science, Computer Engineering, or relevant technical field, or equivalent practical experience.\n\n - 1+ years of experience in ML infrastructure, model serving, or backend systems engineering.\n\n - Strong Python. Comfortable navigating unfamiliar research codebases and turning them into clean, production services.\n\n - Familiarity with ML frameworks (PyTorch, JAX), containerized deployments (Docker, Kubernetes), and distributed serving frameworks (Ray, Triton, or similar).\n\n - Familiarity with async Python, real-time communication protocols, and robotics systems is a plus.\n\n - Familiarity with cloud platforms (AWS, GCP, Azure) and infrastructure-as-code tooling.\n\n - Must obtain work authorization in the country of employment at the time of hire, and maintain ongoing work authorization during employment.\n   \n\n\nBASE SALARY RANGE\n\nThe anticipated base salary for this position is $155000-$200000. Your actual pay will be based on factors such as skills, experience, and location. In addition to base salary, this role is eligible for benefits including medical, 401K, and other health benefits.\n\n\n\nWORK AUTHORIZATION\n\nThis role is open to candidates currently based in and authorized to work in the US.\n\n\n\nEQUAL OPPORTUNITY EMPLOYER\n\nGeneral Robotics is an equal opportunity employer. We do not discriminate on the basis of any status protected by applicable law.\n\n\n\nACCOMMODATIONS\n\nIf you need a reasonable accommodation during the application or interview process, please contact: hr@generalrobotics.company",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/generalrobotics/1df8cd97-2a12-4f02-abf6-25549401b01b/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-01T05:10:06Z"
+ },
+ "output_resume": "builder/older/resumes/general-robotics--systems-engineer-machine-learning--1dfc6d9b.docx",
+ "output_status": "builder/older/status/general-robotics--systems-engineer-machine-learning--1dfc6d9b.json",
+ "output_answers": "builder/older/answers/general-robotics--systems-engineer-machine-learning--1dfc6d9b.json",
+ "output_cover_letter": "builder/older/cover_letters/general-robotics--systems-engineer-machine-learning--1dfc6d9b.docx",
+ "job_link": "https://jobs.ashbyhq.com/generalrobotics/1df8cd97-2a12-4f02-abf6-25549401b01b",
+ "apply_link": "https://jobs.ashbyhq.com/generalrobotics/1df8cd97-2a12-4f02-abf6-25549401b01b/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

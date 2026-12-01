@@ -1,0 +1,193 @@
+{
+ "job_id": "tenex--associate-forward-deployed-engineer--e729b278",
+ "date_folder": "older",
+ "key": "ashby:9b1b3bef-071a-4a1c-8607-d4765e3e497b",
+ "company": "Tenex",
+ "title": "Associate Forward Deployed Engineer",
+ "url": "https://jobs.ashbyhq.com/tenexlabs/9b1b3bef-071a-4a1c-8607-d4765e3e497b",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 77,
+ "priority_company": false,
+ "locations": [
+  "New York City",
+  "New York City, New York"
+ ],
+ "location_tier": "us_pay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "computer vision",
+  "evaluation",
+  "llm",
+  "optimization"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-17T03:36:39Z",
+ "first_seen": "2026-12-01T05:09:19Z",
+ "job_description": "Tenex builds frontier AI that works in the real world. Our engineers sit with C-suite leaders, find where AI adds the most value, and ship bleeding-edge AI to production.\n\nWe were founded in New York City in 2025. We are currently 70 people and will double by the end of the year. We build for Fortune 500 companies across media, healthcare, retail, finance, and sports.\n\nAnthropic, OpenAI, and Cursor are partners where we turn technology into reliable systems businesses use every day.\n\n \n\n\nTHE ROLE\n\nYou’ll own client projects end to end: find where AI adds real value, decide the technical plan, build the whole system, and keep improving it in production. You’ll lead a few projects at a time in a pod run by an engineering manager.\n\nWe look for engineers who:\n\n - Have shipped and supported production software.\n\n - Have built reliable systems with LLMs.\n\n - Can explain decisions to a CEO or an engineer.\n\nYou will learn to structure work for agents, engineer context, evaluate outputs, and decide where people stay in control. Every project leaves behind agent systems, evals, and tools that make the next one faster.\n\nThe engineers we put in front of clients are the product, so hiring is the most important decision we make each week. Our engineers have worked at Google, Meta, Amazon, Microsoft, AWS, DoorDash, Coinbase, and Oracle, and many have founded companies.\n\n \n\n\nOUR WORK\n\n - Sales intelligence for a sports and entertainment company. Models score 4.1M fans every night, and an LLM explains each score for sales reps. Top-ranked fans buy at 125x the rate of fans who are not called.\n\n - Shelf and field intelligence for a beauty brand. Revenue forecasts for every shelf move, field staffing optimization, and AI checks of shelf photos. Fixing the retailer data feed alone recovered about $1M a week in sales.\n\n - In-store computer vision for a retail analytics company. Vision models run on edge devices in each store. They count 98% of entries with zero false counts, and store no video or faces.\n\n - AI legal review for true-story TV scripts at a global media company. Attorneys start from an AI first pass that flags defamation, false light, and privacy risks. A review that took about 7 hours now takes about 1.\n\n\n\n\n\nHOW WE PAY\n\nMost pay models were built before AI changed how fast engineers can work. Ours wasn’t: you get a base salary plus an uncapped quarterly bonus based on the work you ship, so the more you do with AI, the more you earn. Last quarter, every full-quarter engineer beat their baseline.\n\nOTE $224K-$394K • Offers Equity • Offers Bonus • 55/45 split\n\n\n\n\n\nHOW WE WORK\n\nTenex is intense by design. The pace is fast, and the standards are high. People share what they learn, challenge each other, and step in to help, so the bar is high and so is the support.\n\nThis is probably not the right place if you want a narrow scope, a predictable pace, or distance from customers. It is built for engineers who want responsibility, hard problems, and a steep learning curve.\n\n \n\n\nOUR VISION\n\nWe’re bootstrapped and profitable, and we reinvest what we earn into tools, research, and products of our own. Over time, that’s how we build a modern-day Bell Labs: a place where solving today’s problems gives us the means to tackle bigger ones.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/tenexlabs/9b1b3bef-071a-4a1c-8607-d4765e3e497b/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin Profile",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you comfortable working in-person at the office (in New York) 5 days/week?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "No | Would prefer to work remotely",
+     "Yes | Able to relocate to the NYC area upon offer acceptance and comfortable being in the office at least 5 days/week",
+     "Yes | Currently located in the broader NYC area and comfortable being in the office at least 5 days/week"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Please share your base salary expectations.",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Where did you hear about this role?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What did you study in college?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How many years of experience do you have building and shipping production software?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "0-2 years",
+     "3-4 years",
+     "5-8 years",
+     "9+ years"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What specifically interests you about joining Tenex at this stage? What's driving your interest in making a move right now?*",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about a technical decision you got meaningfully wrong. What did it cost (time, money, downtime) and what do you do differently now? Give us a number if you can.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What's a widely accepted engineering practice, tool, or trend you think is overrated? What do you do instead?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What's something you understand unreasonably well  (Postgres internals, a niche protocol, vim, anything) and what's one non-obvious thing about it that most engineers get wrong?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Link something you've built that you're proud of (repo, PR, demo, launch, blog post). In 3–4 sentences, what would you change about it today?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 11,
+  "fetched_at": "2026-12-01T05:10:09Z"
+ },
+ "output_resume": "builder/older/resumes/tenex--associate-forward-deployed-engineer--e729b278.docx",
+ "output_status": "builder/older/status/tenex--associate-forward-deployed-engineer--e729b278.json",
+ "output_answers": "builder/older/answers/tenex--associate-forward-deployed-engineer--e729b278.json",
+ "output_cover_letter": "builder/older/cover_letters/tenex--associate-forward-deployed-engineer--e729b278.docx",
+ "job_link": "https://jobs.ashbyhq.com/tenexlabs/9b1b3bef-071a-4a1c-8607-d4765e3e497b",
+ "apply_link": "https://jobs.ashbyhq.com/tenexlabs/9b1b3bef-071a-4a1c-8607-d4765e3e497b/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Will you now or in the future require visa sponsorship?",
+  "[ANSWER, required] Are you comfortable working in-person at the office (in New York) 5 days/week?  (options: No | Would prefer to work remotely | Yes | Able to relocate to the NYC area upon offer acceptance and comfortable being in the office at least 5 days/week | Yes | Currently located in the broader NYC area and comfortable being in the office at least 5 days/week)",
+  "[ANSWER, required] Please share your base salary expectations.",
+  "[ANSWER, required] Where did you hear about this role?",
+  "[ANSWER, required] What did you study in college?",
+  "[ANSWER, required] How many years of experience do you have building and shipping production software?  (options: 0-2 years | 3-4 years | 5-8 years | 9+ years)",
+  "[ANSWER, required] What specifically interests you about joining Tenex at this stage? What's driving your interest in making a move right now?*",
+  "[ANSWER, required] Tell us about a technical decision you got meaningfully wrong. What did it cost (time, money, downtime) and what do you do differently now? Give us a number if you can.",
+  "[ANSWER, required] What's a widely accepted engineering practice, tool, or trend you think is overrated? What do you do instead?",
+  "[ANSWER, required] What's something you understand unreasonably well  (Postgres internals, a niche protocol, vim, anything) and what's one non-obvious thing about it that most engineers get wrong?",
+  "[ANSWER, required] Link something you've built that you're proud of (repo, PR, demo, launch, blog post). In 3–4 sentences, what would you change about it today?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] Linkedin Profile"
+ ]
+}
