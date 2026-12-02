@@ -1,0 +1,311 @@
+{
+ "job_id": "kairos-power--platform-automation-and-infrastructure-engineer--d64b13dd",
+ "date_folder": "2026-12-02",
+ "key": "greenhouse:6240939004",
+ "company": "Kairos Power",
+ "title": "Platform Automation and Infrastructure Engineer",
+ "url": "https://job-boards.greenhouse.io/kairospower/jobs/6240939004",
+ "job_status": "open",
+ "section": "masters",
+ "match_score": 86,
+ "priority_company": false,
+ "locations": [
+  "Alameda, CA or Remote"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "bash",
+  "ci/cd",
+  "docker",
+  "gcp",
+  "git",
+  "linux",
+  "networking",
+  "python",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-02T17:13:38Z",
+ "first_seen": "2026-12-02T17:42:46Z",
+ "job_description": "Company Overview\n\nKairos Power is a new nuclear energy technology and engineering company whose mission is to enable the world’s transition to clean energy, with the ultimate goal to dramatically improve people’s quality of life while protecting the environment. This goal will be accomplished through the commercialization of the fluoride-salt-cooled, high-temperature reactor (FHR) that can be deployed with robust safety, affordable costs, and flexible operation to accommodate the expansion of variable renewables.\n\nJob Summary\n\nKairos Power is looking for an early-career Platform Automation and Infrastructure Engineer to work within a small software and infrastructure team that supports the needs of our design, research, and development organizations. You will help build and operate the cloud, Linux, and high-performance computing platforms that engineering teams depend on, and you will automate the security and operational work that keeps those platforms healthy. You will work closely with senior engineers who will mentor you through design review, code review, and hands-on collaboration.\n\nThe role combines project work with a rotation through the team’s engineering help queue. On the project side, you will implement infrastructure as code and configuration management, build and test machine images, remediate security findings and configuration drift, automate identity and certificate tasks, and build monitoring and recovery capability. On the queue side, you will own intake and initial diagnosis, resolve well-defined work, and escalate anything that carries significant risk. This position suits an engineer with strong fundamentals who wants to grow into a broad platform engineer rather than a narrow administrator.\n\nResponsibilities\n\nInfrastructure as code and configuration management\n\n• Implement and maintain infrastructure as code with Terraform, working from designs developed with senior engineers.\n\n• Implement configuration management with Ansible, and convert manual procedures into repeatable, reviewable configuration.\n\n• Investigate and remediate infrastructure drift, escalating cases where the correct remediation is unclear or carries risk.\n\n• Support AWS and Google Cloud environments, including routine provisioning, configuration, and validation of new accounts and projects.\n\nMachine images and platform maintenance\n\n• Support machine image pipelines, including image building, automated testing, validation, vulnerability scan review, and release support, and consolidate one-off images into the standard pipeline while verifying that the workflows built on them still function.\n\n• Perform routine platform upgrades and maintenance, including patching, version updates, and agent maintenance, and routine networking and connectivity work under guidance, including DNS, certificates, and access configuration.\n\nSecurity automation and remediation\n\n• Remediate security findings on cloud and Linux systems, and implement hardening measures and platform security controls defined with senior engineers, verifying in each case that the change took effect.\n\n• Build and maintain automation for identity and access management tasks, including access provisioning, deprovisioning, and periodic access review.\n\n• Build and maintain resource inventory automation, so that coverage gaps across cloud and self-hosted systems are visible.\n\n• Automate certificate and secrets handling, including issuance, renewal, rotation, and expiry monitoring.\n\n• Help replace recurring manual security checks with automated ones, and document what each check does and does not cover.\n\nMonitoring, backup, and recovery\n\n• Build and maintain monitoring integrations, dashboards, and alerts, including dashboards in AWS Managed Grafana, and connect new services and controls to existing monitoring so that coverage keeps pace with the platform.\n\n• Run backup and recovery tests, verify that restoration procedures work as documented, and report the gaps you find.\n\n• Support incident response by gathering diagnostic information, executing documented mitigations, and keeping affected users informed.\n\n• Identify recurring operational work that should be automated, and propose the automation.\n\nSupport queue rotation\n\n• Rotate through first-line responsibility for the team’s engineering help queue.\n\n• Own intake and initial diagnosis of incoming requests across access and permissions, service failures, monitoring and alerting, networking and connectivity, certificates and secrets, security-related requests, and platform configuration.\n\n• Resolve well-defined and low-risk requests, following documented runbooks.\n\n• Communicate clearly with the engineers and scientists who submit requests, document resolutions, and improve runbooks as gaps are found.\n\n• Escalate work that involves high production impact, sensitive data, security boundaries, architectural decisions, broad access, or high blast radius to senior engineers.\n\nGrowth and engineering practice\n\n• Participate actively in code review and technical design discussions, and apply the feedback you receive.\n\n• Write tests, documentation, and runbooks for the automation and systems you work on, and treat all three as part of the deliverable rather than an afterthought.\n\n• Take gradual ownership of bounded infrastructure and automation components as your experience and judgment develop.\n\n• Learn through close mentorship from senior engineers, and ask for help early when a problem exceeds your current experience.\n\nQualifications\n\n• Bachelor’s degree in computer science, engineering, physics, mathematics, or a related technical field, an advanced degree, or equivalent practical experience.\n\n• Solid Linux fundamentals, including the command line, shell scripting, file systems, processes, permissions, and basic troubleshooting.\n\n• Working proficiency in Python, including the ability to write clear, tested automation code.\n\n• Familiarity with version control using Git, and with collaborative development practices such as branching and pull requests.\n\n• Exposure to cloud platforms such as AWS or Google Cloud.\n\n• Exposure to infrastructure as code, such as Terraform, or a clear aptitude and interest in learning it.\n\n• Understanding of basic networking concepts such as DNS, IP addressing, ports, and TLS, and of basic security concepts such as least privilege, authentication and authorization, and why credentials should not live in source code.\n\n• Strong analytical and problem-solving skills, including a methodical approach to diagnosing unfamiliar systems.\n\n• Excellent written and verbal communication, particularly the ability to explain a technical status clearly to the person waiting on it.\n\n• Receptiveness to code review and design feedback, and a demonstrated interest in learning from more experienced engineers.\n\n• Sound judgment about the limits of your own experience, and a willingness to escalate work that carries risk.\n\n• Care and discretion when working with privileged access and sensitive systems.\n\nDesired Qualifications\n\n• Experience with configuration management using Ansible or a comparable tool.\n\n• Exposure to identity and access management, secrets management, or certificate automation.\n\n• Exposure to vulnerability scanning, patching, or security remediation work.\n\n• Experience with containerization using Docker or Apptainer, or with CI/CD systems such as GitHub Actions.\n\n• Exposure to monitoring and observability tooling such as Grafana, or to high-performance computing environments such as Slurm or MPI.\n\n• Coursework, internship, or project experience in scientific or engineering computing.\n\n• Advanced degree in a related technical field.\n\nFunctional Competencies\n\n• Ability to work with a highly collaborative team.\n\n• Ability to solve problems quickly and efficiently.\n\n• Prioritizes and ensures safety of oneself and others.\n\n• Ability to proactively collect, manage and transfer knowledge.\n\n• Ability to create efficiencies when working on problems, challenges, and issues, where each improvement is tied to a measurable engineering need such as safety, reliability, performance, usability, or maintainability.\n\n• Ability to learn quickly across unfamiliar technologies and to build durable understanding rather than one-time fixes.\n\n• Ability to receive code and design feedback constructively and to apply it.\n\n• Ability to recognize the boundary of your own authority, to escalate high-risk work promptly and clearly, and to handle privileged access responsibly.\n\n• Ability to document work so that the next engineer can repeat it.\n\nEnvironmental Conditions\n\n• Remote work\n\n• General office environment\n\n• High-concentration, demanding and fast-paced.\n\nTravel\n\n• Some travel may be required for workshops and project assistance (less than 10%).\n\nAdditional Requirements\n\n• Occasionally requires working weekends.\n\n• Occasionally requires schedule flexibility.\n\n• Occasionally requires extended hours to support launch and critical project timelines.\n\nThe salary range for this position is $106,322 to $125,085 for employees working onsite at our Alameda, CA headquarters. The range provided in this job posting represents the typical range or starting rate of candidates hired in California. Factors that maybe used to determine your actual salary may include your education, experience, knowledge, skills, ability and the market data for your work location, and a comparison to other employees already in the role.\n\n#LI-Remote\n\nAbout our Benefits\n\nWe know that we have some of the most talented and dedicated employees, and we believe in rewarding them accordingly. If you work here, full-time employees (excludes interns) expect to have access to the benefits below:\n\n• Competitive compensation packages\n\n• Medical, dental and vision benefits for employees and their dependents\n\n• Paid Vacation\n\n• 401(k) and pre-tax health insurance, dependent care, and commuter benefits (FSA)\n\nKairos Power is committed to building a diverse workforce that reflects the communities where we do business. Kairos Power is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity or expression, sexual orientation, national origin, genetics, disability, age, or veteran status. We actively welcome people of different experiences, abilities, and perspectives.\n\nKairos Power participates in E-Verify.\n\nCandidates only, no recruiters or agencies please.\n\nNote: You are applying for a position that is located in a facility that handles information that is subject to export control restrictions by the Department of Energy under 10 CFR Part 810. To work in this facility, you need to be authorized by the Department of Energy to access Part 810-controlled information. Foreign nationals who are citizens of countries that are not on the Department of Energy’s general authorization list (link below) are not permitted to work in our facility unless the Department of Energy issues an export control license to the company to permit that individual to have access to Part 810-controlled information. The following questions are intended to determine the licensing requirements that may apply. https://www.law.cornell.edu/cfr/text/10/appendix-A_to_part_810",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/kairospower/jobs/6240939004",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Street Address",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "City",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "State",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Zip Code",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Earliest start date",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please share your desired salary range.",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "References",
+    "required": false,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is the highest level of education you have completed?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "High School Diploma/GED",
+     "Vocational or Technical Training",
+     "Associate's Degree",
+     "Bachelor's Degree",
+     "Master's Degree",
+     "Master of Business Administration (MBA)",
+     "Juris Doctor (JD)",
+     "Doctorate (PhD)",
+     "None"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Would you like to be considered for other openings that you may be qualified for?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you a U.S. citizen, a U.S. lawful permanent resident (i.e. green card holder), or a protected individual under 8 U.S.C. Sec. 1324b (e.g. refugee or asylum holder)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "U.S. Citizen",
+     "U.S. lawful permanent resident - Green card",
+     "Protected individual under 8 U.S.C. Sec. 1324b - Refugee",
+     "Protected individual under 8 U.S.C. Sec. 1324b - Asylum",
+     "None of the above"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you a citizen of any country that is NOT included in the following list: Argentina, Australia, Austria, Belgium, Brazil, Bulgaria, Canada, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Indonesia, Ireland, Italy, Japan, Kazakhstan, the Republic of Korea, Latvia, Lithuania, Luxembourg, Malta, Mexico, Morocco, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, South Africa, Spain, Sweden, Switzerland, Taiwan, Turkey, Ukraine, United Arab Emirates, United Kingdom, or Vietnam?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes, I am a citizen of a country that is NOT on the above list.",
+     "No, all of my countries of citizenship are on the above list.",
+     "U.S. Citizen only"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you ever been the subject to a specific authorization under Part 810 to receive access to Part 810-controlled technology?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Other than time off for reasons related to your religion, a disability, or a medical condition, are there any days or times when you are unavailable to work?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 15,
+  "fetched_at": "2026-12-02T17:43:58Z"
+ },
+ "output_resume": "builder/2026-12-02/resumes/kairos-power--platform-automation-and-infrastructure-engineer--d64b13dd.docx",
+ "output_status": "builder/2026-12-02/status/kairos-power--platform-automation-and-infrastructure-engineer--d64b13dd.json",
+ "output_answers": "builder/2026-12-02/answers/kairos-power--platform-automation-and-infrastructure-engineer--d64b13dd.json",
+ "output_cover_letter": "builder/2026-12-02/cover_letters/kairos-power--platform-automation-and-infrastructure-engineer--d64b13dd.docx",
+ "job_link": "https://job-boards.greenhouse.io/kairospower/jobs/6240939004",
+ "apply_link": "https://job-boards.greenhouse.io/kairospower/jobs/6240939004",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, optional] Street Address",
+  "[ANSWER, optional] State",
+  "[ANSWER, optional] Zip Code",
+  "[ANSWER, required] Earliest start date",
+  "[ANSWER, required] Please share your desired salary range.",
+  "[ANSWER, optional] References",
+  "[ANSWER, required] What is the highest level of education you have completed?  (options: High School Diploma/GED | Vocational or Technical Training | Associate's Degree | Bachelor's Degree | Master's Degree | Master of Business Administration (MBA) | Juris Doctor (JD) | Doctorate (PhD) | None)",
+  "[ANSWER, required] Would you like to be considered for other openings that you may be qualified for?  (options: Yes | No)",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status?  (options: Yes | No)",
+  "[ANSWER, required] Are you legally authorized to work in the United States?  (options: Yes | No)",
+  "[ANSWER, required] Are you a U.S. citizen, a U.S. lawful permanent resident (i.e. green card holder), or a protected individual under 8 U.S.C. Sec. 1324b (e.g. refugee or asylum holder)?  (options: U.S. Citizen | U.S. lawful permanent resident - Green card | Protected individual under 8 U.S.C. Sec. 1324b - Refugee | Protected individual under 8 U.S.C. Sec. 1324b - Asylum | None of the above)",
+  "[ANSWER, required] Are you a citizen of any country that is NOT included in the following list: Argentina, Australia, Austria, Belgium, Brazil, Bulgaria, Canada, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Indonesia, Ireland, Italy, Japan, Kazakhstan, the Republic of Korea, Latvia, Lithuania, Luxembourg, Malta, Mexico, Morocco, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, South Africa, Spain, Sweden, Switzerland, Taiwan, Turkey, Ukraine, United Arab Emirates, United Kingdom, or Vietnam?  (options: Yes, I am a citizen of a country that is NOT on the above list. | No, all of my countries of citizenship are on the above list. | U.S. Citizen only)",
+  "[ANSWER, required] Have you ever been the subject to a specific authorization under Part 810 to receive access to Part 810-controlled technology?  (options: Yes | No)",
+  "[ANSWER, required] Other than time off for reasons related to your religion, a disability, or a medical condition, are there any days or times when you are unavailable to work?",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] City",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

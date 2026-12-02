@@ -1,17 +1,15 @@
 [
  {
-  "company": "IBM",
-  "title": "Entry Level Software Engineer 2027",
-  "url": "https://careers.ibm.com/careers/JobDetail?jobId=146407",
+  "company": "JPMorgan Chase",
+  "title": "Client Service Transaction Coordinator - Commercial Real Estate, Commercial Term Lending - Analyst",
+  "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813325",
   "locations": [
-   "Austin, US, United States"
+   "Plano, TX, United States"
   ],
   "loc_tier": "tx",
-  "bucket": "grad",
-  "score": 40,
-  "matched_skills": [
-   "backend"
-  ],
+  "bucket": "no_yoe",
+  "score": 28,
+  "matched_skills": [],
   "missing_skills": [],
   "yoe_min": null,
   "yoe_preferred": null,
@@ -19,45 +17,44 @@
   "masters": false,
   "phd": false,
   "warnings": [],
-  "auth": [
-   "mention",
-   "sponsorship not verified",
-   "IBM's feed sends only a teaser and the full posting isn't read yet: sponsorship not verified"
-  ],
+  "auth": null,
   "via_simplify": false,
   "sponsorship": "",
   "salary": "",
-  "posted_at": null,
-  "first_seen": 1796227409.1216528,
+  "posted_at": 1796169600.0,
+  "first_seen": 1796233366.8534405,
   "status": "open",
   "closed_at": null,
-  "origin": "IBM",
+  "origin": "JPMorgan Chase",
   "priority": true,
-  "key": "ibm:146407"
+  "key": "oracle:210813325"
  },
  {
-  "company": "Charles Schwab",
-  "title": "Jr. Software Developer",
-  "url": "https://career-schwab.icims.com/jobs/129410/job",
+  "company": "Profound",
+  "title": "Member of Technical Staff, iOS Design Engineer",
+  "url": "https://jobs.ashbyhq.com/Profound/465048e8-dff0-4cb9-8e08-3d6d6140555e",
   "locations": [
-   "Austin, TX, US",
-   "Omaha, NE, US"
+   "San Francisco, California",
+   "New York, New York",
+   "Buenos Aires, Argentina",
+   "New York, New York"
   ],
-  "loc_tier": "tx",
-  "bucket": "grad",
-  "score": 80,
+  "loc_tier": "bay",
+  "bucket": "no_yoe",
+  "score": 63,
   "matched_skills": [
-   "docker",
-   "generative ai",
-   "git",
-   "java",
-   "kafka",
-   "kubernetes"
+   "agents",
+   "databases",
+   "evaluation",
+   "rest apis"
   ],
-  "missing_skills": [],
+  "missing_skills": [
+   "ios",
+   "swift"
+  ],
   "yoe_min": null,
-  "yoe_preferred": 1.0,
-  "yoe_snippet": "\u2022 1+ years of software development experience, including relevant internship exp",
+  "yoe_preferred": null,
+  "yoe_snippet": "",
   "masters": false,
   "phd": false,
   "warnings": [],
@@ -65,69 +62,112 @@
   "via_simplify": false,
   "sponsorship": "",
   "salary": "",
-  "posted_at": 1796187600.0,
-  "first_seen": 1794001032.1473207,
+  "posted_at": 1796231236.851,
+  "first_seen": 1796233366.8534405,
   "status": "open",
   "closed_at": null,
-  "origin": "Charles Schwab",
+  "origin": "Profound",
   "priority": false,
-  "key": "icims:129410"
+  "key": "ashby:465048e8-dff0-4cb9-8e08-3d6d6140555e"
  },
  {
-  "company": "Cotiviti",
-  "title": "Associate Software Engineer",
-  "url": "https://careers-cotiviti.icims.com/jobs/20757/job",
+  "company": "American Bureau of Shipping",
+  "title": "Data Scientist",
+  "url": "https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5091",
   "locations": [
-   "Remote, UNAVAILABLE, US"
+   "Houston, TX, United States"
   ],
-  "loc_tier": "remote_us",
-  "bucket": "grad",
-  "score": 85,
+  "loc_tier": "tx",
+  "bucket": "no_yoe",
+  "score": 80,
   "matched_skills": [
-   "agents",
-   "algorithms",
-   "ci/cd",
    "databases",
-   "docker",
-   "frontend",
-   "git",
-   "java",
-   "object-oriented design",
-   "react",
-   "rest apis",
-   "sql"
+   "machine learning",
+   "matlab",
+   "python",
+   "sql",
+   "statistics",
+   "time series"
   ],
   "missing_skills": [],
   "yoe_min": 0.0,
   "yoe_preferred": null,
-  "yoe_snippet": "\u2022 0-1 year of professional Java development experience.",
+  "yoe_snippet": "\u2022 Minimum 0-4 years of relevant experience in data/analytics.",
   "masters": false,
   "phd": false,
-  "warnings": [],
+  "warnings": [
+   "senior-leaning wording"
+  ],
+  "auth": null,
+  "via_simplify": false,
+  "sponsorship": "",
+  "salary": "",
+  "posted_at": 1796169600.0,
+  "first_seen": 1796233366.8534405,
+  "status": "open",
+  "closed_at": null,
+  "origin": "American Bureau of Shipping",
+  "priority": false,
+  "key": "oracle:5091"
+ },
+ {
+  "company": "Fiserv",
+  "title": "InterSystems IRIS Developer",
+  "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Berkeley-Heights-New-Jersey/InterSystems-ObjectScript-Developer_R-10396746",
+  "locations": [
+   "Berkeley Heights, New Jersey",
+   "Omaha, Nebraska",
+   "Milwaukee, Wisconsin",
+   "Alpharetta, Georgia"
+  ],
+  "loc_tier": "bay",
+  "bucket": "grad",
+  "score": 86,
+  "matched_skills": [
+   "algorithms",
+   "ci/cd",
+   "data pipelines",
+   "embeddings",
+   "git",
+   "linux",
+   "optimization",
+   "rest apis",
+   "sql",
+   "system design"
+  ],
+  "missing_skills": [],
+  "yoe_min": 7.0,
+  "yoe_preferred": null,
+  "yoe_snippet": "\u2022 7+ years of software engineering experience, including technical leadership fo",
+  "masters": false,
+  "phd": false,
+  "warnings": [
+   "asks 7+ yrs"
+  ],
   "auth": null,
   "via_simplify": true,
   "sponsorship": "Other",
   "salary": "",
-  "posted_at": 1796187600.0,
-  "first_seen": 1796227409.1216528,
+  "posted_at": 1795593600.0,
+  "first_seen": 1796233366.8534405,
   "status": "open",
   "closed_at": null,
-  "origin": "Cotiviti",
+  "origin": "Fiserv",
   "priority": false,
-  "key": "icims:20757"
+  "key": "workday:fiserv:R"
  },
  {
-  "company": "Turner & Townsend",
-  "title": "Project Controls Analyst",
-  "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000164811525-project-controls-analyst",
+  "company": "Albertsons",
+  "title": "Front End Entry Level",
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/799372",
   "locations": [
-   "Houston, Texas, US"
+   "Oceanside, CA, United States"
   ],
-  "loc_tier": "tx",
-  "bucket": "no_yoe",
-  "score": 25,
+  "loc_tier": "ca",
+  "bucket": "grad",
+  "score": 29,
   "matched_skills": [
-   "databases"
+   "frontend"
   ],
   "missing_skills": [],
   "yoe_min": null,
@@ -140,26 +180,92 @@
   "via_simplify": false,
   "sponsorship": "",
   "salary": "",
-  "posted_at": 1796222860.098,
-  "first_seen": 1796227409.1216528,
+  "posted_at": 1796169600.0,
+  "first_seen": 1796233366.8534405,
   "status": "open",
   "closed_at": null,
-  "origin": "Turner & Townsend",
+  "origin": "Albertsons",
   "priority": false,
-  "key": "smartrecruiters:744000164811525"
+  "key": "oracle:799372"
  },
  {
-  "company": "Citi",
-  "title": "Global Strategy & Macro Group Analyst New Grad",
-  "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Client---Global-Strategy---Macro-Group--Full-Time-Analyst--New-York-City---US--2027_26985336",
+  "company": "Albertsons",
+  "title": "Front End Entry Level",
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/799385",
   "locations": [
-   "NYC"
+   "Wylie, TX, United States"
   ],
-  "loc_tier": "us_pay",
+  "loc_tier": "tx",
   "bucket": "grad",
-  "score": 31,
+  "score": 29,
   "matched_skills": [
-   "statistics"
+   "frontend"
+  ],
+  "missing_skills": [],
+  "yoe_min": null,
+  "yoe_preferred": null,
+  "yoe_snippet": "",
+  "masters": false,
+  "phd": false,
+  "warnings": [],
+  "auth": null,
+  "via_simplify": false,
+  "sponsorship": "",
+  "salary": "",
+  "posted_at": 1796169600.0,
+  "first_seen": 1796233366.8534405,
+  "status": "open",
+  "closed_at": null,
+  "origin": "Albertsons",
+  "priority": false,
+  "key": "oracle:799385"
+ },
+ {
+  "company": "Albertsons",
+  "title": "Front End Entry Level",
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/799403",
+  "locations": [
+   "Dallas, TX, United States"
+  ],
+  "loc_tier": "tx",
+  "bucket": "grad",
+  "score": 29,
+  "matched_skills": [
+   "frontend"
+  ],
+  "missing_skills": [],
+  "yoe_min": null,
+  "yoe_preferred": null,
+  "yoe_snippet": "",
+  "masters": false,
+  "phd": false,
+  "warnings": [],
+  "auth": null,
+  "via_simplify": false,
+  "sponsorship": "",
+  "salary": "",
+  "posted_at": 1796169600.0,
+  "first_seen": 1796233366.8534405,
+  "status": "open",
+  "closed_at": null,
+  "origin": "Albertsons",
+  "priority": false,
+  "key": "oracle:799403"
+ },
+ {
+  "company": "Gruve",
+  "title": "AI Vibe Coder",
+  "url": "https://gruve.ai/careers/?gh_jid=5496454008",
+  "locations": [
+   "Remote in USA"
+  ],
+  "loc_tier": "remote_us",
+  "bucket": "grad",
+  "score": 56,
+  "matched_skills": [
+   "agents",
+   "networking",
+   "security"
   ],
   "missing_skills": [],
   "yoe_min": null,
@@ -172,74 +278,212 @@
   "via_simplify": true,
   "sponsorship": "Other",
   "salary": "",
-  "posted_at": 1796224323,
-  "first_seen": 1796227409.1216528,
+  "posted_at": 1796224272,
+  "first_seen": 1796233366.8534405,
   "status": "open",
   "closed_at": null,
   "origin": "Simplify New-Grad feed",
   "priority": false,
-  "key": "workday:citi:26985336"
+  "key": "greenhouse:5496454008"
  },
  {
-  "company": "Veeva Systems",
-  "title": "Associate DevOps Engineer",
-  "url": "https://jobs.lever.co/veeva/7d78e2b9-7916-4d30-b1e4-3ecfb41206e2",
+  "company": "Kairos Power",
+  "title": "Platform Automation and Infrastructure Engineer",
+  "url": "https://job-boards.greenhouse.io/kairospower/jobs/6240939004",
   "locations": [
-   "Massachusetts - Boston"
+   "Alameda, CA or Remote"
   ],
-  "loc_tier": "us_pay",
-  "bucket": "no_yoe",
-  "score": 68,
+  "loc_tier": "bay",
+  "bucket": "masters",
+  "score": 86,
   "matched_skills": [
-   "airflow",
+   "agents",
    "aws",
    "bash",
    "ci/cd",
+   "docker",
+   "gcp",
    "git",
-   "kubernetes"
+   "linux",
+   "networking",
+   "python",
+   "security"
   ],
   "missing_skills": [
    "terraform"
   ],
-  "yoe_min": 1.0,
+  "yoe_min": null,
   "yoe_preferred": null,
-  "yoe_snippet": "\u2022 1+ years hands-on experience with AWS and Kubernetes",
-  "masters": false,
+  "yoe_snippet": "",
+  "masters": true,
   "phd": false,
   "warnings": [],
-  "auth": null,
+  "auth": [
+   "mention",
+   "mentions sponsorship / citizenship",
+   "Note: You are applying for a position that is located in a facility that handles information that is subject to export control restrictions by the Department of Energy under 10 CFR Part 810."
+  ],
   "via_simplify": false,
   "sponsorship": "",
   "salary": "",
-  "posted_at": 1791915004.637,
-  "first_seen": 1796227409.1216528,
+  "posted_at": 1796231618.0,
+  "first_seen": 1796233366.8534405,
   "status": "open",
   "closed_at": null,
-  "origin": "Veeva Systems",
+  "origin": "sweep:greenhouse:kairospower",
   "priority": false,
-  "key": "lever:7d78e2b9-7916-4d30-b1e4-3ecfb41206e2"
+  "key": "greenhouse:6240939004"
  },
  {
-  "company": "PepsiCo",
-  "title": "Business Systems Analyst | Kroger Data & AI Enablement",
-  "url": "https://uscareers-pepsico.icims.com/jobs/484481/job",
+  "company": "Kairos Power",
+  "title": "Software Engineer, Modeling and Simulation",
+  "url": "https://job-boards.greenhouse.io/kairospower/jobs/6240950004",
   "locations": [
-   "Montgomery, OH, US"
+   "Alameda, CA or Remote"
   ],
-  "loc_tier": "us_pay",
-  "bucket": "no_yoe",
-  "score": 64,
+  "loc_tier": "bay",
+  "bucket": "masters",
+  "score": 90,
   "matched_skills": [
-   "azure",
-   "data pipelines",
-   "generative ai",
-   "rest apis",
-   "sql"
+   "algorithms",
+   "aws",
+   "backend",
+   "bash",
+   "c++",
+   "ci/cd",
+   "databases",
+   "docker",
+   "frontend",
+   "gcp",
+   "git",
+   "gpu"
   ],
   "missing_skills": [],
   "yoe_min": null,
   "yoe_preferred": null,
   "yoe_snippet": "",
+  "masters": true,
+  "phd": false,
+  "warnings": [],
+  "auth": [
+   "mention",
+   "mentions sponsorship / citizenship",
+   "Note: You are applying for a position that is located in a facility that handles information that is subject to export control restrictions by the Department of Energy under 10 CFR Part 810."
+  ],
+  "via_simplify": false,
+  "sponsorship": "",
+  "salary": "",
+  "posted_at": 1796230306.0,
+  "first_seen": 1796233366.8534405,
+  "status": "open",
+  "closed_at": null,
+  "origin": "sweep:greenhouse:kairospower",
+  "priority": false,
+  "key": "greenhouse:6240950004"
+ },
+ {
+  "company": "Jefferies",
+  "title": "Data Engineering Analyst - Corporate Technology",
+  "url": "https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5089",
+  "locations": [
+   "Jersey City, NJ, United States"
+  ],
+  "loc_tier": "us_pay",
+  "bucket": "no_yoe",
+  "score": 75,
+  "matched_skills": [
+   "airflow",
+   "backend",
+   "ci/cd",
+   "data pipelines",
+   "frontend",
+   "full stack",
+   "git",
+   "python",
+   "snowflake",
+   "sql",
+   "system design"
+  ],
+  "missing_skills": [
+   "dbt"
+  ],
+  "yoe_min": 1.0,
+  "yoe_preferred": null,
+  "yoe_snippet": "\u2022 1-3 years of experience in data engineering or analytics engineering, with a fo",
+  "masters": false,
+  "phd": false,
+  "warnings": [
+   "senior-leaning wording"
+  ],
+  "auth": null,
+  "via_simplify": false,
+  "sponsorship": "",
+  "salary": "",
+  "posted_at": 1796169600.0,
+  "first_seen": 1796233366.8534405,
+  "status": "open",
+  "closed_at": null,
+  "origin": "Jefferies",
+  "priority": false,
+  "key": "oracle:5089"
+ },
+ {
+  "company": "Cape",
+  "title": "Operations Analyst, Enterprise",
+  "url": "https://jobs.ashbyhq.com/Cape/c6c7f8aa-554f-4262-b683-a8fad3d03ac9",
+  "locations": [
+   "Hybrid: New York, NY",
+   "New York, New York"
+  ],
+  "loc_tier": "us_pay",
+  "bucket": "no_yoe",
+  "score": 38,
+  "matched_skills": [
+   "rest apis",
+   "security"
+  ],
+  "missing_skills": [],
+  "yoe_min": 1.0,
+  "yoe_preferred": null,
+  "yoe_snippet": "- 1-4 years in a technical customer-facing role such as technical support, soluti",
+  "masters": false,
+  "phd": false,
+  "warnings": [
+   "senior-leaning wording"
+  ],
+  "auth": null,
+  "via_simplify": false,
+  "sponsorship": "",
+  "salary": "",
+  "posted_at": 1796225872.969,
+  "first_seen": 1796233366.8534405,
+  "status": "open",
+  "closed_at": null,
+  "origin": "sweep:ashby:cape",
+  "priority": false,
+  "key": "ashby:c6c7f8aa-554f-4262-b683-a8fad3d03ac9"
+ },
+ {
+  "company": "MEMX",
+  "title": "Information Security Engineer",
+  "url": "https://job-boards.greenhouse.io/memx/jobs/5498769008",
+  "locations": [
+   "United States"
+  ],
+  "loc_tier": "us_pay",
+  "bucket": "grad",
+  "score": 79,
+  "matched_skills": [
+   "distributed systems",
+   "linux",
+   "networking",
+   "security",
+   "systems programming"
+  ],
+  "missing_skills": [],
+  "yoe_min": 1.0,
+  "yoe_preferred": null,
+  "yoe_snippet": "\u2022 1-3 years or more of experience in information security, IT infrastructure, or",
   "masters": false,
   "phd": false,
   "warnings": [],
@@ -247,12 +491,12 @@
   "via_simplify": false,
   "sponsorship": "",
   "salary": "",
-  "posted_at": 1796014800.0,
-  "first_seen": 1796061542.0819187,
+  "posted_at": 1796230024.0,
+  "first_seen": 1796233366.8534405,
   "status": "open",
   "closed_at": null,
-  "origin": "PepsiCo",
+  "origin": "sweep:greenhouse:memx",
   "priority": false,
-  "key": "icims:484481"
+  "key": "greenhouse:5498769008"
  }
 ]
