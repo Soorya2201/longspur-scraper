@@ -1,5 +1,5 @@
 {
- "data_changed_at": 1796219928.0428839,
+ "data_changed_at": 1796227409.1216528,
  "jobs": {
   "amazon:10406284": {
    "auth": null,
@@ -2636,7 +2636,7 @@
   "amazon:10574564": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1796227409.1216528,
    "company": "Amazon",
    "first_seen": 1792796368.2003212,
    "loc_tier": "us_pay",
@@ -2656,7 +2656,7 @@
    "salary": "",
    "score": 56,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "Robotics Systems Engineer I, Tech Deployment",
    "url": "https://www.amazon.jobs/en/jobs/10574564/robotics-systems-engineer-i-tech-deployment",
    "via_simplify": false,
@@ -11421,7 +11421,7 @@
    "posted_at": 1792706910.0,
    "priority": true,
    "salary": "",
-   "score": 87,
+   "score": 88,
    "sponsorship": "",
    "status": "open",
    "title": "Machine Learning Engineer, Answers Knowledge and Information - Proactive",
@@ -63621,8 +63621,7 @@
    "first_seen": 1796173085.9918509,
    "loc_tier": "us_grad",
    "locations": [
-    "Bellevue, WA",
-    "Bellevue, Washington"
+    "Bellevue, WA"
    ],
    "masters": false,
    "matched_skills": [
@@ -63633,16 +63632,16 @@
    "missing_skills": [
     "c#"
    ],
-   "origin": "sweep:ashby:rivet",
+   "origin": "Simplify New-Grad feed",
    "phd": false,
-   "posted_at": 1795971613.023,
+   "posted_at": 1795910400,
    "priority": false,
    "salary": "",
    "score": 69,
    "sponsorship": "Other",
    "status": "open",
-   "title": "Software Engineer, XR Team (New Grads)",
-   "url": "https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df",
+   "title": "Software Engineer New Grad - XR Team",
+   "url": "https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df/application?embed=true",
    "via_simplify": true,
    "warnings": [],
    "yoe_min": 0.0,
@@ -128867,6 +128866,41 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "ibm:146407": {
+   "auth": [
+    "mention",
+    "sponsorship not verified",
+    "IBM's feed sends only a teaser and the full posting isn't read yet: sponsorship not verified"
+   ],
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "IBM",
+   "first_seen": 1796227409.1216528,
+   "loc_tier": "tx",
+   "locations": [
+    "Austin, US, United States"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "backend"
+   ],
+   "missing_skills": [],
+   "origin": "IBM",
+   "phd": false,
+   "posted_at": null,
+   "priority": true,
+   "salary": "",
+   "score": 40,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Entry Level Software Engineer 2027",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=146407",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "ibm:146459": {
    "auth": [
     "mention",
@@ -129132,7 +129166,7 @@
   "icims:129410": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": 1794477661.487638,
+   "closed_at": null,
    "company": "Charles Schwab",
    "first_seen": 1794001032.1473207,
    "loc_tier": "tx",
@@ -129152,12 +129186,12 @@
    "missing_skills": [],
    "origin": "Charles Schwab",
    "phd": false,
-   "posted_at": 1793941200.0,
+   "posted_at": 1796187600.0,
    "priority": false,
    "salary": "",
    "score": 80,
    "sponsorship": "",
-   "status": "closed",
+   "status": "open",
    "title": "Jr. Software Developer",
    "url": "https://career-schwab.icims.com/jobs/129410/job",
    "via_simplify": false,
@@ -129552,6 +129586,48 @@
    "yoe_min": null,
    "yoe_preferred": null,
    "yoe_snippet": ""
+  },
+  "icims:20757": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Cotiviti",
+   "first_seen": 1796227409.1216528,
+   "loc_tier": "remote_us",
+   "locations": [
+    "Remote, UNAVAILABLE, US"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "agents",
+    "algorithms",
+    "ci/cd",
+    "databases",
+    "docker",
+    "frontend",
+    "git",
+    "java",
+    "object-oriented design",
+    "react",
+    "rest apis",
+    "sql"
+   ],
+   "missing_skills": [],
+   "origin": "Cotiviti",
+   "phd": false,
+   "posted_at": 1796187600.0,
+   "priority": false,
+   "salary": "",
+   "score": 85,
+   "sponsorship": "Other",
+   "status": "open",
+   "title": "Associate Software Engineer",
+   "url": "https://careers-cotiviti.icims.com/jobs/20757/job",
+   "via_simplify": true,
+   "warnings": [],
+   "yoe_min": 0.0,
+   "yoe_preferred": null,
+   "yoe_snippet": "\u2022 0-1 year of professional Java development experience."
   },
   "icims:2102": {
    "auth": null,
@@ -130276,7 +130352,7 @@
   "icims:484481": {
    "auth": null,
    "bucket": "no_yoe",
-   "closed_at": 1796076311.7289977,
+   "closed_at": null,
    "company": "PepsiCo",
    "first_seen": 1796061542.0819187,
    "loc_tier": "us_pay",
@@ -130299,7 +130375,7 @@
    "salary": "",
    "score": 64,
    "sponsorship": "",
-   "status": "closed",
+   "status": "open",
    "title": "Business Systems Analyst | Kroger Data & AI Enablement",
    "url": "https://uscareers-pepsico.icims.com/jobs/484481/job",
    "via_simplify": false,
@@ -136184,6 +136260,44 @@
    "yoe_min": null,
    "yoe_preferred": null,
    "yoe_snippet": ""
+  },
+  "lever:7d78e2b9-7916-4d30-b1e4-3ecfb41206e2": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Veeva Systems",
+   "first_seen": 1796227409.1216528,
+   "loc_tier": "us_pay",
+   "locations": [
+    "Massachusetts - Boston"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "airflow",
+    "aws",
+    "bash",
+    "ci/cd",
+    "git",
+    "kubernetes"
+   ],
+   "missing_skills": [
+    "terraform"
+   ],
+   "origin": "Veeva Systems",
+   "phd": false,
+   "posted_at": 1791915004.637,
+   "priority": false,
+   "salary": "",
+   "score": 68,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Associate DevOps Engineer",
+   "url": "https://jobs.lever.co/veeva/7d78e2b9-7916-4d30-b1e4-3ecfb41206e2",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": 1.0,
+   "yoe_preferred": null,
+   "yoe_snippet": "\u2022 1+ years hands-on experience with AWS and Kubernetes"
   },
   "lever:7dd45151-9d8a-45a4-bb33-86fb88c1995d": {
    "auth": null,
@@ -175189,6 +175303,37 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "smartrecruiters:744000164811525": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Turner & Townsend",
+   "first_seen": 1796227409.1216528,
+   "loc_tier": "tx",
+   "locations": [
+    "Houston, Texas, US"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "databases"
+   ],
+   "missing_skills": [],
+   "origin": "Turner & Townsend",
+   "phd": false,
+   "posted_at": 1796222860.098,
+   "priority": false,
+   "salary": "",
+   "score": 25,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Project Controls Analyst",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000164811525-project-controls-analyst",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "smartrecruiters:78366121": {
    "auth": [
     "mention",
@@ -178708,11 +178853,11 @@
    "priority": false,
    "salary": "",
    "score": 81,
-   "sponsorship": "Other",
+   "sponsorship": "",
    "status": "open",
    "title": "2027 University Graduate - Data Scientist",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Data-Scientist_R173462",
-   "via_simplify": true,
+   "via_simplify": false,
    "warnings": [],
    "yoe_min": 0.0,
    "yoe_preferred": null,
@@ -186748,6 +186893,37 @@
    "title": "Banking - Investment Banking, Full Time Analyst, Houston - US 2027",
    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Houston-Texas-United-States/Banking---Investment-Banking--Full-Time-Analyst--Houston---US-2027_26978694",
    "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
+  "workday:citi:26985336": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Citi",
+   "first_seen": 1796227409.1216528,
+   "loc_tier": "us_pay",
+   "locations": [
+    "NYC"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "statistics"
+   ],
+   "missing_skills": [],
+   "origin": "Simplify New-Grad feed",
+   "phd": false,
+   "posted_at": 1796224323,
+   "priority": false,
+   "salary": "",
+   "score": 31,
+   "sponsorship": "Other",
+   "status": "open",
+   "title": "Global Strategy & Macro Group Analyst New Grad",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Client---Global-Strategy---Macro-Group--Full-Time-Analyst--New-York-City---US--2027_26985336",
+   "via_simplify": true,
    "warnings": [],
    "yoe_min": null,
    "yoe_preferred": null,
