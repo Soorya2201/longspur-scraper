@@ -1,0 +1,66 @@
+{
+ "job_id": "adt--cloud-devops-engineer--b9450ed2",
+ "date_folder": "2026-12-01",
+ "key": "oracle:3022850",
+ "company": "ADT",
+ "title": "Cloud DevOps Engineer",
+ "url": "https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022850",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 75,
+ "priority_company": false,
+ "locations": [
+  "Irving, TX, United States",
+  "Boca Raton, FL, United States"
+ ],
+ "location_tier": "tx",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "azure",
+  "bash",
+  "ci/cd",
+  "docker",
+  "gcp",
+  "kubernetes",
+  "machine learning",
+  "networking",
+  "python",
+  "rest apis",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-12-02T00:00:00Z",
+ "first_seen": "2026-12-02T23:29:39Z",
+ "job_description": "Duties and Responsibilities:\n\n• Manage cloud environments in accordance with company security guidelines across multi-cloud infrastructure (GCP primary, AWS, Azure, OCI), programmatically enforcing Org Policies, resource guardrails, and secure identities.\n\n• Ensure application performance, uptime, and scalability in the cloud using multi-zone GCE Managed Instance Groups (MIGs) with predictive autoscaling, custom auto-healing policies, and serverless Cloud Run Services.\n\n• Design enterprise-wide Cloud solutions to implement IAC utilizing production-scale Terraform modules and automated Golden Image pipelines (Packer/Ansible).\n\n• Responsible for creating, automating, and implementing scalable solutions for the CI/CD pipeline including optimizations, monitoring, QA defect management, and support of the end-to-end release process.\n\n• Design and implement ephemeral application environments using IAC and code pipelines to enable rapid testing and agile software delivery.\n\n• Evaluate and identify the best cloud solutions in collaboration with Architecture and Development teams by designing secure, segmented VPC architectures using Shared VPCs, Private Service Connect (PSC), and cloud-native transit routing.\n\n• Implement and maintain, customize, monitor, and troubleshoot a wide variety of automation tools, DevOps scripts, and integrations, utilizing the GCE API, Cloud Run API (v2) for Services and Jobs, and cloud-native SDKs.\n\n• Design and Implement Self-Service Cloud infrastructure provisioning using infrastructure as code tools and automated templates to allow developer teams to safely spin up resources on demand.\n\n• Partner with development teams to ensure agile software delivery and DevOps practices are applied, translating complex security, network segmentation, and compute patterns into frictionless developer guidelines.\n\n• Proactively drive the initiative to establish, document, and enforce modern enterprise standards for IAM (Least Privilege, Workload Identity), cloud security, cost efficiency (Active Assist rightsizing), and infrastructure automation with minimal supervision.\n\n• Embed advanced DevSecOps security scanners directly into CI/CD pipelines, establishing automated gates using secret detection, dependency vulnerability scanning, code quality, SAST and IaC policy-as-code.\n\n• Design and implement ServiceNow integrations (REST APIs, Flow Designer) to automate ITSM workflows, mapping change management processes, incident reporting, and infrastructure provisioning approvals directly to CI/CD pipelines.\n\n• Build and maintain centralized observability dashboards using Grafana and Dynatrace to monitor application performance, infrastructure health, and pipeline metrics.\n\n• Maintain the integrity of services integrated with our cloud environments, including proprietary in-house systems and external integrations.\n\n• Maintain documentation of infrastructure and processes, including network segmentation architectures, GCE automation frameworks, and pipeline security configurations.\n\n• Troubleshoot issues pertaining to applications hosted in the cloud, leveraging centralized logging, cross-cloud monitoring, and health check debugging.\n\n• Assist in redesigning on-prem applications to maximize cloud advantages during migration, leveraging containers, autoscaling, and private APIs where applicable.\n\n• Provide versatile platform support across the organization, demonstrating the patience, empathy, and adaptability needed to effectively assist and collaborate with a wide range of stakeholders—from highly technical software engineers to non-technical business partners.\n\n• Lead and Mentor DevOps team on modern GCP, OCI, Azure, and AWS best practices, IAC standards, and cloud governance frameworks.\n\nSkills and Qualifications:\n\n• 8+ years DevOps with an understanding of CI/CD processes, integration concepts and multi-cloud infrastructure automation.\n\n• Proven self-starter with the demonstrated ability to take complete ownership of projects, proactively identify gaps in standards, and drive new initiatives to completion.\n\n• Excellent communicator (written and verbal): Exceptional ability to translate complex cloud and infrastructure concepts into plain, accessible language for non-technical stakeholders, while maintaining high technical credibility when advising engineering teams.\n\n• Professional experience with GCP (primary), Azure, AWS, and OCI (secondary) to support a robust multi-cloud strategy.\n\n• Expertise in GCE and programmatic VM management, including hands-on experience with the GCE API, instance templates, Managed/Unmanaged Instance Groups, custom machine shapes, OS Login, and GCE snapshot retention schedules.\n\n• Deep knowledge of the GCP Cloud Run API (v2) for deploying containerized serverless Services and Jobs.\n\n• Advanced cloud networking and security tagging expertise, covering Shared VPCs, Cloud NAT, Cloud Router, and firewall rules enforced via Secure Tags (Resource Manager Tags).\n\n• Deep DevSecOps toolchain expertise, with hands-on experience configuring and managing Gitleaks, Snyk, SonarQube, and Checkov to enforce gate compliance within CI/CD pipelines.\n\n• Hands-on ServiceNow development experience (REST APIs, workflow automation, and ITSM integrations).\n\n• Familiarity with Grafana for building customized observability visualizations, tracing, and metric querying, in addition to enterprise platforms like Dynatrace.\n\n• Proven track record of implementing cost-efficiency and FinOps standards (such as dynamic resource scheduling, rightsizing metrics, and storage tiering).\n\n• Fluency with scripting and tooling with one of the following: Python, Bash Scripting, groovy, PowerShell.\n\n• Knowledge of network concepts: IP addressing, DNS, load balancing, private endpoints, and API-driven ingress/egress.\n\n• Familiarity with Atlassian products including JIRA and Confluence.\n\n• Experience with CICD Automation Tools such as Harness.\n\n• Experience in creating and managing Docker based containers.\n\n• Docker and Kubernetes especially regarding GCP/GKE.\n\n• Configuration tools such as Ansible, Puppet, Chef.\n\n• IAC tools such as Terraform (building multi-tenant, secure, reusable modules for multi-cloud deployments).\n\n• Research an implement monitoring and AI/ML Ops principles into Pipelines.\n\n• Integration with SOAP and REST API (including orchestrating operations via native cloud APIs and IT service platforms).\n\n• CICD and Release Automation and change control processes.\n\n• Experience in working in large environments with multiple work streams and vendors.\n\n• SAFe process understanding and experience.\n\n• Strong analytical and problem-solving skills with a dedicated approach to getting things done.\n\n• Ability to work independently as well as collaboratively on cross-functional teams.\n\n• Ability to perform in a dynamic, fast-changing work environment.\n\n",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022850",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/2026-12-01/resumes/adt--cloud-devops-engineer--b9450ed2.docx",
+ "output_status": "builder/2026-12-01/status/adt--cloud-devops-engineer--b9450ed2.json",
+ "output_answers": "builder/2026-12-01/answers/adt--cloud-devops-engineer--b9450ed2.json",
+ "output_cover_letter": "builder/2026-12-01/cover_letters/adt--cloud-devops-engineer--b9450ed2.docx",
+ "job_link": "https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022850",
+ "apply_link": "https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022850",
+ "company_size": "large",
+ "company_size_basis": "enterprise hiring system (oracle)",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (enterprise hiring system (oracle))",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}
