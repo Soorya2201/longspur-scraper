@@ -1,5 +1,5 @@
 {
- "data_changed_at": 1796288684.107715,
+ "data_changed_at": 1796295145.926105,
  "jobs": {
   "amazon:10406284": {
    "auth": null,
@@ -13556,7 +13556,7 @@
    "posted_at": 1794256148.0,
    "priority": true,
    "salary": "",
-   "score": 81,
+   "score": 82,
    "sponsorship": "",
    "status": "open",
    "title": "Health Research Data Engineer",
@@ -32026,7 +32026,7 @@
    "posted_at": 1783954950.589,
    "priority": true,
    "salary": "$155K \u2013 $270K \u2022 Offers Equity",
-   "score": 81,
+   "score": 80,
    "sponsorship": "",
    "status": "open",
    "title": "Member of Technical Staff, Software Generalist",
@@ -34568,7 +34568,7 @@
   "ashby:5a682b9f-ef1a-4e47-813a-72b23414d43e": {
    "auth": null,
    "bucket": "no_yoe",
-   "closed_at": null,
+   "closed_at": 1796295145.926105,
    "company": "OpenAI",
    "first_seen": 1791233512.506559,
    "loc_tier": "bay",
@@ -34596,7 +34596,7 @@
    "salary": "$170K \u2013 $220K \u2022 Offers Equity",
    "score": 76,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "People Research Scientist",
    "url": "https://jobs.ashbyhq.com/openai/5a682b9f-ef1a-4e47-813a-72b23414d43e",
    "via_simplify": false,
@@ -59512,7 +59512,7 @@
    "posted_at": 1795367561.4,
    "priority": true,
    "salary": "$380K \u2013 $500K",
-   "score": 82,
+   "score": 81,
    "sponsorship": "",
    "status": "open",
    "title": "Research Engineer/Research Scientist-Post Training, Proactivity",
@@ -61255,7 +61255,7 @@
    "posted_at": 1792689559.968,
    "priority": true,
    "salary": "$141.5K \u2013 $192K \u2022 Offers Equity",
-   "score": 72,
+   "score": 73,
    "sponsorship": "",
    "status": "open",
    "title": "Analytics Engineer",
@@ -69991,7 +69991,7 @@
   "eightfold:200041565": {
    "auth": null,
    "bucket": "masters",
-   "closed_at": null,
+   "closed_at": 1796295145.926105,
    "company": "Microsoft",
    "first_seen": 1796173085.9918509,
    "loc_tier": "us_pay",
@@ -70019,7 +70019,7 @@
    "salary": "",
    "score": 78,
    "sponsorship": "Other",
-   "status": "open",
+   "status": "closed",
    "title": "Software Engineering - Commercial Engineering & AI (CEAI)",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393556914839",
    "via_simplify": true,
@@ -72328,7 +72328,7 @@
    "posted_at": 1789603200,
    "priority": true,
    "salary": "",
-   "score": 83,
+   "score": 82,
    "sponsorship": "",
    "status": "open",
    "title": "Machine Learning Engineer - College Graduate",
@@ -136847,7 +136847,7 @@
   "lever:80bd96d8-b824-40ef-9cfe-01860583c4fe": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": 1795665819.1359613,
+   "closed_at": null,
    "company": "CrossCountry Consulting",
    "first_seen": 1794871359.1095762,
    "loc_tier": "us_pay",
@@ -136866,17 +136866,17 @@
     "typescript"
    ],
    "missing_skills": [],
-   "origin": "Simplify New-Grad feed",
+   "origin": "CrossCountry Consulting",
    "phd": false,
-   "posted_at": 1794871977,
+   "posted_at": 1794858223.132,
    "priority": false,
    "salary": "",
    "score": 84,
-   "sponsorship": "Other",
-   "status": "closed",
-   "title": "Junior Forward Deployed Software Engineer",
-   "url": "https://jobs.lever.co/crosscountry-consulting/80bd96d8-b824-40ef-9cfe-01860583c4fe/apply",
-   "via_simplify": true,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Jr. Forward Deployed Software Engineer - (VA)",
+   "url": "https://jobs.lever.co/crosscountry-consulting/80bd96d8-b824-40ef-9cfe-01860583c4fe",
+   "via_simplify": false,
    "warnings": [],
    "yoe_min": 0.0,
    "yoe_preferred": null,
@@ -167059,7 +167059,7 @@
   "simplify:9bdd8995-6afb-43bb-bb7a-b461fddace53": {
    "auth": null,
    "bucket": "masters",
-   "closed_at": null,
+   "closed_at": 1796295145.926105,
    "company": "Qualcomm",
    "first_seen": 1792762329.0016935,
    "loc_tier": "ca",
@@ -167089,7 +167089,7 @@
    "salary": "",
    "score": 87,
    "sponsorship": "Other",
-   "status": "open",
+   "status": "closed",
    "title": "AI Software Core Software Engineer - AI Software Platform - Machine Learning Engineering",
    "url": "https://qualcomm.eightfold.ai/careers/job/446718120116",
    "via_simplify": true,
@@ -180438,28 +180438,34 @@
   },
   "workday:adobe:R173575": {
    "auth": null,
-   "bucket": "grad",
+   "bucket": "masters",
    "closed_at": null,
    "company": "Adobe",
    "first_seen": 1796259362.0178273,
    "loc_tier": "bay",
    "locations": [
-    "San Jose, CA"
+    "San Jose"
    ],
-   "masters": false,
+   "masters": true,
    "matched_skills": [
-    "machine learning"
+    "algorithms",
+    "machine learning",
+    "optimization",
+    "recommender systems",
+    "statistics",
+    "system design",
+    "time series"
    ],
    "missing_skills": [],
-   "origin": "Simplify New-Grad feed",
-   "phd": false,
-   "posted_at": 1796169600,
+   "origin": "Adobe",
+   "phd": true,
+   "posted_at": 1796198400.0,
    "priority": false,
    "salary": "",
-   "score": 49,
+   "score": 89,
    "sponsorship": "Other",
    "status": "open",
-   "title": "Machine Learning Engineer New Grad",
+   "title": "2027 University Graduate - Machine Learning Engineer",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575",
    "via_simplify": true,
    "warnings": [],
@@ -180539,26 +180545,32 @@
    "first_seen": 1796259362.0178273,
    "loc_tier": "bay",
    "locations": [
-    "San Jose, CA"
+    "San Jose"
    ],
    "masters": false,
-   "matched_skills": [],
+   "matched_skills": [
+    "c++",
+    "javascript",
+    "machine learning",
+    "python",
+    "statistics"
+   ],
    "missing_skills": [],
-   "origin": "Simplify New-Grad feed",
-   "phd": false,
-   "posted_at": 1796169600,
+   "origin": "Adobe",
+   "phd": true,
+   "posted_at": 1796198400.0,
    "priority": false,
    "salary": "",
-   "score": 52,
+   "score": 87,
    "sponsorship": "Other",
    "status": "open",
-   "title": "Research Scientist/Engineer New Grad",
+   "title": "2027 University Graduate - Research Scientist/Engineer",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589",
    "via_simplify": true,
    "warnings": [],
-   "yoe_min": null,
+   "yoe_min": 0.0,
    "yoe_preferred": null,
-   "yoe_snippet": ""
+   "yoe_snippet": "\u2022 0-1 + years of experience in specific skill/field(s)"
   },
   "workday:adobe:R173600": {
    "auth": null,
@@ -180568,26 +180580,32 @@
    "first_seen": 1796259362.0178273,
    "loc_tier": "bay",
    "locations": [
-    "SF"
+    "San Francisco"
    ],
    "masters": false,
-   "matched_skills": [],
+   "matched_skills": [
+    "c++",
+    "javascript",
+    "machine learning",
+    "python",
+    "statistics"
+   ],
    "missing_skills": [],
-   "origin": "Simplify New-Grad feed",
-   "phd": false,
-   "posted_at": 1796169600,
+   "origin": "Adobe",
+   "phd": true,
+   "posted_at": 1796198400.0,
    "priority": false,
    "salary": "",
-   "score": 52,
+   "score": 87,
    "sponsorship": "Other",
    "status": "open",
-   "title": "Research Scientist/Engineer New Grad",
+   "title": "2027 University Graduate - Research Scientist/Engineer",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600",
    "via_simplify": true,
    "warnings": [],
-   "yoe_min": null,
+   "yoe_min": 0.0,
    "yoe_preferred": null,
-   "yoe_snippet": ""
+   "yoe_snippet": "\u2022 0-1 + years of experience in specific skill/field(s)"
   },
   "workday:adobe:R173690": {
    "auth": null,
@@ -184252,6 +184270,42 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "workday:bdx:R": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "BD",
+   "first_seen": 1796295145.926105,
+   "loc_tier": "ca",
+   "locations": [
+    "USA CA - San Diego Bldg A&B"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "c",
+    "c++",
+    "embedded",
+    "object-oriented design",
+    "python",
+    "testing"
+   ],
+   "missing_skills": [],
+   "origin": "BD",
+   "phd": false,
+   "posted_at": 1796198400.0,
+   "priority": false,
+   "salary": "",
+   "score": 75,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Embedded Software Engineer",
+   "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-CA---San-Diego-Bldg-AB/Embedded-Software-Engineer_R-557269",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": 1.0,
+   "yoe_preferred": null,
+   "yoe_snippet": "\u2022 1\u20133 years of software development experience."
+  },
   "workday:blackrock:R266203": {
    "auth": null,
    "bucket": "no_yoe",
@@ -187546,7 +187600,7 @@
   "workday:cisco:2025220": {
    "auth": null,
    "bucket": "no_yoe",
-   "closed_at": 1796161112.529809,
+   "closed_at": null,
    "company": "Cisco",
    "first_seen": 1791233512.506559,
    "loc_tier": "bay",
@@ -187570,7 +187624,7 @@
    "salary": "",
    "score": 84,
    "sponsorship": "",
-   "status": "closed",
+   "status": "open",
    "title": "Software Engineer, Cisco Cloud Control / Catalyst Center",
    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Software-Engineer--Cisco-Cloud-Control---Catalyst-Center_2025220-1",
    "via_simplify": false,
@@ -188853,20 +188907,23 @@
    ],
    "masters": false,
    "matched_skills": [
-    "system design",
-    "testing"
+    "data pipelines",
+    "python",
+    "spark",
+    "sql",
+    "system design"
    ],
    "missing_skills": [],
    "origin": "Conagra Brands",
    "phd": false,
-   "posted_at": 1795420800.0,
+   "posted_at": 1794816000.0,
    "priority": false,
    "salary": "",
-   "score": 37,
+   "score": 75,
    "sponsorship": "",
    "status": "open",
-   "title": "SAP Systems Analyst",
-   "url": "https://conagrabrands.wd1.myworkdayjobs.com/Careers_US/job/Omaha-Nebraska/SAP-Systems-Analyst_Req-040146",
+   "title": "Forward Deployed Engineer, Palantir",
+   "url": "https://conagrabrands.wd1.myworkdayjobs.com/Careers_US/job/Omaha-Nebraska/Forward-Deployed-Engineer--Palantir_Req-040139",
    "via_simplify": false,
    "warnings": [],
    "yoe_min": null,
@@ -190215,50 +190272,44 @@
   },
   "workday:crowe:R": {
    "auth": null,
-   "bucket": "intern",
+   "bucket": "grad",
    "closed_at": null,
    "company": "Crowe",
    "first_seen": 1791233512.506559,
-   "loc_tier": "bay",
+   "loc_tier": "tx",
    "locations": [
-    "San Jose CA USA",
-    "San Francisco CA USA",
-    "Costa Mesa CA USA",
-    "Los Angeles CA USA",
-    "Sacramento CA USA",
-    "Dallas TX USA",
     "Houston TX USA",
-    "Austin TX USA"
+    "Sarasota FL USA",
+    "Chicago IL USA",
+    "Denver CO USA",
+    "Atlanta GA USA"
    ],
    "masters": false,
    "matched_skills": [
-    "deep learning",
-    "docker",
-    "git",
-    "kubernetes",
-    "linux",
-    "machine learning",
-    "nlp",
+    "aws",
+    "azure",
+    "gcp",
     "optimization",
-    "python",
     "security"
    ],
    "missing_skills": [],
    "origin": "Crowe",
    "phd": false,
-   "posted_at": 1795593600.0,
+   "posted_at": 1795161600.0,
    "priority": false,
    "salary": "",
-   "score": 68,
+   "score": 82,
    "sponsorship": "Other",
    "status": "open",
-   "title": "Machine Learning Intern",
-   "url": "https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Chicago-IL-USA/Machine-Learning-Intern_R-71005",
+   "title": "Microsoft Security Engineer",
+   "url": "https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Sarasota-FL-USA/Microsoft-Security-Engineer_R-52730",
    "via_simplify": true,
-   "warnings": [],
-   "yoe_min": null,
+   "warnings": [
+    "asks 6+ yrs"
+   ],
+   "yoe_min": 6.0,
    "yoe_preferred": null,
-   "yoe_snippet": ""
+   "yoe_snippet": "\u2022 6+ years of experience in cybersecurity, information technology, security engi"
   },
   "workday:csiweb:R": {
    "auth": null,
@@ -199919,6 +199970,48 @@
    "yoe_preferred": null,
    "yoe_snippet": "\u2022 Master's Level Degree and 0 years related work experience; Bachelor's Level Degree and relate"
   },
+  "workday:kla:2643019": {
+   "auth": null,
+   "bucket": "intern",
+   "closed_at": null,
+   "company": "KLA",
+   "first_seen": 1796295145.926105,
+   "loc_tier": "bay",
+   "locations": [
+    "Milpitas, CA"
+   ],
+   "masters": true,
+   "matched_skills": [
+    "algorithms",
+    "c++",
+    "computer vision",
+    "deep learning",
+    "machine learning",
+    "python",
+    "pytorch",
+    "robotics",
+    "scikit-learn",
+    "tensorflow"
+   ],
+   "missing_skills": [
+    "swift"
+   ],
+   "origin": "KLA",
+   "phd": false,
+   "posted_at": 1796198400.0,
+   "priority": false,
+   "salary": "",
+   "score": 77,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Computer Vision / Algorithm Engineering Intern",
+   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "workday:kla:2643260": {
    "auth": null,
    "bucket": "intern",
@@ -202985,13 +203078,13 @@
   },
   "workday:nextracker:NX": {
    "auth": null,
-   "bucket": "grad",
-   "closed_at": 1795248257.28949,
-   "company": "Nextpower",
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Nextracker (Nextpower)",
    "first_seen": 1794508120.51478,
    "loc_tier": "bay",
    "locations": [
-    "Fremont, CA"
+    "Fremont, South Bldg, California - USA"
    ],
    "masters": false,
    "matched_skills": [
@@ -203009,17 +203102,17 @@
     "kubernetes"
    ],
    "missing_skills": [],
-   "origin": "Simplify New-Grad feed",
+   "origin": "Nextracker (Nextpower)",
    "phd": false,
-   "posted_at": 1784851200,
+   "posted_at": 1784876400.0,
    "priority": false,
    "salary": "",
-   "score": 92,
-   "sponsorship": "Other",
-   "status": "closed",
-   "title": "Forward Deployed Engineer - AI",
+   "score": 87,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Forward Deployed Engineer (AI)",
    "url": "https://nextracker.wd5.myworkdayjobs.com/nextpower_careers/job/Fremont-South-Bldg-California---USA/Forward-Deployed-Engineer--AI-_NX-4260",
-   "via_simplify": true,
+   "via_simplify": false,
    "warnings": [],
    "yoe_min": 0.0,
    "yoe_preferred": null,
@@ -206315,6 +206408,37 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "workday:pg:R000163289": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Procter & Gamble",
+   "first_seen": 1796295145.926105,
+   "loc_tier": "us_pay",
+   "locations": [
+    "BOSTON GO & TECH CENTER"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "agents"
+   ],
+   "missing_skills": [],
+   "origin": "Procter & Gamble",
+   "phd": false,
+   "posted_at": 1796198400.0,
+   "priority": false,
+   "salary": "",
+   "score": 25,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Financial Analyst \u2013 Forecasting, Reporting & Digital Transformation",
+   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/BOSTON-GO--TECH-CENTER/Financial-Analyst---Forecasting--Reporting---Digital-Transformation_R000163289",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "workday:philips:587083": {
    "auth": null,
    "bucket": "grad",
@@ -209081,6 +209205,37 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "workday:selinc:2026": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Schweitzer Engineering Laboratories",
+   "first_seen": 1796295145.926105,
+   "loc_tier": "us_pay",
+   "locations": [
+    "Washington - Pullman"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "full stack"
+   ],
+   "missing_skills": [],
+   "origin": "Schweitzer Engineering Laboratories",
+   "phd": false,
+   "posted_at": 1796198400.0,
+   "priority": false,
+   "salary": "",
+   "score": 35,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Software Engineer \u2013 Full Stack (Multiple Openings)",
+   "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Software-Engineer---Full-Stack--Multiple-Openings-_2026-26149",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "workday:selinc:2026-23371": {
    "auth": null,
    "bucket": "no_yoe",
@@ -210223,50 +210378,82 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "workday:symbotic:R8582": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Symbotic",
+   "first_seen": 1796295145.926105,
+   "loc_tier": "us_pay",
+   "locations": [
+    "USA Wilmington,  MA - HQ"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "c",
+    "c++",
+    "distributed systems",
+    "embedded",
+    "linux",
+    "machine learning",
+    "networking",
+    "robotics",
+    "systems programming"
+   ],
+   "missing_skills": [],
+   "origin": "Symbotic",
+   "phd": false,
+   "posted_at": 1796198400.0,
+   "priority": false,
+   "salary": "",
+   "score": 74,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Embedded Software Engineer",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Embedded-Software-Engineer_R8582",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "workday:tamus:R": {
    "auth": [
     "mention",
     "mentions sponsorship / citizenship",
-    "Important Notice Regarding H1-B Sponsorship: Your employment at Texas A&M AgriLife may require nonimmigrant sponsorship."
+    "Important Notice Regarding H1B Sponsorship: Your employment at Texas A&M AgriLife may require nonimmigrant sponsorship."
    ],
-   "bucket": "grad",
+   "bucket": "no_yoe",
    "closed_at": null,
    "company": "Texas A&M AgriLife Research",
    "first_seen": 1795536109.2487228,
    "loc_tier": "tx",
    "locations": [
-    "College Station, TX"
+    "Temple, TX"
    ],
    "masters": false,
    "matched_skills": [
-    "bash",
+    "data pipelines",
     "databases",
-    "evaluation",
-    "git",
-    "linux",
-    "python",
-    "statistics"
+    "machine learning",
+    "python"
    ],
-   "missing_skills": [
-    "r"
-   ],
+   "missing_skills": [],
    "origin": "Texas A&M AgriLife Research",
    "phd": true,
-   "posted_at": 1792738800.0,
+   "posted_at": 1796112000.0,
    "priority": false,
    "salary": "",
-   "score": 76,
+   "score": 78,
    "sponsorship": "",
    "status": "open",
-   "title": "Associate Research Scientist: One Health Bioinformatics and Molecular Diagnostics",
-   "url": "https://tamus.wd1.myworkdayjobs.com/AgriLife_Research_External/job/College-Station-TX/Associate-Research-Scientist--One-Health-Bioinformatics-and-Molecular-Diagnostics_R-098277",
+   "title": "Assistant Research Scientist",
+   "url": "https://tamus.wd1.myworkdayjobs.com/AgriLife_Research_External/job/Temple-TX/Assistant-Research-Scientist_R-099259",
    "via_simplify": false,
-   "warnings": [
-    "asks 3+ yrs"
-   ],
-   "yoe_min": 3.0,
+   "warnings": [],
+   "yoe_min": null,
    "yoe_preferred": null,
-   "yoe_snippet": "\u2022 Three years of research experience beyond the doctoral degree in bioinformatics,"
+   "yoe_snippet": ""
   },
   "workday:tamus:R-089885": {
    "auth": [
@@ -210648,6 +210835,35 @@
    "yoe_preferred": null,
    "yoe_snippet": "\u00b7 1-3 years of experience in asset-based lending, loan operations or financial an"
   },
+  "workday:texascapitalbank:JR106367": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Texas Capital Bank",
+   "first_seen": 1796295145.926105,
+   "loc_tier": "tx",
+   "locations": [
+    "Dallas, TX"
+   ],
+   "masters": false,
+   "matched_skills": [],
+   "missing_skills": [],
+   "origin": "Texas Capital Bank",
+   "phd": false,
+   "posted_at": 1796198400.0,
+   "priority": false,
+   "salary": "",
+   "score": 32,
+   "sponsorship": "",
+   "status": "open",
+   "title": "2028 IB Summer Analyst (for class of 2029)",
+   "url": "https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Dallas-TX/XMLNAME-2028-IB-Summer-Analyst--for-class-of-2029-_JR106367-1",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "workday:thales:R0340353": {
    "auth": null,
    "bucket": "grad",
@@ -210708,6 +210924,35 @@
    "yoe_min": null,
    "yoe_preferred": 2.0,
    "yoe_snippet": "Experience: 2 years required/ 4 years preferred"
+  },
+  "workday:thermofisher:R": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Thermo Fisher Scientific",
+   "first_seen": 1796295145.926105,
+   "loc_tier": "remote_us",
+   "locations": [
+    "Remote, North Carolina, USA"
+   ],
+   "masters": false,
+   "matched_skills": [],
+   "missing_skills": [],
+   "origin": "Thermo Fisher",
+   "phd": false,
+   "posted_at": 1796198400.0,
+   "priority": false,
+   "salary": "",
+   "score": 29,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Operations Finance Analyst I",
+   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Remote-North-Carolina-USA/Operations-Finance-Analyst-I_R-01376629",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": 0.0,
+   "yoe_preferred": null,
+   "yoe_snippet": "\u2022 Bachelor's Degree required, no prior experience required"
   },
   "workday:thinkbrg:JR101279": {
    "auth": null,
@@ -212736,6 +212981,37 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "workday:vfc:R-20261117": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "VF",
+   "first_seen": 1796295145.926105,
+   "loc_tier": "remote_us",
+   "locations": [
+    "USCA > USA > Wisconsin > Remote"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "statistics"
+   ],
+   "missing_skills": [],
+   "origin": "VF",
+   "phd": false,
+   "posted_at": 1796198400.0,
+   "priority": false,
+   "salary": "",
+   "score": 26,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Insights and Performance Analyst (eCommerce)",
+   "url": "https://vfc.wd5.myworkdayjobs.com/vfc_careers/job/USCA--USA--Wisconsin--Remote/Insights-and-Performance-Analyst--eCommerce-_R-20261117-0049",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": 1.0,
+   "yoe_preferred": null,
+   "yoe_snippet": "is great to have, we are most interested in your 1+ years of experience and professional achievements."
+  },
   "workday:viavisolutions:260004983": {
    "auth": null,
    "bucket": "grad",
@@ -214525,21 +214801,23 @@
     "testing"
    ],
    "missing_skills": [],
-   "origin": "Chewy",
+   "origin": "Simplify New-Grad feed",
    "phd": false,
-   "posted_at": 1793952000.0,
+   "posted_at": 1793923200,
    "priority": false,
    "salary": "",
-   "score": 82,
+   "score": 79,
    "sponsorship": "Other",
    "status": "open",
-   "title": "Software Engineer I, Full Stack, Promotions",
+   "title": "Software Engineer 1 - Full Stack - Promotions",
    "url": "https://wd5.myworkdaysite.com/recruiting/chewy/External/job/Boston-MA/Software-Engineer-I--Full-Stack--Promotions_R31442",
    "via_simplify": true,
-   "warnings": [],
-   "yoe_min": 0.0,
+   "warnings": [
+    "asks 2+ yrs"
+   ],
+   "yoe_min": 2.0,
    "yoe_preferred": null,
-   "yoe_snippet": "\u2022 0\u20132 years of software engineering experience, including internships, "
+   "yoe_snippet": "ted field, or equivalent practical experience 0\u00e2\u0080\u00932 years of software engineering experience, including internships, co-ops, or"
   },
   "workday:wd5:R31662": {
    "auth": null,
@@ -214690,6 +214968,51 @@
    "yoe_min": null,
    "yoe_preferred": null,
    "yoe_snippet": ""
+  },
+  "workday:wexinc:R23233": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Wex",
+   "first_seen": 1796295145.926105,
+   "loc_tier": "remote_us",
+   "locations": [
+    "US - Remote",
+    "Portland, ME"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "backend",
+    "ci/cd",
+    "databases",
+    "docker",
+    "git",
+    "java",
+    "kafka",
+    "kubernetes",
+    "rest apis",
+    "security",
+    "sql",
+    "system design"
+   ],
+   "missing_skills": [
+    "microservices"
+   ],
+   "origin": "Wex",
+   "phd": false,
+   "posted_at": 1796198400.0,
+   "priority": false,
+   "salary": "",
+   "score": 76,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Software Development Engineer 1",
+   "url": "https://wexinc.wd5.myworkdayjobs.com/WEXInc/job/Portland-ME/Software-Development-Engineer-1_R23233",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": 1.0,
+   "yoe_preferred": null,
+   "yoe_snippet": "in Computer Science or equivalent education with 1+ years work experience."
   },
   "workday:wexinc:R23359": {
    "auth": null,
