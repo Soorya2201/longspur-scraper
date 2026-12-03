@@ -1,6 +1,6 @@
 {
  "job_id": "xdof--member-of-technical-staff-robotics-data--8931ceae",
- "date_folder": "2026-11-02",
+ "date_folder": "2026-12-03",
  "key": "ashby:73ac48fd-1c6d-4ff5-b16e-87c9f6ec382d",
  "company": "XDOF",
  "title": "Member of Technical Staff, Robotics Data",
@@ -10,7 +10,7 @@
  "match_score": 83,
  "priority_company": true,
  "locations": [
-  "San Mateo Hybrid",
+  "San Mateo On-site",
   "San Mateo, California"
  ],
  "location_tier": "bay",
@@ -27,7 +27,7 @@
  "jd_skills_missing_from_resume": [],
  "warnings": [],
  "salary": "$180K – $250K • Offers Equity",
- "posted_at": "2026-11-02T14:35:12Z",
+ "posted_at": "2026-12-03T23:00:17Z",
  "first_seen": "2026-11-26T23:26:01Z",
  "job_description": "At XDOF, we’re at an inflection point. Frontier labs are racing to build general-purpose robots, and high-quality training data is the bottleneck. We’re building the foundation behind the foundation models – the data collection systems, operational capability, exabyte-scale data warehouse, and software toolchain – to help our partners drive the field forward.\n\nThe models are only as good as the data. We’re looking for a Robotics Data  Engineer to be the person who knows whether our data is trustworthy, across every modality we collect. You’ll analyze, validate, and build tooling around data from teleoperation on real hardware, egocentric capture, UMI-style grippers, and more. If something is wrong with the data, you’re the first to catch it and the one who helps us fix the process.\n\n\n\nWhat You’ll Do\n\nRobotics data engineers are the bridge between raw collection and usable training data. Sample projects include:\n\n - analyzing robotics data across modalities to identify quality issues: plotting joint velocities, validating camera poses, checking gripper encoder accuracy, and flagging anomalous collection sessions\n\n - building automated validation pipelines that run on ingestion and catch problems before data enters the warehouse\n\n - designing and documenting data formats and schemas across collection modalities, ensuring they are consistent, versioned, and well-understood by partners and internal researchers\n\n - building data visualization tools and dashboards so the broader team can inspect and understand the data without writing custom scripts\n\n - validating cross-modal temporal alignment, including timestamp synchronization, dropped frame detection, and clock drift across camera, joint, and gripper streams\n\n - defining quality metrics and thresholds per modality and tracking whether data quality is improving or degrading as collection scales\n\n - cataloging edge cases and failure modes into a shared taxonomy so the team has a common language for data issues\n\n - working closely with data collection operators to trace quality issues back to their root cause, whether systemic (hardware calibration, sensor drift) or operator-specific\n\nAbout You\n\nBaseline skills:\n\n - bachelor’s or master’s degree (or equivalent experience) in robotics, computer science, mechanical engineering, or a related field\n\n - strong Python data skills (numpy, pandas, matplotlib or plotly) and comfort working with large, messy datasets\n\n - solid understanding of 3D geometry, coordinate frames, and spatial transformations\n\n - intuition for physical systems: you can look at a trajectory or a joint velocity plot and tell when something is off\n\n - experience designing or working with structured data formats (protobuf, HDF5, ROS bags, or similar)\n\nYou might be a good fit if you:\n\n - have hands-on experience with robotics data, whether from a research lab, a robotics startup, or a manipulation/locomotion project\n\n - have worked with teleoperation systems, motion capture, or egocentric data collection\n\n - have experience with signal processing, sensor fusion, or time-series analysis\n\n - have built internal data visualization tools or dashboards for technical teams\n\n - have worked on data versioning, lineage tracking, or schema migration in a production setting\n\n - are very comfortable working in 0→1 environments\n\n - are mission-driven and passionate about robotics: work at XDOF is fast-paced and constant. We hope you love what you’re going to be doing, because you’ll be doing a lot of it!",
  "application": {
@@ -96,10 +96,10 @@
   "custom_question_count": 3,
   "fetched_at": "2026-11-28T03:57:22Z"
  },
- "output_resume": "builder/2026-11-02/resumes/xdof--member-of-technical-staff-robotics-data--8931ceae.docx",
- "output_status": "builder/2026-11-02/status/xdof--member-of-technical-staff-robotics-data--8931ceae.json",
- "output_answers": "builder/2026-11-02/answers/xdof--member-of-technical-staff-robotics-data--8931ceae.json",
- "output_cover_letter": "builder/2026-11-02/cover_letters/xdof--member-of-technical-staff-robotics-data--8931ceae.docx",
+ "output_resume": "builder/2026-12-03/resumes/xdof--member-of-technical-staff-robotics-data--8931ceae.docx",
+ "output_status": "builder/2026-12-03/status/xdof--member-of-technical-staff-robotics-data--8931ceae.json",
+ "output_answers": "builder/2026-12-03/answers/xdof--member-of-technical-staff-robotics-data--8931ceae.json",
+ "output_cover_letter": "builder/2026-12-03/cover_letters/xdof--member-of-technical-staff-robotics-data--8931ceae.docx",
  "job_link": "https://jobs.ashbyhq.com/XDOF/73ac48fd-1c6d-4ff5-b16e-87c9f6ec382d",
  "apply_link": "https://jobs.ashbyhq.com/XDOF/73ac48fd-1c6d-4ff5-b16e-87c9f6ec382d/application",
  "company_size": "small",
