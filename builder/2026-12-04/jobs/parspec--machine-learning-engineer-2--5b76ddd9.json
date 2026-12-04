@@ -1,0 +1,109 @@
+{
+ "job_id": "parspec--machine-learning-engineer-2--5b76ddd9",
+ "date_folder": "2026-12-04",
+ "key": "ashby:e9838c57-5d46-4b98-a813-242e02c0e66b",
+ "company": "Parspec",
+ "title": "Machine Learning Engineer - 2",
+ "url": "https://jobs.ashbyhq.com/parspec/e9838c57-5d46-4b98-a813-242e02c0e66b",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 85,
+ "priority_company": false,
+ "locations": [
+  "Hybrid - San Mateo, California",
+  "San Mateo, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "L/NLP/Search systems (or M.S./Ph.D. in CS/ML with 1–2 years of production experience).",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "agents",
+  "databases",
+  "docker",
+  "embeddings",
+  "fine-tuning",
+  "git",
+  "hugging face",
+  "llm",
+  "machine learning",
+  "nlp",
+  "python",
+  "rag"
+ ],
+ "jd_skills_missing_from_resume": [
+  "grpc"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-12-04T17:48:24Z",
+ "first_seen": "2026-12-04T19:06:58Z",
+ "job_description": "ABOUT PARSPEC\n\nFounded in 2021, Parspec is revolutionizing material procurement for the USD 13 trillion construction industry by digitizing and organizing the industry’s product data. Our proprietary AI technology maintains a current and comprehensive catalogue of millions of products, enabling our customers to identify products that best meet their needs - instantly. Trusted by top designers, builders, distributors and sales agents and backed by leading venture investors, Parspec is paving the way for a more innovative, connected, and sustainable future in construction.\n\nJoin us in building transformative technology that reshapes one of the world’s oldest and largest industries.\n\n\n\n\nTHE OPPORTUNITY\n\nWe are looking for a Machine Learning Engineer II to build, evaluate, and ship core components of our search, knowledge retrieval, and agentic AI platform. Working closely with Staff engineers and product teams, you will curate high-signal training datasets, fine-tune open-weights models, improve search relevance, and build reliable tool-using agents using managed training and inference infrastructure.\n\n\nKEY RESPONSIBILITIES\n\n - Dataset Curation & Model Fine-Tuning: Build automated pipelines to clean, filter, and version instruction, tool-use, and preference datasets. Run reproducible SFT, LoRA/QLoRA, and DPO experiments on open-source LLMs, tracking loss behavior, capability gains, and regressions against baselines.\n\n - Search & Retrieval Implementation: Implement and optimize document ingestion, chunking, hybrid retrieval (dense + BM25), and reranking pipelines. Fine-tune domain embedding models and rerankers using mined hard negatives.\n\n - Agent Tooling & Knowledge Graph Pipelines: Develop and maintain agent tools, structured output parsers, context-retrieval hooks, and entity/relationship extraction workflows that populate and query our Knowledge Graph.\n\n - Automated Evaluation & Observability: Build and maintain golden evaluation datasets, regression test suites, and trajectory-level logging so every model, prompt, or retrieval change is quantitatively validated before deployment.\n\n - Production Execution: Write clean, well-tested Python services, monitor production latency, cost, and error rates, and debug failure modes across retrieval and agent execution steps.\n\n\n\n\nMINIMUM QUALIFICATIONS\n\n - Experience: 2–4 years of industry experience as a Machine Learning Engineer, Applied Scientist, or Software Engineer working on ML/NLP/Search systems (or M.S./Ph.D. in CS/ML with 1–2 years of production experience).\n\n - Applied LLM & Fine-Tuning Hands-On: Practical experience fine-tuning open-weights LLMs (SFT or LoRA) using Hugging Face (transformers, peft, trl), Axolotl, or Unsloth, plus strong data-wrangling skills.\n\n - RAG & Search Fundamentals: Solid understanding of embeddings, vector databases, lexical search, and reranking techniques, with hands-on experience improving retrieval quality.\n\n - Agentic Workflows: Experience building tool-calling / function-calling LLM applications, structured output validation (e.g., Pydantic/JSON schemas), and evaluation harnesses.\n\n - Software Engineering: Proficiency in Python, Git, SQL, testing, and containerized deployment workflows (Docker, REST/gRPC APIs).\n\n\n\n\nWHAT WE OFFER\n\n - Competitive salary and benefits, including insurance coverage for you and your immediate family, free health teleconsultations, and learning and upskilling budgets\n\n - Equity in the company\n\n - Flexible hours and a hybrid work setup\n\n - Unlimited PTO\n\n - Opportunity to grow with a fast-scaling company transforming a large market\n\n - Preferred Location: United States\n\n\n\n\nJOIN US\n\nAt Parspec, we recognize that traditional job descriptions don’t always capture the full range of your unique abilities, and that’s perfectly okay. You may not meet every requirement, but if you bring a mix of experiences, fresh perspectives, and a passion that aligns with our mission, we want to hear from you!\n\nThe Parspec team believes that varied backgrounds drive better outcomes and fuel innovation. We are a team of self-starters that lead from every seat. We think big, set a standard of excellence and are committed to diversity and a discrimination-free workplace. We welcome applicants from all walks of life to join us and help shape the future at Parspec.\n\n\n\n\nHOW TO APPLY\n\nSubmit your application and resume highlighting your achievements. Apply now and help drive transformative change in one of the world’s oldest and largest industries!",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/parspec/e9838c57-5d46-4b98-a813-242e02c0e66b/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you currently authorized to work in the United States on a full-time basis without the need for sponsorship now or in the future?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No - I would need sponsorship"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-04T19:08:10Z"
+ },
+ "output_resume": "builder/2026-12-04/resumes/parspec--machine-learning-engineer-2--5b76ddd9.docx",
+ "output_status": "builder/2026-12-04/status/parspec--machine-learning-engineer-2--5b76ddd9.json",
+ "output_answers": "builder/2026-12-04/answers/parspec--machine-learning-engineer-2--5b76ddd9.json",
+ "output_cover_letter": "builder/2026-12-04/cover_letters/parspec--machine-learning-engineer-2--5b76ddd9.docx",
+ "job_link": "https://jobs.ashbyhq.com/parspec/e9838c57-5d46-4b98-a813-242e02c0e66b",
+ "apply_link": "https://jobs.ashbyhq.com/parspec/e9838c57-5d46-4b98-a813-242e02c0e66b/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you currently authorized to work in the United States on a full-time basis without the need for sponsorship now or in the future?  (options: Yes | No - I would need sponsorship)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location"
+ ]
+}
