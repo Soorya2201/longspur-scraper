@@ -1,5 +1,5 @@
 {
- "data_changed_at": 1796414025.6346576,
+ "data_changed_at": 1796421272.6028214,
  "jobs": {
   "amazon:10406284": {
    "auth": null,
@@ -1110,7 +1110,7 @@
    "posted_at": 1788134400.0,
    "priority": true,
    "salary": "",
-   "score": 79,
+   "score": 80,
    "sponsorship": "Other",
    "status": "open",
    "title": "Applied Scientist, Amazon Cryptographic Libraries",
@@ -1231,7 +1231,7 @@
    "posted_at": 1788220800.0,
    "priority": true,
    "salary": "",
-   "score": 79,
+   "score": 80,
    "sponsorship": "",
    "status": "open",
    "title": "Applied Scientist, Amazon Cryptographic Libraries",
@@ -5344,6 +5344,50 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "amazon:10621439": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Amazon",
+   "first_seen": 1796421272.6028214,
+   "loc_tier": "bay",
+   "locations": [
+    "Cupertino, California, USA"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "algorithms",
+    "aws",
+    "c++",
+    "ci/cd",
+    "compilers",
+    "databases",
+    "distributed systems",
+    "embedded",
+    "generative ai",
+    "java",
+    "machine learning",
+    "object-oriented design"
+   ],
+   "missing_skills": [
+    "c#"
+   ],
+   "origin": "Amazon",
+   "phd": false,
+   "posted_at": 1796342400.0,
+   "priority": true,
+   "salary": "",
+   "score": 78,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Software Development Engineer, AWS Neuron Graph Compiler",
+   "url": "https://www.amazon.jobs/en/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "amazon:3152739": {
    "auth": null,
    "bucket": "no_yoe",
@@ -6471,7 +6515,7 @@
   "apple:200641549": {
    "auth": null,
    "bucket": "no_yoe",
-   "closed_at": null,
+   "closed_at": 1796421272.6028214,
    "company": "Apple",
    "first_seen": 1795870140.1541536,
    "loc_tier": "tx",
@@ -6500,7 +6544,7 @@
    "salary": "",
    "score": 73,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "Software Engineer, AI & Data Platforms (AiDP)",
    "url": "https://jobs.apple.com/en-us/details/200641549/software-engineer-ai-data-platforms-aidp",
    "via_simplify": false,
@@ -9169,7 +9213,7 @@
    "posted_at": 1787172490.0,
    "priority": true,
    "salary": "",
-   "score": 78,
+   "score": 77,
    "sponsorship": "",
    "status": "open",
    "title": "Machine Learning Engineer - On-Device Adaptive Control",
@@ -13428,7 +13472,7 @@
    "posted_at": 1794256148.0,
    "priority": true,
    "salary": "",
-   "score": 81,
+   "score": 82,
    "sponsorship": "",
    "status": "open",
    "title": "Health Research Data Engineer",
@@ -15062,6 +15106,48 @@
    "status": "open",
    "title": "Machine Learning Engineer, NLP,  Personal Intelligence & Experiences (PIEx)",
    "url": "https://jobs.apple.com/en-us/details/200697510/machine-learning-engineer-nlp-personal-intelligence-experiences-piex",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
+  "apple:200697592": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Apple",
+   "first_seen": 1796421272.6028214,
+   "loc_tier": "bay",
+   "locations": [
+    "Cupertino, United States"
+   ],
+   "masters": true,
+   "matched_skills": [
+    "algorithms",
+    "c",
+    "c++",
+    "computer vision",
+    "deep learning",
+    "diffusion",
+    "embedded",
+    "gpu",
+    "machine learning",
+    "python"
+   ],
+   "missing_skills": [
+    "ios"
+   ],
+   "origin": "Apple",
+   "phd": true,
+   "posted_at": 1796420738.0,
+   "priority": true,
+   "salary": "",
+   "score": 65,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Machine Learning and Computer Vision Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200697592/machine-learning-and-computer-vision-engineer",
    "via_simplify": false,
    "warnings": [],
    "yoe_min": null,
@@ -17156,10 +17242,8 @@
     "distributed systems",
     "inference optimization",
     "machine learning",
-    "networking",
     "rest apis",
-    "security",
-    "spark"
+    "security"
    ],
    "missing_skills": [],
    "origin": "Baseten",
@@ -18804,7 +18888,6 @@
     "machine learning",
     "networking",
     "pytorch",
-    "spark",
     "vllm"
    ],
    "missing_skills": [
@@ -22753,52 +22836,6 @@
    "yoe_preferred": null,
    "yoe_snippet": "- One to five years of full-time software engineering or quantitative development experie"
   },
-  "ashby:239d357b-806f-4d36-9eb8-9e95ba05a120": {
-   "auth": null,
-   "bucket": "no_yoe",
-   "closed_at": 1793822093.216219,
-   "company": "Reflection AI",
-   "first_seen": 1791233512.506559,
-   "loc_tier": "bay",
-   "locations": [
-    "San Francisco, CA",
-    "New York, NY",
-    "London",
-    "New York City, New York"
-   ],
-   "masters": false,
-   "matched_skills": [
-    "a/b testing",
-    "agents",
-    "data pipelines",
-    "docker",
-    "evaluation",
-    "llm",
-    "machine learning",
-    "python",
-    "rest apis",
-    "security",
-    "system design"
-   ],
-   "missing_skills": [],
-   "origin": "Reflection AI",
-   "phd": false,
-   "posted_at": 1785161392.421,
-   "priority": false,
-   "salary": "",
-   "score": 80,
-   "sponsorship": "",
-   "status": "closed",
-   "title": "Member of Technical Staff - Research Software Engineer - Safety Evaluations Infrastructure",
-   "url": "https://jobs.ashbyhq.com/reflectionai/239d357b-806f-4d36-9eb8-9e95ba05a120",
-   "via_simplify": false,
-   "warnings": [
-    "senior-leaning wording"
-   ],
-   "yoe_min": null,
-   "yoe_preferred": null,
-   "yoe_snippet": ""
-  },
   "ashby:23a9fd93-9c62-4793-99ca-f7b3efa11f02": {
    "auth": null,
    "bucket": "no_yoe",
@@ -26470,9 +26507,7 @@
    "masters": false,
    "matched_skills": [
     "databases",
-    "machine learning",
-    "networking",
-    "spark"
+    "machine learning"
    ],
    "missing_skills": [],
    "origin": "Baseten",
@@ -26480,7 +26515,7 @@
    "posted_at": 1792691410.803,
    "priority": false,
    "salary": "$165K \u2013 $330K \u2022 Offers Equity",
-   "score": 79,
+   "score": 54,
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineer - Billing & Internal Tooling",
@@ -27571,6 +27606,51 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "ashby:3911c239-deab-42e3-b435-eb983ffa11b4": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Baseten",
+   "first_seen": 1796421272.6028214,
+   "loc_tier": "bay",
+   "locations": [
+    "San Francisco",
+    "San Francisco, California",
+    "Remote",
+    "Toronto",
+    "New York",
+    "Montreal",
+    "Seattle"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "bash",
+    "embedded",
+    "gpu",
+    "kubernetes",
+    "linux",
+    "machine learning",
+    "networking",
+    "python",
+    "systems programming"
+   ],
+   "missing_skills": [],
+   "origin": "Baseten",
+   "phd": false,
+   "posted_at": 1796418350.769,
+   "priority": false,
+   "salary": "$200K \u2013 $300K \u2022 Offers Equity",
+   "score": 80,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Systems Engineer, Fleet Infrastructure",
+   "url": "https://jobs.ashbyhq.com/baseten/3911c239-deab-42e3-b435-eb983ffa11b4",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "ashby:3914c96f-0fbe-4bae-92fa-5a98f9a927f1": {
    "auth": null,
    "bucket": "no_yoe",
@@ -28405,10 +28485,8 @@
     "data pipelines",
     "llm",
     "machine learning",
-    "networking",
     "python",
     "rust",
-    "spark",
     "system design"
    ],
    "missing_skills": [],
@@ -28417,7 +28495,7 @@
    "posted_at": 1786394297.932,
    "priority": false,
    "salary": "$165K \u2013 $330K \u2022 Offers Equity",
-   "score": 81,
+   "score": 80,
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineer - Observability",
@@ -31933,6 +32011,47 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "ashby:4d3b7dba-bfca-45f1-867b-0b1a14e805a9": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Netic (Cybernetic Labs)",
+   "first_seen": 1796421272.6028214,
+   "loc_tier": "bay",
+   "locations": [
+    "San Francisco",
+    "San Francisco, California",
+    "New York City"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "agents",
+    "embeddings",
+    "full stack",
+    "llm",
+    "python",
+    "rag",
+    "react",
+    "rest apis",
+    "typescript"
+   ],
+   "missing_skills": [],
+   "origin": "Netic (Cybernetic Labs)",
+   "phd": false,
+   "posted_at": 1796415543.342,
+   "priority": false,
+   "salary": "$145K \u2013 $330K",
+   "score": 81,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Software Engineer, Gap Year",
+   "url": "https://jobs.ashbyhq.com/netic/4d3b7dba-bfca-45f1-867b-0b1a14e805a9",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "ashby:4d51cb65-5e5b-42d2-8c28-7073b8574e4b": {
    "auth": [
     "mention",
@@ -34096,6 +34215,41 @@
    "yoe_min": 5.0,
    "yoe_preferred": null,
    "yoe_snippet": "eriously for a year and can out-build people with five years of experience, we want to talk to you."
+  },
+  "ashby:573974fd-64ec-479a-8d15-6bfbafaf0cbd": {
+   "auth": [
+    "mention",
+    "mentions sponsorship / citizenship",
+    "The calendar spans third-party conferences, booths and sponsorships, side events, intimate dinners, and our own field events."
+   ],
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Cognition",
+   "first_seen": 1796421272.6028214,
+   "loc_tier": "bay",
+   "locations": [
+    "North America | San Francisco, New York City"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "agents"
+   ],
+   "missing_skills": [],
+   "origin": "Cognition",
+   "phd": false,
+   "posted_at": 1796413816.361,
+   "priority": true,
+   "salary": "",
+   "score": 42,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Developer Field Marketer",
+   "url": "https://jobs.ashbyhq.com/cognition/573974fd-64ec-479a-8d15-6bfbafaf0cbd",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": 0.0,
+   "yoe_preferred": null,
+   "yoe_snippet": "- 0\u20135+ years experience planning and running in-person events, with the ability to"
   },
   "ashby:576271e5-a578-40de-8706-b8d932b5788c": {
    "auth": null,
@@ -37193,7 +37347,7 @@
    "missing_skills": [],
    "origin": "Thinking Machines",
    "phd": false,
-   "posted_at": 1785866045.014,
+   "posted_at": 1796417623.559,
    "priority": false,
    "salary": "",
    "score": 81,
@@ -38764,7 +38918,7 @@
    "posted_at": 1781030329.181,
    "priority": true,
    "salary": "$347K \u2013 $445K \u2022 Offers Equity",
-   "score": 84,
+   "score": 83,
    "sponsorship": "",
    "status": "open",
    "title": "Full Stack Software Engineer, ChatGPT ImageGen",
@@ -39286,8 +39440,8 @@
     "inference optimization",
     "kubernetes",
     "machine learning",
-    "networking",
-    "onnx"
+    "onnx",
+    "python"
    ],
    "missing_skills": [
     "tensorrt"
@@ -39297,7 +39451,7 @@
    "posted_at": 1776988105.544,
    "priority": false,
    "salary": "$165K \u2013 $330K \u2022 Offers Equity",
-   "score": 83,
+   "score": 82,
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineer - Voice AI (Inference Runtime)",
@@ -39650,7 +39804,7 @@
    "posted_at": 1765232878.86,
    "priority": true,
    "salary": "",
-   "score": 85,
+   "score": 84,
    "sponsorship": "",
    "status": "open",
    "title": "Inference Intern",
@@ -40577,9 +40731,7 @@
    "matched_skills": [
     "agents",
     "llm",
-    "machine learning",
-    "networking",
-    "spark"
+    "machine learning"
    ],
    "missing_skills": [],
    "origin": "Baseten",
@@ -40587,7 +40739,7 @@
    "posted_at": 1792628926.028,
    "priority": false,
    "salary": "$165K \u2013 $330K \u2022 Offers Equity",
-   "score": 80,
+   "score": 67,
    "sponsorship": "",
    "status": "open",
    "title": "Product Platform - Product Engineer",
@@ -40863,7 +41015,7 @@
    "posted_at": 1767751215.259,
    "priority": false,
    "salary": "$165K \u2013 $330K \u2022 Offers Equity",
-   "score": 85,
+   "score": 84,
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineer - Model Performance Systems",
@@ -41430,10 +41582,8 @@
     "gpu",
     "kubernetes",
     "machine learning",
-    "networking",
     "node.js",
     "python",
-    "spark",
     "testing"
    ],
    "missing_skills": [
@@ -41444,7 +41594,7 @@
    "posted_at": 1786485478.396,
    "priority": false,
    "salary": "$165K \u2013 $330K \u2022 Offers Equity",
-   "score": 79,
+   "score": 78,
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineer - Testing Frameworks",
@@ -42185,9 +42335,7 @@
     "docker",
     "linux",
     "machine learning",
-    "networking",
     "rust",
-    "spark",
     "systems programming"
    ],
    "missing_skills": [],
@@ -42395,9 +42543,7 @@
     "agents",
     "inference optimization",
     "machine learning",
-    "networking",
-    "node.js",
-    "spark"
+    "node.js"
    ],
    "missing_skills": [],
    "origin": "Baseten",
@@ -42442,9 +42588,9 @@
     "inference optimization",
     "llm",
     "machine learning",
-    "networking",
     "optimization",
-    "python"
+    "python",
+    "pytorch"
    ],
    "missing_skills": [
     "tensorrt"
@@ -42454,7 +42600,7 @@
    "posted_at": 1791242708.828,
    "priority": false,
    "salary": "$180K \u2013 $360K \u2022 Offers Equity",
-   "score": 85,
+   "score": 84,
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineer - Inference Performance",
@@ -42992,9 +43138,7 @@
     "agents",
     "llm",
     "machine learning",
-    "networking",
-    "reinforcement learning",
-    "spark"
+    "reinforcement learning"
    ],
    "missing_skills": [],
    "origin": "Baseten",
@@ -43489,7 +43633,7 @@
    "posted_at": 1789150444.404,
    "priority": false,
    "salary": "",
-   "score": 81,
+   "score": 80,
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineer, AI Productivity",
@@ -46625,9 +46769,7 @@
    "matched_skills": [
     "machine learning",
     "mlops",
-    "networking",
     "rest apis",
-    "spark",
     "sql"
    ],
    "missing_skills": [],
@@ -46758,9 +46900,7 @@
     "kubernetes",
     "llm",
     "machine learning",
-    "networking",
     "node.js",
-    "spark",
     "system design"
    ],
    "missing_skills": [
@@ -46771,7 +46911,7 @@
    "posted_at": 1760033102.284,
    "priority": false,
    "salary": "$165K \u2013 $330K \u2022 Offers Equity",
-   "score": 78,
+   "score": 77,
    "sponsorship": "",
    "status": "open",
    "title": "Cloud Platform Engineer",
@@ -48308,42 +48448,6 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
-  "ashby:987d7f64-c957-4c8f-b89d-2f9d64738507": {
-   "auth": null,
-   "bucket": "masters",
-   "closed_at": 1793822093.216219,
-   "company": "Cerebras",
-   "first_seen": 1791233512.506559,
-   "loc_tier": "bay",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "masters": true,
-   "matched_skills": [
-    "agents",
-    "c++",
-    "gpu",
-    "machine learning",
-    "python",
-    "systems programming"
-   ],
-   "missing_skills": [],
-   "origin": "Simplify New-Grad feed",
-   "phd": false,
-   "posted_at": 1783415513,
-   "priority": true,
-   "salary": "",
-   "score": 89,
-   "sponsorship": "Other",
-   "status": "closed",
-   "title": "Software Engineer New Grad",
-   "url": "https://jobs.ashbyhq.com/cerebras/987d7f64-c957-4c8f-b89d-2f9d64738507/application",
-   "via_simplify": true,
-   "warnings": [],
-   "yoe_min": null,
-   "yoe_preferred": null,
-   "yoe_snippet": ""
-  },
   "ashby:98ad9beb-4f91-496c-bd16-ac0b2a8d5bb2": {
    "auth": null,
    "bucket": "no_yoe",
@@ -48581,7 +48685,7 @@
    "missing_skills": [],
    "origin": "Thinking Machines",
    "phd": false,
-   "posted_at": 1790897450.365,
+   "posted_at": 1796417604.064,
    "priority": false,
    "salary": "",
    "score": 80,
@@ -50985,7 +51089,6 @@
     "rest apis",
     "rust",
     "security",
-    "spark",
     "system design"
    ],
    "missing_skills": [],
@@ -53028,6 +53131,38 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "ashby:ae3bd675-ad9d-4980-a1f5-56c3f1a6448a": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Astro Mechanica",
+   "first_seen": 1796421272.6028214,
+   "loc_tier": "bay",
+   "locations": [
+    "San Francisco",
+    "San Francisco, California"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "system design"
+   ],
+   "missing_skills": [],
+   "origin": "sweep:ashby:astro-mechanica",
+   "phd": false,
+   "posted_at": 1796418393.424,
+   "priority": false,
+   "salary": "$120K \u2013 $130K",
+   "score": 32,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Airframe Build Engineer (Early Career)",
+   "url": "https://jobs.ashbyhq.com/Astro-Mechanica/ae3bd675-ad9d-4980-a1f5-56c3f1a6448a",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "ashby:ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9": {
    "auth": null,
    "bucket": "intern",
@@ -53092,7 +53227,6 @@
     "llm",
     "machine learning",
     "mlops",
-    "networking",
     "node.js",
     "optimization",
     "python"
@@ -55161,7 +55295,7 @@
    "posted_at": 1795126006.471,
    "priority": false,
    "salary": "$145K \u2013 $330K",
-   "score": 81,
+   "score": 82,
    "sponsorship": "",
    "status": "open",
    "title": "Applied AI Engineer",
@@ -55272,8 +55406,7 @@
     "linux",
     "machine learning",
     "networking",
-    "rest apis",
-    "spark"
+    "rest apis"
    ],
    "missing_skills": [
     "terraform"
@@ -55283,7 +55416,7 @@
    "posted_at": 1794618810.286,
    "priority": false,
    "salary": "$165K \u2013 $330K \u2022 Offers Equity",
-   "score": 76,
+   "score": 75,
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineer - Cloud Platform",
@@ -56378,8 +56511,6 @@
     "data pipelines",
     "kafka",
     "machine learning",
-    "networking",
-    "spark",
     "system design"
    ],
    "missing_skills": [],
@@ -59312,7 +59443,6 @@
     "machine learning",
     "networking",
     "security",
-    "spark",
     "systems programming"
    ],
    "missing_skills": [
@@ -59323,7 +59453,7 @@
    "posted_at": 1795561663.08,
    "priority": false,
    "salary": "$200K \u2013 $400K \u2022 Offers Equity",
-   "score": 75,
+   "score": 74,
    "sponsorship": "",
    "status": "open",
    "title": "Site Reliability / Cloud Platform Engineer (Agent Infra)",
@@ -61040,7 +61170,6 @@
     "rest apis",
     "rust",
     "security",
-    "spark",
     "systems programming"
    ],
    "missing_skills": [],
@@ -62476,10 +62605,10 @@
     "inference optimization",
     "machine learning",
     "mixture of experts",
-    "networking",
     "optimization",
     "pytorch",
-    "rest apis"
+    "rest apis",
+    "systems programming"
    ],
    "missing_skills": [],
    "origin": "Baseten",
@@ -62487,7 +62616,7 @@
    "posted_at": 1752792406.595,
    "priority": false,
    "salary": "$180K \u2013 $360K \u2022 Offers Equity",
-   "score": 84,
+   "score": 83,
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineer - GPU Kernels",
@@ -64715,7 +64844,7 @@
    "phd": false,
    "posted_at": 1796402174.106,
    "priority": false,
-   "salary": "$38",
+   "salary": "$39.93",
    "score": 64,
    "sponsorship": "",
    "status": "open",
@@ -65610,9 +65739,7 @@
     "c++",
     "linux",
     "machine learning",
-    "networking",
     "rust",
-    "spark",
     "systems programming"
    ],
    "missing_skills": [],
@@ -66791,7 +66918,7 @@
    "posted_at": 1774563722.117,
    "priority": false,
    "salary": "",
-   "score": 69,
+   "score": 68,
    "sponsorship": "",
    "status": "open",
    "title": "Forward-Deployed Engineer (Robotics / Systems)",
@@ -67932,7 +68059,7 @@
   "ashby:f5f035c7-9680-4c1b-a77c-5ffc0cf7d1f5": {
    "auth": null,
    "bucket": "no_yoe",
-   "closed_at": null,
+   "closed_at": 1796421272.6028214,
    "company": "Base Power",
    "first_seen": 1795532759.2137737,
    "loc_tier": "tx",
@@ -67950,7 +68077,7 @@
    "salary": "",
    "score": 28,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "Real Estate Analyst",
    "url": "https://jobs.ashbyhq.com/base-power/f5f035c7-9680-4c1b-a77c-5ffc0cf7d1f5",
    "via_simplify": false,
@@ -68239,7 +68366,7 @@
    "posted_at": 1793728152.552,
    "priority": false,
    "salary": "$62.50 per hour \u2022 Offers Equity",
-   "score": 64,
+   "score": 65,
    "sponsorship": "",
    "status": "open",
    "title": "Mission Operations Engineer (Platform)",
@@ -69108,9 +69235,7 @@
     "agents",
     "kubernetes",
     "machine learning",
-    "networking",
-    "python",
-    "spark"
+    "python"
    ],
    "missing_skills": [
     "go"
@@ -69120,7 +69245,7 @@
    "posted_at": 1786485086.319,
    "priority": false,
    "salary": "$165K \u2013 $330K \u2022 Offers Equity",
-   "score": 73,
+   "score": 70,
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineer - Continuous Delivery",
@@ -69342,11 +69467,9 @@
     "javascript",
     "kubernetes",
     "machine learning",
-    "networking",
     "python",
     "react",
-    "rest apis",
-    "spark"
+    "rest apis"
    ],
    "missing_skills": [],
    "origin": "Baseten",
@@ -69734,8 +69857,6 @@
     "kubernetes",
     "machine learning",
     "mlops",
-    "networking",
-    "spark",
     "system design"
    ],
    "missing_skills": [
@@ -69746,7 +69867,7 @@
    "posted_at": 1778535215.139,
    "priority": false,
    "salary": "$165K \u2013 $330K \u2022 Offers Equity",
-   "score": 63,
+   "score": 61,
    "sponsorship": "",
    "status": "open",
    "title": "Site Reliability Engineer",
@@ -70490,7 +70611,7 @@
    "posted_at": 1796112000,
    "priority": true,
    "salary": "",
-   "score": 72,
+   "score": 71,
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineer: Fullstack Product (Web + Services)  Intern Opportunities for University Students,",
@@ -74669,7 +74790,7 @@
    "posted_at": null,
    "priority": true,
    "salary": "",
-   "score": 78,
+   "score": 77,
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineer",
@@ -81303,7 +81424,7 @@
    "posted_at": 1794444721.0,
    "priority": false,
    "salary": "",
-   "score": 78,
+   "score": 79,
    "sponsorship": "",
    "status": "open",
    "title": "Embedded Software Engineer Intern",
@@ -83866,7 +83987,7 @@
    "posted_at": 1792007640.0,
    "priority": false,
    "salary": "",
-   "score": 79,
+   "score": 80,
    "sponsorship": "",
    "status": "open",
    "title": "Embedded Software Engineering Intern [Winter 2027]",
@@ -91659,7 +91780,7 @@
    "score": 81,
    "sponsorship": "",
    "status": "open",
-   "title": "Research Engineer, Computer Use",
+   "title": "Research Engineer/Research Scientist, Computer Use",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5285246008",
    "via_simplify": false,
    "warnings": [],
@@ -96565,6 +96686,43 @@
    "yoe_preferred": null,
    "yoe_snippet": "\u2022 1-3 years or more of experience in information security, IT infrastructure, or"
   },
+  "greenhouse:5500970008": {
+   "auth": [
+    "mention",
+    "mentions sponsorship / citizenship",
+    "However, we aren't able to successfully sponsor visas for every role and every candidate."
+   ],
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Anthropic",
+   "first_seen": 1796421272.6028214,
+   "loc_tier": "bay",
+   "locations": [
+    "San Francisco, CA",
+    "US"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "frontend",
+    "machine learning"
+   ],
+   "missing_skills": [],
+   "origin": "Anthropic",
+   "phd": false,
+   "posted_at": 1796420051.0,
+   "priority": true,
+   "salary": "",
+   "score": 43,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Frontend Chip Design Engineer",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5500970008",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "greenhouse:5551730004": {
    "auth": null,
    "bucket": "no_yoe",
@@ -98852,41 +99010,6 @@
    "yoe_min": null,
    "yoe_preferred": null,
    "yoe_snippet": ""
-  },
-  "greenhouse:6235909004": {
-   "auth": null,
-   "bucket": "grad",
-   "closed_at": 1793822093.216219,
-   "company": "StarTree",
-   "first_seen": 1793176779.6355414,
-   "loc_tier": "remote_us",
-   "locations": [
-    "Remote in USA"
-   ],
-   "masters": false,
-   "matched_skills": [
-    "databases",
-    "distributed systems",
-    "evaluation",
-    "java",
-    "llm"
-   ],
-   "missing_skills": [],
-   "origin": "Simplify New-Grad feed",
-   "phd": false,
-   "posted_at": 1793165413,
-   "priority": false,
-   "salary": "",
-   "score": 82,
-   "sponsorship": "Other",
-   "status": "closed",
-   "title": "Software Engineer 1",
-   "url": "https://job-boards.greenhouse.io/startree/jobs/6235909004",
-   "via_simplify": true,
-   "warnings": [],
-   "yoe_min": 0.0,
-   "yoe_preferred": null,
-   "yoe_snippet": "\u2022 Experience- 0-2 Years."
   },
   "greenhouse:6237795004": {
    "auth": null,
@@ -103518,7 +103641,7 @@
   "greenhouse:8026211": {
    "auth": null,
    "bucket": "no_yoe",
-   "closed_at": null,
+   "closed_at": 1796421272.6028214,
    "company": "Twilio",
    "first_seen": 1792108651.1825807,
    "loc_tier": "remote_us",
@@ -103550,7 +103673,7 @@
    "salary": "",
    "score": 68,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "Software Engineer, Platform Access (L2)",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8026211",
    "via_simplify": false,
@@ -104518,7 +104641,7 @@
   "greenhouse:8108684003": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1796421272.6028214,
    "company": "Vestwell",
    "first_seen": 1795532759.2137737,
    "loc_tier": "tx",
@@ -104541,7 +104664,7 @@
    "salary": "",
    "score": 55,
    "sponsorship": "Other",
-   "status": "open",
+   "status": "closed",
    "title": "Data Analyst",
    "url": "https://job-boards.greenhouse.io/vestwell/jobs/8108684003",
    "via_simplify": true,
@@ -105821,6 +105944,53 @@
    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8166226",
    "via_simplify": false,
    "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
+  "greenhouse:8167216": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Toast",
+   "first_seen": 1796421272.6028214,
+   "loc_tier": "remote_us",
+   "locations": [
+    "Remote, US",
+    "Boston, MA, United States"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "databases",
+    "distributed systems",
+    "java",
+    "javascript",
+    "object-oriented design",
+    "optimization",
+    "react",
+    "rest apis",
+    "system design",
+    "typescript"
+   ],
+   "missing_skills": [
+    "graphql",
+    "kotlin",
+    "microservices"
+   ],
+   "origin": "Toast",
+   "phd": false,
+   "posted_at": 1796415433.0,
+   "priority": false,
+   "salary": "",
+   "score": 63,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Software Engineer, Toast Delivery Services",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8167216",
+   "via_simplify": false,
+   "warnings": [
+    "senior-leaning wording"
+   ],
    "yoe_min": null,
    "yoe_preferred": null,
    "yoe_snippet": ""
@@ -111672,7 +111842,7 @@
   "greenhouse:8419044": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1796421272.6028214,
    "company": "Twilio",
    "first_seen": 1796161112.529809,
    "loc_tier": "remote_us",
@@ -111701,7 +111871,7 @@
    "salary": "",
    "score": 75,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "Software Engineer Platform Access L3",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8419044",
    "via_simplify": false,
@@ -127495,6 +127665,39 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "ibm:128806": {
+   "auth": [
+    "mention",
+    "sponsorship not verified",
+    "IBM's feed sends only a teaser and the full posting isn't read yet: sponsorship not verified"
+   ],
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "IBM",
+   "first_seen": 1796421272.6028214,
+   "loc_tier": "us_grad",
+   "locations": [
+    "BATON ROUGE, US, United States"
+   ],
+   "masters": false,
+   "matched_skills": [],
+   "missing_skills": [],
+   "origin": "IBM",
+   "phd": false,
+   "posted_at": null,
+   "priority": true,
+   "salary": "",
+   "score": 41,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Associate Application Developer IBM Tech & Red Hat - 2027",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=128806",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "ibm:128812": {
    "auth": [
     "mention",
@@ -129159,7 +129362,7 @@
     "IBM's feed sends only a teaser and the full posting isn't read yet: sponsorship not verified"
    ],
    "bucket": "no_yoe",
-   "closed_at": 1796010809.489556,
+   "closed_at": null,
    "company": "IBM",
    "first_seen": 1795530952.087695,
    "loc_tier": "tx",
@@ -129178,7 +129381,7 @@
    "salary": "",
    "score": 35,
    "sponsorship": "",
-   "status": "closed",
+   "status": "open",
    "title": "Application Developer-Cloud FullStack",
    "url": "https://careers.ibm.com/careers/JobDetail?jobId=145089",
    "via_simplify": false,
@@ -132305,7 +132508,7 @@
   "jibe:58059": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1796421272.6028214,
    "company": "Keysight",
    "first_seen": 1795047641.792811,
    "loc_tier": "bay",
@@ -132326,7 +132529,7 @@
    "salary": "",
    "score": 63,
    "sponsorship": "Other",
-   "status": "open",
+   "status": "closed",
    "title": "AI Productivity Specialist, Corporate Communications",
    "url": "https://jobs.keysight.com/jobs/58059",
    "via_simplify": true,
@@ -142464,7 +142667,7 @@
   "oracle:3022850": {
    "auth": null,
    "bucket": "no_yoe",
-   "closed_at": null,
+   "closed_at": 1796421272.6028214,
    "company": "ADT",
    "first_seen": 1796254179.11352,
    "loc_tier": "tx",
@@ -142497,7 +142700,7 @@
    "salary": "",
    "score": 75,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "Cloud DevOps Engineer",
    "url": "https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022850",
    "via_simplify": false,
@@ -156491,7 +156694,7 @@
   "oracle:797517": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1796421272.6028214,
    "company": "Albertsons",
    "first_seen": 1795870140.1541536,
    "loc_tier": "tx",
@@ -156510,7 +156713,7 @@
    "salary": "",
    "score": 29,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "Front End Entry Level",
    "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/797517",
    "via_simplify": false,
@@ -159862,6 +160065,68 @@
    "status": "open",
    "title": "Front End Entry Level",
    "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/800278",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
+  "oracle:800335": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Albertsons",
+   "first_seen": 1796421272.6028214,
+   "loc_tier": "ca",
+   "locations": [
+    "Elk Grove, CA, United States"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "frontend"
+   ],
+   "missing_skills": [],
+   "origin": "Albertsons",
+   "phd": false,
+   "posted_at": 1796342400.0,
+   "priority": false,
+   "salary": "",
+   "score": 29,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Front End Entry Level",
+   "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/800335",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
+  "oracle:800361": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Albertsons",
+   "first_seen": 1796421272.6028214,
+   "loc_tier": "tx",
+   "locations": [
+    "Mesquite, TX, United States"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "frontend"
+   ],
+   "missing_skills": [],
+   "origin": "Albertsons",
+   "phd": false,
+   "posted_at": 1796342400.0,
+   "priority": false,
+   "salary": "",
+   "score": 29,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Front End Entry Level",
+   "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/800361",
    "via_simplify": false,
    "warnings": [],
    "yoe_min": null,
@@ -178108,6 +178373,76 @@
    "yoe_min": 1.0,
    "yoe_preferred": null,
    "yoe_snippet": "\u2022 1-3years of experience in business operations, business analysis, performance"
+  },
+  "smartrecruiters:744000165322310": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Veolia",
+   "first_seen": 1796421272.6028214,
+   "loc_tier": "us_pay",
+   "locations": [
+    "Boston, MA, US"
+   ],
+   "masters": false,
+   "matched_skills": [],
+   "missing_skills": [],
+   "origin": "Veolia",
+   "phd": false,
+   "posted_at": 1796415775.757,
+   "priority": false,
+   "salary": "",
+   "score": 26,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Sustainability Analyst",
+   "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165322310-sustainability-analyst",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": 1.0,
+   "yoe_preferred": null,
+   "yoe_snippet": "\u2022 1\u20133 years of experience in a sustainability or environmental role; corporate or"
+  },
+  "smartrecruiters:744000165333053": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "NBCUniversal",
+   "first_seen": 1796421272.6028214,
+   "loc_tier": "us_pay",
+   "locations": [
+    "New York, NEW YORK, US"
+   ],
+   "masters": true,
+   "matched_skills": [
+    "algorithms",
+    "c++",
+    "computer vision",
+    "deep learning",
+    "git",
+    "linux",
+    "machine learning",
+    "optimization",
+    "python",
+    "robotics",
+    "statistics"
+   ],
+   "missing_skills": [],
+   "origin": "NBCUniversal",
+   "phd": false,
+   "posted_at": 1796419512.542,
+   "priority": false,
+   "salary": "",
+   "score": 64,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Deep Learning Engineer",
+   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000165333053-deep-learning-engineer",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
   },
   "smartrecruiters:78366121": {
    "auth": [
