@@ -50,6 +50,13 @@
     "kind": "profile"
    },
    {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
     "label": "Resume",
     "required": true,
     "type": "File",
@@ -58,36 +65,34 @@
    },
    {
     "label": "Location",
-    "required": false,
+    "required": true,
     "type": "Location",
     "options": [],
     "kind": "profile"
    },
    {
-    "label": "Will you now, or in the future, require sponsorship (i.e. H-1B visa, etc.) to legally work in the U.S.?",
+    "label": "How did you hear about this opportunity?",
     "required": true,
-    "type": "Boolean",
-    "options": [],
+    "type": "MultiValueSelect",
+    "options": [
+     "LinkedIn Job Posting",
+     "Recruiter Outreach",
+     "Company Careers Page",
+     "University or Alumni Network",
+     "X (Twitter)",
+     "Podcast/Blog",
+     "AI community (Discord, Slack, etc.)",
+     "Existing Customer/User of the product",
+     "Employee Post on LinkedIn",
+     "Current Employee",
+     "Other"
+    ],
     "kind": "custom"
-   },
-   {
-    "label": "GitHub Link (if applicable)",
-    "required": false,
-    "type": "String",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Linkedin Profile",
-    "required": false,
-    "type": "String",
-    "options": [],
-    "kind": "profile"
    }
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 1,
-  "fetched_at": "2026-11-28T11:49:15Z"
+  "fetched_at": "2026-12-05T12:29:42Z"
  },
  "output_resume": "builder/older/resumes/langchain--business-systems-analyst-gtm-systems--75df789c.docx",
  "output_status": "builder/older/status/langchain--business-systems-analyst-gtm-systems--75df789c.json",
@@ -100,12 +105,11 @@
  "cover_letter_needed": "yes",
  "cover_letter_reason": "mid company (103 open roles on its careers board)",
  "application_questions": [
-  "[ANSWER, required] Will you now, or in the future, require sponsorship (i.e. H-1B visa, etc.) to legally work in the U.S.?",
+  "[ANSWER, required] How did you hear about this opportunity?  (options: LinkedIn Job Posting | Recruiter Outreach | Company Careers Page | University or Alumni Network | X (Twitter) | Podcast/Blog | AI community (Discord, Slack, etc.) | Existing Customer/User of the product | Employee Post on LinkedIn | Current Employee | Other)",
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
+  "[PROFILE, required] LinkedIn Profile",
   "[PROFILE, required] Resume",
-  "[PROFILE, optional] Location",
-  "[PROFILE, optional] GitHub Link (if applicable)",
-  "[PROFILE, optional] Linkedin Profile"
+  "[PROFILE, required] Location"
  ]
 }

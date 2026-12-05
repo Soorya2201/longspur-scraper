@@ -141,6 +141,7 @@
      "No, I do not have a clearance",
      "Public Trust",
      "Secret",
+     "NV1 (AUS Gov Security Clearance)",
      "Top Secret",
      "TS-SCI",
      "TS-SCI Poly"
@@ -329,7 +330,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 21,
-  "fetched_at": "2026-11-28T11:48:51Z"
+  "fetched_at": "2026-12-05T12:29:22Z"
  },
  "output_resume": "builder/2026-10-21/resumes/orbis-operations--research-engineer-ai--ac48b060.docx",
  "output_status": "builder/2026-10-21/status/orbis-operations--research-engineer-ai--ac48b060.json",
@@ -348,7 +349,7 @@
   "[ANSWER, required] Have you previously been employed by Orbis, or do you have relatives currently employed by Orbis?  (options: Yes | No)",
   "[ANSWER, required] How many years of relevant experience do you have?",
   "[ANSWER, required] Do you currently hold an active security clearance?  (options: Yes | No)",
-  "[ANSWER, optional] If yes, please specify level.  (options: No, I do not have a clearance | Public Trust | Secret | Top Secret | TS-SCI | TS-SCI Poly)",
+  "[ANSWER, optional] If yes, please specify level.  (options: No, I do not have a clearance | Public Trust | Secret | NV1 (AUS Gov Security Clearance) | Top Secret | TS-SCI | TS-SCI Poly)",
   "[ANSWER, optional] Please specify granting agency, and adjudication/investigation date.",
   "[ANSWER, optional] Is your clearance current, expired, or in reinvestigation?  (options: Current | Expired | In Reinvestigation)",
   "[ANSWER, optional] Have you ever had a security clearance denied, revoked, or suspended?  (options: Yes | No)",

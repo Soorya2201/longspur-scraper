@@ -93,14 +93,27 @@
     "kind": "profile"
    },
    {
-    "label": "Which location are you applying for?",
+    "label": "We are currently  prioritizing hiring in our office hubs. Please select which office location you would be able to commit to working out of 3+ days per week based on your current location.",
     "required": true,
     "type": "ValueSelect",
     "options": [
-     "United States",
-     "Canada"
+     "San Francisco",
+     "New York",
+     "Seattle/Bellevue",
+     "Montreal",
+     "Toronto",
+     "Other - I would be willing to relocate",
+     "Other - Remote",
+     ""
     ],
     "kind": "custom"
+   },
+   {
+    "label": "Current Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
    },
    {
     "label": "Do you have the legal right to work from that location?",
@@ -115,11 +128,18 @@
     "type": "Boolean",
     "options": [],
     "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work at Baseten?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 3,
-  "fetched_at": "2026-11-28T12:00:54Z"
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-05T12:30:28Z"
  },
  "output_resume": "builder/2026-10-05/resumes/baseten--software-engineer-inference-performance--f24d4fa7.docx",
  "output_status": "builder/2026-10-05/status/baseten--software-engineer-inference-performance--f24d4fa7.json",
@@ -132,14 +152,16 @@
  "cover_letter_needed": "yes",
  "cover_letter_reason": "mid company (113 open roles on its careers board)",
  "application_questions": [
-  "[ANSWER, required] Which location are you applying for?  (options: United States | Canada)",
+  "[ANSWER, required] We are currently  prioritizing hiring in our office hubs. Please select which office location you would be able to commit to working out of 3+ days per week based on your current location.  (options: San Francisco | New York | Seattle/Bellevue | Montreal | Toronto | Other - I would be willing to relocate | Other - Remote)",
   "[ANSWER, required] Do you have the legal right to work from that location?",
   "[ANSWER, required] Will you now, or in the future, require employment-based visa sponsorship to work in that location?",
+  "[ANSWER, required] Why do you want to work at Baseten?",
   "[PROFILE, required] Name",
   "[PROFILE, required] Phone Number",
   "[PROFILE, required] Email",
   "[PROFILE, required] Resume",
   "[PROFILE, required] LinkedIn Profile",
-  "[PROFILE, required] Current Company"
+  "[PROFILE, required] Current Company",
+  "[PROFILE, required] Current Location"
  ]
 }

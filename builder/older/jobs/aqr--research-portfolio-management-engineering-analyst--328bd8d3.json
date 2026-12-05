@@ -36,12 +36,169 @@
  "first_seen": "2026-11-19T00:20:41Z",
  "job_description": "About AQR Capital Management\n\nFounded in 1998, AQR is a global systematic investment management firm. As quantitative investors, research is the foundation of everything we do. We manage a range of alternative and long-only strategies designed to meet the needs of institutional and wealth investors around the world.\n\nAQR’s culture reflects the firm’s academic roots and entrepreneurial spirit. Our collaborative environment fuels innovation and encourages employees to ask thoughtful questions, think creatively and bring new ideas forward. Continuous learning is an important part of the employee experience, helping our people build skills and grow throughout their careers. Employees at every level have opportunities to contribute, regardless of title or tenure.\n\nThe firm has 800 employees with headquarters in Greenwich, Connecticut and offices in London, Frankfurt, Dubai, Hong Kong, Sydney and Bengaluru.\n\nThe Team:\n\nAQR’s Research Engineering team is seeking a strong technical engineer to strengthen our business initiatives in QRD, focused on our Global Stock Selection group.\n\nThe Global Stock Selection (GSS) Quantitative Research Development (QRD) group enables and supports Global Stock Selection Research at AQR. GSS QRD maintains a sophisticated infrastructure and tooling environment in support of the business, as well as a complex production process including orchestrating numerous workflows with large amounts of data. QRD is responsible for signal generation and model construction as well as many other aspects of portfolio construction that go into the running of our strategies. The QRD team works closely with researchers to create new systematic investment strategies and refine existing ones, applying technology expertise along with a practical understanding of markets to implement research ideas and develop systems that further enable the business.\n\nYour Role:\n\nAs a software engineer at AQR, you will build or extend our:\n\n• Scalable, AWS-based storage and computing infrastructure\n\n• Generalized research platform\n\n• Data ingestion and validation engine\n\n• Model computation and signal generation pipeline\n\n• Machine learning / Natural Language Processing pipeline\n\nWhat You’ll Bring:\n\n• Experience developing software on Linux.\n\n• Experience building cloud-native applications using AWS or similar cloud platforms.\n\n• Experience working with distributed systems, scalable applications, and large-scale data processing.\n\n• Proficiency with SQL and experience working with structured data at scale.\n\n• Hands-on experience building or integrating native AI applications, including practical experience working with large language models (LLMs), AI agents, or AI-assisted workflows.\n\n• Solid understanding of the strengths, limitations, and practical tradeoffs of LLMs, agentic systems, and modern AI technologies.\n\n• Ability to take open-ended business or technical problems, work with stakeholders to clarify requirements, and develop practical, well-reasoned technical solutions.\n\n• Comfortable operating in environments where requirements evolve, exercising sound engineering judgment rather than relying on detailed specifications.\n\n• Strong software engineering fundamentals, including system design, testing, code quality, and maintainability.\n\n• Excellent communication and collaboration skills, with the ability to explain technical concepts and work effectively across teams.\n\n• Experience supporting quantitative research, machine learning platforms, or financial technology applications is a plus.\n\n• Familiarity with investment research, signal generation, portfolio construction, or trading systems is a plus.\n\nWho You Are:\n\n• Bachelor's or Master's degree in Computer Science, Engineering, Mathematics, or a related technical field.\n\n• 0-5 years of professional software engineering experience building production software.\n\n• Strong programming skills in Python; experience with C++ is a plus.\n\nThe salary range for this role is expected to be $135,000 to $155,000. This is the range that we in good faith believe is accurate for this role at the time of this posting. We may ultimately pay more or less than the posted range, depending upon factors such as skills, experience, location, or other business and organizational needs. This wage range may also be modified in the future.\n\nThis job is also eligible for an annual discretionary bonus.\n\nWe offer comprehensive package of benefits including paid time off, medical/dental/vision insurance, 401(k), and any other benefits to eligible employees.\n\nNote: No amount of pay is considered to be wages or compensation until such amount is earned, vested, and determinable. The amount and availability of any bonus, commission, benefits, or any other form of compensation and benefits that are allocable to a particular employee remains in the Company's sole discretion unless and until paid and may be modified at the Company’s sole discretion, consistent with the law.\n\nAQR is an Equal Opportunity Employer. EEO/VET/DISABILITY",
  "application": {
-  "status": "unavailable",
-  "note": "Greenhouse board token not found in the job URL",
-  "questions": [],
-  "cover_letter": "unknown",
-  "custom_question_count": 0,
-  "fetched_at": "2026-11-28T11:48:55Z"
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://careers.aqr.com/jobs?gh_jid=8284812&gh_jid=8284812",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you authorized to work in the United States?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now or will you in the future need an employer to sponsor you for a visa to work in the United States?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Would you like to be considered for other opportunities with AQR?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Please confirm receipt of AQR’s privacy policies.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-05T12:29:28Z"
  },
  "output_resume": "builder/older/resumes/aqr--research-portfolio-management-engineering-analyst--328bd8d3.docx",
  "output_status": "builder/older/status/aqr--research-portfolio-management-engineering-analyst--328bd8d3.json",
@@ -52,8 +209,25 @@
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not available here (Greenhouse board token not found in the job URL). Open apply_link to see the questions."
+  "[ANSWER, required] Are you authorized to work in the United States?  (options: Yes | No)",
+  "[ANSWER, required] Do you now or will you in the future need an employer to sponsor you for a visa to work in the United States?  (options: Yes | No)",
+  "[ANSWER, required] Would you like to be considered for other opportunities with AQR?  (options: Yes | No)",
+  "[ANSWER, required] Please confirm receipt of AQR’s privacy policies.  (options: Yes | No)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
  ]
 }

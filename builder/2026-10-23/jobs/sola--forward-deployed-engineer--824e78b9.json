@@ -68,7 +68,7 @@
     "kind": "custom"
    },
    {
-    "label": "Will you now or will you in the future require employment visa sponsporship? ",
+    "label": "Will you now or will you in the future require employment visa sponsorship? ",
     "required": true,
     "type": "ValueSelect",
     "options": [
@@ -78,7 +78,7 @@
     "kind": "custom"
    },
    {
-    "label": "If you answered 'Yes' to requiring sponsorship now or in the future, please feel free to provide additional details (Optional) ",
+    "label": "If you answered 'Yes' to requiring sponsorship now or in the future, please feel free to provide additional details",
     "required": false,
     "type": "LongText",
     "options": [],
@@ -87,7 +87,7 @@
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 3,
-  "fetched_at": "2026-11-28T11:48:45Z"
+  "fetched_at": "2026-12-05T12:29:16Z"
  },
  "output_resume": "builder/2026-10-23/resumes/sola--forward-deployed-engineer--824e78b9.docx",
  "output_status": "builder/2026-10-23/status/sola--forward-deployed-engineer--824e78b9.json",
@@ -101,8 +101,8 @@
  "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
   "[ANSWER, required] Are you legally authorized to work in the United States for any employer?",
-  "[ANSWER, required] Will you now or will you in the future require employment visa sponsporship?  (options: Yes, I will require Sola to sponsor my employment | No, I do not require sponsorship to work in the United Sates)",
-  "[ANSWER, optional] If you answered 'Yes' to requiring sponsorship now or in the future, please feel free to provide additional details (Optional)",
+  "[ANSWER, required] Will you now or will you in the future require employment visa sponsorship?  (options: Yes, I will require Sola to sponsor my employment | No, I do not require sponsorship to work in the United Sates)",
+  "[ANSWER, optional] If you answered 'Yes' to requiring sponsorship now or in the future, please feel free to provide additional details",
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
   "[PROFILE, required] Resume",

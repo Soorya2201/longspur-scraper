@@ -35,200 +35,14 @@
  "first_seen": "2026-11-10T20:58:56Z",
  "job_description": "About the Role\n\nAbnormal AI is an AI-native behavioral security platform that protects enterprises from advanced threats by analyzing and understanding communication patterns and access behavior at scale. We now protect more than 25% of the Fortune 500, and as we expand into new product lines and geographies, a scalable, reliable infrastructure foundation is critical to our next phase of growth.\n\nThe Platform & Infrastructure team is seeking a strong Cloud Infrastructure Engineer to help design, build, and operate the core compute and business-critical infrastructure services that form the foundation of Abnormal’s product platform.\n\nWhat you will do\n\n• Design, build, test, scale, monitor, and maintain secure, cost-efficient infrastructure in a multi-cloud environment (AWS and Azure)\n\n• Develop, evolve, and operate infrastructure as code to support repeatable, auditable, and scalable system provisioning.\n\n• Drive design collaboration by participating in technical discussions and providing constructive reviews\n\n• Contribute as a core member of an agile team with a strong sense of ownership and teamwork.\n\n• Partner closely with product and application engineering teams to understand platform needs and deliver well-designed, developer-friendly infrastructure abstractions.\n\n• Participate in an on-call rotation with a learning-oriented mindset, gaining insight into customer pain points, identifying systemic gaps, and driving long-term reliability improvements.\n\n• Drive down technical debt and operational toil by addressing root causes, automating repetitive work, and shaping roadmap investments to sustainably reduce both.\n\n• Use AI as a primary way to explore, design, and ship solutions, and automate repetitive work and operational toil. Improve team and system context (docs, runbooks, AI skills) so AI-assisted work gets better for everyone.\n\nMust Haves\n\n• Bachelor’s degree in Computer Science or a related technical field\n\n• 1-2 years of experience engineering cloud infrastructure solutions for microservice-based systems in production environments, accounting for optimal performance, reliability, security and cost.\n\n• 1+ years of experience with Python\n\n• 6 months - 1 year of experience with at least 2 of these areas: Terraform, AWS (or equivalent public cloud provider services), Kubernetes.\n\n• Experience working within mature software development practices, including source control, testing, and deployment.\n\n• Experience with on-call rotations, incident response, and operating production-grade systems\n\n• Experience using AI coding tools (e.g., Claude Code, Codex) in daily engineering work, with the judgment to validate, simplify, and reject AI-generated output that doesn’t hold up in production.\n\n• Strong communication skills and the ability to thrive in a fast-paced, remote-first environment—balancing autonomy with collaboration, demonstrating a bias toward action, and maintaining a positive, constructive mindset.\n\nNice to Haves\n\n• Experience with Bash, Golang, and Terragrunt.\n\n• Prior experience building large-scale infrastructure-as-code abstractions.\n\n• AWS certifications.\n\n#LI-ML1\n\nActual compensation will be determined based on several non-discriminatory factors including skills, experience, qualifications, and geographic location.\n\nIn addition to base salary, this role may be eligible for bonus or incentive compensation, equity, and a comprehensive benefits package.\n\nBase salary range:\n\n$122,400—$176,000 USD\n\nA note on AI in our process:\n\nAbnormal AI uses AI-assisted tools to help our recruiting team prepare for candidate interviews. These tools analyze resume content and role requirements to suggest interview questions and areas for the interviewer to explore.They do not make hiring decisions or screen candidates automatically. Every decision about a candidacy is made by a person. Further, if your application is successful and Abnormal AI makes a conditional offer of employment, we will carry out pre-employment checks which must be successfully completed to progress to a final offer. All processes and pre-employment checks are in line with prevailing legislation and Abnormal AI's policies relevant to our security and privacy standards.\n\nAbnormal AI is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, disability, protected veteran status or other characteristics protected by law. For our EEO policy statement please click here. If you would like more information on your EEO rights under the law, please click here.",
  "application": {
-  "status": "ok",
+  "status": "error",
   "source": "greenhouse",
   "apply_url": "https://abnormal.ai/careers/jobs/8015179003?gh_jid=8015179003",
-  "questions": [
-   {
-    "label": "First Name",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Last Name",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Preferred First Name",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Email",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Phone",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Resume/CV",
-    "required": true,
-    "type": "input_file/textarea",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Cover Letter",
-    "required": false,
-    "type": "input_file/textarea",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "Please enter your preferred Last Name/Surname (only enter your preferred Last Name/Surname)",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "Zip Code/Postal Code",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "LinkedIn Profile",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Current Company",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Are you currently eligible to work in the country in which this job is posted?",
-    "required": true,
-    "type": "multi_value_single_select",
-    "options": [
-     "Yes",
-     "No"
-    ],
-    "kind": "custom"
-   },
-   {
-    "label": "Do you need, or will you need in the future, any immigration related support or sponsorship from Abnormal AI in order to begin or continue employment with Abnormal AI?",
-    "required": true,
-    "type": "multi_value_single_select",
-    "options": [
-     "Yes",
-     "No"
-    ],
-    "kind": "custom"
-   },
-   {
-    "label": "Are you currently an employee or contractor at Abnormal?\n(if Yes, please add your Abnormal email in the email section of the application page)",
-    "required": true,
-    "type": "multi_value_single_select",
-    "options": [
-     "Yes",
-     "No"
-    ],
-    "kind": "custom"
-   },
-   {
-    "label": "Have you previously worked at Abnormal",
-    "required": true,
-    "type": "multi_value_single_select",
-    "options": [
-     "Yes",
-     "No"
-    ],
-    "kind": "custom"
-   },
-   {
-    "label": "If yes, please select your previous employment type?",
-    "required": false,
-    "type": "multi_value_single_select",
-    "options": [
-     "Employee",
-     "Contractor"
-    ],
-    "kind": "custom"
-   },
-   {
-    "label": "Longitude",
-    "required": true,
-    "type": "location",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Latitude",
-    "required": true,
-    "type": "location",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Location",
-    "required": true,
-    "type": "location",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "VeteranStatus",
-    "required": true,
-    "type": "multi_value_single_select",
-    "options": [
-     "I don't wish to answer",
-     "I identify as one or more of the classifications of a protected veteran",
-     "I am not a protected veteran"
-    ],
-    "kind": "eeo"
-   },
-   {
-    "label": "Race",
-    "required": true,
-    "type": "multi_value_single_select",
-    "options": [
-     "Decline To Self Identify",
-     "Two or More Races",
-     "Native Hawaiian or Other Pacific Islander",
-     "White",
-     "Hispanic or Latino",
-     "Black or African American",
-     "Asian",
-     "American Indian or Alaskan Native"
-    ],
-    "kind": "eeo"
-   },
-   {
-    "label": "Gender",
-    "required": true,
-    "type": "multi_value_single_select",
-    "options": [
-     "Decline To Self Identify",
-     "Female",
-     "Male"
-    ],
-    "kind": "eeo"
-   }
-  ],
-  "cover_letter": "optional",
-  "custom_question_count": 8,
-  "fetched_at": "2026-11-28T11:49:02Z"
+  "cover_letter": "unknown",
+  "questions": [],
+  "note": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs/8015179003?questions=true",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-05T12:29:31Z"
  },
  "output_resume": "builder/2026-10-16/resumes/abnormal--software-engineer-1-cloud-infrastructure--f7f6eddb.docx",
  "output_status": "builder/2026-10-16/status/abnormal--software-engineer-1-cloud-infrastructure--f7f6eddb.json",
@@ -239,29 +53,8 @@
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
  "application_questions": [
-  "[ANSWER, optional] Cover Letter",
-  "[ANSWER, required] Please enter your preferred Last Name/Surname (only enter your preferred Last Name/Surname)",
-  "[ANSWER, required] Zip Code/Postal Code",
-  "[ANSWER, required] Are you currently eligible to work in the country in which this job is posted?  (options: Yes | No)",
-  "[ANSWER, required] Do you need, or will you need in the future, any immigration related support or sponsorship from Abnormal AI in order to begin or continue employment with Abnormal AI?  (options: Yes | No)",
-  "[ANSWER, required] Are you currently an employee or contractor at Abnormal?\n(if Yes, please add your Abnormal email in the email section of the application page)  (options: Yes | No)",
-  "[ANSWER, required] Have you previously worked at Abnormal  (options: Yes | No)",
-  "[ANSWER, optional] If yes, please select your previous employment type?  (options: Employee | Contractor)",
-  "[PROFILE, required] First Name",
-  "[PROFILE, required] Last Name",
-  "[PROFILE, required] Preferred First Name",
-  "[PROFILE, required] Email",
-  "[PROFILE, required] Phone",
-  "[PROFILE, required] Resume/CV",
-  "[PROFILE, required] LinkedIn Profile",
-  "[PROFILE, required] Current Company",
-  "[PROFILE, required] Longitude",
-  "[PROFILE, required] Latitude",
-  "[PROFILE, required] Location",
-  "[EEO - do not auto-answer, required] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
-  "[EEO - do not auto-answer, required] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
-  "[EEO - do not auto-answer, required] Gender  (options: Decline To Self Identify | Female | Male)"
+  "Application form not available here (HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs/8015179003?questions=true). Open apply_link to see the questions."
  ]
 }

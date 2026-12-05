@@ -98,16 +98,30 @@
     "kind": "custom"
    },
    {
+    "label": "Why Baseten?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "Will you now, or in the future, require employment-based visa sponsorship to work in that location?",
     "required": true,
     "type": "Boolean",
     "options": [],
     "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work at Baseten?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 3,
-  "fetched_at": "2026-11-28T11:48:48Z"
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-05T12:29:13Z"
  },
  "output_resume": "builder/2026-10-26/resumes/baseten--software-engineer-compute-isolation-agent-infra--1a39584f.docx",
  "output_status": "builder/2026-10-26/status/baseten--software-engineer-compute-isolation-agent-infra--1a39584f.json",
@@ -122,7 +136,9 @@
  "application_questions": [
   "[ANSWER, required] Which location are you applying for?  (options: United States | Canada)",
   "[ANSWER, required] Do you have the legal right to work from that location?",
+  "[ANSWER, required] Why Baseten?",
   "[ANSWER, required] Will you now, or in the future, require employment-based visa sponsorship to work in that location?",
+  "[ANSWER, required] Why do you want to work at Baseten?",
   "[PROFILE, required] Name",
   "[PROFILE, required] Phone Number",
   "[PROFILE, required] Email",

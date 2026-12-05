@@ -130,13 +130,35 @@
     "kind": "custom"
    },
    {
-    "label": "What is your preferred programming language for your interviews (you can change this later)?",
+    "label": "Briefly describe how you use Quora’s products today, and/or any feedback you have for the Quora or Poe product.",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please select all of the following you may be interested in working on:",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Full-stack user-facing product development",
+     "Machine learning applications",
+     "Machine learning frameworks/infrastructure",
+     "Internal tools and/or infrastructure",
+     "Mobile development"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Please select your top preference.",
     "required": true,
     "type": "ValueSelect",
     "options": [
-     "C++",
-     "Java",
-     "Python"
+     "Full-stack user-facing product development",
+     "Machine learning applications",
+     "Machine learning frameworks/infrastructure",
+     "Internal tools and/or infrastructure",
+     "Mobile development"
     ],
     "kind": "custom"
    },
@@ -145,6 +167,17 @@
     "required": true,
     "type": "LongText",
     "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your preferred programming language for your interviews (you can change this later)?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "C++",
+     "Java",
+     "Python"
+    ],
     "kind": "custom"
    },
    {
@@ -251,8 +284,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 14,
-  "fetched_at": "2026-11-28T11:49:00Z"
+  "custom_question_count": 17,
+  "fetched_at": "2026-12-05T12:29:28Z"
  },
  "output_resume": "builder/older/resumes/quora--full-stack-software-engineer-new-grad-quora-remote--8327ee4b.docx",
  "output_status": "builder/older/status/quora--full-stack-software-engineer-new-grad-quora-remote--8327ee4b.json",
@@ -271,8 +304,11 @@
   "[ANSWER, required] Graduation Date or Anticipated Graduation Date",
   "[ANSWER, optional] Cover Letter",
   "[ANSWER, required] I understand that all employees for this position will be expected to be available for meetings and impromptu communication during Quora's “coordination hours” (Mon-Fri, 9am-3pm Pacific Time).",
-  "[ANSWER, required] What is your preferred programming language for your interviews (you can change this later)?  (options: C++ | Java | Python)",
+  "[ANSWER, required] Briefly describe how you use Quora’s products today, and/or any feedback you have for the Quora or Poe product.",
+  "[ANSWER, required] Please select all of the following you may be interested in working on:  (options: Full-stack user-facing product development | Machine learning applications | Machine learning frameworks/infrastructure | Internal tools and/or infrastructure | Mobile development)",
+  "[ANSWER, required] Please select your top preference.  (options: Full-stack user-facing product development | Machine learning applications | Machine learning frameworks/infrastructure | Internal tools and/or infrastructure | Mobile development)",
   "[ANSWER, required] Describe one full-stack application or feature you built (internship or personal project). What does it do, and why did you build it? What was one technical challenge or tradeoff you worked through? How did you use AI while building it and how did it help? Add a link (repo, paper, or demo) if you have one.",
+  "[ANSWER, required] What is your preferred programming language for your interviews (you can change this later)?  (options: C++ | Java | Python)",
   "[ANSWER, required] In which of the following employment eligible countries (https://www.careers.quora.com/eligible-countries) are you seeking to work, if hired?  (options: Canada | United States | Other)",
   "[ANSWER, optional] If you selected \"Other\", please provide additional information.",
   "[ANSWER, required] Are you legally authorized to work in that country?",
