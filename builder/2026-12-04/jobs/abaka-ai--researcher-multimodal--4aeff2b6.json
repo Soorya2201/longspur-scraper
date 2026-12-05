@@ -1,0 +1,135 @@
+{
+ "job_id": "abaka-ai--researcher-multimodal--4aeff2b6",
+ "date_folder": "2026-12-04",
+ "key": "ashby:77036e34-8a1f-4124-bbc2-03ee9a7504df",
+ "company": "Abaka AI",
+ "title": "Researcher - Multimodal",
+ "url": "https://jobs.ashbyhq.com/abaka.ai/77036e34-8a1f-4124-bbc2-03ee9a7504df/application?embed=true",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 78,
+ "priority_company": false,
+ "locations": [
+  "Mountain View, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 2.0,
+ "yoe_evidence": "g, or a related field (new graduates welcome), or 2+ years of applied research or ML engineering experience.",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "airflow",
+  "aws",
+  "azure",
+  "computer vision",
+  "data pipelines",
+  "diffusion",
+  "docker",
+  "evaluation",
+  "gcp",
+  "generative ai",
+  "kubernetes",
+  "machine learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "asks 2+ yrs"
+ ],
+ "salary": "",
+ "posted_at": "2026-12-05T00:00:00Z",
+ "first_seen": "2026-12-05T09:53:49Z",
+ "job_description": "ABOUT ABAKA AI\n\nAbaka AI is built on one mission: to be the world's most trusted data partner for AI companies. More than 1,000 industry leaders across Generative AI, Embodied AI, and Automotive AI rely on us to power their data pipelines. With headquarters in Silicon Valley and teams in Paris, Singapore, and Tokyo, we support global partners with fast, reliable, and scalable data solutions.\n\nOur offerings include off-the-shelf datasets (image, video, multimodal, reasoning, 3D, and beyond) as well as comprehensive data collection and annotation services. Whether teams need raw data, curated datasets, or full-cycle data engineering, Abaka AI provides the foundation for building high-performance AI systems.\n\n\n\n\nABOUT THE ROLE\n\nTest every new model, find where it fails, and turn that into a benchmark.\n\nWe're hiring a Researcher to own Evals and Benchmarks for Multimodal at Abaka AI, spanning video generation and editing, computer vision, and vision-language models. You will test every new frontier model, find where it fails, and turn those failures into the benchmarks that our customers and the research community rely on.\n\nThis is a foundational role based in Mountain View, California, with a hybrid working style. You will work alongside the Research Lead for Multimodal, who decides what we build next, and Engineers who build the pipelines behind multimodal data. Because Abaka sits inside the data pipelines of leading AI companies, you will see where visual models break, and your benchmarks will define how progress is measured.\n\nNew PhDs welcome. If you thrive in high-ownership environments and want to shape the evaluation foundation of a fast-moving AI company, this role offers immediate and lasting impact.\n\n\n\n\nRESPONSIBILITIES\n\n - Test every new frontier multimodal model across video generation and editing, computer vision, and vision-language tasks, and document where it fails.\n\n - Turn failure modes into benchmarks: design prompts, edit instructions, and question sets, write reference annotations and rubrics, and calibrate difficulty so benchmarks stay informative as models improve.\n\n - Build and maintain evaluation harnesses that run reproducibly and automatically on new models.\n\n - Measure what matters for visual models, including temporal consistency, motion fidelity, prompt and edit adherence, identity preservation, grounding, and video understanding.\n\n - Design scoring methods, including automatic metrics, VLM-based judges, and human-preference studies, and validate them against human ratings.\n\n - Work with the Research Lead to decide which failures matter most, and with Engineers to scale the data collection and annotation behind each benchmark.\n\n - Apply computer vision methods (segmentation, tracking, depth, optical flow, pose) to build and check benchmark data.\n\n - Monitor for contamination and benchmark saturation, and refresh or retire items when needed.\n\n - Analyze results with statistical rigor, including error analysis and confidence intervals, and write up findings clearly.\n\n - Share benchmarks, leaderboards, and findings with customers, partners, and the research community through papers and open releases.\n\n - Support best practices for versioning, documentation, and reproducibility.\n   \n   \n\n\nMINIMUM QUALIFICATIONS\n\n - Ph.D. in computer science, AI, machine learning, or a related field (new graduates welcome), or 2+ years of applied research or ML engineering experience.\n\n - Hands-on experience evaluating image or video generative models or vision-language models, or designing benchmarks or evaluation datasets (internships, thesis work, and open-source projects count).\n\n - Strong computer vision foundations, with experience in at least one of: image/video generation or editing, video understanding, segmentation/tracking, 3D/depth, or visual representation learning.\n\n - Proficiency in Python and PyTorch, with experience running model inference and evaluation at scale.\n\n - Strong analytical and statistical skills: you can tell a real model gap from noise and explain why a benchmark measures what it claims.\n\n - Clear written communication, including writing precise task specifications, rubrics, and research findings.\n\n - Curious, self-driven, and comfortable in a fast-paced startup, with strong ownership and urgency.\n\n\nPREFERRED QUALIFICATIONS\n\n - Publications or open-source contributions in multimodal evaluation, generative vision, or video (for example CVPR, ICCV, ECCV, NeurIPS Datasets and Benchmarks, ICLR, SIGGRAPH).\n\n - Experience designing human evaluation studies or preference benchmarks for generative models.\n\n - Experience with video-specific challenges: temporal consistency, long-video generation, motion control, camera control, or audio-video synchronization.\n\n - Experience with VLM-based judging, captioning, or data filtering, including calibrating judges against human labels.\n\n - Familiarity with diffusion and flow-based generative models (for example Wan, HunyuanVideo, CogVideoX, LTX-Video, FLUX).\n\n - Experience with Docker, Kubernetes, Ray, or Airflow, and cloud environments (AWS, GCP, Azure).\n\n\nCOMPENSATION & BENEFITS\n\nThe base salary range for this position is $175,000 - $275,000 USD annually.\n\nCompensation may vary outside of this range depending on a number of factors, including a candidate's qualifications, skills, competencies and experience. Base pay is one part of the Total Package that is provided to compensate and recognize employees for their work at Abaka AI. This role is eligible for equity, as well as a comprehensive benefits package (health, dental, vision, PTO, flexible work schedule).",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/abaka.ai/77036e34-8a1f-4124-bbc2-03ee9a7504df/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "This position is based onsite in Mountain View, CA. Are you able to work onsite as required?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you, now or in the future, require sponsorship for employment in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us? ",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Company Website",
+     "Recruiter Outreach ",
+     "Job Platforms (LinkedIn, Indeed, etc) *",
+     "Offline Event (conference, hackathon, networking event) *",
+     "Employee Referral *",
+     "Social Media (Instagram, X, etc) *",
+     "Other *"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you selected any of the options above with a * mark, please elaborate:",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-05T09:54:38Z"
+ },
+ "output_resume": "builder/2026-12-04/resumes/abaka-ai--researcher-multimodal--4aeff2b6.docx",
+ "output_status": "builder/2026-12-04/status/abaka-ai--researcher-multimodal--4aeff2b6.json",
+ "output_answers": "builder/2026-12-04/answers/abaka-ai--researcher-multimodal--4aeff2b6.json",
+ "output_cover_letter": "builder/2026-12-04/cover_letters/abaka-ai--researcher-multimodal--4aeff2b6.docx",
+ "job_link": "https://jobs.ashbyhq.com/abaka.ai/77036e34-8a1f-4124-bbc2-03ee9a7504df/application?embed=true",
+ "apply_link": "https://jobs.ashbyhq.com/abaka.ai/77036e34-8a1f-4124-bbc2-03ee9a7504df/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] This position is based onsite in Mountain View, CA. Are you able to work onsite as required?",
+  "[ANSWER, required] Are you currently authorized to work in the United States?",
+  "[ANSWER, required] Will you, now or in the future, require sponsorship for employment in the United States?",
+  "[ANSWER, required] How did you hear about us?  (options: Company Website | Recruiter Outreach  | Job Platforms (LinkedIn, Indeed, etc) * | Offline Event (conference, hackathon, networking event) * | Employee Referral * | Social Media (Instagram, X, etc) * | Other *)",
+  "[ANSWER, optional] If you selected any of the options above with a * mark, please elaborate:",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}
