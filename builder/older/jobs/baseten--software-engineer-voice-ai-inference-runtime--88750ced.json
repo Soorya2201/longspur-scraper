@@ -112,11 +112,18 @@
     "type": "String",
     "options": [],
     "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work at Baseten?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 3,
-  "fetched_at": "2026-11-28T12:23:17Z"
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-05T20:51:06Z"
  },
  "output_resume": "builder/older/resumes/baseten--software-engineer-voice-ai-inference-runtime--88750ced.docx",
  "output_status": "builder/older/status/baseten--software-engineer-voice-ai-inference-runtime--88750ced.json",
@@ -132,6 +139,7 @@
   "[ANSWER, required] Do you currently have unrestricted work authorization in the United States?",
   "[ANSWER, required] Will you now, or in the future, require employment-based visa sponsorship?",
   "[ANSWER, optional] Why Baseten?",
+  "[ANSWER, required] Why do you want to work at Baseten?",
   "[PROFILE, required] Name",
   "[PROFILE, required] Phone Number",
   "[PROFILE, required] Email",

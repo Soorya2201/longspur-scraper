@@ -222,6 +222,16 @@
     "kind": "custom"
    },
    {
+    "label": "Have you previously worked at Brex?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
     "label": "VeteranStatus",
     "required": false,
     "type": "multi_value_single_select",
@@ -261,8 +271,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 13,
-  "fetched_at": "2026-11-28T12:22:15Z"
+  "custom_question_count": 14,
+  "fetched_at": "2026-12-05T20:50:45Z"
  },
  "output_resume": "builder/older/resumes/brex--ai-engineer-ecosystem--2533a400.docx",
  "output_status": "builder/older/status/brex--ai-engineer-ecosystem--2533a400.json",
@@ -271,9 +281,9 @@
  "job_link": "https://www.brex.com/careers/8606885002?gh_jid=8606885002",
  "apply_link": "https://www.brex.com/careers/8606885002?gh_jid=8606885002",
  "company_size": "large",
- "company_size_basis": "262 open roles on its careers board",
+ "company_size_basis": "260 open roles on its careers board",
  "cover_letter_needed": "yes",
- "cover_letter_reason": "large company (262 open roles on its careers board)",
+ "cover_letter_reason": "large company (260 open roles on its careers board)",
  "application_questions": [
   "[ANSWER, optional] Cover Letter",
   "[ANSWER, optional] What are your preferred gender pronouns? (She/Her/Hers; He/Him/His; They/Them/Theirs, etc.)",
@@ -288,6 +298,7 @@
   "[ANSWER, required] Do you currently, or have you previously, worked at Capital One or a company acquired by Capital One as an employee, contractor, consultant, or temp? (For example Capital One Bank, N.A., Capital One Services, Inc., Chevy Chase Bank, Discover, Hibernia, ING Direct, North Fork Bank)  (options: Yes | No)",
   "[ANSWER, optional] If you currently work, or have previously worked, at Capital One or a company acquired by Capital One, please provide your Employee ID (EID). This information is required for former/current employees.",
   "[ANSWER, optional] If you currently work, or have previously worked, at Capital One or a company acquired by Capital One, please provide your Employee ID (EID). This information is required for former/current employees.",
+  "[ANSWER, required] Have you previously worked at Brex?  (options: Yes | No)",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, optional] Preferred First Name",

@@ -67,7 +67,7 @@
    },
    {
     "label": "Phone",
-    "required": false,
+    "required": true,
     "type": "input_text",
     "options": [],
     "kind": "profile"
@@ -136,17 +136,6 @@
     "kind": "custom"
    },
    {
-    "label": "DisabilityStatus",
-    "required": false,
-    "type": "multi_value_single_select",
-    "options": [
-     "I do not want to answer",
-     "No, I do not have a disability and have not had one in the past",
-     "Yes, I have a disability, or have had one in the past"
-    ],
-    "kind": "eeo"
-   },
-   {
     "label": "VeteranStatus",
     "required": false,
     "type": "multi_value_single_select",
@@ -187,7 +176,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 6,
-  "fetched_at": "2026-11-28T12:22:26Z"
+  "fetched_at": "2026-12-05T20:50:56Z"
  },
  "output_resume": "builder/older/resumes/newsbreak--ai-engineer-agent-platform--c9573620.docx",
  "output_status": "builder/older/status/newsbreak--ai-engineer-agent-platform--c9573620.json",
@@ -209,10 +198,9 @@
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Email",
-  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Phone",
   "[PROFILE, required] Resume/CV",
   "[PROFILE, optional] LinkedIn Profile",
-  "[EEO - do not auto-answer, optional] DisabilityStatus  (options: I do not want to answer | No, I do not have a disability and have not had one in the past | Yes, I have a disability, or have had one in the past)",
   "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
   "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
   "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"

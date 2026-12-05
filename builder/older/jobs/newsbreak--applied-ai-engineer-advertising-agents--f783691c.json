@@ -64,7 +64,7 @@
    },
    {
     "label": "Phone",
-    "required": false,
+    "required": true,
     "type": "input_text",
     "options": [],
     "kind": "profile"
@@ -229,7 +229,7 @@
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 11,
-  "fetched_at": "2026-11-28T12:22:19Z"
+  "fetched_at": "2026-12-05T20:50:49Z"
  },
  "output_resume": "builder/older/resumes/newsbreak--applied-ai-engineer-advertising-agents--f783691c.docx",
  "output_status": "builder/older/status/newsbreak--applied-ai-engineer-advertising-agents--f783691c.json",
@@ -256,7 +256,7 @@
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Email",
-  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Phone",
   "[PROFILE, required] Resume/CV",
   "[PROFILE, optional] LinkedIn Profile",
   "[PROFILE, optional] LinkedIn Profile",

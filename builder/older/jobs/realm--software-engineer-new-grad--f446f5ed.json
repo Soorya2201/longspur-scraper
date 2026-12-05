@@ -78,6 +78,13 @@
     "kind": "custom"
    },
    {
+    "label": "What is your anticipated graduation date?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "In 2-3 sentences, describe a specific project from your resume and your exact role in it.",
     "required": false,
     "type": "LongText",
@@ -112,8 +119,8 @@
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 5,
-  "fetched_at": "2026-11-28T12:50:17Z"
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-05T20:51:17Z"
  },
  "output_resume": "builder/older/resumes/realm--software-engineer-new-grad--f446f5ed.docx",
  "output_status": "builder/older/status/realm--software-engineer-new-grad--f446f5ed.json",
@@ -127,6 +134,7 @@
  "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
   "[ANSWER, required] How did you hear about Realm?",
+  "[ANSWER, required] What is your anticipated graduation date?",
   "[ANSWER, optional] In 2-3 sentences, describe a specific project from your resume and your exact role in it.",
   "[ANSWER, required] Are you legally authorized to work in United States without sponsorship?",
   "[ANSWER, required] Do you now or in the future require sponsorship for employment visa status to work in the United States?  (options: No, I do not require sponsorship now or in the future | No, I do not require sponsorship now, but may require it in the future  | Yes, I currently hold a visa status that would require a transfer to a new employer | Yes, I would require new sponsorship )",

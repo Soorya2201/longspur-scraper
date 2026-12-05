@@ -99,6 +99,13 @@
     "kind": "custom"
    },
    {
+    "label": "If yes, which visa or status do you currently hold or qualify for? (e.g. F-1 OPT, H-1B, E-3, TN, other)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "When are you looking to start at Baseten? (a month/year dropdown would be ideal)",
     "required": false,
     "type": "String",
@@ -111,11 +118,18 @@
     "type": "String",
     "options": [],
     "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work at Baseten?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 4,
-  "fetched_at": "2026-11-28T12:50:21Z"
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-05T20:51:24Z"
  },
  "output_resume": "builder/older/resumes/baseten--post-training-research-engineer--a04ebbb6.docx",
  "output_status": "builder/older/status/baseten--post-training-research-engineer--a04ebbb6.json",
@@ -130,8 +144,10 @@
  "application_questions": [
   "[ANSWER, required] Do you currently have unrestricted work authorization in the United States?",
   "[ANSWER, required] Will you now, or in the future, require employment-based visa sponsorship?",
+  "[ANSWER, optional] If yes, which visa or status do you currently hold or qualify for? (e.g. F-1 OPT, H-1B, E-3, TN, other)",
   "[ANSWER, optional] When are you looking to start at Baseten? (a month/year dropdown would be ideal)",
   "[ANSWER, optional] What type of role are you looking for? (Intern / Graduate / Full-time / Other)",
+  "[ANSWER, required] Why do you want to work at Baseten?",
   "[PROFILE, required] Name",
   "[PROFILE, required] Phone Number",
   "[PROFILE, required] Email",

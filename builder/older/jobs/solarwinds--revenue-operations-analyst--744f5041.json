@@ -156,6 +156,16 @@
     "kind": "custom"
    },
    {
+    "label": "Are you available to work 3x in the office?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
     "label": "VeteranStatus",
     "required": false,
     "type": "multi_value_single_select",
@@ -195,8 +205,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 6,
-  "fetched_at": "2026-11-28T12:22:16Z"
+  "custom_question_count": 7,
+  "fetched_at": "2026-12-05T20:50:45Z"
  },
  "output_resume": "builder/older/resumes/solarwinds--revenue-operations-analyst--744f5041.docx",
  "output_status": "builder/older/status/solarwinds--revenue-operations-analyst--744f5041.json",
@@ -215,6 +225,7 @@
   "[ANSWER, optional] Please specify your preferred location/s  (options: Austin, Texas | Australia Remote | Bangalore, India | Belgium Remote | Berlin, Germany | Brno, Czech Republic | Canada Remote | Charlotte, North Carolina | Cork, Ireland | Dublin, Ireland | France Remote | Germany Remote | Ireland Remote | Italy Remote | Jacksonville, Florida | Krakow, Poland | London, UK | Manila, Philippines | Miami, Florida | Netanya, Israel | Ottawa, Ontario | Poland Remote | Reston, Virginia | Seoul, South Korea | Singapore | Spain Remote | Sweden Remote | Switzerland Remote | Sydney, Australia | Tokyo, Japan | Turkey Remote | UAE Remote | USA Remote | Mumbai, India)",
   "[ANSWER, optional] Are you open for relocation?  (options: Yes | No)",
   "[ANSWER, optional] Please note that the below information is optional and requested from USA candidates only for federal compliance and demographic workforce reporting. Please confirm the location of your candidacy below.  (options: Within the USA | Outside the USA)",
+  "[ANSWER, required] Are you available to work 3x in the office?  (options: Yes | No)",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Email",

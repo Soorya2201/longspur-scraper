@@ -63,7 +63,7 @@
    },
    {
     "label": "Phone",
-    "required": false,
+    "required": true,
     "type": "input_text",
     "options": [],
     "kind": "profile"
@@ -202,7 +202,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 9,
-  "fetched_at": "2026-11-28T12:22:22Z"
+  "fetched_at": "2026-12-05T20:50:52Z"
  },
  "output_resume": "builder/older/resumes/newsbreak--machine-learning-engineer-llm-post-training--3b86c6f0.docx",
  "output_status": "builder/older/status/newsbreak--machine-learning-engineer-llm-post-training--3b86c6f0.json",
@@ -227,7 +227,7 @@
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Email",
-  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Phone",
   "[PROFILE, required] Resume/CV",
   "[PROFILE, optional] LinkedIn Profile",
   "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",

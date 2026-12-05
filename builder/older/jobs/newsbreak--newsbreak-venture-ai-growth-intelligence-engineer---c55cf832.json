@@ -67,7 +67,7 @@
    },
    {
     "label": "Phone",
-    "required": false,
+    "required": true,
     "type": "input_text",
     "options": [],
     "kind": "profile"
@@ -175,7 +175,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 6,
-  "fetched_at": "2026-11-28T12:22:11Z"
+  "fetched_at": "2026-12-05T20:50:40Z"
  },
  "output_resume": "builder/older/resumes/newsbreak--newsbreak-venture-ai-growth-intelligence-engineer---c55cf832.docx",
  "output_status": "builder/older/status/newsbreak--newsbreak-venture-ai-growth-intelligence-engineer---c55cf832.json",
@@ -197,7 +197,7 @@
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Email",
-  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Phone",
   "[PROFILE, required] Resume/CV",
   "[PROFILE, optional] LinkedIn Profile",
   "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",

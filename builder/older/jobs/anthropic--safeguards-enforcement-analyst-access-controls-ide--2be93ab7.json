@@ -216,17 +216,6 @@
     "kind": "custom"
    },
    {
-    "label": "DisabilityStatus",
-    "required": false,
-    "type": "multi_value_single_select",
-    "options": [
-     "I do not want to answer",
-     "No, I do not have a disability and have not had one in the past",
-     "Yes, I have a disability, or have had one in the past"
-    ],
-    "kind": "eeo"
-   },
-   {
     "label": "VeteranStatus",
     "required": false,
     "type": "multi_value_single_select",
@@ -267,7 +256,7 @@
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 15,
-  "fetched_at": "2026-11-28T12:22:07Z"
+  "fetched_at": "2026-12-05T20:50:37Z"
  },
  "output_resume": "builder/older/resumes/anthropic--safeguards-enforcement-analyst-access-controls-ide--2be93ab7.docx",
  "output_status": "builder/older/status/anthropic--safeguards-enforcement-analyst-access-controls-ide--2be93ab7.json",
@@ -303,7 +292,6 @@
   "[PROFILE, optional] LinkedIn Profile",
   "[PROFILE, optional] Website",
   "[PROFILE, optional] GitHub URL",
-  "[EEO - do not auto-answer, optional] DisabilityStatus  (options: I do not want to answer | No, I do not have a disability and have not had one in the past | Yes, I have a disability, or have had one in the past)",
   "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
   "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
   "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"

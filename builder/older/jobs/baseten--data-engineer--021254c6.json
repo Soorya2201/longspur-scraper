@@ -113,11 +113,18 @@
     "type": "Boolean",
     "options": [],
     "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work at Baseten?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 4,
-  "fetched_at": "2026-11-28T12:50:22Z"
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-05T20:51:26Z"
  },
  "output_resume": "builder/older/resumes/baseten--data-engineer--021254c6.docx",
  "output_status": "builder/older/status/baseten--data-engineer--021254c6.json",
@@ -134,6 +141,7 @@
   "[ANSWER, required] Will you now, or in the future, require employment-based visa sponsorship?",
   "[ANSWER, required] Do you have experience working with Grafana and Prometheus?",
   "[ANSWER, required] Do you have experience working with Kafka, Airflow, Dagster or similar tools?",
+  "[ANSWER, required] Why do you want to work at Baseten?",
   "[PROFILE, required] Name",
   "[PROFILE, required] Phone Number",
   "[PROFILE, required] Email",
