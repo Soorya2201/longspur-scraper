@@ -110,6 +110,13 @@
     "kind": "custom"
    },
    {
+    "label": "Anticipated Graduation Date",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "U.S. Export Control laws require that access to certain technical information be limited to U.S. Persons (U.S. Citizens and Lawful Permanent Residents/Green Card Holders) and individuals granted appropriate authorization. Please indicate your current Immigration and Work Authorization status. Verification will be required upon hire.*",
     "required": true,
     "type": "multi_value_single_select",
@@ -119,13 +126,6 @@
      "Protected Person",
      "None"
     ],
-    "kind": "custom"
-   },
-   {
-    "label": "Anticipated Graduation Date",
-    "required": false,
-    "type": "input_text",
-    "options": [],
     "kind": "custom"
    },
    {
@@ -190,7 +190,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 5,
-  "fetched_at": "2026-11-28T12:01:01Z"
+  "fetched_at": "2026-12-05T13:57:26Z"
  },
  "output_resume": "builder/older/resumes/muon-space--flight-software-engineering-intern-summer-2027--b077750b.docx",
  "output_status": "builder/older/status/muon-space--flight-software-engineering-intern-summer-2027--b077750b.json",
@@ -206,8 +206,8 @@
   "[ANSWER, optional] Cover Letter",
   "[ANSWER, required] Please provide your permanent address (city, state, zip code). We use this information to determine eligibility for relocation assistance for the internship.\nA permanent address is your long-term, stable home base used for legal identity, government records, and official mail.",
   "[ANSWER, required] Please confirm you are willing to be on-site for the duration of the internship in San Jose, CA.  (options: Yes | No)",
-  "[ANSWER, required] U.S. Export Control laws require that access to certain technical information be limited to U.S. Persons (U.S. Citizens and Lawful Permanent Residents/Green Card Holders) and individuals granted appropriate authorization. Please indicate your current Immigration and Work Authorization status. Verification will be required upon hire.*  (options: US Citizen | Lawful Permanent Resident | Protected Person | None)",
   "[ANSWER, optional] Anticipated Graduation Date",
+  "[ANSWER, required] U.S. Export Control laws require that access to certain technical information be limited to U.S. Persons (U.S. Citizens and Lawful Permanent Residents/Green Card Holders) and individuals granted appropriate authorization. Please indicate your current Immigration and Work Authorization status. Verification will be required upon hire.*  (options: US Citizen | Lawful Permanent Resident | Protected Person | None)",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Email",

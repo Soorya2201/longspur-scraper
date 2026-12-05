@@ -72,7 +72,7 @@
    },
    {
     "label": "Phone",
-    "required": false,
+    "required": true,
     "type": "input_text",
     "options": [],
     "kind": "profile"
@@ -146,7 +146,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 1,
-  "fetched_at": "2026-11-28T12:01:24Z"
+  "fetched_at": "2026-12-05T13:57:46Z"
  },
  "output_resume": "builder/older/resumes/newsbreak--nearby-ai-internship-program-engineering-track--6cf5fc03.docx",
  "output_status": "builder/older/status/newsbreak--nearby-ai-internship-program-engineering-track--6cf5fc03.json",
@@ -164,7 +164,7 @@
   "[PROFILE, required] Last Name",
   "[PROFILE, optional] Preferred First Name",
   "[PROFILE, required] Email",
-  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Phone",
   "[PROFILE, optional] Resume/CV",
   "[PROFILE, optional] LinkedIn Profile",
   "[PROFILE, optional] Website",

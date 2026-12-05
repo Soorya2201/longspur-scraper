@@ -88,10 +88,10 @@
     "required": true,
     "type": "multi_value_single_select",
     "options": [
-     "Dec 2025",
-     "May 2026",
-     "June 2026",
-     "July 2026"
+     "Dec 2026",
+     "May 2027",
+     "June 2027",
+     "July 2027"
     ],
     "kind": "custom"
    },
@@ -130,15 +130,14 @@
     "kind": "profile"
    },
    {
-    "label": "DisabilityStatus",
-    "required": false,
+    "label": "Future sponsorship needed?",
+    "required": true,
     "type": "multi_value_single_select",
     "options": [
-     "I do not want to answer",
-     "No, I do not have a disability and have not had one in the past",
-     "Yes, I have a disability, or have had one in the past"
+     "Yes",
+     "No"
     ],
-    "kind": "eeo"
+    "kind": "custom"
    },
    {
     "label": "VeteranStatus",
@@ -180,8 +179,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 4,
-  "fetched_at": "2026-11-28T12:01:20Z"
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-05T13:57:43Z"
  },
  "output_resume": "builder/older/resumes/superapp--software-engineer-early-careers--f8e5bc2c.docx",
  "output_status": "builder/older/status/superapp--software-engineer-early-careers--f8e5bc2c.json",
@@ -195,9 +194,10 @@
  "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
  "application_questions": [
   "[ANSWER, optional] Cover Letter",
-  "[ANSWER, required] Graduation Date  (options: Dec 2025 | May 2026 | June 2026 | July 2026)",
+  "[ANSWER, required] Graduation Date  (options: Dec 2026 | May 2027 | June 2027 | July 2027)",
   "[ANSWER, required] Target Start Date  (options: June 2026 | July 2026)",
   "[ANSWER, required] Area of Interest  (options: Product Engineering | Infrastructure Engineering)",
+  "[ANSWER, required] Future sponsorship needed?  (options: Yes | No)",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Email",
@@ -205,7 +205,6 @@
   "[PROFILE, optional] Resume/CV",
   "[PROFILE, required] LinkedIn Profile",
   "[PROFILE, required] Github Profile",
-  "[EEO - do not auto-answer, optional] DisabilityStatus  (options: I do not want to answer | No, I do not have a disability and have not had one in the past | Yes, I have a disability, or have had one in the past)",
   "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
   "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
   "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"

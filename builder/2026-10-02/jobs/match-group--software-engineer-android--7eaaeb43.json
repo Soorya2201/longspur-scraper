@@ -149,6 +149,7 @@
      "BuiltIn",
      "Tinder Tech Blog",
      "Women Impact Tech",
+     "Top Workplaces Award",
      "Spencer Rascoff, CEO",
      "Employee Presentation",
      "Grace Hopper",
@@ -184,13 +185,6 @@
     "kind": "custom"
    },
    {
-    "label": "What are your pronouns?",
-    "required": false,
-    "type": "textarea",
-    "options": [],
-    "kind": "custom"
-   },
-   {
     "label": "Are you authorized to work in the United States?",
     "required": true,
     "type": "radio",
@@ -208,6 +202,13 @@
      "Yes",
      "No"
     ],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your pronouns?",
+    "required": false,
+    "type": "textarea",
+    "options": [],
     "kind": "custom"
    },
    {
@@ -277,7 +278,7 @@
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 13,
-  "fetched_at": "2026-11-28T12:00:55Z"
+  "fetched_at": "2026-12-05T13:57:20Z"
  },
  "output_resume": "builder/2026-10-02/resumes/match-group--software-engineer-android--7eaaeb43.docx",
  "output_status": "builder/2026-10-02/status/match-group--software-engineer-android--7eaaeb43.json",
@@ -292,12 +293,12 @@
  "application_questions": [
   "[ANSWER, optional] Pronouns  (options: He/him | She/her | They/them | Xe/xem | Ze/hir | Ey/em | Hir/hir | Fae/faer | Hu/hu | Use name only | Custom)",
   "[ANSWER, optional] Other website",
-  "[ANSWER, required] Where did you first hear about this job?  (options: Award Annoucement | LinkedIn - Job Posting | LinkedIn - Company Post | LinkedIn - Employee Post | Glassdoor | Indeed | Google | BuiltIn | Tinder Tech Blog | Women Impact Tech | Spencer Rascoff, CEO | Employee Presentation | Grace Hopper | Other)",
+  "[ANSWER, required] Where did you first hear about this job?  (options: Award Annoucement | LinkedIn - Job Posting | LinkedIn - Company Post | LinkedIn - Employee Post | Glassdoor | Indeed | Google | BuiltIn | Tinder Tech Blog | Women Impact Tech | Top Workplaces Award | Spencer Rascoff, CEO | Employee Presentation | Grace Hopper | Other)",
   "[ANSWER, optional] Will you require a reasonable accommodation to complete the hiring process which may include technical testing, virtual and in-person style interviews?  (options: Yes | No)",
   "[ANSWER, optional] At Match Group, our ERGs and EAGs are employee-led communities that bring people together around shared identities, experiences, and interests, and they are open to everyone. Which would you like to learn more about? This is optional, it’s only a way for you to learn more about our culture.  (options: Asians ERG | Black Fire ERG | Enabled ERG (accessibility and neurodiversity) | Families EAG (parents and caregivers) | Gen-Z EAG | Somos ERG (Latino/a/e and Hispanic) | Pride ERG | Women ERG | None right now)",
-  "[ANSWER, optional] What are your pronouns?",
   "[ANSWER, required] Are you authorized to work in the United States?  (options: Yes | No)",
   "[ANSWER, required] Will you now or in the future require our company to file a petition or application for employment - based immigration status on your behalf to begin or continue employment with our company? If you currently have nonimmigrant status, for example F-1 or H-1, your answer to this question should be \"yes.\"  (options: Yes | No)",
+  "[ANSWER, optional] What are your pronouns?",
   "[ANSWER, required] This position is based in our West Hollywood office.  Do you currently live in the LA area?  (options: Yes | No, but I'm willing to relocate | No, I would need to work from a different city)",
   "[ANSWER, required] Are you willing to come into the office during the week (3 days) according to our hybrid policy?  (options: Yes | No)",
   "[ANSWER, optional] I identify my ethnicity as Select all that apply  (options: African American/Black | East Asian (Chinese, Japanese, Korean, Mongolian, Tibetan, Taiwanese, etc.) | Hispanic, Latinx, or Spanish origin | Middle Eastern or North African | Native American/Alaska Native/First Nations | Pacific Islander or Native Hawaiian | South Asian (Bangladeshi, Bhutanese, Indian, Nepali, Pakistani, Sri Lankan) | Southeast Asian (Burmese, Cambodian, Filipino, Hmong, Indonesia, Laotian, Malaysian, Mien, Singaporean, Thai, Vietnamese) | White/Caucasian | Bi-Racial/Mixed Race - Having 2 or more racial/ethnic groups | Another race, ethnicity, or origin | I prefer not to disclose)",

@@ -186,30 +186,11 @@
      "Opt out of recording"
     ],
     "kind": "custom"
-   },
-   {
-    "label": "Are you willing to relocate to the location this position is based in? ",
-    "required": true,
-    "type": "ValueSelect",
-    "options": [
-     "Yes",
-     "No",
-     "I'm interested in hearing more",
-     "N/A"
-    ],
-    "kind": "custom"
-   },
-   {
-    "label": "Are you open to a hybrid work model of 3 days in the office per week? ",
-    "required": true,
-    "type": "Boolean",
-    "options": [],
-    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 13,
-  "fetched_at": "2026-11-28T12:01:17Z"
+  "custom_question_count": 11,
+  "fetched_at": "2026-12-05T13:57:43Z"
  },
  "output_resume": "builder/2026-09-22/resumes/rivian-and-vw-group-technology--systems-architecture-software-engineer--c86bf86c.docx",
  "output_status": "builder/2026-09-22/status/rivian-and-vw-group-technology--systems-architecture-software-engineer--c86bf86c.json",
@@ -233,8 +214,6 @@
   "[ANSWER, required] I certify the information provided in this application is true and correct to the best of my knowledge. I understand any false statements or omissions may result in disqualification from employment consideration or, if employed, termination.  (options: Yes)",
   "[ANSWER, required] I understand my application will be processed in accordance with RV Tech’s Candidate Privacy Policy.  (options: Yes)",
   "[ANSWER, optional] Interview Recording Consent  (options: Yes, I consent to be recorded | Opt out of recording)",
-  "[ANSWER, required] Are you willing to relocate to the location this position is based in?  (options: Yes | No | I'm interested in hearing more | N/A)",
-  "[ANSWER, required] Are you open to a hybrid work model of 3 days in the office per week?",
   "[PROFILE, required] Name",
   "[PROFILE, optional] Preferred first name",
   "[PROFILE, required] Email",

@@ -134,13 +134,35 @@
     "kind": "custom"
    },
    {
-    "label": "What is your preferred programming language for your interviews (you can change this later)?",
+    "label": "Briefly describe how you use Quora’s products today, and/or any feedback you have for the Quora or Poe product.",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please select all of the following you may be interested in working on:",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Full-stack user-facing product development",
+     "Machine learning applications",
+     "Machine learning frameworks/infrastructure",
+     "Internal tools and/or infrastructure",
+     "Mobile development"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Please select your top preference.",
     "required": true,
     "type": "ValueSelect",
     "options": [
-     "C++",
-     "Java",
-     "Python"
+     "Full-stack user-facing product development",
+     "Machine learning applications",
+     "Machine learning frameworks/infrastructure",
+     "Internal tools and/or infrastructure",
+     "Mobile development"
     ],
     "kind": "custom"
    },
@@ -149,6 +171,17 @@
     "required": true,
     "type": "LongText",
     "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your preferred programming language for your interviews (you can change this later)?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "C++",
+     "Java",
+     "Python"
+    ],
     "kind": "custom"
    },
    {
@@ -255,8 +288,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 14,
-  "fetched_at": "2026-11-28T12:01:07Z"
+  "custom_question_count": 17,
+  "fetched_at": "2026-12-05T13:57:32Z"
  },
  "output_resume": "builder/2026-09-25/resumes/quora--software-engineer-new-grad-machine-learning-platfo--77b25061.docx",
  "output_status": "builder/2026-09-25/status/quora--software-engineer-new-grad-machine-learning-platfo--77b25061.json",
@@ -275,8 +308,11 @@
   "[ANSWER, required] Graduation Date or Anticipated Graduation Date",
   "[ANSWER, optional] Cover Letter",
   "[ANSWER, required] I understand that all employees for this position will be expected to be available for meetings and impromptu communication during Quora's “coordination hours” (Mon-Fri, 9am-3pm Pacific Time).",
-  "[ANSWER, required] What is your preferred programming language for your interviews (you can change this later)?  (options: C++ | Java | Python)",
+  "[ANSWER, required] Briefly describe how you use Quora’s products today, and/or any feedback you have for the Quora or Poe product.",
+  "[ANSWER, required] Please select all of the following you may be interested in working on:  (options: Full-stack user-facing product development | Machine learning applications | Machine learning frameworks/infrastructure | Internal tools and/or infrastructure | Mobile development)",
+  "[ANSWER, required] Please select your top preference.  (options: Full-stack user-facing product development | Machine learning applications | Machine learning frameworks/infrastructure | Internal tools and/or infrastructure | Mobile development)",
   "[ANSWER, required] This role is about the infrastructure ML models run on — distributed systems, GPU serving, and developer tooling — working alongside the ML engineers who train the models, rather than training models yourself. Pick one project (coursework, internship, personal, or open source) and tell us in 200 words or less:  what you built, what you owned or decided, a tradeoff you wrestled with, and what you learned.",
+  "[ANSWER, required] What is your preferred programming language for your interviews (you can change this later)?  (options: C++ | Java | Python)",
   "[ANSWER, required] In which of the following employment eligible countries (https://www.careers.quora.com/eligible-countries) are you seeking to work, if hired?  (options: Canada | United States | Other)",
   "[ANSWER, optional] If you selected \"Other\", please provide additional information.",
   "[ANSWER, required] Are you legally authorized to work in that country?",

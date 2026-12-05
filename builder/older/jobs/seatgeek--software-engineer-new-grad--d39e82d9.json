@@ -41,12 +41,181 @@
  "first_seen": "2026-11-04T01:22:27Z",
  "job_description": "SeatGeek believes live events are powerful experiences that unite humans. With our technological savvy and fan-first attitude we’re simplifying and modernizing the ticketing industry.\n\nWe’re building an awesome entertainment ecosystem where fans have effortless access to incredible live experiences, while sports teams, venues, and shows have unprecedented access to their audiences – because everyone should expect more from the ticketing industry.\n\nOpen roles for new graduates\n\nWe are looking for the best and brightest spring/summer of 2027 college graduates to help us make live entertainment even better! Experience is preferred, but not required – in fact, we look forward to supporting you by teaching you new technologies and mentoring you in software development craft as a member of our world-class engineering team.\n\nWe have roles open in the following technologies:\n\n• Backend (Python, Go, C#)\n\n• Frontend Web (Typescript + React)\n\n• Mobile (Kotlin, Swift)\n\n• Platform (AWS, Docker, Python, Go)\n\n• Machine Learning (PyTorch, lightGBM, LangChain, Strands)\n\nWhat you'll do\n\n• Solve unique and challenging customer problems\n\n• Work with leading-edge tech in the cloud or on web and mobile\n\n• Leverage cutting-edge AI tools to bring ideas to life faster than ever while upholding SeatGeek’s technical and product standards; no token limits\n\n• Help scale our software as we grow our booming business\n\n• Take on the challenges of building software for a many-sided marketplace\n\n• Empower decision-making at a rapidly growing data-driven company\n\n• Run experiments and evaluate new technologies that will determine the future of our business for years to come\n\n• Build performant, beautiful, inclusive user interfaces that delight our users and enhance our brand\n\nWhat you have\n\n• You are a college student graduating in the spring/summer of 2027, ideally in computer science or a related degree\n\n• Experience in building software. We'll be interested in hearing about what you've built and how you built it\n\n• Problem solving abilities, adept at handling technical challenges. SeatGeek engineers create custom solutions to unique ticketing problems, including venue mapping, inventory tracking, and event matching. We'll be excited to hear about the problems you've solved\n\n• Passion for software craftsmanship and product. You hold yourself and your code to a high standard\n\n• Commitment to your teammates. You enjoy working with a diverse group of people with different experiences and take pride in mentoring and learning from others\n\nOur stack\n\nYou do not need experience with all of these, but we thought you might be curious. What we care about is your experience, skills, and approach to problem-solving. Tools can be learned.\n\n• Languages: Python, Go, C#+.NET Core, React+Typescript, Swift, Kotlin\n\n• Datastores: Postgres, Redis, Elasticsearch\n\n• Cloud: AWS\n\n• Version control: Gitlab\n\nPerks\n\n• Equity stake\n\n• Discretionary annual bonus\n\n• A WFH stipend to support your home office setup\n\n• Unlimited PTO\n\n• Up to 16 weeks of fully-paid family leave\n\n• 401(k) matching\n\n• Student loan matching program\n\n• Health, vision, dental, and life insurance\n\n• Up to $25k towards family building, reproductive health services and Gender-affirming care\n\n• $500 per year for wellness expenses\n\n• Subscriptions to Headspace (meditation), Headspace Care (therapy), and One Medical\n\n• $360 per quarter to spend on tickets to live events\n\n• Annual subscription to Spotify, Apple Music, or Amazon music\n\n**Please note you are expected to come into the SeatGeek New York City Office at least 3 days a week during your first year of employment**\n\nThe salary range for this role is $120,000-$150,000 USD. This role is equity eligible. In addition, you may receive a discretionary annual bonus based on individual and company performance. Actual compensation packages are based on a wide array of factors unique to each candidate, including but not limited to skill set, years and depth of experience, certifications, and specific location.\n\nSeatGeek is committed to providing equal employment opportunities to all employees and applicants for employment regardless of race, color, religion, creed, age, national origin or ancestry, ethnicity, sex, sexual orientation, gender identity or expression, disability, military or veteran status, or any other category protected by federal, state, or local law. As an equal opportunities employer, we recognize that diversity is a positive attribute and we welcome the differences and benefits that a diverse culture brings. Come join us!\n\nTo review our candidate privacy notice, click here.\n\n#LI-Remote",
  "application": {
-  "status": "unavailable",
-  "note": "Greenhouse board token not found in the job URL",
-  "questions": [],
-  "cover_letter": "unknown",
-  "custom_question_count": 0,
-  "fetched_at": "2026-11-28T12:01:10Z"
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://seatgeek.com/jobs/8227548?gh_jid=8227548",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you authorized to work in the United States?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now or will you in the future need an employer to sponsor you for a visa to work in the United States (e.g., H-1B; O-1; TN; E-3; current work authorization, such as F-1 OPT, will expire with no option for extension/further authorization)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why are you interested in working at SeatGeek?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Is the following statement True or False? SeatGeek was founded in 2008",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "True",
+     "False"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "This role is located in New York City and you will be required to be in the NYC office at least 50% of the work week. Are you either living in or willing to relocate to New York City?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Out of the following four areas, please select your first choice of interest.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Frontend Engineer",
+     "Backend Engineer",
+     "Mobile Engineer",
+     "Platform Engineer",
+     "Machine Learning Engineer"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Out of the following four areas, please select your second choice of interest.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Frontend Engineer",
+     "Backend Engineer",
+     "Mobile Engineer",
+     "Platform Engineer",
+     "Machine Learning Engineer"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If Mobile Engineer is your first or second choice, please identify if you are interested in Android or iOS.",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Android",
+     "iOS",
+     "N/A"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your expected graduation year?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "2027",
+     "2028",
+     "2029",
+     "2030",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 10,
+  "fetched_at": "2026-12-05T13:57:33Z"
  },
  "output_resume": "builder/older/resumes/seatgeek--software-engineer-new-grad--d39e82d9.docx",
  "output_status": "builder/older/status/seatgeek--software-engineer-new-grad--d39e82d9.json",
@@ -57,8 +226,26 @@
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
  "application_questions": [
-  "Application form not available here (Greenhouse board token not found in the job URL). Open apply_link to see the questions."
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Are you authorized to work in the United States?  (options: Yes | No)",
+  "[ANSWER, required] Do you now or will you in the future need an employer to sponsor you for a visa to work in the United States (e.g., H-1B; O-1; TN; E-3; current work authorization, such as F-1 OPT, will expire with no option for extension/further authorization)?  (options: Yes | No)",
+  "[ANSWER, required] Why are you interested in working at SeatGeek?",
+  "[ANSWER, required] Is the following statement True or False? SeatGeek was founded in 2008  (options: True | False)",
+  "[ANSWER, required] This role is located in New York City and you will be required to be in the NYC office at least 50% of the work week. Are you either living in or willing to relocate to New York City?  (options: Yes | No)",
+  "[ANSWER, required] Out of the following four areas, please select your first choice of interest.  (options: Frontend Engineer | Backend Engineer | Mobile Engineer | Platform Engineer | Machine Learning Engineer)",
+  "[ANSWER, required] Out of the following four areas, please select your second choice of interest.  (options: Frontend Engineer | Backend Engineer | Mobile Engineer | Platform Engineer | Machine Learning Engineer)",
+  "[ANSWER, optional] If Mobile Engineer is your first or second choice, please identify if you are interested in Android or iOS.  (options: Android | iOS | N/A)",
+  "[ANSWER, required] What is your expected graduation year?  (options: 2027 | 2028 | 2029 | 2030 | Other)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
  ]
 }
