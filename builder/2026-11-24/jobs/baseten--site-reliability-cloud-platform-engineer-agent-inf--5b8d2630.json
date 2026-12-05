@@ -95,16 +95,30 @@
     "kind": "custom"
    },
    {
+    "label": "Why Baseten?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "Additional information",
     "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work at Baseten?",
+    "required": true,
     "type": "LongText",
     "options": [],
     "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 3,
-  "fetched_at": "2026-11-28T03:30:32Z"
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-05T03:54:40Z"
  },
  "output_resume": "builder/2026-11-24/resumes/baseten--site-reliability-cloud-platform-engineer-agent-inf--5b8d2630.docx",
  "output_status": "builder/2026-11-24/status/baseten--site-reliability-cloud-platform-engineer-agent-inf--5b8d2630.json",
@@ -119,7 +133,9 @@
  "application_questions": [
   "[ANSWER, required] Do you currently have unrestricted work authorization in the United States?",
   "[ANSWER, required] Will you now, or in the future, require employment-based visa sponsorship?",
+  "[ANSWER, required] Why Baseten?",
   "[ANSWER, optional] Additional information",
+  "[ANSWER, required] Why do you want to work at Baseten?",
   "[PROFILE, required] Name",
   "[PROFILE, required] Phone Number",
   "[PROFILE, required] Email address",

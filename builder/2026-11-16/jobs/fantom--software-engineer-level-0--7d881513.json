@@ -122,11 +122,37 @@
      "No"
     ],
     "kind": "custom"
+   },
+   {
+    "label": "What is your desired annual base salary?",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your earliest available start date?",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How many years of professional experience do you have that directly relate to the responsibilities and required qualifications of this position?",
+    "required": true,
+    "type": "radio",
+    "options": [
+     "Less than 8",
+     "8–9",
+     "10–14",
+     "15+"
+    ],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 2,
-  "fetched_at": "2026-11-28T03:31:08Z"
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-05T03:55:04Z"
  },
  "output_resume": "builder/2026-11-16/resumes/fantom--software-engineer-level-0--7d881513.docx",
  "output_status": "builder/2026-11-16/status/fantom--software-engineer-level-0--7d881513.json",
@@ -141,6 +167,9 @@
  "application_questions": [
   "[ANSWER, optional] Fantom Corporation",
   "[ANSWER, required] Do you currently hold an active TS/SCI security clearance with a Maryland polygraph?  (options: Yes | No)",
+  "[ANSWER, required] What is your desired annual base salary?",
+  "[ANSWER, required] What is your earliest available start date?",
+  "[ANSWER, required] How many years of professional experience do you have that directly relate to the responsibilities and required qualifications of this position?  (options: Less than 8 | 8–9 | 10–14 | 15+)",
   "[PROFILE, required] Resume/CV",
   "[PROFILE, required] Full name",
   "[PROFILE, required] Email",

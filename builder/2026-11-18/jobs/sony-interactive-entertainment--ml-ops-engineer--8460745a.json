@@ -95,7 +95,7 @@
    },
    {
     "label": "LinkedIn Profile URL",
-    "required": false,
+    "required": true,
     "type": "input_text",
     "options": [],
     "kind": "profile"
@@ -178,6 +178,16 @@
     "kind": "custom"
    },
    {
+    "label": "Do you reside in the San Diego area?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
     "label": "Are you related to, or in a close personal relationship with, anyone who currently works for SIE or any SIE-affiliated studios? (This includes spouses, domestic partners, and significant others.)",
     "required": true,
     "type": "multi_value_single_select",
@@ -227,8 +237,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 12,
-  "fetched_at": "2026-11-28T03:30:55Z"
+  "custom_question_count": 13,
+  "fetched_at": "2026-12-05T03:55:00Z"
  },
  "output_resume": "builder/2026-11-18/resumes/sony-interactive-entertainment--ml-ops-engineer--8460745a.docx",
  "output_status": "builder/2026-11-18/status/sony-interactive-entertainment--ml-ops-engineer--8460745a.json",
@@ -250,6 +260,7 @@
   "[ANSWER, required] Will you now, or in the future, require sponsorship to work in the United States?  (options: Yes | No)",
   "[ANSWER, required] Will you need relocation assistance to work at this role's specified location?  (options: Yes | No)",
   "[ANSWER, required] Are you currently located in the United States?  (options: Yes | No)",
+  "[ANSWER, required] Do you reside in the San Diego area?  (options: Yes | No)",
   "[ANSWER, required] Are you related to, or in a close personal relationship with, anyone who currently works for SIE or any SIE-affiliated studios? (This includes spouses, domestic partners, and significant others.)  (options: Yes | No)",
   "[ANSWER, optional] If yes, please state their name, the department or studio they work for, and their job title (if you know it).",
   "[ANSWER, required] By selecting \"Yes\", I am certifying that, to the best of my knowledge, the information I have provided in this employment application is true and correct.  (options: Yes | No)",
@@ -259,7 +270,7 @@
   "[PROFILE, required] Email",
   "[PROFILE, required] Phone",
   "[PROFILE, required] Resume/CV",
-  "[PROFILE, optional] LinkedIn Profile URL",
+  "[PROFILE, required] LinkedIn Profile URL",
   "[PROFILE, required] Longitude",
   "[PROFILE, required] Latitude",
   "[PROFILE, required] Location"

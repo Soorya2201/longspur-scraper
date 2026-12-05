@@ -187,7 +187,7 @@
    },
    {
     "label": "What excites you most about this opportunity?",
-    "required": false,
+    "required": true,
     "type": "textarea",
     "options": [],
     "kind": "custom"
@@ -332,7 +332,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 14,
-  "fetched_at": "2026-11-28T03:30:55Z"
+  "fetched_at": "2026-12-05T03:55:00Z"
  },
  "output_resume": "builder/2026-11-18/resumes/fin--gtm-data-scientist--b0a8924d.docx",
  "output_status": "builder/2026-11-18/status/fin--gtm-data-scientist--b0a8924d.json",
@@ -350,7 +350,7 @@
   "[ANSWER, required] If you are not located in the city listed on this job, are you willing to relocate?  (options: Yes | No)",
   "[ANSWER, required] Current or most recent company?",
   "[ANSWER, required] How did you hear about this job?  (options: Job Board | Social Media | Intercom Website | Intercom Event | Industry Event | Employee Referral | Recruiter Outreach | University / Campus | Podcasts / Media | Online Community | Other)",
-  "[ANSWER, optional] What excites you most about this opportunity?",
+  "[ANSWER, required] What excites you most about this opportunity?",
   "[ANSWER, optional] Which Fin value resonates most with you and why? (Our values can be found on our Careers Page)",
   "[ANSWER, required] We work under a hybrid in-office model. Are you willing to work from our office location 3 days per week?  (options: Yes | No)",
   "[ANSWER, required] Please email me about future job openings  (options: Yes | No)",

@@ -96,11 +96,18 @@
     "type": "LongText",
     "options": [],
     "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work at Baseten?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 3,
-  "fetched_at": "2026-11-28T03:30:50Z"
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-05T03:54:56Z"
  },
  "output_resume": "builder/2026-11-19/resumes/baseten--revenue-strategy-operations-ai-natives-ai-strategi--708055c1.docx",
  "output_status": "builder/2026-11-19/status/baseten--revenue-strategy-operations-ai-natives-ai-strategi--708055c1.json",
@@ -116,6 +123,7 @@
   "[ANSWER, required] Do you currently have unrestricted work authorization in the United States?",
   "[ANSWER, required] Will you now, or in the future, require employment-based visa sponsorship?",
   "[ANSWER, optional] Additional information",
+  "[ANSWER, required] Why do you want to work at Baseten?",
   "[PROFILE, required] Name",
   "[PROFILE, required] Phone Number",
   "[PROFILE, required] Email address",

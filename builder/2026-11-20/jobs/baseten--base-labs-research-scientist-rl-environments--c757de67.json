@@ -95,16 +95,30 @@
     "kind": "custom"
    },
    {
-    "label": "Will you now, or in the future, require employment-based visa sponsorship to work in that location?",
+    "label": "Will you now, or in the future, require employment-based visa sponsorship to work in the US?",
     "required": true,
     "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If yes, which visa or status do you currently hold or qualify for? (e.g. F-1 OPT, H-1B, E-3, TN, other)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work at Baseten?",
+    "required": true,
+    "type": "LongText",
     "options": [],
     "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 3,
-  "fetched_at": "2026-11-28T03:30:44Z"
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-05T03:54:54Z"
  },
  "output_resume": "builder/2026-11-20/resumes/baseten--base-labs-research-scientist-rl-environments--c757de67.docx",
  "output_status": "builder/2026-11-20/status/baseten--base-labs-research-scientist-rl-environments--c757de67.json",
@@ -119,7 +133,9 @@
  "application_questions": [
   "[ANSWER, required] Which location are you applying for?  (options: United States | Canada)",
   "[ANSWER, required] Do you have the legal right to work from that location?",
-  "[ANSWER, required] Will you now, or in the future, require employment-based visa sponsorship to work in that location?",
+  "[ANSWER, required] Will you now, or in the future, require employment-based visa sponsorship to work in the US?",
+  "[ANSWER, optional] If yes, which visa or status do you currently hold or qualify for? (e.g. F-1 OPT, H-1B, E-3, TN, other)",
+  "[ANSWER, required] Why do you want to work at Baseten?",
   "[PROFILE, required] Name",
   "[PROFILE, required] Phone Number",
   "[PROFILE, required] Email",
