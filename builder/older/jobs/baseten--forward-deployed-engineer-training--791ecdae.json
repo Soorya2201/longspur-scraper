@@ -121,6 +121,13 @@
     "kind": "custom"
    },
    {
+    "label": "If yes, which visa or status do you currently hold or qualify for? (e.g. F-1 OPT, H-1B, E-3, TN, other)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "Do you have a Bachelor's, Master's, or Ph.D. degree in Computer Science, Engineering, Mathematics, or related field?",
     "required": true,
     "type": "ValueSelect",
@@ -171,11 +178,18 @@
     "type": "String",
     "options": [],
     "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work at Baseten?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 12,
-  "fetched_at": "2026-11-28T12:11:56Z"
+  "custom_question_count": 14,
+  "fetched_at": "2026-12-05T16:01:36Z"
  },
  "output_resume": "builder/older/resumes/baseten--forward-deployed-engineer-training--791ecdae.docx",
  "output_status": "builder/older/status/baseten--forward-deployed-engineer-training--791ecdae.json",
@@ -193,6 +207,7 @@
   "[ANSWER, required] Our offices are located in San Francisco, CA and New York City. Please indicate which location you are interested in:  (options: San Francisco, CA | New York, NY)",
   "[ANSWER, required] Are you able to work from our SF/NYC office three days per week?  (options: Yes | No)",
   "[ANSWER, required] Will you  require employment visa sponsorship to work in the country in which the job you're applying for is located (either now or in the future)?",
+  "[ANSWER, optional] If yes, which visa or status do you currently hold or qualify for? (e.g. F-1 OPT, H-1B, E-3, TN, other)",
   "[ANSWER, required] Do you have a Bachelor's, Master's, or Ph.D. degree in Computer Science, Engineering, Mathematics, or related field?  (options: Yes | No)",
   "[ANSWER, required] Why do you want to work at Baseten?",
   "[ANSWER, required] Walk us through your proudest achievement and how it relates to the role you are applying for.",
@@ -200,6 +215,7 @@
   "[ANSWER, optional] Additional information",
   "[ANSWER, optional] When are you looking to start at Baseten? (a month/year dropdown would be ideal)",
   "[ANSWER, optional] What type of role are you looking for? (Intern / Graduate / Full-time / Other)",
+  "[ANSWER, required] Why do you want to work at Baseten?",
   "[PROFILE, required] Name",
   "[PROFILE, required] Email address",
   "[PROFILE, required] LinkedIn profile",

@@ -72,7 +72,7 @@
    },
    {
     "label": "Phone",
-    "required": false,
+    "required": true,
     "type": "input_text",
     "options": [],
     "kind": "profile"
@@ -146,7 +146,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 1,
-  "fetched_at": "2026-11-28T12:22:02Z"
+  "fetched_at": "2026-12-05T16:02:10Z"
  },
  "output_resume": "builder/older/resumes/newsbreak--machine-learning-engineer-local-search-marketplace--294dd25d.docx",
  "output_status": "builder/older/status/newsbreak--machine-learning-engineer-local-search-marketplace--294dd25d.json",
@@ -164,7 +164,7 @@
   "[PROFILE, required] Last Name",
   "[PROFILE, optional] Preferred First Name",
   "[PROFILE, required] Email",
-  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Phone",
   "[PROFILE, optional] Resume/CV",
   "[PROFILE, optional] LinkedIn Profile",
   "[PROFILE, optional] Website",

@@ -62,6 +62,13 @@
     "kind": "profile"
    },
    {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "Phone Number",
     "required": true,
     "type": "Phone",
@@ -118,9 +125,9 @@
     "kind": "profile"
    }
   ],
-  "cover_letter": "not_asked",
-  "custom_question_count": 7,
-  "fetched_at": "2026-11-28T12:22:00Z"
+  "cover_letter": "optional",
+  "custom_question_count": 8,
+  "fetched_at": "2026-12-05T16:02:07Z"
  },
  "output_resume": "builder/older/resumes/old-mission--quantitative-researcher-ph-d-2027-graduate-program--d5d26349.docx",
  "output_status": "builder/older/status/old-mission--quantitative-researcher-ph-d-2027-graduate-program--d5d26349.json",
@@ -131,10 +138,11 @@
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
  "application_questions": [
   "[ANSWER, required] Legal Name",
   "[ANSWER, required] University Email Address",
+  "[ANSWER, optional] Cover Letter",
   "[ANSWER, required] Education History",
   "[ANSWER, required] Current Grade Point Average",
   "[ANSWER, required] Are you currently eligible to work in the United States of America?",

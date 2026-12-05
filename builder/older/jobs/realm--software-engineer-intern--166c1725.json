@@ -105,8 +105,16 @@
      "Junior",
      "Senior",
      "1st-year Master's",
-     "2nd-year Master's"
+     "2nd-year Master's",
+     "Other"
     ],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your available start and end dates for an internship? ",
+    "required": true,
+    "type": "String",
+    "options": [],
     "kind": "custom"
    },
    {
@@ -137,8 +145,8 @@
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 7,
-  "fetched_at": "2026-11-28T12:11:48Z"
+  "custom_question_count": 8,
+  "fetched_at": "2026-12-05T16:01:34Z"
  },
  "output_resume": "builder/older/resumes/realm--software-engineer-intern--166c1725.docx",
  "output_status": "builder/older/status/realm--software-engineer-intern--166c1725.json",
@@ -154,7 +162,8 @@
   "[ANSWER, required] How did you hear about Realm?",
   "[ANSWER, optional] In 2-3 sentences, describe a specific project from your resume and your exact role in it.",
   "[ANSWER, required] Are you currently pursuing a Bachelor's or Master's degree?",
-  "[ANSWER, required] What year are you currently in?  (options: Sophomore | Junior | Senior | 1st-year Master's | 2nd-year Master's)",
+  "[ANSWER, required] What year are you currently in?  (options: Sophomore | Junior | Senior | 1st-year Master's | 2nd-year Master's | Other)",
+  "[ANSWER, required] What are your available start and end dates for an internship?",
   "[ANSWER, required] Are you legally authorized to work in United States without sponsorship?",
   "[ANSWER, required] Do you now or in the future require sponsorship for employment visa status to work in the United States?  (options: No, I do not require sponsorship now or in the future | No, I do not require sponsorship now, but may require it in the future  | Yes, I currently hold a visa status that would require a transfer to a new employer | Yes, I would require new sponsorship )",
   "[ANSWER, optional] Anything else you'd like us to know?",
