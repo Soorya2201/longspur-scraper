@@ -106,6 +106,22 @@
     "kind": "profile"
    },
    {
+    "label": "I acknowledge that I have read Rubrik’s Candidate Privacy Notice and understand that the information I submit as part of this application will be used in accordance with this policy.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Please Review the NDA and indicate your agreement by typing your full name below",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "Longitude",
     "required": true,
     "type": "location",
@@ -166,8 +182,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 1,
-  "fetched_at": "2026-11-28T03:56:59Z"
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-05T05:56:44Z"
  },
  "output_resume": "builder/2026-11-09/resumes/rubrik--information-security-engineer--090abea8.docx",
  "output_status": "builder/2026-11-09/status/rubrik--information-security-engineer--090abea8.json",
@@ -181,6 +197,8 @@
  "cover_letter_reason": "large company (230 open roles on its careers board)",
  "application_questions": [
   "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] I acknowledge that I have read Rubrik’s Candidate Privacy Notice and understand that the information I submit as part of this application will be used in accordance with this policy.  (options: Yes)",
+  "[ANSWER, required] Please Review the NDA and indicate your agreement by typing your full name below",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, optional] Preferred First Name",

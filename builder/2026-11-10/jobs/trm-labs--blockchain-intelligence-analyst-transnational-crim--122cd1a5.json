@@ -273,14 +273,7 @@
    },
    {
     "label": "What experience do you have investigating transnational criminal organizations or illicit finance? Be specific about the type of work and how close you were to the casework.",
-    "required": false,
-    "type": "LongText",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "How do you use AI in your investigative or analytical work today?",
-    "required": false,
+    "required": true,
     "type": "LongText",
     "options": [],
     "kind": "custom"
@@ -302,7 +295,7 @@
    },
    {
     "label": "Which of the following have you traced through in active investigations? Select all that apply.",
-    "required": false,
+    "required": true,
     "type": "MultiValueSelect",
     "options": [
      "Mixers/tumblers",
@@ -314,6 +307,19 @@
      "None"
     ],
     "kind": "eeo"
+   },
+   {
+    "label": "Which best describes how you use AI tools in your work today? (Pick the most advanced that applies)",
+    "required": false,
+    "type": "ValueSelect",
+    "options": [
+     "I've built AI agents, tools, or automated workflows that others on my team use (e.g., pipelines for signal processing, triage, or target selection; internal apps or scripts)",
+     "I've built reusable prompts, templates, or workflows for my own recurring tasks (e.g., summarizing source documents, structuring case notes, drafting reports)",
+     "I use AI daily for research, summarization, translation, and drafting, and I check its output against primary sources",
+     "I use AI occasionally for one-off tasks like drafting emails or quick lookups",
+     "I rarely or never use AI in my work"
+    ],
+    "kind": "custom"
    },
    {
     "label": "Preferred First Name ",
@@ -832,6 +838,13 @@
     "kind": "custom"
    },
    {
+    "label": "What is your expected total equity compensation for this role over four years, in USD?",
+    "required": true,
+    "type": "Number",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "What is your current notice period (if applicable)?",
     "required": true,
     "type": "ValueSelect",
@@ -929,11 +942,13 @@
      "Hackathon, meetup, or community event",
      "Industry report, ranking, or “best places to work” list",
      "Job board (LinkedIn Jobs, Indeed, Wellfound, Builtin, etc.)",
-     "LinkedIn",
+     "LinkedIn post or shared content (not a job listing or paid ad)",
      "News or media coverage",
+     "Non-TRM-Hosted Webinar",
      "Podcast",
      "Recruiter reached out to me",
      "Social media ad: Instagram",
+     "Social media ad: Linkedin",
      "Social media ad: TikTok",
      "Social media ad: Twitter",
      "Social media ad: YouTube",
@@ -943,7 +958,6 @@
      "TRM-Hosted Webinar",
      "University career fair or campus recruiting",
      "Used or evaluated TRM’s product at a previous job",
-     "Non-TRM-Hosted Webinar",
      "Other"
     ],
     "kind": "custom"
@@ -984,8 +998,8 @@
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 30,
-  "fetched_at": "2026-11-28T03:56:54Z"
+  "custom_question_count": 31,
+  "fetched_at": "2026-12-05T05:56:40Z"
  },
  "output_resume": "builder/2026-11-10/resumes/trm-labs--blockchain-intelligence-analyst-transnational-crim--122cd1a5.docx",
  "output_status": "builder/2026-11-10/status/trm-labs--blockchain-intelligence-analyst-transnational-crim--122cd1a5.json",
@@ -999,8 +1013,8 @@
  "cover_letter_reason": "mid company (112 open roles on its careers board)",
  "application_questions": [
   "[ANSWER, required] Select your country of employment  (options: Afghanistan | Albania | Algeria | Andorra | Angola | Antigua and Barbuda | Argentina | Armenia | Australia | Austria | Azerbaijan | Bahamas | Bahrain | Bangladesh | Barbados | Belarus | Belgium | Belize | Benin | Bhutan | Bolivia | Bosnia and Herzegovina | Botswana | Brazil | Brunei | Bulgaria | Burkina Faso | Burundi | Cabo Verde | Cambodia | Cameroon | Canada | Central African Republic | Chad | Chile | China | Colombia | Comoros | Congo (Democratic Republic) | Congo (Republic) | Costa Rica | Croatia | Cuba | Cyprus | Czechia (Czech Republic) | Côte d'Ivoire | Denmark | Djibouti | Dominica | Dominican Republic | Ecuador | Egypt | El Salvador | Equatorial Guinea | Eritrea | Estonia | Eswatini (Swaziland) | Ethiopia | Fiji | Finland | France | Gabon | Gambia | Georgia | Germany | Ghana | Greece | Grenada | Guatemala | Guinea | Guinea-Bissau | Guyana | Haiti | Honduras | Hungary | Iceland | India | Indonesia | Iran | Iraq | Ireland | Israel | Italy | Jamaica | Japan | Jordan | Kazakhstan | Kenya | Kiribati | Korea (North) | Korea (South) | Kuwait | Kyrgyzstan | Laos | Latvia | Lebanon | Lesotho | Liberia | Libya | Liechtenstein | Lithuania | Luxembourg | Madagascar | Malawi | Malaysia | Maldives | Mali | Malta | Marshall Islands | Mauritania | Mauritius | Mexico | Micronesia | Moldova | Monaco | Mongolia | Montenegro | Morocco | Mozambique | Myanmar | Namibia | Nauru | Nepal | Netherlands | New Zealand | Nicaragua | Niger | Nigeria | North Macedonia | Norway | Oman | Pakistan | Palau | Panama | Papua New Guinea | Paraguay | Peru | Philippines | Poland | Portugal | Qatar | Romania | Russia | Rwanda | Saint Kitts and Nevis | Saint Lucia | Saint Vincent and the Grenadines | Samoa | San Marino | Saudi Arabia | Senegal | Serbia | Seychelles | Sierra Leone | Singapore | Slovakia | Slovenia | Solomon Islands | Somalia | South Africa | South Sudan | Spain | Sri Lanka | Sudan | Suriname | Sweden | Switzerland | Syria | São Tomé and Príncipe | Taiwan | Tajikistan | Tanzania | Thailand | Timor-Leste | Togo | Tonga | Trinidad and Tobago | Tunisia | Turkey | Turkmenistan | Tuvalu | Uganda | Ukraine | United Arab Emirates | United Kingdom | United States | Uruguay | Uzbekistan | Vanuatu | Vatican City (Holy See) | Venezuela | Vietnam | Yemen | Zambia | Zimbabwe)",
-  "[ANSWER, optional] What experience do you have investigating transnational criminal organizations or illicit finance? Be specific about the type of work and how close you were to the casework.",
-  "[ANSWER, optional] How do you use AI in your investigative or analytical work today?",
+  "[ANSWER, required] What experience do you have investigating transnational criminal organizations or illicit finance? Be specific about the type of work and how close you were to the casework.",
+  "[ANSWER, optional] Which best describes how you use AI tools in your work today? (Pick the most advanced that applies)  (options: I've built AI agents, tools, or automated workflows that others on my team use (e.g., pipelines for signal processing, triage, or target selection; internal apps or scripts) | I've built reusable prompts, templates, or workflows for my own recurring tasks (e.g., summarizing source documents, structuring case notes, drafting reports) | I use AI daily for research, summarization, translation, and drafting, and I check its output against primary sources | I use AI occasionally for one-off tasks like drafting emails or quick lookups | I rarely or never use AI in my work)",
   "[ANSWER, required] What is your work location",
   "[ANSWER, required] Please select the country you hold citizenship in  (options: Afghanistan | Albania | Algeria | Andorra | Angola | Antigua and Barbuda | Argentina | Armenia | Australia | Austria | Azerbaijan | Bahamas | Bahrain | Bangladesh | Barbados | Belarus | Belgium | Belize | Benin | Bhutan | Bolivia | Bosnia and Herzegovina | Botswana | Brazil | Brunei | Bulgaria | Burkina Faso | Burundi | Cabo Verde | Cambodia | Cameroon | Canada | Central African Republic | Chad | Chile | China | Colombia | Comoros | Congo (Democratic Republic) | Congo (Republic) | Costa Rica | Côte d'Ivoire | Croatia | Cuba | Cyprus | Czechia (Czech Republic) | Denmark | Djibouti | Dominica | Dominican Republic | Ecuador | Egypt | El Salvador | Equatorial Guinea | Eritrea | Estonia | Eswatini (Swaziland) | Ethiopia | Fiji | Finland | France | Gabon | Gambia | Georgia | Germany | Ghana | Greece | Grenada | Guatemala | Guinea | Guinea-Bissau | Guyana | Haiti | Honduras | Hungary | Iceland | India | Indonesia | Iran | Iraq | Ireland | Israel | Italy | Jamaica | Japan | Jordan | Kazakhstan | Kenya | Kiribati | Korea (North) | Korea (South) | Kuwait | Kyrgyzstan | Laos | Latvia | Lebanon | Lesotho | Liberia | Libya | Liechtenstein | Lithuania | Luxembourg | Madagascar | Malawi | Malaysia | Maldives | Mali | Malta | Marshall Islands | Mauritania | Mauritius | Mexico | Micronesia | Moldova | Monaco | Mongolia | Montenegro | Morocco | Mozambique | Myanmar | Namibia | Nauru | Nepal | Netherlands | New Zealand | Nicaragua | Niger | Nigeria | North Macedonia | Norway | Oman | Pakistan | Palau | Panama | Papua New Guinea | Paraguay | Peru | Philippines | Poland | Portugal | Qatar | Romania | Russia | Rwanda | Saint Kitts and Nevis | Saint Lucia | Saint Vincent and the Grenadines | Samoa | San Marino | São Tomé and Príncipe | Saudi Arabia | Senegal | Serbia | Seychelles | Sierra Leone | Singapore | Slovakia | Slovenia | Solomon Islands | Somalia | South Africa | South Sudan | Spain | Sri Lanka | Sudan | Suriname | Sweden | Switzerland | Syria | Taiwan | Tajikistan | Tanzania | Thailand | Timor-Leste | Togo | Tonga | Trinidad and Tobago | Tunisia | Turkey | Turkmenistan | Tuvalu | Uganda | Ukraine | United Arab Emirates | United Kingdom | United States | Uruguay | Uzbekistan | Vanuatu | Vatican City (Holy See) | Venezuela | Vietnam | Yemen | Zambia | Zimbabwe)",
   "[ANSWER, optional] Do you currently hold citizenship in, or a valid passport issued by, any country other than your primary country of citizenship? If yes, please select all applicable countries below. Otherwise, skip.  (options: Afghanistan | Albania | Algeria | Andorra | Angola | Antigua and Barbuda | Argentina | Armenia | Australia | Austria | Azerbaijan | Bahamas | Bahrain | Bangladesh | Barbados | Belarus | Belgium | Belize | Benin | Bhutan | Bolivia | Bosnia and Herzegovina | Botswana | Brazil | Brunei | Bulgaria | Burkina Faso | Burundi | Cabo Verde | Cambodia | Cameroon | Canada | Central African Republic | Chad | Chile | China | Colombia | Comoros | Congo (Democratic Republic) | Congo (Republic) | Costa Rica | Côte d'Ivoire | Croatia | Cuba | Cyprus | Czechia (Czech Republic) | Denmark | Djibouti Dominica | Dominican Republic | Ecuador | Egypt | El Salvador | Equatorial Guinea | Eritrea | Estonia | Eswatini (Swaziland) | Ethiopia | Fiji | Finland | France | Gabon | Gambia | Georgia | Germany | Ghana | Greece | Grenada | Guatemala | Guinea | Guinea-Bissau | Guyana | Haiti | Honduras | Hungary | Iceland | India | Indonesia | Iran | Iraq | Ireland | Israel | Italy | Jamaica | Japan | Jordan | Kazakhstan | Kenya | Kiribati | Korea (North) | Korea (South) | Kuwait | Kyrgyzstan | Laos | Latvia | Lebanon | Lesotho | Liberia | Libya | Liechtenstein | Lithuania | Luxembourg | Madagascar | Malawi | Malaysia | Maldives | Mali | Malta | Marshall Islands | Mauritania | Mauritius | Mexico | Micronesia | Moldova | Monaco | Mongolia | Montenegro | Morocco | Mozambique | Myanmar | Namibia | Nauru | Nepal | Netherlands | New Zealand | Nicaragua | Niger | Nigeria | None | North Macedonia | Norway | Oman | Pakistan | Palau | Panama | Papua New Guinea | Paraguay | Peru | Philippines | Poland | Portugal | Qatar | Romania | Russia | Rwanda | Saint Kitts and Nevis | Saint Lucia | Saint Vincent and the Grenadines | Samoa | San Marino | São Tomé and Príncipe | Saudi Arabia | Senegal | Serbia | Seychelles | Sierra Leone | Singapore | Slovakia | Slovenia | Solomon Islands | Somalia | South Africa | South Sudan | Spain | Sri Lanka | Sudan | Suriname | Sweden | Switzerland | Syria | Taiwan | Tajikistan | Tanzania | Thailand | Timor-Leste | Togo | Tonga | Trinidad and Tobago | Tunisia | Turkey | Turkmenistan | Tuvalu | Uganda | Ukraine | United Arab Emirates | United Kingdom | United States | Uruguay | Uzbekistan | Vanuatu | Vatican City (Holy See) | Venezuela | Vietnam | Yemen | Zambia | Zimbabwe)",
@@ -1015,6 +1029,7 @@
   "[ANSWER, required] We are a distributed company. What are your preferred working hours, and what hours are you willing to work? Please include your time zone.",
   "[ANSWER, required] What is your current job level  (options: Entry Level IC | Mid Level IC | Senior Level IC | Staff Level IC | Principal Level IC | Entry Level Manager | Mid Level Manager | Senior Manager | Director | Senior Director | Vice President)",
   "[ANSWER, required] Please share your base compensation expectations in USD:",
+  "[ANSWER, required] What is your expected total equity compensation for this role over four years, in USD?",
   "[ANSWER, required] What is your current notice period (if applicable)?  (options: 1-2 weeks | 3-4 weeks | 1 month | 2 months | 3+ months)",
   "[ANSWER, required] On-Call Requirements: Are you willing and able to participate in this job's on-call requirements? (please refer to the job description's on-call requirement section)",
   "[ANSWER, required] Have you previously worked in a remote or hybrid environment?  (options: Yes, fully remote | Yes, hybrid | No)",
@@ -1023,7 +1038,7 @@
   "[ANSWER, optional] If this role requires a security clearance, do you currently hold an active clearance? If yes, please select the highest level of active clearance you currently hold.  (options: None  | Confidential  | Secret  | Top Secret (TS)  | Top Secret with Sensitive Compartmented Information (TS/SCI)  | Public Trust  | Counterintelligence Polygraph  | Full-Scope Polygraph  | Specific Issue Polygraph  | Other  | Prefer not say)",
   "[ANSWER, required] Outside Work and Advisory Disclosure",
   "[ANSWER, required] Have you heard of TRM before applying?",
-  "[ANSWER, required] How did you first learn about TRM or this role?  (options: AI tool recommendation (ChatGPT, Claude, etc.) | Already knew TRM from working in crypto, compliance, or investigations | Alumni Network | Billboard / Offline Advertisement | Conference or event where TRM spoke or sponsored | Conference or event, TRM not present (e.g. someone mentioned us) | Current TRM employee referral | Customer, partner, or government agency (law enforcement, regulators, exchanges) | Former colleague | Friend | Glassdoor | Google or web search | Hackathon, meetup, or community event | Industry report, ranking, or “best places to work” list | Job board (LinkedIn Jobs, Indeed, Wellfound, Builtin, etc.) | LinkedIn | News or media coverage | Podcast | Recruiter reached out to me | Social media ad: Instagram | Social media ad: TikTok | Social media ad: Twitter | Social media ad: YouTube | Talent Newsletter ad or sponsorship | TRM blog, research or reports | TRM Labs Website | TRM-Hosted Webinar | University career fair or campus recruiting | Used or evaluated TRM’s product at a previous job | Non-TRM-Hosted Webinar | Other)",
+  "[ANSWER, required] How did you first learn about TRM or this role?  (options: AI tool recommendation (ChatGPT, Claude, etc.) | Already knew TRM from working in crypto, compliance, or investigations | Alumni Network | Billboard / Offline Advertisement | Conference or event where TRM spoke or sponsored | Conference or event, TRM not present (e.g. someone mentioned us) | Current TRM employee referral | Customer, partner, or government agency (law enforcement, regulators, exchanges) | Former colleague | Friend | Glassdoor | Google or web search | Hackathon, meetup, or community event | Industry report, ranking, or “best places to work” list | Job board (LinkedIn Jobs, Indeed, Wellfound, Builtin, etc.) | LinkedIn post or shared content (not a job listing or paid ad) | News or media coverage | Non-TRM-Hosted Webinar | Podcast | Recruiter reached out to me | Social media ad: Instagram | Social media ad: Linkedin | Social media ad: TikTok | Social media ad: Twitter | Social media ad: YouTube | Talent Newsletter ad or sponsorship | TRM blog, research or reports | TRM Labs Website | TRM-Hosted Webinar | University career fair or campus recruiting | Used or evaluated TRM’s product at a previous job | Other)",
   "[ANSWER, optional] Please share more details about how you found us.",
   "[ANSWER, required] High Performance Environment: TRM is a high intensity, high ownership company. We move with urgency, solve hard problems, and maintain exceptionally high standards. The work is demanding, the pace is relentless, and we expect our team to consistently lean in, push through challenges, and rise to the occasion when the stakes are highest. We're also a truly global business. Our teammates, customers, and partners span multiple time zones, and the business continues to move around the clock. Every day brings new developments, decisions, and opportunities that require thoughtful execution, adaptability, and momentum. This environment isn't for everyone, and that's intentional. We're committed to helping our people thrive through competitive benefits, wellness programs, and time away from work, which vary by country and local employment requirements. Please confirm the following before submitting your application:  (options: I have read and understand the expectations of working at TRM. I understand this is a high intensity, high ownership environment, and I wish to be considered for a role with these expectations.)",
   "[ANSWER, required] By submitting your application, you are agreeing not to use AI interview tools during the TRM interview process unless explicitly permitted in the interview materials or by a TRM interviewer.  (options: I agree)",
@@ -1036,6 +1051,6 @@
   "[PROFILE, required] Preferred First Name",
   "[PROFILE, optional] Linkedin Profile",
   "[EEO - do not auto-answer, required] Which of these blockchains have you traced funds across professionally? Select all that apply.  (options: Bitcoin | Ethereum | TRON | Solana | Monero | Other | None)",
-  "[EEO - do not auto-answer, optional] Which of the following have you traced through in active investigations? Select all that apply.  (options: Mixers/tumblers | Peel chains | Chain-hopping or cross-chain bridges | Nested exchange services | Privacy coins | Smart contract-based obfuscation | None)"
+  "[EEO - do not auto-answer, required] Which of the following have you traced through in active investigations? Select all that apply.  (options: Mixers/tumblers | Peel chains | Chain-hopping or cross-chain bridges | Nested exchange services | Privacy coins | Smart contract-based obfuscation | None)"
  ]
 }

@@ -77,16 +77,96 @@
     "kind": "custom"
    },
    {
-    "label": "GitHub  URL",
+    "label": "Do you currently live in New York?",
     "required": true,
-    "type": "Url",
+    "type": "Boolean",
     "options": [],
-    "kind": "profile"
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to relocate?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which state do you currently reside in?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Alabama",
+     "Alaska",
+     "Arizona",
+     "Arkansas",
+     "California",
+     "Colorado",
+     "Connecticut",
+     "Delaware",
+     "District of Columbia",
+     "Florida",
+     "Georgia",
+     "Hawaii",
+     "Idaho",
+     "Illinois",
+     "Indiana",
+     "Iowa",
+     "Kansas",
+     "Kentucky",
+     "Louisiana",
+     "Maine",
+     "Maryland",
+     "Massachusetts",
+     "Michigan",
+     "Minnesota",
+     "Mississippi",
+     "Missouri",
+     "Montana",
+     "Nebraska",
+     "Nevada",
+     "New Hampshire",
+     "New Jersey",
+     "New Mexico",
+     "New York",
+     "North Carolina",
+     "North Dakota",
+     "Ohio",
+     "Oklahoma",
+     "Oregon",
+     "Pennsylvania",
+     "Rhode Island",
+     "South Carolina",
+     "South Dakota",
+     "Tennessee",
+     "Texas",
+     "Utah",
+     "Vermont",
+     "Virginia",
+     "Washington",
+     "West Virginia",
+     "Wisconsin",
+     "Wyoming"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 1,
-  "fetched_at": "2026-11-28T03:57:01Z"
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-05T05:56:47Z"
  },
  "output_resume": "builder/2026-11-07/resumes/ande--software-engineer-ai-early-career--910ccb51.docx",
  "output_status": "builder/2026-11-07/status/ande--software-engineer-ai-early-career--910ccb51.json",
@@ -100,10 +180,14 @@
  "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
   "[ANSWER, required] Why Ande?",
+  "[ANSWER, required] Do you currently live in New York?",
+  "[ANSWER, required] Are you willing to relocate?",
+  "[ANSWER, required] Which state do you currently reside in?  (options: Alabama | Alaska | Arizona | Arkansas | California | Colorado | Connecticut | Delaware | District of Columbia | Florida | Georgia | Hawaii | Idaho | Illinois | Indiana | Iowa | Kansas | Kentucky | Louisiana | Maine | Maryland | Massachusetts | Michigan | Minnesota | Mississippi | Missouri | Montana | Nebraska | Nevada | New Hampshire | New Jersey | New Mexico | New York | North Carolina | North Dakota | Ohio | Oklahoma | Oregon | Pennsylvania | Rhode Island | South Carolina | South Dakota | Tennessee | Texas | Utah | Vermont | Virginia | Washington | West Virginia | Wisconsin | Wyoming)",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status (e.g., H-1B)?",
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
   "[PROFILE, required] Resume",
-  "[PROFILE, required] LinkedIn URL",
-  "[PROFILE, required] GitHub  URL"
+  "[PROFILE, required] LinkedIn URL"
  ]
 }
