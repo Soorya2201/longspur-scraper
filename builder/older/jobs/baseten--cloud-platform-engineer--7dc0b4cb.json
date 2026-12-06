@@ -117,11 +117,18 @@
     "type": "Boolean",
     "options": [],
     "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work at Baseten?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 4,
-  "fetched_at": "2026-11-28T12:51:52Z"
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-06T02:35:26Z"
  },
  "output_resume": "builder/older/resumes/baseten--cloud-platform-engineer--7dc0b4cb.docx",
  "output_status": "builder/older/status/baseten--cloud-platform-engineer--7dc0b4cb.json",
@@ -138,6 +145,7 @@
   "[ANSWER, required] Do you have hands-on experience with infrastructure-as-code tools (e.g., Terraform, CloudFormation, Pulumi, etc.)?",
   "[ANSWER, required] Do you currently have unrestricted work authorization in the United States?",
   "[ANSWER, required] Will you now, or in the future, require employment-based visa sponsorship?",
+  "[ANSWER, required] Why do you want to work at Baseten?",
   "[PROFILE, required] Name",
   "[PROFILE, required] Phone Number",
   "[PROFILE, required] Email",

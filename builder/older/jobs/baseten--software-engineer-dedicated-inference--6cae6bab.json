@@ -110,11 +110,18 @@
     "type": "Boolean",
     "options": [],
     "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work at Baseten?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 4,
-  "fetched_at": "2026-11-28T13:04:33Z"
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-06T02:36:31Z"
  },
  "output_resume": "builder/older/resumes/baseten--software-engineer-dedicated-inference--6cae6bab.docx",
  "output_status": "builder/older/status/baseten--software-engineer-dedicated-inference--6cae6bab.json",
@@ -131,6 +138,7 @@
   "[ANSWER, required] Will you now, or in the future, require employment-based visa sponsorship?",
   "[ANSWER, required] What about Baseten and this role interests you?",
   "[ANSWER, required] Have you built developer-facing products such as APIs, SDKs, or CLI tools?",
+  "[ANSWER, required] Why do you want to work at Baseten?",
   "[PROFILE, required] Name",
   "[PROFILE, required] Phone Number",
   "[PROFILE, required] Email",

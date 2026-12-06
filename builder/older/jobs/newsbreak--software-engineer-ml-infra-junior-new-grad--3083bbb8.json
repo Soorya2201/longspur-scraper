@@ -74,7 +74,7 @@
    },
    {
     "label": "Phone",
-    "required": false,
+    "required": true,
     "type": "input_text",
     "options": [],
     "kind": "profile"
@@ -134,7 +134,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 5,
-  "fetched_at": "2026-11-28T12:51:11Z"
+  "fetched_at": "2026-12-06T02:35:18Z"
  },
  "output_resume": "builder/older/resumes/newsbreak--software-engineer-ml-infra-junior-new-grad--3083bbb8.docx",
  "output_status": "builder/older/status/newsbreak--software-engineer-ml-infra-junior-new-grad--3083bbb8.json",
@@ -156,7 +156,7 @@
   "[PROFILE, required] Last Name",
   "[PROFILE, optional] Preferred First Name",
   "[PROFILE, required] Email",
-  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Phone",
   "[PROFILE, optional] Resume/CV",
   "[PROFILE, optional] LinkedIn Profile"
  ]

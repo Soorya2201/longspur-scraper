@@ -83,11 +83,31 @@
     "type": "input_text",
     "options": [],
     "kind": "profile"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 1,
-  "fetched_at": "2026-11-28T12:51:40Z"
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-06T02:35:56Z"
  },
  "output_resume": "builder/older/resumes/axq-capital--quantitative-developer--00de6691.docx",
  "output_status": "builder/older/status/axq-capital--quantitative-developer--00de6691.json",
@@ -101,6 +121,8 @@
  "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
  "application_questions": [
   "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Are you legally authorized to work in the United States?  (options: Yes | No)",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)?  (options: Yes | No)",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Email",

@@ -117,11 +117,18 @@
     "type": "LongText",
     "options": [],
     "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work at Baseten?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 4,
-  "fetched_at": "2026-11-28T12:50:43Z"
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-06T02:35:10Z"
  },
  "output_resume": "builder/older/resumes/baseten--software-engineer-model-performance-systems--b3045fba.docx",
  "output_status": "builder/older/status/baseten--software-engineer-model-performance-systems--b3045fba.json",
@@ -137,6 +144,7 @@
   "[ANSWER, required] Do you currently have unrestricted work authorization in Canada and/or the United States?",
   "[ANSWER, required] Will you now or will you in the future require employment visa sponsorship to work in the country in which the job you're applying for is located?",
   "[ANSWER, required] Will you be able to start this position in the next 3 months?",
+  "[ANSWER, required] Why do you want to work at Baseten?",
   "[ANSWER, required] Why do you want to work at Baseten?",
   "[PROFILE, required] Name",
   "[PROFILE, required] Phone Number",
