@@ -1,0 +1,244 @@
+{
+ "job_id": "together-ai--research-intern-inference-summer-2027--2790baea",
+ "date_folder": "older",
+ "key": "greenhouse:5238462007",
+ "company": "Together AI",
+ "title": "Research Intern, Inference (Summer 2027)",
+ "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238462007",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 84,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "algorithms",
+  "compilers",
+  "cuda",
+  "deep learning",
+  "fine-tuning",
+  "inference optimization",
+  "jax",
+  "llm",
+  "machine learning",
+  "mixture of experts",
+  "mlops",
+  "optimization"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-09-18T15:44:40Z",
+ "first_seen": "2026-12-07T11:54:24Z",
+ "job_description": "About The Role\n\nThe Inference Research team is dedicated to building the next generation of efficient, scalable, and reliable serving systems for large foundation models, directly contributing to the mission of advancing open and transparent AI. Our work operates at the critical intersection of cutting-edge model architectures, high-performance systems engineering, and deep hardware optimization. We focus on co-designing software, algorithms, and models to significantly lower the cost and latency of modern AI systems.\n\nAs a research intern, you will dive into the complexities of distributed inference, compiler-aware optimization, and novel inference-time computation strategies (such as speculative decoding and phase-aware execution). You will be tasked with co-designing and implementing cross-layer optimizations across models, systems, and hardware, with a focus on areas like KV cache design, prefill/decode disaggregation, and large-scale serving architectures.\n\nProjects aim to unlock unprecedented performance and scale for foundation models, enabling faster serving, larger model deployment (e.g., Mixture-of-Experts), and robust, reproducible evaluation under realistic serving workloads. Your work will be deployed in production at scale, with measurable impact on latency, throughput, and cost, and you will develop a systematic approach to tackling real-world inference problems.\n\nResponsibilities\n\n• Design and conduct rigorous experiments to validate hypotheses\n\n• Develop optimizations and features and ship them to production with high business impact\n\n• Communicate the plans, progress, and results of projects to the broader team\n\n• Document findings in scientific publications and blog posts\n\nRequirements\n\n• Currently pursuing a final year of Bachelor's, Master's, or Ph.D. degree in Computer Science, Electrical Engineering, or a related field\n\n• Experience with LLM inference engines such as vLLM, SGLang, TokenSpeed, TensorRT-LLM or equivalent inference frameworks.\n\n• Strong knowledge of Machine Learning and Deep Learning fundamentals\n\n• Experience with deep learning frameworks (PyTorch, JAX, etc.)\n\n• Familiarity with Transformer architectures and recent developments in foundation models\n\nPreferred Qualifications\n\n• Prior research experience in foundation models, efficient machine learning, or ML systems.\n\n• Publications at leading conferences in machine learning or systems (i.e., MLSys, ICLR).\n\n• Experience with CUDA or Triton programming (for kernel development)\n\n• Understanding of model optimization techniques and hardware acceleration approaches\n\n• Contributions to open-source machine learning projects\n\nAbout Together AI\n\nTogether AI, the AI Native Cloud, is purpose-built for AI engineers. AI application developers get high-performance inference that scales reliably, fine-tuning and reinforcement learning for creating frontier-level specialized models, and pre-training at massive scale for fully custom intelligence, all around a marketplace of leading open models that teams can run, adapt, and own. Trusted by Cursor, Decagon, ElevenLabs, Salesforce, and Zoom, Together serves 400+ trillion tokens a month.\n\nInternship Program Details\n\nOur internship program runs 12 to 14 weeks, giving you the opportunity to work alongside industry-leading engineers and researchers across multiple teams. This cohort's internship dates span either May 17th to August 6th or June 14th to September 3rd.\n\nCompensation\n\nWe offer competitive compensation, housing stipends, and other competitive benefits. The estimated US hourly rate for this role is $58 to $70 an hour. Our hourly rates are determined by location, level and role. Individual compensation will be determined by experience, skills, and job-related knowledge.\n\nApplication Policy\n\nPlease read each role carefully and apply to the position best suited to you. Candidates are limited to 6 applications within a 90-day period, and applications beyond that limit will be automatically rejected. You may apply to additional roles 90 days after your last application.\n\nEqual Opportunity\n\nTogether AI is an Equal Opportunity Employer and is proud to offer equal employment opportunity to everyone regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, veteran status, and more.\n\nPlease see our privacy policy at https://www.together.ai/privacy",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/togetherai/jobs/5238462007",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "What is your expected graduation month & year?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Already graduated",
+     "Jan - April 2027",
+     "May - Aug 2027",
+     "Sept - Dec 2027",
+     "Jan - April 2028",
+     "May - Aug 2028",
+     "Sept - Dec 2028",
+     "Jan 2029 or later"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to work four days per week in our San Francisco office?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the country where the job is located?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes, I am currently legally authorized to work in the country where the jobs is located.",
+     "No, I am not currently legally authorized to work in the country where the job is located."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require company sponsorship to retain or extend your work authorization in the country where the job is located?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes, I will require immigration sponsorship now to legally work in the country where the job is located.",
+     "Yes, I will require immigration sponsorship in the future to legally work in the country where the job is located.",
+     "No, I do not and will not require immigration sponsorship to legally work in the country where the job is located."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-07T11:55:20Z"
+ },
+ "output_resume": "builder/older/resumes/together-ai--research-intern-inference-summer-2027--2790baea.docx",
+ "output_status": "builder/older/status/together-ai--research-intern-inference-summer-2027--2790baea.json",
+ "output_answers": "builder/older/answers/together-ai--research-intern-inference-summer-2027--2790baea.json",
+ "output_cover_letter": "builder/older/cover_letters/together-ai--research-intern-inference-summer-2027--2790baea.docx",
+ "job_link": "https://job-boards.greenhouse.io/togetherai/jobs/5238462007",
+ "apply_link": "https://job-boards.greenhouse.io/togetherai/jobs/5238462007",
+ "company_size": "mid",
+ "company_size_basis": "86 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (86 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] What is your expected graduation month & year?  (options: Already graduated | Jan - April 2027 | May - Aug 2027 | Sept - Dec 2027 | Jan - April 2028 | May - Aug 2028 | Sept - Dec 2028 | Jan 2029 or later)",
+  "[ANSWER, required] Are you willing to work four days per week in our San Francisco office?  (options: Yes | No)",
+  "[ANSWER, required] Are you legally authorized to work in the country where the job is located?  (options: Yes, I am currently legally authorized to work in the country where the jobs is located. | No, I am not currently legally authorized to work in the country where the job is located.)",
+  "[ANSWER, required] Will you now or in the future require company sponsorship to retain or extend your work authorization in the country where the job is located?  (options: Yes, I will require immigration sponsorship now to legally work in the country where the job is located. | Yes, I will require immigration sponsorship in the future to legally work in the country where the job is located. | No, I do not and will not require immigration sponsorship to legally work in the country where the job is located.)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}
