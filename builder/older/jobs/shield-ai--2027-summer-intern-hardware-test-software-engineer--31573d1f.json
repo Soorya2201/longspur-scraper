@@ -1,0 +1,451 @@
+{
+ "job_id": "shield-ai--2027-summer-intern-hardware-test-software-engineer--31573d1f",
+ "date_folder": "older",
+ "key": "ashby:35c4e10c-ec77-46dd-b587-e847c9618a29",
+ "company": "Shield AI",
+ "title": "2027 Summer Intern - Hardware Test, Software Engineering #6342",
+ "url": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 75,
+ "priority_company": false,
+ "locations": [
+  "Seattle, WA, US",
+  "Seattle, Washington"
+ ],
+ "location_tier": "us_pay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "algorithms",
+  "bash",
+  "ci/cd",
+  "databases",
+  "docker",
+  "embedded",
+  "git",
+  "linux",
+  "networking",
+  "object-oriented design",
+  "python",
+  "rest apis"
+ ],
+ "jd_skills_missing_from_resume": [
+  "grpc"
+ ],
+ "warnings": [],
+ "salary": "$35 – $75 per hour",
+ "posted_at": "2026-11-06T17:47:27Z",
+ "first_seen": "2026-12-07T21:55:01Z",
+ "job_description": "Shield AI's mission is to protect service members and civilians with intelligent systems. The Hardware Test Team designs the fixtures, test stands, hardware-in-the-loop systems, and automation used to verify complex aircraft hardware and make new designs dependable, repeatable, and production-ready.\n\nAs a software engineering intern, you will own a scoped project with a real deliverable while working alongside engineers and technicians across disciplines. You will design, work hands-on with hardware, participate in engineering reviews, and see your work used in an integrated test environment.\n\n \n\n\nWHAT YOU WILL DO\n\n - Develop Python software that automates hardware setup, command and control, measurements, pass/fail evaluation, and test reporting.\n\n - Build or improve reusable drivers and interfaces for laboratory instruments, embedded devices, aircraft subsystems, and networked equipment.\n\n - Implement reliable test sequences with clear state handling, timeouts, error recovery, logging, and actionable operator feedback.\n\n - Write unit and integration tests, review results, and help maintain CI/CD pipelines for hardware-test software.\n\n - Debug issues that cross software, Linux, networking, instrumentation, embedded systems, and physical hardware boundaries.\n\n - Work with electrical, mechanical, systems, manufacturing, and technician teammates to translate procedures into safe, repeatable automation.\n\n - Improve internal tools such as lightweight user interfaces, APIs, data services, dashboards, or test-result pipelines when relevant to the project.\n\n - Participate in code and design reviews, document your work, and deliver a maintainable handoff at the end of the internship.\n\n \n\n\nREQUIRED QUALIFICATIONS\n\n - Currently pursuing a bachelor's or master's degree in computer science, computer engineering, electrical engineering, or a related field.\n\n - Working knowledge of Python or another modern programming language, including functions, classes, data structures, and error handling.\n\n - Experience debugging software methodically and using source control such as Git for coursework, a team, internship, or personal project.\n\n - Interest in working close to hardware and learning how software interacts with instruments, embedded devices, and physical systems.\n\n - Ability to communicate technical decisions, ask for help early, and write documentation another engineer can follow.\n\n - Ability to work on-site around laboratory equipment and hardware builds for the duration of the internship.\n\n \n\n\nPREFERRED QUALIFICATIONS\n\n - Experience with Python testing, type hints, object-oriented design, packaging, asynchronous programming, or structured logging.\n\n - Familiarity with Linux, Bash, networking fundamentals, SSH, serial interfaces, CAN, Ethernet, or TCP/UDP.\n\n - Exposure to instrument-control protocols or libraries such as SCPI, VISA, REST, or gRPC.\n\n - Experience with CI/CD, containers, SQL databases, data visualization, or web frameworks.\n\n - Experience integrating sensors, microcontrollers, single-board computers, or laboratory equipment in a robotics or embedded-systems project.\n\n - Participation in robotics, Formula SAE, rocketry, aviation, autonomous systems, or another multidisciplinary engineering team.\n\n#LI-KC3\n\n#intern\n\n \n\nFull-time regular employee offer package:\n\nPay within range listed + Bonus + Benefits + Equity\n\n \n\nTemporary employee offer package:\n\nPay within range listed above + temporary benefits package (applicable after 60 days of employment)\n\n \n\nSalary compensation is influenced by a wide array of factors including but not limited to skill set, level of experience, licenses and certifications, and specific work location. All offers are contingent on a cleared background and possible reference check. Military fellows and part-time employees are not eligible for benefits. Please speak to your talent acquisition representative for more information.\n\n \n\n###\n\n \n\nShield AI is proud to be an equal opportunity workplace and is an affirmative action employer. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, marital status, disability, gender identity or Veteran status. If you have a disability or special need that requires accommodation, please let us know. ",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current company",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current location",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Additional information",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which location are you applying for?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Twitter",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Portfolio",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Other",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you authorized to work in the United States?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you require sponsorship for employment now or in the future?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If yes, what type of sponsorship?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Shield AI provides technology, services, and support to the United States military and allied forces with their various missions. If selected for employment with Shield AI, your contributions will directly relate to and/or support these missions.  Are there any reasons why you would not be able to fully contribute in support of the U.S. military and allied forces?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "(Optional) If you selected other or would like to expand on the above, feel free to do so below:",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Campus visit",
+     "LinkedIn Post",
+     "LinkedIn Sponsored Job/Ad",
+     "Industry Conference",
+     "Twitter/X",
+     "Instagram",
+     "Referral",
+     "Handshake",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If  \"Industry Conference\" or \"Other,\" please provide more details:",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please state your full legal name:",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you a transitioning service member?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If yes, what partnership program are you working with?",
+    "required": false,
+    "type": "ValueSelect",
+    "options": [
+     "Hiring our Heroes",
+     "NextOp",
+     "Skillbridge general (no program)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If other, please provide further details",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When are you available to start your fellowship?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When are you available for full time work?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What full time job(s) are you applying for?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you local to or willing to relocate?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What office(s) would you be willing to relocate to? (Select all that apply)",
+    "required": false,
+    "type": "MultiValueSelect",
+    "options": [
+     "San Diego, California",
+     "Dallas, Texas",
+     "Washington, DC",
+     "Boston, MA",
+     "International",
+     "San Francisco, California",
+     "Seattle, Washington"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you selected international, what location(s)?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This position may require access to information and technology that is subject to export controls, such as EAR. Are you any of the following?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "A United States Citizen",
+     "A lawful permanent resident of the United States (i.e. Greencard holder)",
+     "A protected individual",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you selected \"A protected Individual\" OR \"Other\" to the above question, please explain further.",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you require sponsorship for employment now or in the future?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If yes, what type of sponsorship?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If \"Industry Conference\" or \"Other,\" please provide more details:",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Student Group/Club Membership",
+    "required": false,
+    "type": "MultiValueSelect",
+    "options": [
+     "Autonomous Vehicles",
+     "Aero Club",
+     "Engineering Affinity Group",
+     "Hackathons",
+     "Hyperloop",
+     "Motorsport Competitions",
+     "Robotics Club",
+     "Rocket Club",
+     "Other student groups"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you selected Other above, please specify below:",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Technical Accomplishments - School/Internships",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Values",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Preferred Work Location",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "San Diego, CA",
+     "San Mateo, CA",
+     "Frisco, TX",
+     "Arlington, VA",
+     "Seattle, WA"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 31,
+  "fetched_at": "2026-12-07T21:56:05Z"
+ },
+ "output_resume": "builder/older/resumes/shield-ai--2027-summer-intern-hardware-test-software-engineer--31573d1f.docx",
+ "output_status": "builder/older/status/shield-ai--2027-summer-intern-hardware-test-software-engineer--31573d1f.json",
+ "output_answers": "builder/older/answers/shield-ai--2027-summer-intern-hardware-test-software-engineer--31573d1f.json",
+ "output_cover_letter": "builder/older/cover_letters/shield-ai--2027-summer-intern-hardware-test-software-engineer--31573d1f.docx",
+ "job_link": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29",
+ "apply_link": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29/application",
+ "company_size": "large",
+ "company_size_basis": "702 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (702 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Additional information",
+  "[ANSWER, optional] Which location are you applying for?",
+  "[ANSWER, optional] Other",
+  "[ANSWER, required] Are you authorized to work in the United States?  (options: Yes | No)",
+  "[ANSWER, required] Will you require sponsorship for employment now or in the future?  (options: Yes | No)",
+  "[ANSWER, optional] If yes, what type of sponsorship?",
+  "[ANSWER, required] Shield AI provides technology, services, and support to the United States military and allied forces with their various missions. If selected for employment with Shield AI, your contributions will directly relate to and/or support these missions.  Are there any reasons why you would not be able to fully contribute in support of the U.S. military and allied forces?  (options: Yes | No | Other)",
+  "[ANSWER, optional] (Optional) If you selected other or would like to expand on the above, feel free to do so below:",
+  "[ANSWER, required] How did you hear about us?  (options: Campus visit | LinkedIn Post | LinkedIn Sponsored Job/Ad | Industry Conference | Twitter/X | Instagram | Referral | Handshake | Other)",
+  "[ANSWER, optional] If  \"Industry Conference\" or \"Other,\" please provide more details:",
+  "[ANSWER, required] Please state your full legal name:",
+  "[ANSWER, required] Are you a transitioning service member?  (options: No | Yes)",
+  "[ANSWER, optional] If yes, what partnership program are you working with?  (options: Hiring our Heroes | NextOp | Skillbridge general (no program))",
+  "[ANSWER, optional] If other, please provide further details",
+  "[ANSWER, optional] When are you available to start your fellowship?",
+  "[ANSWER, optional] When are you available for full time work?",
+  "[ANSWER, required] What full time job(s) are you applying for?",
+  "[ANSWER, required] Are you local to or willing to relocate?  (options: Yes | No)",
+  "[ANSWER, optional] What office(s) would you be willing to relocate to? (Select all that apply)  (options: San Diego, California | Dallas, Texas | Washington, DC | Boston, MA | International | San Francisco, California | Seattle, Washington)",
+  "[ANSWER, optional] If you selected international, what location(s)?",
+  "[ANSWER, required] This position may require access to information and technology that is subject to export controls, such as EAR. Are you any of the following?  (options: A United States Citizen | A lawful permanent resident of the United States (i.e. Greencard holder) | A protected individual | Other)",
+  "[ANSWER, optional] If you selected \"A protected Individual\" OR \"Other\" to the above question, please explain further.",
+  "[ANSWER, required] Are you authorized to work in the United States?",
+  "[ANSWER, required] Will you require sponsorship for employment now or in the future?",
+  "[ANSWER, optional] If yes, what type of sponsorship?",
+  "[ANSWER, optional] If \"Industry Conference\" or \"Other,\" please provide more details:",
+  "[ANSWER, optional] Student Group/Club Membership  (options: Autonomous Vehicles | Aero Club | Engineering Affinity Group | Hackathons | Hyperloop | Motorsport Competitions | Robotics Club | Rocket Club | Other student groups)",
+  "[ANSWER, optional] If you selected Other above, please specify below:",
+  "[ANSWER, optional] Technical Accomplishments - School/Internships",
+  "[ANSWER, optional] Values",
+  "[ANSWER, required] Preferred Work Location  (options: San Diego, CA | San Mateo, CA | Frisco, TX | Arlington, VA | Seattle, WA)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Current company",
+  "[PROFILE, optional] Current location",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Twitter",
+  "[PROFILE, optional] GitHub",
+  "[PROFILE, optional] Portfolio"
+ ]
+}
