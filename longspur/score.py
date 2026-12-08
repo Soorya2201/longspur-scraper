@@ -57,6 +57,7 @@ SKILLS: Dict[str, str] = {
     ), "networking": r"\bnetworking\b|tcp/ip", "algorithms": r"algorithms|data structures",
     "object-oriented design": r"object[- ]oriented|\booo?d\b|design patterns", "system design": r"system design|scalab",
     "testing": r"unit test|integration test|\btdd\b|pytest", "fastapi": r"fastapi", "flask": r"\bflask\b", "django": r"\bdjango\b",
+    "debugging": r"\bdebug(?:s|ged|ging|ger)?\b|troubleshoot|root[- ]cause",
 }
 _COMPILED = {k: re.compile(v, re.I) for k, v in SKILLS.items()}
 _TOKEN = re.compile(r"[a-z][a-z0-9+#.]{1,}")
