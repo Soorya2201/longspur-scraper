@@ -1,0 +1,264 @@
+{
+ "job_id": "xpeng--research-scientist-intern-foundation-models-world---9ef2c878",
+ "date_folder": "2026-12-07",
+ "key": "greenhouse:8975276002",
+ "company": "XPENG",
+ "title": "Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL",
+ "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 87,
+ "priority_company": false,
+ "locations": [
+  "Santa Clara, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "diffusion",
+  "distributed training",
+  "evaluation",
+  "inference optimization",
+  "llm",
+  "machine learning",
+  "nlp",
+  "optimization",
+  "pytorch",
+  "reinforcement learning",
+  "robotics",
+  "transformers"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-07T23:01:42Z",
+ "first_seen": "2026-12-08T00:55:33Z",
+ "job_description": "XPENG is a leading smart technology company at the forefront of innovation, integrating advanced AI and autonomous driving technologies into its vehicles, including electric vehicles (EVs), electric vertical take-off and landing (eVTOL) aircraft, and robotics. With a strong focus on intelligent mobility, XPENG is dedicated to reshaping the future of transportation through cutting-edge R&D in AI, machine learning, and smart connectivity.\n\nAbout the Role\n\nWe are seeking full-time Research Scientist Interns to advance XPENG's next-generation Vision-Language-Action (VLA) foundation model — the brain of our end-to-end autonomous driving system — together with the two systems that decide how fast that brain improves: a generative world model that renders driving futures, and a closed-loop reinforcement learning pipeline that trains the policy inside them.\n\nImitation learning on logged driving can only reproduce what a driver did. It cannot tell a model what would have happened had it acted differently. Closing that loop is the problem we work on, and you will work on it with fleet-scale real data, industry-scale compute, and a short path from an experiment to a production vehicle.\n\nResearch Directions\n\nPick one — we do not expect all three.\n\n•\n\nVLA foundation models and reasoning. Multi-modal architectures for end-to-end driving; reasoning that measurably changes the trajectory rather than decorating it, under a hard real-time budget on automotive compute; distillation from large teacher VLMs into deployable students.\n\n•\n\nWorld models and neural simulation. Action-conditioned video generation (diffusion / flow matching) that stays multi-camera and temporally consistent; causal few-step generation, long-horizon memory and drift; fidelity measured by whether a policy behaves the same on rendered frames as on real ones.\n\n•\n\nClosed-loop RL and post-training. GRPO / AWR-style policy optimization inside a learned simulator; searching over candidate futures and deciding which are worth rendering; reward design for safety, navigation, efficiency and comfort — and the open question of making closed-loop scores predict on-road behavior.\n\nKey Responsibilities\n\n•\n\nDesign and train large-scale multi-modal models (vision–language–action transformers, video generative models) for end-to-end autonomous driving.\n\n•\n\nDevelop reasoning, alignment, and post-training methods — visual grounding, temporal reasoning, policy distillation, imitation and reinforcement learning.\n\n•\n\nBuild and evaluate closed-loop training pipelines, from world-model rollout to reward design to policy update.\n\n•\n\nCollaborate with researchers and engineers across modeling and infrastructure, and contribute to top-tier AI/CV/ML publications.\n\nMinimum Qualifications\n\n•\n\nEnrolled in a Master's or Ph.D. program in Computer Science, Electrical/Computer Engineering, or a related field, specializing in CV/NLP/ML/Robotics.\n\n•\n\nExperience in at least one of multi-modal modeling, generative modeling (diffusion, flow matching, autoregressive video), or reinforcement learning, with a solid grasp of representation learning and temporal modeling.\n\n•\n\nStrong proficiency in PyTorch and modern transformer-based model design.\n\n•\n\nAble to design and interpret a controlled experiment, not only to train a model.\n\nPreferred Qualifications\n\n•\n\nPublications at top-tier AI conferences (CVPR, ICCV, ECCV, NeurIPS, ICLR, ICML, CoRL, RSS).\n\n•\n\nExperience with foundation or end-to-end driving models, or LLM/VLM architectures (ViT, BEVFormer, RT-2 / OpenVLA-style policies).\n\n•\n\nExperience with world models or video generation — diffusion and flow matching, causal or few-step distillation, neural rendering or 3D reconstruction (NeRF / 3DGS).\n\n•\n\nKnowledge of RLHF / DPO / GRPO, reward modeling, trajectory prediction, or search-based planning.\n\n•\n\nExperience with reasoning in LLMs/VLMs (chain-of-thought training, process supervision, test-time compute) or with distributed training (DDP, FSDP) and inference optimization.\n\nWhat We Offer\n\n•\n\nMassive real-world data and industry-scale compute, in a collaborative, research-driven team.\n\n•\n\nGenuinely open problems — world-model fidelity, closed-loop reward design, reasoning under a latency budget — rather than incremental benchmark chasing.\n\n•\n\nA real validation loop: your model can be evaluated in closed-loop simulation and then driven on a real vehicle.\n\n•\n\nCompetitive compensation, comprehensive benefits, meals, and team activities.\n\nWhat do we provide:\n\n•\n\nA fun, supportive and engaging environment\n\n•\n\nInfrastructures and computational resources to support your work.\n\n•\n\nOpportunity to work on cutting edge technologies with the top talents in the field.\n\n•\n\nOpportunity to make significant impact on the transportation revolution by the means of advancing autonomous driving\n\n•\n\nCompetitive compensation package\n\n•\n\nSnacks, lunches, dinners, and fun activities\n\nWe are an Equal Opportunity Employer. It is our policy to provide equal employment opportunities to all qualified persons without regard to race, age, color, sex, sexual orientation, religion, national origin, disability, veteran status or marital status or any other prescribed category set forth in federal or state regulations.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you be able to intern full-time and onsite at our Santa Clara, CA office?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you ever worked at XPENG or any of its affiliates?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have any family members or relatives working previously or presently at XPENG or any of its affiliates?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you answered “Yes” to either of the questions above, please explain.",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for an employment visa (e.g., H-1B visa)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Would you be open to an international rotation as part of your career development?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": false,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": false,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": false,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 8,
+  "fetched_at": "2026-12-08T00:56:29Z"
+ },
+ "output_resume": "builder/2026-12-07/resumes/xpeng--research-scientist-intern-foundation-models-world---9ef2c878.docx",
+ "output_status": "builder/2026-12-07/status/xpeng--research-scientist-intern-foundation-models-world---9ef2c878.json",
+ "output_answers": "builder/2026-12-07/answers/xpeng--research-scientist-intern-foundation-models-world---9ef2c878.json",
+ "output_cover_letter": "builder/2026-12-07/cover_letters/xpeng--research-scientist-intern-foundation-models-world---9ef2c878.docx",
+ "job_link": "https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002",
+ "apply_link": "https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Will you be able to intern full-time and onsite at our Santa Clara, CA office?  (options: Yes | No)",
+  "[ANSWER, required] Have you ever worked at XPENG or any of its affiliates?  (options: Yes | No)",
+  "[ANSWER, required] Do you have any family members or relatives working previously or presently at XPENG or any of its affiliates?  (options: Yes | No)",
+  "[ANSWER, required] If you answered “Yes” to either of the questions above, please explain.",
+  "[ANSWER, required] Are you legally authorized to work in the United States?  (options: Yes | No)",
+  "[ANSWER, required] Will you now or in the future require sponsorship for an employment visa (e.g., H-1B visa)?  (options: Yes | No)",
+  "[ANSWER, required] Would you be open to an international rotation as part of your career development?  (options: Yes | No)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website",
+  "[PROFILE, optional] Longitude",
+  "[PROFILE, optional] Latitude",
+  "[PROFILE, optional] Location",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}
