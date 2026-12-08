@@ -1,0 +1,87 @@
+{
+ "job_id": "austin-sensing-company--software-test-engineer-intern--2eeaac1c",
+ "date_folder": "2026-12-07",
+ "key": "ashby:d22b37f7-0d13-406b-a7aa-527f824d036d",
+ "company": "Austin Sensing Company",
+ "title": "Software Test Engineer Intern",
+ "url": "https://jobs.ashbyhq.com/austinsensing/d22b37f7-0d13-406b-a7aa-527f824d036d",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 63,
+ "priority_company": false,
+ "locations": [
+  "Austin, TX",
+  "Austin, Texas"
+ ],
+ "location_tier": "tx",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "git",
+  "javascript",
+  "linux",
+  "python",
+  "rest apis"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-07T20:01:40Z",
+ "first_seen": "2026-12-08T06:10:34Z",
+ "job_description": "ABOUT AUSTIN SENSING COMPANY\n\nAustin Sensing Company builds radar, acoustic, and RF sensors for defense, public safety, critical infrastructure, and autonomous systems. We design and manufacture our hardware in Austin, Texas, with a focus on making high-performance sensing reliable, affordable, and widely available.\n\n\n\n\nABOUT THE ROLE\n\nYou’ll work with our software and test teams to verify what customers see in Overwatch, our airspace monitoring platform. You’ll follow sensor detections from the incoming data through to the map and alerts, reproduce issues found in the field, and write automated tests that catch regressions before a release.\n\n\n\n\nWHAT YOU’LL DO\n\n - Turn expected product behavior into repeatable tests. For example, verify that a detection entering a geofence triggers an alert and that a detection outside it does not.\n\n - Use simulated and recorded sensor data to test how Overwatch handles delayed messages, duplicate detections, and sensors going offline and reconnecting.\n\n - Investigate unexpected behavior using logs, API responses, and the operator interface. Write bug reports with steps to reproduce the issue, what you expected, and what you observed.\n\n - Write automated tests for recurring issues and run them against new builds. Work with the engineer who made the fix to confirm it resolves the original problem.\n\n - Join field tests in Lockhart, Texas, to compare what happened during a test run with what the software displayed.\n\n\n\n\nWHAT YOU’LL BRING\n\n - Experience writing code through coursework, a personal project, a student team, or a previous internship.\n\n - Working knowledge of Python, JavaScript, or another programming language and familiarity with Git.\n\n - A methodical approach to debugging. You can narrow down when a problem occurs and explain how someone else can reproduce it.\n\n - Availability to work on-site in Austin and participate in field testing in Lockhart.\n\n\n\n\nPREFERRED EXPERIENCE\n\n - Experience writing automated tests or testing a web application or API.\n\n - Familiarity with Linux, application logs, or software that processes data from physical devices.\n\n\n\n\nCOMPENSATION & BENEFITS\n\n - Paid internship\n\n - Free lunch and dinner provided daily at our Austin office",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/austinsensing/d22b37f7-0d13-406b-a7aa-527f824d036d/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-08T06:11:17Z"
+ },
+ "output_resume": "builder/2026-12-07/resumes/austin-sensing-company--software-test-engineer-intern--2eeaac1c.docx",
+ "output_status": "builder/2026-12-07/status/austin-sensing-company--software-test-engineer-intern--2eeaac1c.json",
+ "output_answers": "builder/2026-12-07/answers/austin-sensing-company--software-test-engineer-intern--2eeaac1c.json",
+ "output_cover_letter": "builder/2026-12-07/cover_letters/austin-sensing-company--software-test-engineer-intern--2eeaac1c.docx",
+ "job_link": "https://jobs.ashbyhq.com/austinsensing/d22b37f7-0d13-406b-a7aa-527f824d036d",
+ "apply_link": "https://jobs.ashbyhq.com/austinsensing/d22b37f7-0d13-406b-a7aa-527f824d036d/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn Profile"
+ ]
+}
