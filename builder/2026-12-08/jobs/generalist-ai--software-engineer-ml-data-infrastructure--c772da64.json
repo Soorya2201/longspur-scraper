@@ -1,0 +1,98 @@
+{
+ "job_id": "generalist-ai--software-engineer-ml-data-infrastructure--c772da64",
+ "date_folder": "2026-12-08",
+ "key": "ashby:cf400821-47b3-48a5-b128-a3d27f10b614",
+ "company": "Generalist AI",
+ "title": "Software Engineer, ML Data Infrastructure",
+ "url": "https://jobs.ashbyhq.com/generalist/cf400821-47b3-48a5-b128-a3d27f10b614",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": true,
+ "locations": [
+  "San Francisco Bay Area (San Mateo)",
+  "San Mateo, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "algorithms",
+  "c++",
+  "data pipelines",
+  "machine learning",
+  "python",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-12-08T19:25:05Z",
+ "first_seen": "2026-12-08T22:52:38Z",
+ "job_description": "\nABOUT GENERALIST\n\nAt Generalist, we are on a mission to build general intelligence for the physical world and make it useful to everyone. We believe the industries and homes of the future will depend on humans and machines working together in new ways. Robots can help us build more and get more done.\n\nWe build embodied foundation models, starting with a focus on dexterity. This requires advancing the frontiers of data, models, and hardware, to enable robots to intelligently interact with the physical world.\n\nThe company embraces both large-scale AI and robotics as core to its DNA. Our team of researchers, roboticists, and company builders come from OpenAI, Boston Dynamics, Google DeepMind, and other frontier labs—with a track record of shipping AI breakthroughs. Before Generalist, we pioneered large embodied multimodal models and vision-language-action models (PaLM-E, https://research.google/blog/palm-e-an-embodied-multimodal-language-model/ RT-2 https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action/, Gemini Robotics https://deepmind.google/models/gemini-robotics/), launched and scaled ChatGPT https://chatgpt.com/ and GPT-4 https://openai.com/index/gpt-4-research/ to hundreds of millions of users, engineered the foundations of autonomous driving, built next-generation robots (Atlas https://bostondynamics.com/atlas/, Spot https://bostondynamics.com/products/spot/, Stretch https://bostondynamics.com/products/stretch/) and pushed the limits of what they can do (from parkour https://www.youtube.com/watch?v=tF4DML7FIWk to manipulation https://bostondynamics.com/blog/large-behavior-models-atlas-find-new-footing/, and testing robustness https://www.youtube.com/watch?v=aFuA50H9uek).\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.\n\n\nABOUT THE ROLE\n\nGeneralist ingests petabytes of data each week from human demonstrations and robots. You’ll own the path from raw recordings to the examples a model sees in training, and build tools that help researchers and collection teams decide what to record next.\n\n\n\nWHAT YOU’LL DO\n\n - Build ingestion, automatic labeling, and quality checks that catch missing frames, duplicate episodes, and timing errors while you can still trace them to the original recording.\n\n - Build tools to catch adversarial data (sim data, selling us the same data twice, etc)\n\n - Align human and robot recordings on a common clock while preserving the differences in their sensors and actions. Work with hardware engineers to bring new devices into the pipeline.\n\n - Choose video encodings and storage layouts that balance cost, seek time, and decoding speed. Follow a slow sample from storage to the training worker to find the bottleneck.\n\n - Help researchers sample across millions of hours of recordings by task, label, or quality without copying the data for each experiment. Make it possible to reconstruct exactly what a training run saw.\n\n - Show collection teams and partners which tasks are underrepresented or poorly recorded. Help them request the right demonstrations and check whether the next batch fills the gap.\n\n - Work on optimizing multiple ml models and algorithms in our data pipeline which can save us millions per year.\n\n\nWHAT YOU BRING\n\n - Experience owning a large ML data pipeline or working directly with the people training models on its output.\n\n - An understanding of how timestamps, video encoding, and sampling affect the examples a model sees.\n\n - Hands-on experience with Python or C++ and the ability to trace a data problem across storage, compute, and a raw recording.\n\n\nYOU MIGHT THRIVE HERE IF YOU…\n\n - Enjoy working with researchers and the people collecting demonstrations to figure out what the next round of data should cover.\n\n - You’ve traced a millisecond-scale timing error to its source in video or sensor data and built a check to catch it the next time.\n\n - You’ve used a gap in task coverage to change what a collection partner recorded and measured what the next batch added.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/generalist/cf400821-47b3-48a5-b128-a3d27f10b614/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Anything Else",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-08T22:53:21Z"
+ },
+ "output_resume": "builder/2026-12-08/resumes/generalist-ai--software-engineer-ml-data-infrastructure--c772da64.docx",
+ "output_status": "builder/2026-12-08/status/generalist-ai--software-engineer-ml-data-infrastructure--c772da64.json",
+ "output_answers": "builder/2026-12-08/answers/generalist-ai--software-engineer-ml-data-infrastructure--c772da64.json",
+ "output_cover_letter": "builder/2026-12-08/cover_letters/generalist-ai--software-engineer-ml-data-infrastructure--c772da64.docx",
+ "job_link": "https://jobs.ashbyhq.com/generalist/cf400821-47b3-48a5-b128-a3d27f10b614",
+ "apply_link": "https://jobs.ashbyhq.com/generalist/cf400821-47b3-48a5-b128-a3d27f10b614/application",
+ "company_size": "small",
+ "company_size_basis": "39 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (39 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Anything Else",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn URL"
+ ]
+}

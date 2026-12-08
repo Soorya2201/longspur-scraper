@@ -165,13 +165,6 @@
     "kind": "custom"
    },
    {
-    "label": "What share of your time was investment work versus operations versus client communication?",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "custom"
-   },
-   {
     "label": "I have completed a Bachelor's degree and can provide supporting documentation as needed.",
     "required": true,
     "type": "multi_value_single_select",
@@ -219,7 +212,7 @@
     "kind": "custom"
    },
    {
-    "label": "Are you authorized to work lawfully in the United States for Freestone?",
+    "label": "Will you now or in the future require Freestone to sponsor you for employment visa status (for example, H-1B visa status)?",
     "required": true,
     "type": "multi_value_single_select",
     "options": [
@@ -229,7 +222,7 @@
     "kind": "custom"
    },
    {
-    "label": "Will you now or in the future require Freestone to sponsor you for employment visa status (for example, H-1B visa status)?",
+    "label": "Are you authorized to work lawfully in the United States for Freestone?",
     "required": true,
     "type": "multi_value_single_select",
     "options": [
@@ -261,8 +254,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 21,
-  "fetched_at": "2026-12-01T21:39:36Z"
+  "custom_question_count": 20,
+  "fetched_at": "2026-12-08T22:53:22Z"
  },
  "output_resume": "builder/2026-12-01/resumes/freestone-capital-management--public-markets-analyst--3c264279.docx",
  "output_status": "builder/2026-12-01/status/freestone-capital-management--public-markets-analyst--3c264279.json",
@@ -285,14 +278,13 @@
   "[ANSWER, required] Please briefly indicate the reason for any job changes or professional transitions you've made to date.  Also, please share information about any gaps of employment on your resume in excess of one month.",
   "[ANSWER, required] Have you ever been terminated or asked to resign from any job?  (options: Yes | No)",
   "[ANSWER, optional] If yes, please explain the circumstances for each occasion.",
-  "[ANSWER, required] What share of your time was investment work versus operations versus client communication?",
   "[ANSWER, required] I have completed a Bachelor's degree and can provide supporting documentation as needed.  (options: Yes | No)",
   "[ANSWER, optional] Please list any active professional licenses or credentials. (Ex. CFA, CFP, CAIA etc.)",
   "[ANSWER, required] Have you ever been disciplined by a regulatory authority, or had a license suspended, denied or revoked? (if applicable)  (options: Yes | No)",
   "[ANSWER, required] Are you currently, or have you ever been, licensed or registered in the securities industry? (if applicable)  (options: Yes | No)",
   "[ANSWER, required] Do you have any current or pending disclosures on your U4/ U5? If yes, please describe details of the reason for the disclosure in the \"Anything Else\" section of the application. (if applicable)  (options: Yes | No)",
-  "[ANSWER, required] Are you authorized to work lawfully in the United States for Freestone?  (options: Yes | No)",
   "[ANSWER, required] Will you now or in the future require Freestone to sponsor you for employment visa status (for example, H-1B visa status)?  (options: Yes | No)",
+  "[ANSWER, required] Are you authorized to work lawfully in the United States for Freestone?  (options: Yes | No)",
   "[ANSWER, required] Please share your compensation expectations. (salary, bonus and / or total compensation.)",
   "[ANSWER, optional] Please provide 1-2 professional references (recent supervisors, managers preferred). Please include contact information, relationship, and time worked together. (We will advise you before we contact them.)",
   "[ANSWER, optional] Anything else you'd like to share?",

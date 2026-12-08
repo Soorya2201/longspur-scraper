@@ -1,0 +1,97 @@
+{
+ "job_id": "generalist-ai--software-engineer-simulation-infrastructure--e09c3906",
+ "date_folder": "2026-12-08",
+ "key": "ashby:ada3a2c2-69f6-4e9e-a787-5ec9d9afb233",
+ "company": "Generalist AI",
+ "title": "Software Engineer, Simulation Infrastructure",
+ "url": "https://jobs.ashbyhq.com/generalist/ada3a2c2-69f6-4e9e-a787-5ec9d9afb233",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": true,
+ "locations": [
+  "San Francisco Bay Area (San Mateo)",
+  "San Mateo, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c++",
+  "gpu",
+  "python",
+  "rest apis",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-12-08T18:46:02Z",
+ "first_seen": "2026-12-08T22:52:38Z",
+ "job_description": "\nABOUT GENERALIST\n\nAt Generalist, we are on a mission to build general intelligence for the physical world and make it useful to everyone. We believe the industries and homes of the future will depend on humans and machines working together in new ways. Robots can help us build more and get more done.\n\nWe build embodied foundation models, starting with a focus on dexterity. This requires advancing the frontiers of data, models, and hardware, to enable robots to intelligently interact with the physical world.\n\nThe company embraces both large-scale AI and robotics as core to its DNA. Our team of researchers, roboticists, and company builders come from OpenAI, Boston Dynamics, Google DeepMind, and other frontier labs—with a track record of shipping AI breakthroughs. Before Generalist, we pioneered large embodied multimodal models and vision-language-action models (PaLM-E, https://research.google/blog/palm-e-an-embodied-multimodal-language-model/ RT-2 https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action/, Gemini Robotics https://deepmind.google/models/gemini-robotics/), launched and scaled ChatGPT https://chatgpt.com/ and GPT-4 https://openai.com/index/gpt-4-research/ to hundreds of millions of users, engineered the foundations of autonomous driving, built next-generation robots (Atlas https://bostondynamics.com/atlas/, Spot https://bostondynamics.com/products/spot/, Stretch https://bostondynamics.com/products/stretch/) and pushed the limits of what they can do (from parkour https://www.youtube.com/watch?v=tF4DML7FIWk to manipulation https://bostondynamics.com/blog/large-behavior-models-atlas-find-new-footing/, and testing robustness https://www.youtube.com/watch?v=aFuA50H9uek).\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic.\n\n\nABOUT THE ROLE\n\nOur researchers use simulation to evaluate robot policies, generate training data, and explore new tasks. You’ll own the simulation infra they use, from making sure a camera frame lines up with the robot’s movement to running experiments across a fleet of state-of-the-art GPUs.\n\n\n\nWHAT YOU’LL DO\n\n - Keep cameras, robot state, and actions on the same clock. Compare simulated and real robot recordings to catch timing drift or a one-frame offset.\n\n - Improve rendering so scenes look realistic while the simulator and model stay fast. Profile what changes when inference runs synchronously, asynchronously, or faster than real time.\n\n - Build tools that turn a photo or a short description into a scene where objects look and behave like their real counterparts.\n\n - Help researchers turn a task idea into a repeatable evaluation. Catch broken scenes, missing labels, and sampling that keeps picking the same few objects.\n\n - Sim worker scheduling and parallelism, manage a large GPU fleet for sim runs of different types.\n\n\nWHAT YOU BRING\n\n - Experience building or maintaining a simulator, robotics test environment, or physics tool that other engineers or researchers use.\n\n - Ability to design a small experiment that isolates a problem in physics, controls, rendering, or timing.\n\n - Experience managing a large GPU fleet running simulations or other evaluations for robotic systems.\n\n - Experience writing and profiling Python or C++ to understand a system’s accuracy, latency, or compute cost.\n\n\nYOU MIGHT THRIVE HERE IF YOU…\n\n - Enjoy working with researchers to turn a one-off experiment into something the rest of the team can run.\n\n - You’ve compared a simulated task with a recording of the real robot and used the difference to improve the simulator’s timing or physics.\n\n - You’ve sped up a large batch of simulations and checked that the change preserved the evaluation results.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/generalist/ada3a2c2-69f6-4e9e-a787-5ec9d9afb233/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Anything Else",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-08T22:53:21Z"
+ },
+ "output_resume": "builder/2026-12-08/resumes/generalist-ai--software-engineer-simulation-infrastructure--e09c3906.docx",
+ "output_status": "builder/2026-12-08/status/generalist-ai--software-engineer-simulation-infrastructure--e09c3906.json",
+ "output_answers": "builder/2026-12-08/answers/generalist-ai--software-engineer-simulation-infrastructure--e09c3906.json",
+ "output_cover_letter": "builder/2026-12-08/cover_letters/generalist-ai--software-engineer-simulation-infrastructure--e09c3906.docx",
+ "job_link": "https://jobs.ashbyhq.com/generalist/ada3a2c2-69f6-4e9e-a787-5ec9d9afb233",
+ "apply_link": "https://jobs.ashbyhq.com/generalist/ada3a2c2-69f6-4e9e-a787-5ec9d9afb233/application",
+ "company_size": "small",
+ "company_size_basis": "39 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (39 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Anything Else",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn URL"
+ ]
+}
