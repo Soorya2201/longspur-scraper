@@ -112,11 +112,28 @@
     "type": "text",
     "options": [],
     "kind": "custom"
+   },
+   {
+    "label": "Do you or will you need sponsorship to work in US?",
+    "required": false,
+    "type": "radio",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Desired Total Compensation?",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 1,
-  "fetched_at": "2026-12-02T12:10:07Z"
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-09T13:07:16Z"
  },
  "output_resume": "builder/older/resumes/mendix--enterprise-ai-engineer-americas-intelligence-cente--ee0950a6.docx",
  "output_status": "builder/older/status/mendix--enterprise-ai-engineer-americas-intelligence-cente--ee0950a6.json",
@@ -130,6 +147,8 @@
  "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
   "[ANSWER, optional] Other website",
+  "[ANSWER, optional] Do you or will you need sponsorship to work in US?  (options: Yes | No)",
+  "[ANSWER, optional] Desired Total Compensation?",
   "[PROFILE, optional] LinkedIn profile",
   "[PROFILE, optional] Resume/CV",
   "[PROFILE, required] Full name",
