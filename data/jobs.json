@@ -1,5 +1,5 @@
 {
- "data_changed_at": 1796835565.8783865,
+ "data_changed_at": 1796842544.8534858,
  "jobs": {
   "amazon:10406284": {
    "auth": null,
@@ -5416,6 +5416,46 @@
    "yoe_min": null,
    "yoe_preferred": null,
    "yoe_snippet": ""
+  },
+  "amazon:10621279": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Amazon",
+   "first_seen": 1796842544.8534858,
+   "loc_tier": "bay",
+   "locations": [
+    "San Francisco, California, USA"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "algorithms",
+    "aws",
+    "databases",
+    "llm",
+    "react",
+    "typescript"
+   ],
+   "missing_skills": [
+    "go"
+   ],
+   "origin": "Amazon",
+   "phd": false,
+   "posted_at": 1796774400.0,
+   "priority": true,
+   "salary": "",
+   "score": 77,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Software Engineer I, Ads",
+   "url": "https://www.amazon.jobs/en/jobs/10621279/software-engineer-i-ads",
+   "via_simplify": false,
+   "warnings": [
+    "asks 2+ yrs"
+   ],
+   "yoe_min": 2.0,
+   "yoe_preferred": null,
+   "yoe_snippet": "- 2+ years of professional software development experience"
   },
   "amazon:10621439": {
    "auth": null,
@@ -15739,6 +15779,45 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "apple:200698588": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Apple",
+   "first_seen": 1796842544.8534858,
+   "loc_tier": "ca",
+   "locations": [
+    "San Diego, United States"
+   ],
+   "masters": true,
+   "matched_skills": [
+    "algorithms",
+    "c",
+    "c++",
+    "debugging",
+    "embedded",
+    "generative ai",
+    "system design"
+   ],
+   "missing_skills": [
+    "ios"
+   ],
+   "origin": "Apple",
+   "phd": false,
+   "posted_at": 1796839288.0,
+   "priority": true,
+   "salary": "",
+   "score": 68,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Embedded Software Engineer - Thermal Management",
+   "url": "https://jobs.apple.com/en-us/details/200698588/embedded-software-engineer-thermal-management",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "ashby:0046b97e-6b8d-4dde-8d11-37aed910151a": {
    "auth": [
     "mention",
@@ -21538,10 +21617,9 @@
    "closed_at": null,
    "company": "MatX",
    "first_seen": 1792796368.2003212,
-   "loc_tier": "bay",
+   "loc_tier": "remote_us",
    "locations": [
-    "Mountain View (HQ) or Remote",
-    "Mountain View, California"
+    "Remote"
    ],
    "masters": false,
    "matched_skills": [
@@ -21558,7 +21636,7 @@
    "posted_at": 1792792970.142,
    "priority": true,
    "salary": "",
-   "score": 72,
+   "score": 68,
    "sponsorship": "",
    "status": "open",
    "title": "Hardware Tools Engineer",
@@ -23563,7 +23641,7 @@
    "posted_at": 1786744747.522,
    "priority": true,
    "salary": "$123K \u2013 $158K \u2022 Offers Equity",
-   "score": 88,
+   "score": 87,
    "sponsorship": "Other",
    "status": "open",
    "title": "Software Integration Engineer - New Grad (2027)",
@@ -32816,7 +32894,8 @@
    "first_seen": 1792108651.1825807,
    "loc_tier": "bay",
    "locations": [
-    "Mountain View"
+    "Mountain View",
+    "Mountain View, California"
    ],
    "masters": false,
    "matched_skills": [
@@ -38487,7 +38566,7 @@
    "posted_at": 1782567355.871,
    "priority": false,
    "salary": "$141K \u2013 $930K",
-   "score": 88,
+   "score": 87,
    "sponsorship": "",
    "status": "open",
    "title": "Research Scientist",
@@ -41999,7 +42078,8 @@
    "first_seen": 1792108651.1825807,
    "loc_tier": "bay",
    "locations": [
-    "Mountain View"
+    "Mountain View",
+    "Mountain View, California"
    ],
    "masters": false,
    "matched_skills": [
@@ -47330,7 +47410,7 @@
    "posted_at": 1794069839.034,
    "priority": false,
    "salary": "$120K \u2013 $160K \u2022 Offers Equity",
-   "score": 83,
+   "score": 82,
    "sponsorship": "Other",
    "status": "open",
    "title": "Software Engineer, AI (Early Career)",
@@ -48427,6 +48507,43 @@
    "yoe_min": 0.0,
    "yoe_preferred": null,
    "yoe_snippet": "cent graduate or early-career engineer (0\u20132 years experience)"
+  },
+  "ashby:93b2ed3a-36ba-4084-bc15-245c9d80ef81": {
+   "auth": null,
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "True Talent Solutions Partners",
+   "first_seen": 1796842544.8534858,
+   "loc_tier": "bay",
+   "locations": [
+    "San Francisco",
+    "San Francisco, California"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "agents",
+    "backend",
+    "python",
+    "rag"
+   ],
+   "missing_skills": [
+    "terraform"
+   ],
+   "origin": "sweep:ashby:true-talent-solutions-partners",
+   "phd": false,
+   "posted_at": 1796838889.348,
+   "priority": false,
+   "salary": "$120K \u2013 $190K",
+   "score": 72,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Member of Technical Staff",
+   "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/93b2ed3a-36ba-4084-bc15-245c9d80ef81",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": 0.0,
+   "yoe_preferred": null,
+   "yoe_snippet": "- 0 to 1 year of professional backend software development experience."
   },
   "ashby:942686e2-b53f-49ab-bda2-fb6c993dc605": {
    "auth": null,
@@ -51984,7 +52101,7 @@
    "posted_at": 1749138817.526,
    "priority": false,
    "salary": "",
-   "score": 83,
+   "score": 84,
    "sponsorship": "",
    "status": "open",
    "title": "New Grad Software Engineer (Backend Rust)",
@@ -67803,6 +67920,48 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "ashby:eeb3d88c-445f-4b4b-8c99-8e17964fcd29": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Mintive",
+   "first_seen": 1796842544.8534858,
+   "loc_tier": "bay",
+   "locations": [
+    "San Mateo, CA",
+    "San Francisco, CA",
+    "San Mateo, California"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "agents",
+    "backend",
+    "databases",
+    "git",
+    "machine learning",
+    "python",
+    "rest apis",
+    "security",
+    "snowflake",
+    "typescript"
+   ],
+   "missing_skills": [],
+   "origin": "sweep:ashby:mintive",
+   "phd": false,
+   "posted_at": 1796837579.89,
+   "priority": false,
+   "salary": "",
+   "score": 86,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Software Engineer",
+   "url": "https://jobs.ashbyhq.com/Mintive/eeb3d88c-445f-4b4b-8c99-8e17964fcd29",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "ashby:eecf9af5-46fb-4b62-b8c8-921098fd6514": {
    "auth": [
     "mention",
@@ -69702,10 +69861,9 @@
    "closed_at": null,
    "company": "MatX",
    "first_seen": 1792108651.1825807,
-   "loc_tier": "bay",
+   "loc_tier": "remote_us",
    "locations": [
-    "Mountain View (HQ) or Remote",
-    "Mountain View, California"
+    "Remote"
    ],
    "masters": false,
    "matched_skills": [
@@ -69719,7 +69877,7 @@
    "posted_at": 1790114090.625,
    "priority": true,
    "salary": "",
-   "score": 71,
+   "score": 67,
    "sponsorship": "",
    "status": "open",
    "title": "Infrastructure Engineer, AI Tooling",
@@ -74181,7 +74339,7 @@
    "posted_at": 1796761492,
    "priority": true,
    "salary": "",
-   "score": 80,
+   "score": 79,
    "sponsorship": "Other",
    "status": "open",
    "title": "Software Engineer- CTJ - POLY",
@@ -84245,6 +84403,93 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "greenhouse:4543460009": {
+   "auth": [
+    "mention",
+    "mentions sponsorship / citizenship",
+    "ITAR Requirements"
+   ],
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Mach Industries",
+   "first_seen": 1796842544.8534858,
+   "loc_tier": "bay",
+   "locations": [
+    "Huntington Beach, California, United States; San Francisco, California, United States",
+    "San Francisco, California, United States",
+    "Huntington Beach, California, United States"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "c",
+    "c++",
+    "embedded",
+    "robotics",
+    "rust",
+    "security",
+    "system design"
+   ],
+   "missing_skills": [],
+   "origin": "Mach Industries",
+   "phd": false,
+   "posted_at": 1796839670.0,
+   "priority": false,
+   "salary": "",
+   "score": 80,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Software Engineer, Controls",
+   "url": "https://job-boards.greenhouse.io/machindustries/jobs/4543460009",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
+  "greenhouse:4543482009": {
+   "auth": [
+    "mention",
+    "mentions sponsorship / citizenship",
+    "ITAR Requirements"
+   ],
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Mach Industries",
+   "first_seen": 1796842544.8534858,
+   "loc_tier": "bay",
+   "locations": [
+    "Huntington Beach, California, United States; San Francisco, California, United States",
+    "San Francisco, California, United States",
+    "Huntington Beach, California, United States"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "agents",
+    "backend",
+    "debugging",
+    "frontend",
+    "rest apis",
+    "robotics",
+    "security",
+    "system design"
+   ],
+   "missing_skills": [],
+   "origin": "Mach Industries",
+   "phd": false,
+   "posted_at": 1796839740.0,
+   "priority": false,
+   "salary": "",
+   "score": 79,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Software Engineer, Interfaces",
+   "url": "https://job-boards.greenhouse.io/machindustries/jobs/4543482009",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "greenhouse:4590702006": {
    "auth": null,
    "bucket": "grad",
@@ -93138,7 +93383,7 @@
    "posted_at": 1793652851.0,
    "priority": false,
    "salary": "",
-   "score": 41,
+   "score": 40,
    "sponsorship": "",
    "status": "open",
    "title": "Junior Reverse Engineering/Vulnerability Research Engineer",
@@ -95003,6 +95248,49 @@
    "yoe_min": 1.0,
    "yoe_preferred": null,
    "yoe_snippet": "\u2022 1-3 years of experience in a Data Analyst, BI, or Analytics Engineering role."
+  },
+  "greenhouse:5309833007": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Esri",
+   "first_seen": 1796842544.8534858,
+   "loc_tier": "ca",
+   "locations": [
+    "Redlands, CA",
+    "Redlands, CA"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "agents",
+    "algorithms",
+    "aws",
+    "azure",
+    "embeddings",
+    "gcp",
+    "git",
+    "java",
+    "langchain",
+    "llm",
+    "machine learning",
+    "nlp"
+   ],
+   "missing_skills": [],
+   "origin": "Esri",
+   "phd": false,
+   "posted_at": 1796838219.0,
+   "priority": false,
+   "salary": "",
+   "score": 84,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Software Development Engineer I \u2013 AI Assistant, ArcGIS Enterprise",
+   "url": "https://www.esri.com/careers/5309833007?gh_jid=5309833007",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": 1.0,
+   "yoe_preferred": null,
+   "yoe_snippet": "\u2022 1+ years of demonstrated experience in developing robust code and exceptional"
   },
   "greenhouse:5311149008": {
    "auth": [
@@ -114442,7 +114730,7 @@
   "greenhouse:8419044": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": 1796421272.6028214,
+   "closed_at": null,
    "company": "Twilio",
    "first_seen": 1796161112.529809,
    "loc_tier": "remote_us",
@@ -114471,7 +114759,7 @@
    "salary": "",
    "score": 75,
    "sponsorship": "",
-   "status": "closed",
+   "status": "open",
    "title": "Software Engineer Platform Access L3",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8419044",
    "via_simplify": false,
@@ -119558,7 +119846,7 @@
    "posted_at": 1786724524.0,
    "priority": false,
    "salary": "",
-   "score": 64,
+   "score": 63,
    "sponsorship": "Other",
    "status": "open",
    "title": "New Graduate Engineer, Software - '26/'27 (Starlink)",
@@ -124203,7 +124491,7 @@
    "posted_at": 1793097832.0,
    "priority": false,
    "salary": "",
-   "score": 67,
+   "score": 66,
    "sponsorship": "",
    "status": "open",
    "title": "AI Engineer - AI Platform",
@@ -126635,7 +126923,7 @@
    "posted_at": 1796072038.0,
    "priority": false,
    "salary": "",
-   "score": 81,
+   "score": 80,
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineer, Evaluation Infrastructure",
@@ -130753,6 +131041,44 @@
    "yoe_preferred": null,
    "yoe_snippet": "\u2022 1+ years of experience coding in Python, JavaScript, and/or Rust (including in"
   },
+  "greenhouse:8978844002": {
+   "auth": [
+    "mention",
+    "mentions sponsorship / citizenship",
+    "ITAR REQUIREMENTS: \u2022 To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee und"
+   ],
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "SpaceX",
+   "first_seen": 1796842544.8534858,
+   "loc_tier": "tx",
+   "locations": [
+    "Bastrop, TX",
+    "Bastrop, TX, United States"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "databases",
+    "debugging",
+    "sql"
+   ],
+   "missing_skills": [],
+   "origin": "SpaceX",
+   "phd": false,
+   "posted_at": 1796836299.0,
+   "priority": false,
+   "salary": "",
+   "score": 50,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Factory Build Engineer (Starlink Production)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8978844002?gh_jid=8978844002",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": 1.0,
+   "yoe_preferred": null,
+   "yoe_snippet": "\u2022 1+ years of experience in manufacturing or industrial project management (coll"
+  },
   "ibm:125236": {
    "auth": [
     "mention",
@@ -134811,48 +135137,6 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
-  "jibe:102468": {
-   "auth": null,
-   "bucket": "no_yoe",
-   "closed_at": null,
-   "company": "AMD",
-   "first_seen": 1796770358.6302729,
-   "loc_tier": "bay",
-   "locations": [
-    "Santa Clara, California"
-   ],
-   "masters": true,
-   "matched_skills": [
-    "agents",
-    "c",
-    "c++",
-    "compilers",
-    "cuda",
-    "debugging",
-    "embedded",
-    "evaluation",
-    "gpu",
-    "llm",
-    "machine learning",
-    "optimization"
-   ],
-   "missing_skills": [],
-   "origin": "AMD",
-   "phd": true,
-   "posted_at": 1796752620.0,
-   "priority": true,
-   "salary": "",
-   "score": 85,
-   "sponsorship": "",
-   "status": "open",
-   "title": "Applied AI Engineer, Top Hardware Priorities",
-   "url": "https://careers.amd.com/careers-home/jobs/102468",
-   "via_simplify": false,
-   "warnings": [],
-   "yoe_min": null,
-   "yoe_preferred": null,
-   "yoe_snippet": ""
-  },
   "jibe:102627": {
    "auth": null,
    "bucket": "no_yoe",
@@ -136681,6 +136965,48 @@
    "yoe_min": null,
    "yoe_preferred": null,
    "yoe_snippet": ""
+  },
+  "jsonld:https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256": {
+   "auth": null,
+   "bucket": "masters",
+   "closed_at": null,
+   "company": "Arm",
+   "first_seen": 1796842544.8534858,
+   "loc_tier": "tx",
+   "locations": [
+    "Austin, Texas, United States"
+   ],
+   "masters": true,
+   "matched_skills": [
+    "agents",
+    "algorithms",
+    "ci/cd",
+    "computer vision",
+    "data pipelines",
+    "debugging",
+    "deep learning",
+    "docker",
+    "generative ai",
+    "git",
+    "langchain",
+    "linux"
+   ],
+   "missing_skills": [],
+   "origin": "Arm",
+   "phd": false,
+   "posted_at": 1796083200.0,
+   "priority": true,
+   "salary": "",
+   "score": 76,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Graduate Engineer \u2013 AI/ML-Driven ASIC Test and Operations Automation",
+   "url": "https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": 5.0,
+   "yoe_snippet": "Less than 5 years of industry experience will be preferred. New college graduates with"
   },
   "jsonld:https://careers.arm.com/job/austin/server-lab-infrastructure-engineer/33099/103094610000": {
    "auth": null,
@@ -146159,7 +146485,7 @@
     "Oracle is not in a position now, nor in the future, to offer US immigration sponsorship for this role which includes, but is not limited to, support of H-1B, TN, O-1, green card or F-1 e.g. OPT, CPT, "
    ],
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1796842544.8534858,
    "company": "Oracle",
    "first_seen": 1796543657.699693,
    "loc_tier": "us_pay",
@@ -146191,7 +146517,7 @@
    "salary": "",
    "score": 67,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "Site Reliability Engineer 1",
    "url": "https://careers.oracle.com/en/sites/jobsearch/job/352615",
    "via_simplify": false,
@@ -146683,7 +147009,7 @@
   "oracle:5089": {
    "auth": null,
    "bucket": "no_yoe",
-   "closed_at": null,
+   "closed_at": 1796842544.8534858,
    "company": "Jefferies",
    "first_seen": 1796233366.8534405,
    "loc_tier": "us_pay",
@@ -146714,7 +147040,7 @@
    "salary": "",
    "score": 75,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "Data Engineering Analyst - Corporate Technology",
    "url": "https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5089",
    "via_simplify": false,
@@ -161944,7 +162270,7 @@
   "oracle:799372": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1796842544.8534858,
    "company": "Albertsons",
    "first_seen": 1796233366.8534405,
    "loc_tier": "ca",
@@ -161963,7 +162289,7 @@
    "salary": "",
    "score": 29,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "Front End Entry Level",
    "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/799372",
    "via_simplify": false,
@@ -165533,6 +165859,99 @@
    "status": "open",
    "title": "Front End Entry Level",
    "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/802030",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
+  "oracle:802057": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Albertsons",
+   "first_seen": 1796842544.8534858,
+   "loc_tier": "tx",
+   "locations": [
+    "Amarillo, TX, United States"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "frontend"
+   ],
+   "missing_skills": [],
+   "origin": "Albertsons",
+   "phd": false,
+   "posted_at": 1796774400.0,
+   "priority": false,
+   "salary": "",
+   "score": 29,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Front End Entry Level",
+   "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/802057",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
+  "oracle:802119": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Albertsons",
+   "first_seen": 1796842544.8534858,
+   "loc_tier": "tx",
+   "locations": [
+    "Katy, TX, United States"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "frontend"
+   ],
+   "missing_skills": [],
+   "origin": "Albertsons",
+   "phd": false,
+   "posted_at": 1796774400.0,
+   "priority": false,
+   "salary": "",
+   "score": 29,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Front End Entry Level",
+   "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/802119",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
+  "oracle:802123": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Albertsons",
+   "first_seen": 1796842544.8534858,
+   "loc_tier": "tx",
+   "locations": [
+    "Katy, TX, United States"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "frontend"
+   ],
+   "missing_skills": [],
+   "origin": "Albertsons",
+   "phd": false,
+   "posted_at": 1796774400.0,
+   "priority": false,
+   "salary": "",
+   "score": 29,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Front End Entry Level",
+   "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/802123",
    "via_simplify": false,
    "warnings": [],
    "yoe_min": null,
@@ -175372,7 +175791,7 @@
   "simplify:b13cc50b-9538-477b-a946-91b87f87d1c5": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1796842544.8534858,
    "company": "BNY",
    "first_seen": 1795047641.792811,
    "loc_tier": "us_grad",
@@ -175389,7 +175808,7 @@
    "salary": "",
    "score": 29,
    "sponsorship": "Other",
-   "status": "open",
+   "status": "closed",
    "title": "Data Science Analyst - Engineering",
    "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/82246",
    "via_simplify": true,
@@ -176166,7 +176585,7 @@
   "simplify:bbc03bbb-2a83-4010-a2ea-2910c3618c69": {
    "auth": null,
    "bucket": "masters",
-   "closed_at": null,
+   "closed_at": 1796842544.8534858,
    "company": "NextEra Energy",
    "first_seen": 1796777738.1480422,
    "loc_tier": "us_grad",
@@ -176193,7 +176612,7 @@
    "salary": "",
    "score": 90,
    "sponsorship": "Other",
-   "status": "open",
+   "status": "closed",
    "title": "Associate Data Scientist",
    "url": "https://jobs.nexteraenergy.com/job/Plantation-Associate-Data-Scientist-FL-33317/1456892200/?ats=successfactors",
    "via_simplify": true,
@@ -183969,7 +184388,7 @@
    "posted_at": 1796082644.033,
    "priority": true,
    "salary": "",
-   "score": 84,
+   "score": 83,
    "sponsorship": "",
    "status": "open",
    "title": "AI Software Engineer Intern",
@@ -193462,7 +193881,7 @@
    "posted_at": 1793865600.0,
    "priority": false,
    "salary": "",
-   "score": 78,
+   "score": 77,
    "sponsorship": "",
    "status": "open",
    "title": "Audio AI Research Scientist \u2014 Audio Source Separation",
@@ -193951,7 +194370,7 @@
   "workday:caci:335775": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1796842544.8534858,
    "company": "CACI",
    "first_seen": 1796428601.2598035,
    "loc_tier": "remote_us",
@@ -193968,7 +194387,7 @@
    "salary": "",
    "score": 48,
    "sponsorship": "Other",
-   "status": "open",
+   "status": "closed",
    "title": "Systems/Software Engineer - Interface Development",
    "url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Systems-Software-Engineer---Interface-Development_335775",
    "via_simplify": true,
@@ -200853,7 +201272,7 @@
   "workday:freight:RC6650": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1796842544.8534858,
    "company": "FedEx Freight",
    "first_seen": 1796349355.3491848,
    "loc_tier": "remote_us",
@@ -200879,7 +201298,7 @@
    "salary": "",
    "score": 79,
    "sponsorship": "Other",
-   "status": "open",
+   "status": "closed",
    "title": "Full Stack Developer 1",
    "url": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFGOCorporate-Headquarters/Full-Stack-Developer-I_RC6650",
    "via_simplify": true,
@@ -207332,7 +207751,7 @@
   "workday:intuitive:2627": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1796842544.8534858,
    "company": "Intuitive Research and Technology Corporation",
    "first_seen": 1796173085.9918509,
    "loc_tier": "us_grad",
@@ -207349,7 +207768,7 @@
    "salary": "",
    "score": 48,
    "sponsorship": "Other",
-   "status": "open",
+   "status": "closed",
    "title": "Entry Level Software Engineer",
    "url": "https://intuitive.wd1.myworkdayjobs.com/irtc_careers/job/Huntsville-AL/Entry-Level-Software-Engineer_2627-168",
    "via_simplify": true,
@@ -209904,7 +210323,7 @@
    "posted_at": 1796716800.0,
    "priority": false,
    "salary": "",
-   "score": 44,
+   "score": 45,
    "sponsorship": "",
    "status": "open",
    "title": "Financial Analyst",
