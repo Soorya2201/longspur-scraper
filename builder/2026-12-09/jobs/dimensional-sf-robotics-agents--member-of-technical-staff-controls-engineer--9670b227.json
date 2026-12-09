@@ -1,0 +1,83 @@
+{
+ "job_id": "dimensional-sf-robotics-agents--member-of-technical-staff-controls-engineer--9670b227",
+ "date_folder": "2026-12-09",
+ "key": "ashby:3237aab0-14eb-4d79-8f61-c355b5a866a5",
+ "company": "Dimensional (SF robotics/agents startup)",
+ "title": "Member of Technical Staff, Controls Engineer",
+ "url": "https://jobs.ashbyhq.com/dimensional/3237aab0-14eb-4d79-8f61-c355b5a866a5",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "algorithms",
+  "c++",
+  "debugging",
+  "embedded",
+  "perception",
+  "python",
+  "robotics",
+  "rust",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-09T20:55:50Z",
+ "first_seen": "2026-12-09T22:57:39Z",
+ "job_description": "About Dimensional\n\nDimensional is building the foundation for physical intelligence in general-purpose robotics. We develop a unified framework that enables robots to perceive, reason, learn, and act across diverse real-world environments and embodiments. Dimensional’s mission is to make physical intelligence programmable, scalable, and accessible -- accelerating the development of generalist robots that can adapt, learn, and perform reliably in the real world.\n\nOur platform sits between robot hardware and AI models, providing a modular, composable architecture for training and deploying robotic intelligence at scale. By abstracting hardware differences and standardizing core capabilities—such as perception, spatial understanding, decision-making, and control—Dimensional allows developers and partners to build, transfer, and operate robotic skills efficiently across platforms.\n\n\n\nAs a Controls Engineer, you will design and build the controls layer for system0 and system1 level control laws, real-time loops, simulations, and actuator/sensor subsystems that make robots stable and reliable.\n\nThey work closely with research, hardware, and operations to debug complex system behaviors and ensure learning-based systems operate under strict real-time constraints in unpredictable environments.\n\nRole\n\n - Design & implement control algorithms: PID, LQR, MPC, inverse dynamics, and feedforward controllers.\n\n - Build & validate models: Create and refine physical and inverse dynamics models for simulation and control design.\n\n - Develop real-time loops: Write and optimize runtime control loops, including CNN-driven control.\n\n - Own robotic bring-up: Integrate and tune arms, mobile bases, teleop systems, and full-body platforms.\n\n - Debug complex system behaviors: Diagnose and resolve hardware/software/runtime issues using first-principles reasoning.\n\n - Build sensor/actuator subsystems: Work with embedded systems, drivers, and communication protocols (CAN, SPI, I2C, Ethernet).\n\n - Partner cross-functionally: Work with researchers, platform engineers, and operators to ensure stable, predictable real-world behavior.\n\n - Support R&D: Prototype configurations, collect structured datasets, and iterate directly with researchers.\n\nRequirements\n\n - Deep understanding of model-based control algorithms and inverse dynamics\n\n - Ability to validate control approaches in simulation and translate them to real hardware\n\n - Proficiency in Python and C++ and RUST, including firmware-adjacent development\n\n - Skill in writing and tuning real-time control loops\n\n - Hands-on capability to debug electromechanical systems end-to-end\n\n - Familiarity with embedded communication protocols (CAN, SPI, I2C, Ethernet)\n\n - Clear communication with researchers, hardware teams, and operators\n\n - A structured, collaborative approach to solving complex system issues\n\n\n\nBonus Points \n\n - Background in manipulation or mobile robotic platforms\n\n - Exposure to robot learning or integrating learned policies into control stacks\n\n - Ability to design or refine custom actuator or sensor hardware",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/dimensional/3237aab0-14eb-4d79-8f61-c355b5a866a5/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-09T22:58:23Z"
+ },
+ "output_resume": "builder/2026-12-09/resumes/dimensional-sf-robotics-agents--member-of-technical-staff-controls-engineer--9670b227.docx",
+ "output_status": "builder/2026-12-09/status/dimensional-sf-robotics-agents--member-of-technical-staff-controls-engineer--9670b227.json",
+ "output_answers": "builder/2026-12-09/answers/dimensional-sf-robotics-agents--member-of-technical-staff-controls-engineer--9670b227.json",
+ "output_cover_letter": "builder/2026-12-09/cover_letters/dimensional-sf-robotics-agents--member-of-technical-staff-controls-engineer--9670b227.docx",
+ "job_link": "https://jobs.ashbyhq.com/dimensional/3237aab0-14eb-4d79-8f61-c355b5a866a5",
+ "apply_link": "https://jobs.ashbyhq.com/dimensional/3237aab0-14eb-4d79-8f61-c355b5a866a5/application",
+ "company_size": "small",
+ "company_size_basis": "15 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (15 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

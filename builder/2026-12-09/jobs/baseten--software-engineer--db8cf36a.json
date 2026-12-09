@@ -1,0 +1,158 @@
+{
+ "job_id": "baseten--software-engineer--db8cf36a",
+ "date_folder": "2026-12-09",
+ "key": "ashby:0c0cc8aa-5fb2-448b-b520-694c34e3efb7",
+ "company": "Baseten",
+ "title": "Software Engineer",
+ "url": "https://jobs.ashbyhq.com/baseten/0c0cc8aa-5fb2-448b-b520-694c34e3efb7",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 77,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "- Engineering, Mathematics or a related field and one year of experience working as a Software Engineer, ML Engineer, Software D",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "cuda",
+  "debugging",
+  "inference optimization",
+  "llm",
+  "machine learning",
+  "optimization",
+  "pytorch",
+  "vllm"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [],
+ "salary": "$200K – $400K",
+ "posted_at": "2026-12-09T22:10:16Z",
+ "first_seen": "2026-12-09T22:57:39Z",
+ "job_description": "ABOUT BASETEN\n\nBaseten brings inference, training, and execution together on one platform, helping companies build and scale AI in production with the performance, reliability, and control they need to own their intelligence. With 99.99% uptime and safety built in — from controls designed to protect data and secure workloads to setting boundaries for agents — Baseten powers the fastest growing companies in the world including Canva, Cognition, Coinbase, Datadog, and HubSpot. Founded in 2019 and based in San Francisco, Baseten is valued at $30 billion and has raised https://www.baseten.co/blog/announcing-our-series-g/ more than $5 billion from leading investors.\n\nResponsibilities\n\nDesign, development and implement software and ML models and systems. Duties may include: Implement, refine, and productionize cutting-edge techniques (quantization, speculative decoding, kv cache reuse, chunked prefill and LoRA) for ML model inference and infrastructure. Deep dive into underlying codebases of TensorRT, PyTorch, TensorRT-LLM, vllm,sglang, CUDA, and other libraries to debug machine learning (ML) performance issues. Apply and scale optimization techniques across a wide range of ML models, particularly large language models. Collaborate with a diverse team to design and implement innovative solutions. Own projects from idea to production. May telecommute Part-Time.\n\n\n\nRequirements\n\n - Bachelor’s degree or foreign equivalent degree in Computer Science, Computer\n\n - Engineering, Mathematics or a related field and one year of experience working as a Software Engineer, ML Engineer, Software Developer or a related occupation.\n\nBENEFITS\n\n - Competitive salary and meaningful equity\n\n - Private medical insurance for you and your dependents\n\n - Workplace pension\n\n - Enhanced maternity, paternity, and shared parental leave\n\nApply now to embark on a rewarding journey in shaping the future of AI! If you are a motivated individual with a passion for machine learning and a desire to be part of a collaborative and forward-thinking team, we would love to hear from you.\n\nAt Baseten, we are committed to fostering a diverse and inclusive workplace. We welcome applications from everyone and do not discriminate on the basis of age, disability, gender reassignment, marriage or civil partnership, pregnancy or maternity, race, religion or belief, sex, or sexual orientation. If you need any adjustments during the application or interview process, please let us know.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/baseten/0c0cc8aa-5fb2-448b-b520-694c34e3efb7/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Company",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "We are currently  prioritizing hiring in our office hubs. Please select which office location you would be able to commit to working out of 3+ days per week based on your current location.",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "San Francisco",
+     "New York",
+     "Seattle/Bellevue",
+     "Montreal",
+     "Toronto",
+     "Other - I would be willing to relocate",
+     "Other - Remote",
+     ""
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Current Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you have the legal right to work from that location?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now, or in the future, require employment-based visa sponsorship to work in that location?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work at Baseten?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-09T22:58:22Z"
+ },
+ "output_resume": "builder/2026-12-09/resumes/baseten--software-engineer--db8cf36a.docx",
+ "output_status": "builder/2026-12-09/status/baseten--software-engineer--db8cf36a.json",
+ "output_answers": "builder/2026-12-09/answers/baseten--software-engineer--db8cf36a.json",
+ "output_cover_letter": "builder/2026-12-09/cover_letters/baseten--software-engineer--db8cf36a.docx",
+ "job_link": "https://jobs.ashbyhq.com/baseten/0c0cc8aa-5fb2-448b-b520-694c34e3efb7",
+ "apply_link": "https://jobs.ashbyhq.com/baseten/0c0cc8aa-5fb2-448b-b520-694c34e3efb7/application",
+ "company_size": "mid",
+ "company_size_basis": "115 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (115 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] We are currently  prioritizing hiring in our office hubs. Please select which office location you would be able to commit to working out of 3+ days per week based on your current location.  (options: San Francisco | New York | Seattle/Bellevue | Montreal | Toronto | Other - I would be willing to relocate | Other - Remote)",
+  "[ANSWER, required] Do you have the legal right to work from that location?",
+  "[ANSWER, required] Will you now, or in the future, require employment-based visa sponsorship to work in that location?",
+  "[ANSWER, required] Why do you want to work at Baseten?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, required] Current Company",
+  "[PROFILE, required] Current Location"
+ ]
+}
