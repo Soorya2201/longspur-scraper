@@ -1,0 +1,185 @@
+{
+ "job_id": "snowflake--analytics-engineer--b64d55ae",
+ "date_folder": "2026-12-08",
+ "key": "ashby:aed3879e-4337-469d-ae9a-97c9fd308f9a",
+ "company": "Snowflake",
+ "title": "Analytics Engineer",
+ "url": "https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 77,
+ "priority_company": true,
+ "locations": [
+  "US-CA-Dublin",
+  "Dublin, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "agents",
+  "airflow",
+  "algorithms",
+  "git",
+  "machine learning",
+  "python",
+  "security",
+  "snowflake",
+  "sql",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [
+  "dbt"
+ ],
+ "warnings": [],
+ "salary": "$157K – $236K",
+ "posted_at": "2026-12-09T00:59:46Z",
+ "first_seen": "2026-12-09T02:03:42Z",
+ "job_description": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individuals who thrive in dynamic and fast-moving environments and move with an experimental mindset — who rapidly test emerging capabilities to discover simpler, more powerful ways to deliver results. At Snowflake, your role isn't just to execute a function, but to help redefine the future of how work gets done.\n\nAS An Analytics Engineer (MULTIPLE POSITIONS AVAILABLE) AT SNOWFLAKE, YOU WILL:\n\nDesigning, building, and owning the core data models and key infrastructure to manage data and usage across the Snowflake account with an emphasis on Security. Designing and implementing a data quality monitoring system which includes source-to-target data validations and anomaly detection. Collaborating closely with Security, Engineering, Product Management, IT, Finance, and Compliance to inform product decision-making with data and to identify opportunities for system improvements. Collaborating with Security, Engineering, IT, and Compliance teams to meet data governance requirements. Building dashboards to help IT Leadership monitor performance and availability of Snowflake’s proprietary systems. Answering questions from the executive team for board reporting, publications, and industry reports. Work on advanced data engineering of healthcare, sales, go-to-market (GTM) and finance data systems and cybersecurity innovations, with a focus on optimizing data driven decision making in these critical sectors. Leverage the data driven technologies provided by Snowflake in its cloud data platform, Apache Airflow, the Data Build Tool (DBT), and advanced AI/ML algorithms to design and implement scalable data solutions to enable real time analysis, predictive modeling, financial forecasting for Snowflake, Inc. Telecommuting permitted.\n\n\n\nMinimum Requirements for Position:\n\nMaster's degree or foreign equivalent in Computer Science, Engineering (Any), Information Technology, Mathematics, Physics, or related field.\n\nEducation or experience must include:\n\n - SQL Proficiency\n\n - Python Proficiency\n\n - Cloud Data Warehouse Experience (e.g. Snowflake)\n\n - dbt proficiency\n\n - Source Control (e.g. Github)\n\n - Orchestration (e.g. Airflow, CRON)\n\n - GTM Domain Knowledge\n\nSnowflake is growing fast, and we’re scaling our team to help enable and accelerate our growth. We are looking for people who share our values, challenge ordinary thinking, and push the pace of innovation while building a future for themselves and Snowflake.\n\nHow do you want to make your impact?\n\nFor jobs located in the United States, please visit the job posting on the Snowflake Careers Site for salary and benefits information: careers.snowflake.com http://careers.snowflake.com",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "In office attendance is an essential function for this role and necessary to enable effective teamwork and collaboration. Do you currently reside within commuting distance or are you open to relocation to the local Snowflake office(s) designated in this post?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Additional Attachments",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Where have you most recently worked?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you worked at Snowflake in the past in a Full-time, Part-time, contractor or Intern capacity?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "For Snowflake to anticipate possible immigration timelines and obligations, could you confirm you are currently authorized to work in the country to which you are applying?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you require company sponsorship now or in the future to maintain or extend your current work authorization status?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "A “U.S. person” is a citizen, legal permanent resident, or legal temporary resident (i.e., a refugee or asylee) of the United States. Which of the following best describes your “U.S. person” status?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I am a U.S. person",
+     "I am a citizen of Cuba, Iran, North Korea, or Syria AND I am NOT a U.S. person",
+     "None of the above; I am a citizen of a different country"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Due to SEC auditor independence requirements, please let us know whether you have previously worked at, or if currently working at PricewaterhouseCoopers (PwC), who is our independent auditor.",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes - I have previously worked at, or is currently working at PwC",
+     "No - I have never been employed by PwC"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you ever been directly employed by (1) any government or military entity, state-owned enterprise, or publicly-funded institution, or (2) a government contractor in a role that recommended Snowflake as part of Government procurement?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "In any materials you submit, you may redact or remove age-identifying information such as age, date of birth, or dates of school attendance or graduation. You will not be penalized for redacting or removing this information.",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "I Acknowledge"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Snowflake will process your personal information in accordance with the Snowflake Candidate Privacy Notice.",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "I have read and agree to the Snowflake Candidate Privacy Notice."
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 11,
+  "fetched_at": "2026-12-09T02:04:55Z"
+ },
+ "output_resume": "builder/2026-12-08/resumes/snowflake--analytics-engineer--b64d55ae.docx",
+ "output_status": "builder/2026-12-08/status/snowflake--analytics-engineer--b64d55ae.json",
+ "output_answers": "builder/2026-12-08/answers/snowflake--analytics-engineer--b64d55ae.json",
+ "output_cover_letter": "builder/2026-12-08/cover_letters/snowflake--analytics-engineer--b64d55ae.docx",
+ "job_link": "https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a",
+ "apply_link": "https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a/application",
+ "company_size": "large",
+ "company_size_basis": "415 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (415 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] In office attendance is an essential function for this role and necessary to enable effective teamwork and collaboration. Do you currently reside within commuting distance or are you open to relocation to the local Snowflake office(s) designated in this post?",
+  "[ANSWER, optional] Additional Attachments",
+  "[ANSWER, required] Where have you most recently worked?",
+  "[ANSWER, required] Have you worked at Snowflake in the past in a Full-time, Part-time, contractor or Intern capacity?",
+  "[ANSWER, required] For Snowflake to anticipate possible immigration timelines and obligations, could you confirm you are currently authorized to work in the country to which you are applying?",
+  "[ANSWER, required] Will you require company sponsorship now or in the future to maintain or extend your current work authorization status?",
+  "[ANSWER, required] A “U.S. person” is a citizen, legal permanent resident, or legal temporary resident (i.e., a refugee or asylee) of the United States. Which of the following best describes your “U.S. person” status?  (options: I am a U.S. person | I am a citizen of Cuba, Iran, North Korea, or Syria AND I am NOT a U.S. person | None of the above; I am a citizen of a different country)",
+  "[ANSWER, required] Due to SEC auditor independence requirements, please let us know whether you have previously worked at, or if currently working at PricewaterhouseCoopers (PwC), who is our independent auditor.  (options: Yes - I have previously worked at, or is currently working at PwC | No - I have never been employed by PwC)",
+  "[ANSWER, required] Have you ever been directly employed by (1) any government or military entity, state-owned enterprise, or publicly-funded institution, or (2) a government contractor in a role that recommended Snowflake as part of Government procurement?",
+  "[ANSWER, required] In any materials you submit, you may redact or remove age-identifying information such as age, date of birth, or dates of school attendance or graduation. You will not be penalized for redacting or removing this information.  (options: I Acknowledge)",
+  "[ANSWER, required] Snowflake will process your personal information in accordance with the Snowflake Candidate Privacy Notice.  (options: I have read and agree to the Snowflake Candidate Privacy Notice.)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}
