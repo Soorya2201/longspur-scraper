@@ -1,0 +1,195 @@
+{
+ "job_id": "zoox--software-systems-engineer-software-health-and-comp--662b6e67",
+ "date_folder": "2026-12-10",
+ "key": "lever:a1ae2adb-7f66-44fd-b72a-08ae1fa2cbe3",
+ "company": "Zoox",
+ "title": "Software Systems Engineer - Software Health and Complexity",
+ "url": "https://jobs.lever.co/zoox/a1ae2adb-7f66-44fd-b72a-08ae1fa2cbe3",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": true,
+ "locations": [
+  "Foster City, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "ering, robotics, aerospace, or related fields and 1+ year of experience.",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "agents",
+  "c++",
+  "embedded",
+  "evaluation",
+  "fine-tuning",
+  "llm",
+  "machine learning",
+  "object-oriented design",
+  "python",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$175,004–$242,000",
+ "posted_at": "2026-12-10T20:16:25Z",
+ "first_seen": "2026-12-10T22:09:46Z",
+ "job_description": "The Software Health and Complexity (SWHC) team, part of Software Systems Engineering, is responsible for defining SW development processes and ensuring that all safety-critical software meets a high safety bar for production vehicles.\nIn this role, you will design and implement methodologies, tools, and processes for safety-critical software that will revolutionize transportation in the 21st century. Borrowing principles from avionics, automotive, and other safety-critical industries, you will work with software engineers throughout the Zoox software org, ranging from state-of-the-art AI Autonomy software, all the way to highly-critical RTOS and middleware components. You will use LLMs to scale formal methods across the software org, and use formal methods to check the output of LLMs.\n\nIn this role, you will: \n•\n\nDevelop and employ formal languages and models to describe intended software/system behaviors.\n\n•\n\nBuild tools that check LLM output with formal tools such as model checkers, SMT solvers, and static analyzers. Define and enforce guardrails for AI coding agents: tool-call policies, permission scopes, and hooks that keep agents from changing safety artifacts such as ASIL allocations, requirement links, frozen tests, CI gates, and ownership and approval rules.\n\n•\n\nMeasure the correctness and completeness of LLM-generated specs, code, reviews, and findings; run evals and audits of agent behavior, and report the error rates. Define the criteria that let AI-developed code earn more autonomy by risk tier, and the triggers that return it to human review.\n\n•\n\nIntegrate analysis and verification, including LLM-assisted analysis, into existing processes, workflows, tools, and other infrastructure.\n\n•\n\nLead various systems engineering activities that are essential for a successful launch of safety-critical software on a self-driving vehicle.\nQualifications:\n•\n\nAdvanced degree (MS or PhD) in computer science, electrical engineering, robotics, aerospace, or related fields and 1+ year of experience.\n\n•\n\nStrong problem-solving, leadership, and mentoring skills in a fast-paced, safety-focused environment.\n\n•\n\nStrong formal methods background with good understanding of logic, formal languages, automata theory, and model checking.\n\n•\n\nHands-on experience with LLMs and coding agents, such as prompting, agents, tool use, hooks and skills, MCP, fine-tuning, or evaluation.\n\n•\n\nStrong programming skills in Python and C++ in real-time safety-critical applications and programming language fundamentals, object-oriented programming, memory management, performance, etc.\nBonus Qualifications:\n•\n\nBuilt AI governance or assurance systems, such as policy-as-code for agent actions (Cedar, OPA), agent eval/red-teaming harnesses (Inspect, Promptfoo), trace auditing, or quality gates for AI-generated code. Familiar with AI governance frameworks (ISO/PAS 8800, ISO/IEC 42001, NIST AI RMF, EU AI Act) and software tool qualification (ISO 26262-8, DO-330).\n\n•\n\nContributed to formal methods research and/or implementations, with publications at venues such as CAV, TACAS, FMCAD, PLDI, POPL, OOPSLA, ICSE, FSE, NeurIPS, ICLR, or ICML, in either direction:\n\n•\n\nLLMs that make formal methods easier to apply, such as spec synthesis, autoformalization, proof generation, or invariant inference.\n\n•\n\nFormal methods that make LLM output correct or safe, such as solver-backed answer validation, constrained decoding, verified code generation (Dafny, Lean, Verus), or guardrails for LLM agents.\n\n•\n\nShipped software products to market in production automobiles, aircraft, spacecraft, or other systems that require safety-critical software in embedded hardware. Eg. experience with standards such as DO178, ISO26262, SPICE or ASPICE, ISO12207, IEC61508, EN50128, etc.\nAbout Zoox\nZoox is developing the first ground-up, fully autonomous vehicle fleet and the supporting ecosystem required to bring this technology to market. Sitting at the intersection of robotics, machine learning, and design, Zoox aims to provide the next generation of mobility-as-a-service in urban environments. We’re looking for top talent that shares our passion and wants to be part of a fast-moving and highly execution-oriented team.\n\nFollow us on LinkedIn\n\nAccommodations\nIf you need an accommodation to participate in the application or interview process please reach out to accommodations@zoox.com or your assigned recruiter.\n\nA Final Note:\nYou do not need to match every listed expectation to apply for this position. Here at Zoox, we know that diverse perspectives foster the innovation we need to be successful, and we are committed to building a team that encompasses a variety of backgrounds, experiences, and skills.\n",
+ "application": {
+  "status": "ok",
+  "source": "lever",
+  "apply_url": "https://jobs.lever.co/zoox/a1ae2adb-7f66-44fd-b72a-08ae1fa2cbe3/apply",
+  "questions": [
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "file",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Full name",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Pronouns",
+    "required": false,
+    "type": "checkbox",
+    "options": [
+     "He/him",
+     "She/her",
+     "They/them",
+     "Xe/xem",
+     "Ze/hir",
+     "Ey/em",
+     "Hir/hir",
+     "Fae/faer",
+     "Hu/hu",
+     "Use name only",
+     "Custom"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current location",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current company",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Other website",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your preferred first name and last name? If your legal first and last name is your preferred name, you do not need to respond.",
+    "required": false,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Export Control and Compliance: For the sole purpose of determining export licensing requirements, please list any countries of which you are a citizen or legal permanent resident, and when you obtained such status.",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Sponsorship: Do you require sponsorship, or will you require sponsorship in the future for employment authorization in the United States?",
+    "required": true,
+    "type": "select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": true,
+    "type": "checkbox",
+    "options": [
+     "Zoox Ads / Social Media",
+     "LinkedIn",
+     "Event, Media Interview, or other PR",
+     "Recruiter Outreach",
+     "Employee Referral",
+     "CVPR Conference",
+     "SHPE Conference",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you attended an on-campus or virtual event, which did you attend?",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-12-10T22:11:00Z"
+ },
+ "output_resume": "builder/2026-12-10/resumes/zoox--software-systems-engineer-software-health-and-comp--662b6e67.docx",
+ "output_status": "builder/2026-12-10/status/zoox--software-systems-engineer-software-health-and-comp--662b6e67.json",
+ "output_answers": "builder/2026-12-10/answers/zoox--software-systems-engineer-software-health-and-comp--662b6e67.json",
+ "output_cover_letter": "builder/2026-12-10/cover_letters/zoox--software-systems-engineer-software-health-and-comp--662b6e67.docx",
+ "job_link": "https://jobs.lever.co/zoox/a1ae2adb-7f66-44fd-b72a-08ae1fa2cbe3",
+ "apply_link": "https://jobs.lever.co/zoox/a1ae2adb-7f66-44fd-b72a-08ae1fa2cbe3/apply",
+ "company_size": "large",
+ "company_size_basis": "253 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (253 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Pronouns  (options: He/him | She/her | They/them | Xe/xem | Ze/hir | Ey/em | Hir/hir | Fae/faer | Hu/hu | Use name only | Custom)",
+  "[ANSWER, optional] Other website",
+  "[ANSWER, optional] What is your preferred first name and last name? If your legal first and last name is your preferred name, you do not need to respond.",
+  "[ANSWER, required] Export Control and Compliance: For the sole purpose of determining export licensing requirements, please list any countries of which you are a citizen or legal permanent resident, and when you obtained such status.",
+  "[ANSWER, required] Sponsorship: Do you require sponsorship, or will you require sponsorship in the future for employment authorization in the United States?  (options: Yes | No)",
+  "[ANSWER, required] How did you hear about us?  (options: Zoox Ads / Social Media | LinkedIn | Event, Media Interview, or other PR | Recruiter Outreach | Employee Referral | CVPR Conference | SHPE Conference | Other)",
+  "[ANSWER, optional] If you attended an on-campus or virtual event, which did you attend?",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] Full name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, optional] Current location",
+  "[PROFILE, optional] Current company",
+  "[PROFILE, optional] LinkedIn URL"
+ ]
+}
