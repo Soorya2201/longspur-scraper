@@ -1,0 +1,56 @@
+{
+ "job_id": "rhoda-ai--research-member-of-technical-staff-data-evaluation--c0a76976",
+ "date_folder": "older",
+ "key": "ashby:56f6d647-0867-485b-ab0d-2f30c8aedffa",
+ "company": "Rhoda AI",
+ "title": "Research Member of Technical Staff - Data & Evaluation",
+ "url": "https://jobs.ashbyhq.com/rhoda-ai/56f6d647-0867-485b-ab0d-2f30c8aedffa",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 84,
+ "priority_company": false,
+ "locations": [
+  "Sunnyvale, CA",
+  "Sunnyvale, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "computer vision",
+  "data pipelines",
+  "evaluation",
+  "machine learning",
+  "robotics",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "$200K – $300K • Offers Equity",
+ "posted_at": "2026-05-27T07:15:13Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "At Rhoda AI, we’re building the next generation of generalist intelligent robots. We own the full robotics stack from high-performance hardware and robot systems to the infrastructure and state-of-the-art foundation world models that control our robots. Our robots are designed to be generalists capable of operating in complex, real-world environments and handling long-tail edge cases, made possible by our cutting edge research and end-to-end system design. We've raised over $450M and are investing aggressively in model research, infrastructure, hardware development, and manufacturing scale-up to make generalist robotics a reality.\n\nWe're looking for Research Scientists and Research Engineers to build the data and evaluation foundations for our video action model. This team owns web-scale video data curation, annotation pipelines, and evaluation methodology — directly determining the quality of the video pretraining distribution and how clearly we can measure model progress. We hire across levels — from MTS-Staff\n\nWhat You'll Do\n\n - Design and implement scalable curation pipelines for web-scale video pretraining data: ingestion, deduplication, quality filtering, and content classification across internet-scale video corpora\n\n - Develop video-specific annotation frameworks and quality filters — motion quality, scene diversity, action content, temporal coherence — to improve pretraining signal\n\n - Build evaluation frameworks and benchmarks to measure causal video model capabilities: prediction quality, temporal coherence, long-horizon rollout fidelity, and downstream robot task performance\n\n - Research and implement data selection, mixing, and weighting strategies that improve video generation quality and transfer to robotic control\n\n - Deploy and scale vision-language models (VLMs) and video understanding models for automated annotation, filtering, and content scoring at web scale\n\n - Collaborate closely with pre-training and post-training teams to ensure data quality and evaluation methodology drive research decisions\n\n - Track model capability trends across training runs, catching regressions and surfacing improvements early\n\nWhat We're Looking For\n\n - Strong understanding of data-centric ML and how web video data quality affects large generative model performance\n\n - Experience building large-scale video data pipelines: ingestion, filtering, deduplication, and quality scoring\n\n - Familiarity with video-specific data characteristics: temporal structure, motion quality, scene diversity, and action content\n\n - Solid ML fundamentals with hands-on experience training or evaluating large generative models\n\n - Ability to design evaluations for video generation models that are diagnostic, reproducible, and actionable\n\n - Staff-level candidates are expected to define technical direction and drive research strategy independently; senior/MTS candidates execute complex projects with strong fundamentals and growing scope\n\nNice to Have (But Not Required)\n\n - PhD or strong research background in ML, computer vision, or a related field\n\n - Experience with large-scale web video dataset curation (e.g., WebVid, HowTo100M, Ego4D, or similar)\n\n - Familiarity with video generation quality metrics (FVD, perceptual quality, motion consistency)\n\n - Experience running VLM or CLIP-style inference at scale for automated video filtering and annotation\n\n - Prior work on evaluation methodology for video generation or world models\n\n - Understanding of how web video data properties connect to downstream robotic action prediction\n\n - Publication record at NeurIPS, ICML, ICLR, CVPR, or related venues\n\nWhy This Role\n\n - The video curation and evaluation rigor you build directly determines pretraining quality and research iteration speed for the entire team\n\n - Build the benchmark infrastructure that gives the team an honest signal of model progress toward real robot performance\n\n - High leverage: improvements to data quality compound across every training run\n\n - Work at the intersection of large-scale systems and generative model research with visibility across all model development",
+ "application": {
+  "status": "pending",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "application form not fetched yet"
+ },
+ "output_resume": "builder/older/resumes/rhoda-ai--research-member-of-technical-staff-data-evaluation--c0a76976.docx",
+ "output_status": "builder/older/status/rhoda-ai--research-member-of-technical-staff-data-evaluation--c0a76976.json",
+ "output_answers": "builder/older/answers/rhoda-ai--research-member-of-technical-staff-data-evaluation--c0a76976.json",
+ "output_cover_letter": "builder/older/cover_letters/rhoda-ai--research-member-of-technical-staff-data-evaluation--c0a76976.docx",
+ "job_link": "https://jobs.ashbyhq.com/rhoda-ai/56f6d647-0867-485b-ab0d-2f30c8aedffa",
+ "apply_link": "https://jobs.ashbyhq.com/rhoda-ai/56f6d647-0867-485b-ab0d-2f30c8aedffa",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not fetched yet; it will appear after the next scan."
+ ]
+}

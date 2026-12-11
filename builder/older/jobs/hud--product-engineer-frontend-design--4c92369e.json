@@ -1,0 +1,177 @@
+{
+ "job_id": "hud--product-engineer-frontend-design--4c92369e",
+ "date_folder": "older",
+ "key": "ashby:0b162d2d-1390-41b5-8202-40cbc1771f3d",
+ "company": "HUD",
+ "title": "Product Engineer, Frontend & Design",
+ "url": "https://jobs.ashbyhq.com/hud/0b162d2d-1390-41b5-8202-40cbc1771f3d",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California",
+  "Remote (North America)",
+  "Singapore",
+  "Remote (Asia)"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "backend",
+  "debugging",
+  "fastapi",
+  "frontend",
+  "javascript",
+  "next.js",
+  "python",
+  "react",
+  "rest apis",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$100K – $225K",
+ "posted_at": "2026-09-26T01:01:22Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT HUD\n\nHUD https://www.hud.ai/'s mission is to build reliable, fair and open infrastructure for AI data. We want data to be valuable for the people who create it and trustworthy for the labs that train on it. Our team is a quickly growing group of researchers, engineers and operators building the economy that shapes what AI will become. Backed by $16M from top VCs and YC (W25), our marketplace and platform are used by startups, Fortune 500 companies and frontier labs.\n\n\n\nABOUT THE ROLE\n\nHUD has two products. On the HUD Platform, AI teams build environments, run agents on tasks, and review traces with our QA agent. DataVendor is a marketplace where vendors sell training data, mostly codebases, to frontier AI labs. Both are full of interlinked concepts, and the job is to make them clear enough that people can act.\n\nYou'll join our product and design engineering team, working with our product lead, and own features end to end. You'll find the problem in real usage, design the flow directly in code, connect it to our APIs, and ship it. Most near-term work is on DataVendor.\n\n\n\nPROBLEMS YOU'LL WORK ON (AS AN EXAMPLE)\n\n - Make a long agent trace readable in seconds: turn a stream of tool calls, screenshots and scores into a view where the failing step is obvious.\n\n - Compare evaluation runs people actually trust: design the tables and diffs labs rely on when choosing which model to ship.\n\n - Shorten the path from sign-up to first successful run: find drop-offs with PostHog replays and funnels, fix them, and measure the result.\n\n - Make a two-sided data marketplace feel simple: make listing, estimation, offers and proposals clear for both vendors and buyers.\n\n - Grow the design system as you ship: feed every new surface back into shared primitives and patterns so the next one ships faster.\n\n\n\nWHAT YOU'LL DO\n\n - Ship features to production in Next.js 16, React 19, TypeScript, Tailwind v4, Motion, TanStack Query, Zustand, Clerk, Bun, and a Python/FastAPI backend. From interaction design to API integration, covering complex UX flows, empty, loading and error states.\n\n - Design in code. Product UI is built and refined in the browser. Our codebase and design-system pages are the source of truth, and Figma is for exploration and brand work.\n\n - Learn from real usage: watch PostHog session replays, ship behind feature flags, talk to users and our customer-facing team, then improve what you built.\n\n - Work across the API boundary with backend engineers: shape the data a screen needs, and make small changes to our Python services when a feature calls for it, with review.\n\n - Extend each product's design system (they are separate on purpose) and keep a high bar for motion, responsiveness, accessibility and copy.\n\n\nYOU MAY BE A GOOD FIT IF YOU\n\n - Have shipped and maintained a product that real people use, and can show what you changed after watching them use it.\n\n - Write production React and TypeScript, and can read, debug and review code yourself, including code your AI tools wrote.\n\n - Have strong interaction and visual judgment for complex, data-heavy tools.\n\n - Are comfortable enough across the stack to integrate REST APIs, reason about data models, and make modest backend changes.\n\n - Use AI coding agents (Claude Code, Cursor, Codex) every day.\n\n - Explain your decisions clearly to engineers, product owners and founders on fast-paced live calls.\n\nStrong candidates may also have: built developer tools, marketplaces or data-heavy products; worked with AI agents, evaluations or training data; built component libraries or design systems in code; worked at an early-stage startup.\n\n\n\nHOW TO APPLY AND WHAT TO EXPECT\n\nSend a portfolio or links to shipped work; live products beat Figma screens. In the first call you'll walk through one thing you shipped: what you personally did, how you learned from users, and what happened after launch. Then a founder interview, then a paid three-day remote work trial in our codebase. The role is full-time with an immediate start.\n\n\n\nTEAM & COMPANY DETAILS\n\n - Team Size: ~25 people currently, mostly full-time in-person, but some remote.\n\n - Our team: Our team brings together five International Olympiad medalists across IOI, ILO and IPhO, researchers published at NeurIPS and ICLR, and engineers and researchers from Google DeepMind, Amazon, AWS, Meta, Qwen, GLM, and Mercor. It also includes operators from BCG and Uber, the first security hire at one of the largest crypto exchanges, serial AI startup founders, former quant researchers, artists and the former #1 ranked Catan player in the world.\n\n - Company stage: We have 8 figures in funding and are scaling profitably and quickly to meet very strong demand.\n\n\nLOGISTICS\n\n - Employment: Full-time.\n\n - Location: We have offices in San Francisco or Singapore but are open to remote candidates who can work hours that 70-80% overlap with either San Francisco or Singapore time zones.\n\n - Visa Sponsorship: We provide support for relocation and visas for strong full-time candidates to the US or Singapore.\n\n - Timeline: Applications are rolling. The process is 2 technical interviews and a 2-3 day work trial.\n\n\nWHAT WE OFFER\n\n - Competitive compensation\n\n - 100% covered top-of-the-line medical, dental, vision, and life insurance (US and Singapore employees)\n\n - Lunch and dinner for in-office employees\n\n - Company-wide holiday break (Christmas Eve to New Year’s Day) on top of PTO and paid holidays\n\n - 401k with a 4% match\n\n - Other perks including an Equinox membership and commuter benefits (US employees) and a health/wellness stipend (Singapore employees)\n\n - Unlimited* access to tokens for ChatGPT, Claude Code, Cursor, etc. By unlimited, we mean no one on our token usage leaderboard has ever hit a limit. So we have no idea what the limit is.\n\n - Two top-floor offices in San Francisco’s Union Square and Singapore’s Raffles Place\n\n - Annual travel budget to visit either office\n\n\nCOMPENSATION\n\nActual offers are adjusted for experience and location, but our base salary bands are\n\n - San Francisco (and other major US cities): $130,000 - $225,000\n\n - Singapore: USD $100,000 - $170,000\n\n - Rest of world: USD $100,000 - $170,000\n\nDue to high volume, we may not actively respond to every application, but feel free to contact us at recruiting@hud.so or elsewhere if we missed your application!",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/hud/0b162d2d-1390-41b5-8202-40cbc1771f3d/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Personal website or portfolio of work",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why are you interested in working at HUD? (can be short)",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Briefly discuss one thing you'd like to work on in your first week or month at HUD.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you open to relocation for this role?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you require visa sponsorship to take this role?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When is the earliest you would want to start working with us?",
+    "required": false,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have any deadlines or timeline considerations we should be aware of?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you find us?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Additional Information",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 8,
+  "fetched_at": "2026-12-11T14:35:43Z"
+ },
+ "output_resume": "builder/older/resumes/hud--product-engineer-frontend-design--4c92369e.docx",
+ "output_status": "builder/older/status/hud--product-engineer-frontend-design--4c92369e.json",
+ "output_answers": "builder/older/answers/hud--product-engineer-frontend-design--4c92369e.json",
+ "output_cover_letter": "builder/older/cover_letters/hud--product-engineer-frontend-design--4c92369e.docx",
+ "job_link": "https://jobs.ashbyhq.com/hud/0b162d2d-1390-41b5-8202-40cbc1771f3d",
+ "apply_link": "https://jobs.ashbyhq.com/hud/0b162d2d-1390-41b5-8202-40cbc1771f3d/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Why are you interested in working at HUD? (can be short)",
+  "[ANSWER, required] Briefly discuss one thing you'd like to work on in your first week or month at HUD.",
+  "[ANSWER, required] Are you open to relocation for this role?",
+  "[ANSWER, required] Do you require visa sponsorship to take this role?",
+  "[ANSWER, optional] When is the earliest you would want to start working with us?",
+  "[ANSWER, optional] Do you have any deadlines or timeline considerations we should be aware of?",
+  "[ANSWER, required] How did you find us?",
+  "[ANSWER, optional] Additional Information",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Resume",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, required] Personal website or portfolio of work",
+  "[PROFILE, required] Location"
+ ]
+}

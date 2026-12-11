@@ -1,0 +1,124 @@
+{
+ "job_id": "roadrunner--security-engineer--75d43f04",
+ "date_folder": "2026-11-22",
+ "key": "ashby:d2e3ea5a-a4de-44df-813d-9d5b5039207f",
+ "company": "Roadrunner",
+ "title": "Security Engineer",
+ "url": "https://jobs.ashbyhq.com/Roadrunner/d2e3ea5a-a4de-44df-813d-9d5b5039207f",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 72,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "llm",
+  "python",
+  "security",
+  "snowflake"
+ ],
+ "jd_skills_missing_from_resume": [
+  "go"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-11-22T21:53:48Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT US\n\nAt Roadrunner, we’re replacing the broken CPQ software that Sales teams have complained about, worked around, and given up on for years. In its place, we’re building PQA (Prompt, Quote, Approve): an agentic platform designed for the enterprise, on a data model that reflects how pricing actually works. We’re looking for people who want to rebuild a category from the ground up.\n\nWe’re backed by Kleiner Perkins and Founders Fund, led by second-time founders with successful exits, and have assembled a team of engineers from Snowflake, Databricks, Citadel, Meta, Robinhood, Brex, and more. On the commercial side, we’re closing high six- and seven-figure deals with marquee enterprise customers like Asana, ZoomInfo, Klaviyo, and Chainguard. We have an incredible in-office culture in FiDi San Francisco, and we’re just getting started.\n\nWe’re hiring our first dedicated security engineer. Your job is to think like an attacker: find how someone would break into Roadrunner, show us, and work with engineering to close it. You’ll report directly to the CTO.\n\n\n\n\nWHAT YOU’LL DO\n\n - Attack us before anyone else does. Probe our app, cloud, identity, supply chain, and AI agents. Turn findings into clear risks, work with engineering on fixes, and grow this into a program of red-team exercises and pen tests.\n\n - Set our security direction. Track new vulnerabilities, attacks, and tooling, decide what matters for us, and shape where we invest. Share it in a weekly brief: what’s new, your take, where to invest, and next steps.\n\n - Answer the hard questions in customer security reviews. Our customers’ CISOs scrutinize us closely. You’ll bring the technical depth behind our answers, and build relationships across the security community.\n\nProblems you’ll work on in your first 90 days:\n\n - Simulate a compromised laptop and test how far an attacker could reach into AWS, production, and CI\n\n - Supply chain security across our Python and Go services\n\n - Verify tenant isolation holds against a determined attacker\n\n - Assess the blast radius of a compromised integration credential\n\n - Guardrails for AI coding agents working in our codebase\n\n\n\n\nWHAT YOU’LL BRING\n\n - A strong offensive security background: pen testing, red teaming, vulnerability research or exploit development\n\n - Senior or Staff-level security engineering experience, ideally at a SaaS company handling sensitive B2B data. Earlier in your career? We’ll still consider you if your track record stands out: published CVEs, recognized research, top CTF results or a real bug bounty history.\n\n - Hands-on experience in application, cloud (AWS), identity, or AI/LLM security\n\n - Adversarial thinking backed by strong engineering: you can chain small weaknesses into a real attack, write the proof of concept, and help ship the fix\n\n - Clear writing: your findings and weekly brief land with both engineers and leadership\n\n - You already follow new research, attacks, and incidents closely\n\n\nNICE TO HAVE\n\n - Experience as the first or an early security hire at a startup\n\n - Relationships in the security community (CISOs, researchers, conferences)\n\n - Interest in building and leading a security team over time\n\n\n\n\nWHAT WE OFFER\n\n - Medical, dental, and vision coverage for you and your family\n\n - Lunch and dinner, as well as snacks and coffee to keep you energized\n\n - Paid parental leave of 16 weeks for birthing parents and 10 weeks for non-birthing parents\n\n - 401(k) retirement plan\n\n - Take what you need vacation policy plus paid company holidays\n\n\n\n\nEQUAL OPPORTUNITY\n\nWe value our differences, and we encourage all to apply - especially those whose identities are traditionally underrepresented in tech organizations. We do not discriminate on the basis of race, religion, color, gender expression or identity, sexual orientation, ancestry, national origin, citizenship, age, marital status, veteran status, disability status, political belief, or any other characteristic protected by law. Roadrunner is an equal opportunity employer.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Roadrunner/d2e3ea5a-a4de-44df-813d-9d5b5039207f/application",
+  "questions": [
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Full Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "This role is based in San Francisco, CA. Are you located in the San Francisco Bay Area or willing to relocate?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-11T14:34:16Z"
+ },
+ "output_resume": "builder/2026-11-22/resumes/roadrunner--security-engineer--75d43f04.docx",
+ "output_status": "builder/2026-11-22/status/roadrunner--security-engineer--75d43f04.json",
+ "output_answers": "builder/2026-11-22/answers/roadrunner--security-engineer--75d43f04.json",
+ "output_cover_letter": "builder/2026-11-22/cover_letters/roadrunner--security-engineer--75d43f04.docx",
+ "job_link": "https://jobs.ashbyhq.com/Roadrunner/d2e3ea5a-a4de-44df-813d-9d5b5039207f",
+ "apply_link": "https://jobs.ashbyhq.com/Roadrunner/d2e3ea5a-a4de-44df-813d-9d5b5039207f/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] This role is based in San Francisco, CA. Are you located in the San Francisco Bay Area or willing to relocate?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you now or in the future require visa sponsorship to work in the United States?",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Full Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] LinkedIn Profile"
+ ]
+}

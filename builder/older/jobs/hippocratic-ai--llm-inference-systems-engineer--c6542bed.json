@@ -1,0 +1,63 @@
+{
+ "job_id": "hippocratic-ai--llm-inference-systems-engineer--c6542bed",
+ "date_folder": "older",
+ "key": "ashby:5f6ec723-fb80-4144-b1c1-3b63ea04f8a9",
+ "company": "Hippocratic AI",
+ "title": "LLM Inference Systems Engineer",
+ "url": "https://jobs.ashbyhq.com/Hippocratic%20AI/5f6ec723-fb80-4144-b1c1-3b63ea04f8a9",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "Menlo Park, CA",
+  "Menlo Park, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "c++",
+  "cuda",
+  "debugging",
+  "distributed systems",
+  "distributed training",
+  "evaluation",
+  "gpu",
+  "inference optimization",
+  "kubernetes",
+  "llm",
+  "machine learning",
+  "networking"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-07T18:34:09Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT THE ROLE\n\nWe’re seeking an inference systems engineer to build the distributed serving and high-performance networking layer behind our large language models. You will own the path from model server to GPU fabric: prefill/decode disaggregation, KV-cache transfer, multi-node execution, and the observability and benchmarks needed to make those systems reliable in production. This role sits in the Inference team within the company’s Model team and partners closely with Model, Infrastructure, and Application engineering.\n\n\nWHAT YOU’LL DO\n\n - Design, implement, and operate disaggregated LLM serving architectures, including independent prefill and decode pools, KV-cache transfer, routing, batching, and failure recovery.\n\n - Optimize multi-node inference across modern GPU systems using NVLink, NVSwitch, NVLS, InfiniBand, RoCEv2, GPUDirect RDMA, NCCL, UCX, and related communication paths.\n\n - Build and tune serving systems using SGLang, vLLM, NVIDIA Dynamo, TensorRT-LLM, or comparable frameworks.\n\n - Profile end-to-end performance across compute, memory, network, and storage; improve time to first token, inter-token latency, throughput, tail latency, and cost per token.\n\n - Develop repeatable benchmark and capacity-planning workflows across model architectures, GPU types, parallelism strategies, and concurrency levels.\n\n - Productionize serving on Kubernetes with health checks, autoscaling, safe rollouts, metrics, tracing, and actionable diagnostics.\n\n - Diagnose complex distributed failures such as collective timeouts, topology mismatches, packet loss, congestion, KV-transfer stalls, GPU OOMs, and uneven load.\n\n - Partner with model researchers and platform engineers to launch new models, serving features, and hardware generations safely.\n\n\nLOCATION REQUIREMENT\n\nWe believe the best ideas happen together. To support fast collaboration and a strong team culture, this role is expected to be in our Menlo Park office five days a week, unless otherwise specified.\n\n\nWHAT YOU BRING\n\n\nMUST-HAVE:\n\n - Production experience building or operating distributed systems, high-performance computing systems, or large-scale ML inference platforms.\n\n - Strong understanding of LLM inference, including tensor/pipeline/data parallelism, continuous batching, KV-cache management, and prefill/decode behavior.\n\n - Hands-on experience with GPU communication and networking technologies such as NCCL, NVLink/NVSwitch, InfiniBand, RoCE, RDMA, UCX, or equivalent systems.\n\n - Strong Python skills and working proficiency in C++ or another systems language.\n\n - Ability to profile and debug performance across application, runtime, kernel, network, and infrastructure layers.\n\n - Experience deploying production workloads on Kubernetes and operating them with clear reliability and observability standards.\n\n - Clear written and verbal communication across research, infrastructure, and product-facing teams.\n\n - Master's or PhD Required\n\n\nNICE-TO-HAVE:\n\n - Direct experience with disaggregated serving, KV-cache transfer, NVIDIA Dynamo/NIXL, SGLang, vLLM, or TensorRT-LLM.\n\n - Experience with NVLS, SHARP, GPUDirect RDMA, UCX, RDMA congestion control, or GPU-cluster topology optimization.\n\n - CUDA, Triton, custom kernel, or low-level GPU performance experience.\n\n - Experience with speculative decoding, multi-LoRA serving, quantization, or cache-aware routing.\n\n - Contributions to open-source inference, networking, or distributed-systems projects.\n\n - Experience benchmarking new GPU platforms and turning results into production architecture decisions.\n\n\n\n\nREFERENCES\n\n - Polaris: A Safety-focused LLM Constellation Architecture for Healthcare — https://arxiv.org/abs/2403.13313\n\n - Polaris 2 — https://www.hippocraticai.com/polaris2\n\n - Personalized Interactions — https://www.hippocraticai.com/personalized-interactions\n\n - Human Touch in AI — https://www.hippocraticai.com/the-human-touch-in-ai\n\n - Empathetic Intelligence — https://www.hippocraticai.com/empathetic-intelligence\n\n\nWHY JOIN HIPPOCRATIC AI\n\nReinvent healthcare with AI that puts safety first. We’re building the world’s first healthcare‑only, safety‑focused LLM — a breakthrough platform designed to transform patient outcomes at a global scale. This is category creation.\n\nWork with the people shaping the future. Hippocratic AI was co‑founded by CEO Munjal Shah and a team of physicians, hospital leaders, AI pioneers, and researchers from institutions like El Camino Health, Johns Hopkins, Washington University in St. Louis, Stanford, Google, Meta, Microsoft, and NVIDIA.\n\nBacked by the world’s leading healthcare and AI investors. We recently raised a $126M Series C at a $3.5B valuation, led by Avenir Growth, bringing total funding to $404M with participation from CapitalG, General Catalyst, a16z, Kleiner Perkins, Premji Invest, UHS, Cincinnati Children’s, WellSpan Health, John Doerr, Rick Klausner, and others.\n\nBuild alongside the best in healthcare and AI. Join experts who’ve spent their careers improving care, advancing science, and building world‑changing technologies — ensuring our platform is powerful, trusted, and truly transformative.\n\n\nEQUAL OPPORTUNITY\n\nHippocratic AI is an equal opportunity employer. We do not discriminate on the basis of race, color, religion, national origin, sex, age, disability, sexual orientation, gender identity or expression, genetic information, military or veteran status, or any other characteristic protected by applicable law. We are committed to building a team that reflects the patients we serve. We actively encourage applications from candidates of all backgrounds. If you require accommodations during the hiring process, please contact people@hippocraticai.com.\n\nPlease be aware of recruitment scams impersonating Hippocratic AI. All recruiting communication will come from @hippocraticai.com http://hippocraticai.com email addresses. We will never request payment or sensitive personal information during the hiring process.",
+ "application": {
+  "status": "unavailable",
+  "note": "Ashby returned no application form",
+  "questions": [],
+  "cover_letter": "unknown",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-11T14:35:29Z"
+ },
+ "output_resume": "builder/older/resumes/hippocratic-ai--llm-inference-systems-engineer--c6542bed.docx",
+ "output_status": "builder/older/status/hippocratic-ai--llm-inference-systems-engineer--c6542bed.json",
+ "output_answers": "builder/older/answers/hippocratic-ai--llm-inference-systems-engineer--c6542bed.json",
+ "output_cover_letter": "builder/older/cover_letters/hippocratic-ai--llm-inference-systems-engineer--c6542bed.docx",
+ "job_link": "https://jobs.ashbyhq.com/Hippocratic%20AI/5f6ec723-fb80-4144-b1c1-3b63ea04f8a9",
+ "apply_link": "https://jobs.ashbyhq.com/Hippocratic%20AI/5f6ec723-fb80-4144-b1c1-3b63ea04f8a9",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not available here (Ashby returned no application form). Open apply_link to see the questions."
+ ]
+}

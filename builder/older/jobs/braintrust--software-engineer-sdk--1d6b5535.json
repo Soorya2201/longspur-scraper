@@ -1,0 +1,143 @@
+{
+ "job_id": "braintrust--software-engineer-sdk--1d6b5535",
+ "date_folder": "older",
+ "key": "ashby:2a6c4ee9-063f-45d4-83ba-faf64b1f1a60",
+ "company": "Braintrust",
+ "title": "Software Engineer, SDK",
+ "url": "https://jobs.ashbyhq.com/Braintrust/2a6c4ee9-063f-45d4-83ba-faf64b1f1a60",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, California",
+  "Remote",
+  "New York City",
+  "Seattle"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "ci/cd",
+  "embedded",
+  "evaluation",
+  "javascript",
+  "llm",
+  "python",
+  "rest apis"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-10-08T14:48:56Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT THE COMPANY\n\nBraintrust is the agent observability platform. By actively applying intelligence to agent traces and automatically surfacing the most critical patterns, Braintrust gives teams the visibility to understand how agents behave in production and the tools to improve them.\n\nTeams at Notion, Stripe, Box, OpenAI, and Cloudflare use Braintrust to trace their agents, find the issues in their observability data, and run evals that tell them how to improve.\n\n\nABOUT THE ROLE\n\nWe’re hiring engineers to build the open-source libraries that customers use to observe, understand, and optimize how AI operates inside their production applications. These SDKs are a critical part of Braintrust’s platform. They power evaluation and observability pipelines across a wide range of environments, frameworks, and AI providers.\n\nThis role is ideal for engineers who are passionate about developer experience, API craftsmanship, and building fast, reliable, and idiomatic libraries. You’ll own the full SDK lifecycle: design, implementation, release, documentation, and community support. Your work will be embedded in thousands of applications and help define how AI is adopted and operationalized across industries.\n\n\n\n\nWHAT YOU’LL DO\n\n - Build elegant, idiomatic, and resilient SDKs that power Braintrust’s LLM evaluation and AI observability platform.\n\n - Ensure our libraries are easy to use, efficient to run, and a delight to work with, prioritizing developer experience and performance.\n\n - Integrate with major AI providers, frameworks, and platforms our customers rely on, such as OpenAI, Anthropic, and Gemini.\n\n - Build tools and automation to improve testing, profiling and simplify release workflows.\n\n - Collaborate closely with backend, platform, and product teams to ensure a cohesive and polished developer experience.\n\n - Be a great community ambassador: talk with our users, understand their issues, help them get their fixes merged and have deep empathy for our users.\n\n\n\n\nYOU MIGHT BE A FIT IF YOU:\n\n - Are customer-obsessed and passionate about solving real-world problems for developers.\n\n - Have deep expertise in either Javascript, Python, or Go, and understand what it takes to build fast, idiomatic, and reliable libraries in that ecosystem.\n\n - Are proficient with the tooling needed to build robust SDKs, such as testing frameworks, profilers, CI/CD pipelines, and packaging systems.\n\n - Care deeply about developer experience, from clean APIs and clear docs to thoughtful error handling and backward compatibility.\n\n - Know how to wrap, patch, or extend existing frameworks and SDKs to inject observability and control without breaking developer workflows.\n\n - Have experience maintaining or contributing to production-grade open-source libraries, ideally used across multiple environments.\n\n - Bonus: You’ve contributed to popular open source projects, led SDK adoption at your organization, are familiar with tracing and observability tools like OpenTelemetry, or worked on tools in the LLM/AI ecosystem.\n   \n\n#LI-DNI\n\n\nBENEFITS INCLUDE\n\n - Medical, dental, and vision insurance\n\n - Daily lunch, snacks, and beverages\n\n - Commuter benefits \n\n - Flexible time off\n\n - Competitive salary and equity\n\n - Wifi & cellphone stipend \n\n\nEQUAL OPPORTUNITY\n\nBraintrust is an equal opportunity employer. All applicants will be considered for employment without attention to race, color, religion, sex, sexual orientation, gender identity, national origin, veteran or disability status.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Braintrust/2a6c4ee9-063f-45d4-83ba-faf64b1f1a60/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please include links to your most significant open source project",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why Braintrust? (DO NOT use AI; 1-2 informal sentences is ideal)",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Additional Information",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-11T14:35:24Z"
+ },
+ "output_resume": "builder/older/resumes/braintrust--software-engineer-sdk--1d6b5535.docx",
+ "output_status": "builder/older/status/braintrust--software-engineer-sdk--1d6b5535.json",
+ "output_answers": "builder/older/answers/braintrust--software-engineer-sdk--1d6b5535.json",
+ "output_cover_letter": "builder/older/cover_letters/braintrust--software-engineer-sdk--1d6b5535.docx",
+ "job_link": "https://jobs.ashbyhq.com/Braintrust/2a6c4ee9-063f-45d4-83ba-faf64b1f1a60",
+ "apply_link": "https://jobs.ashbyhq.com/Braintrust/2a6c4ee9-063f-45d4-83ba-faf64b1f1a60/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, required] Please include links to your most significant open source project",
+  "[ANSWER, required] Why Braintrust? (DO NOT use AI; 1-2 informal sentences is ideal)",
+  "[ANSWER, optional] Additional Information",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn URL"
+ ]
+}

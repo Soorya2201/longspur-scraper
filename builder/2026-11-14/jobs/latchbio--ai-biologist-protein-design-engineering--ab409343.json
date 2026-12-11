@@ -1,0 +1,159 @@
+{
+ "job_id": "latchbio--ai-biologist-protein-design-engineering--ab409343",
+ "date_folder": "2026-11-14",
+ "key": "ashby:d0a50576-fab7-488c-8250-f533a5c37bc6",
+ "company": "LatchBio",
+ "title": "AI Biologist - Protein Design & Engineering",
+ "url": "https://jobs.ashbyhq.com/LatchBio/d0a50576-fab7-488c-8250-f533a5c37bc6",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 68,
+ "priority_company": false,
+ "locations": [
+  "San Francisco (preferred)",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "evaluation",
+  "machine learning",
+  "optimization",
+  "python",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$140K – $180K • Offers Equity • Uncapped OTE: double your output, double your pay. $10K sign-on if you start within 2 weeks of receiving your offer.",
+ "posted_at": "2026-11-14T09:20:36Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "Latch builds rigorous scientific benchmarks (benchmarks.bio http://benchmarks.bio) for AI agents across biology. We work with frontier labs and pharma to measure whether agents can handle real biological workflows: the messy, multi-layer reasoning that matters in the field.\n\n \n\nWe're seeking an AI Biologist to join our Protein Design & Engineering team, working at the frontier of what artificial intelligence can achieve in biology.\n\n \n\n\nABOUT THE ROLE\n\nAI agents can now run the full protein design toolkit: generate backbones, design sequences, predict complexes, score interfaces and propose mutations. The open question is whether they make good decisions with it. We are building benchmarks that test exactly that, from designing a new binder from scratch to improving an existing one toward a measured function.\n\n \n\nYou will work across three connected areas:\n\n \n\n - De novo design. Given a target and a goal, can an agent design, filter and choose candidates that actually work? Tasks test the decisions that separate a real hit from a confident-looking failure: which design tool to trust, which filter to apply, which candidates to send to the lab.\n\n - Protein–protein interactions. Can an agent reason about a complex correctly? Tasks test whether it finds the true interface and its hotspots, tells a real interface from a crystal contact, reconciles co-folding models that disagree, and predicts how mutations change binding affinity and specificity.\n\n - Optimization. Given a de novo or redesigned protein, can an agent improve affinity, stability, expression or developability without breaking something else?\n\n \n\nEvery task is graded against real measured data: binder screens, binding affinities, deep mutational scans, combinatorial landscapes, developability panels and published engineering campaigns. Your job is to find the decision point in that data and turn it into a question with one verifiable answer.\n\n \n\nThe work sits under our biosecurity program. You will build tasks on therapeutics such as antibodies, nanobodies, minibinders and enzymes. You will also help test whether agents correctly decline to design or improve pathogen and toxin proteins.\n\n \n\n\nWHAT YOU'LL DO\n\nBuild the task\n\n - Find measured design, binding and engineering data (binder screens, Kd titrations, SPR or BLI, DMS, combinatorial libraries, developability assays, directed-evolution lineages) and turn real design decisions into file-based tasks with automatic graders\n\n - Write gold-standard answers from raw data, with success defined against replicate noise and measured hit rates\n\n - Write Python pipelines that compute answer keys and check that an honest design route can reach them\n\n \n\nSet the hard tasks\n\n - Build interface tasks: hotspot calls, interface versus crystal contact, specificity against off-targets, and affinity changes on mutation\n\n - Cover the full workflow: generate, filter, rank, combine, revert, triage pools and trade off competing objectives\n\n - Set floors (the tool alone, the best single metric, the screen's base hit rate) so an agent has to beat its own tools\n\n \n\nJudge the agent\n\n - Read agent reasoning and code step by step, and find where a plausible design choice goes wrong\n\n - Reward calibrated decisions over confident ones\n\n \n\n\nREQUIREMENTS\n\n - PhD (or equivalent experience) in protein design, protein engineering, structural biology, biophysics, computational biology or a related field\n\n - Hands-on design or engineering in the last ~2 years, with experimental validation of your own designs: de novo binders or enzymes, antibody engineering, directed evolution, DMS, library design or ML-guided optimization\n\n - Working knowledge of protein–protein interfaces: hotspots, shape and charge complementarity, affinity and specificity, and how binding is measured (SPR, BLI, ITC, display screens)\n\n - Working knowledge of modern design and structure tools such as RFdiffusion, ProteinMPNN, BindCraft, AlphaFold, Boltz, Chai or ESM, and a clear sense of where each one fails\n\n - Deep understanding of at least one property: binding, stability, developability, enzyme activity or immunogenicity\n\n - You can explain why you chose a method, what the alternatives were and what would break it\n\n - Python for your own analysis, from raw screen, binding or design data to a conclusion\n\n - Daily use of AI tools, and the judgment to spot when a model's reasoning or code is scientifically wrong\n\n \n\n\nNICE-TO-HAVE\n\n - You have run a design campaign end to end: generation, filtering, expression and binding or activity assays\n\n - Antibody–antigen or nanobody work, or interface design for specificity\n\n - Multi-objective optimization or lab-in-the-loop design\n\n - RNA design\n\n - Experience building benchmarks, evals or grading logic\n\n \n\n\nCOMPENSATION\n\n$140K–$180K OTE (on-target earnings), with no ceiling.\n\n - Your pay is your OTE times your weekly quota attainment. Hit quota, earn your OTE; double it, earn double. Example: $150K OTE at double quota = $300K.\n\n - Your first 4 weeks (ramp) are paid at full OTE while you learn our workflows.\n\n - You’re paid full OTE whenever quota can’t fairly apply: when a new project is starting, the platform goes down, or we pull you onto a special project.\n\n \n\n\nBENEFITS & EMPLOYMENT\n\nIn the US: full-time W-2\n\n - Guaranteed floor (“base salary”) set by your state, paid on the 15th and last day of every month\n\n - Health, dental, vision: 100% covered for you, 50% for dependents\n\n - 401(k) (no match)\n\n - PTO: 15 days to start, more as you’re promoted\n\n \n\nOutside the US: contractor\n\n - Paid on performance. We want our team to have stability, so we pay 60% of your monthly OTE up front as an advance, balanced against your earnings in later paychecks.\n\n - US benefits don’t apply.\n\n \n\n\nGROWTH\n\nTwo tracks, based on output.\n\n \n\n - Individual contributor: six levels, so up to five promotions, with OTE rising at each one.\n\n - Management: after your first promotion, you can move into managing a pod or keep growing on the IC track.\n\n \n\n\nLOCATION & WORK AUTHORIZATION\n\n - Location: remote or onsite at our Mission Bay office in San Francisco. Onsite is preferred: working side by side is how we share knowledge and keep our work rigorous. We have a global team, and remote teammates regularly visit the office.\n\n - Work authorization: we sponsor H-1B (new and transfers), O-1, and TN, and support STEM OPT.\n\n \n\n\nCULTURE @ LATCH\n\nWe practice radical transparency: you’ll know how the company is doing, what’s working, and what isn’t. It’s always us against the problem, never each other. We’re opinionated but respectful of each other’s time, and we think through possible solutions before bringing a problem to anyone.\n\n \n\nWe use AI constantly, so we reward original expert judgment, not AI output passed off as your own. You’ll start on the bench that fits your expertise and can move across teams as you build a track record.\n\n \n\nOutside of work: company outings most months, team off-sites, and a community that does cycling, soccer, figure skating, boxing, running, martial arts, music, books, and game nights.\n\n \n\n\nINTERVIEW PROCESS\n\n 1. Apply. If your profile matches, we’ll send you a take-home project.\n\n 2. Take-home project (HackerRank). We review it as soon as it arrives.\n\n 3. Technical interview with a Member of Technical Staff (pod lead).\n\n 4. Culture interview with our C-suite.\n\n 5. Offer.\n\n 6. Background check, once you accept.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/LatchBio/d0a50576-fab7-488c-8250-f533a5c37bc6/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This is a performance-based role with uncapped pay. Your earnings rise with your output; our top performer consistently earns 5x their OTE. Are you comfortable with this?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Earliest start date from offer?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Immediate after signing",
+     "1 week ",
+     "2-6 weeks",
+     "Over 6 weeks from signing"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Which assay data have you personally analyzed (list all)?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How often do you write or review code?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Daily",
+     "Weekly",
+     "Occasionally",
+     "Rarely",
+     "Never"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How often do you use AI coding tools (Claude Code, Cursor, Copilot)?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Daily",
+     "Sometimes",
+     "Not yet"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-11T14:34:22Z"
+ },
+ "output_resume": "builder/2026-11-14/resumes/latchbio--ai-biologist-protein-design-engineering--ab409343.docx",
+ "output_status": "builder/2026-11-14/status/latchbio--ai-biologist-protein-design-engineering--ab409343.json",
+ "output_answers": "builder/2026-11-14/answers/latchbio--ai-biologist-protein-design-engineering--ab409343.json",
+ "output_cover_letter": "builder/2026-11-14/cover_letters/latchbio--ai-biologist-protein-design-engineering--ab409343.docx",
+ "job_link": "https://jobs.ashbyhq.com/LatchBio/d0a50576-fab7-488c-8250-f533a5c37bc6",
+ "apply_link": "https://jobs.ashbyhq.com/LatchBio/d0a50576-fab7-488c-8250-f533a5c37bc6/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Will you now or in the future require visa sponsorship?",
+  "[ANSWER, required] This is a performance-based role with uncapped pay. Your earnings rise with your output; our top performer consistently earns 5x their OTE. Are you comfortable with this?",
+  "[ANSWER, required] Earliest start date from offer?  (options: Immediate after signing | 1 week  | 2-6 weeks | Over 6 weeks from signing)",
+  "[ANSWER, required] Which assay data have you personally analyzed (list all)?",
+  "[ANSWER, required] How often do you write or review code?  (options: Daily | Weekly | Occasionally | Rarely | Never)",
+  "[ANSWER, required] How often do you use AI coding tools (Claude Code, Cursor, Copilot)?  (options: Daily | Sometimes | Not yet)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Resume"
+ ]
+}

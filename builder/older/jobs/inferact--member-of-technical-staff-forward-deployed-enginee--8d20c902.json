@@ -1,0 +1,129 @@
+{
+ "job_id": "inferact--member-of-technical-staff-forward-deployed-enginee--8d20c902",
+ "date_folder": "older",
+ "key": "ashby:b127864f-5c71-4c96-90ce-cb20c57391a9",
+ "company": "Inferact",
+ "title": "Member of Technical Staff, Forward Deployed Engineer",
+ "url": "https://jobs.ashbyhq.com/inferact/b127864f-5c71-4c96-90ce-cb20c57391a9",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 77,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "backend",
+  "cuda",
+  "debugging",
+  "gpu",
+  "inference optimization",
+  "kubernetes",
+  "llm",
+  "machine learning",
+  "networking",
+  "python",
+  "rest apis",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [
+  "ray",
+  "tensorrt"
+ ],
+ "warnings": [],
+ "salary": "$200K – $400K • Offers Equity",
+ "posted_at": "2026-10-02T16:26:16Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "OVERVIEW\n\nInferact's mission is to grow vLLM as the world's AI inference engine and accelerate AI progress by making inference cheaper and faster. Founded by the creators and core maintainers of vLLM, we sit at the intersection of models and hardware, a position that took years to build.\n\n \n\n\nABOUT THE ROLE\n\nWe're looking for a Forward Deployed Engineer to make Inferact successful inside real customer environments. You'll work directly with customers to deploy, integrate, debug, and optimize vLLM-powered inference systems across cloud, Kubernetes, GPU, networking, and model-serving environments.\n\nThis is a hands-on engineering role, not a traditional pre-sales position. You'll move from architecture discussions to implementation, own difficult production problems end-to-end, and work closely with core product and engineering teams to turn what you learn in the field into reusable product capabilities. Your work will directly affect customer time-to-value and how Inferact's platform evolves.\n\n \n\n\nSKILLS AND QUALIFICATIONS\n\nMinimum qualifications:\n\n - Bachelor's degree or equivalent experience in computer science, engineering, systems, machine learning, or similar.\n\n - Strong software engineering ability in Python, Go, TypeScript, or similar, with experience building production-quality integrations, tooling, services, automation, or prototypes.\n\n - Hands-on experience deploying or operating ML systems, model serving, AI infrastructure, cloud platforms, Kubernetes, or high-scale backend systems in production.\n\n - Ability to work directly with sophisticated customer engineering teams, understand ambiguous technical environments, and personally drive implementations and debugging to resolution.\n\n - Strong systems debugging skills across application, runtime, infrastructure, networking, identity, storage, observability, and distributed-system boundaries.\n\n - Ability to reason about latency, throughput, batching, model/runtime compatibility, scaling, reliability, and cost tradeoffs in production inference environments.\n\n - High ownership and strong technical communication, with the judgment to distinguish one-off customer work from problems that should become reusable product capabilities.\n\nPreferred qualifications:\n\n - Experience with vLLM, SGLang, TensorRT-LLM, TGI, Ray Serve, BentoML, or other LLM inference and model-serving systems.\n\n - Experience with NVIDIA or AMD GPUs, CUDA / ROCm, GPU scheduling, multi-GPU serving, or accelerator-backed infrastructure.\n\n - Experience deploying infrastructure software into enterprise, regulated, security-sensitive, or bring-your-own-cloud environments.\n\n - Experience building APIs, SDKs, CLIs, developer tooling, deployment platforms, control planes, or infrastructure products used by technical teams.\n\n - Experience profiling latency, throughput, concurrency, GPU utilization, bottlenecks, and performance regressions.\n\nBonus points if you have:\n\n - Contributed to open-source ML systems, inference infrastructure, cloud infrastructure, Kubernetes, or developer tooling.\n\n - Worked in a forward-deployed, customer engineering, field engineering, or highly technical solutions role where you personally wrote and shipped code.\n\n - Built deployment playbooks, reference architectures, automation, or tooling that materially reduced customer time-to-production.\n\n - Resolved severe customer-facing production issues that crossed multiple technical layers and required close partnership with core engineering.\n\n - Turned repeated customer problems into reusable product features, abstractions, documentation, or platform improvements.\n\n \n\n\nLOGISTICS\n\n - Location: This role is based in San Francisco, California. Will consider remote in the US for exceptional candidates.\n\n - Compensation: Depending on background, skills, and experience, the expected annual salary range for this position is $200,000 - $400,000 USD + equity.\n\n - Visa sponsorship: We sponsor visas on a case-by-case basis.\n\n - Benefits: Inferact offers generous health, dental, and vision benefits as well as 401(k) company match.\n\n \n\nInferact, Inc. is an E-Verify company, and you may review the Notice of E-Verify Participation https://drive.google.com/file/d/1TWSDK2aZycxydMvPle230QSwuQtuNIyM/view?usp=sharing and the Right to Work posters in English and Spanish https://drive.google.com/file/d/1WxUM6hcXhb3CuJ_nWgnMmHF99XsuT9sI/view?usp=sharing.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/inferact/b127864f-5c71-4c96-90ce-cb20c57391a9/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub Handle",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please share a link to a personal project, open-source contribution, or technical blog post that you're most proud of or find most relevant to this role.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This is an on-site role based in San Francisco. If you're not already local, would you be open to relocating?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-11T14:35:37Z"
+ },
+ "output_resume": "builder/older/resumes/inferact--member-of-technical-staff-forward-deployed-enginee--8d20c902.docx",
+ "output_status": "builder/older/status/inferact--member-of-technical-staff-forward-deployed-enginee--8d20c902.json",
+ "output_answers": "builder/older/answers/inferact--member-of-technical-staff-forward-deployed-enginee--8d20c902.json",
+ "output_cover_letter": "builder/older/cover_letters/inferact--member-of-technical-staff-forward-deployed-enginee--8d20c902.docx",
+ "job_link": "https://jobs.ashbyhq.com/inferact/b127864f-5c71-4c96-90ce-cb20c57391a9",
+ "apply_link": "https://jobs.ashbyhq.com/inferact/b127864f-5c71-4c96-90ce-cb20c57391a9/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Please share a link to a personal project, open-source contribution, or technical blog post that you're most proud of or find most relevant to this role.",
+  "[ANSWER, required] This is an on-site role based in San Francisco. If you're not already local, would you be open to relocating?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] GitHub Handle",
+  "[PROFILE, required] Resume"
+ ]
+}

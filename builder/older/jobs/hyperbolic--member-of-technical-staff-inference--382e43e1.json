@@ -1,0 +1,130 @@
+{
+ "job_id": "hyperbolic--member-of-technical-staff-inference--382e43e1",
+ "date_folder": "older",
+ "key": "ashby:38121cf9-aa24-44f6-a500-ebcd2d3ca3ef",
+ "company": "Hyperbolic",
+ "title": "Member of Technical Staff - Inference",
+ "url": "https://jobs.ashbyhq.com/hyperbolic/38121cf9-aa24-44f6-a500-ebcd2d3ca3ef",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "debugging",
+  "full stack",
+  "gpu",
+  "inference optimization",
+  "kubernetes",
+  "networking",
+  "optimization",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-09-09T16:11:11Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "WHO WE ARE\n\nJoin us in putting the world’s compute behind the people building what comes next.\n\nAt Hyperbolic, we’re making global AI compute liquid. We bring fragmented, heterogeneous GPU capacity together into one unified, productive platform, making it easier to access, sell, resell, manage, and orchestrate the resources that power AI. For neocloud, we turn GPU capacity into productive infrastructure that delivers lasting value and accelerate their time to market.\n\nWe believe bold ideas deserve the computing power to become reality. We’re building toward a future where compute flows as freely as electricity, available when and where it’s needed, so builders everywhere can turn their most ambitious ideas into breakthroughs.\n\nWe’re looking for curious, driven people who take ownership, challenge assumptions, and care deeply about what they build. If you’re energized by hard problems and want to help shape how the world accesses AI, we’d love to build with you.\n\n\n\n\nABOUT THE ROLE\n\nWe're looking for an Inference Engineer to build inference capabilities on top of Forge, our unified control plane, so customers can consume model tokens without managing GPUs and our NeoCloud partners get a full-stack path to their own token-factory offering. You'll own how models get deployed and served across clusters distributed around the world, on heterogeneous hardware.\n\nDeployment comes first: serving models on Forge and our Kubernetes offering, evaluating inference frameworks, and standing up the monitoring, gateways, and endpoints that make a deployment production-ready. From there the work expands into optimization, autoscaling, KV-cache orchestration, and customer inference debugging. This is the primary seat for inference at Hyperbolic \\u2014 you'll build it end to end, with real influence over where the scope lands.\n\n\n\n\nWHO YOU ARE\n\n - Strong general inference background with a broad, high-level command of the stack rather than a narrow specialty — you can reason about the whole path from request to token\n\n - Deep Kubernetes experience, including hands-on ability to operate clusters in production, not just deploy to them\n\n - Solid grasp of the concepts that govern inference performance: TTFT, disaggregated inference, speculative decoding, and KV cache and its inner workings\n\n - Familiarity with modern inference frameworks and serving engines, and the judgment to evaluate and select among them for a given workload\n\n - Working knowledge of NVIDIA Dynamo and how it fits into a distributed serving architecture\n\n - Experience setting up monitoring, gateways, and endpoints for production inference services\n\n - Proven ability to build a product end to end — you've taken something from nothing to serving real traffic\n\n - Strong self-initiative and comfort operating as the primary owner of an area with minimal direction\n\n - Generalist instincts: you're willing to pick up adjacent work when it's what the product needs\n\n\n\n\nPREFERRED QUALIFICATIONS\n\n - Experience spanning both inference deployment and inference optimization\n\n - Hands-on model optimization work — quantization, batching strategies, kernel-level tuning, or similar\n\n - Understanding of RDMA and high-performance networking as they apply to distributed serving\n\n - Experience deploying inference across heterogeneous accelerators\n\n - Background supporting customers directly on inference debugging and performance issues\n\n - Experience at a GPU cloud, inference provider, or AI infrastructure company\n\nHyperbolic is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/hyperbolic/38121cf9-aa24-44f6-a500-ebcd2d3ca3ef/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why do you want to join Hyperbolic?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This role is scheduled to work on-site at our San Francisco office on Mondays, Tuesdays, and Thursdays. Can you work this on-site schedule, with or without reasonable accommodation? ",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B, TN visa, etc.)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-11T14:35:56Z"
+ },
+ "output_resume": "builder/older/resumes/hyperbolic--member-of-technical-staff-inference--382e43e1.docx",
+ "output_status": "builder/older/status/hyperbolic--member-of-technical-staff-inference--382e43e1.json",
+ "output_answers": "builder/older/answers/hyperbolic--member-of-technical-staff-inference--382e43e1.json",
+ "output_cover_letter": "builder/older/cover_letters/hyperbolic--member-of-technical-staff-inference--382e43e1.docx",
+ "job_link": "https://jobs.ashbyhq.com/hyperbolic/38121cf9-aa24-44f6-a500-ebcd2d3ca3ef",
+ "apply_link": "https://jobs.ashbyhq.com/hyperbolic/38121cf9-aa24-44f6-a500-ebcd2d3ca3ef/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Why do you want to join Hyperbolic?",
+  "[ANSWER, required] This role is scheduled to work on-site at our San Francisco office on Mondays, Tuesdays, and Thursdays. Can you work this on-site schedule, with or without reasonable accommodation?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status (e.g., H-1B, TN visa, etc.)?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Website",
+  "[PROFILE, optional] LinkedIn"
+ ]
+}

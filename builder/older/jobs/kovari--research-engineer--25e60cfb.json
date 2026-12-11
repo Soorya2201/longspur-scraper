@@ -1,0 +1,108 @@
+{
+ "job_id": "kovari--research-engineer--25e60cfb",
+ "date_folder": "older",
+ "key": "ashby:9fe668d5-cd97-4a63-9c46-76bcb50a4920",
+ "company": "Kovari",
+ "title": "Research Engineer",
+ "url": "https://jobs.ashbyhq.com/kovari/9fe668d5-cd97-4a63-9c46-76bcb50a4920",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 76,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "cuda",
+  "debugging",
+  "diffusion",
+  "inference optimization",
+  "onnx",
+  "optimization",
+  "systems programming",
+  "transformers"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-09-27T21:00:51Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "About Kovari\nKovari develops frontier technology to transform physical businesses. We partner with established operators to change how they run, and we build and operate businesses of our own through our subsidiaries.\n\nWe are a small team of builders, operators, and researchers. We deploy on site, alongside the businesses we serve, and iterate in the field. We have raised over $6M from leading investors.\n\nWe are based in San Francisco and work in person.\n\nThe Role\nYou will research and ship manipulation policies that work reliably in the field. You own the loop from data to model to deployment, and you see your policies run on robots in live operations.\n\nWhat You'll Do\n\n - Research and develop high-reliability manipulation policies built for fast deployment and iteration\n\n - Operate in a fast data flywheel across multiple modalities\n\n - Deep debug failure modes in transformer and diffusion policies deployed in the field\n\n - Optimize policies for real-time (~10 Hz) inference on edge hardware\n\nWhat You Bring\n\n - Experience deploying robot policies on hardware (model-based, RL, or imitation learning)\n\n - Sim-to-real or real robot data experience\n\n - Experience with multimodal inputs: vision, depth, force/torque, proprioception\n\n - Edge inference optimization with TensorRT, ONNX Runtime, or TVM\n\n - CUDA kernel optimization\n\n - Bonus: publications at CoRL, RSS, ICRA, NeurIPS, or similar\n\n - Bias toward action: train fast, deploy early, learn from failure\n\nValues\n\n - Pace of learning trumps everything.\n\n - Relentless refinement of our craft.\n\n - Low ego, high ownership.\n\n - All-in on the mission. We work in person, and this isn't a 9-to-5.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/kovari/9fe668d5-cd97-4a63-9c46-76bcb50a4920/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why do you want to work at Kovari?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What's something  you've worked on that you're proud of?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Referral?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-11T14:35:42Z"
+ },
+ "output_resume": "builder/older/resumes/kovari--research-engineer--25e60cfb.docx",
+ "output_status": "builder/older/status/kovari--research-engineer--25e60cfb.json",
+ "output_answers": "builder/older/answers/kovari--research-engineer--25e60cfb.json",
+ "output_cover_letter": "builder/older/cover_letters/kovari--research-engineer--25e60cfb.docx",
+ "job_link": "https://jobs.ashbyhq.com/kovari/9fe668d5-cd97-4a63-9c46-76bcb50a4920",
+ "apply_link": "https://jobs.ashbyhq.com/kovari/9fe668d5-cd97-4a63-9c46-76bcb50a4920/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Why do you want to work at Kovari?",
+  "[ANSWER, required] What's something  you've worked on that you're proud of?",
+  "[ANSWER, optional] Referral?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

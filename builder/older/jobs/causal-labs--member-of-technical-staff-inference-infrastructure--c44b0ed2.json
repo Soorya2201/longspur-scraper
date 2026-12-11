@@ -1,0 +1,61 @@
+{
+ "job_id": "causal-labs--member-of-technical-staff-inference-infrastructure--c44b0ed2",
+ "date_folder": "older",
+ "key": "ashby:6905f848-67d4-4bb8-93c8-24262967b60d",
+ "company": "Causal Labs",
+ "title": "Member of Technical Staff — Inference Infrastructure",
+ "url": "https://jobs.ashbyhq.com/causal/6905f848-67d4-4bb8-93c8-24262967b60d",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 80,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California",
+  "Singapore"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "debugging",
+  "deep learning",
+  "gpu",
+  "jax",
+  "kubernetes",
+  "optimization",
+  "pytorch",
+  "robotics",
+  "triton",
+  "vllm"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-07-19T00:55:49Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "Our mission is general causal intelligence; AI that is capable of (1) predicting the future and (2) identifying the actions to alter it.\n\n \n\nTo achieve this breakthrough, we are building a Large Physics foundation Model (LPM) because physical systems, unlike text or images, are governed by verifiable cause and effect. We believe that scaling on physics will enable an understanding of causality required to predict and control physical systems, starting with weather.\n\n \n\nOur founding team has built and deployed AI against the physical world in robotics, drug discovery, and particle physics at institutions like DeepMind, Waymo, Cruise, Insitro, Nabla Bio, and CERN.\n\n\n\nWe look for infrastructure engineers who are excited to tackle unsolved problems. Progress on an LPM is gated by how fast we can evaluate it: large-scale backtesting against decades of physical observations, ensemble generation, and rollout evaluation across model scales. \n\n\n\nResponsibilities\n\nYour mission is to make inference so fast and cheap that evaluation never gates research.\n\n - Build high-throughput inference systems for large-scale evaluation, backtesting, and scoring against historical physical observations\n\n - Design and implement techniques that improve latency, throughput, and efficiency for real-time inference\n\n - Optimize the inference stack to fully utilize hardware FLOPs, bandwidth, and memory\n\n - Extend orchestration frameworks (e.g. Kubernetes, Ray, Slurm) for distributed inference and large-batch evaluation sweeps\n\n - Establish standards for reliability, observability, and reproducibility across the inference stack, so every evaluation is trustworthy and repeatable\n\n - Collaborate with researchers to enable high-performance inference for novel architectures as they emerge\n\n\n\nWhat we're looking for\n\nWe value a relentless approach to problem-solving, rapid execution, and the ability to quickly learn in unfamiliar domains.\n\n - Experience building or optimizing inference and serving systems for throughput and latency (e.g. TensorRT)\n\n - Understanding of distributed compute, GPU parallelism, and hardware-aware optimization\n\n - Deep familiarity with deep learning frameworks (e.g. PyTorch, JAX) and their underlying system architectures\n\n - Strong engineering skills: performant, maintainable code and the ability to debug complex codebases\n\n - Bonus: contributions to open-source inference or systems infrastructure (e.g. vLLM, SGLang, Triton)",
+ "application": {
+  "status": "pending",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "application form not fetched yet"
+ },
+ "output_resume": "builder/older/resumes/causal-labs--member-of-technical-staff-inference-infrastructure--c44b0ed2.docx",
+ "output_status": "builder/older/status/causal-labs--member-of-technical-staff-inference-infrastructure--c44b0ed2.json",
+ "output_answers": "builder/older/answers/causal-labs--member-of-technical-staff-inference-infrastructure--c44b0ed2.json",
+ "output_cover_letter": "builder/older/cover_letters/causal-labs--member-of-technical-staff-inference-infrastructure--c44b0ed2.docx",
+ "job_link": "https://jobs.ashbyhq.com/causal/6905f848-67d4-4bb8-93c8-24262967b60d",
+ "apply_link": "https://jobs.ashbyhq.com/causal/6905f848-67d4-4bb8-93c8-24262967b60d",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not fetched yet; it will appear after the next scan."
+ ]
+}

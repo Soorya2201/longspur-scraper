@@ -1,0 +1,100 @@
+{
+ "job_id": "somana--robotics-engineer--33d31f4b",
+ "date_folder": "2026-12-01",
+ "key": "ashby:914153ca-ad36-4504-b1f0-d2047b2fafd5",
+ "company": "Somana",
+ "title": "Robotics Engineer",
+ "url": "https://jobs.ashbyhq.com/somana.tech/914153ca-ad36-4504-b1f0-d2047b2fafd5",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 30,
+ "priority_company": false,
+ "locations": [
+  "San Francisco"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [
+  "slam"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-01T19:10:42Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ROBOTICS ENGINEER - RUNTIME\n\n\n\nSomana is a generative robotics company. We founded the company because the incredible advances in the modeling layer have no way to access a fragmented physical world. We're building the connective tissue that brings physical AI into the industrial world.\n\n\nSomana is a hardware, software, and services platform powering rapid improvements in capacity, throughput, yield, and quality. Our compute platform talks to hundreds of peripherals, living on factory floors and has capabilities that compound after every run - which means the mechanical systems that house, cool, protect, and connect them are as critical as the silicon itself.\n\n\nThis is a pivotal early hire on our Robotics team building foundational infrastructure for data collection, evaluation, and deployment into real industrial environments at scale.\n\n\n\n\nWHAT YOU'LL DO\n\n - Develop a robot runtime software layer that delivers sensor data to models at low latency, and delivers control commands with high fidelity.\n\n - Architect a safety stack that runs parallel to learned robot manipulation policies.\n\n - Work across the stack to build monitoring and observability, ensuring that deployed robots perform nominally over time.\n\n - Harden the runtime against real-world deployment noise: intermittent network, power loss, sensor failures, etc.\n\n\n\nWHAT WE'RE LOOKING FOR\n\n - Proven production experience with robot middleware and transport (e.g. Zenoh, ROS, DDS)\n\n - Strong systems fundamentals — memory, sensor I/O, thread scheduling.\n\n - Familiarity with learned robotic manipulation policies and edge inference.\n\n - A track record of genuine end-to-end ownership and collaborating across teams.\n\n - Desire to work in real industrial environments and work end-to-end across the stack.\n\n\n\nNICE TO HAVE\n\n - Experience implementing visual-inertial SLAM systems on robotic or AR/VR platforms.\n\n - Experience working with robot learning datasets.\n\n - Experience with multi-camera sensor pipelines\n\n - Experience deploying robots (or comparable hardware systems) to customer or field environments\n\n\n\n\nLOCATION AND COMPENSATION\n\n - Onsite in San Francisco\n\n - Competitive salary + meaningful equity - this is an early, foundational role\n\n - Catered lunch, snacks and pet-friendly office\n\n - Health, Dental, Life, Vision benefits, HSA + 401k",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/somana.tech/914153ca-ad36-4504-b1f0-d2047b2fafd5/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn or online portfolio page",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you able to work onsite at least 3 days a week in NYC or SF?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-11T14:34:17Z"
+ },
+ "output_resume": "builder/2026-12-01/resumes/somana--robotics-engineer--33d31f4b.docx",
+ "output_status": "builder/2026-12-01/status/somana--robotics-engineer--33d31f4b.json",
+ "output_answers": "builder/2026-12-01/answers/somana--robotics-engineer--33d31f4b.json",
+ "output_cover_letter": "builder/2026-12-01/cover_letters/somana--robotics-engineer--33d31f4b.docx",
+ "job_link": "https://jobs.ashbyhq.com/somana.tech/914153ca-ad36-4504-b1f0-d2047b2fafd5",
+ "apply_link": "https://jobs.ashbyhq.com/somana.tech/914153ca-ad36-4504-b1f0-d2047b2fafd5/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Are you able to work onsite at least 3 days a week in NYC or SF?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn or online portfolio page",
+  "[PROFILE, required] Location"
+ ]
+}

@@ -33,14 +33,166 @@
  "first_seen": "2026-10-05T20:51:52Z",
  "job_description": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.\n\nSpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.\n\nSOFTWARE ENGINEER, LINUX KERNEL\n\nAt SpaceXSI, we design, build, and operate the largest AI supercomputers in the world, from the ground up. As a member of the Platform Core team, you will be responsible for the lowest layers of the software stack on the devices setting the pace for how fast we can push the frontier of AI. Our team’s software interfaces directly with the core hardware of the supercomputer and its network fabric. Our mission is to expose the full capability of that hardware — limited only by physics — to the rest of the stack, all while retaining the smallest, most robust footprint possible.\n\nRESPONSIBILITIES:\n\n• Build and maintain the lean, high-reliability Linux-based operating system that underpins our supercomputer network fabric\n\n• Write (or rewrite) high-performance device drivers to extract the maximum physical capability from our network and compute hardware\n\n• Manage deployment, operation, and debugging of our platform in production, including: rigorous resolution and root-causing of anomalies to ensure the system is constantly improving in reliability and developing and constantly improving our tools for observability and configuration management\n\n• Collaborate with our hardware teams and external partners to design the next generation of supercomputer hardware – and then bring up our OS and software stack on it\n\nBASIC QUALIFICATIONS:\n\n• 1+ years of hands-on systems programming experience in C or C++\n\nPREFERRED SKILLS AND EXPERIENCE:\n\n• Strong operating systems fundamentals (scheduling, memory management, I/O) — you must be able to articulate in extreme detail how a computer works, from the hardware all the way up to high-level applications\n\n• Understanding of computer networking, both in the host (OS stack) as well as common network devices like switches and routers\n\n• Excellent written and verbal communication skills\n\n• Deep knowledge of the Linux kernel and its networking stack — transferable experience with another production-grade kernel is okay, too!\n\n• Proficiency with debugging tools spanning kernel, network, and userspace (e.g., ftrace, perf, Wireshark/tcpdump, eBPF, gdb, and more)\n\n• Experience bringing up new hardware from scratch — you have flashed bare-metal software on a microcontroller with JTAG, or bootstrapped a Linux kernel and rootfs on new hardware\n\n• Demonstrated track record of developing and optimizing device/peripheral drivers — ideally for high-speed interfaces, or with advanced considerations like DMA and cache coherency\n\n• Understanding of major peripheral hardware interface standards (Ethernet, PCIe, I2C, SPI, etc.) — you can critically review a schematic, and debug these interfaces if needed\n\n• Experience with product security, OS/system hardening, and secure boot schemes\n\nCOMPENSATION AND BENEFITS:\n\n$140,000 - $225,000 USD\n\nBase salary is just one part of our total rewards package at SpaceXSI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short & long-term disability insurance, life insurance, and various other discounts and perks.\n\nSpaceXSI is an equal opportunity employer. For details on data processing, view our Recruitment Privacy Notice.",
  "application": {
-  "status": "error",
+  "status": "ok",
   "source": "greenhouse",
   "apply_url": "https://job-boards.greenhouse.io/xai/jobs/5202187007",
-  "cover_letter": "unknown",
-  "questions": [],
-  "note": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs/5202187007?questions=true",
-  "custom_question_count": 0,
-  "fetched_at": "2026-12-11T14:23:38Z"
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Full Legal Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Full Legal Name in Native Language (e.g. Chinese Characters, Cyrillic, Farsi etc)",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Google Scholar",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "GitHub Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "X Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Your Location",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If working in the US, will you now, or in the future, require sponsorship for employment visa status (e.g., H-1B visa) to legally work in the US?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you worked with us before?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "I have never worked for SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter",
+     "I am a current or former SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter Intern",
+     "I am a current SpaceX employee",
+     "I am a current SpaceXAI employee",
+     "I am a current SpaceXSI employee",
+     "I am a former SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter employee",
+     "I am currently working or have worked at a SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter facility for another employer (i.e. contracted by a third-party employer)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What exceptional work have you done?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What makes you the ideal candidate for this position?",
+    "required": false,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Company careers page / website",
+     "LinkedIn",
+     "Indeed",
+     "Glassdoor",
+     "Google search (or other search engine)",
+     "Employee referral",
+     "Friend, family, or personal network",
+     "Recruiter or staffing agency",
+     "X (Twitter)",
+     "Other social media",
+     "University / school (career services, professor, Handshake, etc.)",
+     "Job fair, conference, or event",
+     "Previously employed with the company",
+     "Other"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 10,
+  "fetched_at": "2026-11-28T12:12:18Z"
  },
  "output_resume": "builder/older/resumes/xai-spacex-ai--software-engineer-linux-kernel--4bdec3a8.docx",
  "output_status": "builder/older/status/xai-spacex-ai--software-engineer-linux-kernel--4bdec3a8.json",
@@ -51,8 +203,25 @@
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not available here (HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs/5202187007?questions=true). Open apply_link to see the questions."
+  "[ANSWER, required] Full Legal Name",
+  "[ANSWER, required] Full Legal Name in Native Language (e.g. Chinese Characters, Cyrillic, Farsi etc)",
+  "[ANSWER, optional] Google Scholar",
+  "[ANSWER, optional] X Profile",
+  "[ANSWER, required] Your Location",
+  "[ANSWER, required] If working in the US, will you now, or in the future, require sponsorship for employment visa status (e.g., H-1B visa) to legally work in the US?  (options: Yes | No)",
+  "[ANSWER, required] Have you worked with us before?  (options: I have never worked for SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter | I am a current or former SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter Intern | I am a current SpaceX employee | I am a current SpaceXAI employee | I am a current SpaceXSI employee | I am a former SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter employee | I am currently working or have worked at a SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter facility for another employer (i.e. contracted by a third-party employer))",
+  "[ANSWER, required] What exceptional work have you done?",
+  "[ANSWER, optional] What makes you the ideal candidate for this position?",
+  "[ANSWER, required] How did you hear about us?  (options: Company careers page / website | LinkedIn | Indeed | Glassdoor | Google search (or other search engine) | Employee referral | Friend, family, or personal network | Recruiter or staffing agency | X (Twitter) | Other social media | University / school (career services, professor, Handshake, etc.) | Job fair, conference, or event | Previously employed with the company | Other)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] Website",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] GitHub Profile"
  ]
 }

@@ -1,0 +1,156 @@
+{
+ "job_id": "pramaana-labs--forward-deployed-engineer--ca3d6b3f",
+ "date_folder": "older",
+ "key": "ashby:07e93dce-ec07-4ce8-b4b1-e166f3b9c2bc",
+ "company": "Pramaana Labs",
+ "title": "Forward Deployed Engineer",
+ "url": "https://jobs.ashbyhq.com/pramaana-labs/07e93dce-ec07-4ce8-b4b1-e166f3b9c2bc",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "Palo Alto",
+  "Palo Alto, California",
+  "Bengaluru"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "algorithms",
+  "backend",
+  "debugging",
+  "evaluation",
+  "llm",
+  "python",
+  "rest apis",
+  "security",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-04T19:51:49Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "COMPANY\n\nPramaana Labs is a frontier AI lab building the verification layer for AI. We turn complex human knowledge, including tax codes, legal rules, clinical guidelines and security protocols, into formal representations that support reasoning people can inspect and check. Our architecture pairs models trained to formalize and reason with a symbolic world model encoded in Lean 4. Founded in 2025 and headquartered in Palo Alto, Pramaana brings together researchers and formal methods experts from Google, DeepMind, and Glean.\n\n\n\n\nTHE ROLE\n\nThe hardest questions in AI emerge when systems meet messy reality. Can ambiguous, exception-filled rules be formalized faithfully? Can we distinguish what is proved from what is assumed, and make the results reliable enough to use? As a Forward Deployed Engineer, you'll work where applied research, software engineering and customer problems meet. Alongside Pramaana engineers and researchers, you'll prototype and evaluate verifiable AI workflows, build tools and integrations, and help take promising systems into production. You'll investigate failures and turn lessons from the field into improvements to our research, models and core technology. We're looking for engineers who think from first principles, learn fast and care deeply about making AI reasoning verifiable. You don't need years of enterprise deployment experience. You'll have strong technical guidance while owning your work and handling real customer challenges with maturity.\n\n\n\n\nWHAT YOU'LL DO\n\n - Understand the real technical problem. Work with customers and domain experts to turn source material, rules, exceptions and constraints into clear requirements and success criteria.\n\n - Prototype verifiable AI workflows. Experiment with model-based formalization, symbolic reasoning and proof checking on challenging real-world inputs. Find out what works and where it breaks.\n\n - Build rigorous evaluations. Create representative examples, edge cases and benchmarks to measure rule fidelity, correctness, coverage and robustness. Reproduce failures and investigate them carefully.\n\n - Take systems into production. Build and debug applications, APIs, tools and integrations. Iterate with customer teams, explain limitations and help deliver reliable workflows.\n\n - Close the loop with research. Work with researchers to turn customer issues and evaluation results into better representations, models, proof workflows and core technology.\n\n - Own problems and improve what comes next. Ask sharp questions, take responsibility for scoped work, communicate blockers early and turn one-off fixes into reusable patterns where possible.\n\n\n\n\nYOU WILL THRIVE IN THIS ROLE IF YOU HAVE\n\n - Strong software engineering fundamentals. You can write clean code, reason about data structures and algorithms, and debug unfamiliar problems.\n\n - First-principles and logical thinking. You question assumptions, isolate the essential problem and explain your reasoning clearly.\n\n - High initiative and a habit of learning quickly. You have examples of making meaningful progress without waiting for detailed instructions.\n\n - A genuine interest in Pramaana's mission. You are deeply excited about reliable, verifiable AI to study the problem and build in this space.\n\n - Clear written and verbal communication, including the maturity to stay calm, be candid about uncertainty and work constructively with customers.\n\n - Comfort learning from more experienced engineers, asking for help when needed and incorporating feedback quickly.\n\n\n\n\nESPECIALLY STRONG CANDIDATES MAY ALSO HAVE\n\n - Built an impressive personal project, research prototype, hackathon project or meaningful open-source contribution from scratch.\n\n - Experience with Python or TypeScript, APIs, backend development, LLM applications, evaluation or developer tools.\n\n - Explored formal verification, theorem proving, Lean, logic, symbolic reasoning or AI reliability through work or self-directed learning.\n\n - Hands-on experience working with users, handling unexpected problems or explaining technical ideas to non-specialists.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/pramaana-labs/07e93dce-ec07-4ce8-b4b1-e166f3b9c2bc/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where are you currently located?",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When can you start a new role?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you authorized to work in the country where the job is located?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in this country?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why Pramaana Labs? What specifically about the problem we're solving or the way we're approaching it excites you?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is the piece of work you're most proud of? What made it exceptional, and what was your personal contribution?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If you could put Pramaana to the test, what real-world problem would you try to solve with it?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-12-11T14:34:30Z"
+ },
+ "output_resume": "builder/older/resumes/pramaana-labs--forward-deployed-engineer--ca3d6b3f.docx",
+ "output_status": "builder/older/status/pramaana-labs--forward-deployed-engineer--ca3d6b3f.json",
+ "output_answers": "builder/older/answers/pramaana-labs--forward-deployed-engineer--ca3d6b3f.json",
+ "output_cover_letter": "builder/older/cover_letters/pramaana-labs--forward-deployed-engineer--ca3d6b3f.docx",
+ "job_link": "https://jobs.ashbyhq.com/pramaana-labs/07e93dce-ec07-4ce8-b4b1-e166f3b9c2bc",
+ "apply_link": "https://jobs.ashbyhq.com/pramaana-labs/07e93dce-ec07-4ce8-b4b1-e166f3b9c2bc/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Where are you currently located?",
+  "[ANSWER, required] When can you start a new role?",
+  "[ANSWER, required] Are you authorized to work in the country where the job is located?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in this country?",
+  "[ANSWER, required] Why Pramaana Labs? What specifically about the problem we're solving or the way we're approaching it excites you?",
+  "[ANSWER, required] What is the piece of work you're most proud of? What made it exceptional, and what was your personal contribution?",
+  "[ANSWER, optional] If you could put Pramaana to the test, what real-world problem would you try to solve with it?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] LinkedIn Profile"
+ ]
+}

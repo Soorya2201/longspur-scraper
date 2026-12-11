@@ -1,0 +1,86 @@
+{
+ "job_id": "ixian-robotics--robotics-machine-learning-engineer--7b1cf977",
+ "date_folder": "older",
+ "key": "ashby:bb6c15db-3a8a-4666-a8b4-60b43b31bc58",
+ "company": "Ixian Robotics",
+ "title": "Robotics Machine Learning Engineer",
+ "url": "https://jobs.ashbyhq.com/ixianrobotics/bb6c15db-3a8a-4666-a8b4-60b43b31bc58",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 80,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "computer vision",
+  "debugging",
+  "deep learning",
+  "distributed training",
+  "fine-tuning",
+  "full stack",
+  "jax",
+  "machine learning",
+  "perception",
+  "python",
+  "pytorch",
+  "reinforcement learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-22T07:44:14Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT IXIAN\n\nIxian Robotics is building intelligent machines to reindustrialize America. We’re based in San Francisco and backed by a16z and Accel.\n\nWe believe robotics is a full-stack problem. Software, hardware, and machine learning are only part of it. Bridging advances in robot learning with America’s industrial base requires invention in how we understand customers, design products, navigate supply chains, and make the economics work. We’re building a company that takes responsibility for all of it.\n\nAt Ixian, deployment isn’t the final step after the “real innovation” is complete. Deploying robots is the point of robotics, and deployment is our forcing function for innovation. Putting a machine to work reveals what the lab can’t: what breaks, what matters to the people using it, and what it will take to make our machines indispensable.\n\nRobots are called machines when they work. We intend to build machines.\n\n \n\n\nABOUT THE ROLE\n\nYou’ll develop and train models that make robots useful on physical tasks. You’ll work across model development, training infrastructure, data curation, and evaluation, with direct responsibility for understanding how a change affects behavior on hardware.\n\nThe work involves choosing a useful experiment, implementing it, and finding out what the result actually means. When performance stalls, you’ll investigate the model, the data, and the surrounding system. You’ll work with software and hardware engineers to separate those causes and decide what to change next.\n\n\n\n\nWHAT YOU’LL DO\n\n - Train and fine-tune models for robotic perception and behavior, selecting approaches suited to the task and available data.\n\n - Turn research ideas into working implementations; compare architectures and training methods through controlled experiments.\n\n - Curate datasets, investigate data quality, and measure how changes in the training data affect performance.\n\n - Build evaluations with clear success criteria, repeatable procedures, and regression tracking across model versions.\n\n - Run models on physical robots, inspect failures, and work with engineering teams to improve reliability.\n\n - Maintain reproducible training workflows, including data loading, experiment tracking, and efficient use of compute.\n\n\n\n\nWHAT YOU’LL BRING\n\n - Experience training deep learning models and explaining the decisions behind your experiments.\n\n - Strong Python and practical proficiency with PyTorch, JAX, or an equivalent framework.\n\n - Depth in robot learning or a closely related area, such as computer vision, multimodal learning, or sequential decision-making.\n\n - Careful experimental judgment: useful baselines, meaningful comparisons, and an understanding of what limited evaluation data can establish.\n\n - The ability to debug training code, inspect datasets, and work directly with physical systems to test your conclusions.\n\n\n\n\nUSEFUL EXPERIENCE\n\n - Deploying learned policies on robots.\n\n - Imitation learning, reinforcement learning, or vision-language-action models.\n\n - Distributed training or building evaluation infrastructure.\n\n\n\n\nEQUAL OPPORTUNITY\n\nIxian Robotics is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, age, disability, veteran status, or any other characteristic protected by applicable federal, state, or local law.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/ixianrobotics/bb6c15db-3a8a-4666-a8b4-60b43b31bc58/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-11T14:35:11Z"
+ },
+ "output_resume": "builder/older/resumes/ixian-robotics--robotics-machine-learning-engineer--7b1cf977.docx",
+ "output_status": "builder/older/status/ixian-robotics--robotics-machine-learning-engineer--7b1cf977.json",
+ "output_answers": "builder/older/answers/ixian-robotics--robotics-machine-learning-engineer--7b1cf977.json",
+ "output_cover_letter": "builder/older/cover_letters/ixian-robotics--robotics-machine-learning-engineer--7b1cf977.docx",
+ "job_link": "https://jobs.ashbyhq.com/ixianrobotics/bb6c15db-3a8a-4666-a8b4-60b43b31bc58",
+ "apply_link": "https://jobs.ashbyhq.com/ixianrobotics/bb6c15db-3a8a-4666-a8b4-60b43b31bc58/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

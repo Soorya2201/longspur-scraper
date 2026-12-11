@@ -1,0 +1,94 @@
+{
+ "job_id": "specter--wireless-software-engineer--5797f2cb",
+ "date_folder": "older",
+ "key": "ashby:702586cc-1a00-4fd0-89ed-2207f0d0095b",
+ "company": "Specter",
+ "title": "Wireless Software Engineer",
+ "url": "https://jobs.ashbyhq.com/specter/702586cc-1a00-4fd0-89ed-2207f0d0095b",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 84,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "algorithms",
+  "backend",
+  "c",
+  "c++",
+  "data pipelines",
+  "debugging",
+  "embedded",
+  "linux",
+  "networking",
+  "node.js",
+  "optimization"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-31T23:56:16Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "COMPANY BACKGROUND\n\nSpecter's mission is to help automate the physical world.\n\nToday, we build video sensors with state-of-the-art AI agents that answer any question, anywhere in their environments. Our systems can automatically detect and reason about any physical activity captured on camera, from security incidents (e.g. perimeter intrusion, theft, LPR), to safety monitoring (e.g. PPE detection, injured people), to operational efficiency (e.g. material tracking, congestion monitoring). We offer both long range wireless (1km range) and wired sensor variants to suit any deployment.\n\nOur co-founders Xerxes and Philip are passionate about empowering our partners in the fast approaching world of physical AI and robotics. We are a small, fast growing team who hail from Anduril, Amazon, Tesla, Uber, and the U.S. Special Forces.\n\n\n\n\nTHE ROLE\n\nSpecter is hiring a Wireless Software Engineer to own the wireless software stack across our distributed mesh sensor network, spanning radio configuration and control on the device, fleet-wide telemetry and diagnostics, and the tooling our RF team uses to design, deploy, and debug real sites.\n\n\n\n\nRESPONSIBILITIES:\n\n - Design, implement, and maintain the wireless software running on Specter's deployed edge devices, including radio configuration and control, channel and power management, QoS policy, rate control, and the device-side interfaces for remote node interrogation.\n\n - Own fleetwide telemetry and diagnostics: collect, transport, store, and analyze per-link statistics across hundreds of deployed nodes, enabling remote diagnosis of link degradation.\n\n - Integrate and characterize vendor wireless chipsets, drivers, and firmware including driver-level failure modes and engineering around vendor limitations we do not control.\n\n - Debug complex issues spanning radio, driver, kernel, and application layers; determine root causes and instrument systems for future diagnostics.\n\n - Collaborate closely with RF, Hardware Engineering, Embedded Software, and Backend teams to co-design interfaces, support new radio platforms, and ensure strong connections between wireless performance and end-to-end video quality and latency.\n\n - Build and maintain automation and tooling for fleet operations, including monitoring, alerting, configuration management, and targeted recovery processes.\n\n - Develop RF simulation and deployment planning tools for real site design, including propagation modeling, channel assignment, and capacity estimation.\n\n - Support field deployments through bring-up, site characterization, and post-deployment debugging, feeding insights from real-world behavior back into the design process.\n\n - Contribute to the wireless foundations underpinning Specter’s next generation of autonomous and robotic platforms, such as drone communications and distributed node coordination.\n   \n   \n\n\nWHAT YOU'LL BRING\n\n - Strong software engineering fundamentals, with fluency in Python and at least one systems language such as C, C++, Go, or Rust.\n\n - Extensive Linux experience, including systemd services, working within the networking stack, and operating headless remote machines over SSH.\n\n - Deep understanding of WLAN standards, including Wi-Fi (IEEE 802.11) MAC protocols, WFA protocols, and coexistence with other wireless technologies such as Bluetooth, UWB and cellular.\n\n - Familiarity with the Linux wireless userspace: cfg80211/nl80211, hostapd, wpa_supplicant, and the related drivers.\n\n - Experience with telemetry or data pipelines: collecting, storing, and querying operational data.\n\n - Solid grasp of networking fundamentals across the whole stack from drivers up through application layer.\n\n - Solid understanding of embedded system design principles, including memory estimation, resource allocation, power management, and performance optimization.\n\n - Experience building and debugging distributed or networked systems.\n\n - Proficiency with wireless performance analysis using tools such as Wireshark, logging frameworks, and low-level tracing.\n\n - Hands-on experience debugging hardware/software interactions using oscilloscopes, logic analyzers, protocol analyzers, and embedded logging tools.\n\n - Ability to work at the hardware/software boundary, including reading datasheets, driver source, and register maps.\n\n\n\n\nNICE TO HAVE\n\n - Deep architectural understanding of LTE/5G Protocol Stacks (NAS, PDCP, RRC, RLC, MAC, PHY) and 3GPP specifications. \n\n - Familiarity with embedded interfaces (UART, I2C, I2S, SPI, CAN, PCIe, etc.). \n\n - Exposure to Video pipeline: encoder control, RTP or QUIC transport, and an understanding of the impact of packet loss on perceived quality.\n\n - Familiarity with software-defined radio, signal processing, or spectrum analysis tools.\n\n - Experience with time-series data infrastructure and observability tooling.\n\n - Previous work with field-deployed hardware, where environmental and software issues both affect reliability.\n\n - Understanding of QoS concepts and data path optimization algorithms.\n\n \n ",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/specter/702586cc-1a00-4fd0-89ed-2207f0d0095b/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-11T14:35:59Z"
+ },
+ "output_resume": "builder/older/resumes/specter--wireless-software-engineer--5797f2cb.docx",
+ "output_status": "builder/older/status/specter--wireless-software-engineer--5797f2cb.json",
+ "output_answers": "builder/older/answers/specter--wireless-software-engineer--5797f2cb.json",
+ "output_cover_letter": "builder/older/cover_letters/specter--wireless-software-engineer--5797f2cb.docx",
+ "job_link": "https://jobs.ashbyhq.com/specter/702586cc-1a00-4fd0-89ed-2207f0d0095b",
+ "apply_link": "https://jobs.ashbyhq.com/specter/702586cc-1a00-4fd0-89ed-2207f0d0095b/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Linkedin",
+  "[PROFILE, required] Resume"
+ ]
+}

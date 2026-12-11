@@ -1,0 +1,128 @@
+{
+ "job_id": "mubit--member-of-technical-staff-platform-research--19e619d3",
+ "date_folder": "2026-12-02",
+ "key": "ashby:519bd64c-0cff-47d8-acb0-6dd4dacd5c7b",
+ "company": "Mubit",
+ "title": "Member of Technical Staff, Platform Research",
+ "url": "https://jobs.ashbyhq.com/mubit/519bd64c-0cff-47d8-acb0-6dd4dacd5c7b",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 55,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "rest apis"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-02T18:54:19Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "We want building a model to feel as natural as writing a function. We’re starting with one API for developers and AI agents to turn examples into models they can test and deploy.\n\nA researcher can open a notebook and explain why an experiment worked. Your job is to give a developer who has never met that researcher the same capability. You’ll work with the author, an engineer trying Mubit on their own task and the product team that will maintain the feature. You own the decisions between a promising experiment and an API other teams can depend on.\n\n \n\n\nWHAT YOU’LL OWN\n\n - Run the prototype with its author, then try a different task. Find the assumptions about inputs, model versions and test data that the original setup hid.\n\n - Give a developer something they can call from their own code. Watch how they use it before committing to names, defaults and behavior that will be hard to change later.\n\n - Decide what Mubit should keep track of and what the caller needs to control. When a run fails, give the caller enough information to choose a next step.\n\n - Write repeatable tests and a working example. Try the feature with another team and use what you see to decide what belongs in the API and what can stay in a notebook.\n\nAn API for replaying a failed run. An engineer has a failed model run and a proposed fix. Turn a researcher’s replay script into an API call they can use during code review. Decide which inputs, settings and tool definitions to preserve so the comparison is fair. Then see whether a second engineer can reproduce the result using only your example.\n\n \n\n\nEXPERIENCE WE’D VALUE\n\n - You’ve shipped a developer tool, maintained a research library others adopted or turned an experiment into a product feature. A small tool someone depends on is worth showing us.\n\n - We’d like to hear about an interface you changed after another engineer tried it. What assumption broke, and which decision would you make again?\n\n \n\n\nWORKING AT MUBIT\n\nYour offer includes a salary, equity in Mubit, health insurance, your own equipment and unlimited model tokens for work.\n\nYou’ll work with the team in San Francisco on a flexible hybrid schedule.\n\nOur motto is “Seek forgiveness not permission.” You can put an early interface in a developer’s hands and change the API when their experience warrants it.\n\n \n\n\nPROCESS\n\nIntro chat → Walk through a developer tool you built → Design an API with an engineer → One-day paid work trial in San Francisco",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/mubit/519bd64c-0cff-47d8-acb0-6dd4dacd5c7b/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn profile",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you authorized to work in the United States?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "I require sponsorship",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "When could you start?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your salary expectations",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Can you work with us in person in San Francisco on a hybrid schedule?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-11T14:34:08Z"
+ },
+ "output_resume": "builder/2026-12-02/resumes/mubit--member-of-technical-staff-platform-research--19e619d3.docx",
+ "output_status": "builder/2026-12-02/status/mubit--member-of-technical-staff-platform-research--19e619d3.json",
+ "output_answers": "builder/2026-12-02/answers/mubit--member-of-technical-staff-platform-research--19e619d3.json",
+ "output_cover_letter": "builder/2026-12-02/cover_letters/mubit--member-of-technical-staff-platform-research--19e619d3.docx",
+ "job_link": "https://jobs.ashbyhq.com/mubit/519bd64c-0cff-47d8-acb0-6dd4dacd5c7b",
+ "apply_link": "https://jobs.ashbyhq.com/mubit/519bd64c-0cff-47d8-acb0-6dd4dacd5c7b/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you authorized to work in the United States?  (options: Yes | I require sponsorship | No)",
+  "[ANSWER, required] When could you start?",
+  "[ANSWER, optional] What are your salary expectations",
+  "[ANSWER, required] Can you work with us in person in San Francisco on a hybrid schedule?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location",
+  "[PROFILE, optional] LinkedIn profile"
+ ]
+}

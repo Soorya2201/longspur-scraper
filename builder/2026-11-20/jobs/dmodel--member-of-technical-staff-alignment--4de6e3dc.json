@@ -1,0 +1,174 @@
+{
+ "job_id": "dmodel--member-of-technical-staff-alignment--4de6e3dc",
+ "date_folder": "2026-11-20",
+ "key": "ashby:21a29e31-ca63-4b31-a0be-50b8f6416def",
+ "company": "dmodel",
+ "title": "Member of Technical Staff: Alignment",
+ "url": "https://jobs.ashbyhq.com/dmodel/21a29e31-ca63-4b31-a0be-50b8f6416def",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 53,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "machine learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$150K – $220K • Offers Equity • Offers Bonus",
+ "posted_at": "2026-11-21T02:49:07Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "MEMBER OF TECHNICAL STAFF, ALIGNMENT RESEARCH\nSAN FRANCISCO, CA · IN OFFICE, 5 DAYS A WEEK · FULL TIME · 1 OPENING\n\n\nABOUT D_MODEL\n\nd_model is an interpretability & alignment AI research lab. We partner with frontier labs to turn their models into capable interpretability and alignment researchers, and we use the agents we build for our own independent research. Our team has worked at OpenAI, Google, Anthropic, EleutherAI and MATS, among other places.\n\nAbout the Role\n\nThis team studies the science of alignment. We ask four questions:\n\n - What is misalignment, mechanistically, and what forms does it take?\n\n - How does it emerge during training, and how can we prevent it?\n\n - How can we reliably detect and measure it?\n\n - How can we robustly remove it, and verify that it’s gone?\n\nWe approach these questions mechanistically, studying model internals and training dynamics, with the goal of making alignment a more rigorous empirical science.\n\nThere are more promising directions here than we have time to explore. You’ll pursue them as research, and turn them into RL environments and tasks that teach AI agents to do this work. We’re open to candidates at any level of experience.\n\nWhat You’ll Do\n\n - Design and run experiments that advance our understanding of misalignment\n\n - Explore new research directions quickly, and decide which ones deserve more investment\n\n - Turn research directions into RL environments and tasks for training AI agents\n\n - Build clean, efficient experimental code and sound experimental designs\n\n - Share findings in team discussions, and work closely with researchers and engineers across the lab\n\nYou May Be a Good Fit If You\n\n - Have a strong background in alignment, interpretability or machine learning\n\n - Pick up new concepts and skills very quickly\n\n - Have a strong work ethic, and get things done quickly and correctly\n\n - Care deeply about solving alignment and interpretability problems\n\n - Are happy to work broadly and explore unfamiliar research areas\n\n - Have good engineering habits and sound experimental design skills\n\nStrong Candidates May Also Have\n\n - Research experience at a frontier lab, or as an Anthropic Fellow\n\n - First-author publications at NeurIPS, ICML, ICLR or EMNLP\n\n - Work on foundational ML papers or techniques\n\n - Research experience at a top quantitative trading firm\n\n - A completed MATS, SPAR or similar AI safety research program\n\n - Personal projects or write-ups in alignment or interpretability\n\n - For candidates newer to research: math (including Putnam), computer science or physics olympiad results\n\nWe encourage you to apply even if you don’t meet every qualification listed.\n\n\nWHAT WE OFFER EMPLOYEES\n\n - Platinum-tier medical (Blue Shield PPO or Kaiser HMO); dental and vision\n\n - Flexible PTO\n\n - Monthly workspace and wellness allowances\n\n - One conference a year fully covered\n\n - 401(k) with automatic enrollment\n\n - $10,000 Lifetime Fertility benefit\n\n - Catered lunch daily, and breakfast twice a week in the SF office\n\n - SF Moma museum membership\n\nLogistics\n\n - Location: We currently expect all staff to work from our San Francisco office five days a week.\n\n - Visa sponsorship: We sponsor visas. Not every role and candidate combination works out, but when we make an offer, we commit to a real effort, with support from immigration counsel we work with directly.\n\n - Compensation: We offer a competitive salary: $150-220,000 salary + equity + bonus + benefits)\n\nEqual Opportunity\n\nd_model is an equal opportunity employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, ancestry, age, disability, medical condition, genetic information, marital status, veteran status, or any other characteristic protected by law. If you need a reasonable accommodation during the application or interview process, let us know.\n\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/dmodel/21a29e31-ca63-4b31-a0be-50b8f6416def/application",
+  "questions": [
+   {
+    "label": "Full Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "All d_model employees work onsite from our SF office. If you are not currrently in the Bay Area, are you willing to relocate?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes, I am willing to relocate",
+     "No, I am not willing to relocate",
+     "Not applicable - I already live in the Bay Area"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Additional links (LinkedIn, GitHub, personal website, etc.)",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which areas are you interested in?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Operations",
+     "Member of Technical Staff: Alignment Researcher",
+     "Member of Technical Staff: Generalist - Supercompute",
+     "Member of Technical Staff: Training & RL Research"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Desired Employment Type",
+    "required": false,
+    "type": "ValueSelect",
+    "options": [
+     "Full-Time"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Why  are you interested in working at d_model?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If you were referred by a d_model employee, list their name below.",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 9,
+  "fetched_at": "2026-12-11T14:34:16Z"
+ },
+ "output_resume": "builder/2026-11-20/resumes/dmodel--member-of-technical-staff-alignment--4de6e3dc.docx",
+ "output_status": "builder/2026-11-20/status/dmodel--member-of-technical-staff-alignment--4de6e3dc.json",
+ "output_answers": "builder/2026-11-20/answers/dmodel--member-of-technical-staff-alignment--4de6e3dc.json",
+ "output_cover_letter": "builder/2026-11-20/cover_letters/dmodel--member-of-technical-staff-alignment--4de6e3dc.docx",
+ "job_link": "https://jobs.ashbyhq.com/dmodel/21a29e31-ca63-4b31-a0be-50b8f6416def",
+ "apply_link": "https://jobs.ashbyhq.com/dmodel/21a29e31-ca63-4b31-a0be-50b8f6416def/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] All d_model employees work onsite from our SF office. If you are not currrently in the Bay Area, are you willing to relocate?  (options: Yes, I am willing to relocate | No, I am not willing to relocate | Not applicable - I already live in the Bay Area)",
+  "[ANSWER, required] Are you legally authorized to work in the United States?  (options: Yes | No)",
+  "[ANSWER, required] Will you now or in the future require visa sponsorship?  (options: Yes | No | Other)",
+  "[ANSWER, optional] Additional links (LinkedIn, GitHub, personal website, etc.)",
+  "[ANSWER, required] Which areas are you interested in?  (options: Operations | Member of Technical Staff: Alignment Researcher | Member of Technical Staff: Generalist - Supercompute | Member of Technical Staff: Training & RL Research)",
+  "[ANSWER, optional] Desired Employment Type  (options: Full-Time)",
+  "[ANSWER, required] Why  are you interested in working at d_model?",
+  "[ANSWER, required] How did you hear about us?",
+  "[ANSWER, optional] If you were referred by a d_model employee, list their name below.",
+  "[PROFILE, required] Full Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Resume/CV"
+ ]
+}

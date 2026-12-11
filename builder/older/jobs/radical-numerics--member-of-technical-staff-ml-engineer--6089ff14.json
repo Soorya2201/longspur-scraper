@@ -1,0 +1,60 @@
+{
+ "job_id": "radical-numerics--member-of-technical-staff-ml-engineer--6089ff14",
+ "date_folder": "older",
+ "key": "ashby:1231630f-f9b5-4f0e-9b08-475fcfd2f3c6",
+ "company": "Radical Numerics",
+ "title": "Member of Technical Staff, ML Engineer",
+ "url": "https://jobs.ashbyhq.com/radical-numerics/1231630f-f9b5-4f0e-9b08-475fcfd2f3c6",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 78,
+ "priority_company": false,
+ "locations": [
+  "San Francisco"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "backend",
+  "distributed systems",
+  "docker",
+  "gpu",
+  "llm",
+  "machine learning",
+  "perception",
+  "python",
+  "rest apis",
+  "triton",
+  "vllm"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-07-03T18:18:16Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT US\n\n\n\nRadical Numerics http://radicalnumerics.ai is an AI research lab building general biological intelligence. Our mission is to master the code of life, and our purpose is to reduce human suffering.\n\n\n\nOur team created Evo, and started the field of generative genomics. Our work was featured on the cover of Science https://www.science.org/doi/10.1126/science.ado9336, and presented by our CEO on the main stage of TED2025 https://www.youtube.com/watch?v=EnbfoFUFm2s. Evo was used to create the first AI-generated CRISPR-Cas9, and the first AI whole genome https://www.biorxiv.org/content/10.1101/2025.09.12.675911v1 from scratch. Evo 2 https://www.nature.com/articles/s41586-026-10176-5, featured in Nature, is the largest fully open source AI project across any domain.\n\n\n\nIn October, we introduced Omnii-1, the world's most advanced multimodal genome language model, and a leap toward general biological intelligence. It unifies 28 biological modalities, spanning DNA, RNA, proteins, epigenomics, and more, in a single model trained on trillions of tokens of biological data In a world first https://x.com/exnx/status/2112580926651904379, Omnii-1 designed the first AI-generated bacteriophages to be administered to a human patient with an antibiotic-resistant infection under compassionate use. We released this news alongside seven other project areas https://www.radicalnumerics.ai/radical-advances, showing the model’s breadth of applications.\n\n\n\nThe same generative breakthroughs that enable life-saving cures also lowers the barrier to creating engineered threats and AI-generated bioweapons. We believe these forces are inseparable. Radical Numerics was founded to develop both the power to design and the responsibility to defend.\n\n\n\nABOUT THE ROLE\n\nAs a Member of Technical Staff, ML Engineer, this role owns the layer between the models and the people using them: the APIs, batch and compute systems, and services that make inference fast, reliable, and cheap at genome scale. You would build for our scientists and for the partners and developers who build on Omnii, our next-generation genome language model.\n\nYou care about throughput, latency, cost, and uptime, and you have real opinions about what a good developer experience feels like. The ML Engineer you build is how Omnii reaches the people using it to advance human health and biosecurity.\n\nThis role sits close to our product and data-partnership functions and our modeling team. You translate between what the science needs, what partners can consume, and what the infrastructure can deliver.\n\n\n\n\nWHAT YOU'LL DO\n\n - Build the inference APIs behind Omnii: real-time serving plus large batch scoring for genome- and variant-scale workloads, where a single job can be millions of sequences, latency-tolerant and cost-sensitive.\n\n - Design the compute and orchestration layer: job queues, autoscaling GPU inference, retries, fault tolerance, and the observability to run all of it against real SLAs.\n\n - Build the developer-facing product: the API surface, SDKs, and documentation that let an outside team depend on Omnii without hand-holding.\n\n - Drive down cost and latency per inference, and make performance predictable enough to price and guarantee.\n\n - Package the platform to run inside partner environments that cannot let data leave, including on-prem and air-gapped installs.\n\n - Work directly with our scientists and partners to shape the API around real inference workloads.\n   \n   \n\n\nWHAT WE'RE LOOKING FOR\n\n - You have built and operated backend or distributed systems at production scale, and you owned their reliability.\n\n - You have shipped a model as a service that other people depended on. You think in inference, serving, and throughput.\n\n - You have built asynchronous or batch job systems at scale. Genome-scale workloads should feel like familiar ground.\n\n - You write production code in Python and at least one typed language, and you are comfortable with containers and infrastructure as code.\n\n - You have product judgment. You can decide what to expose, what to hide, and how an API should feel to the person calling it.\n\n - You operate well with ambiguity and want the ownership of an early technical role.\n   \n   \n\n\nNICE TO HAVE\n\n - GPU inference internals: vLLM, TensorRT-LLM, or Triton, with hands-on performance tuning.\n\n - Experience deploying software into locked-down environments such as enterprise VPC, on-prem, or air-gapped.\n\n - Familiarity with genomics or computational biology, or a real appetite to learn it fast.\n\n - Experience standing up an external API product from the first endpoint forward.\n\nRadical Numerics is committed to equal employment opportunity and does not discriminate in any employment opportunities or practices based on an individual's race, color, creed, gender (including gender identity and gender expression), religion (all aspects of religious beliefs, observance or practice, including religious dress or grooming practices), marital status, registered domestic partner status, age, national origin or ancestry (including language use restrictions and possession of a driver’s license issued under California Vehicle Code section 12801.9), natural hair, physical or mental disability, political affiliation, medical condition (including cancer or a record or history of cancer, and genetic characteristics), sex (including pregnancy, childbirth, breastfeeding or related medical condition), genetic information, sexual orientation, military and veteran status or any other consideration made unlawful by federal, state, or local laws. It also prohibits unlawful discrimination based on the perception that anyone has any of those characteristics, or is associated with a person who has or is perceived as having any of those characteristics.\n\nRadical Numerics participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.",
+ "application": {
+  "status": "pending",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "application form not fetched yet"
+ },
+ "output_resume": "builder/older/resumes/radical-numerics--member-of-technical-staff-ml-engineer--6089ff14.docx",
+ "output_status": "builder/older/status/radical-numerics--member-of-technical-staff-ml-engineer--6089ff14.json",
+ "output_answers": "builder/older/answers/radical-numerics--member-of-technical-staff-ml-engineer--6089ff14.json",
+ "output_cover_letter": "builder/older/cover_letters/radical-numerics--member-of-technical-staff-ml-engineer--6089ff14.docx",
+ "job_link": "https://jobs.ashbyhq.com/radical-numerics/1231630f-f9b5-4f0e-9b08-475fcfd2f3c6",
+ "apply_link": "https://jobs.ashbyhq.com/radical-numerics/1231630f-f9b5-4f0e-9b08-475fcfd2f3c6",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not fetched yet; it will appear after the next scan."
+ ]
+}

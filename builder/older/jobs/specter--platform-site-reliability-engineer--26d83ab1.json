@@ -1,0 +1,62 @@
+{
+ "job_id": "specter--platform-site-reliability-engineer--26d83ab1",
+ "date_folder": "older",
+ "key": "ashby:ab171ab2-8811-4fef-8d63-b3e2e6bb2703",
+ "company": "Specter",
+ "title": "Platform Site Reliability Engineer",
+ "url": "https://jobs.ashbyhq.com/specter/ab171ab2-8811-4fef-8d63-b3e2e6bb2703",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 66,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "bash",
+  "c",
+  "ci/cd",
+  "debugging",
+  "embedded",
+  "kubernetes",
+  "linux",
+  "networking",
+  "python",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-20T23:33:50Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "COMPANY BACKGROUND\n\nSpecter's mission is to help automate the physical world.\n\nToday, we build video sensors with state-of-the-art AI agents that answer any question, anywhere in their environments. Our systems can automatically detect and reason about any physical activity captured on camera, from security incidents (e.g. perimeter intrusion, theft, LPR), to safety monitoring (e.g. PPE detection, injured people), to operational efficiency (e.g. material tracking, congestion monitoring). We offer both long range wireless (1km range) and wired sensor variants to suit any deployment.\n\nSoon, we will build robots, trained on top of the data we collect, to take action in these environments as well.\n\nOur co-founders Xerxes and Philip are passionate about empowering our partners in the fast approaching world of physical AI and robotics. We are a small, fast growing team who hail from Anduril, Tesla, Uber, and the U.S. Special Forces.\n\n\n\nTHE ROLE\n\nWe’re hiring a Platform Site Reliability Engineer to own the operational health, reliability, and scalability of the cloud platform behind our connected sensor fleet.\n\nThis is a high-ownership role at the intersection of site reliability and platform engineering. You’ll operate and improve our Kubernetes-based infrastructure, manage cloud resources through Terraform, strengthen observability and incident response, and build the systems that allow our engineering teams to deploy safely and move quickly.\n\nYou’ll work primarily across our AWS infrastructure and Kubernetes environments while partnering with application, AI, embedded systems, and fleet teams. You’ll help resolve production issues when they occur—and then improve the platform so they are less likely to happen again.\n\n\n\n\nRESPONSIBILITIES\n\nReactive — Triage & Recovery\n\n - Debug production issues across Kubernetes clusters, Linux systems, AWS infrastructure, networking, and application workloads.\n\n - Lead incidents from detection through recovery, coordinating across teams when failures span multiple parts of the system.\n\n - Participate in an on-call rotation and follow incidents through to durable fixes.\n\nSystems Builder — Close the Loop\n\n - Build, operate, and improve our Kubernetes platform and the AWS infrastructure supporting it.\n\n - Manage production infrastructure with Terraform, including reusable modules, automated validation, and safe change workflows.\n\n - Reduce operational toil through automation while improving deployment tooling, CI/CD, and developer workflows.\n\nObservability Owner — Platform Visibility\n\n - Design and improve observability into system health, functionality, and performance through logging, metrics, tracing, dashboards, and alerting across Kubernetes workloads and AWS infrastructure.\n\n - Define meaningful service-level indicators and objectives, and close telemetry gaps before they become incidents.\n\n - Develop runbooks, incident-response procedures, post-incident reviews, and operational readiness standards.\n\n\n\nQUALIFICATIONS\n\n - Strong Linux systems knowledge and experience diagnosing production systems.\n\n - Hands-on experience operating Kubernetes in production, including networking, storage, resource management, upgrades, and troubleshooting.\n\n - Strong experience using Terraform to manage production cloud infrastructure.\n\n - Experience with AWS, including IAM, networking, compute, storage, and EKS.\n\n - Solid networking fundamentals, including DNS, load balancing, firewalls, VPNs, subnets, and routing.\n\n - Experience building operational tooling and automation using Python, Go, Bash, or a similar language.\n\n - Strong ownership during incidents and the ability to turn ambiguous failures into lasting improvements.\n\n\n\nNICE TO HAVE\n\n - Experience supporting connected devices, edge computing, or on-premises infrastructure alongside cloud systems.\n\n - Experience with CI/CD, GitOps, or Kubernetes multi-cluster environments.\n\n - Familiarity with cloud and Kubernetes security practices.\n\n - Experience reading firmware logs or low-level Rust or C code when debugging across the edge-to-cloud boundary.\n\n - Experience with NixOS and managing Nix-based development infrastructure.",
+ "application": {
+  "status": "pending",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "application form not fetched yet"
+ },
+ "output_resume": "builder/older/resumes/specter--platform-site-reliability-engineer--26d83ab1.docx",
+ "output_status": "builder/older/status/specter--platform-site-reliability-engineer--26d83ab1.json",
+ "output_answers": "builder/older/answers/specter--platform-site-reliability-engineer--26d83ab1.json",
+ "output_cover_letter": "builder/older/cover_letters/specter--platform-site-reliability-engineer--26d83ab1.docx",
+ "job_link": "https://jobs.ashbyhq.com/specter/ab171ab2-8811-4fef-8d63-b3e2e6bb2703",
+ "apply_link": "https://jobs.ashbyhq.com/specter/ab171ab2-8811-4fef-8d63-b3e2e6bb2703",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not fetched yet; it will appear after the next scan."
+ ]
+}

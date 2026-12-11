@@ -1,0 +1,80 @@
+{
+ "job_id": "architect-labs--member-of-technical-staff-eda-algorithms--f760a507",
+ "date_folder": "2026-11-25",
+ "key": "ashby:bb19894e-9145-4f2a-b539-ec327b67a7a7",
+ "company": "Architect Labs",
+ "title": "Member of Technical Staff - EDA Algorithms",
+ "url": "https://jobs.ashbyhq.com/architect/bb19894e-9145-4f2a-b539-ec327b67a7a7",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "Palo Alto",
+  "Palo Alto, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "algorithms",
+  "backend",
+  "evaluation",
+  "gpu",
+  "optimization",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-26T00:46:58Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT ARCHITECT LABS\n\nArchitect Labs is advancing new frontiers in AI through silicon. Our goal is to compress end-to-end software to silicon timelines, and maximize intelligence per watt and per dollar for the world. Achieving this requires us to not only build our own radically competitive silicon products, but also reimagine how they are discovered, designed and produced at scale. We are a small exceptional team across silicon, systems, software and frontier AI. Our team has led research teams at nearly every frontier AI labs, and taped out some of the most complex SoCs in the world.\n\n\nWHAT YOU'LL DO\n\nA placer finishes twice as fast. The router spends the afternoon undoing its choices. Did the new algorithm buy us anything? You’ll have the blocks, the implementation flow, and the freedom to answer that question. Your job is to invent or accelerate physical design flows, tools and algorithms to change how we build chips end to end with AI, with focus on Place, Route, Clock tree, Synthesis, Hand off to Backend, power/timing estimations and over physical convergence.\n\n - Choose the research problem: Identify, analyze and size every bottleneck with the physical design team, prioritize them and solve every one. It might be congestion that only becomes visible after routing, or a timing update expensive enough to rule out an otherwise promising search strategy.\n\n - Build the solver: Own the algorithm, the flow, measurement and its implementation. That could mean a better objective for placement, an incremental graph update, or a parallel routing kernel. Profile it on real netlists and use what you learn to choose the next experiment.\n\n - Benchmark the full flow: Give the incumbent tool a fair run. Match constraints and compute budgets, then follow the result through routing. Measure elapsed time, slack, area, and routability, including on the blocks where your method loses.\n\n - Put the algorithm/flow into production: Work alongside the engineer closing the block. Make the solver reproducible, diagnose the corner cases together, and put it into the flow when the gains hold up.\n\n\nWHAT WE'D LIKE TO SEE\n\nQualifications & Skills:\n\n - Algorithm development: You’ve implemented an algorithm for placement, routing, timing, or a related EDA problem. A dissertation, open-source tool, or commercial product can all demonstrate that experience.\n\n - Implementation depth: You write performance-sensitive code and can explain how your choice of data structures or numerical methods affected runtime, memory use, and solution quality on larger designs.\n\n - Experimental judgment: You design reproducible comparisons against strong baselines and can describe a case where a promising result failed to hold up downstream.The typo fixes from the last round (cover date, “Agrani Labs wins”, the double space) are still in place.\n\n - GPU Acceleration: Experience accelerating placement, routing, or timing analysis with incremental methods or GPU parallelism.\n\n - AI for Physical Design: Worked on numerical optimization, combinatorial solvers, or learned cost models for physical design.\n\nBonus:\n\n - Experience working on industry standard tool development for Synopsys, Cadence, Siemens, etc - especially on digital physical design space.\n\n - Experience working on research teams focused on AI for chip design, GPU-accelerated EDA tools for physical design etc.\n\n\nWHAT WE OFFER\n\nCompetitive compensation, equity, and the opportunity to work on new tools, and methodologies to advance AI-driven physical design.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/architect/bb19894e-9145-4f2a-b539-ec327b67a7a7/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-11T14:34:13Z"
+ },
+ "output_resume": "builder/2026-11-25/resumes/architect-labs--member-of-technical-staff-eda-algorithms--f760a507.docx",
+ "output_status": "builder/2026-11-25/status/architect-labs--member-of-technical-staff-eda-algorithms--f760a507.json",
+ "output_answers": "builder/2026-11-25/answers/architect-labs--member-of-technical-staff-eda-algorithms--f760a507.json",
+ "output_cover_letter": "builder/2026-11-25/cover_letters/architect-labs--member-of-technical-staff-eda-algorithms--f760a507.docx",
+ "job_link": "https://jobs.ashbyhq.com/architect/bb19894e-9145-4f2a-b539-ec327b67a7a7",
+ "apply_link": "https://jobs.ashbyhq.com/architect/bb19894e-9145-4f2a-b539-ec327b67a7a7/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

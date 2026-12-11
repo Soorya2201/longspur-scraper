@@ -1,0 +1,132 @@
+{
+ "job_id": "wispr-flow--platform-engineer-developer-experience--445a6bcc",
+ "date_folder": "older",
+ "key": "ashby:e3f2d9e6-f32d-4121-a51a-7c67720242d6",
+ "company": "Wispr Flow",
+ "title": "Platform Engineer, Developer Experience",
+ "url": "https://jobs.ashbyhq.com/wispr-flow/e3f2d9e6-f32d-4121-a51a-7c67720242d6",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "ci/cd",
+  "debugging",
+  "machine learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$220K – $300K • Offers Equity",
+ "posted_at": "2026-10-16T05:52:12Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT WISPR\n\nWispr is an AI research and product company building the voice interface for computing. AI can now reason, code, and act. Yet, humans still do the work of the interface. We think that’s backwards. https://wisprflow.ai/post/the-master-plan\n\nOur first products are Flow, which lets you speak naturally in any application, and Notetaker, which builds context across conversations. We’re building toward an interface that can perceive, understand, and take action with earned trust. That means solving hard problems across models, systems, and product - and caring about the final human experience as deeply as the technology underneath it.\n\n\nWe’re a talent-dense team that holds strong opinions, tests them quickly, and builds technology that sparks joy. Our goal is to build the first voice interface used every day by a billion people.\n\n\n\nABOUT THE ROLE\n\nYou’ll own the systems that help Wispr engineers build, test, and ship confidently as we scale. You’ll improve CI/CD, testing environments, and local development workflows, and make agentic coding tools more effective in everyday engineering. Your work will give teams faster, more trustworthy feedback and remove friction across our client and backend codebases.\n\n\nWHAT YOU’LL DO\n\n - Build and operate fast, reliable CI/CD pipelines, improving build times, failure diagnostics, and release workflows\n\n - Create isolated, reproducible environments for testing onboarding, dictation, Notetaker, and other core experiences\n\n - Make local setup, testing, and debugging straightforward, with consistent behavior across development and CI\n\n - Improve the environments, context, and tooling that help coding agents make changes and verify their work\n\n - Find recurring sources of engineering friction and measure improvements in feedback time, reliability, and manual effort\n\n\nYOU MAY BE A FIT IF\n\n - You’ve built and operated developer tooling, CI/CD systems, or internal platforms at a hyper-scaling company that other engineers relied on\n\n - You’ve made complex build, test, or development workflows faster and more dependable\n\n - You debug problems across application code, infrastructure, and development environments\n\n - You use agentic coding tools deeply and have clear ideas about how to improve their effectiveness\n\n - You work closely with engineers to understand their needs and build tools they choose to use\n\n - You take ownership from identifying a problem through shipping, adoption, and ongoing reliability\n\nPrior experience in voice, ML, or our exact toolchain is not required.\n\n\nGET TO KNOW US\n\n - Our operating principles https://wisprflow.ai/post/our-operating-principles\n\n - Our Series B https://wisprflow.ai/post/series-b\n\n - Advancing HCI https://wisprflow.ai/post/advancing-hci\n\n - Introducing Wispr Advanced Interfaces Lab https://wisprflow.ai/post/wispr-labs\n\n\n\n\nLOGISTICS\n\nWe sponsor H1B, O1, EB1, L1, STEM OPT, and more. We can't guarantee sponsorship for every role, but if we make you an offer we'll make every reasonable effort, with help from our immigration law firm.\n\nWe strongly encourage you to apply even if you don't meet every qualification. The strongest candidates we meet rarely do, so don't exclude yourself prematurely. We're rethinking how humans interact with AI, and doing that well demands diversity of perspective and experience.\n\nWe're committed to a fair and accessible interview process. If you need any accommodations or adjustments, please let us know.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/wispr-flow/e3f2d9e6-f32d-4121-a51a-7c67720242d6/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please provide an example or evidence of your exceptional ability.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why are you interested in this position?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please provide a 1-2 minute video (janky talking head is great, no editing) on why Wispr Flow is the company you'd like to scale to millions of users and talk briefly about the accomplishment you're most proud of",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently located in the Bay area and willing to work on-site? ",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No, but willing to relocate",
+     "No, only open to remote",
+     "No, but willing to travel 1wk per month to San Francisco"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the US for any employer?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-11T14:35:59Z"
+ },
+ "output_resume": "builder/older/resumes/wispr-flow--platform-engineer-developer-experience--445a6bcc.docx",
+ "output_status": "builder/older/status/wispr-flow--platform-engineer-developer-experience--445a6bcc.json",
+ "output_answers": "builder/older/answers/wispr-flow--platform-engineer-developer-experience--445a6bcc.json",
+ "output_cover_letter": "builder/older/cover_letters/wispr-flow--platform-engineer-developer-experience--445a6bcc.docx",
+ "job_link": "https://jobs.ashbyhq.com/wispr-flow/e3f2d9e6-f32d-4121-a51a-7c67720242d6",
+ "apply_link": "https://jobs.ashbyhq.com/wispr-flow/e3f2d9e6-f32d-4121-a51a-7c67720242d6/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Please provide an example or evidence of your exceptional ability.",
+  "[ANSWER, required] Why are you interested in this position?",
+  "[ANSWER, optional] Please provide a 1-2 minute video (janky talking head is great, no editing) on why Wispr Flow is the company you'd like to scale to millions of users and talk briefly about the accomplishment you're most proud of",
+  "[ANSWER, required] Are you currently located in the Bay area and willing to work on-site?  (options: Yes | No, but willing to relocate | No, only open to remote | No, but willing to travel 1wk per month to San Francisco)",
+  "[ANSWER, optional] Are you legally authorized to work in the US for any employer?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Website URL",
+  "[PROFILE, required] Resume"
+ ]
+}

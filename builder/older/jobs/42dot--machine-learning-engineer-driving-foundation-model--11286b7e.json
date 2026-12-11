@@ -1,0 +1,120 @@
+{
+ "job_id": "42dot--machine-learning-engineer-driving-foundation-model--11286b7e",
+ "date_folder": "older",
+ "key": "ashby:65bd0f6e-1e77-438f-9c52-5730922f132a",
+ "company": "42dot",
+ "title": "Machine Learning Engineer, Driving Foundation Models",
+ "url": "https://jobs.ashbyhq.com/42dot/65bd0f6e-1e77-438f-9c52-5730922f132a",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "Sunnyvale, United States",
+  "San Francisco, Califonia"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "azure",
+  "c++",
+  "deep learning",
+  "diffusion",
+  "distributed training",
+  "docker",
+  "evaluation",
+  "gcp",
+  "gpu",
+  "hugging face",
+  "inference optimization"
+ ],
+ "jd_skills_missing_from_resume": [
+  "go"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-27T17:25:12Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "WE ARE LOOKING FOR THE BEST\n\n\n\n\nABOUT US\n\n42dot is a mobility AI company committed to solving mobility challenges with software and AI. As the Global Software Center of Hyundai Motor Group, 42dot pioneers the future of mobility by advancing the development of software-defined vehicles. \n\nWe develop safety-first, user-centric software-defined vehicle technologies that deliver the latest performance through continuous updates like smartphones. By advancing software and AI technology, 42dot envisions a world where everything is connected and moves autonomously through a self-managing urban transportation operating system.\n\n\n\n\n\nABOUT THE ROLE\n\nDevelop driving and physical AI foundation models. Support Aria VLA model development.\n\nResponsibilities\n\n -  Data Curation & Pretraining: Design and manage massive, multi-terabyte datasets, including data scraping, filtering, deduplication, tokenization, and synthetic data generation.\n\n - Distributed Model Training: Scale training across massive GPU/TPU clusters using parallel processing, custom data loaders, and framework optimization (PyTorch, JAX, or TensorFlow).\n\n - Post-Training & Alignment: Implement instruction tuning, Reinforcement Learning from Human Feedback (RLHF), or direct preference optimization to align models with safety and behavior goals.\n\n - Inference & Optimization: Compress and optimize models (quantization, pruning, speculative decoding) to run at low latency on cloud infrastructure or edge hardware like smartphones and robotics.\n\n - Evaluation & Guardrails: Build benchmarking harnesses, hallucination checkers, and red-teaming pipelines to test model accuracy and safety.\n\n\n\nQualifications\n\n - Languages: Python, C++, and Golang (for high-throughput systems).\n\n - Frameworks: PyTorch, JAX, Hugging Face ecosystem, vLLM.\n\n - Infrastructure: Kubernetes, Docker, multi-node distributed training (Megatron-LM, DeepSpeed), and cloud platforms (AWS, Azure, Google Cloud).\n\n - Math & Theory: Linear algebra, calculus, probability, statistics, and deep learning architectures (Transformers, diffusion models).\n\nInterview Process\n\n - Application Review - Coding Test - 1st interview - 2nd interview - Offer Negotiation - Hiring\n\n - The screening procedures may vary depending on the position, schedule, or other circumstances.\n   \n   You will be individually notified of the screening schedule and results via the email address provided in your application.\n\nCompensation\n\n - $175,000 - $250,000\n\nAdditional Information\n\n - In accordance with fair hiring practices, do not include any personal information unrelated to your job qualifications (e.g., Social Security Number, family relations, marital status, age, photo, physical condition, place of birth, etc.) in your resume.\n\n - All documents must be submitted in PDF format and under 30MB in size.\n\n -  If you experience issues uploading your resume, please send it along with the job posting URL to recruit@42dot.ai.\n\n - We strongly encourage applications from U.S. veterans and candidates eligible for employment preference under applicable laws.\n\n - Qualified individuals with disabilities are encouraged to apply and will receive consideration under the Americans with Disabilities Act (ADA).\n\n - 42dot does not accept unsolicited resumes and will not pay fees for any such submissions. Equal Opportunity Statement\n\n - 42dot is an Equal Opportunity Employer. We celebrate diversity and are committed to creating an inclusive environment for all employees, regardless of race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, or veteran status.\n\n\n\n※ Please review the following information before applying.\n\n - How to work in 42dot, About 42dot Way → https://42dot.ai/careers/way\n\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/42dot/65bd0f6e-1e77-438f-9c52-5730922f132a/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Motivation",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "1. Are you legally authorized to work in the US?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "2. Do you now, or will you in the future, require immigration sponsorship for work authorization (for example, H-1B status)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "2-1. If Yes: - What type of visa sponsorship will you require? - Do you currently hold a valid U.S. visa?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-11T14:35:17Z"
+ },
+ "output_resume": "builder/older/resumes/42dot--machine-learning-engineer-driving-foundation-model--11286b7e.docx",
+ "output_status": "builder/older/status/42dot--machine-learning-engineer-driving-foundation-model--11286b7e.json",
+ "output_answers": "builder/older/answers/42dot--machine-learning-engineer-driving-foundation-model--11286b7e.json",
+ "output_cover_letter": "builder/older/cover_letters/42dot--machine-learning-engineer-driving-foundation-model--11286b7e.docx",
+ "job_link": "https://jobs.ashbyhq.com/42dot/65bd0f6e-1e77-438f-9c52-5730922f132a",
+ "apply_link": "https://jobs.ashbyhq.com/42dot/65bd0f6e-1e77-438f-9c52-5730922f132a/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Motivation",
+  "[ANSWER, required] 1. Are you legally authorized to work in the US?",
+  "[ANSWER, required] 2. Do you now, or will you in the future, require immigration sponsorship for work authorization (for example, H-1B status)?",
+  "[ANSWER, optional] 2-1. If Yes: - What type of visa sponsorship will you require? - Do you currently hold a valid U.S. visa?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

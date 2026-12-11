@@ -1,0 +1,130 @@
+{
+ "job_id": "dexmate--embedded-motor-controls-engineer-robotics--66d29118",
+ "date_folder": "older",
+ "key": "ashby:09567566-2f0a-4a83-80b9-58023f74985d",
+ "company": "Dexmate",
+ "title": "Embedded Motor Controls Engineer, Robotics",
+ "url": "https://jobs.ashbyhq.com/dexmate/09567566-2f0a-4a83-80b9-58023f74985d",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 69,
+ "priority_company": false,
+ "locations": [
+  "Fremont, California",
+  "Fremont Office"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c",
+  "c++",
+  "debugging",
+  "embedded",
+  "python",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-04T08:23:10Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT DEXMATE\n\nDexmate is building the foundation for physical AI — combining a new generation of robots with a universal Physical AI OS, making robots as easy to build and deploy as software. Today, robotics is fragmented, slow, and closed: most builders are forced to reinvent the same stack again and again, and most ideas never make it past the prototype stage. We exist to change that. Our mission is to democratize robotics by lowering the barrier to entry, delivering a plug-and-play platform for developers, researchers, and enterprises, and cultivating an open ecosystem that accelerates the evolution of physical AI.\n\nIf you want to help shape the next layer of human capability — and believe the future of robotics should be built together, not in isolation — we'd love to build it with you.\n\n\n\n\nTHE ROLE\n\nWe are looking for an Embedded Motor Controls Engineer to develop the real-time firmware that makes robot actuators precise, responsive and reliable. You will own motor-control implementation, encoder integration, servo tuning, communications and fault handling. This is a hands-on firmware and controls role with substantial time on the bench and on real actuators.\n\n\n\n\nRESPONSIBILITIES\n\n - Implement and validate field-oriented control for PMSM or BLDC motors, including current-loop timing, sensing, PWM and parameter calibration.\n\n - Develop torque, speed and position control, tune servo response and diagnose instability, friction, saturation and sensing issues on real hardware.\n\n - Integrate encoders and other feedback sensors, including alignment, calibration, timing and fault detection.\n\n - Build deterministic command and telemetry interfaces using the selected actuator bus, such as CAN/CAN FD or EtherCAT.\n\n - Implement current, voltage and thermal limits, derating and fault recovery in coordination with the drive engineer and actuator lead.\n\n - Develop automated bench and HIL tests with validation engineers; maintain reproducible firmware releases, diagnostics and production calibration procedures.\n\n\n\n\nMINIMUM QUALIFICATIONS\n\n - Strong embedded C or C++ skills and experience developing real-time firmware on MCUs or DSPs.\n\n - Implemented field-oriented control and tuned motor or servo control loops on physical hardware, with measurable performance results.\n\n - Experience with encoder feedback, ADC and PWM timing, interrupts, and bare-metal or RTOS execution.\n\n - Comfort reading schematics and debugging with oscilloscopes, logic analyzers and hardware debuggers; ability to collaborate across firmware, power electronics and mechanics.\n\n\n\n\nPREFERRED QUALIFICATIONS\n\n - Experience with TI C2000, STM32, ARM Cortex-M or similar motor-control platforms.\n\n - Experience with EtherCAT or CAN-based servo networks, torque control, system identification or friction compensation.\n\n - Experience with HIL, fault injection, production calibration and Python-based test automation",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/dexmate/09567566-2f0a-4a83-80b9-58023f74985d/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "What aspect of our tech excites you most?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work from or relocate to Fremont",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What's your LinkedIn link?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What's your earliest start date?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What's your expected base salary range?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "<$70K",
+     "$70K - $100K",
+     "$100K - $130K",
+     "$130K - $160K",
+     "$160K - $190K",
+     "$190K - $220K",
+     "$220K - $250K",
+     "$250K - $300K",
+     ">$300K"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-11T14:34:31Z"
+ },
+ "output_resume": "builder/older/resumes/dexmate--embedded-motor-controls-engineer-robotics--66d29118.docx",
+ "output_status": "builder/older/status/dexmate--embedded-motor-controls-engineer-robotics--66d29118.json",
+ "output_answers": "builder/older/answers/dexmate--embedded-motor-controls-engineer-robotics--66d29118.json",
+ "output_cover_letter": "builder/older/cover_letters/dexmate--embedded-motor-controls-engineer-robotics--66d29118.docx",
+ "job_link": "https://jobs.ashbyhq.com/dexmate/09567566-2f0a-4a83-80b9-58023f74985d",
+ "apply_link": "https://jobs.ashbyhq.com/dexmate/09567566-2f0a-4a83-80b9-58023f74985d/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] What aspect of our tech excites you most?",
+  "[ANSWER, required] Are you able to work from or relocate to Fremont",
+  "[ANSWER, required] What's your LinkedIn link?",
+  "[ANSWER, required] What's your earliest start date?",
+  "[ANSWER, required] What's your expected base salary range?  (options: <$70K | $70K - $100K | $100K - $130K | $130K - $160K | $160K - $190K | $190K - $220K | $220K - $250K | $250K - $300K | >$300K)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

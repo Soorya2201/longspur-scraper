@@ -1,0 +1,190 @@
+{
+ "job_id": "pragmatike--research-engineer-simulation-pacific-time--ccdc50d5",
+ "date_folder": "2026-12-08",
+ "key": "ashby:82b6b154-7c35-4613-b16f-e03d8b30cd34",
+ "company": "Pragmatike",
+ "title": "Research Engineer, Simulation (Pacific Time)",
+ "url": "https://jobs.ashbyhq.com/pragmatike/82b6b154-7c35-4613-b16f-e03d8b30cd34",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "Los Angeles",
+  "United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c++",
+  "cuda",
+  "debugging",
+  "evaluation",
+  "gpu",
+  "python",
+  "reinforcement learning",
+  "robotics",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-08T11:52:15Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "Location: San Francisco, CA (on-site). Remote candidates may also be considered if their working hours overlap 70–80% with San Francisco\nStart Date: ASAP\nLanguage(s): English\nType: Full-time employment (direct hire)\n\n\n\n\nABOUT THE OPPORTUNITY\n\nOur client is a fast-growing, YC-backed AI infrastructure company building reliable, fair and open infrastructure for AI data. Its marketplace and platform are already used by startups, Fortune 500 companies and frontier AI labs.\n\nThey are looking for a Research Engineer, Simulation to build complex, realistic simulations across robotics and other physical and interactive scenarios.\n\nYou will design the simulated worlds that AI systems learn in and are evaluated against, owning everything from physics and assets to task definitions, success criteria and the infrastructure that runs them at scale.\n\nYou will work with physics engines such as MuJoCo, Genesis and NVIDIA Newton, as well as game engines such as Unity and Unreal.\n\nThis is a full-time, direct-hire role based primarily in San Francisco, with the team working mostly in person.\n\n\n\n\nWHAT YOU'LL DO\n\n - Design and build realistic simulation environments across robotics (manipulation, locomotion, mobile and multi-robot systems), as well as households, warehouses, factories, vehicles, games and other 3D worlds.\n\n - Define tasks, initial states, goals, success and failure conditions, and automated checks to reliably evaluate outcomes.\n\n - Model physical interactions, including contact dynamics, articulated and deformable objects, cloth, fluids, sensors and actuators, calibrating them against real-world data where needed.\n\n - Generate and validate simulation-ready assets, including collision proxies, SDFs, part decomposition, articulation, masses and friction.\n\n - Build procedural generation and randomization pipelines for scene layouts, assets, materials, lighting and dynamics.\n\n - Scale simulations across GPUs and clusters, using parallel worlds, fast resets and deterministic replay. Optimize throughput and cost.\n\n - Turn simulations into reusable benchmarks, evaluation suites and synthetic data, with clear specifications and documentation.\n\n - Collaborate with research, engineering and robotics teams, and when needed, customers and data partners.\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\n - Hands-on experience building and debugging physics-based simulations using MuJoCo / MJX / MuJoCo Warp, Isaac Sim / Isaac Lab, Genesis, Newton / Warp, PyBullet, Drake or a comparable engine.\n\n - Experience shipping environments used to train or evaluate models, including ownership of observation and action spaces, resets, task logic and scoring.\n\n - Strong understanding of simulation failure modes, including contact instability, timestep and solver choices, coordinate-frame bugs, non-determinism and simulator artifacts.\n\n - Strong Python skills.\n\n - Experience with GPU-parallel simulation or distributed rollout and evaluation infrastructure.\n\n - Ability to turn prototypes into polished, documented environment suites without a fully prescribed roadmap.\n\n - The company prioritizes technical aptitude and learning potential over years of experience, so motivated candidates are encouraged to apply even if they do not meet every criterion.\n\n\n\n\nNICE TO HAVE\n\n - C++, CUDA or Warp kernel experience.\n\n - Experience building interactive 3D worlds in Unity, Unreal or Godot.\n\n - Familiarity with URDF, MJCF, USD / OpenUSD, Blender, photogrammetry or 3D scanning.\n\n - Experience with domain randomization, system identification, sim-to-real transfer or world models.\n\n - Background in reinforcement learning, imitation learning or vision-language-action models.\n\n - Published or open-source work in simulation, differentiable physics, procedural content generation, benchmarks or embodied AI.\n\n - Early-stage startup experience and strong communication skills.\n\n\n\n\nWHY THIS OPPORTUNITY\n\n - Build the worlds AI learns in: Create simulations used to train and evaluate frontier AI systems.\n\n - Own the full process: Work across physics, assets, task design, evaluation and infrastructure.\n\n - Technical freedom: Choose and push the right simulation engines for each scenario.\n\n - Work with an exceptional team: Collaborate with researchers and engineers from leading AI labs, big tech and top research institutions.\n\n - Join a fast-growing company: Work on AI infrastructure backed by eight-figure funding, with offices in San Francisco and Singapore.\n\n\n\n\nEQUAL OPPORTUNITY & PRIVACY\n\nPragmatike is an Equal Opportunity Employer and is committed to providing equal employment opportunities to all applicants without discrimination. We recruit on behalf of our clients and prohibit discrimination and harassment based on race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state, or local laws.\n\nThis policy applies to all terms and conditions of employment, including recruiting, hiring, placement, promotion, termination, layoff, recall, transfer, leaves of absence, compensation, and training.\n\nWe are committed to a fair and inclusive hiring process. We process your personal data solely for recruitment purposes, in accordance with applicable privacy laws, and maintain reasonable safeguards to protect your information. Your data may be shared with our client(s) for hiring consideration, but will not be disclosed to third parties outside of the recruitment process.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/pragmatike/82b6b154-7c35-4613-b16f-e03d8b30cd34/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin URL",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone / Whatsapp",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Total years of experience",
+    "required": true,
+    "type": "Number",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Ideal compensation (USD/year)",
+    "required": true,
+    "type": "Number",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work in alignment with US Pacific business hours (approximately 3 hours difference from San Francisco)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What best describes your experience with simulation?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Built simulation environments from scratch",
+     "Developed or modified existing simulation frameworks",
+     "Used simulation tools for research or experimentation",
+     "Worked with simulated data but did not build simulations",
+     "No practical experience"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have practical experience in any of the following areas?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Synthetic data generation",
+     "Data anonymization / privacy engineering",
+     "AI agent training / evaluation",
+     "Machine learning research / experimentation",
+     "Simulation development / simulation environments",
+     "Robotics / physics-based simulation",
+     "None of the above"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Which programming languages have you used professionally?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Python",
+     "C++",
+     "C#",
+     "Java",
+     "JavaScript / TypeScript"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If selected, when would you be available to start?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Immediately",
+     "Within 1 week",
+     "Within 2 weeks",
+     "Within 1 month",
+     "Other"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-12-11T14:34:02Z"
+ },
+ "output_resume": "builder/2026-12-08/resumes/pragmatike--research-engineer-simulation-pacific-time--ccdc50d5.docx",
+ "output_status": "builder/2026-12-08/status/pragmatike--research-engineer-simulation-pacific-time--ccdc50d5.json",
+ "output_answers": "builder/2026-12-08/answers/pragmatike--research-engineer-simulation-pacific-time--ccdc50d5.json",
+ "output_cover_letter": "builder/2026-12-08/cover_letters/pragmatike--research-engineer-simulation-pacific-time--ccdc50d5.docx",
+ "job_link": "https://jobs.ashbyhq.com/pragmatike/82b6b154-7c35-4613-b16f-e03d8b30cd34",
+ "apply_link": "https://jobs.ashbyhq.com/pragmatike/82b6b154-7c35-4613-b16f-e03d8b30cd34/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Total years of experience",
+  "[ANSWER, required] Ideal compensation (USD/year)",
+  "[ANSWER, required] Are you able to work in alignment with US Pacific business hours (approximately 3 hours difference from San Francisco)?",
+  "[ANSWER, required] What best describes your experience with simulation?  (options: Built simulation environments from scratch | Developed or modified existing simulation frameworks | Used simulation tools for research or experimentation | Worked with simulated data but did not build simulations | No practical experience)",
+  "[ANSWER, required] Do you have practical experience in any of the following areas?  (options: Synthetic data generation | Data anonymization / privacy engineering | AI agent training / evaluation | Machine learning research / experimentation | Simulation development / simulation environments | Robotics / physics-based simulation | None of the above)",
+  "[ANSWER, required] Which programming languages have you used professionally?  (options: Python | C++ | C# | Java | JavaScript / TypeScript)",
+  "[ANSWER, required] If selected, when would you be available to start?  (options: Immediately | Within 1 week | Within 2 weeks | Within 1 month | Other)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Linkedin URL",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Phone / Whatsapp"
+ ]
+}

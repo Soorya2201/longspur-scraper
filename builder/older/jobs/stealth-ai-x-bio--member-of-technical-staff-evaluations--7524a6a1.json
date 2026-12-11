@@ -1,0 +1,122 @@
+{
+ "job_id": "stealth-ai-x-bio--member-of-technical-staff-evaluations--7524a6a1",
+ "date_folder": "older",
+ "key": "ashby:7d5bef69-be43-4b08-b8eb-4deb83638362",
+ "company": "Stealth - AI x Bio",
+ "title": "Member of Technical Staff, Evaluations",
+ "url": "https://jobs.ashbyhq.com/AI-bio/7d5bef69-be43-4b08-b8eb-4deb83638362",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "London or San Francisco"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "databases",
+  "docker",
+  "evaluation",
+  "llm",
+  "machine learning",
+  "python",
+  "statistics",
+  "vllm"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-05T18:08:35Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "THE OPPORTUNITY\n\nWe're a stealth startup in AI and bio, building infrastructure for data generation. The team is small and elite, the problems are hard, and the foundations are being laid right now. You'd help write them from the first line, with real ownership and a direct line to the founders.\n\n\n\n\nABOUT US\n\nAI for biology has a data problem. The data that matters most doesn't exist yet, so we're building the infrastructure to produce it, with quality and traceability built in from day one. We're in stealth and heads-down on execution. We'll share more about what we're building once you've spoken with the team.\n\n\n\n\nTHE ROLE\n\nYou will own how we evaluate our models and agents. That covers the biological models the agents use as tools as well as the agents themselves, and both how agents plan scientific work and how they carry it out. You will work with our scientists to turn their workflows into benchmarks for long-horizon scientific tasks, write the checks that decide whether an answer is correct and supported by the data, and run the internal benchmark we use to compare models and harnesses. You will design benchmarks that stay hard as models improve, protect them against leakage, memorised answers and gaming, and report results with the uncertainty they carry. When results shift unexpectedly, you will trace the change to its cause, whether that is the model, the harness or the evaluation itself.\n\nYou will also own the data the team trains and evaluates on: sourcing external datasets, preparing our own experimental data, and building the tools researchers use to understand where models fail. Scientific data is noisy and grows over time, so every evaluation must account for noise, be easy to rerun, and be documented well enough for others to trust.\n\nYou will report into the intelligence team and work closely with the RL, Bio ML and infrastructure engineers, as well as with our scientists.\n\n\n\n\nWHO YOU ARE\n\nYou have built evaluations or benchmarks for language models, agents or scientific models, and you have found problems in results that others had taken at face value. You read the traces before trusting a score, and treat an unexpectedly high result as a bug until it has been checked. A background in biology is not required, as you will be working closely with our scientists.\n\n\n\n\nMUST HAVE\n\n◆ Building evaluations, benchmarks or task suites for language models or agents, including the scoring code.\n\n◆ Long-horizon agent tasks that use tools such as search, databases and code execution.\n\n◆ Detecting reward hacking, grader exploits, data contamination and label leakage, and the other ways a score can mislead.\n\n◆ Statistics for noisy results: repeats, uncertainty and deciding when two runs really differ.\n\n◆ Model-based grading and rubric design, including calibrating LLM judges against expert ratings.\n\n◆ Hands-on experience with evaluation frameworks such as Harbor, Inspect or Prime Intellect's verifiers, and building evaluations that rerun reproducibly.\n\n◆ Clear writing and communication about evaluation design, results and their limitations.\n\n◆ Strong Python and daily use of coding agents.\n\n\n\n\nNICE TO HAVE\n\n◆ Experience evaluating models on biological or other experimental data.\n\n◆ Public benchmarks or evaluation libraries you built or contributed to.\n\n◆ Familiarity with how agentic benchmarks such as SWE-bench Verified or Terminal-Bench are built, and the ways they can be exploited.\n\n◆ Running agent evaluations in containers or sandboxes, in parallel and at volume.\n\n◆ Inference engines such as vLLM or SGLang, for serving the models under evaluation.\n\n\n\n\nHOW WE WORK\n\nThe role is based in London or San Francisco. We work in the open, write decisions down, and expect each person to own their area and make the calls inside it.\n\nEveryone gets 30 days of annual leave plus local public holidays. In the UK that comes with a pension with a 10% employer contribution and Bupa private health cover; in the US, a 401(k) with matching and health cover. We add to these as the team grows.\n\n\n\n\nOUR PROCESS\n\nFour stages: a screening call, a behavioural interview, an in-person technical session with the team on a real problem from our work, and references.\n\nIf you are not sure you fit, apply anyway.\n\nWe are an equal opportunity employer. We make hiring decisions on merit, scope-fit, and the strength of the working relationship we expect to build with each hire. Applications welcome from candidates of any background.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/AI-bio/7d5bef69-be43-4b08-b8eb-4deb83638362/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Additional links (Website, research paper, etc.)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn profile",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you have the right to work in the United Kingdom?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now or will you in the future require sponsorship in the UK?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about this opportunity?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-11T14:34:29Z"
+ },
+ "output_resume": "builder/older/resumes/stealth-ai-x-bio--member-of-technical-staff-evaluations--7524a6a1.docx",
+ "output_status": "builder/older/status/stealth-ai-x-bio--member-of-technical-staff-evaluations--7524a6a1.json",
+ "output_answers": "builder/older/answers/stealth-ai-x-bio--member-of-technical-staff-evaluations--7524a6a1.json",
+ "output_cover_letter": "builder/older/cover_letters/stealth-ai-x-bio--member-of-technical-staff-evaluations--7524a6a1.docx",
+ "job_link": "https://jobs.ashbyhq.com/AI-bio/7d5bef69-be43-4b08-b8eb-4deb83638362",
+ "apply_link": "https://jobs.ashbyhq.com/AI-bio/7d5bef69-be43-4b08-b8eb-4deb83638362/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Additional links (Website, research paper, etc.)",
+  "[ANSWER, required] Do you have the right to work in the United Kingdom?",
+  "[ANSWER, required] Do you now or will you in the future require sponsorship in the UK?",
+  "[ANSWER, required] How did you hear about this opportunity?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn profile"
+ ]
+}

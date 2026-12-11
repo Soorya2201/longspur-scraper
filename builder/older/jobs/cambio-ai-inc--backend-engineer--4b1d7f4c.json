@@ -1,0 +1,188 @@
+{
+ "job_id": "cambio-ai-inc--backend-engineer--4b1d7f4c",
+ "date_folder": "older",
+ "key": "ashby:34400221-9b07-4db9-929b-3441bdf00dd4",
+ "company": "Cambio AI Inc.",
+ "title": "Backend Engineer",
+ "url": "https://jobs.ashbyhq.com/cambio/34400221-9b07-4db9-929b-3441bdf00dd4",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "Waterloo",
+  "New York City",
+  "Waterloo-Kitchener, Ontario"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "backend",
+  "databases",
+  "debugging",
+  "django",
+  "frontend",
+  "git",
+  "javascript",
+  "kubernetes",
+  "llm",
+  "next.js",
+  "python"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-09-02T17:54:48Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "Cambio is a software platform for real estate decarbonization. We help commercial real estate owners bring their portfolios to net-zero with an AI-driven sustainability, asset, and investment management platform. We're backed by Y Combinator, Google, and Stanford — and we're the fastest-growing startup in our category.\n\n\n\n\nTHE ROLE\n\nWe're looking for a Backend Engineer to build, help teammates do their best work, and have fun doing it.\n\n\n\n\nWHAT YOU'LL BE DOING\n\n - Launch customer-facing features by building Django backend services\n\n - Improve the customer experience through performance optimizations\n\n - Improve the eng team's quality of life by committing to tech debt reduction\n\n - Support and collaborate with your teammates\n\n\n\n\nWHO YOU ARE\n\n - An A-player: low ego, curious, and serious about your craft\n\n - You are outcome driven\n\n - Work isn't in opposition to life for you - it's part of your life because you genuinely enjoy it\n\n - You ship through obstacles — roadblocks are part of the problem to solve\n\n - You move with urgency and close the week with visible impact\n\n - You're relentlessly curious and treat truth-seeking as a discipline\n\n - You believe iteration speed is quality - the way to build great things is to build fast and learn faster\n\n - You show up for your teammates, in person. You unblock before being asked and never let someone stay stuck\n\n - You own your work end-to-end - proactive about visibility, proud of your progress, and you over-communicate until everyone is fully aligned\n\n\n\n\nWHAT YOU BRING\n\n - Independent problem simplification skills\n\n - Experienced in Python web development (Django & Ninja is a bonus)\n\n - Solid grasp of computer science and algorithm fundamentals\n\n - Exceptional research & debugging skills\n\n - Understanding of technical trade-offs and the YAGNI principle\n\n\n\n\nOUR TECH STACK\n\n - Infra: AWS, Kubernetes, Redis, PostgreSQL, SQS, CDK, GitHub, Retool\n\n - Backend: Django REST/Ninja, Celery\n\n - Frontend: TypeScript, React, Next.js, Tailwind CSS\n\n - LLM: AWS Bedrock, OpenAI, Claude\n\n\n\n\nLOGISTICS\n\n - Work authorization: authorized to work in the US or Canada, and able to travel to both\n\n - This is an in-person role based in Kitchener-Waterloo, New York, or San Francisco\n\n\n\n\nWHAT WE OFFER\n\n - Competitive compensation and startup equity\n\n - Flexible time off\n\n - $1,200 annual learning budget\n\n - Catered lunch\n\n - Best workstation in a beautiful office in Uptown Waterloo\n\n - Office gym",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/cambio/34400221-9b07-4db9-929b-3441bdf00dd4/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "If you are not located in one of our hubs (San Francisco, New York, or Kitchener-Waterloo), would you be willing to relocate?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which Cambio hub would you work from?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "San Francisco",
+     "New York",
+     "Kitchener-Waterloo"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "I acknowledge and consent to the interview being recorded for note-taking and evaluation purposes.",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What about our work or mission made you decide to apply today?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work 2 days per week in office at one of our hubs?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in Canada?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship to work in the United States (e.g., H-1B or TN visa status)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship to work in Canada (e.g., an employer-specific work permit)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This role requires travel to the United States, Canada, and Mexico for offsites, quarterly planning sessions, and customer meetings. Are you able to travel to these countries?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 10,
+  "fetched_at": "2026-12-11T14:35:59Z"
+ },
+ "output_resume": "builder/older/resumes/cambio-ai-inc--backend-engineer--4b1d7f4c.docx",
+ "output_status": "builder/older/status/cambio-ai-inc--backend-engineer--4b1d7f4c.json",
+ "output_answers": "builder/older/answers/cambio-ai-inc--backend-engineer--4b1d7f4c.json",
+ "output_cover_letter": "builder/older/cover_letters/cambio-ai-inc--backend-engineer--4b1d7f4c.docx",
+ "job_link": "https://jobs.ashbyhq.com/cambio/34400221-9b07-4db9-929b-3441bdf00dd4",
+ "apply_link": "https://jobs.ashbyhq.com/cambio/34400221-9b07-4db9-929b-3441bdf00dd4/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] If you are not located in one of our hubs (San Francisco, New York, or Kitchener-Waterloo), would you be willing to relocate?",
+  "[ANSWER, required] Which Cambio hub would you work from?  (options: San Francisco | New York | Kitchener-Waterloo)",
+  "[ANSWER, required] I acknowledge and consent to the interview being recorded for note-taking and evaluation purposes.",
+  "[ANSWER, optional] What about our work or mission made you decide to apply today?",
+  "[ANSWER, optional] Are you able to work 2 days per week in office at one of our hubs?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Are you legally authorized to work in Canada?",
+  "[ANSWER, required] Will you now or in the future require sponsorship to work in the United States (e.g., H-1B or TN visa status)?",
+  "[ANSWER, required] Will you now or in the future require sponsorship to work in Canada (e.g., an employer-specific work permit)?",
+  "[ANSWER, required] This role requires travel to the United States, Canada, and Mexico for offsites, quarterly planning sessions, and customer meetings. Are you able to travel to these countries?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] LinkedIn URL"
+ ]
+}

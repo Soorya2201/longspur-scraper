@@ -1,0 +1,129 @@
+{
+ "job_id": "gimlet-labs--member-of-technical-staff-gpu-performance--394da0ab",
+ "date_folder": "older",
+ "key": "ashby:0b69e361-fbb1-4627-8028-c6ce75b3ad91",
+ "company": "Gimlet Labs",
+ "title": "Member of Technical Staff -  GPU Performance",
+ "url": "https://jobs.ashbyhq.com/gimlet/0b69e361-fbb1-4627-8028-c6ce75b3ad91",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "compilers",
+  "cuda",
+  "debugging",
+  "distributed systems",
+  "evaluation",
+  "gpu",
+  "machine learning",
+  "optimization",
+  "systems programming",
+  "triton"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$150K – $390K • Offers Equity",
+ "posted_at": "2026-10-26T18:00:53Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "About us\n\nGimlet is building the first multi-silicon neocloud designed for fast, efficient AI inference.\n\nWe combine large-scale compute infrastructure with an execution platform that partitions AI workloads and maps each stage to the hardware best suited to run it.\n\nWe work with foundation labs, hyperscalers, and AI-native companies, giving our team access to technical problems spanning frontier models, production infrastructure, and emerging hardware.\n\nAbout the role\n\nAs a Member of Technical Staff, you will characterize and improve the performance of production AI inference across Gimlet's heterogeneous accelerator fleet.\n\nYou will work across kernel execution, compiler output, runtime behavior, memory movement, synchronization, scheduling, and multi-device execution. Rather than treating performance as a collection of isolated microbenchmarks, you will connect hardware-level evidence to end-to-end latency, throughput, utilization, and cost.\n\nYou will build the measurement systems and performance methodology that let Gimlet understand new hardware quickly, identify the limiting resource in real workloads, and turn that understanding into changes across kernels, compilers, runtimes, and distributed execution.\n\nWhat success looks like\n\nIn the first 12-18 months, you will:\n\n - Establish trustworthy performance baselines for production inference workloads across established and emerging accelerator architectures\n\n - Isolate bottlenecks across compute, memory bandwidth, cache behavior, kernel launch, synchronization, host-device interaction, communication, and runtime scheduling\n\n - Use profiling, hardware counters, controlled experiments, and performance models to explain why a workload behaves as it does and identify the highest-leverage optimization\n\n - Improve execution through changes such as launch reduction, graph capture, stream and event coordination, compute-communication overlap, memory reuse, batching, and scheduling\n\n - Build automated benchmarks and regression detection that preserve performance across models, tensor shapes, data types, software releases, and hardware targets\n\n - Translate performance findings into production improvements, partnering with kernel, compiler, ML systems, and distributed systems engineers when necessary\n\n - Develop a repeatable methodology for evaluating and bringing up new accelerators within Gimlet's execution platform\n\nWhat you bring to the role\n\n - Strong software engineering fundamentals and experience working on performance-critical systems\n\n - Experience profiling GPU or accelerator workloads and turning measurements into production improvements\n\n - A strong understanding of GPU execution, memory hierarchies, asynchronous execution, synchronization, and performance tradeoffs\n\n - The ability to design controlled experiments, distinguish symptoms from root causes, and communicate performance findings precisely\n\n - Bachelor's degree in a relevant field, or an equivalent combination of education, training, and professional experience\n\nStrong candidates may also have\n\n - Experience with Nsight Systems, Nsight Compute, rocprof, Omniperf, VTune, Perfetto, or hardware performance counters\n\n - Experience with CUDA, HIP, Triton, or another accelerator programming model and the ability to prototype low-level optimizations\n\n - Familiarity with roofline analysis, queueing behavior, occupancy, latency hiding, instruction throughput, and memory-bandwidth analysis\n\n - Experience optimizing inference runtimes, execution graphs, memory allocators, kernel dispatch, batching, or model-serving systems\n\n - Familiarity with collective communication, topology-aware execution, and compute-communication overlap across multiple accelerators\n\n - Experience building performance laboratories, benchmark suites, regression infrastructure, or hardware bring-up methodology\n\nWhy join now?\n\nGimlet is expanding from its core technology into a production neocloud spanning new hardware, customers, and data centers.\n\n - Solve hard problems.\n\n - Own meaningful work.\n\n - Build for production.\n\n - Help define what’s next.\n\nAgency Policy: Gimlet Labs does not accept unsolicited resumes from recruitment agencies or search firms. Any unsolicited resumes submitted without a signed agreement will be considered the property of Gimlet Labs, and no fees will be paid.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/gimlet/0b69e361-fbb1-4627-8028-c6ce75b3ad91/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin / Website",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Which city and state do you currently live in?",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This role requires in-office presence Monday through Friday. Are you able to work out of the San Francisco office five (5) days of the week?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No",
+     "Yes, but I will need to relocate ",
+     "Yes, I am able to do so but prefer a hybrid work model"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you require work authorization to work in the country of origin for this position?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have any deadlines or timeline considerations we should be aware of?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-11T14:34:48Z"
+ },
+ "output_resume": "builder/older/resumes/gimlet-labs--member-of-technical-staff-gpu-performance--394da0ab.docx",
+ "output_status": "builder/older/status/gimlet-labs--member-of-technical-staff-gpu-performance--394da0ab.json",
+ "output_answers": "builder/older/answers/gimlet-labs--member-of-technical-staff-gpu-performance--394da0ab.json",
+ "output_cover_letter": "builder/older/cover_letters/gimlet-labs--member-of-technical-staff-gpu-performance--394da0ab.docx",
+ "job_link": "https://jobs.ashbyhq.com/gimlet/0b69e361-fbb1-4627-8028-c6ce75b3ad91",
+ "apply_link": "https://jobs.ashbyhq.com/gimlet/0b69e361-fbb1-4627-8028-c6ce75b3ad91/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Which city and state do you currently live in?",
+  "[ANSWER, required] This role requires in-office presence Monday through Friday. Are you able to work out of the San Francisco office five (5) days of the week?  (options: Yes | No | Yes, but I will need to relocate  | Yes, I am able to do so but prefer a hybrid work model)",
+  "[ANSWER, required] Do you require work authorization to work in the country of origin for this position?",
+  "[ANSWER, optional] Do you have any deadlines or timeline considerations we should be aware of?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Linkedin / Website",
+  "[PROFILE, required] Resume"
+ ]
+}

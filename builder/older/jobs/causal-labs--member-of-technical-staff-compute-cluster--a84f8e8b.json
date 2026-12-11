@@ -1,0 +1,59 @@
+{
+ "job_id": "causal-labs--member-of-technical-staff-compute-cluster--a84f8e8b",
+ "date_folder": "older",
+ "key": "ashby:ab4edc29-4427-4e02-88c4-bc73adf65df8",
+ "company": "Causal Labs",
+ "title": "Member of Technical Staff — Compute Cluster",
+ "url": "https://jobs.ashbyhq.com/causal/ab4edc29-4427-4e02-88c4-bc73adf65df8",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "azure",
+  "cuda",
+  "docker",
+  "gcp",
+  "gpu",
+  "kubernetes",
+  "linux",
+  "machine learning",
+  "networking",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-07-19T00:38:17Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "Our mission is general causal intelligence; AI that is capable of (1) predicting the future and (2) identifying the actions to alter it.\n\n\n\nTo achieve this breakthrough, we are building a Large Physics foundation Model (LPM) because physical systems, unlike text or images, are governed by verifiable cause and effect. We believe that scaling on physics will enable an understanding of causality required to predict and control physical systems, starting with weather.\n\n\n\nOur founding team has built and deployed AI against the physical world in robotics, drug discovery, and particle physics at institutions like DeepMind, Waymo, Cruise, Insitro, Nabla Bio, and CERN.\n\n\n\nWe look for infrastructure engineers who are excited to tackle unsolved problems. Everything we do — training, evaluation, serving — runs on our GPU fleet. Your mission is to design, build, and operate the supercomputing environment underneath it all, delivering performant, reliable, and cost-efficient compute to ensure research is able to iterate rapidly at scale.\n\n\n\nResponsibilities\n\n - Design, deploy, and operate large distributed GPU clusters end to end: provisioning, imaging, upgrades, and capacity planning\n\n - Extend scheduling and orchestration systems (e.g. Kubernetes, Slurm) for topology-aware placement, preemption, quotas, and multi-tenancy across training and inference workloads\n\n - Build software that abstracts cluster management and presents a unified, self-serve interface to researchers and engineers\n\n - Own cluster storage and artifact paths for checkpoints and logs, with clear retention and lineage\n\n - Monitor and continuously improve reliability and error recovery; build the observability to catch failures before researchers do\n\n - Partner with researchers to unblock large-scale runs and advise on performance and placement trade-offs\n\n\n\nWhat we're looking for\n\nWe value a relentless approach to problem-solving, rapid execution, and the ability to quickly learn in unfamiliar domains.\n\n - Experience operating large-scale GPU clusters and container orchestration frameworks (e.g. Kubernetes, Slurm, Docker)\n\n - Strong systems background: Linux, networking, storage, infrastructure-as-code\n\n - Knowledge of cloud platforms (GCP, AWS, or Azure) and their ML/AI service offerings\n\n - Understanding of monitoring, logging, observability, and version control best practices for ML systems\n\n - Familiarity with CUDA/NCCL and performance profiling for distributed workloads\n\n - Owns deliverables end-to-end, from requirements through autonomous execution\n\n",
+ "application": {
+  "status": "pending",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "application form not fetched yet"
+ },
+ "output_resume": "builder/older/resumes/causal-labs--member-of-technical-staff-compute-cluster--a84f8e8b.docx",
+ "output_status": "builder/older/status/causal-labs--member-of-technical-staff-compute-cluster--a84f8e8b.json",
+ "output_answers": "builder/older/answers/causal-labs--member-of-technical-staff-compute-cluster--a84f8e8b.json",
+ "output_cover_letter": "builder/older/cover_letters/causal-labs--member-of-technical-staff-compute-cluster--a84f8e8b.docx",
+ "job_link": "https://jobs.ashbyhq.com/causal/ab4edc29-4427-4e02-88c4-bc73adf65df8",
+ "apply_link": "https://jobs.ashbyhq.com/causal/ab4edc29-4427-4e02-88c4-bc73adf65df8",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not fetched yet; it will appear after the next scan."
+ ]
+}

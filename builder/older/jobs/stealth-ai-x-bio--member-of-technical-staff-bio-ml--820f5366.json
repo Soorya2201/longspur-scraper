@@ -1,0 +1,122 @@
+{
+ "job_id": "stealth-ai-x-bio--member-of-technical-staff-bio-ml--820f5366",
+ "date_folder": "older",
+ "key": "ashby:48ceed20-4b02-47de-b177-0f4a140c54c6",
+ "company": "Stealth - AI x Bio",
+ "title": "Member of Technical Staff, Bio ML",
+ "url": "https://jobs.ashbyhq.com/AI-bio/48ceed20-4b02-47de-b177-0f4a140c54c6",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "London or San Francisco"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "c",
+  "fine-tuning",
+  "jax",
+  "llm",
+  "machine learning",
+  "python",
+  "pytorch",
+  "reinforcement learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-05T18:14:44Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "THE OPPORTUNITY\n\nWe're a stealth startup in AI and bio, building infrastructure for data generation. The team is small and elite, the problems are hard, and the foundations are being laid right now. You'd help write them from the first line, with real ownership and a direct line to the founders.\n\n\n\n\nABOUT US\n\nAI for biology has a data problem. The data that matters most doesn't exist yet, so we're building the infrastructure to produce it, with quality and traceability built in from day one. We're in stealth and heads-down on execution. We'll share more about what we're building once you've spoken with the team.\n\n\n\n\nTHE ROLE\n\nYou will work on the biological side of our RL environments and agents, starting with proteins. You will help build the environments themselves, working with our scientists on what goes into them, and build the harnesses through which agents use biological models: integrating the best public protein models, making them available as tools, and testing which ones help an agent and when their predictions can be trusted. \n\nWhere existing models fall short on our data, you will fine-tune or post-train them on our measurements. As new measurements come in, you will run scaling and data-mix experiments to establish what kind and amount of data improves the models, and turn the results into recommendations on what we measure next. \n\nYou will report into the intelligence team and work closely with the Applied RL researchers, the protein bioinformaticians, the evaluation and infrastructure engineers, and our scientists.\n\n\n\n\nWHO YOU ARE\n\nYou have a strong background in machine learning for biology. You have built models yourself, adapted existing ones and tested the results against wet-lab data, and you understand how a model can perform well on a held-out split and still fail in the lab.\n\n\n\n\nMUST HAVE\n\n◆ Hands-on experience building and training machine learning models for biology, and an understanding of where they fail.\n\n◆ Experience with protein language, structure and affinity models, such as ESM C, Boltz-2, OpenFold3 or AlphaFold 3.\n\n◆ Fine-tuning or post-training pretrained biological models on experimental data, and validating the results against wet-lab measurements.\n\n◆ Building RL environments, agent harnesses or tool interfaces that let LLM agents use machine learning models.\n\n◆ Working with noisy experimental data, including replicates, controls and batch effects.\n\n◆ Running experiments on the data itself, such as scaling studies, data-mix ablations and learning curves on small datasets.\n\n◆ Clear writing and communication about modelling choices, results and their limitations, for both ML and scientific audiences.\n\n◆ Strong Python and PyTorch or JAX, and daily use of coding agents.\n\n\n\n\nNICE TO HAVE\n\n◆ Experience post-training LLM agents or protein models with reinforcement learning, for example with ProtRL.\n\n◆ Experience with antibody or binder design, including working with developability, affinity or stability data.\n\n◆ Experience with biological data beyond proteins, such as functional genomics or single-cell data.\n\n◆ Publications or open-source work in biological machine learning.\n\n\n\n\nHOW WE WORK\n\nThe role is based in London or San Francisco. We work in the open, write decisions down, and expect each person to own their area and make the calls inside it. Everyone gets 30 days of annual leave plus local public holidays. In the UK that comes with a pension with a 10% employer contribution and Bupa private health cover; in the US, a 401(k) with matching and health cover. We add to these as the team grows.\n\n\n\n\nOUR PROCESS\n\nFour stages: a screening call, a behavioural interview, an in-person technical session with the team on a real problem from our work, and references. \n\nIf you are not sure you fit, apply anyway. \n\nWe are an equal opportunity employer. We make hiring decisions on merit, scope-fit, and the strength of the working relationship we expect to build with each hire. Applications welcome from candidates of any background.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/AI-bio/48ceed20-4b02-47de-b177-0f4a140c54c6/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Additional links (Website, research paper, etc.)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn profile",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you have the right to work in the United Kingdom?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now or will you in the future require sponsorship in the UK?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about this opportunity?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-11T14:34:35Z"
+ },
+ "output_resume": "builder/older/resumes/stealth-ai-x-bio--member-of-technical-staff-bio-ml--820f5366.docx",
+ "output_status": "builder/older/status/stealth-ai-x-bio--member-of-technical-staff-bio-ml--820f5366.json",
+ "output_answers": "builder/older/answers/stealth-ai-x-bio--member-of-technical-staff-bio-ml--820f5366.json",
+ "output_cover_letter": "builder/older/cover_letters/stealth-ai-x-bio--member-of-technical-staff-bio-ml--820f5366.docx",
+ "job_link": "https://jobs.ashbyhq.com/AI-bio/48ceed20-4b02-47de-b177-0f4a140c54c6",
+ "apply_link": "https://jobs.ashbyhq.com/AI-bio/48ceed20-4b02-47de-b177-0f4a140c54c6/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Additional links (Website, research paper, etc.)",
+  "[ANSWER, required] Do you have the right to work in the United Kingdom?",
+  "[ANSWER, required] Do you now or will you in the future require sponsorship in the UK?",
+  "[ANSWER, required] How did you hear about this opportunity?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn profile"
+ ]
+}

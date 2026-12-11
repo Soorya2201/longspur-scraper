@@ -1,0 +1,137 @@
+{
+ "job_id": "causal-labs--member-of-technical-staff-devops--f59d3fda",
+ "date_folder": "older",
+ "key": "ashby:0e4b6384-5170-4bd9-a86e-bcf200795de5",
+ "company": "Causal Labs",
+ "title": "Member of Technical Staff — DevOps",
+ "url": "https://jobs.ashbyhq.com/causal/0e4b6384-5170-4bd9-a86e-bcf200795de5",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California",
+  "Singapore"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "azure",
+  "ci/cd",
+  "docker",
+  "evaluation",
+  "gcp",
+  "git",
+  "kubernetes",
+  "linux",
+  "llm",
+  "networking"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-01T07:07:09Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "MEMBER OF TECHNICAL STAFF — DEVOPS\n\nWe look for infrastructure engineers who are obsessed with engineering velocity. Everything we do — research, training, serving, customer deployments — moves only as fast as our tooling. Your mission is to design, build, and operate the platform underneath it all, including the internal infrastructure for agentic development, so every engineer and researcher can iterate rapidly with agents doing more of the work.\n\n\n\n\nRESPONSIBILITIES\n\n - Measure developer velocity, and partner with researchers, product engineers, and forward-deployed engineers to find what slows them down and remove it\n\n - Build internal infrastructure for agentic development: sandboxes, tool access, context, and eval harnesses that let autonomous research and coding agents run end to end\n\n - Self-host and serve open-source LLMs for internal agent use\n\n - Own CI/CD, build and test infrastructure, reproducible dev environments, and infrastructure-as-code so research and product code ship quickly and safely\n\n - Build the monitoring, alerting, and on-call for our product and customer-facing services to catch failures before users do\n\n - Own cost across the dev stack: track and cut spend on compute, tools, and inference\n\n\nWHAT WE'RE LOOKING FOR\n\nWe value a relentless approach to problem-solving, rapid execution, and the ability to quickly learn in unfamiliar domains.\n\n - AI-pilled: uses coding agents daily and has built internal infrastructure for agentic development, not just used it\n\n - Experience self-hosting and serving open-source LLMs (e.g. vLLM, SGLang)\n\n - Strong systems background: Linux, networking, containers and orchestration (e.g. Docker, Kubernetes), infrastructure-as-code (e.g. Terraform)\n\n - Experience building CI/CD and developer tooling (e.g. GitHub Actions, Buildkite, Bazel, Nix)\n\n - Knowledge of cloud platforms (GCP, AWS, or Azure) and best practices for observability and security\n\n - Track record of measurably improving developer velocity\n\n - Owns deliverables end-to-end, from requirements through autonomous execution",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/causal/0e4b6384-5170-4bd9-a86e-bcf200795de5/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "This role is in-person only. Are you open to working in-person 5 days a week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Publications (e.g. Google Scholar) URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is something particularly impressive that you've built?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What accomplishment are you most proud of? Why?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why Causal Labs?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-11T14:35:38Z"
+ },
+ "output_resume": "builder/older/resumes/causal-labs--member-of-technical-staff-devops--f59d3fda.docx",
+ "output_status": "builder/older/status/causal-labs--member-of-technical-staff-devops--f59d3fda.json",
+ "output_answers": "builder/older/answers/causal-labs--member-of-technical-staff-devops--f59d3fda.json",
+ "output_cover_letter": "builder/older/cover_letters/causal-labs--member-of-technical-staff-devops--f59d3fda.docx",
+ "job_link": "https://jobs.ashbyhq.com/causal/0e4b6384-5170-4bd9-a86e-bcf200795de5",
+ "apply_link": "https://jobs.ashbyhq.com/causal/0e4b6384-5170-4bd9-a86e-bcf200795de5/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] This role is in-person only. Are you open to working in-person 5 days a week?",
+  "[ANSWER, optional] Publications (e.g. Google Scholar) URL",
+  "[ANSWER, required] What is something particularly impressive that you've built?",
+  "[ANSWER, optional] What accomplishment are you most proud of? Why?",
+  "[ANSWER, optional] Why Causal Labs?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn URL"
+ ]
+}

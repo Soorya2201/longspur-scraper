@@ -1,0 +1,110 @@
+{
+ "job_id": "brain-co--security-engineer-detection-response--7f031826",
+ "date_folder": "older",
+ "key": "ashby:962d81f4-ca91-4f9c-ae9b-21842d673672",
+ "company": "Brain Co.",
+ "title": "Security Engineer, Detection & Response",
+ "url": "https://jobs.ashbyhq.com/brainco/962d81f4-ca91-4f9c-ae9b-21842d673672",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 67,
+ "priority_company": false,
+ "locations": [
+  "San Francisco Bay Area",
+  "San Francisco, California",
+  "Remote",
+  "New York City, NY"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "docker",
+  "kubernetes",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-14T19:43:09Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "OUR MISSION\n\nRebuild the global economy for the AI era.\n\n\n\n\nABOUT BRAIN CO.\n\nMost of the economy was built before AI. Brain Co. builds AI-first organizations so the institutions everyone depends on can serve more people, take on bigger challenges and pursue ideas that have been out of reach.\n\n\n\nOur engineers, operators and domain experts work alongside the people inside them to rethink how work gets done, with the first workflows live in weeks. Already deployed inside state and local governments and Fortune 2000 companies, Brain Co. is driving hundreds of millions in annual impact.\n\n\n\n\nWHY NOW\n\nBrain Co. is expanding its products, platform and teams across San Francisco, New York, London, Abu Dhabi and Doha.\n\n\n\nYou’ll join 200+ people from Palantir, Meta, Harvey, Ramp and Anduril, including many former founders. Everyone here ships. No one is too senior to own the strategy and the work, start to finish. We learn the work from the inside and build for how it really runs.\n\n\n\nThe institutions everyone depends on deserve the best people in AI.\n\n\n\n\nABOUT THE ROLE\n\nWe are looking for a Security Engineer, Detection & Response to build and operate our detection and response capabilities as Brain Co. expands. Reporting directly to the Head of Security, you will partner closely with engineering, infrastructure, infrastructure security, IT, and operational teams to protect our environments and respond effectively to security incidents.\n\nThis is an engineering-focused builder role rather than a passive alert-monitoring position. You will strengthen our security posture from the ground up: designing high-signal detections, automating triage and investigation workflows, leading cross-functional incident response, and converting incident findings into safer engineering defaults across the company.\n\nThe program is early enough that your judgment will shape the tooling, workflows, metrics, and operating model—not just the alerts you investigate. You will have significant autonomy to improve signal quality, streamline integrations, and turn incident lessons into stronger engineering defaults across the organization.\n\n\n\n\nWHAT YOU’LL BUILD & OWN\n\n - Design, build, and maintain automation, playbooks, and systems for timely triage, investigation, and incident response, using sound software engineering practices and modern AI tools where they add value.\n\n - Develop and refine high-signal detections so security findings are actionable and noise is minimized.\n\n - Integrate security telemetry and tooling across our cloud and application stack to enable consistent investigation and self-service triage.\n\n - Lead cross-functional incident response across applications, cloud infrastructure, endpoints, identity, and internal services.\n\n - Translate incident data and response metrics into secure-by-design improvements alongside product and infrastructure teams.\n\n - Continuously evaluate response procedures and partner across engineering, infrastructure security, IT, and operational teams to close gaps and improve the operating model.\n\n\n\n\nWHAT WE’RE LOOKING FOR\n\n - Demonstrated capability in security engineering, detection engineering, or incident response.\n\n - Hands-on experience investigating security incidents or suspicious behavior in complex environments.\n\n - Practical experience with EDR, SIEM, SOAR, log-management, or equivalent detection-and-response tooling.\n\n - Ability to write code and build software automation or detections in at least one relevant scripting or query language.\n\n - Strong understanding of modern cloud infrastructure and SaaS security principles.\n\n - Sound risk-based judgment when prioritizing threats and operational tasks.\n\n - Ability to make sound, timely decisions with incomplete information during active incidents.\n\n - Clear communication and cross-functional collaboration skills during high-pressure situations.\n\n\n\n\nPREFERRED EXPERIENCE\n\n - Building self-serve security triage automation or AI-assisted response capabilities.\n\n - Threat hunting, digital forensics, threat intelligence, or infrastructure-as-code security controls.\n\n - Investigating complex security events within containerized or Kubernetes-based cloud environments.\n\n - Translating security incident trends into architectural or systemic engineering improvements.\n\n - Experience navigating security challenges in fast-paced, high-growth startup environments.\n\n\n\n\nON-CALL EXPECTATION\n\nThis position includes participation in a regular on-call rotation to support rapid response to critical security incidents and maintain operational resilience.\n\n\n\n\n\nCOMPENSATION\n\nWe pay competitively for every role and back that with meaningful equity, because we want the people building Brain Co. to genuinely share in what we build together. Beyond salary and equity, we invest in country-specific benefits because we want our team to feel taken care of, not only compensated.\nThe annual base salary range for this role is $190,000 - $325,000. We publish this range for every role, as a matter of policy regardless of whether local law requires it. Actual pay will depend on skills, scope, and experience.\n\n\n\n\nEQUAL OPPORTUNITY AND ACCESSIBILITY\n\nBrain Co. is an equal opportunity employer. We make employment decisions without regard to race, color, religion, sex, national origin, age, disability, genetic information, or any other status protected by applicable federal, state, or local law. We provide reasonable accommodations for applicants and employees with disabilities or sincerely held religious beliefs - contact talent@braincompany.ai to request one.\n\n\n\nReady to build with us?",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/brainco/962d81f4-ca91-4f9c-ae9b-21842d673672/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn  Profile (URL)",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Our team is located across multiple offices. Please select the location closest to you.",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Abu Dhabi, UAE",
+     "Doha, UAE",
+     "Dubai, UAE",
+     "London, UK",
+     "New York, NY, USA",
+     "San Francisco, CA, USA"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently legally authorized to work in the US? ",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-11T14:35:16Z"
+ },
+ "output_resume": "builder/older/resumes/brain-co--security-engineer-detection-response--7f031826.docx",
+ "output_status": "builder/older/status/brain-co--security-engineer-detection-response--7f031826.json",
+ "output_answers": "builder/older/answers/brain-co--security-engineer-detection-response--7f031826.json",
+ "output_cover_letter": "builder/older/cover_letters/brain-co--security-engineer-detection-response--7f031826.docx",
+ "job_link": "https://jobs.ashbyhq.com/brainco/962d81f4-ca91-4f9c-ae9b-21842d673672",
+ "apply_link": "https://jobs.ashbyhq.com/brainco/962d81f4-ca91-4f9c-ae9b-21842d673672/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Our team is located across multiple offices. Please select the location closest to you.  (options: Abu Dhabi, UAE | Doha, UAE | Dubai, UAE | London, UK | New York, NY, USA | San Francisco, CA, USA)",
+  "[ANSWER, required] Are you currently legally authorized to work in the US?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn  Profile (URL)"
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "job_id": "pylon--generalist-software-engineer-s--d65117d8",
+ "date_folder": "older",
+ "key": "ashby:ec7069c3-be77-4885-aed3-aa64f8f71f39",
+ "company": "Pylon",
+ "title": "Generalist Software Engineer(s)",
+ "url": "https://jobs.ashbyhq.com/pylon/ec7069c3-be77-4885-aed3-aa64f8f71f39",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 73,
+ "priority_company": false,
+ "locations": [
+  "Menlo Park Office",
+  "Palo Alto",
+  "Menlo Park, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "backend",
+  "databases",
+  "kubernetes",
+  "llm",
+  "optimization",
+  "rest apis",
+  "rust",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [
+  "graphql"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-11-09T21:09:24Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "About Pylon\n\nAmerica’s $13T mortgage market is one of the most important financial systems in the world. It underwrites the middle class and is the mechanism through which millions of families build wealth. But while every other financial instrument has been simplified to an API call, mortgages are still assembled by hand.\n\nWe started from zero and created the first vertically integrated mortgage platform that turns origination into a single API.\n\nPublicly traded companies and the country’s largest originators are already building on Pylon. Revenue is compounding monthly. We’re backed by Peter Thiel, Conversion Capital, QED, Citi, Fifth Wall, and the founders of Ramp, Blend, and Mercury.\n\nWorking at Pylon isn’t for those seeking comfort. The people who thrive here have high agency, strong opinions, and a track record of delivering outcomes without direction. Many of us are former founders. We move quickly, challenge each other directly, and take full ownership of results. It’s hard work, but it will be worth it.\n\nJoin us in building America’s mortgage rails.\n\nAt Pylon, we’re a small team building a very ambitious product in the mortgage space.\n\nAt this early stage, we’re looking for engineers who can see the opportunity of what we’re building towards and want to have a hand in building it.\n\nWe're in search of people who find difficult problems invigorating and who fit well into a high-performing team built on mutual respect and reliance. If you like pushing yourself to learn a massive amount while shipping code that has a huge impact on the end product, Pylon Engineering could be a great place for you.\n\n\n\n\nABOUT YOU\n\nYou:\n\n - Have strong opinions that you’re willing to defend. We have a culture of vigorous discussion and debate on technical decisions. We’ll push you to defend your choices, and we want you to push back.\n\n - Don't settle. Challenge yourself to frequently and consistently deliver exceptional code. If something could be better, take the initiative to improve it.\n\n - Have great ideas, and lots of them. You should see opportunities all around you to make the code, product and infrastructure better. We’ll give you an environment where you can act on those ideas.\n\n - Are self-motivated. You can take a goal and drive towards it without needing extensive hand-holding. The team is supportive and loves to share knowledge and advice, but there’s no time for micromanaging your work.\n\n - Are comfortable with ambiguity. There's a million ways to do things; you should feel at ease making a decision under uncertainty while balancing competing constraints.\n\n - Are confident you can learn quickly. Mortgage is complex, our platform is complex, good software engineering is complex. You’ve got to have an attitude that you can absorb it, get on top of it, and build something better than what came before.\n\n - Love strong typing. We're a team full of people who love Haskell and Rust (and Idris!) and take pride in pushing Typescript to its limits.\n\n\nABOUT THE TEAM\n\n\nWHAT WE’RE NOT:\n\n - Building a CRUD app:\n   \n   - We’re building a platform that’s only possible due to deep technology investments and thinking hard from first principles. Cargo-culting what’s come before won’t be sufficient.\n   \n   - If you’re looking to do mostly plumbing / lego piece assembling, Pylon may be very frustrating for you\n\n - A ChatGPT wrapper:\n   \n   - Mortgage is a sprawling mess of problems, and there isn't one tool that solves every one of them. We use LLMs, but we've reached for tools in multiple disciplines like mixed-integer linear optimization and programming language research.\n\n - An easy job:\n   \n   - We’re building a lot of things from the ground up for the first time. Working at Pylon is like a research project where you have to ship to intelligent, opinionated customers regularly.\n   \n   - It’s basically guaranteed you’ll be handed a task that is too difficult for you to do. You might fail sometimes. You might have no idea where to start. Our team leans heavily on each other, but there’s no getting around the difficulties.\n\n\nWHAT WE ARE:\n\n - A small team:\n   \n   - We don’t have an army of engineers. If you find something is broken, you are probably the best one to fix it\n   \n   - All the code we write has to punch above its weight in maintainability and toil reduction\n   \n   - If you have a good idea, you have much more ability to put it into action than at a large company\n   \n   - We need generalists: specialization is for big companies that already have everything figured out. If you’re smart, flexible and like getting into everything, we want you.\n\n - Working in a regulated space:\n   \n   - Mortgage is regulated both federally and at the state level.\n   \n   - We move fast, but breaking things isn’t an option.\n\n\nABOUT THE JOB\n\n\nBASICS\n\n - Job title: Software Engineer\n\n - Stock options: own a piece of the company and we all win together\n\n - Health insurance, 401K, dental, etc.\n\n\nOUR TECHNOLOGY STACK:\n\nWe don’t require that you’ve worked with any of these technologies before, this is just our stack for your information:\n\n - Typescript front and backend\n\n - Web components\n\n - GraphQL\n\n - PostgreSQL\n\n - NestJS web framework\n\n - Nx build system\n\n - Sagittarius\n\n - AWS stack using CDK for declarative infrastructure\n   \n   - We currently use ECS rather than Kubernetes. If you have questions about this choice and want to know more, please apply!\n\n - General philosophy: monolith until it hurts. If we can do something without introducing a new service, we will\n\n\nABOUT PYLON\n\nThe $13 trillion mortgage industry at the core of the American economy runs on broken assembly lines with human-powered workflows, stitched-together software, and a series of capital markets intermediates. The costs to originate are at an all time high despite foundational shifts in technology.\n\nPylon is rewiring mortgages from the ground up. We are building the only API-first, programmatic infrastructure that fully automates credit, compliance, capital, and operations. For the first time, originators can build and scale mortgage businesses entirely through software, not people. Our team comes from Stripe, Better, and Affirm, and we are backed by Conversion Capital, QED, Citi, Fifth Wall, Peter Thiel, and the founders of Ramp, Mercury, Blend, and others.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/pylon/ec7069c3-be77-4885-aed3-aa64f8f71f39/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin Profile URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Github Profile URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "HN URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you ok working 5 days a week in office in Menlo Park?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "You're authorized to work in the United States",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What's the most well designed API or library you've used?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What's something you've changed your mind on in the past year?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is unique to you that sets you apart from other developers?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us something interesting you learned recently",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 8,
+  "fetched_at": "2026-12-11T14:34:25Z"
+ },
+ "output_resume": "builder/older/resumes/pylon--generalist-software-engineer-s--d65117d8.docx",
+ "output_status": "builder/older/status/pylon--generalist-software-engineer-s--d65117d8.json",
+ "output_answers": "builder/older/answers/pylon--generalist-software-engineer-s--d65117d8.json",
+ "output_cover_letter": "builder/older/cover_letters/pylon--generalist-software-engineer-s--d65117d8.docx",
+ "job_link": "https://jobs.ashbyhq.com/pylon/ec7069c3-be77-4885-aed3-aa64f8f71f39",
+ "apply_link": "https://jobs.ashbyhq.com/pylon/ec7069c3-be77-4885-aed3-aa64f8f71f39/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] HN URL",
+  "[ANSWER, required] Are you ok working 5 days a week in office in Menlo Park?",
+  "[ANSWER, required] You're authorized to work in the United States",
+  "[ANSWER, required] Will you now or in the future require sponsorship to work in the United States?",
+  "[ANSWER, optional] What's the most well designed API or library you've used?",
+  "[ANSWER, optional] What's something you've changed your mind on in the past year?",
+  "[ANSWER, optional] What is unique to you that sets you apart from other developers?",
+  "[ANSWER, optional] Tell us something interesting you learned recently",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Linkedin Profile URL",
+  "[PROFILE, optional] Github Profile URL"
+ ]
+}

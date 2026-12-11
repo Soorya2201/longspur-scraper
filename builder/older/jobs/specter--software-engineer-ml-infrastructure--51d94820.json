@@ -1,0 +1,64 @@
+{
+ "job_id": "specter--software-engineer-ml-infrastructure--51d94820",
+ "date_folder": "older",
+ "key": "ashby:3400c31a-12a8-4e82-9f14-502ac3a35ca6",
+ "company": "Specter",
+ "title": "Software Engineer - ML Infrastructure",
+ "url": "https://jobs.ashbyhq.com/specter/3400c31a-12a8-4e82-9f14-502ac3a35ca6",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 84,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "agents",
+  "c++",
+  "computer vision",
+  "data pipelines",
+  "databases",
+  "distributed systems",
+  "distributed training",
+  "embeddings",
+  "gpu",
+  "llm",
+  "machine learning"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2025-10-03T07:25:40Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "Company Background\nSpecter's mission is to help automate the physical world.\n\nToday, we build video sensors with state-of-the-art AI agents that answer any question, anywhere in their environments. Our systems can automatically detect and reason about any physical activity captured on camera, from security incidents (e.g. perimeter intrusion, theft, LPR), to safety monitoring (e.g. PPE detection, injured people), to operational efficiency (e.g. material tracking, congestion monitoring). We offer both long range wireless (1km range) and wired sensor variants to suit any deployment.\n\nOur co-founders Xerxes and Philip are passionate about empowering our partners in the fast approaching world of physical AI and robotics. We are a small, fast growing team who hail from Anduril, Tesla, Uber, and the U.S. Special Forces.\n\n\n﻿﻿The Role﻿\nSpecter is hiring an ML Infrastructure engineer to build and scale the machine learning systems that power real-time perception and inference across our edge-cloud platform. This role owns the data, training, deployment, and serving infrastructure for the computer vision and VLM systems that enable autonomous monitoring and orchestration across our customers' physical assets.\n\n\nResponsibilities:\n\n - Designing and implementing scalable ML training and inference pipelines for perception models (object detection, tracking, classification, segmentation) and VLMs.\n\n - Developing continuous training and evaluation systems to improve model performance from production data feedback loops.\n\n - Designing large-scale multi-modal data pipelines for ingesting, processing, and indexing video and sensor data spanning both batch and streaming workloads.\n\n - Creating data pipelines for ingesting, labeling, versioning, and managing massive multi-modal sensor datasets (video, radar, lidar, thermal).\n\n - Implementing model monitoring, A/B testing frameworks, and performance analytics for deployed perception systems.\n\n - Collaborating with perception researchers to transition models from research to production at scale across thousands of edge nodes.\n\n - Building tools and infrastructure for distributed training, hyperparameter optimization, and experiment tracking.\n\n\n\nQualifications:\n\n - Strong software engineering fundamentals in Python, with working proficiency in a systems language (Rust, Go, C++) for performance-sensitive data and inference paths.\n\n - Working proficiency with ML frameworks (PyTorch, TensorFlow) and model optimization tooling.\n\n - Deep experience building and operating model inference systems at scale, request routing, batching, autoscaling, caching, and latency/throughput tuning under real production load.\n\n - Hands-on experience with distributed compute frameworks for ML and data workloads (Ray, Spark, or equivalent), including GPU cluster management and orchestration.\n\n - Strong understanding of distributed systems fundamentals: partitioning, replication, backpressure, exactly-once semantics.\n\n - Experience with vector databases (QDrant, LanceDB, or equivalent) for similarity search and retrieval workloads.\n\n - Familiarity with LLM/VLM serving frameworks (VLLM, SGLang, TensorRT-LLM) in production is a strong plus.\n\n - Familiarity with video processing, sensor fusion, or multi-modal perception systems is a plus.",
+ "application": {
+  "status": "pending",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "application form not fetched yet"
+ },
+ "output_resume": "builder/older/resumes/specter--software-engineer-ml-infrastructure--51d94820.docx",
+ "output_status": "builder/older/status/specter--software-engineer-ml-infrastructure--51d94820.json",
+ "output_answers": "builder/older/answers/specter--software-engineer-ml-infrastructure--51d94820.json",
+ "output_cover_letter": "builder/older/cover_letters/specter--software-engineer-ml-infrastructure--51d94820.docx",
+ "job_link": "https://jobs.ashbyhq.com/specter/3400c31a-12a8-4e82-9f14-502ac3a35ca6",
+ "apply_link": "https://jobs.ashbyhq.com/specter/3400c31a-12a8-4e82-9f14-502ac3a35ca6",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not fetched yet; it will appear after the next scan."
+ ]
+}

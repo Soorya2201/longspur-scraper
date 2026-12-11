@@ -1,0 +1,159 @@
+{
+ "job_id": "pramaana-labs--research-engineer--4c9802b0",
+ "date_folder": "older",
+ "key": "ashby:c8176bd3-163d-4305-baae-fe585f573c4c",
+ "company": "Pramaana Labs",
+ "title": "Research Engineer",
+ "url": "https://jobs.ashbyhq.com/pramaana-labs/c8176bd3-163d-4305-baae-fe585f573c4c",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "Palo Alto",
+  "Palo Alto, California",
+  "Bengaluru"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "agents",
+  "compilers",
+  "data pipelines",
+  "distributed training",
+  "evaluation",
+  "fine-tuning",
+  "jax",
+  "machine learning",
+  "optimization",
+  "python",
+  "pytorch"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-26T23:35:32Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "COMPANY\n\nPramaana Labs is a frontier AI lab building the verification layer for AI. Founded in 2025 and headquartered in Palo Alto, we turn complex human knowledge, including tax codes, legal rules, clinical guidelines and security protocols, into a formal representation, so every AI answer can be traced, challenged, and proved. Pramaana's architecture pairs foundation models trained to formalize and reason with a symbolic world model encoded in Lean 4. Pramaana was founded by a team out of Google, DeepMind, and Glean, combining frontier AI researchers and formal methods experts.\n\n\n\n\nTHE ROLE\n\nWe’re looking for a Research Engineer to build and improve the systems that turn complex knowledge into formal representations and use them to reason and prove. You’ll work closely with researchers and formal methods engineers on Pramaana’s domain formalizer, autoformalizer, and prover, making these systems more accurate, repeatable, and efficient.\n\nThis is a hands-on role combining software engineering with careful experimentation. Your work could include building model and tool orchestration, improving evaluation, developing data pipelines and training environments, or implementing new representations. You’ll own a focused workstream based on your strengths and the team’s needs, with room to contribute across the research stack.\n\nYou’ll take ideas from an initial experiment to a tested implementation, investigate failures, and measure whether changes improve correctness, coverage, latency, and cost.\n\n\n\n\nWHAT YOU'LL DO\n\n - Build next-generation neuro-symbolic AI systems at the intersection of foundation models, formal methods, automated reasoning, and verification.\n\n - Design rigorous evaluation frameworks and research benchmarks to study reasoning capabilities, generalization, robustness, and computational efficiency.\n\n - Develop advanced post-training and data synthesis pipelines, exploring techniques in synthetic data generation, reinforcement learning, and model self-improvement.\n\n - Research and implement approaches to knowledge representation, compositional reasoning, program synthesis, and constraint-based inference for complex real-world domains.\n\n - Drive end-to-end research and engineering, from rapid prototyping and controlled experimentation to ablation studies, performance optimization, and scalable production systems.\n\n\n\n\nYOU WILL THRIVE IN THIS ROLE IF YOU HAVE\n\n - Strong software engineering fundamentals and hands-on experience building large-scale ML systems, research infrastructure, or high-performance training pipelines.\n\n - Experience training or post-training large foundation models, including distributed training, fine-tuning, reinforcement learning, and large-scale experimentation.\n\n - Deep proficiency in Python and modern ML frameworks, such as PyTorch, JAX, DeepSpeed, FSDP, Megatron-LM, or equivalent distributed training and inference infrastructure.\n\n - Experience building agentic AI systems, including tool use, multi-step reasoning, agent orchestration, and evaluation of complex model behaviors.\n\n - Familiarity with modern post-training techniques, including supervised fine-tuning, reinforcement learning, preference optimization, synthetic data generation, and reasoning-focused training.\n\n - Strong research and experimental judgment, with experience designing benchmarks, running ablation studies, analyzing model failures, and translating research ideas into measurable improvements.\n\n - Ability to operate independently at the intersection of research and engineering, rapidly prototyping ambitious ideas and scaling successful experiments into robust systems.\n\n\n\n\nESPECIALLY STRONG CANDIDATES MAY ALSO HAVE\n\n - Experience building autoformalization, theorem-proving, or other systems that combine models with symbolic tools.\n\n - Experience with Lean, Coq, Isabelle, SMT solvers, compilers, or program analysis.\n\n - Experience optimizing model inference, parallel workloads, or evaluation pipelines for speed and cost.\n\n - Substantial research code, open-source contributions, or projects that demonstrate strong engineering and experimental work.\n\nPrior experience in formal verification is not required. We value strong engineering, careful experimentation, and the curiosity to learn how models and formal systems work together.\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/pramaana-labs/c8176bd3-163d-4305-baae-fe585f573c4c/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where are you currently located?",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When can you start a new role?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you authorized to work in the country where the job is located?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in this country?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why Pramaana Labs? What specifically about the problem we're solving or the way we're approaching it excites you?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is the piece of work you're most proud of? What made it exceptional, and what was your personal contribution?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If you could put Pramaana to the test, what real-world problem would you try to solve with it?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-12-11T14:34:37Z"
+ },
+ "output_resume": "builder/older/resumes/pramaana-labs--research-engineer--4c9802b0.docx",
+ "output_status": "builder/older/status/pramaana-labs--research-engineer--4c9802b0.json",
+ "output_answers": "builder/older/answers/pramaana-labs--research-engineer--4c9802b0.json",
+ "output_cover_letter": "builder/older/cover_letters/pramaana-labs--research-engineer--4c9802b0.docx",
+ "job_link": "https://jobs.ashbyhq.com/pramaana-labs/c8176bd3-163d-4305-baae-fe585f573c4c",
+ "apply_link": "https://jobs.ashbyhq.com/pramaana-labs/c8176bd3-163d-4305-baae-fe585f573c4c/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Where are you currently located?",
+  "[ANSWER, required] When can you start a new role?",
+  "[ANSWER, required] Are you authorized to work in the country where the job is located?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in this country?",
+  "[ANSWER, required] Why Pramaana Labs? What specifically about the problem we're solving or the way we're approaching it excites you?",
+  "[ANSWER, required] What is the piece of work you're most proud of? What made it exceptional, and what was your personal contribution?",
+  "[ANSWER, optional] If you could put Pramaana to the test, what real-world problem would you try to solve with it?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] LinkedIn Profile"
+ ]
+}

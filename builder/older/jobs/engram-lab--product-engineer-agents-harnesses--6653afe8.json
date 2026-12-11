@@ -1,0 +1,136 @@
+{
+ "job_id": "engram-lab--product-engineer-agents-harnesses--6653afe8",
+ "date_folder": "older",
+ "key": "ashby:330fc7f7-9dcd-4529-8910-ced004107545",
+ "company": "Engram Lab",
+ "title": "Product Engineer, Agents & Harnesses",
+ "url": "https://jobs.ashbyhq.com/engram/330fc7f7-9dcd-4529-8910-ced004107545",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "debugging",
+  "evaluation",
+  "fine-tuning",
+  "llm",
+  "machine learning",
+  "rest apis"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-11T00:53:23Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT ENGRAM\n\nToday’s AI is a brilliant stranger: it can solve the world’s hardest math problems, but it knows next to nothing about you and your work. It rereads your files to answer even basic questions, burns an enormous amount of tokens when sifting through large corpuses, and between sessions, it retains scraps at best.\n\nWe train models to study your world and anticipate your questions in advance, forming engrams: compact memories that capture your knowledge and history. Our approach opens a new axis of scaling. The more we study your context at training time, the better we become at inference time.\n\nWe're already working with leaders in AI like Microsoft, Notion, and Harvey, and just raised $98M from General Catalyst, Kleiner Perkins, Sequoia, Factory, Modern, Amplify, Neo and others. Our investors and advisors include Assaf Rappaport, Andrej Karpathy, and Pieter Abbeel.\n\nAI has spent years learning everything about the world. Now it should learn something about yours.\n\n\n\n\nABOUT THE ROLE\n\n\n\nEngram trains models on the knowledge and context that make each customer's work unique. Making that useful in practice means understanding their workflows and solving the last-mile problems that arise when our systems meet real data, code, and users.\n\nWe're looking for a Product Engineer - Agents & Harnesses to work closely with our researchers and customers to build, evaluate, and deploy agents that use Engram. You’ll explore how our models behave in real world environments, and solve last mile deployment problems yourself. You’ll turn successful deployments into repeatable approaches and a playbook that help us reach more customers.\n\n \n\n\nWHAT YOU'LL DO\n\n\n\n - Work with researchers to prototype and evaluate workflows that use Engram.\n\n - Work directly with customers to understand their workflows, identify useful applications for Engram, and define what a successful deployment looks like.\n\n - Develop evaluations with researchers and customers to understand where agents succeed, where they fail, and what changes improve performance\n\n - Build integrations and solve last-mile deployment problems across customer data, application code, and our systems.\n\n - Own customer issues through resolution: diagnose failures, implement and ship fixes yourself, and verify that they work in the customer's environment.\n\n - Build evaluations with customers to measure quality, latency, and cost; use the results to improve deployments alongside our researchers and engineers.\n\n - Package successful approaches into reusable agent integrations, evaluation tools, and deployment playbooks that support Engram's distribution.\n\n\n\n\nYOUR BACKGROUND LOOKS LIKE\n\n\n\n - A bachelor’s degree, or equivalent practical experience, in computer science, engineering, machine learning, or a related field.\n\n - Experience building and deploying LLM applications or agents, with an understanding of context management, tool use, and evaluation.\n\n - Strong production coding skills, with experience building APIs, data integrations, and reliable backend systems.\n\n - Comfort debugging unfamiliar codebases and tracing failures across data, models, and application code.\n\n - A track record of owning problems from discovery through implementation, deployment, and validation with users.\n\n - Clear communication, whether with customers or researchers – you can translate ambiguous problems into actionable strategy and solutions\n\n - Comfort with ambiguity and high ownership at an early-stage company, with the judgment to move quickly and build solutions that last.\n\n\n\n\nBONUS POINTS IF YOU HAVE\n\n\n\n - Experience in a forward-deployed or customer-facing engineering role.\n\n - Experience building agent systems, retrieval pipelines, or evaluation frameworks for real-world workflows.\n\n - Experience fine-tuning language models or working with researchers to bring model improvements into production.\n\n - Experience as a founder or early engineer, or technical projects you've taken from idea to real users.\n\nEngram is based in San Francisco. This role is in-person in our SF office. We offer competitive cash compensation and startup equity.\n\nEngram is an equal opportunity employer. We’re building a team that reflects a range of backgrounds and perspectives, and we welcome applicants regardless of race, color, religion, national origin, gender, gender identity, sexual orientation, age, disability, or veteran status.\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/engram/330fc7f7-9dcd-4529-8910-ced004107545/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website/Repo",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you located in the San Francisco-area and/or willing to relocate?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you require work sponsorship now and/or in the future?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Referral / Engram Connection",
+     "Website",
+     "Word of mouth",
+     "Event or conference",
+     "Other"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-11T14:34:23Z"
+ },
+ "output_resume": "builder/older/resumes/engram-lab--product-engineer-agents-harnesses--6653afe8.docx",
+ "output_status": "builder/older/status/engram-lab--product-engineer-agents-harnesses--6653afe8.json",
+ "output_answers": "builder/older/answers/engram-lab--product-engineer-agents-harnesses--6653afe8.json",
+ "output_cover_letter": "builder/older/cover_letters/engram-lab--product-engineer-agents-harnesses--6653afe8.docx",
+ "job_link": "https://jobs.ashbyhq.com/engram/330fc7f7-9dcd-4529-8910-ced004107545",
+ "apply_link": "https://jobs.ashbyhq.com/engram/330fc7f7-9dcd-4529-8910-ced004107545/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you located in the San Francisco-area and/or willing to relocate?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you require work sponsorship now and/or in the future?",
+  "[ANSWER, required] How did you hear about us?  (options: Referral / Engram Connection | Website | Word of mouth | Event or conference | Other)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Website/Repo"
+ ]
+}

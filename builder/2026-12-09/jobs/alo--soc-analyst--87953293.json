@@ -1,0 +1,202 @@
+{
+ "job_id": "alo--soc-analyst--87953293",
+ "date_folder": "2026-12-09",
+ "key": "greenhouse:6281137004",
+ "company": "ALO",
+ "title": "SOC Analyst",
+ "url": "https://boards.greenhouse.io/aloyoga/jobs/6281137004?gh_jid=6281137004",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 68,
+ "priority_company": false,
+ "locations": [
+  "Beverly Hills LAND, Beverly Hills, CA (HQ-L); San Ramon, California, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "azure",
+  "python",
+  "rest apis",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-09T21:48:45Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "WHY JOIN ALO?\n\nMindful movement. It’s at the core of why we do what we do at ALO—it’s our calling. Because mindful movement in the studio leads to better living. It changes who yogis are off the mat, making their lives and their communities better. That’s the real meaning of studio-to-street: taking the consciousness from practice on the mat and putting it into practice in life.\n\nOVERVIEW\n\nAlo is seeking a SOC Analyst to investigate security alerts, determine their scope and business impact, and support effective incident response. You will work with our SOC/CIRT and managed security partners to protect global retail, ecommerce, corporate, and distribution operations.\n\nWe are looking for an investigator who follows the evidence, asks useful questions, and takes ownership of a case through a clear resolution or handoff. You will correlate activity across systems, distinguish suspicious behavior from expected activity, and help improve the tools and runbooks the team uses every day.\n\nOur investigation environment includes Exabeam, CrowdStrike Falcon, Vectra, Tines, Obsidian, Netskope, Wiz, Microsoft Entra ID, and Microsoft 365, with AWS and Azure cloud context. You will help evaluate and improve automated and agent-assisted workflows as we build our 2027 security operations capability.\n\nRESPONSIBILITIES\n\n• Triage alerts from internal tools and managed security partners. Validate the signal, assess urgency and business context, identify affected users and assets, and escalate significant events promptly with supporting evidence.\n\n• Investigate endpoint, identity, network, cloud, email, and SaaS activity. Use Exabeam and source telemetry to build timelines, correlate related events, establish scope, and distinguish attempted, blocked, and successful activity.\n\n• Investigate phishing, credential and session abuse, suspicious processes, malware, unusual access, and potential data loss. Test alternative explanations and state clearly what is confirmed, suspected, or still unknown.\n\n• Execute documented containment and evidence-collection procedures within delegated authority. Coordinate with the incident lead, Identity, Endpoint, Infrastructure, and application owners, and obtain required approval for disruptive actions.\n\n• Maintain clear case records, evidence provenance, investigation notes, and handoffs. Work with managed security partners to resolve information gaps, confirm action status, and avoid duplicate or missed response work.\n\n• Use Wiz and asset context to assess whether a finding affects the incident or requires remediation follow-through. Track assigned actions, validate closure evidence, and support recovery and incident reviews.\n\n• Give Detection Engineering actionable feedback on noisy alerts, missed behaviors, and missing telemetry. Participate in hunts and purple team exercises, and help maintain investigation runbooks.\n\n• Build small scripts, reusable queries, and enrichment workflows that reduce repetitive work. Check automated and agent-generated findings against source evidence, report errors, and improve workflow quality.\n\nQUALIFICATIONS\n\n• Experience investigating security events in a SOC, incident response, IT operations, or a comparable environment.\n\n• Working knowledge of endpoint activity, authentication, common attacker behaviors, and network fundamentals, including DNS, HTTP, TLS, and IP addressing.\n\n• Ability to search logs, correlate events, build a defensible timeline, and explain the difference between an observation, an inference, and a confirmed finding.\n\n• Familiarity with SIEM, endpoint detection and response, and identity or email security tools. You can move from an alert summary to the underlying evidence.\n\n• Clear case writing, disciplined handling of sensitive information, and reliable communication during investigations and handoffs.\n\n• Curiosity, sound prioritization, and a willingness to learn scripting, APIs, and automation while seeking help when a case exceeds your authority or experience.\n\nPREFERRED QUALIFICATIONS\n\n• Experience with Exabeam, CrowdStrike Falcon, Microsoft Entra ID, Microsoft 365, Vectra, Obsidian, Netskope, or Wiz.\n\n• Python, PowerShell, reusable log queries, basic data analysis, or experience reviewing AI-assisted investigation results.\n\n• Supporting cloud investigations, managed security service coordination, or security operations in a distributed retail or ecommerce business.\n\nExperience with every product is not required. Demonstrated ability, strong fundamentals, and the ability to learn unfamiliar systems matter more than a specific degree or certification.\n\nThe base salary range for this position is $80,000-$110,000 per year which represents the current range for the base salary for this exempt position. Please note that actual salaries will vary based on factors including but not limited to location, experience, and performance. As such, on occasion and when applicable, there is the possibility that the final, agreed-upon base salary may be outside of the upper end of the range. Please also note the range listed is just one component of the company’s total rewards package for exempt employees. Other rewards may include performance bonuses, long term incentives, a PTO policy, and many other progressive benefits.\n\nFor CA residents, Job Applicant Privacy Policy HERE.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://boards.greenhouse.io/aloyoga/jobs/6281137004?gh_jid=6281137004",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you require sponsorship to work in the United States at any time in the future?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you previously been employed by either ALO or BELLA+CANVAS?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently employed by either ALO or BELLA+CANVAS?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently based in the greater LA area and are you comfortable working onsite full-time?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes and I am comfortable working onsite full-time",
+     "Yes but I prefer to work on a hybrid schedule",
+     "Yes but I am looking for remote opportunities",
+     "No but I am willing to relocate and feel comfortable working onsite full-time",
+     "No but I am willing to relocate and prefer to work on a hybrid schedule",
+     "No and I am looking for remote opportunities"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-11T14:33:56Z"
+ },
+ "output_resume": "builder/2026-12-09/resumes/alo--soc-analyst--87953293.docx",
+ "output_status": "builder/2026-12-09/status/alo--soc-analyst--87953293.json",
+ "output_answers": "builder/2026-12-09/answers/alo--soc-analyst--87953293.json",
+ "output_cover_letter": "builder/2026-12-09/cover_letters/alo--soc-analyst--87953293.docx",
+ "job_link": "https://boards.greenhouse.io/aloyoga/jobs/6281137004?gh_jid=6281137004",
+ "apply_link": "https://boards.greenhouse.io/aloyoga/jobs/6281137004?gh_jid=6281137004",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Are you legally authorized to work in the United States?  (options: Yes | No)",
+  "[ANSWER, required] Will you require sponsorship to work in the United States at any time in the future?  (options: Yes | No)",
+  "[ANSWER, required] Have you previously been employed by either ALO or BELLA+CANVAS?  (options: Yes | No)",
+  "[ANSWER, required] Are you currently employed by either ALO or BELLA+CANVAS?  (options: Yes | No)",
+  "[ANSWER, required] Are you currently based in the greater LA area and are you comfortable working onsite full-time?  (options: Yes and I am comfortable working onsite full-time | Yes but I prefer to work on a hybrid schedule | Yes but I am looking for remote opportunities | No but I am willing to relocate and feel comfortable working onsite full-time | No but I am willing to relocate and prefer to work on a hybrid schedule | No and I am looking for remote opportunities)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, optional] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
+ ]
+}

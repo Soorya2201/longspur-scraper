@@ -1,0 +1,60 @@
+{
+ "job_id": "gimlet-labs--member-of-technical-staff-compiler-engineer--334f5587",
+ "date_folder": "older",
+ "key": "ashby:ac6c4998-d6e7-429d-a889-930376bcc9f2",
+ "company": "Gimlet Labs",
+ "title": "Member of Technical Staff - Compiler Engineer",
+ "url": "https://jobs.ashbyhq.com/gimlet/ac6c4998-d6e7-429d-a889-930376bcc9f2",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "c++",
+  "compilers",
+  "cuda",
+  "distributed systems",
+  "gpu",
+  "inference optimization",
+  "machine learning",
+  "optimization",
+  "python",
+  "rest apis",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$180K – $400K • Offers Equity",
+ "posted_at": "2026-03-10T04:39:21Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "About us\n\nGimlet is building the first multi-silicon neocloud designed for fast, efficient AI inference.\n\nWe combine large-scale compute infrastructure with an execution platform that partitions AI workloads and maps each stage to the hardware best suited to run it.\n\nWe work with foundation labs, hyperscalers, and AI-native companies, giving our team access to technical problems spanning frontier models, production infrastructure, and emerging hardware.\n\nAbout the role\n\nAs a Member of Technical Staff, Compiler, you will build Gimlet's AI Compiler Stack: the layer that determines how AI workloads are represented, optimized, and executed across hardware with fundamentally different architectures, memory systems, and performance characteristics.\n\nCompiler decisions directly affect scheduling, communication, memory movement, kernel execution, and end-to-end inference performance. You will design abstractions that accommodate different execution models while preserving the optimizations needed to make each target perform well.\n\nOur stack is built on open-source MLIR and LLVM infrastructure, with our own dialects, passes, and lowering paths. You will work on challenging compiler problems alongside engineers who understand the workloads, runtimes, and hardware those decisions affect.\n\nWhat you will work on:\n\n - Scaling the compiler architecture to a growing set of heterogeneous compute architectures. New CPUs, GPUs, and accelerators arrive with different memory models, execution models, and toolchains, and each one can't cost us a rewrite. You will work on the abstractions, dialects, and lowering paths that let the stack absorb a new target quickly and still generate code competitive with a vendor-native toolchain. Our architecture for running AI workloads across heterogeneous hardware https://gimletlabs.ai/blog/heterogeneous-ai-infrastructure describes where the compiler sits in the broader system.\n\n - Optimizing end-to-end performance that includes implementing operator fusion, target-agnostic middle-end optimizations, target-specific optimizations and the execution-planning decisions that shape how computation is partitioned across devices and how intermediate state moves between them. This also includes evaluating and integrating agent-driven kernel generation as a first-class code generation strategy: deciding when a generated kernel beats a library or hand-written one, and how the compiler makes that call automatically and safely. We have published early results on AI-generated CUDA kernels https://gimletlabs.ai/blog/ai-generated-cuda-kernels and AI-generated Metal kernels https://gimletlabs.ai/blog/ai-generated-metal-kernels; folding this into the compiler itself is open ground.\n\n - Supporting new models and serving techniques in production. New architectures and inference strategies should run efficiently without per-target hand-tuning. Our work on low-latency speculative decoding https://gimletlabs.ai/blog/low-latency-spec-decode-corsair and prefill/decode disaggregation across accelerators https://gimletlabs.ai/blog/multivendor-prefill-decode-disaggregation shows the shape of these problems end to end.\n\nWho you will work with\n\nYou will join a small compiler team and collaborate directly with engineers and researchers working on model architectures, inference optimization, kernels, distributed systems, and data center infrastructure. You will make compiler decisions with visibility into both the workload and the hardware, and help shape how the broader system uses heterogeneous compute.\n\nWhat success looks like\n\nIn your first 6–12 months, you will:\n\n - Ship compiler optimizations that measurably improve production latency, throughput, utilization, or cost.\n\n - Help bring a new accelerator architecture into production.\n\n - Reduce the engineering work required to support additional hardware targets.\n\n - Design execution strategies for partitioning workloads across heterogeneous hardware.\n\n - Extend how Gimlet selects between generated, library, and hand-written kernels.\n\n - Enable a new model architecture or serving technique across multiple targets.\n\nWhat you bring to the role\n\n - Experience building ML compilers and runtimes with sharp focus on performance optimizations.\n\n - Experience with MLIR, LLVM, or comparable compiler infrastructure.\n\n - Experience designing intermediate representations, writing compiler passes, or implementing lowering and code-generation pipelines.\n\n - Strong C++ and/or Python skills.\n\n - A strong understanding of SSA, memory systems, scheduling, and hardware efficiency.\n\n - Experience with operator fusion, tiling, layout transformations, or memory planning.\n\n - Experience using profilers to investigate performance across software and hardware boundaries.\n\n - Experience with IREE, XLA, TVM, Triton, or similar ML compilers and programming tools.\n\nStrong candidates may also have\n\n - Experience optimizing ML inference or model-serving workloads.\n\n - Familiarity with kernel dispatch, launch APIs, memory allocators, or runtime interfaces.\n\n - Experience across GPU and non-GPU accelerator architectures.\n\n - Experience with automated kernel generation, autotuning, or search-based optimization.\n\n - Contributions to open-source compiler infrastructure.\n\n\n\n\nWhy join now?\n\nGimlet is expanding from its core technology into a production neocloud spanning new hardware, customers, and data centers.\n\n - Solve hard problems.\n\n - Own meaningful work.\n\n - Build for production.\n\n - Help define what’s next.\n\nAgency Policy: Gimlet Labs does not accept unsolicited resumes from recruitment agencies or search firms. Any unsolicited resumes submitted without a signed agreement will be considered the property of Gimlet Labs, and no fees will be paid.",
+ "application": {
+  "status": "pending",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "application form not fetched yet"
+ },
+ "output_resume": "builder/older/resumes/gimlet-labs--member-of-technical-staff-compiler-engineer--334f5587.docx",
+ "output_status": "builder/older/status/gimlet-labs--member-of-technical-staff-compiler-engineer--334f5587.json",
+ "output_answers": "builder/older/answers/gimlet-labs--member-of-technical-staff-compiler-engineer--334f5587.json",
+ "output_cover_letter": "builder/older/cover_letters/gimlet-labs--member-of-technical-staff-compiler-engineer--334f5587.docx",
+ "job_link": "https://jobs.ashbyhq.com/gimlet/ac6c4998-d6e7-429d-a889-930376bcc9f2",
+ "apply_link": "https://jobs.ashbyhq.com/gimlet/ac6c4998-d6e7-429d-a889-930376bcc9f2",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not fetched yet; it will appear after the next scan."
+ ]
+}

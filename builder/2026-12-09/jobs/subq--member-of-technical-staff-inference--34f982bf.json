@@ -1,0 +1,128 @@
+{
+ "job_id": "subq--member-of-technical-staff-inference--34f982bf",
+ "date_folder": "2026-12-09",
+ "key": "ashby:1a387a9b-1173-4a51-9f27-48a4b3796a2c",
+ "company": "SubQ",
+ "title": "Member of Technical Staff - Inference",
+ "url": "https://jobs.ashbyhq.com/subq/1a387a9b-1173-4a51-9f27-48a4b3796a2c",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "algorithms",
+  "cuda",
+  "evaluation",
+  "gpu",
+  "inference optimization",
+  "kubernetes",
+  "llm",
+  "node.js",
+  "optimization",
+  "reinforcement learning",
+  "transformers",
+  "triton"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [],
+ "salary": "$200K – $300K • Offers Equity • SubQ covers 100% of medical, dental and vision premiums for employees and their dependents.",
+ "posted_at": "2026-12-09T21:00:21Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT SUBQUADRATIC\n\nSubquadratic is a frontier AI research company that believes the architecture layer is the highest-leverage surface in AI. While other major labs focus on incremental improvements to Transformer models, we’re pushing foundational change at the architecture level to build models and products that scale efficiently.\n\n \n\n\nABOUT THE ROLE\n\nWe're hiring a Member of Technical Staff - Inference to make our models faster and cheaper to run. You'll work on the algorithms that decide how a model actually runs on hardware, such as quantization, speculative decoding, KV-cache management and custom GPU kernels, and you'll take them all the way into production. Inference is where our research meets reality: it serves our users and powers the test-time compute and RL rollouts our research depends on. You'll own latency and throughput end to end, and help co-design models and hardware for the next generation of efficient architectures.\n\n \n\n\nWHAT YOU’LL DO\n\n - Make model inference faster and cheaper, and build serving systems that stay reliable at high concurrency.\n\n - Work across three layers of optimization: algorithmic (quantization, distillation, speculative decoding, low-precision numerics), low-level (GPU kernels and code generation) and systems (batching, caching, load balancing, parallelism).\n\n - Speed up research by scaling test-time compute and rollout generation for RL training.\n\n - Find and fix bottlenecks through profiling, working closely with our infrastructure team.\n\n - Drive model–hardware co-design for new architectures, with serving cost in view from the start.\n\n - Own testing, benchmarking and reliability for inference services.\n\n \n\n\nWHAT YOU BRING\n\nMust-have\n\n - Experience with vLLM / TensorRT-LLM-style serving systems.\n\n - Continuous batching and KV-cache management.\n\n - Quantization for inference.\n\n - Profiling and performance analysis; CUDA and Triton.\n\n - High-concurrency production serving experience.\n\nNice-to-have\n\n - Speculative decoding\n\n - Multi-node serving\n\n - B200 / H100 tuning\n\n - AMD / ROCm GPU experience\n\n - Kubernetes and production infrastructure\n\n \n\n\nLOCATION AND BENEFITS\n\n - Location: San Francisco (Financial District), hybrid\n\n - Compensation: $200,000–$300,000 base salary, plus equity\n\n - Health: SubQ covers 100% of medical, dental and vision premiums for employees and their dependents\n\n - 401(k): starting January 2027\n\n - Time off: unlimited PTO\n\n - Equipment: company-provided MacBook\n\n - Lunch: free lunch at the office",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/subq/1a387a9b-1173-4a51-9f27-48a4b3796a2c/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin Profile",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you hear about Subquadratic? ",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require employer sponsorship for a work visa?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you available to work from the San Francisco office - Financial District at least three days a week? ",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-11T14:34:22Z"
+ },
+ "output_resume": "builder/2026-12-09/resumes/subq--member-of-technical-staff-inference--34f982bf.docx",
+ "output_status": "builder/2026-12-09/status/subq--member-of-technical-staff-inference--34f982bf.json",
+ "output_answers": "builder/2026-12-09/answers/subq--member-of-technical-staff-inference--34f982bf.json",
+ "output_cover_letter": "builder/2026-12-09/cover_letters/subq--member-of-technical-staff-inference--34f982bf.docx",
+ "job_link": "https://jobs.ashbyhq.com/subq/1a387a9b-1173-4a51-9f27-48a4b3796a2c",
+ "apply_link": "https://jobs.ashbyhq.com/subq/1a387a9b-1173-4a51-9f27-48a4b3796a2c/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] How did you hear about Subquadratic?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you now or in the future require employer sponsorship for a work visa?",
+  "[ANSWER, required] Are you available to work from the San Francisco office - Financial District at least three days a week?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Linkedin Profile"
+ ]
+}

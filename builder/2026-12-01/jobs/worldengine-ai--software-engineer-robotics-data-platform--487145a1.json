@@ -1,0 +1,77 @@
+{
+ "job_id": "worldengine-ai--software-engineer-robotics-data-platform--487145a1",
+ "date_folder": "2026-12-01",
+ "key": "ashby:5a0d3d27-a316-4581-968a-519248f13066",
+ "company": "WorldEngine AI",
+ "title": "Software Engineer, Robotics Data Platform",
+ "url": "https://jobs.ashbyhq.com/worldengine/5a0d3d27-a316-4581-968a-519248f13066",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 69,
+ "priority_company": false,
+ "locations": [
+  "SF Bay Area",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "gpu",
+  "rest apis",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-01T08:00:53Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "Our data platform is the system every other team builds on. A researcher needs to find recordings of a particular robot behavior. A delivery engineer needs to reproduce the exact dataset a customer received months ago. An operations lead needs to see this week’s collection by site. You’ll build the storage, metadata, lineage and query services behind all of them, keep the platform flexible as new data types and use cases arrive, and manage the cost of retaining, reading and distributing petabytes of data.\n\n\nWHAT YOU’LL DO\n\n 1. Build ingestion from each collection site’s NAS into platform storage. Validate metadata and assign stable episode IDs. Flag missing sensor streams, dropped frames or clock drift at ingestion. Reconcile late, duplicate or incomplete uploads so retries leave data consistent.\n\n 2. Design the metadata model and APIs that let teams find episodes, inspect quality and freeze dataset versions. Support varied query, browsing and visualization needs without building a custom pipeline for each request. Preserve lineage from raw recordings through processing, annotation and release.\n\n 3. Submit dataset selections and processing rules to GPU Compute Platform for incremental jobs or historical backfills. Link run IDs and output artifacts to their input and output versions so users can reproduce results.\n\n 4. Preserve authoritative raw recordings, tier data by access frequency, replicate active inputs near compute and expire rebuildable copies. Weigh cost per TB-month, archive retrieval and egress per delivery, and verify that historical releases remain readable after a change.\n\n 5. Keep queries responsive and access appropriately scoped as data volume grows. Plan schema and storage migrations, reconcile results across versions and keep existing reads and deliveries running.\n\n\nWHAT YOU’LL BRING\n\n - Experience building and operating a production data platform with large object stores, metadata models, indexes and APIs that many teams depend on. You can describe a design change that improved how downstream teams used the data.\n\n - Experience designing safely retryable ingestion, dataset versioning or lineage, and migrating live data while verifying integrity.\n\n - The ability to quantify storage and distribution costs and explain how an improvement affected retrieval latency, durability or reproducibility.\n\nHelpful experience includes video or sensor datasets, hybrid NAS and cloud object storage, relational query tuning, or research data discovery and visualization tools.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/worldengine/5a0d3d27-a316-4581-968a-519248f13066/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-11T14:34:11Z"
+ },
+ "output_resume": "builder/2026-12-01/resumes/worldengine-ai--software-engineer-robotics-data-platform--487145a1.docx",
+ "output_status": "builder/2026-12-01/status/worldengine-ai--software-engineer-robotics-data-platform--487145a1.json",
+ "output_answers": "builder/2026-12-01/answers/worldengine-ai--software-engineer-robotics-data-platform--487145a1.json",
+ "output_cover_letter": "builder/2026-12-01/cover_letters/worldengine-ai--software-engineer-robotics-data-platform--487145a1.docx",
+ "job_link": "https://jobs.ashbyhq.com/worldengine/5a0d3d27-a316-4581-968a-519248f13066",
+ "apply_link": "https://jobs.ashbyhq.com/worldengine/5a0d3d27-a316-4581-968a-519248f13066/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

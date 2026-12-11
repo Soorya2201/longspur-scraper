@@ -1,0 +1,127 @@
+{
+ "job_id": "black-forest-labs--member-of-technical-staff-research-engineer--51c06298",
+ "date_folder": "2026-12-03",
+ "key": "ashby:362e79d1-1b62-4a28-ba4d-46484cbfcf3c",
+ "company": "Black Forest Labs",
+ "title": "Member of Technical Staff - Research Engineer",
+ "url": "https://jobs.ashbyhq.com/black-forest-labs/362e79d1-1b62-4a28-ba4d-46484cbfcf3c",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 85,
+ "priority_company": false,
+ "locations": [
+  "San Francisco (United States)",
+  "San Francisco, California",
+  "Freiburg (Germany)"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "cuda",
+  "debugging",
+  "diffusion",
+  "distributed systems",
+  "distributed training",
+  "embedded",
+  "evaluation",
+  "generative ai",
+  "gpu",
+  "inference optimization",
+  "llm"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-03T22:29:32Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT BLACK FOREST LABS\n\nWe’re the team building the foundational layer for visual intelligence: multimodal models trained jointly on images, video, audio, and action to see, generate, and understand the world.\n\nOur founding team pioneered latent diffusion and Stable Diffusion, the breakthroughs that made generative AI accessible to millions. With FLUX, we're pushing into generative media at scale, machines that act in the physical world, and emerging applications in computer use.\n\nOur FLUX models top public benchmarks and run in production in some of the world's biggest platforms. We're a small, fast growing research lab competing with the largest companies in the world. From our labs in Freiburg to San Francisco, we're building what comes next.\n\n\n\n\nWHY THIS ROLE\n\nLarge-scale training is where research ideas become real, and where many of the hardest problems are no longer cleanly separated into “research” or “engineering.” A promising architecture only matters if we can train it stably, efficiently, and correctly across large GPU fleets.\n\nIn this role, you will be embedded in production training and help where the hardest systems and performance problems arise: attention performance, custom kernels, low-precision training, profiling, memory behavior, data movement, distributed training stability, and throughput regressions. You will work directly with researchers, but your output will often be code, measurements, kernels, debugging tools, and training-system changes that make better research possible.\n\nWe are open to a range of seniority for this role. The common thread is deep technical ownership: you should be able to make progress in ambiguous training-system problems, verify your results, and own the outcome.\n\n\nWHAT YOU’LL WORK ON\n\n - Improve the performance, reliability, and numerical stability of production training runs for large multimodal generative models\n\n - Profile full training steps across model code, attention, kernels, data loading, encoders, communication, optimizer steps, checkpointing, and memory pressure\n\n - Implement and validate GPU-level optimizations: fused kernels, attention paths, low-precision matmuls, quantization kernels, CUDA/Triton/CuTe/CUTLASS experiments, and no-compile alternatives where they make sense\n\n - Push lower-precision training forward, including FP8 / MXFP8 / FP4-style paths, weight and activation quantization, accumulation choices, convergence risk, and quality tradeoffs against baseline training runs\n\n - Work with researchers to translate architecture changes into efficient training implementations, and help distinguish real model-quality progress from changes that only look good in a microbenchmark\n\n - Debug distributed training failures: NaNs, loss spikes, silent numerical drift, memory leaks, stragglers, bad nodes, NCCL issues, and throughput cliffs\n\n - Build benchmarking and profiling harnesses that make performance claims trustworthy across hardware, shapes, sequence lengths, and training configurations\n\n - Help the training team move quickly when an urgent bottleneck appears, while turning repeated failures into better abstractions and tools\n\n\nWHAT WE’RE LOOKING FOR\n\n - Experience working deeply on large-scale training systems, ideally as part of a training group working closely with researchers\n\n - Strong PyTorch fluency, including comfort reading and modifying low-level training code rather than only using high-level APIs\n\n - Experience with distributed training concepts such as FSDP, tensor/model/context/sequence parallelism, activation checkpointing, NCCL, and overlapping compute and communication\n\n - Hands-on experience improving training throughput, memory footprint, or stability in real training runs\n\n - Experience profiling GPU workloads with tools like Nsight Systems, Nsight Compute, torch profiler, trace viewers, or custom telemetry\n\n - Practical GPU performance judgment: you may use modern coding agents and tools as much as you want, but you need the understanding to verify correctness, numerical behavior, and performance, and to own the result\n\n - Understanding of low-precision training and quantization tradeoffs: FP8, MXFP8, FP4/NVFP4-style formats, scaling, accumulation, numerical validation, and convergence risk\n\n - Good research judgment: you can partner with researchers on ablations, understand what the measurements do and do not prove, and keep optimization work tied to model-quality outcomes\n\n - Comfortable operating in ambiguity: sometimes the task is a clean implementation, sometimes it is a production fire, and sometimes it is figuring out which of three plausible explanations is actually true\n\nWe'd be especially excited if you:\n\n - Have supported or co-owned training for a frontier foundation model that shipped or reached a major release\n\n - Have written or substantially improved forward/backward GPU kernels, or have shown you can make progress on kernel-level work with strong measurement and validation discipline\n\n - Have worked on attention performance, variable sequence length training, non-standard attention patterns\n\n - Have experience on Hopper or Blackwell-class GPUs\n\n - Have worked on low-precision training\n\n - Have experience with diffusion, flow matching, DiT, and multimodal generative model training; if your deepest background is autoregressive or LLM training systems, you are excited to learn the diffusion and multimodal modeling stack quickly\n\n - Can move naturally between profiler traces, kernel code, distributed systems failures, and research discussions\n\n\nHOW WE WORK TOGETHER\n\nWe’re a distributed team with real offices that people actually use. This role is based in Freiburg or San Francisco, and you’ll join us in the office at least 2 days a week, or one full week every other week.\n\nEverything we do is grounded in four values:\n\n - Obsessed. We are a frontier research lab. The science has to be right, the understanding deep, the product beautiful.\n\n - Low Ego. The work speaks. The best idea wins, no matter who said it. Credit is shared. Nobody is above any task.\n\n - Bold. We take the ambitious bet. We ship, we do not wait for conditions to be perfect.\n\n - Kind. People over politics. We treat each other with genuine warmth. Agency without empathy creates chaos.\n\nIf this sounds like work you’d enjoy, we’d love to hear from you.\n\nBase Annual Salary:\n\n\nEU €240,000 + Equity\n\nSF $275,000–$345,000 + Equity\n\n \n\n\n\nNote: We may use AI-assisted tools to help organize applications. All hiring decisions are always made by our team.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/black-forest-labs/362e79d1-1b62-4a28-ba4d-46484cbfcf3c/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "This role requires working from one of our offices in San Francisco or Freiburg. If you are not currently located in one of these cities, are you willing to relocate?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-11T14:34:06Z"
+ },
+ "output_resume": "builder/2026-12-03/resumes/black-forest-labs--member-of-technical-staff-research-engineer--51c06298.docx",
+ "output_status": "builder/2026-12-03/status/black-forest-labs--member-of-technical-staff-research-engineer--51c06298.json",
+ "output_answers": "builder/2026-12-03/answers/black-forest-labs--member-of-technical-staff-research-engineer--51c06298.json",
+ "output_cover_letter": "builder/2026-12-03/cover_letters/black-forest-labs--member-of-technical-staff-research-engineer--51c06298.docx",
+ "job_link": "https://jobs.ashbyhq.com/black-forest-labs/362e79d1-1b62-4a28-ba4d-46484cbfcf3c",
+ "apply_link": "https://jobs.ashbyhq.com/black-forest-labs/362e79d1-1b62-4a28-ba4d-46484cbfcf3c/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] This role requires working from one of our offices in San Francisco or Freiburg. If you are not currently located in one of these cities, are you willing to relocate?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, optional] Website"
+ ]
+}

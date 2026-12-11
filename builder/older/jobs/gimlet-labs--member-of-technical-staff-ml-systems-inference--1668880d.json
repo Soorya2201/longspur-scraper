@@ -1,0 +1,60 @@
+{
+ "job_id": "gimlet-labs--member-of-technical-staff-ml-systems-inference--1668880d",
+ "date_folder": "older",
+ "key": "ashby:8df5a18f-fb87-4c23-8b8b-efffdace4223",
+ "company": "Gimlet Labs",
+ "title": "Member of Technical Staff - ML Systems & Inference",
+ "url": "https://jobs.ashbyhq.com/gimlet/8df5a18f-fb87-4c23-8b8b-efffdace4223",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 78,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c++",
+  "compilers",
+  "distributed systems",
+  "inference optimization",
+  "llm",
+  "machine learning",
+  "networking",
+  "python",
+  "systems programming",
+  "vllm"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [],
+ "salary": "$150K – $390K • Offers Equity",
+ "posted_at": "2026-03-10T04:46:01Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "About us\n\nGimlet is building the first multi-silicon neocloud designed for fast, efficient AI inference.\n\nWe combine large-scale compute infrastructure with an execution platform that partitions AI workloads and maps each stage to the hardware best suited to run it.\n\nWe work with foundation labs, hyperscalers, and AI-native companies, giving our team access to technical problems spanning frontier models, production infrastructure, and emerging hardware.\n\nAbout the role\n\nAs a Member of Technical Staff focused on ML Systems, you will build the inference systems that execute models end-to-end in production.\n\nYou will work on the systems that determine how inference executes across that pipeline: how requests are batched and scheduled, how stages are placed and scaled, how KV cache and intermediate state move between accelerators, and how the system balances latency, throughput, and utilization across different hardware characteristics.\n\nYou will work across model serving, batching, scheduling, concurrency, KV cache management, and memory placement. You will help bring up models on novel hardware. You will support new model architectures and inference techniques, improve performance under real production workloads, and partner with compiler, kernel, networking, and distributed systems engineers to optimize the full execution path.\n\nWhat success looks like\n\nIn the first 12-18 months, you will:\n\n - Improve the latency, throughput, and efficiency of production inference workloads\n\n - Design execution strategies across batching, scheduling, concurrency, and resource utilization\n\n - Improve KV cache management, memory efficiency, and execution under load\n\n - Enable new models, accelerator architectures, and inference techniques to run efficiently in production\n\nWhat you bring to the role\n\n - Strong software engineering fundamentals\n\n - Experience building or operating ML inference or model serving systems\n\n - Comfort reasoning about performance, memory usage, and system behavior under load\n\n - Bachelor's degree in a relevant field, or an equivalent combination of education, training, and professional experience.\n\nStrong candidates may also have\n\n - Experience with inference runtimes such as TensorRT-LLM, vLLM, or custom serving systems\n\n - Deep understanding of modern model architectures and attention mechanisms\n\n - Experience with batching, scheduling, and concurrency control in inference systems\n\n - Familiarity with KV cache management and memory placement strategies\n\n - Experience profiling and tuning latency- and throughput-critical systems\n\n - Software development experience in Python and C++\n\nWhy join now?\n\nGimlet is expanding from its core technology into a production neocloud spanning new hardware, customers, and data centers.\n\n - Solve hard problems.\n\n - Own meaningful work.\n\n - Build for production.\n\n - Help define what’s next.\n\nAgency Policy: Gimlet Labs does not accept unsolicited resumes from recruitment agencies or search firms. Any unsolicited resumes submitted without a signed agreement will be considered the property of Gimlet Labs, and no fees will be paid.",
+ "application": {
+  "status": "pending",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "application form not fetched yet"
+ },
+ "output_resume": "builder/older/resumes/gimlet-labs--member-of-technical-staff-ml-systems-inference--1668880d.docx",
+ "output_status": "builder/older/status/gimlet-labs--member-of-technical-staff-ml-systems-inference--1668880d.json",
+ "output_answers": "builder/older/answers/gimlet-labs--member-of-technical-staff-ml-systems-inference--1668880d.json",
+ "output_cover_letter": "builder/older/cover_letters/gimlet-labs--member-of-technical-staff-ml-systems-inference--1668880d.docx",
+ "job_link": "https://jobs.ashbyhq.com/gimlet/8df5a18f-fb87-4c23-8b8b-efffdace4223",
+ "apply_link": "https://jobs.ashbyhq.com/gimlet/8df5a18f-fb87-4c23-8b8b-efffdace4223",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not fetched yet; it will appear after the next scan."
+ ]
+}

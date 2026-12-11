@@ -1,0 +1,152 @@
+{
+ "job_id": "varick-agents--infrastructure-engineer--90deed5b",
+ "date_folder": "older",
+ "key": "ashby:51f1b5c0-ebfc-4a94-a511-8abf6a3e83df",
+ "company": "Varick Agents",
+ "title": "Infrastructure Engineer",
+ "url": "https://jobs.ashbyhq.com/Varick-Agents/51f1b5c0-ebfc-4a94-a511-8abf6a3e83df",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "SF"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "ci/cd",
+  "databases",
+  "distributed systems",
+  "embedded",
+  "fine-tuning",
+  "reinforcement learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$200K – $250K • Offers Equity",
+ "posted_at": "2026-09-28T18:12:37Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "INFRASTRUCTURE ENGINEER @ VARICK AGENTS\n\n\nABOUT VARICK:\n\nVarick builds AI agents that take over real operational workflows inside the world's largest enterprises. Our forward-deployed engineers and strategists embed with client teams to map how work gets done and build POCs, then our engineers bring those agents into production. We're venture-backed, revenue-generating from day one, and already in production inside several of these companies. You'll join an elite team from Meta, AWS Bedrock, Citadel Securities, McKinsey, BCG, Stanford, and more.\n\n\nABOUT THE ROLE:\n\nOur agents work inside real business operations: reconciling accounts, resolving invoice exceptions, and producing cash forecasts. These systems need to work reliably, and when something goes wrong, we need to understand what happened and be able to fix it.\n\nYou'd own the infrastructure that lets our engineers build, deploy, and operate agents across customer environments. You'd work closely with the people shipping those systems, understand where they're getting stuck, and build things that make their work easier. We're looking for an engineer who cares about getting that foundation right.\n\nOur engineering team is small and moves quickly, led by Thomas Le Jeune, formerly an engineering leader at Dropbox. The other engineers have each built their own startups focused on post-training and reinforcement learning environments, with backgrounds at Stanford, Amazon, and Waterloo. Our co-founder and CEO, Vas Moza, was an engineer at Meta before starting Varick. Daniel Kornum, our Head of FDE, previously served as COO at Citadel Securities. You'd work with all of them directly.\n\n\nWHAT YOU'LL DO:\n\n - Make workflows reliable. Scheduling, retries, checkpointing, and recovery when a run fails halfway through. Retrying a workflow should never mean posting the same invoice twice\n\n - Make deployment straightforward. CI/CD, customer environments, secrets, and access controls. Engineers should be able to ship confidently and know how to recover when a deployment goes wrong\n\n - Keep the data layer working as we grow. Schema design, query performance, and knowing when Postgres is enough or when a workload needs something else\n\n - Make it clear what happened. Logs and traces that let us follow a run across agents and external systems, investigate a failure, or answer a customer's question months later\n\n - Handle unreliable integrations. Systems like NetSuite, Oracle, and Salesforce come with rate limits, partial failures, and their own ideas about availability. Our infrastructure needs to account for that\n\n - Operate what we build. Share on-call, respond to incidents, and follow through on fixes that prevent the same problem from happening again\n\n - Decide what needs a shared solution, what can stay simple, and what isn't worth building yet\n\n\nWHAT WE'RE LOOKING FOR:\n\nWe want to work with people who love technology and care about what it makes possible for others. For this role, that includes caring about the engineer using your deployment tools as much as the customer relying on the system. Our bar is the same for every engineering role:\n\n - You've owned something in production that other people depended on, and you were the one dealing with it when it broke\n\n - You keep up with technology out of genuine interest, not obligation. You try new tools, form opinions from using them, and rethink how you work when you find something better\n\n - You've changed someone's mind about a technical decision with evidence, and you've had your own mind changed the same way\n\n - You've operated software that other people depended on. You know what it's like to investigate a production failure with incomplete information, make a careful fix, and come back later to address the underlying problem\n\n\nHELPFUL EXPERIENCE:\n\n - Databases, distributed systems, and production operations\n\n - Workflow orchestration, queues, and idempotent job design\n\n - Integrations with enterprise systems such as NetSuite, Oracle, or Salesforce\n\nYou don't need to have used every tool we use. We care about your understanding of the fundamentals and your judgment about how much complexity a problem actually needs.\n\n\nCULTURE:\n\n - High bar. We keep our hiring bar high, even when that means leaving a role open for months\n\n - Opinions, then commitment. We expect everyone to show up to meetings with an opinion, share learnings, and whiteboard problems together. From there we commit and move on to the next problem\n\n - Ownership. We're here to help our customers succeed. That takes care, ownership, and an honest sense of priorities. We want someone who can get deep into a technical problem and still ask whether it's the right problem to solve\n\n - Hard work that lasts. We work hard, and we want that effort to be sustainable. There are times when we need to put in extra hours, including weekends. We take those commitments seriously, and we take people's time outside work seriously too\n\n - In person. We work in San Francisco, in our Financial District office, five days a week. Based in SF or willing to relocate\n\n\nWHAT THIS ROLE ISN'T:\n\n - Not a client-embedded role. If you want to sit with client teams and build their agents on site, see our Senior Forward Deployed Engineer posting\n\n - Not ticket-taking DevOps. You decide what the platform needs and build it\n\n - Not a research role. You won't train or fine-tune models\n\n\nWHY VARICK:\n\n - You're joining while the foundations are still being built. We already work with billion-dollar companies, and there are important decisions ahead about how our systems should work. You'd help make those decisions and build what follows\n\n - Your work will carry across customer deployments. A better way to deploy, recover a failed workflow, or investigate a problem helps every engineer shipping agents here\n\n - You'll see how your decisions hold up in practice. You'll work directly with the engineers using your infrastructure and hear when something helps, when it gets in the way, and what needs to change\n\n - Meaningful equity in an early team. You'd help build the product and own a share of the company behind it. We'll walk you through the grant and its terms so you understand what we're offering\n\nWe are an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or protected veteran status. Employment is subject to a standard confidentiality and non-disclosure agreement.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Varick-Agents/51f1b5c0-ebfc-4a94-a511-8abf6a3e83df/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Github",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Company",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Title",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you need sponsorship now or in the future? ",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "No, I am a US citizen/permanent resident.",
+     "No, I have an existing valid work visa. ",
+     "Yes, I am currently on OPT/CPT and will need sponsorship.",
+     "Yes, I need O-1A/O-1B — Extraordinary ability or achievement.",
+     "Yes, I need L-1 — Intracompany transfer.",
+     "Yes, I need E-2 — Treaty investor visa.",
+     "Yes, I need TN — USMCA visa (Canadian/Mexican citizens).",
+     "Yes, I need H-1B — Specialty occupation visa.",
+     "Yes, I need a different visa type."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you open to relocating to the Bay Area?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "N/A — I'm already in the Bay Area.",
+     "Yes, I'm willing to relocate.",
+     "Yes, but I would need relocation assistance.",
+     "No, I'm only interested in remote opportunities."
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-11T14:35:41Z"
+ },
+ "output_resume": "builder/older/resumes/varick-agents--infrastructure-engineer--90deed5b.docx",
+ "output_status": "builder/older/status/varick-agents--infrastructure-engineer--90deed5b.json",
+ "output_answers": "builder/older/answers/varick-agents--infrastructure-engineer--90deed5b.json",
+ "output_cover_letter": "builder/older/cover_letters/varick-agents--infrastructure-engineer--90deed5b.docx",
+ "job_link": "https://jobs.ashbyhq.com/Varick-Agents/51f1b5c0-ebfc-4a94-a511-8abf6a3e83df",
+ "apply_link": "https://jobs.ashbyhq.com/Varick-Agents/51f1b5c0-ebfc-4a94-a511-8abf6a3e83df/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Current Title",
+  "[ANSWER, required] Do you need sponsorship now or in the future?  (options: No, I am a US citizen/permanent resident. | No, I have an existing valid work visa.  | Yes, I am currently on OPT/CPT and will need sponsorship. | Yes, I need O-1A/O-1B — Extraordinary ability or achievement. | Yes, I need L-1 — Intracompany transfer. | Yes, I need E-2 — Treaty investor visa. | Yes, I need TN — USMCA visa (Canadian/Mexican citizens). | Yes, I need H-1B — Specialty occupation visa. | Yes, I need a different visa type.)",
+  "[ANSWER, required] Are you open to relocating to the Bay Area?  (options: N/A — I'm already in the Bay Area. | Yes, I'm willing to relocate. | Yes, but I would need relocation assistance. | No, I'm only interested in remote opportunities.)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] LinkedIn",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Github",
+  "[PROFILE, required] Current Company",
+  "[PROFILE, required] Location"
+ ]
+}

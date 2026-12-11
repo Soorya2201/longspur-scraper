@@ -1,0 +1,107 @@
+{
+ "job_id": "kovari--software-engineer-systems--13b588d8",
+ "date_folder": "older",
+ "key": "ashby:1d1c02b8-aa1c-4441-b085-92a9307a2a6d",
+ "company": "Kovari",
+ "title": "Software Engineer, Systems",
+ "url": "https://jobs.ashbyhq.com/kovari/1d1c02b8-aa1c-4441-b085-92a9307a2a6d",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c++",
+  "debugging",
+  "docker",
+  "embedded",
+  "linux",
+  "networking",
+  "python",
+  "robotics",
+  "rust"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-09-27T20:57:59Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "About Kovari\nKovari develops frontier technology to transform physical businesses. We partner with established operators to change how they run, and we build and operate businesses of our own through our subsidiaries.\n\nWe are a small team of builders, operators, and researchers. We deploy on site, alongside the businesses we serve, and iterate in the field. We have raised over $6M from leading investors.\n\nWe are based in San Francisco and work in person.\n\nThe Role\nYou will own the software foundation our robots run on, from the onboard runtime and drivers to networking, updates, and fleet reliability. When a robot is in the field, your code keeps it alive, fast, and recoverable.\n\nWhat You'll Do\n\n - Build and maintain the onboard runtime, middleware, and real-time control loops\n\n - Write drivers and integrations for sensors, motor controllers, and compute\n\n - Own Linux, networking, and security on robots and edge devices\n\n - Build OTA updates, logging, monitoring, and remote diagnostics for the fleet\n\n - Profile and optimize latency, throughput, and resource use on edge hardware\n\n - Debug failures on deployed robots and harden the stack against them\n\nWhat You Bring\n\n - Strong C++ or Rust, plus Python\n\n - Experience with real-time or embedded Linux systems\n\n - Familiarity with ROS 2 or similar robotics middleware\n\n - Experience with comms buses and protocols (CAN, EtherCAT, Ethernet, USB)\n\n - Comfort with networking, containers, and fleet deployment tooling\n\n - Bonus: robotics, autonomous vehicles, or drones in production\n\n - Bias toward action: ship fast, test on hardware, fix what breaks\n\nValues\n\n - Pace of learning trumps everything.\n\n - Relentless refinement of our craft.\n\n - Low ego, high ownership.\n\n - All-in on the mission. We work in person, and this isn't a 9-to-5.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/kovari/1d1c02b8-aa1c-4441-b085-92a9307a2a6d/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why do you want to work at Kovari?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What's something  you've worked on that you're proud of?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Referral?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-11T14:35:42Z"
+ },
+ "output_resume": "builder/older/resumes/kovari--software-engineer-systems--13b588d8.docx",
+ "output_status": "builder/older/status/kovari--software-engineer-systems--13b588d8.json",
+ "output_answers": "builder/older/answers/kovari--software-engineer-systems--13b588d8.json",
+ "output_cover_letter": "builder/older/cover_letters/kovari--software-engineer-systems--13b588d8.docx",
+ "job_link": "https://jobs.ashbyhq.com/kovari/1d1c02b8-aa1c-4441-b085-92a9307a2a6d",
+ "apply_link": "https://jobs.ashbyhq.com/kovari/1d1c02b8-aa1c-4441-b085-92a9307a2a6d/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Why do you want to work at Kovari?",
+  "[ANSWER, required] What's something  you've worked on that you're proud of?",
+  "[ANSWER, optional] Referral?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

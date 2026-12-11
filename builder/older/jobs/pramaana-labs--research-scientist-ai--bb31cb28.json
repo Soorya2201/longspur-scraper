@@ -1,0 +1,159 @@
+{
+ "job_id": "pramaana-labs--research-scientist-ai--bb31cb28",
+ "date_folder": "older",
+ "key": "ashby:bf2d1dbe-c8aa-4bc6-91f3-979681a82081",
+ "company": "Pramaana Labs",
+ "title": "Research Scientist, AI",
+ "url": "https://jobs.ashbyhq.com/pramaana-labs/bf2d1dbe-c8aa-4bc6-91f3-979681a82081",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "Palo Alto",
+  "Palo Alto, California",
+  "Bengaluru"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "agents",
+  "distributed training",
+  "evaluation",
+  "jax",
+  "machine learning",
+  "python",
+  "pytorch",
+  "reinforcement learning",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-10-26T23:45:59Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "COMPANY\n\nPramaana Labs is a frontier AI lab building the verification layer for AI. We turn complex human knowledge, including tax codes, legal rules, clinical guidelines and security protocols, into formal representations that support reasoning people can inspect and check. Our architecture pairs models trained to formalize and reason with a symbolic world model encoded in Lean 4. Founded in 2025 and headquartered in Palo Alto, Pramaana brings together researchers and formal methods experts from Google, DeepMind, and Glean.\n\n\n\n\nTHE ROLE\n\nWe’re training models to formalize complex knowledge and reason with symbolic world models. As a Research Scientist focused on AI, you’ll develop approaches that improve the accuracy, coverage, efficiency, and generalization of our domain formalizer, autoformalizer, and prover.\n\nYour scope spans model training, data quality, representations, and evaluation. You’ll work with an RL Scientist on reinforcement-learning approaches, Research Engineers on reliable experimentation, and Formal Methods experts on whether model outputs faithfully represent the source knowledge.\n\n\n\nWhat You'll Do\n\n - Lead ambitious research at the intersection of foundation models, formal reasoning, and verification, advancing Pramaana's mission to make AI reasoning reliable across complex, real-world domains.\n\n - Develop novel model training and post-training approaches for translating complex domain knowledge into structured representations and enabling precise, verifiable reasoning.\n\n - Drive hands-on research in reinforcement learning, synthetic data generation, reasoning, and agentic AI, exploring new techniques to advance model capabilities, generalization, and efficiency.\n\n - Own and lead end-to-end research initiatives, identifying high-impact directions, setting technical strategy, and guiding teams of researchers and engineers while remaining deeply involved in the technical work.\n\n - Develop rigorous benchmarks and evaluation methodologies to measure reasoning capabilities, robustness, and generalization, using experimental insights to drive fundamental model improvements.\n\n - Partner closely with engineering to translate research breakthroughs into production capabilities, delivering measurable improvements in the performance and reliability of Pramaana's technology.\n\n\n\nYou Will Thrive in This Role If You Have\n\n - A demonstrated track record of high-impact research, including research projects that have been successfully deployed and materially advanced a product, core technology, or organization's capabilities and direction.\n\n - Deep hands-on experience in foundation model training and post-training, including one or more of large-scale pretraining, reinforcement learning, reasoning-focused training, or synthetic data generation.\n\n - Strong technical depth in modern AI research, including frontier language models, agentic systems, multi-step reasoning, or structured prediction.\n\n - Proficiency in Python and modern ML frameworks such as PyTorch or JAX, with experience implementing and scaling training experiments.\n\n - Exceptional research judgment and experimental rigor, with the ability to identify promising directions, formulate hypotheses, design meaningful evaluations, and distinguish genuine advances from incremental gains.\n\n - Demonstrated technical leadership and independence, with experience driving ambitious research initiatives, mentoring scientists, and collaborating effectively across research and engineering while remaining a strong individual contributor.\n\n\n\nEspecially Strong Candidates May Also Have\n\n - Direct experience training or post-training frontier-scale models, including distributed training, large-scale reinforcement learning, or inference-time scaling.\n\n - Research experience in neuro-symbolic AI, autoformalization, automated theorem proving, program synthesis, or formal verification.\n\n - A strong research record demonstrated through influential publications, deployed research breakthroughs, or substantial improvements to state-of-the-art model capabilities.\n\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/pramaana-labs/bf2d1dbe-c8aa-4bc6-91f3-979681a82081/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where are you currently located?",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When can you start a new role?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you authorized to work in the country where the job is located?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in this country?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why Pramaana Labs? What specifically about the problem we're solving or the way we're approaching it excites you?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is the piece of work you're most proud of? What made it exceptional, and what was your personal contribution?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If you could put Pramaana to the test, what real-world problem would you try to solve with it?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-12-11T14:34:37Z"
+ },
+ "output_resume": "builder/older/resumes/pramaana-labs--research-scientist-ai--bb31cb28.docx",
+ "output_status": "builder/older/status/pramaana-labs--research-scientist-ai--bb31cb28.json",
+ "output_answers": "builder/older/answers/pramaana-labs--research-scientist-ai--bb31cb28.json",
+ "output_cover_letter": "builder/older/cover_letters/pramaana-labs--research-scientist-ai--bb31cb28.docx",
+ "job_link": "https://jobs.ashbyhq.com/pramaana-labs/bf2d1dbe-c8aa-4bc6-91f3-979681a82081",
+ "apply_link": "https://jobs.ashbyhq.com/pramaana-labs/bf2d1dbe-c8aa-4bc6-91f3-979681a82081/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Where are you currently located?",
+  "[ANSWER, required] When can you start a new role?",
+  "[ANSWER, required] Are you authorized to work in the country where the job is located?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in this country?",
+  "[ANSWER, required] Why Pramaana Labs? What specifically about the problem we're solving or the way we're approaching it excites you?",
+  "[ANSWER, required] What is the piece of work you're most proud of? What made it exceptional, and what was your personal contribution?",
+  "[ANSWER, optional] If you could put Pramaana to the test, what real-world problem would you try to solve with it?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] LinkedIn Profile"
+ ]
+}

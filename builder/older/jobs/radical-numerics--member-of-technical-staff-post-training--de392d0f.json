@@ -1,0 +1,58 @@
+{
+ "job_id": "radical-numerics--member-of-technical-staff-post-training--de392d0f",
+ "date_folder": "older",
+ "key": "ashby:93199b3d-6560-489c-8e41-b6cc48dd0568",
+ "company": "Radical Numerics",
+ "title": "Member of Technical Staff, Post-Training",
+ "url": "https://jobs.ashbyhq.com/radical-numerics/93199b3d-6560-489c-8e41-b6cc48dd0568",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "Tokyo"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "debugging",
+  "distributed systems",
+  "evaluation",
+  "machine learning",
+  "optimization",
+  "perception",
+  "python",
+  "pytorch",
+  "reinforcement learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-03-17T15:04:41Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT US\n\n\n\nRadical Numerics http://radicalnumerics.ai is an AI research lab building general biological intelligence. Our mission is to master the code of life, and our purpose is to reduce human suffering.\n\n\n\nOur team created Evo, and started the field of generative genomics. Our work was featured on the cover of Science https://www.science.org/doi/10.1126/science.ado9336, and presented by our CEO on the main stage of TED2025 https://www.youtube.com/watch?v=EnbfoFUFm2s. Evo was used to create the first AI-generated CRISPR-Cas9, and the first AI whole genome https://www.biorxiv.org/content/10.1101/2025.09.12.675911v1 from scratch. Evo 2 https://www.nature.com/articles/s41586-026-10176-5, featured in Nature, is the largest fully open source AI project across any domain.\n\n\n\nIn October, we introduced Omnii-1, the world's most advanced multimodal genome language model, and a leap toward general biological intelligence. It unifies 28 biological modalities, spanning DNA, RNA, proteins, epigenomics, and more, in a single model trained on trillions of tokens of biological data In a world first https://x.com/exnx/status/2112580926651904379, Omnii-1 designed the first AI-generated bacteriophages to be administered to a human patient with an antibiotic-resistant infection under compassionate use. We released this news alongside seven other project areas https://www.radicalnumerics.ai/radical-advances, showing the model’s breadth of applications.\n\n\n\nThe same generative breakthroughs that enable life-saving cures also lowers the barrier to creating engineered threats and AI-generated bioweapons. We believe these forces are inseparable. Radical Numerics was founded to develop both the power to design and the responsibility to defend.\n\n\nABOUT THE ROLE\n\nAs a Member of Technical Staff, Post-Training at Radical Numerics, you will develop the training and evaluation loops that shape biological world models after pretraining. You will work on the methods, data, and infrastructure required to improve model behavior on real scientific tasks: reasoning over long biological context, following complex objectives, making useful predictions, and interacting reliably with downstream tools and workflows.\n\nThis is a hands-on role for someone who wants to both build systems and deepen understanding. You should be excited to run careful experiments, question whether the metrics reflect reality, and translate empirical findings into better recipes, datasets, and productively used models.\n\nWe believe the next generation of biological foundation models will require not only new and improved pretraining recipes, but also innovation on post-training: the work that turns a powerful base model into a system that is useful, steerable, robust, and scientifically productive. This role sits at that interface between fundamental research and practical engineering.\n\n\n\n\nWHAT YOU’LL DO\n\n - Develop and tune post-training recipes. Design and iterate on post-training stages, datasets, reward signals, and hyperparameters for biological world models. Study how choices in data mixtures, objective design, curriculum, and training schedules affect model behavior.\n\n - Build evaluations that actually matter. Collaborate with the science team to develop and refine evaluation suites for biological reasoning, scientific usefulness, long-context behavior, robustness, and model reliability, and to identify when existing benchmarks stop being informative and should be replaced with better ones.\n\n - Debug model behavior end-to-end. Investigate failure modes in training runs and model outputs, distinguish between signal and noise, and trace problems back to data, optimization, evaluation design, or systems issues.\n\n - Work on preference- and feedback-driven learning. Explore methods such as preference modeling, reward modeling, synthetic feedback, or related post-training approaches that improve how models respond to scientific tasks and constraints.\n\n - Improve data for post-training. Help define, curate, or generate high-quality post-training datasets, including expert-informed data, synthetic data, and task-specific examples grounded in biological workflows.\n\n - Study scaling in post-training. Measure how performance changes with dataset size, recipe complexity, compute budget, and model family. Use those results to guide what we scale next and what new directions are worth exploring.\n\n - Collaborate across research and engineering. Work closely with colleagues in training systems, architecture, and biology-facing research to ensure post-training methods are grounded in the realities of large-scale experimentation and downstream scientific use.\n   \n\n\nWHAT WE’RE LOOKING FOR\n\n - Strong track record in ML research or engineering, especially in frontier-model training, post-training, alignment, evaluation, data quality, or related areas.\n\n - Proficiency in building production-quality software and research infrastructure, ideally in Python and PyTorch, with comfort debugging large-scale training workflows.\n\n - Ability to design careful experiments, interpret ambiguous results, and separate real effects from artifacts, bugs, or benchmark overfitting.\n\n - Excellent written and verbal communication skills, especially the ability to explain technical findings clearly across research, engineering, and scientific collaborators.\n\n - Curiosity, rigor, and a bias toward iteration: you like improving systems by repeatedly tightening the loop between hypotheses, experiments, and insight.\n   \n\n\nNICE TO HAVE\n\n - Experience with RLHF, RLAIF, preference optimization, reward modeling, rejection sampling, or other post-training methods for large models.\n\n - Experience designing or operating evaluation frameworks for model quality, reliability, safety, or scientific task performance.\n\n - Familiarity with synthetic data generation, annotation workflows, or expert-in-the-loop data collection.\n\n - Background in applied math, systems, computational biology, or another quantitative scientific field.\n\n - Contributions to open-source ML systems, model tooling, or research infrastructure.\n   \n\n\nWHY RADICAL NUMERICS\n\n - Help build the post-training stack for multimodal biological world models that could materially improve how we detect, understand, and respond to problems in health and biology. \n\n - Work in an environment that combines distributed systems, model architecture, and numerics research with real biological applications. \n\n - Join a collaborative culture that values rigor, creativity, and cross-disciplinary partnership across AI labs, biotechs, hospital systems, and research institutes. \n\n - Competitive compensation, comprehensive benefits, and support for continual learning. \n\nRadical Numerics is committed to equal employment opportunity and does not discriminate in any employment opportunities or practices based on an individual's race, color, creed, gender (including gender identity and gender expression), religion (all aspects of religious beliefs, observance or practice, including religious dress or grooming practices), marital status, registered domestic partner status, age, national origin or ancestry (including language use restrictions and possession of a driver’s license issued under California Vehicle Code section 12801.9), natural hair, physical or mental disability, political affiliation, medical condition (including cancer or a record or history of cancer, and genetic characteristics), sex (including pregnancy, childbirth, breastfeeding or related medical condition), genetic information, sexual orientation, military and veteran status or any other consideration made unlawful by federal, state, or local laws. It also prohibits unlawful discrimination based on the perception that anyone has any of those characteristics, or is associated with a person who has or is perceived as having any of those characteristics.\n\nRadical Numerics participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.",
+ "application": {
+  "status": "pending",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "application form not fetched yet"
+ },
+ "output_resume": "builder/older/resumes/radical-numerics--member-of-technical-staff-post-training--de392d0f.docx",
+ "output_status": "builder/older/status/radical-numerics--member-of-technical-staff-post-training--de392d0f.json",
+ "output_answers": "builder/older/answers/radical-numerics--member-of-technical-staff-post-training--de392d0f.json",
+ "output_cover_letter": "builder/older/cover_letters/radical-numerics--member-of-technical-staff-post-training--de392d0f.docx",
+ "job_link": "https://jobs.ashbyhq.com/radical-numerics/93199b3d-6560-489c-8e41-b6cc48dd0568",
+ "apply_link": "https://jobs.ashbyhq.com/radical-numerics/93199b3d-6560-489c-8e41-b6cc48dd0568",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not fetched yet; it will appear after the next scan."
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "job_id": "outset--platform-security-engineer--96868a6c",
+ "date_folder": "older",
+ "key": "ashby:18583f35-f1d5-41ad-9924-2bda6f5435ad",
+ "company": "Outset",
+ "title": "Platform Security Engineer",
+ "url": "https://jobs.ashbyhq.com/outset/18583f35-f1d5-41ad-9924-2bda6f5435ad",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 75,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "debugging",
+  "networking",
+  "rest apis",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "$210K – $300K • Offers Equity",
+ "posted_at": "2026-10-13T17:26:05Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "Outset pioneered AI-moderated interviews, so teams can hear from hundreds of people in depth instead of a handful. Today that technology powers a platform for customer research, customer experience, and simulations grounded in real interviews, helping companies learn what people need and decide what to build next.\n\n\n\nMicrosoft, Nestlé, Google, and Uber use Outset to understand their customers. We've raised $131M, including an $80M Series C led by Scale Venture Partners, with customers Dropbox, Figma, and HubSpot investing through their venture arms.\n\n\n\nWe're a collaborative team with a lot of autonomy, working to make learning from customers as fast as building for them.\n\n\n\nWe are looking for an experienced Platform Security Engineer to harden the security of the systems that power our business and products.\n\nYou will help us secure both our AWS infrastructure and our code base, partnering directly with engineering and other security teams to identify risk, improve architecture, investigate incidents, and build practical security controls. The role combines application, cloud and infrastructure security, detection engineering, and incident investigation.\n\nDuring security and privacy incidents, you will serve as the lead technical investigator for the platform. You will work closely with the Incident Commander (Head of Security), to determine what happened, understand the impact, preserve relevant evidence, and guide containment and remediation.\n\n\n\nResponsibilities \n\n - Identify, assess, and help remediate security risks across our AWS infrastructure, Terraform code, application architecture, and product code.\n\n - Partner with engineering teams to design secure systems and incorporate security into normal development and operational workflows.\n\n - Participate in security reviews of RFC and PRR documentation, providing clear, actionable feedback on architecture, data flows, access controls, abuse cases, and technical risk.\n\n - Review application and infrastructure changes where additional security scrutiny is warranted.\n\n - Participate in external penetration tests, including preparation, technical coordination, analysis of findings, remediation planning, and validation of fixes.\n\n - Help improve the effectiveness and repeatability of the penetration-testing program, with the opportunity to assume ownership of the program over time.\n\n - Serve as the lead platform investigator during security and privacy incidents, working within the incident-response process led by the Head of Security.\n\n - Analyze application, cloud, identity, network, audit, and infrastructure telemetry to determine the scope, impact, and root cause of incidents.\n\n - Translate investigation findings into containment actions, durable remediations, improved detections, and clear technical documentation.\n\n - Contribute to the design, implementation, tuning, and maintenance of SIEM detection rules that monitor our platform.\n\n - Investigate and respond to alerts involving AWS infrastructure, application behavior, access patterns, data movement, and other platform activity.\n\n - Improve logging and telemetry where existing data is insufficient to detect threats or investigate incidents.\n\n - Develop security tooling and automation that help engineers identify and address vulnerabilities earlier.\n\n - Partner with SRE and engineering teams on cloud configuration, identity and access management, secrets management, vulnerability management, and infrastructure hardening.\n\n - Help establish practical security standards that reduce risk without unnecessarily slowing product development.\n\nQualifications\n\n - Hands-on experience in application security, cloud security, infrastructure security, or security-focused site reliability engineering.\n\n - Experience securing production systems in AWS, including familiarity with identity, networking, logging, data protection, and common cloud attack paths.\n\n - Strong working knowledge of Terraform and infrastructure-as-code security practices.\n\n - The ability to assess security across both infrastructure and application layers rather than treating them as separate environments.\n\n - Experience reviewing application architecture or source code for security vulnerabilities and design weaknesses.\n\n - Familiarity with common application, API, authentication, authorization, and data-security risks.\n\n - Experience investigating complex technical events using application logs, cloud telemetry, audit trails, and other security data.\n\n - Experience writing, tuning, or responding to SIEM detection rules.\n\n - The ability to distinguish meaningful security signals from expected production behavior and noisy telemetry.\n\n - Experience evaluating penetration-test findings, determining their practical risk, and partnering with engineers on remediation.\n\n - Strong scripting or software-development skills for building security tools, automations, and integrations.\n\n - Demonstrated proficiency with agentic software development.\n\n - Sound judgment when balancing security risk, operational reliability, engineering effort, and product priorities.\n\n - Clear written and verbal communication, including the ability to explain technical risks and recommended actions to both engineering and non-engineering stakeholders.\n\n - A collaborative approach that helps engineering teams build safer systems and make informed security decisions.\n\nBonus \n\n - Partnership with IT Security in building and supporting each security domain\n\n - Technical project management experience; ability to build a plan, clarify priorities, and both lead a team of collaborators and yourself to execute with urgency.\n\n - Experience serving on a security or privacy incident-response team.\n\n - Experience leading technical investigations during security or privacy incidents.\n\n - SANS FOR509 training or certification.\n\n - Purple teaming experience, including using offensive findings to improve defensive coverage.\n\n - Experience owning or coordinating an external penetration-testing program.\n\n - Experience with threat modeling, detection engineering, cloud forensics, or security automation.\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/outset/18583f35-f1d5-41ad-9924-2bda6f5435ad/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B, O-1, etc.)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to work 4 days a week onsite in our SF office?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-11T14:35:23Z"
+ },
+ "output_resume": "builder/older/resumes/outset--platform-security-engineer--96868a6c.docx",
+ "output_status": "builder/older/status/outset--platform-security-engineer--96868a6c.json",
+ "output_answers": "builder/older/answers/outset--platform-security-engineer--96868a6c.json",
+ "output_cover_letter": "builder/older/cover_letters/outset--platform-security-engineer--96868a6c.docx",
+ "job_link": "https://jobs.ashbyhq.com/outset/18583f35-f1d5-41ad-9924-2bda6f5435ad",
+ "apply_link": "https://jobs.ashbyhq.com/outset/18583f35-f1d5-41ad-9924-2bda6f5435ad/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status (e.g., H-1B, O-1, etc.)?",
+  "[ANSWER, required] Are you willing to work 4 days a week onsite in our SF office?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] LinkedIn URL",
+  "[PROFILE, required] Resume"
+ ]
+}

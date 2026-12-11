@@ -1,0 +1,81 @@
+{
+ "job_id": "wafer--member-of-technical-staff-security--c04e0ee7",
+ "date_folder": "older",
+ "key": "ashby:5ca1e5e7-7cae-4038-8b50-ecfc36b9223a",
+ "company": "Wafer",
+ "title": "Member of Technical Staff, Security",
+ "url": "https://jobs.ashbyhq.com/wafer/5ca1e5e7-7cae-4038-8b50-ecfc36b9223a",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "debugging",
+  "distributed systems",
+  "gpu",
+  "linux",
+  "networking",
+  "rest apis",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-05T11:00:32Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "At Wafer, we're building AI systems that automatically optimize inference workloads across silicon. Wafer serves trillions of tokens for mission-critical workloads at fast-growing AI startups, on multi-tenant infrastructure spread across hardware vendors and clouds.\n\nOur customers trust us with their models, their traffic and their data. We're hiring a hands-on security engineer to make sure that trust is earned. You'll work directly with our engineers to find weaknesses, build practical protections and make security part of how we design, ship and operate software. This is an engineering role: you'll write code, review designs and own fixes.\n\n\nWHAT YOU'LL DO\n\n - Review application, API and infrastructure designs for authentication, authorization, tenant isolation and data-handling risks.\n\n - Build and improve controls for identity, least-privilege access, secrets and service credentials.\n\n - Partner with infrastructure engineers on private networking, workload isolation and secure cloud configuration.\n\n - Find, prioritize and fix vulnerabilities, and verify that remediation addresses the underlying issue.\n\n - Improve security logging, detection and incident response, including practical tools and automation.\n\n - Make secure development easier through design reviews, code reviews and automated checks.\n\n - Work with our compliance owner to provide technical evidence for audits and customer reviews, and implement the engineering changes they require.\n\n\nWHAT WE LOOK FOR\n\n - Experience building and securing production software or cloud infrastructure.\n\n - Strong programming and debugging skills, with the ability to investigate unfamiliar systems and ship reliable fixes.\n\n - A practical understanding of application and API security, cloud identity, Linux systems, networking and secrets management.\n\n - Good judgment about risk and tradeoffs. You can prioritize meaningful protections and explain your reasoning clearly.\n\n - A record of taking ownership and working closely with engineers from investigation through remediation.\n\nExperience with distributed systems, multi-tenant infrastructure or AI inference platforms is useful.\n\n\nWHY WAFER\n\n - The problems are new: isolating tenants on shared GPUs, securing heterogeneous clusters across vendors, and protecting customer models and data at high throughput.\n\n - You'll have a large say in how security works here, at a stage where getting the foundations right still shapes everything built on top.\n\n - Security directly affects which customers trust us with their production workloads.\n\n\nHOW WE EVALUATE\n\nWe score every candidate on seven values:\n\n 1. Infinitely Resourceful\n\n 2. Exceptionalism\n\n 3. Unreasonable Standards\n\n 4. Company Over Self\n\n 5. High EQ\n\n 6. Learns Quickly\n\n 7. First Principles Thinker\n\n\nBENEFITS\n\n - 401(k) retirement plan.\n\n - Fully covered medical, dental, and vision insurance.\n\n - Daily lunch and dinner, unlimited PTO, and parental leave.\n\n - $1K/month housing stipend (post-tax) if you live within walking distance (0.5 miles) from the office.\n\n - Covered Uber/Waymo from/to office.\n\n - Relocation allowance and benefits.\n\n - Visa sponsorship available.\n\n\nHOW WE WORK\n\nOn-site in San Francisco, five days a week. Small team with massive surface area and ownership. You operate with complete autonomy in how you solve problems.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/wafer/5ca1e5e7-7cae-4038-8b50-ecfc36b9223a/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-11T14:34:30Z"
+ },
+ "output_resume": "builder/older/resumes/wafer--member-of-technical-staff-security--c04e0ee7.docx",
+ "output_status": "builder/older/status/wafer--member-of-technical-staff-security--c04e0ee7.json",
+ "output_answers": "builder/older/answers/wafer--member-of-technical-staff-security--c04e0ee7.json",
+ "output_cover_letter": "builder/older/cover_letters/wafer--member-of-technical-staff-security--c04e0ee7.docx",
+ "job_link": "https://jobs.ashbyhq.com/wafer/5ca1e5e7-7cae-4038-8b50-ecfc36b9223a",
+ "apply_link": "https://jobs.ashbyhq.com/wafer/5ca1e5e7-7cae-4038-8b50-ecfc36b9223a/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

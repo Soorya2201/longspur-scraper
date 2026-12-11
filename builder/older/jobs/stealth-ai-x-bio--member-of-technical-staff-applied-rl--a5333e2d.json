@@ -1,0 +1,123 @@
+{
+ "job_id": "stealth-ai-x-bio--member-of-technical-staff-applied-rl--a5333e2d",
+ "date_folder": "older",
+ "key": "ashby:98f42eb4-e29e-4bf2-bd51-b9f1d0bd9fb3",
+ "company": "Stealth - AI x Bio",
+ "title": "Member of Technical Staff, Applied RL",
+ "url": "https://jobs.ashbyhq.com/AI-bio/98f42eb4-e29e-4bf2-bd51-b9f1d0bd9fb3",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "London or San Francisco"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "databases",
+  "evaluation",
+  "llm",
+  "machine learning",
+  "python",
+  "pytorch",
+  "reinforcement learning",
+  "rest apis",
+  "vllm"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-05T18:04:56Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "THE OPPORTUNITY\n\nWe're a stealth startup in AI and bio, building infrastructure for data generation. The team is small and elite, the problems are hard, and the foundations are being laid right now. You'd help write them from the first line, with real ownership and a direct line to the founders.\n\n\n\n\nABOUT US\n\nAI for biology has a data problem. The data that matters most doesn't exist yet, so we're building the infrastructure to produce it, with quality and traceability built in from day one. We're in stealth and heads-down on execution. We'll share more about what we're building once you've spoken with the team.\n\n\n\n\nTHE ROLE\n\nYou will own how our agents learn, which covers building the harnesses and RL environments they work in and post-training the models that run through them. Our agents work on long-horizon scientific problems, reading papers, querying databases, running code and calling biological models to decide what to test next, and they also need to notice when an experiment has gone wrong. You will also build environments where agents carry out experimental work, not only plan it.\n\nRewards in science are noisy, expensive and slow to arrive, so careful reward design matters more than the scale of a run. When an agent improves, you will work out whether that came from the model itself or from a change in the harness, the tools or the task. \n\nYou will report into the intelligence team and work closely with the Bio ML researchers, the evaluation and infrastructure engineers, our software engineers and our scientists.\n\n\n\n\nWHO YOU ARE\n\nYou have trained or post-trained language models and agents with reinforcement learning, and built the tasks, rewards, harnesses and evaluations around them. You read the traces before trusting an average, and you start from a baseline you trust. A background in biology is not required, as you will be working closely with our scientists.\n\n\n\n\nMUST HAVE\n\n◆ Hands-on experience training LLMs with reinforcement learning, using methods such as PPO or GRPO, including reward design and detecting reward hacking.\n\n◆ Hands-on experience with RL training frameworks such as veRL, Miles or TRL, RL environment frameworks such as Harbor or Prime Intellect's verifiers, and inference engines such as vLLM or SGLang.\n\n◆ Building agent harnesses and long-horizon tasks with tool use, such as search, code execution and external APIs.\n\n◆ Designing learning signals for long trajectories, including verifiers, LLM judges, process reward models and credit assignment across steps.\n\n◆ Rigorous comparisons, with matched compute, repeated runs, noise estimates, ablations and held-out problems.\n\n◆ Clear writing and communication about experiment design, results and what they do and do not show.\n\n◆ Strong Python and PyTorch, and daily use of coding agents.\n\n\n\n\nNICE TO HAVE\n\n◆ Experience applying RL or agents to biological problems, for example with frameworks such as ProtRL.\n\n◆ Experience with multi-agent setups, such as proposer and critic agents or debate.\n\n◆ Experience learning from noisy or delayed rewards, and calibrating model confidence.\n\n◆ Publications, open-source work or public benchmarks in RL, agents or post-training.\n\n\n\n\nHOW WE WORK\n\nThe role is based in London or San Francisco. We work in the open, write decisions down, and expect each person to own their area and make the calls inside it.\n\nEveryone gets 30 days of annual leave plus local public holidays. In the UK that comes with a pension with a 10% employer contribution and Bupa private health cover; in the US, a 401(k) with matching and health cover. We add to these as the team grows.\n\n\n\n\nOUR PROCESS\n\nFour stages: a screening call, a behavioural interview, an in-person technical session with the team on a real problem from our work, and references.\n\nIf you are not sure you fit, apply anyway.\n\nWe are an equal opportunity employer. We make hiring decisions on merit, scope-fit, and the strength of the working relationship we expect to build with each hire. Applications welcome from candidates of any background.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/AI-bio/98f42eb4-e29e-4bf2-bd51-b9f1d0bd9fb3/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Additional links (Website, research paper, etc.)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn profile",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you have the right to work in the United Kingdom?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now or will you in the future require sponsorship in the UK?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about this opportunity?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-11T14:34:29Z"
+ },
+ "output_resume": "builder/older/resumes/stealth-ai-x-bio--member-of-technical-staff-applied-rl--a5333e2d.docx",
+ "output_status": "builder/older/status/stealth-ai-x-bio--member-of-technical-staff-applied-rl--a5333e2d.json",
+ "output_answers": "builder/older/answers/stealth-ai-x-bio--member-of-technical-staff-applied-rl--a5333e2d.json",
+ "output_cover_letter": "builder/older/cover_letters/stealth-ai-x-bio--member-of-technical-staff-applied-rl--a5333e2d.docx",
+ "job_link": "https://jobs.ashbyhq.com/AI-bio/98f42eb4-e29e-4bf2-bd51-b9f1d0bd9fb3",
+ "apply_link": "https://jobs.ashbyhq.com/AI-bio/98f42eb4-e29e-4bf2-bd51-b9f1d0bd9fb3/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Additional links (Website, research paper, etc.)",
+  "[ANSWER, required] Do you have the right to work in the United Kingdom?",
+  "[ANSWER, required] Do you now or will you in the future require sponsorship in the UK?",
+  "[ANSWER, required] How did you hear about this opportunity?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn profile"
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "job_id": "meter--firmware-engineer-data-centers--57d2f987",
+ "date_folder": "older",
+ "key": "ashby:3883b996-d880-4205-87a9-7e3dce3c23fb",
+ "company": "Meter",
+ "title": "Firmware Engineer, Data Centers",
+ "url": "https://jobs.ashbyhq.com/meter/3883b996-d880-4205-87a9-7e3dce3c23fb",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 74,
+ "priority_company": false,
+ "locations": [
+  "San Francisco or Sunnyvale",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "backend",
+  "c",
+  "c++",
+  "debugging",
+  "embedded",
+  "full stack",
+  "linux",
+  "networking",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [
+  "go"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-09-21T16:03:40Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "The internet runs the world. Organizations across the world—from offices and schools to data centers and manufacturing facilities—spend billions annually on computer networking to stay productive.\n\n\n\nHowever, these networks are messy and brittle. Traditional networking companies only build one piece of the puzzle—either hardware, software, or operations—but never all three, leading to inefficient silos and slow changes. Network engineers, who are the lifeblood of the industry,are often left scrambling to fix issues, hand editing configs, guess-and-checking solutions, and worrying how the ever-increasing complexity of the system they manage will break.\n\n\n\nMeter has spent the last decade vertically integrating the fragmented computer networking industry across hardware (power, routing, switches, security, wireless), firmware, operating systems, and real-world operations. By owning the full stack, we make it exceptionally easy for any business to have great networking, internet, and Wi-Fi. We believe people who build hardware and software should be the ones responsible for it. Our ambition is to evolve internet infrastructure into a utility, and we raised a $170M Series C https://www.meter.com/blog/series-c to advance our work.\n\n\n\n\nWHY DATA CENTERS?\n\nWe've extended Meter's hardware, firmware, and infrastructure platforms to include Ethernet top-of-rack and spine switching.\n\nPaired with Meter's end-to-end delivery model, customers get one accountable operator instead of a stitched-together stack of vendors — the team that designs the hardware also writes the OS, builds the monitoring software, and runs the deployment. Pricing is tied to power consumption, which is how businesses actually buy data center capacity today. Learn more about our approach to automation at meter.ai http://meter.ai.\n\n\n\n\nWHAT SUCCESS LOOKS LIKE\n\nYou will build and design a performant switch OS and firmware. You will work cross-functionally with Meter's engineering leadership, hardware, QA, and infrastructure teams, who have previously built some of the most widely deployed products in networking.\n\nIn your first 6-12 months, you’ll have worked towards the following outcomes relevant to our current and future TOR and Spine switches:\n\n - Bring new switches to production by integrating and validating the switching chip SDK, with reliable boot, all ports operational, and drivers passing QA.\n\n - Scale our system’s implementation of protocols such as BGP, ECMP, LACP, VXLAN, and EVPN, with one (of many) goals being observing every event on every device in every network. This will require working with relevant teams on data models and feature scoping.\n\n - Improve firmware releases by working on the bring up process and further automating monitoring, upgrades, and rollbacks; your work should pass a 30-day stress test with no firmware crashes or unexplained link drops.\n\n\n\n\nWHO YOU ARE\n\n - Proficiency in writing and debugging embedded Linux software, firmware, or device drivers in C/C++.\n\n - Experience with switching SDKs is a plus, as is familiarity with Golang or similar backend languages.\n\n - Understanding of networking fundamentals (TCP/IP, L2/L3 networking) is helpful. However, we’re happy to have a sufficiently motivated person learn quickly on the job.\n\n - Excited to play an early and broadly influential role in the development of Meter’s Data Center products.\n\n - A mindset of curiosity and impact motivated by turning complex systems into simple, elegant customer experiences.\n\n - You raise issues early and are known to be dependable, kind, and autonomous.\n\n\n\n\nCOMPENSATION\n\n - The estimated pay range for this role is $210,000 - $250,000.\n\n - Additionally, this role is eligible to participate in Meter's equity plan.\n\nBy applying to this job you acknowledge that you've read and understood Meter's Job Applicant Privacy Notice https://www.meter.com/careers/job-applicant-privacy.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/meter/3883b996-d880-4205-87a9-7e3dce3c23fb/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why Meter?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is the most ambitious thing you've ever done?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work from our San Francisco office three days per week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-11T14:35:47Z"
+ },
+ "output_resume": "builder/older/resumes/meter--firmware-engineer-data-centers--57d2f987.docx",
+ "output_status": "builder/older/status/meter--firmware-engineer-data-centers--57d2f987.json",
+ "output_answers": "builder/older/answers/meter--firmware-engineer-data-centers--57d2f987.json",
+ "output_cover_letter": "builder/older/cover_letters/meter--firmware-engineer-data-centers--57d2f987.docx",
+ "job_link": "https://jobs.ashbyhq.com/meter/3883b996-d880-4205-87a9-7e3dce3c23fb",
+ "apply_link": "https://jobs.ashbyhq.com/meter/3883b996-d880-4205-87a9-7e3dce3c23fb/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Why Meter?",
+  "[ANSWER, required] What is the most ambitious thing you've ever done?",
+  "[ANSWER, required] Are you able to work from our San Francisco office three days per week?",
+  "[ANSWER, required] Will you now or in the future require sponsorship to work in the United States?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn"
+ ]
+}

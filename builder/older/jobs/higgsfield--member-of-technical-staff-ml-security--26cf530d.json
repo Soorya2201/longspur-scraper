@@ -1,0 +1,125 @@
+{
+ "job_id": "higgsfield--member-of-technical-staff-ml-security--26cf530d",
+ "date_folder": "older",
+ "key": "ashby:2241905f-597c-425e-859b-bdf1d1e55559",
+ "company": "Higgsfield",
+ "title": "Member of Technical Staff, ML Security",
+ "url": "https://jobs.ashbyhq.com/higgsfieldai/2241905f-597c-425e-859b-bdf1d1e55559",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "San Francisco Bay Area, USA",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "bash",
+  "distributed training",
+  "docker",
+  "generative ai",
+  "gpu",
+  "kubernetes",
+  "linux",
+  "machine learning",
+  "mlops",
+  "networking",
+  "python",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$200K – $300K • Offers Equity • Offers Bonus",
+ "posted_at": "2026-10-20T16:19:38Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "Why work at Higgsfield AI? \n\nHiggsfield AI is the fastest-scaling generative AI company in history, hitting $1B in annual revenue run rate, 40M+ users worldwide, 6M+ generations per day, and powering 390 of Fortune 500 brands.\n\nWe're building at the absolute frontier of AI-powered video creation and next-generation creative tools. Joining Higgsfield means becoming part of a high-impact team shaping the future of AI-native experiences, at a company that isn't just moving fast, but rewriting what fast looks like.\n\n\nAbout the role:\nHiggsfield AI is looking for a highly technical, hands-on MTS, ML Security  to join Higgsfield Security and own security across our GPU clusters and AI/ML infrastructure, from model training to inference and production deployment.\n\n\nIn this role, you will work as part of the Security team and closely with our ML and Infrastructure teams to design, implement, and operate security controls that protect models, data, and underlying infrastructure. Your core responsibilities will include securing GPU compute environments, assessing infrastructure and AI/ML vendors, and enforcing security requirements through technical controls, deployment policies, and verified remediation.\n\n\nWe're looking for someone who combines deep security engineering expertise with a practical, solutions-oriented mindset. The ideal candidate is comfortable working across cloud environments, Kubernetes, Linux, and GPU infrastructure, and understands how to balance security, performance, and reliability in a fast-moving AI environment.\n\n\nThis role carries direct ownership of GPU infrastructure security and the security requirements that third-party providers must meet to support Higgsfield’s workloads and data.\n\n\nWhat you'll do:\nAI/ML & GPU Infrastructure Security\n\n - Own the security of GPU clusters supporting distributed training and production inference across cloud and rented datacenter environments.\n\n - Harden GPU hosts, operating systems, drivers, container runtimes, Kubernetes clusters, and workload scheduling configurations; reduce privileged access and unnecessary exposure.\n\n - Secure distributed training environments and GPU workloads through isolation, access controls, and data movement restrictions. Validate isolation between tenants and workloads across compute, networking, and storage, including shared GPU environments where applicable.\n\n - Design and implement controls to protect sensitive datasets, model checkpoints, weights, and customer data.\n\n - Strengthen inference security through tenant isolation, service authorization, secure model loading.\n\n - Partner with ML and Platform Engineering teams to integrate security into infrastructure design and development workflows.\n\nVendor Security Assessment & Enforcement\n\n - Lead technical security assessments of GPU infrastructure providers, datacenter operators, and other AI security vendors that process Higgsfield data and support AI workloads.\n\n - Evaluate vendor architecture and evidence covering tenant isolation, privileged access, data handling and retention, use of customer data for model training, encryption, vulnerability management, and incident response.\n\n - Translate security requirements into enforceable technical controls, including approved configurations, and continuous checks for configuration drift.\n\n - Track internal and vendor security findings to closure with accountable owners and deadlines, validate remediation, and escalate unmet requirements. Document any approved exceptions with compensating controls and expiration dates.\n\nCloud & Platform Security\n\n - Design, implement, and maintain security controls across Linux, Kubernetes, cloud infrastructure, networks, and third party datacenter environments.\n\n - Secure infrastructure provisioning, configuration management, and access to third-party infrastructure providers. Restrict and audit vendor and administrator access to cluster management interfaces and production systems.\n\n - Implement least-privilege access, workload identity, secrets management, encryption, and auditable access controls.\n\n - Identify and remediate vulnerabilities and configuration risks across production systems, including GPU hosts, drivers, and container runtimes, coordinating changes with infrastructure owners to maintain service reliability.\n\nSecurity Operations & Risk Management\n\n - Develop and maintain detection and response capabilities for infrastructure and AI-specific security threats, including unauthorized GPU workloads, privilege escalation, and suspicious data transfers.\n\n - Investigate and respond to potential credential compromise, unauthorized data access, model theft, and compromised workloads.\n\n - Partner cross-functionally to implement practical security improvements that account for the performance, scalability, and reliability requirements of GPU workloads.\n\nRequirements:\n\n - Strong hands-on experience in Security Engineering, Infrastructure Security, Platform Security, or a related technical discipline.\n\n - Deep understanding of Linux, Kubernetes, networking, and cloud infrastructure security.\n\n - Practical experience securing or operating GPU clusters or distributed AI/ML infrastructure, with an understanding of training and inference workloads, GPU drivers and runtimes, and workload isolation.\n\n - Experience designing and implementing security controls across complex, distributed production environments.\n\n - Strong knowledge of identity and access management, workload isolation, encryption, secrets management, and least-privilege principles.\n\n - Experience conducting technical vendor security assessments, evaluating supporting evidence, and driving remediation with external providers.\n\n - Ability to identify, investigate, and remediate security vulnerabilities and infrastructure threats.\n\n - Proficiency in scripting or programming languages such as Python, Go, or Bash.\n\n - Experience partnering with Infrastructure, Platform, or ML Engineering teams to implement security solutions.\n\n - Strong technical ownership, sound judgment, and the ability to prioritize security risks in a fast-paced environment.\n\n - A hands-on, collaborative approach with the ability to independently drive security initiatives from design through deployment, verify that controls work in production, and hold internal teams and vendors accountable for agreed security requirements.\n   \n\nCompensation & Benefits\n\n - We offer a competitive and thoughtfully structured compensation package designed to align with impact, experience, and long-term growth.\n\n - Base Salary: The anticipated salary range for this role is $200,000 - $300,000, depending on experience, skills, scope, and location.\n\n • Bonus: This role is Bonus eligible and may participate in the Company's discretionary annual bonus program.\n\n - Equity: In addition to cash compensation, employees are eligible to participate in the company’s stock option program and share in Higgsfield’s long-term growth.\n\n - Benefits: We offer a comprehensive benefits package designed to support employees professionally and personally, including medical, dental, and vision insurance, a competitive 401(k) retirement plan with company matching, and additional benefits and perks.\n\n - The opportunity to work on ambitious AI products alongside a highly experienced, fast-moving, and international team.\n\n - Significant ownership, direct impact, and opportunities for professional growth as the company scales.\n\nThis is a hybrid role based in the San Francisco Bay Area. Team members are expected to work from our San Francisco office three full days per week, with the remaining days worked remotely and are expected to be available during agreed working hours and to maintain sufficient overlap with the relevant team’s time zone. We value in-person collaboration, active communication, responsiveness, and close partnership across teams.\n\nHiggsfield AI is an equal opportunity employer. We are committed to building a diverse and inclusive team and do not discriminate on the basis of race, color, religion, sex, gender identity or expression, sexual orientation, national origin, age, disability, veteran status, or any other protected characteristic.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/higgsfieldai/2241905f-597c-425e-859b-bdf1d1e55559/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship? If yes, select the type of sponsorship.",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "No",
+     "Yes, H1B Transfer",
+     "Yes, STEM OPT",
+     "Yes, TN",
+     "Yes, H1B Sponsorship",
+     "Yes, other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently based in the San Francisco Bay Area, or willing to relocate, and able to work in our San Francisco office at least 3 days per week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-11T14:35:14Z"
+ },
+ "output_resume": "builder/older/resumes/higgsfield--member-of-technical-staff-ml-security--26cf530d.docx",
+ "output_status": "builder/older/status/higgsfield--member-of-technical-staff-ml-security--26cf530d.json",
+ "output_answers": "builder/older/answers/higgsfield--member-of-technical-staff-ml-security--26cf530d.json",
+ "output_cover_letter": "builder/older/cover_letters/higgsfield--member-of-technical-staff-ml-security--26cf530d.docx",
+ "job_link": "https://jobs.ashbyhq.com/higgsfieldai/2241905f-597c-425e-859b-bdf1d1e55559",
+ "apply_link": "https://jobs.ashbyhq.com/higgsfieldai/2241905f-597c-425e-859b-bdf1d1e55559/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Will you now or in the future require visa sponsorship? If yes, select the type of sponsorship.  (options: No | Yes, H1B Transfer | Yes, STEM OPT | Yes, TN | Yes, H1B Sponsorship | Yes, other)",
+  "[ANSWER, optional] How did you hear about us?",
+  "[ANSWER, required] Are you currently based in the San Francisco Bay Area, or willing to relocate, and able to work in our San Francisco office at least 3 days per week?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn URL"
+ ]
+}

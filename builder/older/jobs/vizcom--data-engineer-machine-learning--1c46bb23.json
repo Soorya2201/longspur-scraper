@@ -1,0 +1,106 @@
+{
+ "job_id": "vizcom--data-engineer-machine-learning--1c46bb23",
+ "date_folder": "older",
+ "key": "ashby:03f6f749-80cb-4ff6-83fc-eb78ef471581",
+ "company": "Vizcom",
+ "title": "Data Engineer, Machine Learning",
+ "url": "https://jobs.ashbyhq.com/vizcom/03f6f749-80cb-4ff6-83fc-eb78ef471581",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "data pipelines",
+  "debugging",
+  "evaluation",
+  "generative ai",
+  "machine learning",
+  "mlops"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-10-07T22:20:40Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "DATA ENGINEER, MACHINE LEARNING \n\nSan Francisco, CA · In Person · Full-Time\n\nApplying to this role will also allow us to consider you for other research opportunities at Vizcom. We believe the best roles are shaped around exceptional people, not just job descriptions.\n\n\n\n\nABOUT VIZCOM\n\nVizcom is where design teams at companies like Nike, GM, New Balance, and Hasbro bring ideas from sketch to product. Designers use Vizcom to sketch, render, explore color and materials, work in 3D, and prepare concepts for production.\n\nThe render itself was never the point. The point is the physical thing that comes after it. We call this pencil to product.\n\nVizcom is a Series B company with more than $52M raised.\n\nMore than 700,000 designers have worked in Vizcom, and every session leaves a trail: candidates selected, outputs promoted into designs, regions masked and renamed, and entire directions kept or discarded.\n\nThat trail is one of the most valuable things we create outside of the product itself. Today, though, it's more archaeology than asset. Only a fraction of what happens in a session reaches training-grade quality, while increasingly sophisticated post-training methods depend on exactly this kind of high-quality, domain-specific data.\n\nYour job will be to help turn that trail into a machine.\n\nA design session isn't a simple sequence — it's a branching tree. Designers fork, backtrack, iterate, and abandon entire directions on their way to the thing they ultimately keep. The judgment lives in the shape of that process, and today we capture only pieces of it.\n\n\n\n\nTHE ROLE\n\nAs an ML Data Engineer, you'll build and improve the systems that turn professional design work into training-grade preference data and training results back into a better product.\n\nYou'll work alongside the researchers consuming what you build, within the product systems where these signals originate, and across the data infrastructure where they ultimately land. Your closest users are the researchers sitting beside you, and you'll see quickly when a dataset you've built allows them to ask a question they couldn't ask before.\n\nThis is not a support role, and it isn't traditional offline ETL.\n\nThe pipelines you work on will run through a live product used every day by professional design teams, including enterprise customers with rigorous expectations around privacy and data protection. Capturing better signals without compromising user trust, contractual obligations, or product performance is a core part of the work.\n\nIf you want to train models without building the systems that feed them, this probably isn't the role for you. If you believe the next advances in ML will increasingly be won through better data, it might be.\n\nWe think about a dataset as a product: it has users, versions, provenance, and a quality bar. A training result should be reproducible from a dataset fingerprint months later, and \"Where did this example come from?\" should always have an answer.\n\nHere, helping build that standard is the job.\n\n\n\n\nWHAT YOU'LL OWN\n\n - The capture surface: Partner with Product and Engineering to improve what the product records and help design and ship instrumentation in production systems.\n\n - The data pipeline: Build and maintain the path from canvas to warehouse to training set, ensuring data is clean, versioned, reliable, and reproducible.\n\n - Dataset contracts and lineage: Implement systems that make examples traceable to their origin and training datasets reproducible over time.\n\n - Privacy and data boundaries: Build systems that reflect what can be captured and used under different enterprise agreements, with consent, isolation, and appropriate safeguards designed in from the beginning.\n\n - Research-ready datasets: Create appropriately governed and sanitized datasets that allow researchers to experiment safely and effectively.\n\n - Collection instruments: When historical signals aren't enough, help build mechanisms for gathering explicit feedback that designers actually want to use.\n\n - Honest representations of ambiguity: Design data systems that preserve context. Unpicked doesn't necessarily mean disliked, abandoned doesn't necessarily mean rejected, and our data should reflect the difference.\n\n - Data quality: Build checks, monitoring, and tooling that make it easier to identify gaps, inconsistencies, and unexpected changes before they affect research or training.\n\nThis is a charter, not a week-one checklist. We don't expect one person to tackle everything at once. You'll work with the broader team to prioritize the areas where you can have the most impact and expand your scope over time.\n\n\n\n\nWHAT YOUR FIRST 90 DAYS COULD LOOK LIKE\n\nDays 1–30: Map\n\nUnderstand the event surface, warehouse, existing datasets, research workflows, and current data boundaries. Identify what exists, what's missing, and which research questions our data can't yet answer.\n\nGet comfortable with the existing pipeline and begin contributing improvements to data quality, reliability, or observability.\n\nDays 30–60: Ship\n\nTake one new signal end to end: instrumented in the product, landed reliably in the warehouse, versioned appropriately, and available to researchers.\n\nDocument the implementation and validate that the resulting dataset behaves as expected.\n\nDays 60–90: Build the standard\n\nOwn a meaningful improvement to how we version, validate, trace, or govern ML data and contribute to the standards the team uses for dataset fingerprints, lineage, quality, and data boundaries.\n\nIdentify follow-up opportunities based on what you've learned and begin taking ownership of a broader area of the ML data stack.\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\n - Experience building data infrastructure, ML data systems, or production data pipelines used by other teams.\n\n - Strong software engineering skills and experience building reliable production systems.\n\n - Experience designing data models and pipelines with reproducibility, observability, and lineage in mind.\n\n - Comfort working with large or complex datasets and debugging issues across multiple parts of a data system.\n\n - An experimental mindset and comfort working closely with researchers to turn ambiguous questions into measurable datasets.\n\n - Good judgment around data quality, including an understanding of when the absence of a signal is meaningfully different from a negative signal.\n\n - Comfort operating in an environment where the underlying systems and standards are still evolving.\n\n - A collaborative approach to engineering, including documenting decisions, incorporating feedback, and working across Product, Engineering, and Research.\n\n\n\n\nNICE TO HAVE\n\n - You've trained models yourself and understand what ML training pipelines actually need from their data.\n\n - You've worked with preference data, labeling systems, human-feedback pipelines, or evaluation operations.\n\n - You've built data infrastructure under meaningful privacy, security, or contractual constraints.\n\n - You've worked with large-scale event or behavioral datasets.\n\n - You have experience with data systems supporting generative AI or multimodal models.\n\nAbove all, we're looking for someone who can look at the exhaust of a complex product and see evidence.\n\n\n\n\nWHAT YOU'LL GET\n\n - A unique dataset: The recorded decisions and workflows of more than 700,000 designers, with new signals generated every day.\n\n - Researchers as your users: You'll work directly alongside the people using the datasets you build, creating an unusually tight feedback loop between data engineering and research.\n\n - Meaningful ownership: You'll own substantive pieces of Vizcom's ML data infrastructure and have room to expand your scope as you build context and expertise.\n\n - A rare problem space: High-quality professional preference data is difficult to create. You'll have the opportunity to build systems around a dataset and domain that few ML teams have access to.\n\n - Direct access to the founders: You'll work closely with Vizcom's founders and technical leadership as we build out our research and ML infrastructure.\n\n\n\n\nBENEFITS AT VIZCOM\n\n - 100% employer-sponsored medical coverage for employees, plus 25% coverage toward dependents\n\n - Dental and vision coverage, plus mental health benefits\n\n - Meaningful equity ownership\n\n - Flexible PTO\n\n - 401(k) with employer match\n\n - Generous annual Learning & Development allowance\n\n - Paid parental leave\n\n - Weekly catered lunch at our San Francisco headquarters\n\n - Monthly gym membership stipend\n\n\n\n\nCOMPENSATION\n\nBase salary for this role is $163,000 - $208,000 + equity\n\nWe regularly benchmark compensation against relevant peer companies using current market data from industry-standard sources, including Carta and Pave. This range reflects our Tier 1 compensation market, which includes San Francisco.\n\nThe actual offer and overall compensation package will be determined based on multiple factors, including relevant experience, skills, qualifications, and business considerations. The compensation and benefits described in this posting apply to U.S.-based W-2 employees and may vary based on applicable employment laws and requirements.\n\n\n\n\nHOW WE WORK\n\n - We document what we learned, not just what we worked on.\n\n - Negative results are valuable when they help us close off the wrong paths.\n\n - Results should be reproducible before they earn additional compute.\n\n - We share meaningful research through technical write-ups, demonstrations, and showcases where appropriate.\n\n - Our interview process emphasizes real-world problem solving and practical technical work rather than LeetCode-style interviews.\n\n\n\n\nLOCATION\n\nThis is an in-person role based in San Francisco, CA.\n\n\n\n\nJOIN US\n\nAt Vizcom, we move quickly, give people meaningful ownership, and offer the opportunity to shape both our product and our company as we grow. We believe deeply in the craft of industrial design and in building tools that help designers bring better ideas into the physical world.\n\nJoin us in shaping a world designed by you.\n\n\n\n\nA NOTE TO CANDIDATES AND RECRUITING AGENCIES\n\nPlease apply directly through this job posting. To help us keep our hiring process fair and organized, we ask candidates not to contact Vizcom employees directly regarding their application or candidacy.\n\nVizcom is not seeking assistance from external recruiting agencies or search firms for this role. Please do not contact or solicit Vizcom employees regarding recruiting services, candidate submissions, or agency partnerships. Unsolicited resumes or candidate profiles submitted by agencies will not create a fee obligation on behalf of Vizcom.\n\nAs part of Vizcom's SOC 2 Type II compliance program, employment is contingent upon successful completion of a background check, as permitted by applicable law.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/vizcom/03f6f749-80cb-4ff6-83fc-eb78ef471581/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Portfolio",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you now or will you in the future require Visa sponsorship, and if so which type?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-11T14:35:29Z"
+ },
+ "output_resume": "builder/older/resumes/vizcom--data-engineer-machine-learning--1c46bb23.docx",
+ "output_status": "builder/older/status/vizcom--data-engineer-machine-learning--1c46bb23.json",
+ "output_answers": "builder/older/answers/vizcom--data-engineer-machine-learning--1c46bb23.json",
+ "output_cover_letter": "builder/older/cover_letters/vizcom--data-engineer-machine-learning--1c46bb23.docx",
+ "job_link": "https://jobs.ashbyhq.com/vizcom/03f6f749-80cb-4ff6-83fc-eb78ef471581",
+ "apply_link": "https://jobs.ashbyhq.com/vizcom/03f6f749-80cb-4ff6-83fc-eb78ef471581/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Do you now or will you in the future require Visa sponsorship, and if so which type?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Portfolio",
+  "[PROFILE, required] Location"
+ ]
+}

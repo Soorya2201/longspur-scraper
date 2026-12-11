@@ -1,0 +1,105 @@
+{
+ "job_id": "veeda-ai--member-of-technical-staff-ml-operations--61a38ebe",
+ "date_folder": "older",
+ "key": "ashby:399ecbcf-dbe1-4245-b36e-c4c5a6583dea",
+ "company": "Veeda AI",
+ "title": "Member of Technical Staff - ML Operations",
+ "url": "https://jobs.ashbyhq.com/veeda-ai/399ecbcf-dbe1-4245-b36e-c4c5a6583dea",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "California",
+  "Toronto",
+  "Zürich",
+  "Seattle",
+  "Toronto, Ontario"
+ ],
+ "location_tier": "ca",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "backend",
+  "bash",
+  "ci/cd",
+  "data pipelines",
+  "databases",
+  "evaluation",
+  "frontend",
+  "full stack",
+  "gpu",
+  "java",
+  "machine learning",
+  "node.js"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-09-04T19:42:23Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT US\n\nVeeda AI is building the next generation of multimodal foundation world models for Physical AI. We're a small, fast-moving team of engineers and researchers from leading AI labs, tackling some of the most challenging problems at the intersection of AI, robotics, and embodied intelligence. If you're excited about pushing the boundaries of what's possible with Physical AI, you'll have the opportunity to make an outsized impact from day one.\n\n\n\n\nRESPONSIBILITIES\n\n - Experiment Lifecycle Tracking and Tooling: Design, build and deploy tools that own how a run is defined, launched, resumed, and killed. Build and operate experiment databases for code version tracking, data version tracking, reproducibility, and checkpoint ancestry.\n\n - Inference Fleet Orchestration: Design, build, and operate the serving control plane that accepts large volumes of concurrent client requests and assigns them across inference clusters. Develop cache-aware admission, routing, batching, and scheduling policies that improve cache locality, balance workload, protect tail latency, and keep the fleet highly utilized and reliable. Partner with ML Performance on model runtime, kernel, and per-worker throughput optimization.\n\n - Model Evaluation in CI: Design, build, and operate automatic model checkpoint evaluation systems on seeded rollout and policy-success suites, run per-change and nightly.\n\n - Data Pipeline Operations: Design, build, and operate high-performance, fault-tolerant, distributed backend services and event-driven systems for our large scale data processing pipeline.\n\n - Visualization Platforms: Design, build, and deploy experiment observability and dataset visualization platform(s) that provides interactive data visualization, progress tracking, search, and comparison.\n\n - End-to-End Ownership: Lead projects through the complete software lifecycle, including technical specs, implementation, CI/CD, on-call support, and production observability.\n\n\n\n\nREQUIREMENTS\n\n - Bachelor's degree or equivalent hands-on experience in Computer Science, Engineering, or a related technical field.\n\n - Proficiency in at least one scripting (Python or Bash) and one compiled (Java, Rust, or Go) languages.\n\n - Experience in shipping production-quality developer tools.\n\n - Proficient in CICD automations (pipelines, runners, deployment)\n\n - Experience in building reproducible pipelines end to end, and can say precisely which parts of a training run are bit-reproducible, which are not, and why.\n\n - One of the following:\n   \n   - Proven understanding of event-driven architecture, concurrency models, fault tolerance, and data consistency patterns.\n   \n   - Experience building or operating large-scale inference control planes or distributed serving infrastructure, with hands-on work in traffic management, admission control, request scheduling, routing, batching, or cache-aware load balancing; able to reason clearly about cache locality, queueing, tail latency, availability, and fleet utilization.\n   \n   - Experience working with multi-node workloads and building around slurm based scheduling systems.\n   \n   - Experience working on in-production model evaluation frameworks, in particular regression testing of large multimodal models.\n\n\nNICE TO HAVE\n\n - You have run experiment tracking at scale, logging video, 3D, and trajectory artifacts rather than only scalars.\n\n - You have built evaluation harnesses for generative or embodied models, where quality is a distribution rather than a pass/fail.\n\n - Full stack development experience with web-based front-end.\n\n - You have orchestrated ML workflows with Argo Workflows, Flyte, or Ray, and know where each one breaks.\n\n - You have built GPU-hour attribution that maps cluster spend back to specific experiments and teams.\n\n - You have contributed to open-source ML tooling, or published on evaluation or reproducibility methodology.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/veeda-ai/399ecbcf-dbe1-4245-b36e-c4c5a6583dea/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why do you want to work at Veeda AI?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Describe your most significant accomplishment",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-11T14:36:03Z"
+ },
+ "output_resume": "builder/older/resumes/veeda-ai--member-of-technical-staff-ml-operations--61a38ebe.docx",
+ "output_status": "builder/older/status/veeda-ai--member-of-technical-staff-ml-operations--61a38ebe.json",
+ "output_answers": "builder/older/answers/veeda-ai--member-of-technical-staff-ml-operations--61a38ebe.json",
+ "output_cover_letter": "builder/older/cover_letters/veeda-ai--member-of-technical-staff-ml-operations--61a38ebe.docx",
+ "job_link": "https://jobs.ashbyhq.com/veeda-ai/399ecbcf-dbe1-4245-b36e-c4c5a6583dea",
+ "apply_link": "https://jobs.ashbyhq.com/veeda-ai/399ecbcf-dbe1-4245-b36e-c4c5a6583dea/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Why do you want to work at Veeda AI?",
+  "[ANSWER, required] Describe your most significant accomplishment",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

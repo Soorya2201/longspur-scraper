@@ -1,0 +1,141 @@
+{
+ "job_id": "braintrust--software-engineer-billing--af12a026",
+ "date_folder": "older",
+ "key": "ashby:525eda64-5ca0-46c5-bac2-ef8056d3f10c",
+ "company": "Braintrust",
+ "title": "Software Engineer, Billing",
+ "url": "https://jobs.ashbyhq.com/Braintrust/525eda64-5ca0-46c5-bac2-ef8056d3f10c",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "New York City",
+  "Seattle"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "evaluation",
+  "rest apis",
+  "rust",
+  "sql",
+  "system design",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-10-13T17:53:00Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT THE COMPANY\n\nBraintrust is the agent observability platform. By actively applying intelligence to agent traces and automatically surfacing the most critical patterns, Braintrust gives teams the visibility to understand how agents behave in production and the tools to improve them.\n\nTeams at Notion, Stripe, Box, OpenAI, and Cloudflare use Braintrust to trace their agents, find the issues in their observability data, and run evals that tell them how to improve.\n\n\nABOUT THE ROLE\n\nWe’re looking for a Software Engineer, Billing to build the systems that make Braintrust’s pricing, usage, and payments accurate, scalable, and transparent.\n\nBraintrust helps teams observe, evaluate, and improve production AI agents. Our customers generate large volumes of traces, run automated and human evaluations, use AI-powered product features, and retain data under different plans and policies. Billing needs to turn those product activities into clear, reliable customer experiences—from usage measurement and plan enforcement to invoices, credits, and account state.\n\nYou’ll work across the billing stack: usage metering, subscriptions and entitlements, payment integrations, invoicing, credits, and the internal systems that reconcile them. This is a deeply technical IC role. It is not a finance-operations role, and it is not a backend generalist role that contributes to billing occasionally.\n\nYou’ll be a technical authority on billing correctness and scale, helping Braintrust launch pricing models that let customers adopt the platform with confidence as their AI workloads grow.\n\n\n\nWHAT YOU'LL DO\n\nCore responsibilities:\n\n - Own Braintrust billing architecture end-to-end, including metering, plans, subscriptions, entitlements, invoices, credits and payments.\n\n - Design our billing architecture to solve immediate needs and simplify billing for new features as they are developed and released.\n\n - Ensure Braintrust accurately measures and bills for product usage, including processed data, evaluation scores, model usage, and data retention.\n\n - Partner with product, infrastructure, finance, and customer-facing teams to introduce new pricing models and billing workflows with confidence.\n\nBuild the systems that power Braintrust billing, such as:\n\n - A reliable usage-metering and aggregation pipeline that turns product activity into accurate customer usage.\n\n - A subscription, limits, and entitlement system that supports plan allowances, feature access, trials, upgrades, and on-demand usage.\n\n - Internal tools and APIs for investigating billing anomalies, issuing credits, and helping customers understand their account state.\n\n - Observability across the billing pipeline, including metering lag, event completeness, reconciliation discrepancies, and payment health.\n\n\nIDEAL CANDIDATE CREDENTIALS\n\n - Expert-level understanding of TypeScript, Rust, SQL, backend systems, APIs, and distributed data-processing patterns\n\n - Experience building and operating production usage-based billing, payments, or subscription systems\n\n - Experience with metering, aggregation, idempotency, reconciliation, and event-driven architectures\n\n - Experience integrating with Stripe or similar payment infrastructure\n\n - Experience building or maintaining financial ledgers, credits, balances, or invoice systems is a plus\n\n - Comfortable shipping end-to-end, from backend infrastructure and data systems to internal tools and customer-facing UI\n\n - Previous experience founding or working at startups is a plus\n\n - Has an appreciation for the tension between moving quickly and preserving customer trust and billing correctness\n\n\nBENEFITS INCLUDE\n\n - Medical, dental, and vision insurance\n\n - Daily lunch, snacks, and beverages\n\n - Commuter benefits \n\n - Flexible time off\n\n - Competitive salary and equity\n\n - Wifi & cellphone stipend \n\n\nEQUAL OPPORTUNITY\n\nBraintrust is an equal opportunity employer. All applicants will be considered for employment without attention to race, color, religion, sex, sexual orientation, gender identity, national origin, veteran or disability status.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Braintrust/525eda64-5ca0-46c5-bac2-ef8056d3f10c/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you open to working in-person in either San Francisco, Seattle, or New York?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why Braintrust? (DO NOT use AI; 1-2 informal sentences is ideal)",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Additional Information",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-11T14:35:22Z"
+ },
+ "output_resume": "builder/older/resumes/braintrust--software-engineer-billing--af12a026.docx",
+ "output_status": "builder/older/status/braintrust--software-engineer-billing--af12a026.json",
+ "output_answers": "builder/older/answers/braintrust--software-engineer-billing--af12a026.json",
+ "output_cover_letter": "builder/older/cover_letters/braintrust--software-engineer-billing--af12a026.docx",
+ "job_link": "https://jobs.ashbyhq.com/Braintrust/525eda64-5ca0-46c5-bac2-ef8056d3f10c",
+ "apply_link": "https://jobs.ashbyhq.com/Braintrust/525eda64-5ca0-46c5-bac2-ef8056d3f10c/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, required] Are you open to working in-person in either San Francisco, Seattle, or New York?",
+  "[ANSWER, required] Why Braintrust? (DO NOT use AI; 1-2 informal sentences is ideal)",
+  "[ANSWER, optional] Additional Information",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn URL"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "job_id": "causal-labs--member-of-technical-staff-training-infrastructure--21a9ef81",
+ "date_folder": "older",
+ "key": "ashby:1ff002cd-87af-4dc8-88c4-786e4e03475d",
+ "company": "Causal Labs",
+ "title": "Member of Technical Staff — Training Infrastructure",
+ "url": "https://jobs.ashbyhq.com/causal/1ff002cd-87af-4dc8-88c4-786e4e03475d",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California",
+  "Singapore"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "debugging",
+  "deep learning",
+  "distributed training",
+  "gpu",
+  "jax",
+  "llm",
+  "machine learning",
+  "mlops",
+  "optimization",
+  "pytorch",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2025-10-29T06:50:11Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "Our mission is general causal intelligence; AI that is capable of (1) predicting the future and (2) identifying the actions to alter it.\n\n\n\nTo achieve this breakthrough, we are building a Large Physics foundation Model (LPM) because physical systems, unlike text or images, are governed by verifiable cause and effect. We believe that scaling on physics will enable an understanding of causality required to predict and control physical systems, starting with weather. \n\n\n\nOur founding team has built and deployed AI against the physical world in robotics, drug discovery, and particle physics at institutions like DeepMind, Waymo, Cruise, Insitro, Nabla Bio, and CERN. \n\n \n\nWe look for infrastructure engineers who are excited to tackle unsolved problems. Training an LPM means scaling novel architectures over multimodal physical data — a problem where the playbooks from language and vision only partially apply. Your mission is to make large-scale training fast, efficient, and reliable, so that every GPU cycle accelerates research progress.\n\n\n\nResponsibilities\n\n - Design, implement, and optimize distributed training systems that scale across thousands of GPUs\n\n - Research and test parallelization strategies and numerical precision trade-offs across model scales, including for architectures that don't map cleanly onto existing LLM training stacks\n\n - Analyze, profile, and debug low-level GPU operations to maximize throughput and hardware utilization\n\n - Build reusable frameworks for checkpointing, fault tolerance, and reproducibility that stay robust under rapid research iteration\n\n - Collaborate with researchers to bring novel model architectures from prototype to full scale\n\n - Stay up-to-date on research to bring new ideas to work\n\n\n\nWhat we're looking for\n\nWe value a relentless approach to problem-solving, rapid execution, and the ability to quickly learn in unfamiliar domains.\n\n - Demonstrated proficiency with distributed training frameworks and techniques (e.g. FSDP, DeepSpeed, Megatron, Pytorch, JAX/XLA) to train large foundation models\n\n - Strong grasp of state-of-the-art techniques for optimizing training workloads: parallelism strategies, memory optimization, mixed precision, communication overlap\n\n - Ability to profile and debug performance in complex codebases, from framework internals down to kernels and collectives\n\n - Deep understanding of deep learning frameworks (e.g. PyTorch, JAX) and their underlying system architectures\n\n - Bonus: contributions to open-source ML infrastructure (e.g. PyTorch, Megatron-LM, DeepSpeed, XLA)",
+ "application": {
+  "status": "pending",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "application form not fetched yet"
+ },
+ "output_resume": "builder/older/resumes/causal-labs--member-of-technical-staff-training-infrastructure--21a9ef81.docx",
+ "output_status": "builder/older/status/causal-labs--member-of-technical-staff-training-infrastructure--21a9ef81.json",
+ "output_answers": "builder/older/answers/causal-labs--member-of-technical-staff-training-infrastructure--21a9ef81.json",
+ "output_cover_letter": "builder/older/cover_letters/causal-labs--member-of-technical-staff-training-infrastructure--21a9ef81.docx",
+ "job_link": "https://jobs.ashbyhq.com/causal/1ff002cd-87af-4dc8-88c4-786e4e03475d",
+ "apply_link": "https://jobs.ashbyhq.com/causal/1ff002cd-87af-4dc8-88c4-786e4e03475d",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not fetched yet; it will appear after the next scan."
+ ]
+}

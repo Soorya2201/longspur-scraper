@@ -1,0 +1,81 @@
+{
+ "job_id": "worldengine-ai--software-engineer-gpu-compute-platform--ebdf6aef",
+ "date_folder": "2026-12-01",
+ "key": "ashby:5b720473-3a98-4ca5-b03a-09c69d065089",
+ "company": "WorldEngine AI",
+ "title": "Software Engineer, GPU Compute Platform",
+ "url": "https://jobs.ashbyhq.com/worldengine/5b720473-3a98-4ca5-b03a-09c69d065089",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "SF Bay Area",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "debugging",
+  "docker",
+  "gpu",
+  "kubernetes",
+  "node.js",
+  "rest apis",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-01T08:01:02Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "When a delivery team needs to rerun a batch urgently, some GPUs may already be serving latency-sensitive workloads. You’ll build the internal platform that manages that tradeoff for every team in the company: allocating GPUs, exposing simple APIs to submit and track work, scaling capacity with demand and keeping cost under control.\n\n\nWHAT YOU’LL DO\n\n 1. Build APIs and tools for packaging, submitting and debugging jobs. Expose status, logs, cancellation and retries. Return run IDs, results and output locations to Data Platform so it can record dataset lineage.\n\n 2. Design project queues, quotas, priorities and preemption policies. Allow authorized teams to reprioritize urgent batches while reserving capacity for long-running services with latency requirements.\n\n 3. Allocate GPUs according to memory, CPU, I/O and data locality. Track where fragmented capacity leaves jobs waiting despite idle GPUs, and profile stages where GPUs wait for data or CPU work.\n\n 4. Scale capacity up and down with demand, and track cost by team and workload. Use queue time, completion rate and GPU-hours per hour of successfully processed video to decide whether to tune a job, change scheduling, release idle capacity or expand the fleet.\n\n 5. Detect unhealthy nodes and recover interrupted jobs. Test scheduler changes with representative workloads before rollout.\n\n\nWHAT YOU’LL BRING\n\n - Experience building and operating shared compute infrastructure or a distributed scheduler. You can explain how you resolved resource contention or recovered from a node failure.\n\n - Hands-on experience running GPU workloads on Nomad, Ray, Kubernetes or a comparable platform, including resource requests, memory limits, autoscaling and capacity planning.\n\n - The ability to trace a performance or cost problem across applications, containers, nodes and storage, and use comparative tests to verify gains while preserving output quality.\n\nHelpful experience includes managing heterogeneous GPU fleets, sharing capacity between streaming services and batch jobs, or processing large video and robotics datasets.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/worldengine/5b720473-3a98-4ca5-b03a-09c69d065089/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-11T14:34:10Z"
+ },
+ "output_resume": "builder/2026-12-01/resumes/worldengine-ai--software-engineer-gpu-compute-platform--ebdf6aef.docx",
+ "output_status": "builder/2026-12-01/status/worldengine-ai--software-engineer-gpu-compute-platform--ebdf6aef.json",
+ "output_answers": "builder/2026-12-01/answers/worldengine-ai--software-engineer-gpu-compute-platform--ebdf6aef.json",
+ "output_cover_letter": "builder/2026-12-01/cover_letters/worldengine-ai--software-engineer-gpu-compute-platform--ebdf6aef.docx",
+ "job_link": "https://jobs.ashbyhq.com/worldengine/5b720473-3a98-4ca5-b03a-09c69d065089",
+ "apply_link": "https://jobs.ashbyhq.com/worldengine/5b720473-3a98-4ca5-b03a-09c69d065089/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

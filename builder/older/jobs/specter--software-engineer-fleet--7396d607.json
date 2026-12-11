@@ -1,0 +1,62 @@
+{
+ "job_id": "specter--software-engineer-fleet--7396d607",
+ "date_folder": "older",
+ "key": "ashby:0c92d7fa-34eb-48a8-92db-8ff213acdd6f",
+ "company": "Specter",
+ "title": "Software Engineer — Fleet",
+ "url": "https://jobs.ashbyhq.com/specter/0c92d7fa-34eb-48a8-92db-8ff213acdd6f",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 85,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "c",
+  "c++",
+  "ci/cd",
+  "distributed systems",
+  "embedded",
+  "full stack",
+  "git",
+  "networking",
+  "python",
+  "robotics",
+  "rust"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-08-24T14:06:14Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "Company Background\nSpecter's mission is to help automate the physical world.\n\nToday, we build video sensors with state-of-the-art AI agents that answer any question, anywhere in their environments. Our systems can automatically detect and reason about any physical activity captured on camera, from security incidents (e.g. perimeter intrusion, theft, LPR), to safety monitoring (e.g. PPE detection, injured people), to operational efficiency (e.g. material tracking, congestion monitoring). We offer both long range wireless (1km range) and wired sensor variants to suit any deployment.\n\nOur co-founders Xerxes and Philip are passionate about empowering our partners in the fast approaching world of physical AI and robotics. We are a small, fast growing team who hail from Anduril, Tesla, Uber, and the U.S. Special Forces.\n\n\n\nThe Role\n\nWe are looking for a Software Engineer to lead the architecture and operation of our fleet management, deployment, and recovery systems. Every device we field operates over a long-range wireless link and must remain fully resilient without physical intervention—making fleet reliability a core distributed systems problem.\n\nWe are seeking a strong candidate with hands-on experience building software for physical devices and a clear engineering perspective. The core workflow centers on three main pillars: self-testing devices that continuously report status, reliable software deployment pipelines with verified delivery, and a unified control plane providing real-time operational visibility. In this position, you will be responsible for architecting and implementing these core systems end-to-end.\n\nTo support these capabilities, our tech stack spans Rust for systems, C on embedded hardware, NixOS for system images, Python for fleet services, and TypeScript for the control plane. We are looking for an engineer eager to work across all of these layers to ensure our control plane seamlessly reflects and manages device state in the field.\n\n\n\nResponsibilities\n\nFleet Control Plane\n\n - Architect and build the unified control plane providing real-time operational visibility across every device fielded over long-range wireless links.\n\n - Own the underlying data model to reconcile claimed vs. actual device states and ensure seamless state representation across the entire tech stack (TypeScript, Python, NixOS, Rust, C).\n\n - Design targeted execution pathways that enable real-time operational management at the device, site, or customer fleet level.\n\n - Maintain control plane trustworthiness and convergence during partial failures or when significant portions of the fleet are offline or unreachable.\n\nUpdates & Rollouts\n\n - Architect reliable deployment pipelines that handle over-the-air image and firmware updates with verified delivery over constrained wireless links.\n\n - Implement staged rollout strategies and automatic rollback mechanisms to ensure fleet resilience against flawed updates.\n\n - Establish rigorous post-deploy validation checks on edge hardware before confirming software releases across production fleets.\n\n - Extend the release pipeline that feeds all of it — how releases get cut, versioned, and promoted from dev to production, with regression gates that block on real signal.\n\n - Extend the release pipeline from dev to production with automated regression gates and end-to-end hardware testing harnesses.\n\nSelf-Test & Self-Healing\n\n - Develop self-testing edge software that continuously measures device health at boot and runtime directly on the hardware.\n\n - Build self-healing fault escalation logic to autonomously resolve device failures in the field without physical intervention.\n\n - Engineer resilient recovery mechanisms—such as service restarts, secondary link failover, and fallback images—that guarantee zero site visits.\n\n - Transform raw device events into actionable telemetry, suppressing noise while automatically handling routine operational issues.\n\n\n\nQualifications\n\n - Proven experience writing production code in systems languages (Rust, C/C++, Go, or Python) with a deep focus on fleet reliability, performance, and hardware-level failure modes.\n\n - Hands-on background architecting software for physical devices (embedded, IoT, edge).\n\n - Demonstrated success designing unified fleet control planes and data models to reconcile target versus actual device state across high-scale distributed deployments.\n\n - Strong distributed systems instincts: building for partial failures, managing state convergence over lossy networks, and developing self-healing fault-escalation logic for zero site visits.\n\n - Track record of shipping over-the-air (OTA) update pipelines, staged rollouts, and automatic rollbacks with post-deploy edge verification over constrained wireless links.\n\n - Solid networking fundamentals (DNS, firewalls, VPNs, subnets, secure remote access) and experience operating across the full stack from embedded C/Rust to TypeScript control dashboards.\n\n - Nice to have: Experience with sub-OS environments, boot processes, flash storage, and driver integration.\n\n - Nice to have: Experience with declarative build tools and system image management (NixOS, Yocto, Buildroot) for deterministic edge releases.\n\n - Nice to have: Advanced CI/CD pipeline automation (GitHub Actions, Buildkite) integrated with automated regression gates and physical hardware testing harnesses.\n\n - Pragmatic, bias-toward-action engineering mindset focused on delivering reliable operational control planes today while iterating safely.",
+ "application": {
+  "status": "pending",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "application form not fetched yet"
+ },
+ "output_resume": "builder/older/resumes/specter--software-engineer-fleet--7396d607.docx",
+ "output_status": "builder/older/status/specter--software-engineer-fleet--7396d607.json",
+ "output_answers": "builder/older/answers/specter--software-engineer-fleet--7396d607.json",
+ "output_cover_letter": "builder/older/cover_letters/specter--software-engineer-fleet--7396d607.docx",
+ "job_link": "https://jobs.ashbyhq.com/specter/0c92d7fa-34eb-48a8-92db-8ff213acdd6f",
+ "apply_link": "https://jobs.ashbyhq.com/specter/0c92d7fa-34eb-48a8-92db-8ff213acdd6f",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not fetched yet; it will appear after the next scan."
+ ]
+}

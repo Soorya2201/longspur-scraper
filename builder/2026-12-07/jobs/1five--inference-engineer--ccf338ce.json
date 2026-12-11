@@ -1,0 +1,83 @@
+{
+ "job_id": "1five--inference-engineer--ccf338ce",
+ "date_folder": "2026-12-07",
+ "key": "ashby:af799704-fa54-4836-965f-770f795f8423",
+ "company": "1five",
+ "title": "Inference Engineer",
+ "url": "https://jobs.ashbyhq.com/1five/af799704-fa54-4836-965f-770f795f8423",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 57,
+ "priority_company": false,
+ "locations": [
+  "San Francisco"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "gpu"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-07T19:09:24Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "As an Inference Engineer, you'll build and own the inference servers that run our client's models on their own infrastructure and in customers' on-prem environments.\n\nYou'll work across the model runtime and the serving layer, including request scheduling, batching, caching, GPU memory management and multi-GPU execution. You'll profile real workloads, find bottlenecks, and improve latency, throughput and hardware utilization without hurting model quality. You'll work closely with the research team to get new models into production and to support the multi-step agentic workloads the product relies on.\n\nCustomer deployments are a core part of the job. You'll make the serving stack easy to install, monitor, update and recover on customer-owned hardware, including in environments with limited or no network access. You'll build reproducible deployment tooling, sensible defaults, and reliable upgrade and rollback paths, so the same system runs well both in our client's own fleet and within a customer’s network.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/1five/af799704-fa54-4836-965f-770f795f8423/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-11T14:34:04Z"
+ },
+ "output_resume": "builder/2026-12-07/resumes/1five--inference-engineer--ccf338ce.docx",
+ "output_status": "builder/2026-12-07/status/1five--inference-engineer--ccf338ce.json",
+ "output_answers": "builder/2026-12-07/answers/1five--inference-engineer--ccf338ce.json",
+ "output_cover_letter": "builder/2026-12-07/cover_letters/1five--inference-engineer--ccf338ce.docx",
+ "job_link": "https://jobs.ashbyhq.com/1five/af799704-fa54-4836-965f-770f795f8423",
+ "apply_link": "https://jobs.ashbyhq.com/1five/af799704-fa54-4836-965f-770f795f8423/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn Profile"
+ ]
+}

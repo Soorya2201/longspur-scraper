@@ -1,0 +1,63 @@
+{
+ "job_id": "radical-numerics--member-of-technical-staff-inference--2506a6ed",
+ "date_folder": "older",
+ "key": "ashby:bee20cb3-1cbe-47f0-b34b-3e8a0eef9200",
+ "company": "Radical Numerics",
+ "title": "Member of Technical Staff, Inference",
+ "url": "https://jobs.ashbyhq.com/radical-numerics/bee20cb3-1cbe-47f0-b34b-3e8a0eef9200",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "San Francisco"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "compilers",
+  "cuda",
+  "distributed systems",
+  "distributed training",
+  "evaluation",
+  "full stack",
+  "gpu",
+  "llm",
+  "machine learning",
+  "mixture of experts",
+  "mlops",
+  "networking"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-06-15T04:41:33Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT US\n\n\n\nRadical Numerics http://radicalnumerics.ai is an AI research lab building general biological intelligence. Our mission is to master the code of life, and our purpose is to reduce human suffering.\n\n\n\nOur team created Evo, and started the field of generative genomics. Our work was featured on the cover of Science https://www.science.org/doi/10.1126/science.ado9336, and presented by our CEO on the main stage of TED2025 https://www.youtube.com/watch?v=EnbfoFUFm2s. Evo was used to create the first AI-generated CRISPR-Cas9, and the first AI whole genome https://www.biorxiv.org/content/10.1101/2025.09.12.675911v1 from scratch. Evo 2 https://www.nature.com/articles/s41586-026-10176-5, featured in Nature, is the largest fully open source AI project across any domain.\n\n\n\nIn October, we introduced Omnii-1, the world's most advanced multimodal genome language model, and a leap toward general biological intelligence. It unifies 28 biological modalities, spanning DNA, RNA, proteins, epigenomics, and more, in a single model trained on trillions of tokens of biological data In a world first https://x.com/exnx/status/2112580926651904379, Omnii-1 designed the first AI-generated bacteriophages to be administered to a human patient with an antibiotic-resistant infection under compassionate use. We released this news alongside seven other project areas https://www.radicalnumerics.ai/radical-advances, showing the model’s breadth of applications.\n\n\n\nThe same generative breakthroughs that enable life-saving cures also lowers the barrier to creating engineered threats and AI-generated bioweapons. We believe these forces are inseparable. Radical Numerics was founded to develop both the power to design and the responsibility to defend.\n\n\n\nABOUT THE ROLE\n\n\nAs a Member of Technical Staff, Inference at Radical Numerics, you will build and optimize the systems that bring frontier biological AI models into production. Your work will focus on delivering state-of-the-art inference performance for large-scale genome and multimodal biological models across a wide range of real-world applications, including therapeutics, diagnostics, synthetic biology, and biodefense.\n\n\n\nThis is a highly technical role at the intersection of AI systems, distributed computing, and model deployment. You will work closely with research, infrastructure, and external partners to ensure our models can be efficiently deployed, scaled, and integrated into production environments. Success in this role requires deep expertise in large language model inference, kernel optimization, GPU systems, and performance engineering.\n\n\n\nYou should be excited by questions such as: How do we reduce inference latency for 100B MoE models? How do we maximize throughput across heterogeneous hardware environments? How do we optimize custom kernels for emerging hybrid model architectures? How do we deploy foundation models reliably across cloud, on-premise, and highly regulated environments? How do we enable our partners to transform biological research and development through production-grade AI systems?\n\n\n\n\nWHAT YOU'LL DO\n\nDrive end-to-end performance improvements. Identify and eliminate bottlenecks across the inference stack, from model execution and memory management to networking, scheduling, and hardware utilization.\n\nDevelop high-performance inference primitives. Build and optimize GPU kernels, numerical operators, and serving infrastructure to maximize throughput, latency, and efficiency on modern accelerator platforms.\n\nPartner with external customers and collaborators. Work directly with pharmaceutical companies, biotech organizations, research institutions, and government partners to deploy models in production environments and solve challenging technical problems.\n\nBuild scalable deployment infrastructure. Create systems for serving, monitoring, benchmarking, and operating foundation models reliably across cloud, enterprise, and secure environments.\n\nCollaborate with research and platform teams. Ensure new model architectures can be efficiently deployed at scale and help translate frontier AI research into real-world impact.\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\nExpertise in large-scale AI inference systems. Proven experience optimizing, deploying, and operating LLMs or other foundation models in production environments.\n\nStrong performance engineering and kernel development skills. Deep understanding of GPU architectures and experience with CUDA, Triton, or equivalent technologies for building high-performance numerical software.\n\nSystems-level thinking. Ability to diagnose and solve bottlenecks across the full stack, including model architectures, serving systems, networking, memory management, and distributed infrastructure.\n\nHands-on builder. Strong software engineering fundamentals with proficiency in Python and modern ML frameworks such as PyTorch.\n\nCustomer and deployment orientation. Experience working closely with users, customers, or cross-functional stakeholders to deliver production AI systems that solve real-world problems.\n\nExcellent technical communication. Ability to collaborate effectively across research, engineering, infrastructure, and scientific teams.\n\n\n\n\nNICE TO HAVE\n\n - Experience with inference frameworks such as vLLM, TensorRT-LLM, SGLang, DeepSpeed, or similar systems.\n\n - Contributions to open-source AI infrastructure, inference frameworks, compilers, or kernel libraries.\n\n - Experience with distributed systems, cloud infrastructure, and large-scale GPU clusters.\n\n - Familiarity with biological foundation models, computational biology, genomics, or scientific AI applications.\n\n - Experience operating AI systems in regulated, secure, or mission-critical environments\n   \n   \n\n\nWHY RADICAL NUMERICS\n\nHelp build the infrastructure that powers the next generation of biological AI models and deploy them into some of the world's most important scientific and healthcare applications.\n\nWork on some of the largest and most capable open biological AI models, helping transform breakthroughs in AI research into real-world impact across therapeutics, diagnostics, synthetic biology, and biodefense.\n\nJoin a team that brings together expertise in distributed systems, model architecture, numerics, AI safety, and biology.\n\nCollaborate with leading researchers across AI labs, biotechs, pharmaceutical companies, hospital systems, government programs, and scientific institutions.\n\nRadical Numerics is committed to equal employment opportunity and does not discriminate in any employment opportunities or practices based on an individual's race, color, creed, gender (including gender identity and gender expression), religion (all aspects of religious beliefs, observance or practice, including religious dress or grooming practices), marital status, registered domestic partner status, age, national origin or ancestry (including language use restrictions and possession of a driver’s license issued under California Vehicle Code section 12801.9), natural hair, physical or mental disability, political affiliation, medical condition (including cancer or a record or history of cancer, and genetic characteristics), sex (including pregnancy, childbirth, breastfeeding or related medical condition), genetic information, sexual orientation, military and veteran status or any other consideration made unlawful by federal, state, or local laws. It also prohibits unlawful discrimination based on the perception that anyone has any of those characteristics, or is associated with a person who has or is perceived as having any of those characteristics.\n\nRadical Numerics participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.",
+ "application": {
+  "status": "pending",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "application form not fetched yet"
+ },
+ "output_resume": "builder/older/resumes/radical-numerics--member-of-technical-staff-inference--2506a6ed.docx",
+ "output_status": "builder/older/status/radical-numerics--member-of-technical-staff-inference--2506a6ed.json",
+ "output_answers": "builder/older/answers/radical-numerics--member-of-technical-staff-inference--2506a6ed.json",
+ "output_cover_letter": "builder/older/cover_letters/radical-numerics--member-of-technical-staff-inference--2506a6ed.docx",
+ "job_link": "https://jobs.ashbyhq.com/radical-numerics/bee20cb3-1cbe-47f0-b34b-3e8a0eef9200",
+ "apply_link": "https://jobs.ashbyhq.com/radical-numerics/bee20cb3-1cbe-47f0-b34b-3e8a0eef9200",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not fetched yet; it will appear after the next scan."
+ ]
+}

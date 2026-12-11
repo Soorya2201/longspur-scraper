@@ -1,0 +1,126 @@
+{
+ "job_id": "inferact--mts-full-stack-product-engineer--a700cba6",
+ "date_folder": "2026-12-09",
+ "key": "ashby:74bb71b7-71a0-4fc8-a203-b752d2d03ca3",
+ "company": "Inferact",
+ "title": "MTS, Full-Stack Product Engineer",
+ "url": "https://jobs.ashbyhq.com/inferact/74bb71b7-71a0-4fc8-a203-b752d2d03ca3",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "backend",
+  "databases",
+  "debugging",
+  "docker",
+  "frontend",
+  "full stack",
+  "gpu",
+  "inference optimization",
+  "kubernetes",
+  "machine learning",
+  "mlops",
+  "networking"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$200K – $400K • Offers Equity",
+ "posted_at": "2026-12-09T11:08:55Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "OVERVIEW\n\nInferact's mission is to grow vLLM as the world's AI inference engine and accelerate AI progress by making inference cheaper and faster. Founded by the creators and core maintainers of vLLM, we sit at the intersection of models and hardware, a position that took years to build.\n\n\nABOUT THE ROLE\n\nWe're looking for a Full-Stack Product Engineer to build the product layer that makes world-class inference infrastructure usable. You'll own customer-facing experiences across frontend, backend, APIs, and control-plane workflows so developers can deploy, manage, observe, and understand vLLM-powered inference without needing to become infrastructure experts.\n\nYou'll work closely with product, inference, infrastructure, and customer-facing teams to turn complex systems capabilities into simple, technically credible product experiences. This is a high-ownership role for someone who can move fluidly from a user workflow to an API, data model, backend service, production issue, or frontend interaction and ship the entire experience end-to-end.\n\n\nSKILLS AND QUALIFICATIONS\n\nMinimum qualifications:\n\n - Bachelor's degree or equivalent experience in computer science, engineering, or similar.\n\n - Strong full-stack engineering ability across modern frontend development, backend services, APIs, databases, state management, testing, and production systems.\n\n - Demonstrated experience taking ambiguous product problems from rough requirements through design, implementation, launch, and production ownership.\n\n - Strong product judgment for developer-facing or technically complex software, with the ability to simplify infrastructure workflows without hiding important controls or failure modes.\n\n - Experience operating what you ship, including reliability, observability, migrations, debugging, edge cases, and long-term maintainability.\n\n - Ability to ship quickly while making sound tradeoffs between prototypes, durable systems, technical debt, and refactoring.\n\n - Comfort working directly with technical users and translating messy customer feedback into clear product and engineering decisions.\n\nPreferred qualifications:\n\n - Experience with AI / ML infrastructure, model serving, GPUs, developer tools, cloud platforms, or other technically complex infrastructure products.\n\n - Familiarity with cloud infrastructure, containers, Kubernetes, networking, identity, deployment systems, and observability well enough to build product abstractions around them.\n\n - Experience building dashboards, control planes, CLIs, SDKs, APIs, or developer workflows for infrastructure or platform products.\n\n - Experience designing product surfaces for metrics, logs, traces, usage, performance, cost, or operational state.\n\n - Familiarity with enterprise requirements such as authentication, RBAC, audit logs, security, multi-tenancy, billing, quotas, or administration workflows.\n\nBonus points if you have:\n\n - Contributed to open-source developer tools, AI infrastructure, cloud platforms, or technically ambitious side projects.\n\n - Built polished developer-facing products at an early-stage startup where you owned frontend, backend, and customer interaction end-to-end.\n\n - Worked on inference platforms, AI developer tools, or control-plane products for complex infrastructure.\n\n - Built self-serve product experiences that replaced manual deployment, configuration, or operational workflows.\n\n - Demonstrated unusually strong product taste through shipped software, design-engineering work, public projects, or developer tools.\n\n\nLOGISTICS\n\n - Location: This role is based in San Francisco, California. Will consider remote in the US for exceptional candidates.\n\n - Compensation: Depending on background, skills, and experience, the expected annual salary range for this position is $200,000 - $400,000 USD + equity.\n\n - Visa sponsorship: We sponsor visas on a case-by-case basis.\n\n - Benefits: Inferact offers generous health, dental, and vision benefits as well as 401(k) company match.\n\nInferact, Inc. is an E-Verify company, and you may review the Notice of E-Verify Participation https://drive.google.com/file/d/1TWSDK2aZycxydMvPle230QSwuQtuNIyM/view?usp=sharing and the Right to Work posters in English and Spanish https://drive.google.com/file/d/1WxUM6hcXhb3CuJ_nWgnMmHF99XsuT9sI/view?usp=sharing.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/inferact/74bb71b7-71a0-4fc8-a203-b752d2d03ca3/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub Handle",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please share a link to a personal project, open-source contribution, or technical blog post that you're most proud of or find most relevant to this role.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This is an on-site role based in San Francisco. If you're not already local, would you be open to relocating?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-11T14:34:00Z"
+ },
+ "output_resume": "builder/2026-12-09/resumes/inferact--mts-full-stack-product-engineer--a700cba6.docx",
+ "output_status": "builder/2026-12-09/status/inferact--mts-full-stack-product-engineer--a700cba6.json",
+ "output_answers": "builder/2026-12-09/answers/inferact--mts-full-stack-product-engineer--a700cba6.json",
+ "output_cover_letter": "builder/2026-12-09/cover_letters/inferact--mts-full-stack-product-engineer--a700cba6.docx",
+ "job_link": "https://jobs.ashbyhq.com/inferact/74bb71b7-71a0-4fc8-a203-b752d2d03ca3",
+ "apply_link": "https://jobs.ashbyhq.com/inferact/74bb71b7-71a0-4fc8-a203-b752d2d03ca3/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Please share a link to a personal project, open-source contribution, or technical blog post that you're most proud of or find most relevant to this role.",
+  "[ANSWER, required] This is an on-site role based in San Francisco. If you're not already local, would you be open to relocating?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] GitHub Handle",
+  "[PROFILE, required] Resume"
+ ]
+}

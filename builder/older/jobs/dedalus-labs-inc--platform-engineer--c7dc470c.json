@@ -1,0 +1,134 @@
+{
+ "job_id": "dedalus-labs-inc--platform-engineer--c7dc470c",
+ "date_folder": "older",
+ "key": "ashby:0974c2d3-2e49-4a09-b6ad-e0b1c5223f2f",
+ "company": "Dedalus Labs, Inc.",
+ "title": "Platform Engineer",
+ "url": "https://jobs.ashbyhq.com/dedalus-labs/0974c2d3-2e49-4a09-b6ad-e0b1c5223f2f",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "ci/cd",
+  "debugging",
+  "docker",
+  "git",
+  "kubernetes",
+  "linux",
+  "python",
+  "rust",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$120K – $250K • Relocation assistance and visa sponsorship available.",
+ "posted_at": "2026-09-29T21:48:22Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT THE ROLE\n\nDedalus Labs builds persistent computers for AI agents. Our flagship product, Dedalus Machines, gives agents an isolated environment where they can run software, keep files and state, and work over time.\n\n \n\nYou'll own the internal platform engineers use to build, test, release, and operate our software. Your focus is CI/CD, GitHub Actions, build systems, release pipelines, and observability. A source change should move through a reliable pipeline, and a production failure should lead us to the relevant request, resource, release, and evidence.\n\n \n\nYou'll work across a large, fast-moving codebase to remove slow feedback, manual release steps, and gaps in visibility. Success means engineers ship safely with less coordination and can turn platform telemetry into concrete fixes.\n\n\nWHAT YOU'LL WORK ON\n\nBuild and CI infrastructure. Own GitHub Actions workflows, runners, test execution, build caching, and artifact storage. Reduce queue time, repeated work, flaky failures, and local/CI differences. Measure build latency and reliability as the codebase grows.\n\n \n\nOur open-source tooling includes Bessemer (BSMR) https://github.com/dedalus-labs/bsmr, our build system, and Hollywood https://github.com/dedalus-labs/hollywood, which generates GitHub Actions from typed TypeScript definitions and runs actions locally. Improve the tools themselves when their behavior limits the development workflow.\n\n \n\nRelease engineering. Build repeatable pipelines for artifact publishing, staging validation, promotion, production rollout, and rollback. Connect every running version to its source, build inputs, and tested artifact. Make failed releases diagnosable and recovery procedures testable.\n\n \n\nPlatform observability. Build consistent instrumentation across services and infrastructure. Correlate logs, metrics, traces, errors, and release events so engineers can follow an operation end to end. Turn that data into useful queries, dashboards, alerts, and investigations that identify regressions, bottlenecks, and affected users.\n\n \n\nEfficient telemetry ingestion. Design and operate collectors and ingestion pipelines. Handle batching, buffering, retries, and backpressure, and detect delayed or dropped data. Manage sampling, retention, and metric cardinality so useful coverage scales without uncontrolled cost or lost diagnostic evidence.\n\n \n\nDeveloper environments. Automate local setup and test environments, maintain shared tooling, and make common operations repeatable. Use containers, Kubernetes, and infrastructure as code where they support reliable development and delivery.\n\n\nYOU'D BE A GOOD FIT IF\n\n - You treat other engineers as users. You investigate where their workflow breaks down, implement a fix, and follow through until they can use and troubleshoot it.\n\n - You can follow a failed build, release, or request across tools and services. You collect evidence, distinguish symptoms from causes, and make the next investigation easier.\n\n - You choose tests that establish the right guarantees, verify performance changes against a baseline, and explain the limits of the result. You can make a scoped improvement and ship it.\n\n - You communicate decisions clearly, act on feedback, and own the reliability of what you build. You can use AI tools and take responsibility for the resulting code.\n\n\nEXPERIENCE THAT HELPS\n\nYou have built or operated CI/CD, release infrastructure, developer tooling, or observability systems that other engineers rely on. You can write and debug software in TypeScript, Python, Go, Rust, or a similar language, and investigate failures on Linux.\n\n \n\nGitHub Actions and release-pipeline experience are especially relevant. Build systems such as Buck2, Bazel, or Blaze, remote execution, and cache design are useful. For observability, experience with Grafana, Datadog, Sentry, OpenTelemetry, or similar tools should include instrumentation, ingestion, and using the data to make engineering decisions.\n\n \n\nExperience at a big tech company or on another large, fast-moving codebase is a plus, not a requirement. We value what it taught you about code review, shared tooling, release discipline, and making changes other engineers can trust.\n\n \n\nShow depth in one or more of these areas and the ability to learn the others. Explain the workload, scale, failure modes, and changes you personally owned. A degree, particular employer, or experience with every tool above is not required.\n\n\nTHIS ROLE MAY BE A POOR FIT IF\n\n - You are satisfied with a green pipeline or a dashboard without checking whether it helps engineers release safely or diagnose failures.\n\n - You routinely accept flaky builds, manual release steps, or noisy alerts without investigating their cause.\n\n - You keep polishing after the agreed deadline or claim an improvement without measuring it.\n\n\nLOCATION AND COMPENSATION\n\nThis is a full-time, in-person role in San Francisco. The annual base salary range is $120,000-$250,000 USD, depending on relevant experience and role scope. Relocation assistance and visa sponsorship are available.\n\n\nSHOW US YOUR WORK\n\nUse your application to show us one thing you built and one difficult problem you investigated. They can come from the same project. Choose work you already have. We are not asking you to build a new project for this application.\n\n - Work: Show the code, demo, design, or result. Explain what you personally owned, what you reused, and one decision that made the result better or simpler.\n\n - Investigation: Describe the symptom, your first explanation, the evidence that changed your thinking, and how you established the result. Include the workload or users involved and any important limitations.\n\n - Writing: Share one piece of writing you care about as a separate, required sample. Any medium or length is welcome. Tell us why you wrote it, who it was for, and what you wanted to communicate. Looking back, what works well and what would you change? We care about the quality of your thinking and writing, and your reflection on the work. Link it or paste a redacted excerpt. Explain your contribution and any coauthors or AI assistance.\n\nWork from employment, open source, research, coursework, or independent projects is welcome. Public source code is optional. A redacted excerpt or a concrete account of private work is fine. Keep confidential information out of your application.\n\n \n\nTell us which problem in this role you want to own and why. If your strongest evidence is easy to miss on a resume, point us to it. An existing demo or short screen recording is welcome, and video is optional.\n\n \n\nUseful examples include a faster build, a release pipeline you made reliable, or telemetry that exposed a previously hard-to-diagnose failure. Explain the before and after, your contribution, and how other engineers used the result.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/dedalus-labs/0974c2d3-2e49-4a09-b6ad-e0b1c5223f2f/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Tell us about one piece of work you completed and a difficult problem you investigated.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Comments or additional info?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Share one piece of your best writing.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why this role at Dedalus?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please confirm before submitting.",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "I chose this role and personally reviewed this application. It accurately describes my own work and writing, with any coauthors or AI assistance disclosed. This is an intentional application, not an automated mass submission."
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-11T14:35:39Z"
+ },
+ "output_resume": "builder/older/resumes/dedalus-labs-inc--platform-engineer--c7dc470c.docx",
+ "output_status": "builder/older/status/dedalus-labs-inc--platform-engineer--c7dc470c.json",
+ "output_answers": "builder/older/answers/dedalus-labs-inc--platform-engineer--c7dc470c.json",
+ "output_cover_letter": "builder/older/cover_letters/dedalus-labs-inc--platform-engineer--c7dc470c.docx",
+ "job_link": "https://jobs.ashbyhq.com/dedalus-labs/0974c2d3-2e49-4a09-b6ad-e0b1c5223f2f",
+ "apply_link": "https://jobs.ashbyhq.com/dedalus-labs/0974c2d3-2e49-4a09-b6ad-e0b1c5223f2f/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Tell us about one piece of work you completed and a difficult problem you investigated.",
+  "[ANSWER, optional] Comments or additional info?",
+  "[ANSWER, required] Share one piece of your best writing.",
+  "[ANSWER, required] Why this role at Dedalus?",
+  "[ANSWER, required] Please confirm before submitting.  (options: I chose this role and personally reviewed this application. It accurately describes my own work and writing, with any coauthors or AI assistance disclosed. This is an intentional application, not an automated mass submission.)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] LinkedIn URL",
+  "[PROFILE, required] Resume"
+ ]
+}

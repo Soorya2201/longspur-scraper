@@ -1,0 +1,129 @@
+{
+ "job_id": "black-forest-labs--member-of-technical-staff-model-serving-api-backen--30678382",
+ "date_folder": "2026-12-03",
+ "key": "ashby:78d05e87-8200-4916-b616-6d67ee677012",
+ "company": "Black Forest Labs",
+ "title": "Member of Technical Staff - Model Serving / API Backend Engineer",
+ "url": "https://jobs.ashbyhq.com/black-forest-labs/78d05e87-8200-4916-b616-6d67ee677012",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 84,
+ "priority_company": false,
+ "locations": [
+  "San Francisco (United States)",
+  "San Francisco, California",
+  "Freiburg (Germany)"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "azure",
+  "backend",
+  "ci/cd",
+  "cuda",
+  "databases",
+  "debugging",
+  "diffusion",
+  "distributed systems",
+  "docker",
+  "evaluation",
+  "fastapi"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-03T22:29:06Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT BLACK FOREST LABS\n\nWe’re the team building the foundational layer for visual intelligence: multimodal models trained jointly on images, video, audio, and action to see, generate, and understand the world.\n\nOur founding team pioneered latent diffusion and Stable Diffusion, the breakthroughs that made generative AI accessible to millions. With FLUX, we're pushing into generative media at scale, machines that act in the physical world, and emerging applications in computer use.\n\nOur FLUX models top public benchmarks and run in production in some of the world's biggest platforms. We're a small, fast growing research lab competing with the largest companies in the world. From our labs in Freiburg to San Francisco, we're building what comes next.\n\n\n\n\nWHY THIS ROLE\n\nOur research team moves fast. Models improve weekly. New capabilities emerge constantly.\n\nWhat slows us down is not model quality—it’s productionization.\n\nWithout this role:\n\n - Research checkpoints sit longer before becoming usable APIs\n\n - Inference is slower than it needs to be\n\n - APIs struggle under load\n\n - Demos don’t reflect the true potential of our models\n\nThis role removes the bottleneck between frontier research and production reality. Once hired, researchers ship faster, demos launch faster, and customers experience models at their best.\n\n\n\n\nWHAT YOU’LL WORK ON\n\nYou will own the bridge between research breakthroughs and production systems.\n\n - Turn research checkpoints into production-ready inference services\n\n - Design and maintain high-performance APIs serving millions of requests\n\n - Optimize inference latency and throughput across GPU infrastructure\n\n - Build scalable serving architectures that handle unpredictable traffic\n\n - Improve reliability, monitoring, and observability across model-serving systems\n\n - Prototype and ship demos that showcase new capabilities in days, not weeks\n\n - Collaborate closely with researchers to move from idea to live endpoint rapidly\n\n\nTOOLS & CONTEXT – MODEL SERVING & API INFRASTRUCTURE\n\n - Python, FastAPI, async systems\n\n - GPU infrastructure, CUDA, inference optimization\n\n - Docker and Kubernetes\n\n - Redis, Postgres, distributed task queues\n\n - Cloud platforms (AWS, GCP, or Azure)\n\n - Observability stacks (metrics, logging, tracing)\n\nThis role spans backend systems, GPU performance, and production ML serving.\n\n\n\n\nWHAT WE’RE LOOKING FOR\n\nYou’ve built and operated systems at meaningful scale. You understand the difference between a research prototype and a production system. You are comfortable navigating ambiguity, making tradeoffs, and improving systems under real-world constraints.\n\nYou demonstrate:\n\n - Strong judgment around performance, reliability, and cost tradeoffs\n\n - Experience scaling APIs or ML systems under load\n\n - Comfort working in fast-moving, research-adjacent environments\n\n - Ownership from system design through debugging and deployment\n\nRole-specific experience we value:\n\n - Building and operating ML inference services in production\n\n - Designing scalable API architectures with async processing\n\n - Optimizing GPU workloads (batching, quantization, compilation, CUDA)\n\n - Managing distributed systems and task queues under variable load\n\n - Implementing monitoring and observability for production ML systems\n\n - Debugging performance bottlenecks across model, infrastructure, and network layers\n\nBonus experience includes:\n\n - Real-time or low-latency inference systems\n\n - TensorRT, reduced precision, layer fusion, or model compilation techniques\n\n - Frontend demo tooling (Streamlit, Gradio, React)\n\n - CI/CD and automated testing for ML systems\n\n - Security best practices for API and model serving\n\n - \n\n\nHOW WE WORK TOGETHER\n\nWe’re a distributed team with real offices that people actually use. You’ll be based in Europe or the US and work from your home location, with one week each month spent with us in Freiburg or San Francisco to stay connected with the team.\n\nEverything we do is grounded in four values:\n\n - Obsessed. We are a frontier research lab. The science has to be right, the understanding deep, the product beautiful.\n\n - Low Ego. The work speaks. The best idea wins, no matter who said it. Credit is shared. Nobody is above any task.\n\n - Bold. We take the ambitious bet. We ship, we do not wait for conditions to be perfect.\n\n - Kind. People over politics. We treat each other with genuine warmth. Agency without empathy creates chaos.\n\nBase Annual Salary:\n\nSF: $200,000–$300,000 + Equity, depending on profile\n\nEU: €200,000 + Equity\n\n\n\nWe're based in Europe and value depth over noise, collaboration over hero culture, and honest technical conversations over hype. Our models have been downloaded hundreds of millions of times, but we're still a ~50-person team learning what's possible at the edge of generative AI.\n\n\n\nNote: We may use AI-assisted tools to help organize applications. All hiring decisions are always made by our team.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/black-forest-labs/78d05e87-8200-4916-b616-6d67ee677012/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "This role requires working from one of our offices in San Francisco or Freiburg. If you are not currently located in one of these cities, are you willing to relocate?*",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-11T14:34:07Z"
+ },
+ "output_resume": "builder/2026-12-03/resumes/black-forest-labs--member-of-technical-staff-model-serving-api-backen--30678382.docx",
+ "output_status": "builder/2026-12-03/status/black-forest-labs--member-of-technical-staff-model-serving-api-backen--30678382.json",
+ "output_answers": "builder/2026-12-03/answers/black-forest-labs--member-of-technical-staff-model-serving-api-backen--30678382.json",
+ "output_cover_letter": "builder/2026-12-03/cover_letters/black-forest-labs--member-of-technical-staff-model-serving-api-backen--30678382.docx",
+ "job_link": "https://jobs.ashbyhq.com/black-forest-labs/78d05e87-8200-4916-b616-6d67ee677012",
+ "apply_link": "https://jobs.ashbyhq.com/black-forest-labs/78d05e87-8200-4916-b616-6d67ee677012/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] This role requires working from one of our offices in San Francisco or Freiburg. If you are not currently located in one of these cities, are you willing to relocate?*",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, optional] Website"
+ ]
+}

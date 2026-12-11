@@ -1,0 +1,187 @@
+{
+ "job_id": "inferact--mts-product-security--73ac07bd",
+ "date_folder": "older",
+ "key": "ashby:d7955d30-afd0-47b9-b931-d534cc4057fd",
+ "company": "Inferact",
+ "title": "MTS, Product Security",
+ "url": "https://jobs.ashbyhq.com/inferact/d7955d30-afd0-47b9-b931-d534cc4057fd",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 70,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "debugging",
+  "gpu",
+  "inference optimization",
+  "machine learning",
+  "mlops",
+  "pytorch",
+  "rest apis",
+  "security",
+  "vllm"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-05T08:00:40Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "OVERVIEW\n\nInferact's mission is to grow vLLM as the world's AI inference engine and accelerate AI progress by making inference cheaper and faster. Founded by the creators and core maintainers of vLLM, we sit at the intersection of models and hardware, a position that took years to build.\n\n\nABOUT THE ROLE\n\nWe're looking for a Member of Technical Staff, Product Security to secure Inferact's software and help keep vLLM production-grade. You'll own security design and implementation across our inference platform, APIs, and custom product code, including authentication and authorization, tenant isolation, encryption, and sensitive data handling. You'll work through the trust boundaries between our control plane and data planes, including bring-your-own-cloud (BYOC) deployments in customer environments.\n\nThis is a hands-on, senior technical role. You'll threat-model features, review code, investigate vulnerabilities, and ship or drive fixes with tests that prove they work. You'll own product vulnerability response, including Inferact's participation in vLLM's established process, working with maintainers, researchers, and security partners on investigation, remediation, and coordinated disclosure. You'll partner with security engineering, infrastructure, product, and forward-deployed engineering on secure deployments and provide technical input for customer architecture questions. Your primary focus is making the software we build secure by design and in production.\n\n\nSKILLS AND QUALIFICATIONS\n\nMinimum qualifications:\n\n - Hands-on product or application security experience with technically complex software, supported by strong software engineering and systems reasoning.\n\n - Experience designing or reviewing multi-tenant and hybrid architectures, including control plane and data plane separation, customer-hosted deployments, authentication, authorization, and data isolation.\n\n - Ability to independently investigate product vulnerabilities: read source code, reproduce behavior, trace root cause, assess practical impact, and validate remediation.\n\n - Experience threat-modeling features and translating design or code-review findings into concrete engineering changes, secure defaults, and regression tests.\n\n - Ability to read and write production code, review pull requests, and collaborate with software engineers on maintainable fixes.\n\n - Ability to provide technical direction and influence engineering decisions through clear designs, useful reviews, and hands-on execution.\n\n - Sound risk judgment: distinguish reachable security issues from theoretical findings, prioritize based on impact and deployment context, and explain tradeoffs.\n\n - Clear written and verbal communication with engineers, open-source maintainers, researchers, and technical customers, with discretion around sensitive information.\n\nPreferred qualifications:\n\n - Experience building or securing a BYOC, managed-service, or customer-hosted product at a cloud infrastructure or data platform company.\n\n - Experience securing AI / ML infrastructure, model serving, GPU workloads, or developer platforms.\n\n - Experience managing open-source product vulnerabilities, affected-version analysis, advisories, and coordinated security releases.\n\n - Experience building targeted security checks and tests for dependencies, product code, build artifacts, or release workflows.\n\n - Familiarity with inference-system risks such as untrusted model loading, tenant isolation, and handling of customer prompts and outputs.\n\nBonus points if you have:\n\n - Credited CVEs, security fixes, or security tooling in widely used open-source infrastructure.\n\n - Built a practical product security program from the ground up at an early-stage software company.\n\n - Offensive security or security research experience that you turned into lasting engineering fixes.\n\n - Contributions to vLLM, PyTorch, or other inference and ML infrastructure projects.\n\n\nLOGISTICS\n\n - Location: This role is based in San Francisco, California and is on-site.\n\n - Compensation: Depending on background, skills, and experience, the expected annual salary range for this position is $200,000 - $400,000 USD + equity.\n\n - Visa sponsorship: We sponsor visas on a case-by-case basis.\n\n - Benefits: Inferact offers generous health, dental, and vision benefits as well as 401(k) company match.\n\n\n\nInferact, Inc. is an E-Verify company, and you may review the Notice of E-Verify Participation https://drive.google.com/file/d/1TWSDK2aZycxydMvPle230QSwuQtuNIyM/view?usp=sharing and the Right to Work posters in English and Spanish https://drive.google.com/file/d/1WxUM6hcXhb3CuJ_nWgnMmHF99XsuT9sI/view?usp=sharing.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/inferact/d7955d30-afd0-47b9-b931-d534cc4057fd/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub Handle",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please share a link to a personal project, open-source contribution, or technical blog post that you're most proud of or find most relevant to this role.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This is an on-site role based in San Francisco. If you're not already local, would you be open to relocating?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is the most serious vulnerability you found, triaged or fixed in infrastructure software? What was your part?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What changed because of your work? Give a number if you have one (for example CVEs, time to fix, issues closed).",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Where can we see it: a CVE, an advisory, a commit, a talk, or a person who saw the work? If the work is confidential, tell us what you can.",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about something significant you built, fixed, or changed that nobody asked you to. What made you decide it was worth doing, how did you get it shipped, and what happened as a result?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you personally investigated a security flaw in custom software or an API at the code level, and confirmed the fix addressed it?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you personally designed, implemented, or reviewed a security boundary in a product feature (for example authorization, tenant isolation, secrets, or customer data access)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you helped take a product vulnerability from report through verified resolution, personally owning part of the impact assessment, engineer coordination, fix check, or communication? (An internally reported issue counts; a public CVE is not required.)",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This is a hands-on product security role. Are you comfortable investigating code, reviewing or implementing fixes, and working directly with engineers?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 11,
+  "fetched_at": "2026-12-11T14:34:30Z"
+ },
+ "output_resume": "builder/older/resumes/inferact--mts-product-security--73ac07bd.docx",
+ "output_status": "builder/older/status/inferact--mts-product-security--73ac07bd.json",
+ "output_answers": "builder/older/answers/inferact--mts-product-security--73ac07bd.json",
+ "output_cover_letter": "builder/older/cover_letters/inferact--mts-product-security--73ac07bd.docx",
+ "job_link": "https://jobs.ashbyhq.com/inferact/d7955d30-afd0-47b9-b931-d534cc4057fd",
+ "apply_link": "https://jobs.ashbyhq.com/inferact/d7955d30-afd0-47b9-b931-d534cc4057fd/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Please share a link to a personal project, open-source contribution, or technical blog post that you're most proud of or find most relevant to this role.",
+  "[ANSWER, required] This is an on-site role based in San Francisco. If you're not already local, would you be open to relocating?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, optional] What is the most serious vulnerability you found, triaged or fixed in infrastructure software? What was your part?",
+  "[ANSWER, optional] What changed because of your work? Give a number if you have one (for example CVEs, time to fix, issues closed).",
+  "[ANSWER, optional] Where can we see it: a CVE, an advisory, a commit, a talk, or a person who saw the work? If the work is confidential, tell us what you can.",
+  "[ANSWER, optional] Tell us about something significant you built, fixed, or changed that nobody asked you to. What made you decide it was worth doing, how did you get it shipped, and what happened as a result?",
+  "[ANSWER, required] Have you personally investigated a security flaw in custom software or an API at the code level, and confirmed the fix addressed it?",
+  "[ANSWER, required] Have you personally designed, implemented, or reviewed a security boundary in a product feature (for example authorization, tenant isolation, secrets, or customer data access)?",
+  "[ANSWER, required] Have you helped take a product vulnerability from report through verified resolution, personally owning part of the impact assessment, engineer coordination, fix check, or communication? (An internally reported issue counts; a public CVE is not required.)",
+  "[ANSWER, required] This is a hands-on product security role. Are you comfortable investigating code, reviewing or implementing fixes, and working directly with engineers?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] GitHub Handle",
+  "[PROFILE, required] Resume"
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "job_id": "hyperbolic--member-of-technical-staff-inference-optimization--1aac4152",
+ "date_folder": "2026-11-23",
+ "key": "ashby:9fcd584f-ded7-4abf-ae3a-a740f0b9c782",
+ "company": "Hyperbolic",
+ "title": "Member of Technical Staff - Inference Optimization",
+ "url": "https://jobs.ashbyhq.com/hyperbolic/9fcd584f-ded7-4abf-ae3a-a740f0b9c782",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "c",
+  "c++",
+  "cuda",
+  "evaluation",
+  "gpu",
+  "inference optimization",
+  "llm",
+  "machine learning",
+  "optimization",
+  "pytorch",
+  "systems programming",
+  "transformers"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [],
+ "salary": "$230K – $350K • Offers Equity • Offers Bonus",
+ "posted_at": "2026-11-23T10:33:06Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "WHO WE ARE\n\nJoin us in putting the world’s compute behind the people building what comes next.\n\nAt Hyperbolic, we’re making global AI compute liquid. We bring fragmented, heterogeneous GPU capacity together into one unified, productive platform, making it easier to access, sell, resell, manage, and orchestrate the resources that power AI. For neocloud, we turn GPU capacity into productive infrastructure that delivers lasting value and accelerate their time to market.\n\nWe believe bold ideas deserve the computing power to become reality. We’re building toward a future where compute flows as freely as electricity, available when and where it’s needed, so builders everywhere can turn their most ambitious ideas into breakthroughs.\n\nWe’re looking for curious, driven people who take ownership, challenge assumptions, and care deeply about what they build. If you’re energized by hard problems and want to help shape how the world accesses AI, we’d love to build with you.\n\n\n\n\nABOUT THE ROLE\n\nWe're looking for a Member of Technical Staff – Inference Optimization to push the boundaries of inference performance through low-level systems and GPU optimization.\n\n\nYou'll work on the kernels and execution paths that determine how efficiently AI models run, improving throughput, latency, and GPU utilization across diverse hardware and workloads. Working closely with our inference team, you'll investigate performance bottlenecks, develop and implement optimizations, and help shape how we make inference faster and more cost-efficient at scale.\n\n\nThis is a hands-on engineering role with meaningful technical ownership. Depending on your experience, you'll have the opportunity to lead focused optimization projects, tackle complex systems challenges, and influence the broader technical direction of inference performance at Hyperbolic.\n\n\n\n\nWHAT YOU WILL DO\n\n - Profile and diagnose performance bottlenecks. Analyze inference workloads to identify inefficiencies in GPU execution, memory movement, compute utilization, and model execution.\n\n - Develop high-performance GPU optimizations. Design, implement, and optimize GPU kernels and low-level execution paths to improve inference speed, efficiency, and hardware utilization.\n\n - Benchmark and validate improvements. Measure throughput, latency, and resource efficiency across representative workloads, ensuring performance gains are reproducible and meaningful.\n\n - Balance performance and correctness. Evaluate numerical precision, model accuracy, and implementation complexity when developing and validating optimizations.\n\n - Drive high-impact technical improvements. Collaborate with the inference team to identify and prioritize optimization opportunities based on performance data, engineering effort, and expected impact.\n\n - Bring optimizations into production. Work closely with inference infrastructure and platform engineers to integrate, test, and deploy performance improvements into production serving systems.\n\n - Share technical insights. Communicate findings, tradeoffs, and engineering decisions clearly through benchmarks, documentation, code reviews, and technical discussions.\n\n\n\n\nWHO YOU ARE\n\n - You have strong GPU programming fundamentals. You understand GPU architecture, memory hierarchies, parallel execution, and the relationship between low-level kernels and model performance.\n\n - You're experienced with performance optimization. You've worked on inference optimization or related training and systems performance problems, with hands-on experience identifying bottlenecks and implementing improvements.\n\n - You're comfortable working close to the hardware. You have practical experience with tools and languages such as CUDA, Triton, C/C++, or PyTorch, and understand how to use them to investigate and improve performance.\n\n - You approach problems analytically. You can profile a workload, identify the underlying cause of a performance issue, develop a hypothesis, and validate your solution through rigorous benchmarking.\n\n - You balance speed with correctness. You understand the importance of numerical accuracy, reproducibility, and maintainability when making performance improvements.\n\n - You take ownership of your work. You can explain your technical contributions, the decisions behind them, and the measurable impact of your optimizations.\n\n - You're intellectually curious and proactive. You enjoy digging into difficult technical problems, questioning assumptions, experimenting with new approaches, and independently pursuing opportunities to improve performance.\n\n - You collaborate effectively. You communicate technical findings clearly, welcome feedback, and enjoy working with engineers across different areas of the stack to bring improvements into production.\n\n\n\n\nPREFERRED QUALIFICATIONS\n\nExperience with any of the following would be valuable, but none is individually required:\n\n - A master's degree or PhD in Computer Science, Electrical Engineering, or a related technical field. Equivalent hands-on experience and demonstrated technical depth are equally valued.\n\n - Experience optimizing LLM inference workloads, transformer architectures, or other compute-intensive machine learning models.\n\n - Experience with GPU kernel development using CUDA, Triton, or related low-level programming frameworks.\n\n - Familiarity with inference serving frameworks such as vLLM, SGLang, TensorRT-LLM, or similar systems.\n\n - Experience with model optimization techniques such as quantization, kernel fusion, attention optimization, or memory-efficient execution.\n\n - Familiarity with GPU profiling and performance analysis tools, such as NVIDIA Nsight Systems, Nsight Compute, or PyTorch Profiler.\n\n - Experience optimizing workloads across different GPU architectures or hardware configurations.\n\n - Contributions to open-source GPU kernels, inference frameworks, or machine learning performance projects.\n\n\n\n\nWHAT SUCCESS LOOKS LIKE\n\nYour work produces measurable improvements in inference performance and efficiency. You can identify the underlying bottlenecks, demonstrate where your optimizations deliver meaningful gains across workloads, and clearly explain the tradeoffs involved.\n\n\nBeyond individual performance improvements, you help build a stronger optimization foundation for Hyperbolic, enabling our inference platform to serve more workloads, use GPU resources more efficiently, and deliver better performance for customers.\n\nHyperbolic is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/hyperbolic/9fcd584f-ded7-4abf-ae3a-a740f0b9c782/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why do you want to join Hyperbolic?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B, TN visa, etc.)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-11T14:34:15Z"
+ },
+ "output_resume": "builder/2026-11-23/resumes/hyperbolic--member-of-technical-staff-inference-optimization--1aac4152.docx",
+ "output_status": "builder/2026-11-23/status/hyperbolic--member-of-technical-staff-inference-optimization--1aac4152.json",
+ "output_answers": "builder/2026-11-23/answers/hyperbolic--member-of-technical-staff-inference-optimization--1aac4152.json",
+ "output_cover_letter": "builder/2026-11-23/cover_letters/hyperbolic--member-of-technical-staff-inference-optimization--1aac4152.docx",
+ "job_link": "https://jobs.ashbyhq.com/hyperbolic/9fcd584f-ded7-4abf-ae3a-a740f0b9c782",
+ "apply_link": "https://jobs.ashbyhq.com/hyperbolic/9fcd584f-ded7-4abf-ae3a-a740f0b9c782/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Why do you want to join Hyperbolic?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status (e.g., H-1B, TN visa, etc.)?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] GitHub",
+  "[PROFILE, required] LinkedIn",
+  "[PROFILE, optional] Website"
+ ]
+}

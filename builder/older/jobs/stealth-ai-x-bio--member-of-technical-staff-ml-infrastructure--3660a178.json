@@ -1,0 +1,127 @@
+{
+ "job_id": "stealth-ai-x-bio--member-of-technical-staff-ml-infrastructure--3660a178",
+ "date_folder": "older",
+ "key": "ashby:824341b9-1a18-4620-80b0-05fa03a4b14f",
+ "company": "Stealth - AI x Bio",
+ "title": "Member of Technical Staff, ML Infrastructure",
+ "url": "https://jobs.ashbyhq.com/AI-bio/824341b9-1a18-4620-80b0-05fa03a4b14f",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "London or San Francisco"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "compilers",
+  "data pipelines",
+  "debugging",
+  "distributed training",
+  "docker",
+  "evaluation",
+  "gpu",
+  "inference optimization",
+  "kubernetes",
+  "llm",
+  "machine learning"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-05T18:11:31Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "THE OPPORTUNITY\n\nWe're a stealth startup in AI and bio, building infrastructure for data generation. The team is small and elite, the problems are hard, and the foundations are being laid right now. Youʼd help write them from the first line, with real ownership and a direct line to the founders.\n\n\n\n\nABOUT US\n\nAI for biology has a data problem. The data that matters most doesn't exist yet, so we're building the infrastructure to produce it, with quality and traceability built in from day one.\n\nWe're in stealth and heads-down on execution. We'll share more about what we're building once you've spoken with the team.\n\n\n\n\nTHE ROLE\n\nYou will build the infrastructure for post-training and reinforcement learning, so that the team can post-train models, benchmark them, and build and train agents. That covers training and post-training runs, inference serving for open and closed models, the systems that run agents through our RL environments, the evaluation harnesses, and the data pipelines that feed them. The stack is used by researchers and by AI agents alike, so it needs clear interfaces that both can use to launch, monitor and debug runs.\n\nYou will own each part of the stack end to end, from design and implementation through deployment, documentation and maintenance. You will set its engineering standards, including testing, observability and versioning, and find and remove bottlenecks across training, rollout generation, evaluation runs, data movement and GPU utilisation.\n\nOur data comes from our own experiments and continues to grow over time, so every training run and evaluation needs to be reproducible on each new version of the data and comparable with earlier runs. You will also improve the performance, scalability and reliability of the stack as the team and its workloads grow.\n\nYou will report into the intelligence team and work closely with the RL, evaluation and Bio ML researchers and engineers, as well as with the software team responsible for capturing experimental data.\n\n\n\n\nWHO YOU ARE\n\nYou have built and operated infrastructure that researchers relied on for training, serving or reinforcement learning. A background in biology is not required.\n\n\n\n\nMUST HAVE\n\n◆ Experience building infrastructure for LLM inference or RL training.\n\n◆ Systems fundamentals, and the ability to profile a slow or failing workload down to its cause.\n\n◆ Hands-on work with GPU clusters, distributed training, model serving or high-throughput inference, including scheduling, utilisation and cost.\n\n◆ Docker, Kubernetes, Ray or Terraform, and long-running jobs with retries, checkpointing and clear failure reporting.\n\n◆ Good judgement on technical trade-offs, such as when a quick prototype is enough and when a system needs to be hardened, simplified or rebuilt.\n\n◆ Clear writing and communication about system design, operational risk and engineering trade-offs.\n\n◆ Fluent Python and daily use of coding agents.\n\n\n\n\nNICE TO HAVE\n\n◆ Inference engines such as SGLang or vLLM, and RL training frameworks such as veRL, Miles or TRL.\n\n◆ Agent environment and evaluation frameworks such as Harbor.\n\n◆ Sandboxed execution for agents, such as Firecracker or gVisor.\n\n◆ Compilers, custom kernels or optimisation for specific GPU hardware.\n\n◆ Data versioning and lineage for ML datasets.\n\n◆ Experience building infrastructure for biological or other scientific data.\n\n\n\n\nHOW WE WORK\n\nThe role is based in London or San Francisco. We work in the open, write decisions down, and expect each person to own their area and make the calls inside it.\n\nEveryone gets 30 days of annual leave plus local public holidays. In the UK that comes with a pension with a 10% employer contribution and Bupa private health cover; in the US, a 401(k) with matching and health cover. We add to these as the team grows.\n\n\n\n\nOUR PROCESS\n\nFour stages: a screening call, a behavioural interview, an in-person technical session with the team on a real problem from our work, and references.\n\nIf you are not sure you fit, apply anyway.\n\nWe are an equal opportunity employer. We make hiring decisions on merit, scope-fit, and the\n\nstrength of the working relationship we expect to build with each hire. Applications welcome\n\nfrom candidates of any background.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/AI-bio/824341b9-1a18-4620-80b0-05fa03a4b14f/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Additional links (Website, research paper, etc.)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn profile",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you have the right to work in the United Kingdom?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now or will you in the future require sponsorship in the UK?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about this opportunity?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-11T14:34:29Z"
+ },
+ "output_resume": "builder/older/resumes/stealth-ai-x-bio--member-of-technical-staff-ml-infrastructure--3660a178.docx",
+ "output_status": "builder/older/status/stealth-ai-x-bio--member-of-technical-staff-ml-infrastructure--3660a178.json",
+ "output_answers": "builder/older/answers/stealth-ai-x-bio--member-of-technical-staff-ml-infrastructure--3660a178.json",
+ "output_cover_letter": "builder/older/cover_letters/stealth-ai-x-bio--member-of-technical-staff-ml-infrastructure--3660a178.docx",
+ "job_link": "https://jobs.ashbyhq.com/AI-bio/824341b9-1a18-4620-80b0-05fa03a4b14f",
+ "apply_link": "https://jobs.ashbyhq.com/AI-bio/824341b9-1a18-4620-80b0-05fa03a4b14f/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Additional links (Website, research paper, etc.)",
+  "[ANSWER, required] Do you have the right to work in the United Kingdom?",
+  "[ANSWER, required] Do you now or will you in the future require sponsorship in the UK?",
+  "[ANSWER, required] How did you hear about this opportunity?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn profile"
+ ]
+}

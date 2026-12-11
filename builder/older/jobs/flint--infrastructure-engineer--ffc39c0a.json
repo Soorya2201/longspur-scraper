@@ -1,0 +1,60 @@
+{
+ "job_id": "flint--infrastructure-engineer--ffc39c0a",
+ "date_folder": "older",
+ "key": "ashby:9347be1d-49bd-40bc-9308-acca85ee1117",
+ "company": "Flint",
+ "title": "Infrastructure Engineer",
+ "url": "https://jobs.ashbyhq.com/flint/9347be1d-49bd-40bc-9308-acca85ee1117",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 74,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "agents",
+  "aws",
+  "ci/cd",
+  "debugging",
+  "docker",
+  "gcp",
+  "git",
+  "information retrieval",
+  "kubernetes"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-06-01T19:17:10Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT FLINT\n\nFlint is the agentic platform that ships pages from your brand and ad campaigns. AI doesn't replace marketers. It removes the work that should never have been theirs: building a one-off landing page for every keyword, every campaign change, every A/B test, then waiting on design and engineering to do it. Today we deliver on-brand pages on your own domain in minutes, with no rebuilds and no engineers. We're backed by Accel, Sheryl Sandberg (former Meta COO)'s venture fund SBVP, and Neo.\n\n \n\n\nTHE VISION\n\nSandberg instantly understood Flint's vision. \"I was sharing how it took (me) five teams three months to build one A/B test just to increase conversion by 10% on our Google ad,\" Lim said. \"And then she stopped me, [and] said, 'Michelle, it was 140 people at Meta who had to do this'.\" — TechCrunch\n\nImagine a website that builds new pages, tests creative, and optimizes performance in response to real-world signals: competitive shifts, user behavior, trending search queries, the way an autonomous vehicle responds to road conditions and traffic. The marketer still owns the work that compounds and the work that requires taste: strategy, audience, creative direction, brand judgment. Flint takes the manual production off their plate so they get those hours back.\n\n \n\n\nTHE TEAM\n\n\"One of the most talent-dense AI startups... each member of the early Flint team has a track record, and as a team, they perform like athletes. Amazing to watch.\" - Dan Levine, Accel\n\nFlint is led by co-founders Michelle Lim https://www.linkedin.com/in/michlimlim/, Engineer #1 turned Head of Growth and Product at Warp, and Max Levenson https://www.linkedin.com/in/max-levenson-a6102199/, engineering leadership at autonomous vehicle startup Nuro, then Engineer #2 at Vooma (YCS23).\n\nEvery single member of the Flint team has been a founding engineer / founder. Early stage best practices are in our team's DNA. Because of that, our team knows how to catalyze hockey stick growth, but just as critically, how to navigate it sustainably to create $XB valued companies. After all, we've done it before. We are alums of Netflix, Scale, and Shepherd (YC W21), and work together in-person in San Francisco's Financial District.\n\n \n\n\nTHE PRODUCT\n\nCompanies have used Flint to hit goals like…\n\n - Ranking #1 on AI answer engines like ChatGPT, Perplexity and Google AI Overview\n\n - Lifting ad conversion rates\n\n - Generating hundreds of thousands of dollars in pipeline revenue\n\n \n\n\nTHE ROLE\n\nFlint runs background agents that make changes to real codebases and serves AI-generated pages at scale. That creates an infra problem most companies don't have: many agents editing code in parallel, and you have to coordinate, merge, and ship their work without it turning into chaos.\n\nYou'll own the systems that power all of it: cloud architecture, CI/CD, deployments, observability, and security. It's a 0-to-1 role: you'll inherit a scrappy setup and make it production-grade.\n\nRecent work in this role: synchronizing and merging the git output of parallel background agents, building observability for agentic workloads, and hardening deployment pipelines.\n\n\n\n\n\nWHAT YOU'LL OWN\n\n - The concurrency and coordination problems of running many background agents in parallel, the core hard problem of this role.\n\n - Cloud infrastructure end-to-end: architecture, provisioning, CI/CD, deployments.\n\n - Cutting latency and cost as we scale, without trading off reliability.\n\n - Observability and incident response, so we know when things break before users do.\n\n - Security across the stack and deployment pipelines.\n\n - Making it easy for product engineers to deploy confidently and debug fast.\n\n\n\n\nYOU'RE A FIT IF\n\n - You've scaled a product through real user growth and know what breaks, and when.\n\n - You're strong with cloud (AWS or GCP), containers (Docker/Kubernetes), and IaC (Terraform or Pulumi).\n\n - You think in systems, performance, reliability, and cost trade-offs come naturally.\n\n - You can drop into infra you didn't build and make it better without a runbook.\n\n\n\n\nBONUS\n\n - You've been through a startup growth phase.\n\n - Security depth: SOC 2, threat modeling, or pen testing.\n\n - You've built self-service tooling that product engineers actually used.\n\n \n\n\nFLINT IN THE PRESS\n\n - TechCrunch https://techcrunch.com/2025/10/14/sheryl-sandberg-backed-flint-wants-to-use-ai-to-autonomously-build-and-update-websites/ - Oct 2025\n\n - Business Insider https://www.linkedin.com/posts/michlimlim_talked-to-business-insider-about-my-journey-activity-7391519642181193728-YpNL?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB-lEvQBDMC4WORPKPe-emksA3DMuDZNghg - Nov 2025\n\n - Pragmatic Engineer podcast https://www.linkedin.com/posts/gergelyorosz_what-is-it-like-to-be-a-founding-engineer-activity-7402081224443457537-1_tA?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB-lEvQBDMC4WORPKPe-emksA3DMuDZNghg - Dec 2025\n\n - CNBC https://www.youtube.com/watch?v=h84aSoFawQE&t=1259s - Dec 2025\n\n - Follow us on Linkedin https://www.linkedin.com/company/tryflintai and X https://x.com/tryflint/?utm_source=JD\n\n \n\n\nWHAT WE OFFER\n\n🌆 Skyscraper office in the Financial District by Montgomery BART\n\n💺 A crazy upside-down battlestation - tour virtually here https://www.linkedin.com/posts/michlimlim_some-people-donate-espresso-machines-to-the-activity-7381720109918113792-_OVS?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB-lEvQBDMC4WORPKPe-emksA3DMuDZNghg\n\n🌿 20 PTO days a year and full health benefits\n\n🍽 Lunch and a fully stocked snack bar at the office, incl. Cometeer coffee pods\n\n🦮 Dog friendly\n\n🤝 Competitive salary + equity [we stand by care for our employees https://www.linkedin.com/posts/michlimlim_my-buddy-prem-nair-was-engineer-2-at-windsurf-activity-7355686617514188800-FihO/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB-lEvQBDMC4WORPKPe-emksA3DMuDZNghg]\n\n✨ More benefits coming very soon.\n\n \n\n\nOUR CULTURE\n\nWe are an intensely creative team. After work, we are (avid) readers, photographers, acapella singers, film critics (who don't hold back), bakers, yoga teachers, interior designers, and more.\n\nCatch us in action at our launch party https://www.linkedin.com/posts/michlimlim_behind-every-startup-launch-is-a-community-activity-7384241772484308993-ouxc?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB-lEvQBDMC4WORPKPe-emksA3DMuDZNghg, rock climbing https://www.linkedin.com/posts/michlimlim_were-getting-ready-to-climb-out-of-stealth-activity-7381038576362336256-uGLQ?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB-lEvQBDMC4WORPKPe-emksA3DMuDZNghg, celebrating birthdays https://www.linkedin.com/posts/michlimlim_this-week-we-had-double-the-reason-to-celebrate-activity-7370907845892022274-FZuU?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB-lEvQBDMC4WORPKPe-emksA3DMuDZNghg, hosting trivia nights https://www.linkedin.com/posts/michlimlim_another-successful-trivia-night-in-the-books-activity-7364693624766222336-wrPL?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB-lEvQBDMC4WORPKPe-emksA3DMuDZNghg, going for pilates https://www.linkedin.com/posts/michlimlim_building-a-company-is-basically-like-pilates-activity-7363985277901578244-qlf0?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB-lEvQBDMC4WORPKPe-emksA3DMuDZNghg and more.",
+ "application": {
+  "status": "pending",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "application form not fetched yet"
+ },
+ "output_resume": "builder/older/resumes/flint--infrastructure-engineer--ffc39c0a.docx",
+ "output_status": "builder/older/status/flint--infrastructure-engineer--ffc39c0a.json",
+ "output_answers": "builder/older/answers/flint--infrastructure-engineer--ffc39c0a.json",
+ "output_cover_letter": "builder/older/cover_letters/flint--infrastructure-engineer--ffc39c0a.docx",
+ "job_link": "https://jobs.ashbyhq.com/flint/9347be1d-49bd-40bc-9308-acca85ee1117",
+ "apply_link": "https://jobs.ashbyhq.com/flint/9347be1d-49bd-40bc-9308-acca85ee1117",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not fetched yet; it will appear after the next scan."
+ ]
+}

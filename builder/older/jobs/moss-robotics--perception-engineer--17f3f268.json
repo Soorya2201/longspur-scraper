@@ -1,0 +1,115 @@
+{
+ "job_id": "moss-robotics--perception-engineer--17f3f268",
+ "date_folder": "older",
+ "key": "ashby:0634cf5e-f7f8-4389-af83-06108136d474",
+ "company": "moss robotics",
+ "title": "Perception Engineer",
+ "url": "https://jobs.ashbyhq.com/mossrobotics/0634cf5e-f7f8-4389-af83-06108136d474",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 69,
+ "priority_company": false,
+ "locations": [
+  "san francisco (dogpatch)",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "algorithms",
+  "c++",
+  "docker",
+  "evaluation",
+  "machine learning",
+  "mlops",
+  "perception",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-07T01:33:03Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT US\n\nAt moss.inc http://moss.inc, we are making the physical world searchable. Our sensor kits mount to vehicles our customers already drive, and turn every drive into a measured 3D record of their site, across agriculture, construction, and energy. Our AI models then parse through those 3D maps and decipher important information for each of our customers. We started with tree farms, where a single field holds millions of plants no human has ever fully inventoried. 🌲🤯🌳\n\nWe're a small team of practical engineers with a long-term vision. We focus on real, messy, on-the-ground problems today, while working toward a future where AI agents understand the physical world.\n\nIf our mission aligns with how you work and think, we'd love to learn more about you.\n\n\nTHE ROLE\n\nJoin us as a key founding engineer. We’re a small, fast-moving team of 7, developing novel perception systems and algorithms to interpret the physical world in challenging, real-world environments.\n\nYou will own the development and deployment of our 3D perception pipeline. This involves developing novel algorithms and multi-modal models (LiDAR, Camera, GPS & Environmental Data) for understanding farms and enabling autonomous robot operations.\n\nWe move quickly, solve hard problems, and are excited by the reactions we receive from our customers.\n\nWe're looking for both full time (in-person) roles and intern candidates for co-ops, summer, and/or part-time.\n\n\nMINIMUM REQUIREMENTS\n\n - Impressive real-world projects beyond the classroom (robotics, perception, mapping, autonomy, etc.)\n\n - Hands-on experience with 3D sensor data (LiDAR, radar, depth cameras)\n\n - Strong C++ (templates, smart pointers, STL containers, algorithms)\n\n - Experience training ML models on custom datasets (data curation, labeling, training/eval loops)\n\n - Experience with object detection, semantic segmentation, and/or classical CV / point-cloud methods (e.g., clustering, registration, tracking)\n\n\nWHAT YOU'LL DO\n\n - Own the full lifecycle of our 3D perception pipeline (research, prototype, production, deployment, iteration)\n\n - Build multimodal models and pipelines that fuse LiDAR, cameras, GPS and metadata for 3D detection and analysis\n\n - Design robust algorithms for outdoor environments (harsh shadows, lighting shifts, motion blur, dust, severe occlusions)\n\n - Help build and maintain ML infrastructure for automated labeling, dataset management, training, and evaluation\n\n - Optimize and deploy models for real-time performance on edge hardware (latency, throughput, memory)\n\n - Explore new approaches like vision-language-action (VLA) models, imitation learning, and autonomy-oriented perception for robot tasks",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/mossrobotics/0634cf5e-f7f8-4389-af83-06108136d474/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone number",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "We'd love to see your project portfolio. Please share a link",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Or upload your portfolio file here",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-11T14:34:26Z"
+ },
+ "output_resume": "builder/older/resumes/moss-robotics--perception-engineer--17f3f268.docx",
+ "output_status": "builder/older/status/moss-robotics--perception-engineer--17f3f268.json",
+ "output_answers": "builder/older/answers/moss-robotics--perception-engineer--17f3f268.json",
+ "output_cover_letter": "builder/older/cover_letters/moss-robotics--perception-engineer--17f3f268.docx",
+ "job_link": "https://jobs.ashbyhq.com/mossrobotics/0634cf5e-f7f8-4389-af83-06108136d474",
+ "apply_link": "https://jobs.ashbyhq.com/mossrobotics/0634cf5e-f7f8-4389-af83-06108136d474/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] We'd love to see your project portfolio. Please share a link",
+  "[ANSWER, optional] Or upload your portfolio file here",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn URL",
+  "[PROFILE, optional] Phone number"
+ ]
+}

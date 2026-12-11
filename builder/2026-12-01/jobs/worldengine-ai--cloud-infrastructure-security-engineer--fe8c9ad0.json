@@ -1,0 +1,80 @@
+{
+ "job_id": "worldengine-ai--cloud-infrastructure-security-engineer--fe8c9ad0",
+ "date_folder": "2026-12-01",
+ "key": "ashby:79d738c7-8e44-4a42-a461-221b1f2a0f7c",
+ "company": "WorldEngine AI",
+ "title": "Cloud Infrastructure & Security Engineer",
+ "url": "https://jobs.ashbyhq.com/worldengine/79d738c7-8e44-4a42-a461-221b1f2a0f7c",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "SF Bay Area",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "ci/cd",
+  "docker",
+  "gcp",
+  "networking",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-01T08:01:04Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "You’ll own the cloud environments, access controls, cost, monitoring and security that every engineering team depends on. Your work spans the path from provisioning a new service and granting its identity the right permissions to rolling it out safely and recovering it if a release fails. In a small team, you’ll also take on network, IT and operations work across our offices and collection sites.\n\n\nWHAT YOU’LL DO\n\n 1. Manage cloud accounts, networks and clusters with infrastructure as code. Isolate development and production environments. Allocate costs by team and project, set budgets and help engineers trace unexpected bills to specific resources or transfers.\n\n 2. Manage identity and access for engineers, services and automation. Implement single sign-on, short-lived credentials and secret rotation, and keep access grants and production changes auditable for security and compliance reviews.\n\n 3. Build the security baseline: vulnerability scanning for dependencies, images and infrastructure changes in CI, artifact provenance, and controls on sensitive datasets. Give each service owner enough detail to reproduce and fix a finding.\n\n 4. Build shared monitoring and alerts, maintain CI/CD pipelines and release templates, and exercise recovery procedures. Work with service owners to restore service after release or cross-region network failures and address the underlying cause.\n\n 5. Support network, IT and day-to-day operations, such as office and site networking, device and account provisioning, and the runbooks that keep them reliable.\n\n\nWHAT YOU’LL BRING\n\n - Hands-on production ownership across cloud infrastructure, access management, monitoring and security controls. You can describe a change you helped design, roll out and operate.\n\n - Experience running AWS, GCP or a comparable cloud with infrastructure as code, containers and CI/CD. You can investigate a failure across networking, identity and application releases.\n\n - Practical experience with least privilege, secrets, environment isolation, audit logs and cloud cost management. You can prioritize vulnerabilities based on exposure and impact on a running service.\n\n - Willingness to handle networking, IT and operations work alongside cloud engineering.\n\nHelpful experience includes multi-cloud or hybrid deployments, sensitive dataset access controls, disaster recovery exercises, or project-level cloud cost allocation.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/worldengine/79d738c7-8e44-4a42-a461-221b1f2a0f7c/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-11T14:34:10Z"
+ },
+ "output_resume": "builder/2026-12-01/resumes/worldengine-ai--cloud-infrastructure-security-engineer--fe8c9ad0.docx",
+ "output_status": "builder/2026-12-01/status/worldengine-ai--cloud-infrastructure-security-engineer--fe8c9ad0.json",
+ "output_answers": "builder/2026-12-01/answers/worldengine-ai--cloud-infrastructure-security-engineer--fe8c9ad0.json",
+ "output_cover_letter": "builder/2026-12-01/cover_letters/worldengine-ai--cloud-infrastructure-security-engineer--fe8c9ad0.docx",
+ "job_link": "https://jobs.ashbyhq.com/worldengine/79d738c7-8e44-4a42-a461-221b1f2a0f7c",
+ "apply_link": "https://jobs.ashbyhq.com/worldengine/79d738c7-8e44-4a42-a461-221b1f2a0f7c/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

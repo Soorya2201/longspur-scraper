@@ -1,0 +1,152 @@
+{
+ "job_id": "inferact--member-of-technical-staff-production-site-reliabil--9c6303c1",
+ "date_folder": "older",
+ "key": "ashby:ad992ead-2a9a-4694-8fca-0504354548cd",
+ "company": "Inferact",
+ "title": "Member of Technical Staff, Production Site Reliability Engineer",
+ "url": "https://jobs.ashbyhq.com/inferact/ad992ead-2a9a-4694-8fca-0504354548cd",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "bash",
+  "debugging",
+  "distributed systems",
+  "docker",
+  "gpu",
+  "inference optimization",
+  "kubernetes",
+  "linux",
+  "machine learning",
+  "mlops",
+  "networking",
+  "python"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [],
+ "salary": "$200K – $400K • Offers Equity",
+ "posted_at": "2026-09-22T22:58:23Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "Overview\n\nInferact's mission is to grow vLLM as the world's AI inference engine and accelerate AI progress by making inference cheaper and faster. Founded by the creators and core maintainers of vLLM, we sit at the intersection of models and hardware, a position that took years to build.\n\nAbout the Role\n\nWe're looking for a Site Reliability Engineer to make Inferact's vLLM-powered inference services dependable in production. You'll work alongside the engineers building the platform, bringing a reliability perspective to how systems are designed, shipped, and operated. This is a hands-on engineering role for someone who thinks about failure before launch, simplifies operations, and writes software that makes reliable inference possible at scale.\n\nYou'll help own reliability across the production lifecycle, from release safety and observability to incident response and recovery. You'll define SLOs around availability, latency, and successful inference requests; build monitoring that helps engineers pinpoint failures; and automate recurring operational work. When incidents occur, you'll drive mitigation, coordinate escalation, and lead post-mortems that result in concrete prevention work. You'll also partner with engineering on capacity planning and operational readiness so the platform can grow without becoming harder to operate.\n\n \n\nSkills and Qualifications\n\nMinimum qualifications:\n\n - Bachelor's degree or equivalent experience in computer science, engineering, systems, infrastructure, or similar.\n\n - Hands-on experience building or operating production distributed systems, cloud infrastructure, or services where reliability has meaningful user or business impact.\n\n - Strong programming or scripting ability in Python, Go, Bash, or similar, with experience building tools and automation that solve operational problems.\n\n - Experience responding to significant production incidents, including mitigation, root cause analysis, escalation, and following corrective actions through to completion.\n\n - Practical understanding of service-level objectives (SLOs), service-level indicators (SLIs), error budgets, and alerting that distinguishes user-impacting failures from noise.\n\n - Strong Linux, networking, and systems debugging fundamentals, with the ability to investigate failures across application and infrastructure boundaries.\n\n - Clear communication, sound judgment under pressure, and the ability to work with engineering teams to identify failure modes and make systems simpler to operate.\n\nPreferred qualifications:\n\n - Experience supporting AI inference, model serving, ML infrastructure, GPU workloads, or other latency-sensitive, high-throughput services.\n\n - Experience deploying, operating, and debugging Kubernetes-based services, with familiarity with Docker, Terraform, or comparable infrastructure tooling.\n\n - Experience building observability with metrics, logs, traces, dashboards, and actionable alerts across distributed systems.\n\n - Experience improving deployment safety and recovery through automation, testing, release gates, and rollback procedures.\n\n - Experience with resource scheduling, capacity planning, or workload isolation in multi-tenant cloud or GPU environments.\n\nBonus points if you have:\n\n - Owned reliability for an inference service or other mission-critical platform through a period of significant growth.\n\n - Built automation that measurably reduced operational toil, improved recovery time, or prevented repeat incidents.\n\n - Established practical SLOs, post-mortem processes, or production-readiness reviews that helped engineering teams ship with greater confidence.\n\n \n\nLogistics\n\n - Location: This role is based in San Francisco, California. Will consider remote in the US for exceptional candidates.\n\n - Compensation: Depending on background, skills, and experience, the expected annual salary range for this position is $200,000 - $400,000 USD + equity.\n\n - Visa sponsorship: We sponsor visas on a case-by-case basis.\n\n - Benefits: We offers generous health, dental, and vision benefits as well as 401(k) company match.\n\n \n\nInferact, Inc. is an E-Verify company, and you may review the Notice of E-Verify Participation https://drive.google.com/file/d/1TWSDK2aZycxydMvPle230QSwuQtuNIyM/view?usp=sharing and the Right to Work posters in English and Spanish https://drive.google.com/file/d/1WxUM6hcXhb3CuJ_nWgnMmHF99XsuT9sI/view?usp=sharing.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/inferact/ad992ead-2a9a-4694-8fca-0504354548cd/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub Handle",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please share a link to a personal project, open-source contribution, or technical blog post that you're most proud of or find most relevant to this role.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This is an on-site role based in San Francisco. If you're not already local, would you be open to relocating?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Describe a production service where you personally helped define or operate SLOs and error budgets. How did you choose the SLI, how did you set the target, and tell us about a time the error budget changed a real engineering or release decision.",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Walk us through the most serious production incident you personally helped lead. What was the impact, how did you coordinate mitigation and escalation, how did you find root cause, and what changed afterward to prevent recurrence?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about something significant you built, fixed, or changed that nobody asked you to. What made you decide it was worth doing, how did you get it shipped, and what happened as a result?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-11T14:35:46Z"
+ },
+ "output_resume": "builder/older/resumes/inferact--member-of-technical-staff-production-site-reliabil--9c6303c1.docx",
+ "output_status": "builder/older/status/inferact--member-of-technical-staff-production-site-reliabil--9c6303c1.json",
+ "output_answers": "builder/older/answers/inferact--member-of-technical-staff-production-site-reliabil--9c6303c1.json",
+ "output_cover_letter": "builder/older/cover_letters/inferact--member-of-technical-staff-production-site-reliabil--9c6303c1.docx",
+ "job_link": "https://jobs.ashbyhq.com/inferact/ad992ead-2a9a-4694-8fca-0504354548cd",
+ "apply_link": "https://jobs.ashbyhq.com/inferact/ad992ead-2a9a-4694-8fca-0504354548cd/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Please share a link to a personal project, open-source contribution, or technical blog post that you're most proud of or find most relevant to this role.",
+  "[ANSWER, required] This is an on-site role based in San Francisco. If you're not already local, would you be open to relocating?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, optional] Describe a production service where you personally helped define or operate SLOs and error budgets. How did you choose the SLI, how did you set the target, and tell us about a time the error budget changed a real engineering or release decision.",
+  "[ANSWER, optional] Walk us through the most serious production incident you personally helped lead. What was the impact, how did you coordinate mitigation and escalation, how did you find root cause, and what changed afterward to prevent recurrence?",
+  "[ANSWER, optional] Tell us about something significant you built, fixed, or changed that nobody asked you to. What made you decide it was worth doing, how did you get it shipped, and what happened as a result?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] GitHub Handle",
+  "[PROFILE, required] Resume"
+ ]
+}

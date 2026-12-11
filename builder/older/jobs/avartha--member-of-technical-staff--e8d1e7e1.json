@@ -1,0 +1,169 @@
+{
+ "job_id": "avartha--member-of-technical-staff--e8d1e7e1",
+ "date_folder": "older",
+ "key": "ashby:0ad27d6a-52b4-4091-885b-788234de05d0",
+ "company": "Avartha",
+ "title": "Member of Technical Staff",
+ "url": "https://jobs.ashbyhq.com/avartha/0ad27d6a-52b4-4091-885b-788234de05d0",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 80,
+ "priority_company": false,
+ "locations": [
+  "SF Bay Area",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "distributed systems",
+  "gpu",
+  "networking"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-22T23:50:38Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "The capabilities of a real-time application are bounded by the models that fit inside its latency budget. For voice and other live workloads, that usually means trading intelligence for response time. We're building Avartha to serve frontier models within real-time latency budgets and unlock a new class of applications that are both intelligent and real-time.\n\n\n\nWe spun out of the Systems for AI Lab at Georgia Tech, where our research on scheduling and parallelism, published at OSDI, MLSys and EuroSys, helped shape the modern inference serving stack. Now we're co-designing the whole system, from fleet management to the inference engine and agent harness, with the ambition of operating every GPU across every region as one coordinated inference system.\n\n\n\nWe're a small, in-person team in the SF Bay Area. We're hiring across a range of engineering and research roles, including inference engines, GPU kernels, distributed systems and scheduling, fleet infrastructure, speech, real-time networking, and agents. If this is the kind of work that excites you, apply here and we'll reach out if there's a strong fit for your background and experience.\n\n\n\nAvartha is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, color, disability, gender identity or expression, marital status, national origin, protected veteran status, race, religion, pregnancy, sexual orientation, or any other characteristic protected by applicable law. Avartha provides reasonable accommodations for qualified individuals with disabilities during the job application process. If you need an accommodation, please let our team know.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/avartha/0ad27d6a-52b4-4091-885b-788234de05d0/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now, or in the future, require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work in person from our office in the SF Bay Area?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Experience",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub (optional)",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Personal website (optional)",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Other links (Google Scholar, publications, etc.)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which areas do you have expertise in?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Inference engines and serving systems",
+     "GPU kernels and performance engineering",
+     "Distributed systems and scheduling",
+     "Cluster and GPU fleet infrastructure",
+     "Speech recognition and synthesis (ASR, TTS)",
+     "Real-time networking (WebRTC, telephony)",
+     "Agents and tool use",
+     "Post-training and evaluation",
+     "Frontend and product engineering",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you selected Other, what areas do you have expertise in?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-11T14:35:01Z"
+ },
+ "output_resume": "builder/older/resumes/avartha--member-of-technical-staff--e8d1e7e1.docx",
+ "output_status": "builder/older/status/avartha--member-of-technical-staff--e8d1e7e1.json",
+ "output_answers": "builder/older/answers/avartha--member-of-technical-staff--e8d1e7e1.json",
+ "output_cover_letter": "builder/older/cover_letters/avartha--member-of-technical-staff--e8d1e7e1.docx",
+ "job_link": "https://jobs.ashbyhq.com/avartha/0ad27d6a-52b4-4091-885b-788234de05d0",
+ "apply_link": "https://jobs.ashbyhq.com/avartha/0ad27d6a-52b4-4091-885b-788234de05d0/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Will you now, or in the future, require sponsorship for employment visa status in the United States?",
+  "[ANSWER, required] Are you able to work in person from our office in the SF Bay Area?",
+  "[ANSWER, required] Experience",
+  "[ANSWER, optional] Other links (Google Scholar, publications, etc.)",
+  "[ANSWER, required] Which areas do you have expertise in?  (options: Inference engines and serving systems | GPU kernels and performance engineering | Distributed systems and scheduling | Cluster and GPU fleet infrastructure | Speech recognition and synthesis (ASR, TTS) | Real-time networking (WebRTC, telephony) | Agents and tool use | Post-training and evaluation | Frontend and product engineering | Other)",
+  "[ANSWER, optional] If you selected Other, what areas do you have expertise in?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, optional] GitHub (optional)",
+  "[PROFILE, optional] Personal website (optional)"
+ ]
+}

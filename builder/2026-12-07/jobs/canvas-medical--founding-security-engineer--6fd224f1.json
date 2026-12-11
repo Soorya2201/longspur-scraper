@@ -1,0 +1,84 @@
+{
+ "job_id": "canvas-medical--founding-security-engineer--6fd224f1",
+ "date_folder": "2026-12-07",
+ "key": "ashby:f934a23d-b953-4f71-b70d-744fe6671d34",
+ "company": "Canvas Medical",
+ "title": "Founding Security Engineer",
+ "url": "https://jobs.ashbyhq.com/canvas-medical/f934a23d-b953-4f71-b70d-744fe6671d34",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, California",
+  "Fully Remote"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "databases",
+  "django",
+  "docker",
+  "information retrieval",
+  "llm",
+  "python",
+  "rest apis",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$200K – $250K",
+ "posted_at": "2026-12-08T01:00:25Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT CANVAS MEDICAL\n\nCanvas Medical is the programmable EMR. Healthcare companies build their own product on top of Canvas, which gives them a Python plugin SDK, a FHIR API, and a complete clinical data model, and every customer runs on a dedicated instance. We were founded in 2015, we serve roughly 100 customers spanning virtual care, specialty groups, and at-risk primary care, and we have raised $51.3M to date. Canvas was named Best in KLAS 2026 for Specialty EMR and is ONC certified.\n\nOur customers are digital health and consumer health companies. Several of them run security programs built for organizations many times our size, and they review us accordingly. We are a team of 26 people, 7 of them in engineering, so this role sits close to the work and close to the customer.\n\n\n\n\nABOUT THE ROLE\n\nReports to: Beau Gunderson, Chief Engineering Officer\n\nTeam: Platform / Engineering\n\nDirect reports: None at hire\n\nLocation: Remote within the United States, with occasional travel to our San Francisco office for team events and customer sites\n\nCompensation: $200K-$250K base, plus equity\n\n\n\nFor a company our size, the security and compliance program is already well developed. We run a HITRUST validated assessment, hold Drummond/ONC certification, run a monthly security and compliance review backed by documented evidence, and isolate every customer on their own instance.\n\nWhat we do not have is a single owner. The Chief Engineering Officer carries the program today alongside running engineering, and when a customer's security team wants a vendor review, they talk to him because he is the person holding the whole picture. Demand for those reviews has grown with the size of our customers. We want a program customers can inspect for themselves, and we want it run by someone with full attention.\n\nThis is a hands-on individual contributor role. You will write the detection rules, review the pull requests, and build the threat models yourself. As Canvas grows, the role can grow into leading a security team.\n\nSecurity is also changing. AI tooling is lowering the cost of attacking any software, and we ship AI ourselves.\n\n\n\n\nWHAT YOU'LL OWN\n\n\nTHE COMPLIANCE PROGRAM\n\nHITRUST is yours end to end, including scoping, evidence, the assessor relationship, and the annual cycle. We have completed three full r2 assessments, so the work at this stage is mostly evidence gathering and most of that is automated. Drummond/ONC certification is yours as well. You inherit a documented evidence repository and the monthly review, and your job is to make it better and to make it cost the engineering team less.\n\n\nCUSTOMER SECURITY CONVERSATIONS\n\nYou are the person a customer's CISO or security engineer talks to. That covers vendor security reviews, questionnaires, architecture walkthroughs, incident and vulnerability disclosure, and the security terms inside a BAA. When a customer commissions a penetration test of their instance, you scope it with their firm, test us yourself before they start, and see their findings through to fixes. Some of these are hard conversations with customers who have far more security resources than we do and who will push on real questions. We want someone who enjoys that.\n\n\n\n\nCANVAS' SECURITY POSTURE\n\nYou own threat modeling for a multi-tenant EMR whose customers run their own sandboxed code inside it. That includes how our services and customer instances authenticate to each other (for example, giving each caller its own cloud identity so that one leaked credential can be revoked without touching the rest), keeping what we expose to the internet small, vulnerability management and the pentest cycle, and application and cloud security review alongside our Head of Infrastructure. You also own how secure development works here: you review changes that touch authentication, where PHI goes, or what we expose to the internet, and you maintain the security guidance in the shared Claude Code context that every engineer's coding tools load, so the rules show up while the code is being written.\n\n\n\n\nDETECTION AND RESPONSE\n\nEvery customer instance sends its audit events to our Elastic SIEM, and we test each detection rule against real attack traffic before it goes live. An AI agent investigates each alert as it fires and pages through incident.io http://incident.io when it isn't benign. You own the rules and incident response, from the first page through breach-risk assessment with the Privacy Officer and any customer notification. On-call is a rotation you share with engineering.\n\n\n\n\nAI AND SECURITY\n\nThis runs in two directions. On defense, we use AI on our own side: we scan our codebases with Claude Security, and our detection rules look for the automated sweeps that AI-driven attackers run across many instances at once. The other direction is the AI we ship, including agents with production access across many customer instances and LLM-driven clinical tooling. That raises questions with few settled answers: how much each agent should be able to reach, what happens when a ticket or message it reads carries instructions, and how its actions show up in the audit trail. You own both halves, working with our Applied AI Engineering team.\n\n\n\n\nTHE SECURITY OFFICER DESIGNATION\n\nYou take the formal HIPAA Security Officer role. Privacy Officer stays with the Chief Engineering Officer, and you partner with him on anything that spans both.\n\n\n\n\nYOUR FIRST 90 DAYS\n\n - Sit in on customer security reviews with the Chief Engineering Officer, then take the lead on them as you get your footing. The goal is that customers are talking to you by the end of the quarter.\n\n - Join the on-call rotation, and go through our detection rules and the alerts they have raised so far, so you can decide which to keep, which to tune, and what is missing.\n\n - Deliver a threat model for the plugin runtime and the per-instance isolation boundary, with a ranked list of what to strengthen first. We expect the ranking to be opinionated and to account for what engineering can absorb.\n\n - Give us your own read on the program, covering where it is strong, where it needs investment, and what closing each gap actually takes in engineering time and dollars.\n   \n   \n\n\nWHAT WE'RE LOOKING FOR\n\nTwo things matter most: our engineers act on your findings, and our customers' security teams trust what you tell them. The compliance program and the detection pipeline are already running, and you can learn them on the job from the person who built them. We expect depth in some of the areas below, not all of them.\n\n - You are credible in a room with senior engineers. You read code, you will have opinions about our stack (Python, Django, Postgres, Docker, Aptible/AWS), and your findings arrive with a fix a developer can act on.\n\n - You have been the customer-facing security voice for a vendor. You can hold a two-hour review with a large customer's security team, concede a real gap without losing the room, and follow up in writing that stands up later.\n\n - You have owned vulnerability management and pentest cycles, including the remediation arguments that follow them. Getting the finding is the easy half.\n\n - You have worked inside a security and compliance program where the auditors and the customers were both real, and where \"we'll get to it\" was not an acceptable answer. HITRUST, HIPAA, SOC 2, or ONC experience all count.\n\n - You are already thinking about how AI changes both sides of security. The track record here barely exists for anyone yet, so we want to hear how you think about it.\n\n - You are comfortable being the whole function. There is nobody to delegate to at hire, but security and privacy get willing help from across the company.\n   \n   \n\n\nBONUS\n\n - Healthcare or health-tech platform experience, especially PHI at multi-tenant scale.\n\n - Experience securing an extensibility surface such as a plugin system, a partner API, or customer-supplied code.\n\n - You have written the policies as well as enforced them.\n\n - You have been the security counterpart to a company much larger than yours and know how to earn credibility across that gap.\n\n - You have led an incident from the first page through the written account the customer receives, including working out from logs what an attacker actually reached and taking that into a HIPAA breach-risk assessment.\n   \n   \n\n\nTHE DISPOSITION WE'RE HIRING FOR\n\nThe program exists to make Canvas safer and to let our customers verify that for themselves. If your instinct on finding a gap is to fix it and then document the fixed state, you will fit here, and if it is to open a risk acceptance, you will not.\n\nYou will have the Chief Engineering Officer's air cover and a direct line to the CEO for anything that needs it.\n\nBecause we are a distributed team, strong written communication matters a great deal to us.\n\n\n\n\nHOW WE HIRE\n\nThe main technical interview is a paired threat-modeling session: you and an engineer work through part of our plugin sandbox together, the way you would on the job.\n\n\n\n\nEMPLOYEE BENEFITS\n\n - Competitive salary and equity package\n\n - Health insurance, including an option with 100% family coverage\n\n - 401k\n\n - Paid maternity and paternity leave (12 weeks)\n\n - Flexible/unlimited PTO\n\n - Home office stipend\n\nResearch shows that women and other minority groups might avoid applying if they don't meet 100% of the qualifications. We encourage you to apply even if you don't meet everything listed in the job posting.\n\nCanvas Medical provides equal employment opportunities to all employees and applicants for employment without regard to race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/canvas-medical/f934a23d-b953-4f71-b70d-744fe6671d34/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-11T14:34:03Z"
+ },
+ "output_resume": "builder/2026-12-07/resumes/canvas-medical--founding-security-engineer--6fd224f1.docx",
+ "output_status": "builder/2026-12-07/status/canvas-medical--founding-security-engineer--6fd224f1.json",
+ "output_answers": "builder/2026-12-07/answers/canvas-medical--founding-security-engineer--6fd224f1.json",
+ "output_cover_letter": "builder/2026-12-07/cover_letters/canvas-medical--founding-security-engineer--6fd224f1.docx",
+ "job_link": "https://jobs.ashbyhq.com/canvas-medical/f934a23d-b953-4f71-b70d-744fe6671d34",
+ "apply_link": "https://jobs.ashbyhq.com/canvas-medical/f934a23d-b953-4f71-b70d-744fe6671d34/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "job_id": "kernel--security-software-engineer--51bc46ca",
+ "date_folder": "2026-11-19",
+ "key": "ashby:c6af4d7f-7df9-4eec-afe4-fa2639534bf2",
+ "company": "Kernel",
+ "title": "Security Software Engineer",
+ "url": "https://jobs.ashbyhq.com/usekernel/c6af4d7f-7df9-4eec-afe4-fa2639534bf2",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California",
+  "New York",
+  "Seattle",
+  "Cincinnati"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "debugging",
+  "docker",
+  "gcp",
+  "rest apis",
+  "security",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$175K – $250K • Offers Equity",
+ "posted_at": "2026-11-19T17:25:27Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT KERNEL\n\nKERNEL is infrastructure for AI agents to use the internet. Agents buy things, run back-office operations and test apps on KERNEL cloud browsers designed for performance, reliability and scale, with identity, observability and payments built in. KERNEL works with any agent harness or model and is trusted by Town, Middesk, Framer, Vercel and more than 20,000 teams. Founded in 2025, we recently raised a $60M Series B led by Lightspeed, bringing our total funding to $82M from top investors including Accel and Y Combinator.\n\nOur vision is to be the Internet runtime for agents. Agent traffic now outpaces human traffic. The web needs new rails for access, identity, and trust and we’re building them.\n\n\n\n\nABOUT THE ROLE\n\nYou’ll join a small, growing security team with broad scope: product and platform security, compliance, and detection and response. Every KERNEL session runs a real browser on shared infrastructure and carries cookies, credentials, and the pages an agent sees. Keeping each session sealed off from the host and from other customers is one of the hardest problems in infrastructure security, and core to our product.\n\nYou’ll be the engineer our team trusts on building securely, and you’ll write much of the code yourself. You’ll ship controls, not just document them.\n\n\n\n\nWHAT YOU’LL DO\n\n - Browser and session isolation: hardening Chromium sandboxing and the isolation layers around each browser; protecting credentials in memory and at rest, including in our Vaults; threat modeling new browser capabilities before they ship.\n\n - Attack prevention and detection: scoped, short-lived API keys with network controls and easy rotation; phishing-resistant SSO and least-privilege access across vendor and cloud accounts; detections for credential abuse and unusual workloads; incident response runbooks and drills; running our HackerOne program and fixing root causes.\n\n - Regulated data: leading HIPAA readiness, from mapping PHI flows to signing BAAs; scoping PCI DSS for sessions where agents enter card details, keeping card data out of scope where possible and attesting where not.\n\n - Data residency: regional deployments of our browser fleet, control plane, and storage; routing that keeps sessions, replays, and credentials in region; commitments Sales can sign with confidence.\n\n - Enterprise trust: SOC 2 Type II and ISO 27001; customer-managed keys, SSO/SCIM, and audit logs; pen tests and vendor risk; a trust center that answers most questions before customers ask.\n\n\nYOU WILL\n\n - Own KERNEL’s security and compliance roadmap and the controls behind our enterprise contract commitments.\n\n - Design and ship infrastructure controls: tenant and session isolation, encryption and key management, access control, and audit logging.\n\n - Lead audits end to end, and automate evidence collection and compliance checks to keep pace with how fast we ship.\n\n - Serve as our security expert in enterprise deals: run reviews, meet customer security teams, and tell Sales what we can commit to.\n\n - Find weaknesses first through threat models, design reviews, and attacking our own systems.\n\n - Lead detection and incident response: build alerts that catch abuse fast, run drills, and lead incidents.\n\n - Influence a flat engineering team through clear reasoning and good defaults.\n\n\nWHAT WE’RE LOOKING FOR\n\n - You’ve owned security or compliance for a cloud infrastructure or developer platform, and taken at least one framework (SOC 2, HIPAA, PCI DSS, ISO 27001) from gap assessment to passed audit. Usually 6+ years, but ownership matters more than tenure.\n\n - You’re an engineer first: you write production code and infrastructure-as-code.\n\n - Deep cloud security knowledge: AWS or GCP, IAM, network isolation, key management, containers, and multi-tenant isolation.\n\n - You can trace data through a system: where it’s written, cached, logged, backed up, and sent to vendors.\n\n - Strong judgment on which controls matter and how to weigh risk against speed, explained clearly to engineers, auditors, and CISOs.\n\n - You’ve led response to a real incident, then built prevention and detection so it couldn’t happen twice.\n\n - You use AI daily to move faster on code, evidence, and reviews.\n\n - Strong written and verbal communication.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/usekernel/c6af4d7f-7df9-4eec-afe4-fa2639534bf2/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Add Your LinkedIn",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-11T14:34:31Z"
+ },
+ "output_resume": "builder/2026-11-19/resumes/kernel--security-software-engineer--51bc46ca.docx",
+ "output_status": "builder/2026-11-19/status/kernel--security-software-engineer--51bc46ca.json",
+ "output_answers": "builder/2026-11-19/answers/kernel--security-software-engineer--51bc46ca.json",
+ "output_cover_letter": "builder/2026-11-19/cover_letters/kernel--security-software-engineer--51bc46ca.docx",
+ "job_link": "https://jobs.ashbyhq.com/usekernel/c6af4d7f-7df9-4eec-afe4-fa2639534bf2",
+ "apply_link": "https://jobs.ashbyhq.com/usekernel/c6af4d7f-7df9-4eec-afe4-fa2639534bf2/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Add Your LinkedIn",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

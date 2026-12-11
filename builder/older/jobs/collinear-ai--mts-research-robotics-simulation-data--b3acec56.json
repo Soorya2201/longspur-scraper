@@ -1,0 +1,101 @@
+{
+ "job_id": "collinear-ai--mts-research-robotics-simulation-data--b3acec56",
+ "date_folder": "older",
+ "key": "ashby:fe7b8a26-bc73-4cec-8b07-cac8d64e39ea",
+ "company": "Collinear AI",
+ "title": "MTS - Research (Robotics Simulation Data)",
+ "url": "https://jobs.ashbyhq.com/collinear-ai/fe7b8a26-bc73-4cec-8b07-cac8d64e39ea",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 71,
+ "priority_company": false,
+ "locations": [
+  "Sunnyvale, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "agents",
+  "algorithms",
+  "c++",
+  "cuda",
+  "gpu",
+  "machine learning",
+  "mlops",
+  "optimization",
+  "python",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "$160K – $400K • Offers Equity",
+ "posted_at": "2026-09-16T12:20:32Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "POSITION OVERVIEW\n\nWe are seeking an Applied Scientist (Robotics Simulation) to design and build the physics-solving engine behind Collinear’s synthetic data generation platform. In this role, you will architect and optimize a next-generation simulation stack engineered purely for maximum data throughput, procedural environmental scale, and physical fidelity.\n\nYou will collaborate closely with GPU optimization engineers, procedural scene generation teams, and AI researchers pushing the limits of model training on synthetic data. The ideal candidate brings deep physics simulation expertise and hands-on experience implementing high-performance solvers on modern parallel GPU architectures.\n\n\n\nKEY RESPONSIBILITIES\n\n - Physics Solver Innovation: Improve and develop advanced physics solvers and numerical modeling methods for high-degree-of-freedom interactions, complex contact dynamics, deformables, and fluids.\n\n - Training Data Optimization: Partner with team members to design simulation environments, domain randomization strategies, and physics parameter ranges that yield high-utility training datasets for downstream AI models.\n\n - Procedural Scene & Scale Integration: Collaborate with scene-generation engineers to scale environment variations, physical property distributions, and dynamic multi-agent interactions across billions of simulation steps.\n\n - Performance Profiling: Profile and optimize simulation execution at scale, minimizing latency and memory overhead in multi-GPU, parallelized rollout pipelines.\n\n - Technical Leadership: Help shape Collinear’s long-term roadmap for high-fidelity physical modeling, differentiable simulation, and synthetic data engine architecture.\n\n\nPREFERRED QUALIFICATIONS\n\n - Education: MS or PhD in Physics, Computer Science, Applied Math, Engineering, or equivalent hands-on industry experience in physics-based simulation.\n\n - Physics Engine Expertise: Strong track record of developing or extending high-fidelity physics engines, rigid-body dynamics solvers, or constraint-based systems. Experience with deformables, fluids, soft bodies, or differentiable simulation is a plus.\n\n - Numerical Methods & Dynamics: Deep understanding of classical mechanics, contact modeling, constraint solvers, integrators, and managing accuracy-vs-speed trade-offs for large-scale computation.\n\n - GPU Programming: Advanced expertise in CUDA and GPU optimization, with a proven ability to accelerate numerical algorithms on parallel hardware architectures.\n\n - Systems Engineering: High proficiency in C++ and Python, with a track record of building reliable, high-throughput software used in production data or ML pipelines.\n\n - ML Infrastructure Familiarity: Strong grasp of how ML frameworks consume simulation outputs (e.g., vectorized environments, massively parallel rollouts, synthetic dataset generation).\n\n - Fidelity Intuition: Deep intuition for physical realism and dataset distribution drift—understanding how synthetic physical data behaves and how to model environmental variance without relying on physical hardware collection.\n\n - Track Record: Publications, open-source contributions, or shipped commercial systems in numerical computing, graphics, physics simulation, or synthetic data generation.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/collinear-ai/fe7b8a26-bc73-4cec-8b07-cac8d64e39ea/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "When is your earliest avaiablity to start in a full-time role? ",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What excites you about Collinear's mission? ",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-11T14:35:49Z"
+ },
+ "output_resume": "builder/older/resumes/collinear-ai--mts-research-robotics-simulation-data--b3acec56.docx",
+ "output_status": "builder/older/status/collinear-ai--mts-research-robotics-simulation-data--b3acec56.json",
+ "output_answers": "builder/older/answers/collinear-ai--mts-research-robotics-simulation-data--b3acec56.json",
+ "output_cover_letter": "builder/older/cover_letters/collinear-ai--mts-research-robotics-simulation-data--b3acec56.docx",
+ "job_link": "https://jobs.ashbyhq.com/collinear-ai/fe7b8a26-bc73-4cec-8b07-cac8d64e39ea",
+ "apply_link": "https://jobs.ashbyhq.com/collinear-ai/fe7b8a26-bc73-4cec-8b07-cac8d64e39ea/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] When is your earliest avaiablity to start in a full-time role?",
+  "[ANSWER, required] What excites you about Collinear's mission?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

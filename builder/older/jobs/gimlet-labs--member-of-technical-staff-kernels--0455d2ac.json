@@ -1,0 +1,56 @@
+{
+ "job_id": "gimlet-labs--member-of-technical-staff-kernels--0455d2ac",
+ "date_folder": "older",
+ "key": "ashby:376f7e48-4f3f-48bc-a59f-16529364a32c",
+ "company": "Gimlet Labs",
+ "title": "Member of Technical Staff - Kernels",
+ "url": "https://jobs.ashbyhq.com/gimlet/376f7e48-4f3f-48bc-a59f-16529364a32c",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "compilers",
+  "cuda",
+  "distributed systems",
+  "gpu",
+  "machine learning",
+  "optimization",
+  "systems programming",
+  "triton"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$150K – $390K • Offers Equity",
+ "posted_at": "2026-03-10T04:43:28Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "About us\n\nGimlet is building the first multi-silicon neocloud designed for fast, efficient AI inference.\n\nWe combine large-scale compute infrastructure with an execution platform that partitions AI workloads and maps each stage to the hardware best suited to run it.\n\nWe work with foundation labs, hyperscalers, and AI-native companies, giving our team access to technical problems spanning frontier models, production infrastructure, and emerging hardware.\n\nAbout the role\n\nAs a Member of Technical Staff, you will build and optimize the low-level execution primitives that turn accelerator performance into production inference performance.\n\nRather than optimizing for one hardware architecture, you will work across accelerators with different execution models, memory hierarchies, capabilities, and software stacks. Your work will shape the latency, throughput, and efficiency Gimlet can achieve across established and emerging hardware architectures.\n\nYou will work close to the hardware across kernel implementation, memory access, execution behavior, profiling, and performance validation. You will develop optimizations that account for differences between accelerator architectures and partner with compiler, ML systems, and distributed systems engineers to improve performance across the full execution stack.\n\nWhat success looks like\n\nIn the first 12-18 months, you will:\n\n - Build and optimize kernels that improve latency, throughput, and hardware utilization for production AI workloads\n\n - Develop execution strategies that unlock performance across both established and emerging accelerator architectures\n\n - Improve memory efficiency, scheduling behavior, and execution characteristics across the inference stack\n\n - Partner with compiler, runtime, and distributed systems engineers to ensure end-to-end performance optimization\n\n - Influence how heterogeneous hardware is deployed and utilized within the next generation of AI infrastructure\n\n - Help establish performance engineering standards that shape the future of Gimlet's execution platform\n\nWhat you bring to the role\n\n - Strong software engineering fundamentals\n\n - Experience working on performance-critical systems close to hardware\n\n - Comfort reasoning about low-level execution behavior, memory hierarchies, and performance tradeoffs\n\n - Bachelor's degree in a relevant field, or an equivalent combination of education, training, and professional experience.\n\nStrong candidates may also have\n\n - Experience with CUDA, Triton, CUTLASS, or other accelerator programming models\n\n - Deep understanding of GPU execution models (warps/wavefronts, blocks, grids)\n\n - Experience optimizing memory access patterns (coalescing, shared memory, cache behavior)\n\n - Familiarity with occupancy, latency hiding, and instruction-level parallelism\n\n - Experience using profiling and performance analysis tools\n\n - Familiarity with multi-GPU or distributed execution is a plus\n\nWhy join now?\n\nGimlet is expanding from its core technology into a production neocloud spanning new hardware, customers, and data centers.\n\n - Solve hard problems.\n\n - Own meaningful work.\n\n - Build for production.\n\n - Help define what’s next.\n\nAgency Policy: Gimlet Labs does not accept unsolicited resumes from recruitment agencies or search firms. Any unsolicited resumes submitted without a signed agreement will be considered the property of Gimlet Labs, and no fees will be paid.",
+ "application": {
+  "status": "pending",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "application form not fetched yet"
+ },
+ "output_resume": "builder/older/resumes/gimlet-labs--member-of-technical-staff-kernels--0455d2ac.docx",
+ "output_status": "builder/older/status/gimlet-labs--member-of-technical-staff-kernels--0455d2ac.json",
+ "output_answers": "builder/older/answers/gimlet-labs--member-of-technical-staff-kernels--0455d2ac.json",
+ "output_cover_letter": "builder/older/cover_letters/gimlet-labs--member-of-technical-staff-kernels--0455d2ac.docx",
+ "job_link": "https://jobs.ashbyhq.com/gimlet/376f7e48-4f3f-48bc-a59f-16529364a32c",
+ "apply_link": "https://jobs.ashbyhq.com/gimlet/376f7e48-4f3f-48bc-a59f-16529364a32c",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not fetched yet; it will appear after the next scan."
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "job_id": "sk-hynix-america--ai-dc-testbed-engineer-operations-performance-infr--ae68b685",
+ "date_folder": "2026-11-24",
+ "key": "greenhouse:5494105008",
+ "company": "SK hynix America",
+ "title": "AI DC Testbed Engineer: Operations & Performance (Infra / AI Workloads)",
+ "url": "https://job-boards.greenhouse.io/skhynixamerica/jobs/5494105008",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 69,
+ "priority_company": false,
+ "locations": [
+  "San Jose, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c",
+  "c++",
+  "cuda",
+  "databases",
+  "distributed systems",
+  "docker",
+  "evaluation",
+  "gpu",
+  "inference optimization",
+  "kubernetes",
+  "linux",
+  "llm"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt",
+  "terraform"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-11-24T22:25:21Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "About SK hynix America:\n\nAt SK hynix America, we are at the forefront of semiconductor innovation. As a global leader in HBM, DRAM, and NAND flash technologies, we develop the advanced memory solutions powering everything from advanced mobile technology to massive AI data centers. With major investments in the U.S. and a leading position in the global AI revolution, we build the critical infrastructure of the digital landscape and remain committed to sustainable operations. We invite innovative minds to be part of our journey. Here, you will be part of a collaborative team pioneering the next generation of memory technologies, expanding our market footprint, and defining the future of computing.\n\nWork Model: Onsite\n\nAbout This Role\n\nSK hynix US AI DC Solutions is building and operating a 1~5 MW class AI Data Center testbed with LLM serving as the primary target workload. The team evaluates partner hardware/software technologies, defines optimal cluster configurations, and operates workloads and infrastructure services for next-generation AI/HPC systems.\n\nThis posting is for the Junior-level position. A separate Senior-level posting is also available — please apply to the posting that matches your experience.\n\nKey Areas of Work\n\n• Infrastructure Operations: cluster, network, storage, and infra management software\n\n• Performance Modeling & Simulation: system simulators, performance prediction, benchmarking\n\n• AI Workload Operations (LLM Serving): serving engine deployment and system-level optimization\n\nKey Responsibilities\n\nInfrastructure Operations\n\n• Operate Kubernetes and Slurm-based clusters: provisioning, scheduling, and resource allocation in a multi-tenant GPU environment\n\n• Operate asset, network, tenant, and VM management systems for the testbed\n\n• Operate high-speed GPU fabrics (InfiniBand / RoCE) and storage tiering (object / parallel file / block)\n\n• Support validation of partner hardware/software solutions and configuration decisions (GPU/CPU/memory ratio, network topology, storage tiering) under the guidance of senior engineers\n\n• Build automation for deployment and operations (IaC, configuration management, observability)\n\nPerformance Modeling & Simulation\n\n• Implement, run, and maintain system simulators and analytical performance models predicting LLM serving throughput/latency (TTFT/TPOT), working under the guidance of senior engineers\n\n• Collect and organize testbed measurement data to support model calibration\n\n• Execute standardized AI training/inference benchmarks and support the regular evaluation process\n\n• Profile workloads (Perf, VTune, Nsight) to identify bottlenecks across compute, memory, networking, and storage\n\nAI Workload Operations (LLM Serving)\n\n• Deploy and operate LLM serving engines (vLLM, TensorRT-LLM, SGLang, Triton Inference Server)\n\n• Tune serving configurations — GPU/memory/network settings, batching/scheduling parameters, resource allocation — to meet throughput and latency targets\n\n• Build automated test infrastructure and reproducible benchmark environments (containers, CI pipelines)\n\n• Execute workload experiments and report results against standardized benchmarks\n\nRequired Qualifications\n\n• Bachelor's degree or higher in Computer Engineering or related field\n\n• 3+ years in distributed systems, cluster computing, cloud infrastructure, ML systems, or performance engineering\n\n• Linux administration and programming (Python; C/C++ a plus)\n\n• Distributed systems fundamentals\n\n• Working familiarity with container orchestration (Kubernetes) and/or batch schedulers (Slurm)\n\n• Business-level English communication and documentation\n\nRequired Expertise (at least one of the following)\n\n• Hands-on experience operating production K8s and/or Slurm clusters\n\n• Experience with performance measurement, benchmarking, or system-level performance analysis\n\n• LLM serving deployment and optimization with at least one framework (vLLM, TensorRT-LLM, SGLang, Triton)\n\nPreferred Qualifications\n\n• GPGPU/heterogeneous computing (CUDA, OpenCL)\n\n• High-speed networking (InfiniBand/RoCE) and GPU cluster storage (Ceph, Lustre/GPFS); NoSQL\n\n• LLM inference fundamentals (KV cache, batching, quantization, tensor/pipeline parallelism)\n\n• Benchmark frameworks (MLPerf); IaC/observability (Terraform, Ansible, Prometheus, Grafana)\n\n• AI/HPC data center operation experience; thermal and power efficiency optimization\n\n• Publications in relevant systems/architecture venues\n\nAdditional Requirement\n\n•\n\nAuthorized to work in the US\n\nApplication Information\n\n• (Optional) You may indicate which of the three work areas is closest to your background.\n\nBenefits:\n\n• Top Tier health insurance at no employee cost\n\n• Paid day offs: Paid Time Off, Company Holidays, Parental Leave, Happy Fridays\n\n• 401k Matching\n\n• Flexible Spending Account (FSA) for Health Care & Dependent Care\n\n• Educational reimbursement up to $10,000 per year\n\n• Donation Matching and volunteering opportunities\n\n• Corporate discount programs\n\n• Free Breakfast/Lunch/Dinner provided to employees\n\nCompensation:\n\nOur compensation reflects the cost of labor across several U.S. geographic markets, and we pay differently based on those defined markets. Pay within the provided range varies by work location and may also depend on job-related skills and experience. Your Recruiter can share more about the specific salary range for the job location during the hiring process.\n\nPay Range\n\n$90,000—$130,000 USD\n\nEqual Employment Opportunity:\n\nSK hynix America is an Equal Employment Opportunity Employer. We provide equal employment opportunities to all qualified applicants and employees and prohibit discrimination and harassment of any type without regard to race, sex, pregnancy, sexual orientation, religion, age, gender identity, national origin, color, protected veteran or disability status, genetic information, or any other status protected under federal, state, or local applicable laws.\n\nIn compliance with federal law, SK hynix America also participates in the federal E-Verify program. Upon accepting an offer of employment, all newly hired individuals will be required to complete Form I-9, which includes verifying identity and legal authorization to work in the United States. Please review the official government posters detailing your rights and protections prior to applying:\n\n• E-Verify Participation Poster (Bilingual English & Spanish)\n\n• IER Right to Work Poster (English)\n\n• IER Right to Work Poster (Spanish)",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/skhynixamerica/jobs/5494105008",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How many years of relevant experience do you have?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Less than 4 years",
+     "4 – 7 years",
+     "8 – 10 years",
+     "11 – 15 years",
+     "16 – 20 years",
+     "20+ years"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you authorized to work in US?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for an employment visa status (e.g., H-1B, TN, O-1, or an extension/transfer of an existing status like F-1 OPT or CPT)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "In which languages, if any, can you communicate at a professional working proficiency? Select all that apply.",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "English only / No additional languages",
+     "American Sign Language (ASL)",
+     "Arabic",
+     "Bengali",
+     "Chinese - Cantonese",
+     "Chinese - Mandarin",
+     "English",
+     "French",
+     "German",
+     "Haitian Creole",
+     "Hindi",
+     "Italian",
+     "Japanese",
+     "Korean",
+     "Polish",
+     "Portuguese",
+     "Punjabi",
+     "Russian",
+     "Spanish",
+     "Tagalog/Filipino",
+     "Thai",
+     "Turkish",
+     "Ukrainian",
+     "Vietnamese",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please list your relevant technical skills and competencies for this position.",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "DisabilityStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I do not want to answer",
+     "No, I do not have a disability and have not had one in the past",
+     "Yes, I have a disability, or have had one in the past"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-11T14:34:13Z"
+ },
+ "output_resume": "builder/2026-11-24/resumes/sk-hynix-america--ai-dc-testbed-engineer-operations-performance-infr--ae68b685.docx",
+ "output_status": "builder/2026-11-24/status/sk-hynix-america--ai-dc-testbed-engineer-operations-performance-infr--ae68b685.json",
+ "output_answers": "builder/2026-11-24/answers/sk-hynix-america--ai-dc-testbed-engineer-operations-performance-infr--ae68b685.json",
+ "output_cover_letter": "builder/2026-11-24/cover_letters/sk-hynix-america--ai-dc-testbed-engineer-operations-performance-infr--ae68b685.docx",
+ "job_link": "https://job-boards.greenhouse.io/skhynixamerica/jobs/5494105008",
+ "apply_link": "https://job-boards.greenhouse.io/skhynixamerica/jobs/5494105008",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] How many years of relevant experience do you have?  (options: Less than 4 years | 4 – 7 years | 8 – 10 years | 11 – 15 years | 16 – 20 years | 20+ years)",
+  "[ANSWER, required] Are you authorized to work in US?  (options: Yes | No)",
+  "[ANSWER, required] Will you now or in the future require sponsorship for an employment visa status (e.g., H-1B, TN, O-1, or an extension/transfer of an existing status like F-1 OPT or CPT)?  (options: Yes | No)",
+  "[ANSWER, required] In which languages, if any, can you communicate at a professional working proficiency? Select all that apply.  (options: English only / No additional languages | American Sign Language (ASL) | Arabic | Bengali | Chinese - Cantonese | Chinese - Mandarin | English | French | German | Haitian Creole | Hindi | Italian | Japanese | Korean | Polish | Portuguese | Punjabi | Russian | Spanish | Tagalog/Filipino | Thai | Turkish | Ukrainian | Vietnamese | Other)",
+  "[ANSWER, required] Please list your relevant technical skills and competencies for this position.",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location",
+  "[EEO - do not auto-answer, optional] DisabilityStatus  (options: I do not want to answer | No, I do not have a disability and have not had one in the past | Yes, I have a disability, or have had one in the past)",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

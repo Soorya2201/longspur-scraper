@@ -1,0 +1,75 @@
+{
+ "job_id": "architect-labs--member-of-technical-staff-design-for-test-dft--00348d06",
+ "date_folder": "2026-11-25",
+ "key": "ashby:4012c644-5d96-4408-9f45-848b95f47a54",
+ "company": "Architect Labs",
+ "title": "Member of Technical Staff - Design for Test (DFT)",
+ "url": "https://jobs.ashbyhq.com/architect/4012c644-5d96-4408-9f45-848b95f47a54",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 41,
+ "priority_company": false,
+ "locations": [
+  "Palo Alto",
+  "Palo Alto, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "python"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-26T00:28:13Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT ARCHITECT LABS\n\nArchitect Labs is advancing new frontiers in AI through silicon. Our goal is to compress end-to-end software to silicon timelines, and maximize intelligence per watt and per dollar for the world. Achieving this requires us to not only build our own radically competitive silicon products, but also reimagine how they are discovered, designed and produced at scale. We are a small exceptional team across silicon, systems, software and frontier AI. Our team has led research teams at nearly every frontier AI labs, and taped out some of the most complex SoCs in the world.\n\n\nWHAT YOU'LL DO\n\nWhen a part fails on the tester, how/what will we know about it? You’ll shape that answer long before tapeout. You’ll own the test architecture for all our silicons, make the case for the access and observability you need in RTL, and work with the test engineers who bring up the first parts.\n\n - Design the test architecture: Decide how to reach every core and memory from the chip pins. Define the scan hierarchy, compression, test clocks, and memory built-in self-test, then carry those choices through full-chip integration.\n\n - Make testability decisions in RTL: Work with RTL and physical design engineers on the hard trade-offs. A test point can recover coverage and cost timing on a critical path. You’ll measure both and decide with the block owner where it belongs.\n\n - Drive test signoff: Own ATPG and DFT signoff. Generate and simulate stuck-at and transition patterns, explain the faults left uncovered, and close on a pattern set that fits the tester memory, test time, and capture power budgets.\n\n - Bring up first silicon: Bring the patterns up with product and test engineering. When simulation passes and a part fails, use the fail log and scan diagnosis to narrow it to a pattern issue, a timing problem, or a silicon defect. Feed what you learn back into the next design.\n\n\nWHAT WE'D LIKE TO SEE\n\nQualifications & Skills:\n\n - Tapeout experience: You’ve led and implemented DFT architecture, implementation and validation for  multiple blocks and full-chips or, including scan insertion,BIST, ATPG, and gate-level pattern simulation.\n\n - Fault analysis: You can trace a coverage gap back to RTL or constraints and explain which faults need a design change before signoff.\n\n - Tools and automation: You’ve used Tessent, TestMAX, or Modus on a chip program and written Tcl or Python to automate insertion, pattern generation, or coverage reporting.\n\nBonus:\n\n - First-silicon bring-up or volume failure diagnosis using tester data.\n\n - Memory repair or hierarchical DFT integration across a complex SoC.\n\n\nWHAT WE OFFER\n\nCompetitive compensation, equity, and responsibility for the test strategy from the first RTL review through the return of silicon.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/architect/4012c644-5d96-4408-9f45-848b95f47a54/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-11T14:34:13Z"
+ },
+ "output_resume": "builder/2026-11-25/resumes/architect-labs--member-of-technical-staff-design-for-test-dft--00348d06.docx",
+ "output_status": "builder/2026-11-25/status/architect-labs--member-of-technical-staff-design-for-test-dft--00348d06.json",
+ "output_answers": "builder/2026-11-25/answers/architect-labs--member-of-technical-staff-design-for-test-dft--00348d06.json",
+ "output_cover_letter": "builder/2026-11-25/cover_letters/architect-labs--member-of-technical-staff-design-for-test-dft--00348d06.docx",
+ "job_link": "https://jobs.ashbyhq.com/architect/4012c644-5d96-4408-9f45-848b95f47a54",
+ "apply_link": "https://jobs.ashbyhq.com/architect/4012c644-5d96-4408-9f45-848b95f47a54/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

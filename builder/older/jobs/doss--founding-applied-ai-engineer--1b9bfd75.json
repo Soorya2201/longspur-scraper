@@ -1,0 +1,137 @@
+{
+ "job_id": "doss--founding-applied-ai-engineer--1b9bfd75",
+ "date_folder": "older",
+ "key": "ashby:f698df9b-0fe0-49e6-88d1-f936f1aa301f",
+ "company": "DOSS",
+ "title": "Founding Applied AI Engineer",
+ "url": "https://jobs.ashbyhq.com/doss/f698df9b-0fe0-49e6-88d1-f936f1aa301f",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "databases",
+  "evaluation",
+  "fine-tuning",
+  "llm",
+  "rag",
+  "rest apis"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$230K – $260K • Offers Equity",
+ "posted_at": "2026-10-27T16:52:38Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT DOSS\n\nDOSS is building the AI Operations Cloud for the real world. Our platform helps physical product businesses manage the flow of goods, dollars, and data in real time across procurement, inventory, orders, fulfillment, and finance.\n\nWe built it to replace spreadsheet chaos and rigid, consultant-heavy ERPs, so our customers get fast time-to-value and a system that adapts as their business evolves. Our Adaptive Resource Platform (ARP) and unified operational data model let teams deploy quickly, automate workflows, and make changes without months of re-implementation.\n\nDOSS has raised $73M from investors including Madrona, Premji Invest, Theory Ventures, General Catalyst, Intuit Ventures, Contrary Capital, and Pathlight VC. Fast-growing operators trust DOSS to run critical operations with speed, control, and confidence.\n\n\n\nAbout the role:\n\nEvery ERP claims to be \"AI-powered.\" Almost none of them let an operator ask a question in plain language and get an answer grounded in their live procurement, inventory, and finance data, let alone let an agent safely take action on it. That's the goal of this job: you'll own applied AI across Doss: Dossbot (query, analyze, and automate via chat), AI-assisted schema and workflow generation, and the agentic automations that turn back-office busywork into background processes. You'll be the technical anchor for how foundation models meet a transactional system of record.\n\nWhat you’ll do:\n\n - Own the applied AI architecture end-to-end: model selection, orchestration, RAG over the unified operational data model, evals, guardrails, and cost/latency budgets in production.\n\n - Build Dossbot into the primary interface for operations: natural-language search, analysis, and automation grounded in live supply-chain, finance, and ops data.\n\n - Engineer AI-assisted tooling that uses foundation models to propose, validate, and apply customer schemas and workflow definitions on live production tenants.\n\n - Design agentic workflows that act inside enterprise guardrails: permission-aware, auditable, tenant-isolated, and safe to run against a customer's system of record.\n\n - Stand up the eval and observability infrastructure to measure quality, catch regressions, and proactively detect anomalous or risky emergent behavior.\n\n - Partner with product, design, and our Forward Deployed team to deliver on their highest-leverage AI use cases.\n\n - Mentor and shape engineering culture as the team's center of gravity for applied AI, raising the bar on how we build, evaluate, and ship LLM-powered systems.\n\nWhat we’re looking for:\n\nExperience\n\n - Shipped LLM-powered features or agents to production and operated them at scale, not just prototypes or demos.\n\n - Deep hands-on work with foundation model APIs, RAG pipelines, tool use/function calling, prompt and context engineering, and fine-tuning where it earns its keep.\n\n - Built eval harnesses and guardrails for non-deterministic systems running against business-critical data.\n\n - Strong backend fundamentals: Designing systems, Postgres, and cloud services for reliable, multi-tenant web applications.\n\n - Going from 0 to 1 in ambiguous settings, and judgment for when AI is the right tool and when it isn't.\n\nQualities\n\n - Team player: you bring positivity, openness, and curiosity to the team every day.\n\n - Growth mindset: everything is an opportunity to learn and improve yourself, the team, and the company.\n\n - Craftsmanship: you care about making something of quality.\n\n - Customer First: you care immensely about the customer experience journey and want to create a product full of delight.\n\n - Pragmatic: you make the right decision based on circumstance, not theory.\n\n - Low Ego: you work best in collaborative environments where everyone supports the team.\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/doss/f698df9b-0fe0-49e6-88d1-f936f1aa301f/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "For this role you'll be required to work in-person at our office in San Francisco during weekdays. Is that OK?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "That sounds awesome, I'm excited to work in-person!",
+     "I'll work in-person if I really have to."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your current US work authorization status?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I'm a US citizen / Green Card holder",
+     "I have a VISA / sponsorship that will need to be transferred",
+     "I don't currently have US work authorization"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work at DOSS.com?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-11T14:34:37Z"
+ },
+ "output_resume": "builder/older/resumes/doss--founding-applied-ai-engineer--1b9bfd75.docx",
+ "output_status": "builder/older/status/doss--founding-applied-ai-engineer--1b9bfd75.json",
+ "output_answers": "builder/older/answers/doss--founding-applied-ai-engineer--1b9bfd75.json",
+ "output_cover_letter": "builder/older/cover_letters/doss--founding-applied-ai-engineer--1b9bfd75.docx",
+ "job_link": "https://jobs.ashbyhq.com/doss/f698df9b-0fe0-49e6-88d1-f936f1aa301f",
+ "apply_link": "https://jobs.ashbyhq.com/doss/f698df9b-0fe0-49e6-88d1-f936f1aa301f/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] For this role you'll be required to work in-person at our office in San Francisco during weekdays. Is that OK?  (options: That sounds awesome, I'm excited to work in-person! | I'll work in-person if I really have to.)",
+  "[ANSWER, required] What is your current US work authorization status?  (options: I'm a US citizen / Green Card holder | I have a VISA / sponsorship that will need to be transferred | I don't currently have US work authorization)",
+  "[ANSWER, required] Why do you want to work at DOSS.com?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Linkedin"
+ ]
+}

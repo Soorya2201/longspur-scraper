@@ -1,0 +1,120 @@
+{
+ "job_id": "genesis--software-engineer-core-infrastructure-operations-p--44e74573",
+ "date_folder": "2026-12-01",
+ "key": "ashby:d0bb483d-e0ed-4fee-8b54-b1694e4391c4",
+ "company": "Genesis",
+ "title": "Software Engineer, Core Infrastructure & Operations Platform",
+ "url": "https://jobs.ashbyhq.com/genesis/d0bb483d-e0ed-4fee-8b54-b1694e4391c4",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": false,
+ "locations": [
+  "San Carlos, CA",
+  "San Carlos , California "
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "c++",
+  "databases",
+  "debugging",
+  "distributed systems",
+  "docker",
+  "embedded",
+  "frontend",
+  "full stack",
+  "kubernetes",
+  "linux"
+ ],
+ "jd_skills_missing_from_resume": [
+  "grpc"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-01T16:37:15Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": " Software Engineer — Core Infrastructure & Operations Platform\n\nAbout the Role\n\nWe’re building the software infrastructure that gets Genesis’ models onto real robots and keeps them running in the field. Your work will span the stack: lightweight agents running directly on robot hardware, the APIs connecting them to our backend, and the internal apps our teams use to deploy updates, inspect telemetry, and run evaluations.\n\nOur team is split across continents, and you’ll work daily with ML researchers, embedded robotics engineers, other SWEs, and operations managers. Because everyone speaks a slightly different technical language, being clear and thoughtful in how you write and communicate is just as important as the code you ship.\n\nWhat You’ll Do\n\n - Build internal full-stack tools: Develop apps (frontend, backend, and data layers) that let researchers and operators manage robot fleets, synchronize data, and deploy safely.\n\n - Design clean APIs and communication layers: Build the RPC interfaces that connect backend services, operator UIs and on-robot agents.\n\n - Write on-robot software agents: Build and maintain reliable services on robot hardware that handle telemetry, software updates, and runtime operations, working closely with the embedded engineers who own the low-level hardware stack.\n\n - Replace manual bottlenecks with self-serve tools: Partner with researchers and ops managers across time zones to replace slow, manual steps with fast, dependable tools that remove operational drag and accelerate AI research.\n\n - Use AI coding tools without cutting corners: Use agents like Claude Code, Codex, or Cursor to move quickly, while holding generated code to a high bar so the team can stand behind every change and the system stays understandable and maintainable over time.\n\n - Keep the bar high: Participate in code reviews, write automated tests, and keep documentation up to date so the codebase stays easy to work in as the team grows.\n\nWhat You’ll Bring\n\n - Strong programming fundamentals: You enjoy working in strongly-typed systems languages (Rust, C++), as well as modern backend and scripting languages (Go, Python). You care about clean interfaces, good abstractions, concurrency, and readable code.\n\n - Disciplined use of AI coding agents: You know how to use AI tools to speed up your workflow, but you don't blindly accept what they generate. You question designs, learn relevant technologies, push back on bad designs, catch edge cases, and make sure you can explain how your code works.\n\n - Good engineering habits: You value code reviews, short design docs/RFCs, and automated tests - especially when working asynchronously across time zones.\n\n - Interest in APIs and distributed systems: You enjoy designing clean interfaces and working with protocols like REST, gRPC, or WebSockets to connect services and remote hardware.\n\n - Clear technical communication: You can explain design trade-offs and debug issues clearly, whether you're talking to an ML researcher, an embedded engineer, or an ops manager.\n\n - Working knowledge of Python.\n\n - Full-stack and data curiosity: Hands-on experience (from internships, work, open source, or personal projects) building backend APIs, working with databases, or debugging networked systems.\n\nNice to Have\n\n - Experience deploying, updating, or troubleshooting remote/edge devices (OTA updates, fleet management, remote diagnostics).\n\n - Frontend experience (e.g., React, TypeScript).\n\n - Familiarity with Linux internals, networking, Docker/Kubernetes, GitOps and/or robotics/hardware-in-the-loop setups.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/genesis/d0bb483d-e0ed-4fee-8b54-b1694e4391c4/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Personal website or GitHub",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why do you want to work at  Genesis?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your most significant accomplishments?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-11T14:34:10Z"
+ },
+ "output_resume": "builder/2026-12-01/resumes/genesis--software-engineer-core-infrastructure-operations-p--44e74573.docx",
+ "output_status": "builder/2026-12-01/status/genesis--software-engineer-core-infrastructure-operations-p--44e74573.json",
+ "output_answers": "builder/2026-12-01/answers/genesis--software-engineer-core-infrastructure-operations-p--44e74573.json",
+ "output_cover_letter": "builder/2026-12-01/cover_letters/genesis--software-engineer-core-infrastructure-operations-p--44e74573.docx",
+ "job_link": "https://jobs.ashbyhq.com/genesis/d0bb483d-e0ed-4fee-8b54-b1694e4391c4",
+ "apply_link": "https://jobs.ashbyhq.com/genesis/d0bb483d-e0ed-4fee-8b54-b1694e4391c4/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Why do you want to work at  Genesis?",
+  "[ANSWER, required] What are your most significant accomplishments?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Personal website or GitHub",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Resume"
+ ]
+}

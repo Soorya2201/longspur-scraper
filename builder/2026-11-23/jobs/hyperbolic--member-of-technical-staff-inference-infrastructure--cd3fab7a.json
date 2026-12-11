@@ -1,0 +1,135 @@
+{
+ "job_id": "hyperbolic--member-of-technical-staff-inference-infrastructure--cd3fab7a",
+ "date_folder": "2026-11-23",
+ "key": "ashby:a7d51b64-c8ef-4386-8b3e-c7b391cfa582",
+ "company": "Hyperbolic",
+ "title": "Member of Technical Staff - Inference Infrastructure",
+ "url": "https://jobs.ashbyhq.com/hyperbolic/a7d51b64-c8ef-4386-8b3e-c7b391cfa582",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "debugging",
+  "distributed systems",
+  "docker",
+  "gpu",
+  "inference optimization",
+  "kubernetes",
+  "llm",
+  "mlops",
+  "networking",
+  "system design",
+  "vllm"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [],
+ "salary": "$230K – $350K • Offers Equity • Offers Bonus",
+ "posted_at": "2026-11-23T10:50:36Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "WHO WE ARE\n\nJoin us in putting the world’s compute behind the people building what comes next.\n\nAt Hyperbolic, we’re making global AI compute liquid. We bring fragmented, heterogeneous GPU capacity together into one unified, productive platform, making it easier to access, sell, resell, manage, and orchestrate the resources that power AI. For neocloud, we turn GPU capacity into productive infrastructure that delivers lasting value and accelerate their time to market.\n\nWe believe bold ideas deserve the computing power to become reality. We’re building toward a future where compute flows as freely as electricity, available when and where it’s needed, so builders everywhere can turn their most ambitious ideas into breakthroughs.\n\nWe’re looking for curious, driven people who take ownership, challenge assumptions, and care deeply about what they build. If you’re energized by hard problems and want to help shape how the world accesses AI, we’d love to build with you.\n\n\n\n\nABOUT THE ROLE\n\nWe're looking for a Member of Technical Staff – Inference Infrastructure to build and scale the systems that make large-scale inference reliable, efficient, and easy to operate.\n\nYou'll own the infrastructure and automation behind model deployment and serving, from packaging and startup orchestration to autoscaling, observability, and production reliability. Working closely with our inference and platform teams, you'll build the systems that allow models to be deployed, scaled, monitored, and recovered seamlessly across distributed GPU infrastructure.\n\nThis is a hands-on engineering role with significant ownership over production systems. You'll solve complex challenges in distributed systems, GPU orchestration, and serving infrastructure, helping build a platform where inference engineers can focus on model performance while the underlying infrastructure scales reliably with customer demand.\n\n\n\n\nWHAT YOU WILL DO\n\n - Build and automate model deployment. Design and improve systems for model packaging, deployment, and lifecycle management, including warm and cold starts, rollout strategies, and recovery.\n\n - Scale inference infrastructure. Develop and operate autoscaling and orchestration systems that dynamically manage GPU serving capacity based on workload demand, performance requirements, and resource availability.\n\n - Optimize distributed serving orchestration. Build infrastructure that supports efficient workload placement, scheduling, and dynamic prefill/decode disaggregation and rebalancing across GPU clusters.\n\n - Own production reliability. Establish and improve monitoring, alerting, incident response, and operational practices that keep inference services reliable, observable, and resilient.\n\n - Improve deployment safety and automation. Develop tooling and processes for safe deployments, automated recovery, infrastructure maintenance, and continuous improvements to serving availability.\n\n - Partner across infrastructure and inference. Work closely with platform engineers to integrate inference services with shared GPU infrastructure, Kubernetes, networking, and storage, while defining clear interfaces across teams.\n\n - Drive operational excellence. Identify recurring infrastructure bottlenecks, investigate production incidents, and build scalable solutions that reduce manual intervention and operational complexity.\n\n - Build for long-term scale. Help shape the architecture and evolution of Hyperbolic's serving infrastructure as we expand across heterogeneous hardware, distributed clusters, and growing customer workloads.\n\n\n\n\nWHO YOU ARE\n\n - You've operated production LLM inference systems. You have hands-on experience deploying, scaling, and maintaining LLM serving infrastructure in production, with meaningful ownership of reliability and operational outcomes.\n\n - You have strong distributed systems fundamentals. You understand how to design, debug, and operate complex systems involving orchestration, networking, resource management, and service reliability.\n\n - You're experienced with Kubernetes and GPU infrastructure. You've worked with container orchestration, GPU workloads, and the challenges of managing compute resources across production clusters.\n\n - You know how to build for scale. You have practical experience implementing autoscaling, workload scheduling, or serving-platform automation to respond to changing demand and resource availability.\n\n - You take production reliability seriously. You've owned monitoring, observability, incident response, and on-call responsibilities, and know how to build systems that recover gracefully when things go wrong.\n\n - You have strong software engineering skills. You're comfortable designing, implementing, and maintaining production services and infrastructure automation, rather than relying solely on manual operations or configuration.\n\n - You take ownership from design through operations. You can explain systems you've personally built, the tradeoffs behind your decisions, and how you've handled failures, scaling challenges, and evolving requirements.\n\n - You're curious, proactive, and collaborative. You enjoy solving difficult infrastructure problems, identifying opportunities to improve reliability and efficiency, and working across teams to deliver practical solutions.\n\n\n\n\nPREFERRED QUALIFICATIONS\n\nExperience with any of the following would be valuable, but none is individually required:\n\n - Experience operating LLM inference frameworks such as vLLM, SGLang, TensorRT-LLM, or NVIDIA Dynamo in production.\n\n - Experience with prefill/decode disaggregation, dynamic workload rebalancing, or distributed inference serving architectures.\n\n - Familiarity with Kubernetes operators, custom controllers, or advanced cluster autoscaling systems.\n\n - Experience building model deployment platforms, automated rollout systems, or GPU workload schedulers.\n\n - Experience with observability and monitoring tools such as Prometheus, Grafana, OpenTelemetry, or similar systems.\n\n - Familiarity with infrastructure-as-code, GitOps, or automated deployment tooling.\n\n - Experience operating GPU workloads across heterogeneous accelerators, hardware configurations, or multiple infrastructure providers.\n\n - Experience optimizing GPU cluster utilization, infrastructure efficiency, or serving cost.\n\n\n\n\nWHAT SUCCESS LOOKS LIKE\n\nYour work makes inference infrastructure easier to deploy, scale, operate, and recover. Models move reliably from deployment to production, serving capacity adjusts efficiently to changing demand, and the team has the visibility and tooling needed to maintain healthy systems.\n\nBeyond keeping services running, you build infrastructure that reduces operational overhead, improves reliability, and allows Hyperbolic's inference team to focus on delivering high-performance model serving as customer demand grows.\n\nHyperbolic is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/hyperbolic/a7d51b64-c8ef-4386-8b3e-c7b391cfa582/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why do you want to join Hyperbolic?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B, TN visa, etc.)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-11T14:34:15Z"
+ },
+ "output_resume": "builder/2026-11-23/resumes/hyperbolic--member-of-technical-staff-inference-infrastructure--cd3fab7a.docx",
+ "output_status": "builder/2026-11-23/status/hyperbolic--member-of-technical-staff-inference-infrastructure--cd3fab7a.json",
+ "output_answers": "builder/2026-11-23/answers/hyperbolic--member-of-technical-staff-inference-infrastructure--cd3fab7a.json",
+ "output_cover_letter": "builder/2026-11-23/cover_letters/hyperbolic--member-of-technical-staff-inference-infrastructure--cd3fab7a.docx",
+ "job_link": "https://jobs.ashbyhq.com/hyperbolic/a7d51b64-c8ef-4386-8b3e-c7b391cfa582",
+ "apply_link": "https://jobs.ashbyhq.com/hyperbolic/a7d51b64-c8ef-4386-8b3e-c7b391cfa582/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Why do you want to join Hyperbolic?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status (e.g., H-1B, TN visa, etc.)?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] GitHub",
+  "[PROFILE, required] LinkedIn",
+  "[PROFILE, optional] Website"
+ ]
+}

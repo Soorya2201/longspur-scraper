@@ -1,0 +1,113 @@
+{
+ "job_id": "latchbio--member-of-technical-staff-molecular-design--26f7a6f7",
+ "date_folder": "2026-11-16",
+ "key": "ashby:246fcada-adba-4b94-9934-184dd99a1466",
+ "company": "LatchBio",
+ "title": "Member of Technical Staff, Molecular Design",
+ "url": "https://jobs.ashbyhq.com/LatchBio/246fcada-adba-4b94-9934-184dd99a1466",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 67,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, USA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "evaluation",
+  "optimization"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-17T03:05:29Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "Member of Technical Staff, Molecular Design\n\nOur mission is to advance humanity's ability to engineer biology. We approach this by understanding and improving AI’s application to biology across basic research, drug discovery, and biosecurity. We are a team of engineers, scientists, and operations specialists who are driven by improving capabilities and interpretability. Some of our work is showcased on benchmarks.bio http://benchmarks.bio.\n\n \n\nAbout this role. You will define how we evaluate AI systems that propose and improve molecules. You will connect computational predictions to experimental evidence, build the first evaluations yourself, and develop a research roadmap and team around the capabilities that matter in molecular design.\n\nThis is a high-intensity, founder-type role. Our Members of Technical Staff have built companies, run drug programs and scaled complex technical projects.\n\n\nWhat you will do:\n\n- Develop evaluations for candidate generation, prioritization, structure–activity reasoning, and optimization across competing properties.\n\n- Build tasks around iterative design and testing, including unsuccessful designs and decisions about which candidates or experiments to pursue next.\n\n- Assess the assumptions and limitations of design tools, scoring methods, and predictive models.\n\n- Work with engineers and experimental scientists to run agents, investigate failures, and establish reliable evaluation methods.\n\n- Recruit and lead a scientific team, setting priorities and owning the quality and delivery of its work.\n\n \n\nWhat we look for:\n\n- Substantial experience using computational methods to guide molecular design and evaluating those decisions against experimental results.\n\n- Depth in a relevant modality, such as small molecules, proteins and antibodies, peptides, or nucleic acids.\n\n- The ability to build reproducible computational workflows and distinguish useful predictions from misleading scores.\n\n- Independent scientific judgment, interest in building evaluations personally, and the ability to recruit and develop strong researchers.\n\nWe welcome scientists who have become fluent with AI tools and quantitative or engineering researchers with substantial hands-on experience in the relevant domain.\n\n \n\nHow we work. Our MTS team works in person in Mission Bay, San Francisco. We keep meetings to a minimum and are flexible about when you arrive or leave. Tight deadlines and customer commitments sometimes require late hours.\n\n \n\nOur work in use. We built the biology evaluations for SemiAnalysis’s GDPx https://gdpx.semianalysis.com/domains/biology, and our benchmarks are featured in Fireworks’ Specialized Intelligence Index https://fireworks.ai/specialized-intelligence-index/benchmarks/life-sciences/biobench. Frontier AI labs use our benchmarks to assess biological capabilities and safeguards, with our work appearing in research announcements and model cards from Google, Anthropic, and xAI.\n\n - Google: Introducing Gemini 4 Hydrogen https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/\n\n - Anthropic: Claude Fable 5.1 and Mythos 5.1 system card https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20%26%20Claude%20Mythos%205.1%20System%20Card.pdf\n\n - Anthropic: Claude Opus 5.5 system card https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf\n\n - xAI: Grok 4.7 model card https://media.x.ai/v1/website/card4p7-3a96f40b.pdf\n\n - xAI: Biosecurity at the frontier https://x.ai/news/biosafety-at-the-frontier\n\n \n\nHiring Process.\n\nOur process is typically completed within two weeks.\n\n - Round 1: Introduction\n\n - Round 2: Technical project matching\n\n - Round 3: Take-home evaluation project (~2 hours)\n\n - Round 4: Technical interview / live engineering session (1 hour)\n\n - Round 5: Paid onsite project and presentation (2–3 days)\n\n - Offer\n   \n    \n\nCompensation & Benefits\n\n - 350K-500K+ OTE\n\n - Equity\n\n - Unlimited PTO\n\n - Health, dental and vision insurance fully covered\n\n - Visa sponsorship and relocation assistance\n\n - 401(k)\n\n - Office in Mission Bay, San Francisco\n\n - Lunch and dinner provided\n\n - Onsite Gym membership",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/LatchBio/246fcada-adba-4b94-9934-184dd99a1466/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your earliest available start date?",
+    "required": false,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your current geographic availability for this role?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I currently reside within commuting distance of the San Francisco Office?",
+     "I am willing to relocate to the Bay Area if selected for this position.",
+     "I am looking strictly for a fully remote position.",
+     "I am looking for a hybrid position (mostly remote, but visit in person)"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-11T14:34:20Z"
+ },
+ "output_resume": "builder/2026-11-16/resumes/latchbio--member-of-technical-staff-molecular-design--26f7a6f7.docx",
+ "output_status": "builder/2026-11-16/status/latchbio--member-of-technical-staff-molecular-design--26f7a6f7.json",
+ "output_answers": "builder/2026-11-16/answers/latchbio--member-of-technical-staff-molecular-design--26f7a6f7.json",
+ "output_cover_letter": "builder/2026-11-16/cover_letters/latchbio--member-of-technical-staff-molecular-design--26f7a6f7.docx",
+ "job_link": "https://jobs.ashbyhq.com/LatchBio/246fcada-adba-4b94-9934-184dd99a1466",
+ "apply_link": "https://jobs.ashbyhq.com/LatchBio/246fcada-adba-4b94-9934-184dd99a1466/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Will you now or in the future require visa sponsorship?",
+  "[ANSWER, optional] What is your earliest available start date?",
+  "[ANSWER, required] What is your current geographic availability for this role?  (options: I currently reside within commuting distance of the San Francisco Office? | I am willing to relocate to the Bay Area if selected for this position. | I am looking strictly for a fully remote position. | I am looking for a hybrid position (mostly remote, but visit in person))",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Resume"
+ ]
+}

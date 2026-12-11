@@ -1,0 +1,168 @@
+{
+ "job_id": "cogent-security--software-engineer-developer-experience--f2864857",
+ "date_folder": "older",
+ "key": "ashby:86fbea69-21e9-4115-8674-60c2105079d8",
+ "company": "Cogent Security",
+ "title": "Software Engineer - Developer Experience",
+ "url": "https://jobs.ashbyhq.com/cogent-security/86fbea69-21e9-4115-8674-60c2105079d8",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 69,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA",
+  "San Francisco, California",
+  "New York, NY"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "ci/cd",
+  "git",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-09-14T19:34:59Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT COGENT\n\nCogent is an Applied AI Lab building the next generation of AI agents for cybersecurity. AI has fundamentally changed how attacks happen, allowing malicious actors to operate at unprecedented speed and scale. Cogent's \"AI Taskforce\" assesses petabytes of enterprise data to remediate these issues before critical breaches occur.\n\n\nTo stay at the cutting edge, we blend frontier research with real-world execution. Alongside our core product work, Cogent Research serves as our applied AI lab, providing the research horsepower needed to make truly agentic security workflows a reality. We partner with Fortune 500 companies to secure some of the most complex production environments in the world.\n\n\nWe're backed by Greylock & Bain Capital Ventures, and we've built a team with the best minds in applied AI. Our team is comprised of people from:\n\n - Top universities like Stanford, Berkeley, Penn, Duke, Carnegie Mellon, Waterloo\n\n - Unicorn, high-growth companies like Scale AI, Databricks, Stripe, Tesla, Coinbase\n\n - World class cybersecurity experts from Wiz, Abnormal AI, Zscaler\n\n - Preeminent research labs like Deepmind and SAIL\n\n\n\n\nABOUT THE ROLE\n\nWe're hiring a Developer Experience Engineer on our Core Platform team to own the software delivery lifecycle - the build, CI/CD, and provisioning systems that let both engineers and agents ship securely and fast. You'll build the systems that take code from idea to production, including the infrastructure that lets agents build, deploy, test, and verify autonomously.\n\n\nThis is a hands-on role for someone who has built developer and delivery infrastructure at an AI or high-growth startup and wants to define how autonomous agents move code to production.\n\n\n\n\nWHAT YOU'LL DO\n\n - Build an agent development experience that streamlines idea to production, letting agents build, deploy, test, and verify code autonomously\n\n - Build a self-hosted software builder, a secure GitHub Actions Runner alternative that meets our compliance requirements\n\n - Adopt and operate a solution to provision infrastructure securely\n\n\n\nWHAT WE'RE LOOKING FOR\n\n - Deep experience with CI/CD and build systems: GitHub Actions, Harness, Spacelift\n\n - Strong infrastructure-as-code skills with Terraform\n\n - Comfort working in an agent-forward environment with Claude Code and Codex\n\n - 2-4 years at an AI startup, plus 2-4 years at a successful high-growth tech company\n\n\n\nBONUS POINTS\n\n - Self-hosting experience across GitHub and ECR\n\n - Build tooling experience: Pants, uv, e2b, pico\n\n - Artifactory\n\n - Prior startup founder experience\n\n - A secondary spike in Application Security\n\n\n\nFOR CALIFORNIA BASED APPLICANTS\n\nThe standard base salary range for this position is $100,000 - $300,000 annually. Compensation offered will be determined by factors such as location, job level, job-related knowledge, skills, and experience. Certain roles may be eligible for variable compensation, equity, and benefits.\n\n\nWe are committed to building an inclusive and diverse company. We do not discriminate based on gender, ethnicity, sexual orientation, religion, civil or family status, age, disability, or race.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/cogent-security/86fbea69-21e9-4115-8674-60c2105079d8/application",
+  "questions": [
+   {
+    "label": "Legal Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Preferred Name (if applicable)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin Profile (write N/A if you don't have one)",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where are you based from today?",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Our team primarily works in office (4 days/week) from our San Francisco, CA & New York, NY offices. Are you excited to work in person? ",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Yes, I can work in San Francisco",
+     "Yes, I can work in New York",
+     "Yes, but I would require relocation",
+     "No, not interested working in person or relocation"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you currently, or will you in the future, need visa sponsorship to work in the United States (e.g. H-1B)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why Cogent?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "While Cogent doesn't have set working hours, as a Series A startup in an increasingly competitive field, nights and weekend hours are not uncommon. Are you ready for or excited to work in this type of environment? ",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about a project that you're especially proud of.",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Anything else you want to share?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 8,
+  "fetched_at": "2026-12-11T14:35:52Z"
+ },
+ "output_resume": "builder/older/resumes/cogent-security--software-engineer-developer-experience--f2864857.docx",
+ "output_status": "builder/older/status/cogent-security--software-engineer-developer-experience--f2864857.json",
+ "output_answers": "builder/older/answers/cogent-security--software-engineer-developer-experience--f2864857.json",
+ "output_cover_letter": "builder/older/cover_letters/cogent-security--software-engineer-developer-experience--f2864857.docx",
+ "job_link": "https://jobs.ashbyhq.com/cogent-security/86fbea69-21e9-4115-8674-60c2105079d8",
+ "apply_link": "https://jobs.ashbyhq.com/cogent-security/86fbea69-21e9-4115-8674-60c2105079d8/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Legal Name",
+  "[ANSWER, required] Where are you based from today?",
+  "[ANSWER, required] Our team primarily works in office (4 days/week) from our San Francisco, CA & New York, NY offices. Are you excited to work in person?  (options: Yes, I can work in San Francisco | Yes, I can work in New York | Yes, but I would require relocation | No, not interested working in person or relocation)",
+  "[ANSWER, required] Do you currently, or will you in the future, need visa sponsorship to work in the United States (e.g. H-1B)?",
+  "[ANSWER, required] Why Cogent?",
+  "[ANSWER, required] While Cogent doesn't have set working hours, as a Series A startup in an increasingly competitive field, nights and weekend hours are not uncommon. Are you ready for or excited to work in this type of environment?",
+  "[ANSWER, optional] Tell us about a project that you're especially proud of.",
+  "[ANSWER, optional] Anything else you want to share?",
+  "[PROFILE, optional] Preferred Name (if applicable)",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Linkedin Profile (write N/A if you don't have one)"
+ ]
+}

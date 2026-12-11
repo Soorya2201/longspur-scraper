@@ -1,0 +1,129 @@
+{
+ "job_id": "higgsfield--member-of-technical-staff-platform-security--679d6125",
+ "date_folder": "2026-11-23",
+ "key": "ashby:35a4ffd3-4d00-45a4-af83-76ce11517b7a",
+ "company": "Higgsfield",
+ "title": "Member of Technical Staff, Platform Security",
+ "url": "https://jobs.ashbyhq.com/higgsfieldai/35a4ffd3-4d00-45a4-af83-76ce11517b7a",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "San Francisco Bay Area, USA",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "backend",
+  "ci/cd",
+  "debugging",
+  "distributed systems",
+  "docker",
+  "frontend",
+  "generative ai",
+  "kubernetes",
+  "linux",
+  "machine learning",
+  "mlops"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "$200K – $300K • Offers Equity • Offers Bonus",
+ "posted_at": "2026-11-23T17:03:03Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "Why work at Higgsfield AI? \n\nHiggsfield AI is the fastest-scaling generative AI company in history, hitting $1B in annual revenue run rate, 40M+ users worldwide, 6M+ generations per day, and powering 390 of Fortune 500 brands.\n\nWe're building at the absolute frontier of AI-powered video creation and next-generation creative tools. Joining Higgsfield means becoming part of a high-impact team shaping the future of AI-native experiences, at a company that isn't just moving fast, but rewriting what fast looks like.\n\nAbout the role:\n\nHiggsfield AI is looking for a highly technical, hands-on Platform Security Engineer to join Higgsfield Security and build the shared security infrastructure, services, and developer tools that enable engineering teams to securely build, deploy, and operate production systems at scale.\n\nIn this role, you will work as part of the Security team and closely with our Infrastructure, Product, and ML Engineering teams to design, implement, and operate foundational security capabilities across Higgsfield's engineering platform. Your responsibilities will include building centralized authentication and authorization infrastructure, securing software delivery pipelines, automating vulnerability remediation, and developing reusable security services that integrate directly into engineering workflows.\n\nThe ideal candidate is comfortable building production services, working across AWS, Kubernetes, Linux, and cloud-native infrastructure, and translating complex security requirements into scalable, reliable solutions that engineers can adopt without unnecessary friction.\n\nThis role carries direct ownership of shared platform security capabilities, from architecture and implementation through production deployment, adoption, and ongoing operations. You will help establish the technical foundations that allow Higgsfield to scale its engineering organization without scaling security risk.\n\nWhat you'll do:\n\n\nIDENTITY, AUTHENTICATION & AUTHORIZATION\n\n - Design, build, and operate shared authentication and authorization infrastructure across Higgsfield's services, APIs, and production environments.\n\n - Implement consistent identity propagation, service-to-service authentication, and resource-level authorization through reusable and standardized access control patterns.\n\n - Build centralized credential management and access brokering capabilities that eliminate unnecessary long-lived credentials and reduce exposure of sensitive infrastructure.\n\n - Implement workload identity, short-lived credentials, automated secret rotation, and least-privilege access across distributed services and cloud infrastructure.\n\n - Partner with Product and Infrastructure Engineering to develop secure backend-for-frontend patterns, API gateway integrations, and standardized service access controls.\n\n\nSECURE SOFTWARE DELIVERY & INFRASTRUCTURE AUTOMATION\n\n - Design and implement secure CI/CD infrastructure that enforces security requirements throughout the software development and deployment lifecycle.\n\n - Consolidate and harden build and deployment pipelines through reusable workflows, standardized security controls, and infrastructure automation.\n\n - Implement workload identity and least-privilege authorization for CI/CD systems, separating untrusted build execution from privileged deployment and artifact publishing workflows.\n\n - Build automated vulnerability remediation capabilities, including dependency and container image updates, validation, staged deployments, and safe rollback mechanisms.\n\n - Develop automated security checks for infrastructure configurations, software dependencies, open-source licenses, and deployment policies.\n\n - Partner with engineering teams to integrate security controls into existing developer workflows while minimizing operational overhead.\n\n\nSHARED SECURITY SERVICES & DEVELOPER PLATFORM\n\n - Build reusable security services, APIs, developer tools, and self-service workflows that enable product teams to adopt secure defaults without implementing security controls independently.\n\n - Develop standardized security components and deployment patterns that can be consistently adopted across engineering teams.\n\n - Translate security requirements into enforceable technical controls, including policy-as-code, automated validation, and continuous configuration checks.\n\n - Design security automation for employee and service access lifecycles, credential provisioning, vulnerability management, and security exception handling, in collaboration with the responsible teams.\n\n - Identify recurring engineering and security bottlenecks, develop scalable platform solutions, and drive their adoption across the organization.\n\n - Ensure shared security infrastructure remains reliable, maintainable, documented, and capable of supporting rapidly growing production workloads.\n\n\nSECURITY OBSERVABILITY, DETECTION & RESPONSE\n\n - Develop and maintain shared security observability capabilities across cloud infrastructure, applications, and distributed production services.\n\n - Build and integrate centralized logging, tracing, monitoring, and alerting to improve visibility into security-relevant events.\n\n - Implement security detection capabilities, including honeypots, canary resources, and automated signals for suspicious infrastructure activity where appropriate.\n\n - Develop automated workflows for identifying, triaging, and remediating security vulnerabilities and infrastructure misconfigurations.\n\n - Partner with Security Operations and Infrastructure Engineering to improve detection coverage, investigation capabilities, and incident response automation.\n\n - Validate that deployed security controls work effectively in production, measure their coverage, and continuously improve their reliability and effectiveness.\n\n\nTECHNICAL OWNERSHIP & CROSS-FUNCTIONAL COLLABORATION\n\n - Own platform security initiatives end-to-end, from identifying architectural risks and defining technical requirements through implementation, rollout, and production support.\n\n - Work directly with Infrastructure, Product, ML, and Security engineers to understand engineering workflows and develop practical security improvements.\n\n - Evaluate architectural tradeoffs involving security, developer productivity, performance, scalability, and operational reliability.\n\n - Establish technical standards and reusable patterns that reduce security inconsistencies across teams.\n\n - Drive adoption of platform security capabilities through documentation, developer enablement, and direct engineering collaboration.\n\n - Take accountability for the systems you build, including availability, operational readiness, incident response, and continuous improvement.\n\nRequirements:\n\n - Hands-on experience in Platform Engineering, Infrastructure Security, Security Engineering, or a related technical discipline, with a demonstrated track record of building and operating production infrastructure.\n\n - Deep understanding of AWS, Kubernetes, Linux, networking, and cloud-native distributed systems, including deployments, service communication, workload isolation, and troubleshooting.\n\n - Strong software engineering skills in languages such as Go, Python, or other systems-oriented programming languages, with experience developing production services, APIs, tools, and automation.\n\n - Practical experience designing and implementing authentication, authorization, service identity, and least-privilege access controls across distributed production environments.\n\n - Experience with workload identity, secrets management, credential lifecycle management, and modern authentication protocols such as OAuth 2.0 and OpenID Connect (OIDC).\n\n - Hands-on experience building, securing, or operating CI/CD pipelines, including automation, access controls, infrastructure as code, and secure deployment workflows.\n\n - Experience designing and operating distributed services with an understanding of reliability, scalability, observability, and incident recovery.\n\n - Ability to translate complex security requirements into reusable technical controls, developer tools, and automated workflows.\n\n - Experience with vulnerability management, infrastructure hardening, and automated security remediation.\n\n - Strong understanding of secure software development practices, dependency management, and supply chain security.\n\n - A track record of independently driving ambiguous, cross-functional engineering initiatives from architecture through deployment and adoption.\n\n - Experience collaborating with Infrastructure, Product, and Security Engineering teams to implement solutions that balance security with engineering velocity.\n\n - Strong technical ownership, sound judgment, and the ability to prioritize security risks and engineering investments in a fast-paced environment.\n\n - A hands-on, collaborative approach with the ability to design, build, and operate production security infrastructure, verify that controls work as intended, and drive adoption across engineering teams.\n\n*Nice to have:\n\n - Experience building internal developer platforms, shared infrastructure services, or developer self-service tooling.\n\n - Experience implementing centralized authorization solutions, policy engines, or fine-grained access control frameworks.\n\n - Familiarity with Cloudflare, API gateways, service meshes, and backend-for-frontend architectures.\n\n - Experience with GitOps, Terraform, policy-as-code, or automated infrastructure compliance.\n\n - Experience implementing software supply chain protections, artifact signing, build provenance, and secure software release processes.\n\n - Experience with detection engineering, security observability, canary infrastructure, or security automation platforms.\n\n - Experience working in an AI/ML infrastructure environment or supporting large-scale compute platforms.\n   \n\nCompensation & Benefits\n\n - We offer a competitive and thoughtfully structured compensation package designed to align with impact, experience, and long-term growth.\n\n - Base Salary: The anticipated salary range for this role is $200,000 - $300,000 depending on experience, skills, scope, and location.\n\n -  Bonus: This role is Bonus eligible and may participate in the Company's discretionary annual bonus program.\n\n - Equity: In addition to cash compensation, employees are eligible to participate in the company’s stock option program and share in Higgsfield’s long-term growth.\n\n - Benefits: We offer a comprehensive benefits package designed to support employees professionally and personally, including medical, dental, and vision insurance, a competitive 401(k) retirement plan with company matching, and additional benefits and perks.\n\n - The opportunity to work on ambitious AI products alongside a highly experienced, fast-moving, and international team.\n\n - Significant ownership, direct impact, and opportunities for professional growth as the company scales.\n\nThis is a hybrid role based in the San Francisco Bay Area. Team members are expected to work from our San Francisco office three full days per week, with the remaining days worked remotely and are expected to be available during agreed working hours and to maintain sufficient overlap with the relevant team’s time zone. We value in-person collaboration, active communication, responsiveness, and close partnership across teams.\n\nHiggsfield AI is an equal opportunity employer. We are committed to building a diverse and inclusive team and do not discriminate on the basis of race, color, religion, sex, gender identity or expression, sexual orientation, national origin, age, disability, veteran status, or any other protected characteristic.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/higgsfieldai/35a4ffd3-4d00-45a4-af83-76ce11517b7a/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship? If yes, select the type of sponsorship.",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "No",
+     "Yes, H1B Transfer",
+     "Yes, STEM OPT",
+     "Yes, TN",
+     "Yes, H1B Sponsorship",
+     "Yes, other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently based in the San Francisco Bay Area, or willing to relocate, and able to work in our San Francisco office at least 3 days per week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-11T14:34:14Z"
+ },
+ "output_resume": "builder/2026-11-23/resumes/higgsfield--member-of-technical-staff-platform-security--679d6125.docx",
+ "output_status": "builder/2026-11-23/status/higgsfield--member-of-technical-staff-platform-security--679d6125.json",
+ "output_answers": "builder/2026-11-23/answers/higgsfield--member-of-technical-staff-platform-security--679d6125.json",
+ "output_cover_letter": "builder/2026-11-23/cover_letters/higgsfield--member-of-technical-staff-platform-security--679d6125.docx",
+ "job_link": "https://jobs.ashbyhq.com/higgsfieldai/35a4ffd3-4d00-45a4-af83-76ce11517b7a",
+ "apply_link": "https://jobs.ashbyhq.com/higgsfieldai/35a4ffd3-4d00-45a4-af83-76ce11517b7a/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Will you now or in the future require visa sponsorship? If yes, select the type of sponsorship.  (options: No | Yes, H1B Transfer | Yes, STEM OPT | Yes, TN | Yes, H1B Sponsorship | Yes, other)",
+  "[ANSWER, optional] How did you hear about us?",
+  "[ANSWER, required] Are you currently based in the San Francisco Bay Area, or willing to relocate, and able to work in our San Francisco office at least 3 days per week?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn URL"
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "job_id": "inferact--mts-security-engineer--5f56ba28",
+ "date_folder": "older",
+ "key": "ashby:2db45f74-bed2-4cd6-aa0a-1f67c44302dd",
+ "company": "Inferact",
+ "title": "MTS, Security Engineer",
+ "url": "https://jobs.ashbyhq.com/inferact/2db45f74-bed2-4cd6-aa0a-1f67c44302dd",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "ci/cd",
+  "debugging",
+  "gpu",
+  "kubernetes",
+  "linux",
+  "networking",
+  "security",
+  "vllm"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$200K – $400K • Offers Equity",
+ "posted_at": "2026-10-02T16:42:16Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "OVERVIEW\n\nInferact's mission is to grow vLLM as the world's AI inference engine and accelerate AI progress by making inference cheaper and faster. Founded by the creators and core maintainers of vLLM, we sit at the intersection of models and hardware, a position that took years to build.\n\n\nABOUT THE ROLE\n\nWe're looking for a Member of Technical Staff, Security Engineer to build and operate the security foundations that protect Inferact's business, development environments, and infrastructure. You'll work across identity, cloud infrastructure, networking, endpoints, and security monitoring to put practical controls in place and make them reliable to operate. This is a hands-on role for someone who can investigate unfamiliar systems, identify the risks that matter most, and implement improvements directly.\n\nYou'll own infrastructure vulnerability management, strengthen access controls and security visibility, and establish practical detection and incident response capabilities. Working closely with IT, infrastructure, product security, and engineering, you'll turn findings into prioritized remediation, validate that changes work, and automate recurring security tasks. You'll combine engineering with operational ownership, helping shape how the security function grows while keeping the team focused on effective controls, useful telemetry, and clear accountability.\n\n\nSKILLS AND QUALIFICATIONS\n\nMinimum qualifications:\n\n - Hands-on experience securing cloud environments, production infrastructure, identity systems, endpoints, or enterprise networks.\n\n - Ability to implement and troubleshoot controls such as least-privilege access, multifactor authentication, network restrictions, secrets management, and security logging.\n\n - Experience investigating and prioritizing infrastructure vulnerabilities using exposure, exploitability, business impact, and remediation constraints, and validating that fixes work.\n\n - Experience investigating security events and supporting incident triage, containment, recovery, and follow-through on root causes.\n\n - Programming or scripting ability used to automate controls, integrate systems, improve detection, or reduce repetitive security work.\n\n - Sound technical judgment, clear written communication, and the ability to partner directly with IT and engineering owners while taking responsibility for implementation.\n\nPreferred qualifications:\n\n - Experience securing Kubernetes, cloud IAM, infrastructure as code, or production networks.\n\n - Experience with detection engineering, endpoint security, centralized logging, and incident investigation.\n\n - Familiarity with security controls for Mac, Windows, and Linux devices in a distributed company.\n\n - Experience protecting development environments and CI/CD infrastructure, including service identities, secrets, build access, and release permissions.\n\n - Experience building a security capability from an incomplete inventory or a lightly documented environment at a growing technology company.\n\nBonus points if you have:\n\n - Built automation that measurably improved remediation, access controls, detection quality, or incident investigation.\n\n - Supported AI infrastructure, GPU computing environments, or platforms deployed in customer cloud accounts.\n\n - Used AI-assisted security workflows with clear validation, access controls, auditability, and human review of consequential actions.\n\n\nLOGISTICS\n\n - Location: This role is based in San Francisco, California and is in-office only.\n\n - Compensation: Depending on background, skills, and experience, the expected annual base salary range for this position is $200,000 - $400,000 USD + equity.\n\n - Visa sponsorship: We sponsor visas on a case-by-case basis.\n\n - Benefits: Inferact offers generous health, dental, and vision benefits as well as 401(k) company match.\n\n\n\nInferact, Inc. is an E-Verify company, and you may review the Notice of E-Verify Participation https://drive.google.com/file/d/1TWSDK2aZycxydMvPle230QSwuQtuNIyM/view?usp=sharing and the Right to Work posters in English and Spanish https://drive.google.com/file/d/1WxUM6hcXhb3CuJ_nWgnMmHF99XsuT9sI/view?usp=sharing.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/inferact/2db45f74-bed2-4cd6-aa0a-1f67c44302dd/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub Handle",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please share a link to a personal project, open-source contribution, or technical blog post that you're most proud of or find most relevant to this role.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This is an on-site role based in San Francisco. If you're not already local, would you be open to relocating?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is the most serious vulnerability you found, triaged or fixed in infrastructure software? What was your part?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What changed because of your work? Give a number if you have one (for example CVEs, time to fix, issues closed).",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Where can we see it: a CVE, an advisory, a commit, a talk, or a person who saw the work? If the work is confidential, tell us what you can.",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about something significant you built, fixed, or changed that nobody asked you to. What made you decide it was worth doing, how did you get it shipped, and what happened as a result?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you personally configured or built a security control for a company's identity, devices, cloud, or development environment, and checked that it worked?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you personally helped take an infrastructure or endpoint vulnerability from discovery to a verified fix, including deciding its priority?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you personally investigated a security alert, suspicious activity, or incident? (A contained event or a well-investigated false alarm counts.)",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This is a hands-on individual contributor role. Are you comfortable personally implementing controls, investigating issues, and driving remediation?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 11,
+  "fetched_at": "2026-12-11T14:36:04Z"
+ },
+ "output_resume": "builder/older/resumes/inferact--mts-security-engineer--5f56ba28.docx",
+ "output_status": "builder/older/status/inferact--mts-security-engineer--5f56ba28.json",
+ "output_answers": "builder/older/answers/inferact--mts-security-engineer--5f56ba28.json",
+ "output_cover_letter": "builder/older/cover_letters/inferact--mts-security-engineer--5f56ba28.docx",
+ "job_link": "https://jobs.ashbyhq.com/inferact/2db45f74-bed2-4cd6-aa0a-1f67c44302dd",
+ "apply_link": "https://jobs.ashbyhq.com/inferact/2db45f74-bed2-4cd6-aa0a-1f67c44302dd/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Please share a link to a personal project, open-source contribution, or technical blog post that you're most proud of or find most relevant to this role.",
+  "[ANSWER, required] This is an on-site role based in San Francisco. If you're not already local, would you be open to relocating?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, optional] What is the most serious vulnerability you found, triaged or fixed in infrastructure software? What was your part?",
+  "[ANSWER, optional] What changed because of your work? Give a number if you have one (for example CVEs, time to fix, issues closed).",
+  "[ANSWER, optional] Where can we see it: a CVE, an advisory, a commit, a talk, or a person who saw the work? If the work is confidential, tell us what you can.",
+  "[ANSWER, optional] Tell us about something significant you built, fixed, or changed that nobody asked you to. What made you decide it was worth doing, how did you get it shipped, and what happened as a result?",
+  "[ANSWER, required] Have you personally configured or built a security control for a company's identity, devices, cloud, or development environment, and checked that it worked?",
+  "[ANSWER, required] Have you personally helped take an infrastructure or endpoint vulnerability from discovery to a verified fix, including deciding its priority?",
+  "[ANSWER, required] Have you personally investigated a security alert, suspicious activity, or incident? (A contained event or a well-investigated false alarm counts.)",
+  "[ANSWER, required] This is a hands-on individual contributor role. Are you comfortable personally implementing controls, investigating issues, and driving remediation?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] GitHub Handle",
+  "[PROFILE, required] Resume"
+ ]
+}

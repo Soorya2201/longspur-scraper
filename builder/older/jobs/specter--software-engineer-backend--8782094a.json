@@ -1,0 +1,64 @@
+{
+ "job_id": "specter--software-engineer-backend--8782094a",
+ "date_folder": "older",
+ "key": "ashby:e4046807-31e3-4974-82d0-50971972b2ed",
+ "company": "Specter",
+ "title": "Software Engineer - Backend",
+ "url": "https://jobs.ashbyhq.com/specter/e4046807-31e3-4974-82d0-50971972b2ed",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "backend",
+  "ci/cd",
+  "computer vision",
+  "data pipelines",
+  "databases",
+  "distributed systems",
+  "docker",
+  "full stack",
+  "javascript",
+  "kafka"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2025-10-03T06:53:52Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "Company Background\nSpecter's mission is to help automate the physical world.\n\nToday, we build video sensors with state-of-the-art AI agents that answer any question, anywhere in their environments. Our systems can automatically detect and reason about any physical activity captured on camera, from security incidents (e.g. perimeter intrusion, theft, LPR), to safety monitoring (e.g. PPE detection, injured people), to operational efficiency (e.g. material tracking, congestion monitoring). We offer both long range wireless (1km range) and wired sensor variants to suit any deployment.\n\nOur co-founders Xerxes and Philip are passionate about empowering our partners in the fast approaching world of physical AI and robotics. We are a small, fast growing team who hail from Anduril, Tesla, Uber, and the U.S. Special Forces.\n\n\n﻿﻿The Role﻿\nSpecter is hiring a backend engineer to design and scale the distributed systems that power our cloud-based perception platform. You'll build the services, data pipelines, and infrastructure that ingest, process, and serve real-time video, sensor, and computer vision data at scale. This role sits at the foundation of Specter's product stack—owning the reliability, performance, and scalability of the backend systems that everything else is built on.\n\n\n\nResponsibilities:\n\n - Architect and implement scalable backend services and data pipelines for high-throughput, real-time streams of video, sensor, and detection data.\n\n - Design and optimize distributed storage and compute systems for low-latency data access and high availability.\n\n - Develop and maintain infrastructure-as-code using Terraform to manage cloud resources in AWS.\n\n - Build and operate Kubernetes-based deployments with a focus on reliability, observability, and efficient resource utilization.\n\n - Design relational and time-series data models in PostgreSQL, optimizing for ingestion throughput and query performance.\n\n - Develop event-driven architectures using Kafka, SQS, or similar messaging systems.\n\n - Collaborate with perception and full-stack teams to define API contracts and data flow designs across real-time and analytical workloads.\n\n - Own the reliability of core backend systems, including on-call, incident response, and capacity planning.\n   \n   \n   \n\nQualifications:\n\n - Strong experience designing and operating distributed systems in production.\n\n - Deep proficiency in Python, Go, or Node.js with a solid foundation in systems-level thinking.\n\n - Extensive experience with AWS (EC2, ECS/EKS, S3, RDS, SQS, Lambda, VPC networking).\n\n - Hands-on experience with Terraform or equivalent infrastructure-as-code tools.\n\n - Strong PostgreSQL skills—schema design, query optimization, and migration strategies.\n\n - Experience with containerized deployments (Docker, Kubernetes) and CI/CD automation.\n\n - Familiarity with event-driven and streaming architectures (Kafka, Kinesis, or equivalent).\n\n - Solid understanding of networking, security, and identity management in cloud environments.\n\n - Interest in physical AI, IoT, or large-scale distributed sensing systems.",
+ "application": {
+  "status": "pending",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "application form not fetched yet"
+ },
+ "output_resume": "builder/older/resumes/specter--software-engineer-backend--8782094a.docx",
+ "output_status": "builder/older/status/specter--software-engineer-backend--8782094a.json",
+ "output_answers": "builder/older/answers/specter--software-engineer-backend--8782094a.json",
+ "output_cover_letter": "builder/older/cover_letters/specter--software-engineer-backend--8782094a.docx",
+ "job_link": "https://jobs.ashbyhq.com/specter/e4046807-31e3-4974-82d0-50971972b2ed",
+ "apply_link": "https://jobs.ashbyhq.com/specter/e4046807-31e3-4974-82d0-50971972b2ed",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not fetched yet; it will appear after the next scan."
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "job_id": "black-forest-labs--machine-learning-engineer-trust-and-safety--94dabdc1",
+ "date_folder": "2026-11-15",
+ "key": "ashby:f83d3aee-d270-4ef6-b7a4-845a38afb3aa",
+ "company": "Black Forest Labs",
+ "title": "Machine Learning Engineer - Trust and Safety",
+ "url": "https://jobs.ashbyhq.com/black-forest-labs/f83d3aee-d270-4ef6-b7a4-845a38afb3aa",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "San Francisco (United States)",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "agents",
+  "diffusion",
+  "embeddings",
+  "evaluation",
+  "fine-tuning",
+  "full stack",
+  "generative ai",
+  "machine learning",
+  "rag",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-15T09:07:01Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT BLACK FOREST LABS\n\nWe’re the team building the foundational layer for visual intelligence: multimodal models trained jointly on images, video, audio, and action to see, generate, and understand the world.\n\nOur founding team pioneered latent diffusion and Stable Diffusion, the breakthroughs that made generative AI accessible to millions. With FLUX, we're pushing into generative media at scale, machines that act in the physical world, and emerging applications in computer use.\n\nOur FLUX models top public benchmarks and run in production in some of the world's biggest platforms. We're a small, fast growing research lab competing with the largest companies in the world. From our labs in Freiburg to San Francisco, we're building what comes next.\n\n \n\n\nWHY THIS ROLE\n\nBlack Forest Labs’ products arm individuals with great creative power to produce novel media across a range of modalities. The quality of our models inevitably also gives bad actors the opportunity to create harmful, copyright-infringing, or illegal content.\n\nIn this role you will develop and improve our moderation system: a multilayered stack of detection models. Succeeding in this role requires creativity and familiarity with a large range of ML techniques. An effective solution that balances accuracy, cost, latency, and scalability will vary case-by-case, from classical ML fine-tuning, to RAG-based agents, to simple, lightweight semantic embeddings.\n\nOur ideal candidate is able to work across the full stack of ML engineering, collaborate cross-functionally with many teams, including legal, policy, go-to market, and infra, and has a real interest in the domains of AI safety and integrity.\n\n \n\n\nWHAT YOU’LL WORK ON\n\n - Develop ML models and systems to detect harmful and/or illegal content across a variety of classes and modalities\n\n - Collaborate with our core infrastructure team to integrate these models into a large-scale production serving pipeline\n\n - Handle customer requests and feedback on our moderation behavior, and make quick adjustments in response\n\n - Collaborate with our legal, policy, and product teams to design moderation policies that are technically feasible and effective while preserving a positive user experience\n\n\nWHAT WE’RE LOOKING FOR\n\n - Experience deploying VLMs at scale for the classification of multimodal content\n\n - Experience building AI systems around state-of-the-art open-source VLMs\n\n - Experience tuning models for classification tasks, including building eval sets, reasoning about precision/recall at threshold, and monitoring for drift\n\n - Comfort with the full stack of ML engineering: from research and experimentation to large-scale deployment\n\n\nNICE TO HAVE:\n\n - Comfort with the adversarial nature of generative AI moderation: prompt obfuscation, jailbreaks, output laundering, and evasion generally\n\n - Experience in moderation/safety space, preferably across a range of modalities (text, image, video, audio)\n\n - Experience optimizing VLM inference latency at scale\n\n - Experience with non-VLM solutions for safety classification (e.g., classical ML)\n\n - Domain knowledge and experience with content copyright and/or child safety moderation systems\n\n \n\n\nHOW WE WORK TOGETHER\n\nWe’re a distributed team with real offices that people actually use. This role is based in San Francisco, and you’ll join us in the office at least 2 days a week, or one full week every other week.\n\nEverything we do is grounded in four values:\n\n - Obsessed. We are a frontier research lab. The science has to be right, the understanding deep, the product beautiful.\n\n - Low Ego. The work speaks. The best idea wins, no matter who said it. Credit is shared. Nobody is above any task.\n\n - Bold. We take the ambitious bet. We ship, we do not wait for conditions to be perfect.\n\n - Kind. People over politics. We treat each other with genuine warmth. Agency without empathy creates chaos.\n\nIf this sounds like work you’d enjoy, we’d love to hear from you.\n\nBase Annual Salary:\n\nSF: $200,000–$300,000 + Equity\n\n \n\nNote: We may use AI-assisted tools to help organize applications. All hiring decisions are always made by our team.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/black-forest-labs/f83d3aee-d270-4ef6-b7a4-845a38afb3aa/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Linkedin Profile",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website/Portfolio/Github",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-11T14:34:22Z"
+ },
+ "output_resume": "builder/2026-11-15/resumes/black-forest-labs--machine-learning-engineer-trust-and-safety--94dabdc1.docx",
+ "output_status": "builder/2026-11-15/status/black-forest-labs--machine-learning-engineer-trust-and-safety--94dabdc1.json",
+ "output_answers": "builder/2026-11-15/answers/black-forest-labs--machine-learning-engineer-trust-and-safety--94dabdc1.json",
+ "output_cover_letter": "builder/2026-11-15/cover_letters/black-forest-labs--machine-learning-engineer-trust-and-safety--94dabdc1.docx",
+ "job_link": "https://jobs.ashbyhq.com/black-forest-labs/f83d3aee-d270-4ef6-b7a4-845a38afb3aa",
+ "apply_link": "https://jobs.ashbyhq.com/black-forest-labs/f83d3aee-d270-4ef6-b7a4-845a38afb3aa/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Linkedin Profile",
+  "[PROFILE, optional] Website/Portfolio/Github"
+ ]
+}

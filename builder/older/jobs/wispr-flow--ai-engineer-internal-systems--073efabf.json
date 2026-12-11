@@ -1,0 +1,130 @@
+{
+ "job_id": "wispr-flow--ai-engineer-internal-systems--073efabf",
+ "date_folder": "older",
+ "key": "ashby:96beb394-070d-4753-8cd5-5928a2657b3f",
+ "company": "Wispr Flow",
+ "title": "AI Engineer, Internal Systems",
+ "url": "https://jobs.ashbyhq.com/wispr-flow/96beb394-070d-4753-8cd5-5928a2657b3f",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 55,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California",
+  "Remote (US)"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "evaluation"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$220K – $350K • Offers Equity • Multiple Ranges",
+ "posted_at": "2026-09-12T01:04:56Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT WISPR\n\nWispr is an AI research and product company building the voice interface for computing. AI can now reason, code, and act. Yet, humans still do the work of the interface. We think that’s backwards. https://wisprflow.ai/post/the-master-plan\n\nOur first products are Flow, which lets you speak naturally in any application, and Notetaker, which builds context across conversations. We’re building toward an interface that can perceive, understand, and take action with earned trust. That means solving hard problems across models, systems, and product - and caring about the final human experience as deeply as the technology underneath it.\n\n\nWe’re a talent-dense team that holds strong opinions, tests them quickly, and builds technology that sparks joy. Our goal is to build the first voice interface used every day by a billion people.\n\n\n\n\n\nABOUT THE ROLE\n\nOur agents already write code and respond to incidents around the clock, but they can't yet tell when they're done, so every loop still ends with a human checking. You'd be the first to build the verification and evaluation layer that lets them finish with confidence.\n\n\n\n\nWHAT YOU'LL DO\n\n - Build end-to-end verification loops that let agents determine when their work is actually complete\n\n - Create fast, reliable testing environments and turn failures and human feedback into durable evaluation signals\n\n - Improve how context, instructions, skills, and memory are delivered to agents—and measure what makes them perform better\n\n - Operate the agent fleet as a production system and measure its quality, adoption, and impact\n\n\n\n\nYOU MAY BE A FIT IF\n\n - You've built internal tools that other engineers adopted, and you can explain how you measured their impact\n\n - You use agentic coding tools deeply and have specific opinions about where they succeed and fail\n\n - You've built evaluation or verification infrastructure such as test harnesses, CI systems, eval pipelines, or benchmarks\n\n - You can work hands-on across application code, infrastructure, and unfamiliar systems\n\n - You are empirical about your own work, attentive to subtle failure modes, and comfortable owning ambiguous problems\n\nPrior experience in voice, model training, or our product domains is not required.\n\n\n\n\nGET TO KNOW US\n\n - Our operating principles https://wisprflow.ai/post/our-operating-principles\n\n - Our Series B https://wisprflow.ai/post/series-b\n\n - Advancing HCI https://wisprflow.ai/post/advancing-hci\n\n - Introducing Wispr Advanced Interfaces Lab https://wisprflow.ai/post/wispr-labs\n\n\n\n\nLOGISTICS\n\nWe sponsor H1B, O1, EB1, L1, STEM OPT, and more. We can't guarantee sponsorship for every role, but if we make you an offer we'll make every reasonable effort, with help from our immigration law firm.\n\nWe strongly encourage you to apply even if you don't meet every qualification. The strongest candidates we meet rarely do, so don't exclude yourself prematurely. We're rethinking how humans interact with AI, and doing that well demands diversity of perspective and experience.\n\nWe're committed to a fair and accessible interview process. If you need any accommodations or adjustments, please let us know.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/wispr-flow/96beb394-070d-4753-8cd5-5928a2657b3f/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please provide an example or evidence of your exceptional ability.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why are you interested in this position?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please provide a 1-2 minute video (janky talking head is great, no editing) on why Wispr Flow is the company you'd like to scale to millions of users and talk briefly about the accomplishment you're most proud of",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently located in the Bay area and willing to work on-site? ",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No, but willing to relocate",
+     "No, only open to remote",
+     "No, but willing to travel 1wk per month to San Francisco"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the US for any employer?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-11T14:35:53Z"
+ },
+ "output_resume": "builder/older/resumes/wispr-flow--ai-engineer-internal-systems--073efabf.docx",
+ "output_status": "builder/older/status/wispr-flow--ai-engineer-internal-systems--073efabf.json",
+ "output_answers": "builder/older/answers/wispr-flow--ai-engineer-internal-systems--073efabf.json",
+ "output_cover_letter": "builder/older/cover_letters/wispr-flow--ai-engineer-internal-systems--073efabf.docx",
+ "job_link": "https://jobs.ashbyhq.com/wispr-flow/96beb394-070d-4753-8cd5-5928a2657b3f",
+ "apply_link": "https://jobs.ashbyhq.com/wispr-flow/96beb394-070d-4753-8cd5-5928a2657b3f/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Please provide an example or evidence of your exceptional ability.",
+  "[ANSWER, required] Why are you interested in this position?",
+  "[ANSWER, optional] Please provide a 1-2 minute video (janky talking head is great, no editing) on why Wispr Flow is the company you'd like to scale to millions of users and talk briefly about the accomplishment you're most proud of",
+  "[ANSWER, required] Are you currently located in the Bay area and willing to work on-site?  (options: Yes | No, but willing to relocate | No, only open to remote | No, but willing to travel 1wk per month to San Francisco)",
+  "[ANSWER, optional] Are you legally authorized to work in the US for any employer?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Website URL",
+  "[PROFILE, required] Resume"
+ ]
+}

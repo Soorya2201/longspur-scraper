@@ -1,0 +1,60 @@
+{
+ "job_id": "radical-numerics--member-of-technical-staff-distributed-systems--ed7a5a0a",
+ "date_folder": "older",
+ "key": "ashby:5a1d919c-89fa-4b41-9ce9-64443627d90c",
+ "company": "Radical Numerics",
+ "title": "Member of Technical Staff, Distributed Systems",
+ "url": "https://jobs.ashbyhq.com/radical-numerics/5a1d919c-89fa-4b41-9ce9-64443627d90c",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 85,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "Tokyo"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "backend",
+  "c++",
+  "compilers",
+  "cuda",
+  "debugging",
+  "deep learning",
+  "distributed systems",
+  "distributed training",
+  "docker",
+  "gpu",
+  "kubernetes"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-06-03T17:02:06Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT US\n\n\n\nRadical Numerics http://radicalnumerics.ai is an AI research lab building general biological intelligence. Our mission is to master the code of life, and our purpose is to reduce human suffering.\n\n\n\nOur team created Evo, and started the field of generative genomics. Our work was featured on the cover of Science https://www.science.org/doi/10.1126/science.ado9336, and presented by our CEO on the main stage of TED2025 https://www.youtube.com/watch?v=EnbfoFUFm2s. Evo was used to create the first AI-generated CRISPR-Cas9, and the first AI whole genome https://www.biorxiv.org/content/10.1101/2025.09.12.675911v1 from scratch. Evo 2 https://www.nature.com/articles/s41586-026-10176-5, featured in Nature, is the largest fully open source AI project across any domain.\n\n\n\nIn October, we introduced Omnii-1, the world's most advanced multimodal genome language model, and a leap toward general biological intelligence. It unifies 28 biological modalities, spanning DNA, RNA, proteins, epigenomics, and more, in a single model trained on trillions of tokens of biological data In a world first https://x.com/exnx/status/2112580926651904379, Omnii-1 designed the first AI-generated bacteriophages to be administered to a human patient with an antibiotic-resistant infection under compassionate use. We released this news alongside seven other project areas https://www.radicalnumerics.ai/radical-advances, showing the model’s breadth of applications.\n\n\n\nThe same generative breakthroughs that enable life-saving cures also lowers the barrier to creating engineered threats and AI-generated bioweapons. We believe these forces are inseparable. Radical Numerics was founded to develop both the power to design and the responsibility to defend.\n\n\n\nABOUT THE ROLE\n\n\nAs a Member of Technical Staff, Distributed Systems at Radical Numerics, you will design, build, and operate the data center & cloud environment that powers our large-scale training and inference. You will deliver high-performance, reliable, and cost-efficient compute so our researchers can move fast at scale, turning frontier infrastructure into the foundation for the next generation of biological world models.\n\n\n\nThis role is ideal for someone who combines distributed systems, deep operational instincts and has an interest in modern machine learning. You should care about how every layer of the cluster affects research velocity: provisioning and capacity, scheduling and multi-tenancy, storage and lineage, communication overhead, observability, and the reliability of long-running jobs across thousands of accelerators.\n\n\n\n\nWHAT YOU'LL DO\n\n - Operate and automate large GPU clusters. Own provisioning, imaging, and capacity planning across large distributed compute systems, with a focus on uptime, utilization, and cost efficiency.\n\n - Build a unified compute interface. Write software that abstracts cluster management and presents a single, ergonomic interface for training and inference, so researchers spend their time on science rather than infrastructure.\n\n - Extend scheduling and orchestration. Adapt systems like Kubernetes or Slurm for topology-aware placement, preemption, quotas, and fair-share multi-tenancy across competing workloads.\n\n - Maximize throughput and hardware efficiency. Profile and tune performance across the stack, including communication patterns, memory efficiency, custom kernels, compilation paths, and systems instrumentation, to ensure training compute is used effectively.\n\n - Improve reliability and recovery. Establish standards and mechanisms for robustness and error recovery, including monitoring, fault tolerance, checkpointing, and incident analysis for fast-moving research infrastructure.\n\n - Build reliable storage and artifact paths. Design durable paths for datasets, checkpoints, and logs, with clear retention and lineage that support reproducible, large-scale experimentation.\n\n - Collaborate across research and engineering. Partner closely with model researchers and training scientists to unblock large-scale runs, advise on parallelism and performance trade-offs, and design systems that support new scientific directions rather than constrain them.\n   \n   \n\n\nWHAT WE'RE LOOKING FOR\n\n - Track record building distributed systems, or operating large-scale GPU clusters and container orchestration systems such as Kubernetes or Slurm.\n\n - Proficiency in building performant, maintainable software in at least one backend language (we use Python and Rust), with a focus on performance and reliability.\n\n - Strong systems background spanning Linux, networking, and infrastructure-as-code.\n\n - Strong understanding of modern deep learning frameworks and their systems internals (e.g., PyTorch, Triton, CUDA, C++).\n\n - Ability to debug complex, multi-layered systems involving distributed training, memory and performance regressions, and reliability issues in large codebases.\n\n - Comfort operating across the stack and owning projects end to end, with a bias toward initiative and execution.\n\n - Excellent written and verbal communication skills bridging technical and scientific domains.\n   \n\n\nNICE TO HAVE\n\n - Familiarity with CUDA/NCCL and performance profiling for distributed training and inference.\n\n - Experience supporting large-scale distributed training for frontier or foundation models.\n\n - Contributions to open-source ML systems or infrastructure such as PyTorch, Torchtitan, or Megatron-LM.\n\n - Familiarity with ML runtimes, compilers, numerics, communication libraries, and custom kernel development.\n\n - Experience improving researcher productivity through infrastructure design, developer tooling, or workflow improvements.\n\n - Background in applied math, systems, computational biology, or related quantitative sciences.\n   \n   \n\n\nWHY RADICAL NUMERICS\n\n - Help build the computational foundation for multimodal biological world models aimed at rapid detection, response, and countermeasures across global health.\n\n - Work on systems problems at the frontier of distributed training, architecture, and numerics, in service of real biological applications.\n\n - Join a collaborative culture that values rigor, creativity, and cross-disciplinary partnership across AI labs, biotechs, hospital systems, and research institutes.\n\n - Competitive compensation, comprehensive benefits, and support for continual learning.\n\nRadical Numerics is committed to equal employment opportunity and does not discriminate in any employment opportunities or practices based on an individual's race, color, creed, gender (including gender identity and gender expression), religion (all aspects of religious beliefs, observance or practice, including religious dress or grooming practices), marital status, registered domestic partner status, age, national origin or ancestry (including language use restrictions and possession of a driver’s license issued under California Vehicle Code section 12801.9), natural hair, physical or mental disability, political affiliation, medical condition (including cancer or a record or history of cancer, and genetic characteristics), sex (including pregnancy, childbirth, breastfeeding or related medical condition), genetic information, sexual orientation, military and veteran status or any other consideration made unlawful by federal, state, or local laws. It also prohibits unlawful discrimination based on the perception that anyone has any of those characteristics, or is associated with a person who has or is perceived as having any of those characteristics.\n\nRadical Numerics participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.",
+ "application": {
+  "status": "pending",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "application form not fetched yet"
+ },
+ "output_resume": "builder/older/resumes/radical-numerics--member-of-technical-staff-distributed-systems--ed7a5a0a.docx",
+ "output_status": "builder/older/status/radical-numerics--member-of-technical-staff-distributed-systems--ed7a5a0a.json",
+ "output_answers": "builder/older/answers/radical-numerics--member-of-technical-staff-distributed-systems--ed7a5a0a.json",
+ "output_cover_letter": "builder/older/cover_letters/radical-numerics--member-of-technical-staff-distributed-systems--ed7a5a0a.docx",
+ "job_link": "https://jobs.ashbyhq.com/radical-numerics/5a1d919c-89fa-4b41-9ce9-64443627d90c",
+ "apply_link": "https://jobs.ashbyhq.com/radical-numerics/5a1d919c-89fa-4b41-9ce9-64443627d90c",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not fetched yet; it will appear after the next scan."
+ ]
+}

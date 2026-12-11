@@ -1,0 +1,193 @@
+{
+ "job_id": "chai-discovery--security-engineer-detection-response--fe58198b",
+ "date_folder": "2026-12-08",
+ "key": "ashby:c3750df4-1e0d-4c4c-b9a8-ed8359c03087",
+ "company": "Chai Discovery",
+ "title": "Security Engineer, Detection & Response",
+ "url": "https://jobs.ashbyhq.com/chaidiscovery/c3750df4-1e0d-4c4c-b9a8-ed8359c03087",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 80,
+ "priority_company": false,
+ "locations": [
+  "San Francisco office",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "debugging",
+  "gpu",
+  "kubernetes",
+  "networking",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-09T02:02:46Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT CHAI DISCOVERY\n\nChai Discovery builds the computer-aided design suite for molecules. Eli Lilly https://endpoints.news/eli-lilly-chai-discovery-sign-ai-software-deal/, GSK https://endpoints.news/chai-discovery-signs-gsk-deal-to-make-biologics-with-ai/, Pfizer https://www.forbes.com/sites/amyfeldman/2026/06/04/why-pfizer-and-eli-lilly-are-betting-on-this-13-billion-ai-drug-discovery-startup/, Bristol Myers Squibb https://www.linkedin.com/feed/update/urn:li:activity:7496300911523246080/, argenx https://x.com/chaidiscovery/status/2077422480617267230?s=20 and Novartis https://www.chaidiscovery.com/news/novartis-partnership all use Chai to power drug discovery programs. AI is reinventing life sciences the same way it reinvented software engineering, and our team is building that future.\n\nWe train frontier models that learn the underlying foundations of biochemical structure and interaction. We pair this with a computational workspace to iterate on molecules from idea to medicine, helping scientists move faster and develop medicines beyond the reach of existing methods.\n\nWe value diverse perspectives and are ready to find greatness in unexpected places.\n\n\n\n\nABOUT THE ROLE\n\nSecurity is what earns Chai the trust of the world’s largest pharma companies. We’re looking for our second security engineer to build and own detection and response.\n\nWe train foundation models that can design molecules and build the software scientists use to develop new medicines. We need to protect both our own research and our partners’ drug discovery programs, across the product and the GPU infrastructure behind it.\n\nThere are some unusually interesting security challenges about Chai's business:\n\n - A valuable drug design can fit in a few lines of text.\n\n - Researchers routinely move large datasets and model checkpoints across clouds.\n\n - And as we accelerate autoresearch, agents will increasingly write code, run experiments, and interact with these systems.\n\nYou’ll decide where we need visibility, build the detection pipelines and tripwires, and lead investigations and incident response. You’ll work closely with other security leads and the engineers building our product and infrastructure. We’re early enough that you will help design and build this function end to end.\n\n\n\n\nWHAT YOU’LL WORK ON\n\n - Build logging pipelines across cloud infrastructure, Kubernetes, and identity systems, and connect activity across research and production workloads.\n\n - Write and test detections for threats to model weights, research data, and partner drug designs. Deploy tripwires such as canary tokens and honeypots.\n\n - Investigate suspicious activity and lead incidents through containment, root cause analysis, and remediation.\n\n - Build tools and automation that give investigations better context and shorten the time from an alert to a useful answer.\n\n - Develop detection and response capabilities for agent environments as we accelerate autoresearch.\n\n - Work directly with engineers to fix the problems incidents expose and improve our defenses.\n\n\n\n\nABOUT YOU\n\nWe’re looking for an engineer who specializes in security and has a particular strength in detection and response. You understand the systems you defend, like getting into the details, and can turn that understanding into code.\n\nWe look for:\n\n - Experience building detection pipelines, integrating new data sources, and deploying detections in production.\n\n - The ability to explain how you tested a detection, what it caught, and how you improved its coverage or reduced noise.\n\n - Experience investigating incidents and taking them through to a fix.\n\n - Strong systems fundamentals across networking, cloud infrastructure, identity, and software deployment.\n\n - The ability to write production code and work directly with engineers.\n\n - Judgment about where a small team should spend its time, including where agents and automation can make the work more effective.\n\nExperience building at a growing company is useful. A background in biology is not required.\n\nThis is a hands-on role based in our San Francisco office, five days a week.\n\n \n\n\nWE OFFER\n\nThe opportunity to work at the vanguard of AI research and frontier biology, with world-class people, on a mission that matters. We protect and promote a culture of high velocity and ownership. We compensate our team accordingly.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/chaidiscovery/c3750df4-1e0d-4c4c-b9a8-ed8359c03087/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Homepage or LinkedIn",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "GitHub",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why are you interested in working at Chai?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What other roles or paths are you weighing right now?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about a detection, telemetry pipeline, or response system you built.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Now that attackers have AI, what are the top 3 things you'd prioritize for a company like Chai?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "And what's the biggest FUD going around that you refuse to be distracted by?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you prepared to work 5+ days per week in our San Francisco office?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When can you start?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which best describes your current work authorization in the United States?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "US citizen, permanent resident, or otherwise authorized without sponsorship",
+     "F-1 OPT or STEM OPT",
+     "H-1B at a university, hospital, or nonprofit research institute",
+     "H-1B at a company",
+     "O-1, TN, E-3, or L-1",
+     "J-1",
+     "Authorization through a spouse or pending green card (H-4, J-2, L-2, or I-485 EAD)",
+     "Not currently authorized to work in the US"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "When does your current work authorization expire?",
+    "required": false,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Anything else about your work authorization we should know?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 11,
+  "fetched_at": "2026-12-11T14:34:01Z"
+ },
+ "output_resume": "builder/2026-12-08/resumes/chai-discovery--security-engineer-detection-response--fe58198b.docx",
+ "output_status": "builder/2026-12-08/status/chai-discovery--security-engineer-detection-response--fe58198b.json",
+ "output_answers": "builder/2026-12-08/answers/chai-discovery--security-engineer-detection-response--fe58198b.json",
+ "output_cover_letter": "builder/2026-12-08/cover_letters/chai-discovery--security-engineer-detection-response--fe58198b.docx",
+ "job_link": "https://jobs.ashbyhq.com/chaidiscovery/c3750df4-1e0d-4c4c-b9a8-ed8359c03087",
+ "apply_link": "https://jobs.ashbyhq.com/chaidiscovery/c3750df4-1e0d-4c4c-b9a8-ed8359c03087/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Homepage or LinkedIn",
+  "[ANSWER, required] Why are you interested in working at Chai?",
+  "[ANSWER, required] What other roles or paths are you weighing right now?",
+  "[ANSWER, required] Tell us about a detection, telemetry pipeline, or response system you built.",
+  "[ANSWER, required] Now that attackers have AI, what are the top 3 things you'd prioritize for a company like Chai?",
+  "[ANSWER, required] And what's the biggest FUD going around that you refuse to be distracted by?",
+  "[ANSWER, required] Are you prepared to work 5+ days per week in our San Francisco office?",
+  "[ANSWER, required] When can you start?",
+  "[ANSWER, required] Which best describes your current work authorization in the United States?  (options: US citizen, permanent resident, or otherwise authorized without sponsorship | F-1 OPT or STEM OPT | H-1B at a university, hospital, or nonprofit research institute | H-1B at a company | O-1, TN, E-3, or L-1 | J-1 | Authorization through a spouse or pending green card (H-4, J-2, L-2, or I-485 EAD) | Not currently authorized to work in the US)",
+  "[ANSWER, optional] When does your current work authorization expire?",
+  "[ANSWER, optional] Anything else about your work authorization we should know?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, optional] GitHub",
+  "[PROFILE, required] Resume"
+ ]
+}

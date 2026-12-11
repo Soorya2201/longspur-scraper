@@ -1,0 +1,198 @@
+{
+ "job_id": "fluidstack--software-engineer-networking--b2f8ebe4",
+ "date_folder": "older",
+ "key": "ashby:d6adcc24-25dc-4e11-ae95-8c4d02c3fe82",
+ "company": "Fluidstack",
+ "title": "Software Engineer, Networking",
+ "url": "https://jobs.ashbyhq.com/fluidstack/d6adcc24-25dc-4e11-ae95-8c4d02c3fe82",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 69,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA",
+  "Austin, TX",
+  "London, UK",
+  "New York, NY",
+  "Seattle, WA",
+  "London, London"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "debugging",
+  "llm",
+  "networking",
+  "python",
+  "rest apis",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [
+  "go",
+  "grpc"
+ ],
+ "warnings": [],
+ "salary": "$173K – $279K • Offers Equity",
+ "posted_at": "2026-10-26T22:25:20Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT FLUIDSTACK\n\nWe exist to make humanity more free. For most of human history, you farmed or you starved. Technology gave people more time for the things they wanted to do, instead of things they had to do. Powerful AI will be the biggest lever for human choice we've ever built - but only if models are aligned with what humanity actually wants. There are groups building AI who don't share these goals. Whoever deploys frontier compute infrastructure fastest will decide whether AI expands human freedom or shrinks it. \n\n\nWe're singularly focused on delivering 10 to 100s of GWs of compute faster than anyone else, rethinking every layer of the stack. We acquire power, design and build data centers, and operate them - with teams spanning hardware and software. Speed and scale are our key differentiators. Come be a part of building civilization-scale infrastructure for AI.\n\n\nWe hire people who care deeply about this problem space. If that is you, please apply!\n\n\n\n\nHOW WE OPERATE\n\n - Be a barrel. Full autonomy. Own things end to end, take on scope without being asked, no permission required to operate outside your core role.\n\n - Insane urgency. We drive everything forward as fast as possible.\n\n - Reason from first principles. Challenge every assumption. Zero analogy thinking, no egos, the best idea wins.\n\n - Love of the game. The frontier of AI is the most interesting problem of our time. We put in long hours at high intensity to push the frontier forward.\n\n - Build something that actually matters. If you're going to spend your time, spend it on something that matters to the world.\n\n\n\n\nTHE PRODUCTION ENGINEERING TEAM\n\nExamples of key exciting problems the team is working on\n\n - Turn every network fault from a mystery into a closed ticket: link diagnostics across router-router and NIC-to-router paths, remote command execution across the fleet, and repair visualization that shows exactly what's broken and why. At this scale, debugging has to be systematic, not artisanal.\n\n - Build the network repair pipeline that runs itself: from automated fault detection through RMA initiation, ticket integration, transceiver lifecycle tracking, and return to service, across DC fabric, edge, and host-to-network layers. When a new site comes online every six months, manual repair doesn't keep up.\n\n - Build the network monitoring platform for a fleet that never stops growing: define requirements, alerting lifecycle, and health dashboards from scratch, for infrastructure spanning multiple hyperscale sites today and 10s to 100s of GWs ahead. It doesn't exist yet. We're building it.\n\n\nROLE SCOPE\n\n - Own network fleet health end to end. Define the realtime monitoring requirements, build the alerting lifecycle, and ship the dashboards that give every on-call engineer a true picture of network state across all sites.\n\n - Build active debugging tooling. Link diagnostics, remote command execution across the fleet, and repair visualization — the tools that turn a network fault from a mystery into a solvable problem, fast.\n\n - Turn repair into a pipeline, not a procedure. Build the automation that takes a network failure from detection through parts management and return to service. Ticket integration, repair lifecycle pipelines, transceiver and optics tracking — owned, not improvised.\n\n - Own network qualification and validation. Build the frameworks that gate new sites and hardware into production. You define what a healthy network looks like before it carries traffic.\n\n - Own end-to-end reliability, scalability, and operation of the network at-scale. Fluidstack is building one of the largest datacenter networks in the world and that can only be accomplished with aggressive automation, tooling, and incident discipline.\n\n\nWHAT WE'RE LOOKING FOR\n\nThe below is a starting point. We always make space for exceptional people, so if you don't fit this role exactly, tell us where you would. https://jobs.ashbyhq.com/fluidstack/05c2e69c-42f9-4fcb-9cf0-a467aaf98f1c\n\n - You treat toil as a bug. If diagnosing a link failure requires SSHing into boxes and running commands by hand, you build the tool that does it for you.\n\n - You think in systems. You understand how a transceiver fault, a misconfigured route, and a power event each propagate differently — and you build tooling that can tell them apart.\n\n - You move toward ambiguity, not away from it. You walk into the fog, build the map, and explain it to everyone else.\n\n - You learn at a steep slope. You reach real competence in an unfamiliar domain fast. We value this over existing expertise.\n\n - You carry a pager without flinching. You run the incident, write the postmortem, fix the systemic cause, and move on.\n\n - You're fluent with AI tooling. LLM APIs, MCP servers, and agentic frameworks, and you drive Claude Code, Cursor, or similar every day.\n\n - You've shipped production network tooling or automation that other teams depend on, and you're comfortable in any language using AI coding tools.\n\n - You’ve developed automation tools in Go and Python, are experienced in link diagnostics, optical networks, and understanding network monitoring (gNMI, gRPC, NETCONF, SONiC)\n\n - Bonus: RMA and repair lifecycle automation. Large-scale datacenter fabric (BGP, ECMP, spine-leaf). Out-of-band network management.\n\n\nSALARY & BENEFITS\n\n - Competitive total compensation package (salary + equity).\n\n - Retirement or pension plan, in line with local norms.\n\n - Health, dental, and vision insurance.\n\n - Generous PTO policy, in line with local norms.\n\nWe are committed to pay equity and transparency.\n\nFluidstack is an Equal Employment Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability and protected veterans’ status, or any other characteristic protected by law. Fluidstack will consider for employment qualified applicants with arrest and conviction records pursuant to applicable law.\n\n\nApplicant Privacy Notice https://fluidstack.io/legal/applicant-privacy-notice\nAI Screening Notice https://fluidstack.io/legal/ai-screening-notice\nAshby Bias Audit https://fluidstack.io/legal/ashby-bias-audit\n\n\n\nYou will receive a confirmation email once your application has successfully been accepted. If there is an error with your submission and you did not receive a confirmation email, please email careers@fluidstack.io with your resume/CV, the role you've applied for, and the date you submitted your application--  someone from our recruiting team will be in touch. \n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/fluidstack/d6adcc24-25dc-4e11-ae95-8c4d02c3fe82/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you open to travel?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you  open to relocation?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Office Location",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Austin, Texas",
+     "London, United Kingdom",
+     "New York, New York",
+     "San Francisco, California",
+     "Phoenix, Arizona",
+     "Seattle, Washington",
+     "N/A - This is a remote role"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "I am authorized to work in the United States.",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "I will now or in the future need assistance with a work visa.",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently subject to any agreement (such as a non‑compete, non‑solicitation, non‑disclosure, or similar restriction) that could limit your ability to perform this role?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No",
+     "Not Sure",
+     "N/A"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If presented with an offer, when would be the earliest you would be available to start?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "One week",
+     "Two weeks",
+     "Three weeks",
+     "One month",
+     "One month +"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about something you’ve built/done that you think is genuinely cool, big or small, work or personal.",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about this job opportunity?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Agency or Non-Fluidstack Recruiter",
+     "Fluidstack Recruiter",
+     "Fluidstack Website",
+     "Job Board (Indeed, Glassdoor, etc.)",
+     "LinkedIn",
+     "Newsletter",
+     "Recruiting Event",
+     "Referral",
+     "X",
+     "Other"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 9,
+  "fetched_at": "2026-12-11T14:34:38Z"
+ },
+ "output_resume": "builder/older/resumes/fluidstack--software-engineer-networking--b2f8ebe4.docx",
+ "output_status": "builder/older/status/fluidstack--software-engineer-networking--b2f8ebe4.json",
+ "output_answers": "builder/older/answers/fluidstack--software-engineer-networking--b2f8ebe4.json",
+ "output_cover_letter": "builder/older/cover_letters/fluidstack--software-engineer-networking--b2f8ebe4.docx",
+ "job_link": "https://jobs.ashbyhq.com/fluidstack/d6adcc24-25dc-4e11-ae95-8c4d02c3fe82",
+ "apply_link": "https://jobs.ashbyhq.com/fluidstack/d6adcc24-25dc-4e11-ae95-8c4d02c3fe82/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you open to travel?",
+  "[ANSWER, required] Are you  open to relocation?",
+  "[ANSWER, required] Office Location  (options: Austin, Texas | London, United Kingdom | New York, New York | San Francisco, California | Phoenix, Arizona | Seattle, Washington | N/A - This is a remote role)",
+  "[ANSWER, required] I am authorized to work in the United States.",
+  "[ANSWER, required] I will now or in the future need assistance with a work visa.",
+  "[ANSWER, required] Are you currently subject to any agreement (such as a non‑compete, non‑solicitation, non‑disclosure, or similar restriction) that could limit your ability to perform this role?  (options: Yes | No | Not Sure | N/A)",
+  "[ANSWER, required] If presented with an offer, when would be the earliest you would be available to start?  (options: One week | Two weeks | Three weeks | One month | One month +)",
+  "[ANSWER, optional] Tell us about something you’ve built/done that you think is genuinely cool, big or small, work or personal.",
+  "[ANSWER, required] How did you hear about this job opportunity?  (options: Agency or Non-Fluidstack Recruiter | Fluidstack Recruiter | Fluidstack Website | Job Board (Indeed, Glassdoor, etc.) | LinkedIn | Newsletter | Recruiting Event | Referral | X | Other)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn Profile"
+ ]
+}

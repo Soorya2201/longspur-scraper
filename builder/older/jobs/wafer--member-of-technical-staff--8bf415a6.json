@@ -1,0 +1,61 @@
+{
+ "job_id": "wafer--member-of-technical-staff--8bf415a6",
+ "date_folder": "older",
+ "key": "ashby:24e660d5-090d-4dc5-9a5f-274ba853e751",
+ "company": "Wafer",
+ "title": "Member of Technical Staff",
+ "url": "https://jobs.ashbyhq.com/wafer/24e660d5-090d-4dc5-9a5f-274ba853e751",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 77,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "compilers",
+  "cuda",
+  "distributed systems",
+  "evaluation",
+  "gpu",
+  "llm",
+  "machine learning",
+  "optimization",
+  "triton",
+  "vllm"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [],
+ "salary": "$250K • Offers generous equity. Fully covered medical, dental and vision. Daily lunch and dinner. Unlimited PTO and parental leave. $1K/month housing stipend if you live within half a mile of the office. Visa sponsorship available.",
+ "posted_at": "2026-07-20T19:56:12Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "MEMBER OF TECHNICAL STAFF\n\nAt Wafer, we're building AI systems that automatically optimize inference workloads across silicon. The goal is fungible token capacity: any accelerator, optimized to serve inference as efficiently as possible.\n\nInference performance depends on how well models use the hardware underneath them. Gains across kernels, compilers, runtimes and serving systems can be dramatic, but they're hard-won, hardware-specific and slow to reproduce on every new accelerator. We're automating that work, and running it in production. Wafer serves trillions of tokens for mission-critical workloads at fast-growing AI startups, so what you build is live in real traffic, not a benchmark.\n\nMembers of Technical Staff build the core of Wafer: the kernels, inference engine, optimization agents and infrastructure behind every workload we serve. Our forward deployed engineers run customer deployments and bring you the hardest problems they find.\n\n \n\n\nWHAT YOU'LL DO\n\n - Write and optimize high-performance kernels, and work across inference engine internals and serving infrastructure.\n\n - Build AI agents that do inference engineering autonomously.\n\n - Design, deploy and operate heterogeneous clusters across hardware vendors.\n\n - Solve the hardest problems that come out of production, when a workload needs a fix in the engine, the kernels or the agents.\n\n - Shape the roadmap from what you see in the system under real load.\n\n \n\n\nWHAT WE LOOK FOR\n\n - You're an exceptional engineer who has shipped and operated production systems, and can still open a profiler, read a trace and find the problem yourself.\n\n - Depth in at least one of: GPU kernels (CUDA, Triton, ROCm or similar), inference engines (vLLM, SGLang, TensorRT-LLM), ML compilers, or large-scale distributed systems. Inference experience helps, but it matters more that you can take an unfamiliar system and own it within a week.\n\n - You work without a spec. You take a half-defined problem and come back with a scoped answer, not a list of questions.\n\n \n\n\nWHY WAFER\n\n - The problems are at the frontier: making models run fast on whatever silicon exists, automatically.\n\n - Your work ships to production traffic at scale, quickly.\n\n - No narrow lanes. You'll work across the stack at a company scaling extremely fast.\n\n\nHOW WE EVALUATE\n\nWe score every candidate on seven values:\n\n 1. Infinitely Resourceful\n\n 2. Exceptionalism\n\n 3. Unreasonable Standards\n\n 4. Company Over Self\n\n 5. High EQ\n\n 6. Learns Quickly\n\n 7. First Principles Thinker\n\n \n\n\nCOMPENSATION AND BENEFITS\n\n - $250K + generous equity.\n\n - Fully covered medical, dental, and vision insurance.\n\n - Daily lunch and dinner, unlimited PTO, and parental leave.\n\n - $1K/month housing stipend (post-tax) if you live within walking distance (0.5 miles) from the office.\n\n - Covered Uber/Waymo from/to office.\n\n - Relocation allowance and benefits.\n\n - Visa sponsorship available.\n\n \n\n\nHOW WE WORK\n\nOn-site in San Francisco, five days a week. Small team with massive surface area and ownership. We don't see engineers as code writers but as problem solvers. Nearly all of your time is engineering, not meetings.",
+ "application": {
+  "status": "pending",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "application form not fetched yet"
+ },
+ "output_resume": "builder/older/resumes/wafer--member-of-technical-staff--8bf415a6.docx",
+ "output_status": "builder/older/status/wafer--member-of-technical-staff--8bf415a6.json",
+ "output_answers": "builder/older/answers/wafer--member-of-technical-staff--8bf415a6.json",
+ "output_cover_letter": "builder/older/cover_letters/wafer--member-of-technical-staff--8bf415a6.docx",
+ "job_link": "https://jobs.ashbyhq.com/wafer/24e660d5-090d-4dc5-9a5f-274ba853e751",
+ "apply_link": "https://jobs.ashbyhq.com/wafer/24e660d5-090d-4dc5-9a5f-274ba853e751",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not fetched yet; it will appear after the next scan."
+ ]
+}

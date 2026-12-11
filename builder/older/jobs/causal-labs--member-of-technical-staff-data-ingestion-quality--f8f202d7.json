@@ -1,0 +1,53 @@
+{
+ "job_id": "causal-labs--member-of-technical-staff-data-ingestion-quality--f8f202d7",
+ "date_folder": "older",
+ "key": "ashby:75465d66-8993-444a-821b-73b14bbe5a5f",
+ "company": "Causal Labs",
+ "title": "Member of Technical Staff — Data Ingestion & Quality",
+ "url": "https://jobs.ashbyhq.com/causal/75465d66-8993-444a-821b-73b14bbe5a5f",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California",
+  "Singapore"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "data pipelines",
+  "machine learning",
+  "robotics",
+  "spark"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-07-19T00:53:57Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "Our mission is general causal intelligence; AI that is capable of (1) predicting the future and (2) identifying the actions to alter it.\n\n\n\nTo achieve this breakthrough, we are building a Large Physics foundation Model (LPM) because physical systems, unlike text or images, are governed by verifiable cause and effect. We believe that scaling on physics will enable an understanding of causality required to predict and control physical systems, starting with weather.\n\n\n\nOur founding team has built and deployed AI against the physical world in robotics, drug discovery, and particle physics at institutions like DeepMind, Waymo, Cruise, Insitro, Nabla Bio, and CERN.\n\n\n\nWe look for data engineers who are excited to tackle unsolved problems. Data is critical to any ML model but is especially consequential for our thesis to learn physics from sensory observations. The vast majority of meaningful progress in AI comes not from new architectures, but from training on data that is carefully curated with specific characteristics, quality, and scale. \n\n\n\nResponsibilities\n\nYour mission is to own every dataset end to end — from discovering the source and securing access, to writing the pipelines that ingest it, to guaranteeing it enters training clean, standardized, and correct.\n\n - Research and source new modalities of multimodal physical data (e.g. sparse sensors, point clouds, hyperspectral imagery, radar), and secure access through partnerships, vendors, and public archives\n\n - Build petabyte-scale data pipelines (e.g. Apache Spark) that ingest each source into our storage in standardized, training-ready form, across both batch and streaming — including the orchestration, storage, and monitoring they need where shared platform infrastructure doesn't yet exist\n\n - Develop quality metrics that measure coverage, correctness, and consistency across sources — and catch the subtle inconsistencies (sensor bias, drift, processing artifacts) that silently degrade models\n\n - Design and implement automated QA checks that continuously measure and monitor data quality over time, and own the verdicts they produce\n\n - Write technical requirements and provide actionable feedback to external data vendors and partners\n\n - Collaborate with researchers to validate that new and improved datasets translate into model performance\n\n\n\nWhat we're looking for\n\nWe value a relentless approach to problem-solving, rapid execution, and the ability to quickly learn in unfamiliar domains.\n\n - Demonstrated experience building large-scale data pipelines, QA systems, or evaluation workflows (e.g. Spark, Ray, Beam)\n\n - Detail-oriented in identifying subtle data inconsistencies and issues that could affect quality, with the ability to understand how quality impacts model performance\n\n - Comfortable going deep on unfamiliar source material — reading format specifications, sensor documentation, and vendor manuals to get ingestion exactly right\n\n - Experience working with external data vendors and partners, from technical evaluation to ongoing feedback\n\n - Owns deliverables end-to-end, from collecting and translating requirements to autonomously driving execution",
+ "application": {
+  "status": "pending",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "application form not fetched yet"
+ },
+ "output_resume": "builder/older/resumes/causal-labs--member-of-technical-staff-data-ingestion-quality--f8f202d7.docx",
+ "output_status": "builder/older/status/causal-labs--member-of-technical-staff-data-ingestion-quality--f8f202d7.json",
+ "output_answers": "builder/older/answers/causal-labs--member-of-technical-staff-data-ingestion-quality--f8f202d7.json",
+ "output_cover_letter": "builder/older/cover_letters/causal-labs--member-of-technical-staff-data-ingestion-quality--f8f202d7.docx",
+ "job_link": "https://jobs.ashbyhq.com/causal/75465d66-8993-444a-821b-73b14bbe5a5f",
+ "apply_link": "https://jobs.ashbyhq.com/causal/75465d66-8993-444a-821b-73b14bbe5a5f",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not fetched yet; it will appear after the next scan."
+ ]
+}

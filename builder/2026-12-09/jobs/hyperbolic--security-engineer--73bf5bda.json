@@ -1,0 +1,130 @@
+{
+ "job_id": "hyperbolic--security-engineer--73bf5bda",
+ "date_folder": "2026-12-09",
+ "key": "ashby:62aba278-76f3-472d-a37f-aa0c95719492",
+ "company": "Hyperbolic",
+ "title": "Security Engineer",
+ "url": "https://jobs.ashbyhq.com/hyperbolic/62aba278-76f3-472d-a37f-aa0c95719492",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "gpu",
+  "javascript",
+  "kubernetes",
+  "linux",
+  "next.js",
+  "rest apis",
+  "security",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-09T23:07:36Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "WHO WE ARE\n\nJoin us in putting the world’s compute behind the people building what comes next.\n\nAt Hyperbolic, we’re making global AI compute liquid. We bring fragmented, heterogeneous GPU capacity together into one unified, productive platform, making it easier to access, sell, resell, manage, and orchestrate the resources that power AI. For neocloud, we turn GPU capacity into productive infrastructure that delivers lasting value and accelerate their time to market.\n\nWe believe bold ideas deserve the computing power to become reality. We’re building toward a future where compute flows as freely as electricity, available when and where it’s needed, so builders everywhere can turn their most ambitious ideas into breakthroughs.\n\nWe’re looking for curious, driven people who take ownership, challenge assumptions, and care deeply about what they build. If you’re energized by hard problems and want to help shape how the world accesses AI, we’d love to build with you.\n\n\n\nAbout the Role\n\nWe’re hiring our first security engineer to own security and compliance across Hyperbolic. Our platform runs customer workloads on GPU servers we onboard from outside suppliers, across many environments, and enterprise customers expect SOC 2 and HIPAA from us. You’ll take over our SOC 2 Type II and HIPAA program in Vanta, owning the technical controls, closing gaps and leading us through audits. You’ll scope and run penetration tests with outside firms, run our vulnerability disclosure process, and drive every finding to a fix.\n\nYou’ll also secure the platform itself: hardening our Linux fleet, Kubernetes clusters and cloud accounts, working out how customer workloads stay isolated on third-party hardware, and raising the bar for application security across our web stack and APIs. Alongside that, you’ll set up the protocols the company runs on, including access control, device management, onboarding and offboarding, and incident response. You’ll work directly with engineering leadership with no manager setting your agenda, and as the program grows you’ll help define and hire the specialists who join you.\n\n\n\n\nWho You Are\n\n - You’ve built a security program from scratch as the first or only security person at a startup\n\n - You’ve taken a company through SOC 2, ideally Type II, and owned the technical controls, not just the paperwork\n\n - You’ve hardened Linux servers, cloud accounts or Kubernetes clusters with your own hands\n\n - You’ve scoped pentests or a bug bounty, triaged findings, and driven fixes to closure with engineers\n\n - Strong understanding of cloud and infrastructure security, including identity and access management, network segmentation and secrets management\n\n - Working knowledge of application security for modern web stacks and APIs\n\n - Experience setting up incident response and vulnerability management processes\n\n - Comfortable moving from an auditor’s question to a kernel patch to a laptop policy in the same week\n\n - Self-directed: you can decide what matters most this quarter and get it done without being managed\n\n - Clear communicator with engineers, executives, customers and auditors, and you write policies people actually follow\n\n\n\nPreferred Qualifications\n\n - HIPAA experience, or another regulated framework such as GDPR, ISO 27001, PCI DSS or FedRAMP\n\n - Hands-on experience with Vanta, Drata or Secureframe\n\n - Experience securing GPU infrastructure, bare-metal fleets or multi-tenant cloud platforms\n\n - Kubernetes security tooling experience (e.g. Falco, Trivy, Kyverno, admission controllers)\n\n - Offensive security skills: CTFs, CVEs, bug bounty credits or pentesting work\n\n - Web application security experience with JavaScript and Next.js\n\n - Contributions to open-source security tools, or talks at security conferences\n\n - Prior security experience at a GPU cloud, developer infrastructure or other high-growth infrastructure company\n\n\n\nHyperbolic is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/hyperbolic/62aba278-76f3-472d-a37f-aa0c95719492/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why do you want to join Hyperbolic?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This role is scheduled to work on-site at our San Francisco office on Mondays, Tuesdays, and Thursdays. Can you work this on-site schedule, with or without reasonable accommodation? ",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B, TN visa, etc.)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-11T14:34:12Z"
+ },
+ "output_resume": "builder/2026-12-09/resumes/hyperbolic--security-engineer--73bf5bda.docx",
+ "output_status": "builder/2026-12-09/status/hyperbolic--security-engineer--73bf5bda.json",
+ "output_answers": "builder/2026-12-09/answers/hyperbolic--security-engineer--73bf5bda.json",
+ "output_cover_letter": "builder/2026-12-09/cover_letters/hyperbolic--security-engineer--73bf5bda.docx",
+ "job_link": "https://jobs.ashbyhq.com/hyperbolic/62aba278-76f3-472d-a37f-aa0c95719492",
+ "apply_link": "https://jobs.ashbyhq.com/hyperbolic/62aba278-76f3-472d-a37f-aa0c95719492/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Why do you want to join Hyperbolic?",
+  "[ANSWER, required] This role is scheduled to work on-site at our San Francisco office on Mondays, Tuesdays, and Thursdays. Can you work this on-site schedule, with or without reasonable accommodation?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status (e.g., H-1B, TN visa, etc.)?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Website",
+  "[PROFILE, optional] LinkedIn"
+ ]
+}

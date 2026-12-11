@@ -1,0 +1,134 @@
+{
+ "job_id": "eradrive--embedded-software-engineer--41e1e68f",
+ "date_folder": "older",
+ "key": "ashby:2a4a0b2d-02ce-4772-b9ce-a3ed004a1f5c",
+ "company": "EraDrive",
+ "title": "Embedded Software Engineer",
+ "url": "https://jobs.ashbyhq.com/eradrive/2a4a0b2d-02ce-4772-b9ce-a3ed004a1f5c",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "Palo Alto",
+  "Palo Alto, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "algorithms",
+  "c",
+  "c++",
+  "computer vision",
+  "cuda",
+  "debugging",
+  "embedded",
+  "gpu",
+  "linux",
+  "machine learning",
+  "node.js",
+  "optimization"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-09-14T16:18:49Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "EraDrive’s goal is to revolutionize spaceflight through autonomy. EraDrive builds autonomy software and hardware that let spacecraft see, decide, and act with minimal human control. Our software is already flying in space, and we are growing it into a product family that covers rendezvous, on-orbit inspection, and space based sensing. You will be one of the early members of the EraDrive engineering team.\n\n\n\n\nTHE ROLE\n\nWe're looking for a low-level embedded software engineer who will own the core firmware and embedded software foundation of Era-Node, our flight autonomy module. You will be responsible for taking the embedded architecture from a blank sheet of paper all the way into orbit. This means writing the device drivers, custom RTOS/bare-metal code, and deterministic state machines that interface our star trackers and compute systems with the host spacecraft.\n\nThis is a 0->1 role. You will define the firmware architecture, write the low-level hardware interfaces, and implement the logic that orchestrates microsecond-level sensor timing and serial communications. Crucially, you will bridge the gap between hardware and high-level autonomy by optimizing low-level compute pipelines, ensuring our onboard AI and GNC (Guidance, Navigation, and Control) algorithms run with maximum efficiency and minimal latency. You will work closely with the payload hardware and autonomy teams to ensure the software layer flawlessly manages hardware resources in the harsh, radiation-prone environment of space.\n\n\n\n\nWHAT YOU WILL DO\n\n - Own the end-to-end embedded software architecture for Era-Node, developing highly reliable bare-metal and RTOS-based firmware in C/C++.\n\n - Optimize low-level compute pipelines, memory access patterns (e.g., DMA), and hardware accelerators to maximize performance and execution speed for onboard GNC algorithms and AI/ML computer vision models.\n\n - Write and optimize low-level hardware drivers for image sensors, compute modules, memory devices, and spacecraft interfaces.\n\n - Develop deterministic state machines and low-level logic to handle precise timing systems, interrupt routines, and hardware synchronization across multiple optical sensors and compute nodes.\n\n - Implement, debug, and optimize robust serial communications software stacks spanning inter-board and spacecraft-to-payload links (e.g., RS-422, SpaceWire, CAN, SPI, I2C, UART).\n\n - Implement software-level fault tolerance and radiation mitigation strategies, such as watchdog timers, memory scrubbing, and error handling for Single Event Upset (SEU) bit flips.\n\n - Lead board bring-up for custom hardware, using debuggers (JTAG/SWD), oscilloscopes, and logic analyzers to verify hardware-software integration and timing constraints.\n\n - Architect and implement microsecond-precise software timing and hardware triggering systems to flawlessly synchronize data capture between flight cameras and motion hardware on our robotic lab testbeds.\n\n - Develop hardware-in-the-loop (HIL) test platforms that integrate flight computers, sensors, cameras.\n\n - Support environmental test campaigns (thermal vacuum, vibration) by writing automated test scripts and diagnostic firmware to validate hardware health during stress testing.\n\n\nWHAT YOU BRING\n\n - A degree in computer engineering, computer science, electrical engineering, mechatronics, or a closely related field.\n\n - Proven experience developing embedded software for custom hardware from initial bring-up through deployment (preferably for space, aerospace, robotics, or high-reliability applications).\n\n - Deep understanding of hardware-software interfaces and low-level state machine design, with deep proficiency in writing bare-metal and RTOS-based C/C++.\n\n - Experience optimizing embedded systems for computationally heavy workloads (e.g., GNC, computer vision, AI/ML), including familiarity with hardware acceleration, SIMD, memory bandwidth optimization, and managing real-time constraints.\n\n - Extensive hands-on experience implementing and debugging device drivers for serial communications protocols (SPI, I2C, UART, CAN, RS-422/RS-485, etc.).\n\n - Strong fundamentals in microcontroller/microprocessor architectures, memory management, bootloaders, and interrupt-driven programming.\n\n - Direct experience with the realities of writing software for space: handling radiation effects (SEUs), implementing fault-tolerant code, and designing for systems that cannot be physically reset or repaired.\n\n - High comfort level using embedded debugging tools (JTAG, SWD, GDB) and basic lab test equipment (oscilloscopes, logic analyzers) to troubleshoot code directly on the metal.\n\n - Clear communication and documentation habits, with the ability to collaborate closely with electrical, systems, and autonomy engineers.\n\n\nBONUS\n\n - Experience with specific edge AI/ML accelerators, GPU programming (CUDA), or Neural Processing Units (NPUs) in a space or high-reliability context.\n\n - Experience with FPGA development (Verilog/VHDL) or writing software that interfaces closely with FPGAs for high-speed data routing.\n\n - Experience with embedded Linux, writing custom kernel modules, or device tree configuration.\n\n - Having written core flight software or firmware for a successfully deployed spacecraft payload.\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/eradrive/2a4a0b2d-02ce-4772-b9ce-a3ed004a1f5c/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "This role may involve access to export-controlled technology. Are you legally eligible to access such technology under U.S. export control laws (ITAR/EAR) without requiring employer-sponsored export authorization?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have the legal right to work permanently in the USA?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require employer sponsorship to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Relocation: Are you able and willing to relocate for opportunity to the roles posted location?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn/Website/GitHub",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-11T14:35:53Z"
+ },
+ "output_resume": "builder/older/resumes/eradrive--embedded-software-engineer--41e1e68f.docx",
+ "output_status": "builder/older/status/eradrive--embedded-software-engineer--41e1e68f.json",
+ "output_answers": "builder/older/answers/eradrive--embedded-software-engineer--41e1e68f.json",
+ "output_cover_letter": "builder/older/cover_letters/eradrive--embedded-software-engineer--41e1e68f.docx",
+ "job_link": "https://jobs.ashbyhq.com/eradrive/2a4a0b2d-02ce-4772-b9ce-a3ed004a1f5c",
+ "apply_link": "https://jobs.ashbyhq.com/eradrive/2a4a0b2d-02ce-4772-b9ce-a3ed004a1f5c/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, required] This role may involve access to export-controlled technology. Are you legally eligible to access such technology under U.S. export control laws (ITAR/EAR) without requiring employer-sponsored export authorization?",
+  "[ANSWER, required] Do you have the legal right to work permanently in the USA?",
+  "[ANSWER, required] Will you now or in the future require employer sponsorship to work in the United States?",
+  "[ANSWER, required] Relocation: Are you able and willing to relocate for opportunity to the roles posted location?",
+  "[ANSWER, optional] Cover Letter",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn/Website/GitHub"
+ ]
+}

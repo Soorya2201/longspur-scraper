@@ -1,0 +1,62 @@
+{
+ "job_id": "ivo-inc--infrastructure-engineer--bf4948d5",
+ "date_folder": "older",
+ "key": "ashby:888ab541-e8a3-4acf-a468-59950641590c",
+ "company": "Ivo Inc.",
+ "title": "Infrastructure Engineer",
+ "url": "https://jobs.ashbyhq.com/ivo-inc/888ab541-e8a3-4acf-a468-59950641590c",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "azure",
+  "backend",
+  "ci/cd",
+  "databases",
+  "debugging",
+  "distributed systems",
+  "docker",
+  "embedded",
+  "embeddings",
+  "frontend"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [],
+ "salary": "$150K – $250K • Offers Equity",
+ "posted_at": "2026-08-12T14:26:58Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "WHY JOIN IVO?\n\nContracts are the oldest business technology in human history. They allow us to collaborate: they define what we promise each other, how we work together, and what happens when things go wrong. \n\nIvo builds AI products that helps companies like Meta, Uber, IBM, Intel, DoorDash, Mitsubishi Electric, and Coinbase solve their most difficult contracting problems. We think that large language models have created an opportunity to fundamentally change how businesses collaborate with each other.\n\nAt Ivo you will work on challenging problems with colleagues who have high standards for each other, move fast, and care deeply about their craft. \n\n\nENGINEERING AT IVO\n\nEngineers at Ivo are inventors. Ivo was first-to-market with:\n\n - An AI agent that lives in MS word and edits the document for you [2023]\n\n - Ditching imprecise embeddings models in favor of agentic RAG [2023]\n\n - Large-scale LLM-based legal fact extraction [2024]\n\n - A legal assistant that can search large contract databases, without sacrificing accuracy [2024]\n\n - Clustering legal documents descended from the same family [2025]\n\n - Automatic deviation analysis to locate buried risk in huge contract databases [2025]\n\n - Merging contracts with their amendments to make a time series of “composite” contracts (a customer actually cried when we showed her this) [2025]\n\n\n\n\nTHE ROLE: WHY, WHAT AND THE WHO\n\nWhy? Infrastructure Engineers build the foundation that our products need to perform efficiently and effectively. Customers are cagey about their contracts, so each customer gets their isolated environment with containers, database, namespace, etc. When things break or go down, Cloud and LLM providers have “incidents.” And of course, our customers still expect us to hit our SLAs.\n\nWhat? You do not need to have experience with all of these things, but they should excite you.\n\n - Run Kubernetes like it's your own startup within the startup. Own multi-cluster, multi-region deployments across AWS/GCP/Azure, with failover and disaster recovery that actually works when it matters (not just on paper)\n\n - Tools for infra. Build internal tools for creating and managing clusters so dev to production is consistent.\n\n - Isolated workloads. ML vs. API traffic has very different needs. Design the strategy that balances cost, performance, and reliability without over-engineering it\n\n - Security. Customers need to trust us; product velocity should not suffer for security reasons. Things like RBAC, workload identity, secrets management, data residency, and audit trails need to be invisible though critical.\n\n - Honest SLO/SLIs. Create targets that are enforceable and won't trigger alerts at 3am for nothing.\n\n - Own pipelines. GitHub Actions for CI/CD and  Pulumi for IaC.\n\n - Docker environments. Across dev, staging, and prod\n\n - Bugs. Infra should be detective level good at finding bugs within the entirety of the the engineering environment. Frontend, backend, etc.\n\n - Make engineering faster. Faster builds, cleaner environments, less manual work. If it's repetitive, you automate it.\n\n - Own uptime. Observability is critical and you’ll own visibility to this.\n\n - Learn and lead when things go wrong. Run incident response, write postmortems that make people actually read (and learn from)\n\nWho? This isn’t a “keep the lights on” role. You’ll be building the system that keeps the company running. In addition to helping us run a solid, high-performance distributed system, we’d love someone who’s as excited about LLMs as we are. You’d be deeply embedded into the engineering team and highly encouraged to push the frontiers.\n\n - Kubernetes expert. You know it deeply (not just at the deployment level)\n\n - IaC and CI/CD. Pulumi or Terraform, Docker, GitHub Actions, and you've done it across multi-cluster, multi-region setups\n\n - You think in failure modes. Not \"will this break,\" but \"when this breaks, what happens next\" — and you design for that from day one\n\n - You understand how a contract impacts your role in infrastructure. Compliance and legal requirements translate into constraints in engineering, and you know when.\n\n - You are a DevOps/infrastructure engineer at your core, with enough full-stack range to not get stuck, and an expert in debugging. You are systematic in finding the source and unafraid to go five layers deep to find the real root cause\n\n - Years of experience: 2+ \n\n\n\n\nIVO MIGHT BE A GOOD FIT IF YOU:\n\n - You love writing code, but you love having impact more: We’re a team of engineers at heart, but our #1 goal is building the best possible product. That means making pragmatic choices and looking for 80/20 solutions.\n\n - Would describe yourself as being relentlessly resourceful http://www.paulgraham.com/relres.html.\n\n - You have a strong internal sense of urgency. You have a bias towards doing things today, rather than tomorrow.\n\n - Experience working in a startup environment is preferred but not required.\n\n - Are excited about the adventure of building a company!\n\n\n\n\nWHAT WE OFFER\n\n - Competitive Compensation: Final offer details are determined based on experience, expertise, and overall fit.\n\n - Equity: Meaningful ownership in a company that's scaling fast\n\n - Relocation and Visa Support: We also offer relocation assistance for successful applicants moving to SF, as well as support for visa and green card applications where applicable.\n\n - Health & Wellness: Comprehensive medical, dental, and vision plans to suit the needs of you and your family.\n\n - Flexible Spending & Insurance: Access to HSA and FSA accounts, plus life insurance coverage.\n\n - 401(k) Program: Save for the future with our 401(k) program.\n\n - Commuter Benefits: We help make getting to and from the office easier and more convenient.\n\n - Unlimited PTO: So you can take the time you need to recharge, stay healthy, and bring your best self to work.\n\n - Office Perks: Enjoy a vibrant Downtown San Francisco office with catered lunch five days a week, premium snacks and coffee, an in-building gym, and a dog-friendly environment.\n\nFAQ\n\n - What stage of growth is Ivo at?: We recently raised our Series B after growing 6x in 12 months.\n\n - Is this a chill gig?: Startups are very hard, especially if they’re growing fast. You’ll have a ton of responsibility, and there’s always an enormous amount of stuff to do. It’s hard work but the payoff is uncapped.\n\nIvo is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.",
+ "application": {
+  "status": "pending",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "application form not fetched yet"
+ },
+ "output_resume": "builder/older/resumes/ivo-inc--infrastructure-engineer--bf4948d5.docx",
+ "output_status": "builder/older/status/ivo-inc--infrastructure-engineer--bf4948d5.json",
+ "output_answers": "builder/older/answers/ivo-inc--infrastructure-engineer--bf4948d5.json",
+ "output_cover_letter": "builder/older/cover_letters/ivo-inc--infrastructure-engineer--bf4948d5.docx",
+ "job_link": "https://jobs.ashbyhq.com/ivo-inc/888ab541-e8a3-4acf-a468-59950641590c",
+ "apply_link": "https://jobs.ashbyhq.com/ivo-inc/888ab541-e8a3-4acf-a468-59950641590c",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not fetched yet; it will appear after the next scan."
+ ]
+}

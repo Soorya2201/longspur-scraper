@@ -1,0 +1,78 @@
+{
+ "job_id": "harbor--member-of-technical-staff--814af67a",
+ "date_folder": "older",
+ "key": "ashby:7125950d-6fea-4814-a461-242c18a6686a",
+ "company": "Harbor",
+ "title": "Member of Technical Staff",
+ "url": "https://jobs.ashbyhq.com/harbor/7125950d-6fea-4814-a461-242c18a6686a",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "distributed systems",
+  "llm",
+  "machine learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$150K – $260K • Offers Equity",
+ "posted_at": "2026-10-09T01:02:27Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "ABOUT HARBOR\n\nHarbor is insurance for the agentic economy. Banks, insurers, hospitals and law firms are handing real decisions to AI agents: approving loans, pricing policies, moving money, advising customers, thousands of times a day. When one gets it wrong, nobody knows who is liable, and insurers are excluding AI from existing policies because there is no claims history to price it.\n\n \n\nWe fix that. Our platform finds every agent a company runs, measures its operational, security and regulatory risk against a framework mapped to NIST AI RMF, SR 26-2 and the EU AI Act, and blocks the decisions that break the company's rules before they go through. Then we insure the risk that remains, with our own money behind the answer.\n\n \n\nWe emerged from stealth in October 2026 with $10M in seed funding from Base10 Partners, Abstract and 8VC. Born out of Stanford, Harbor brings together AI researchers, engineers, IMO and IOI medalists, former founders, and insurance leaders, with the shared mission of building the risk infrastructure for AI.\n\n \n\n\nABOUT THE ROLE\n\nWe are hiring Members of Technical Staff across research, product and agents. We use one title because the work is one problem: making AI agents safe enough to insure. You might spend a quarter building the evaluation harness that decides whether a bank's agent gets covered, and the next one shipping the runtime that blocks a bad decision before it reaches a customer.\n\n \n\n\nWHAT YOU WILL WORK ON\n\n - Agent discovery: finding every agent a company runs, across clouds, vendors and shadow deployments.\n\n - Measurement: evaluations, red-teaming and risk scoring against our framework, with results that an underwriter can price and a regulator can read.\n\n - Mitigation: the runtime controls that stop an agent breaking a rule, at machine speed, without breaking the agent.\n\n - The platform itself: the product our customers log into every day, the SDK and integrations their engineers use, and the data that connects all of it.\n\n\nWHO WE ARE LOOKING FOR\n\n - You have built real systems that real people depended on, and you can go three levels deep into how they worked and how they failed.\n\n - Strong in at least one of: ML and LLM systems, distributed systems and infrastructure, security, or product engineering with taste.\n\n - You have shipped software to production and carried a pager for it.\n\n - You are comfortable in a codebase where the spec is a conversation with a customer and the deadline is their launch date.\n\n - You want to work on agents from the angle nobody else is taking: not making them smarter, making them insurable.\n\n\nNICE TO HAVE\n\n - Experience with agent frameworks, tool use, evaluations or LLM red-teaming.\n\n - Background in regulated industries, risk, or security.\n\n - Competitive programming, research publications, or a company you started.\n\n\nHOW WE WORK\n\n - Founder mentality: Everyone owns a piece of the company, not a job description.\n\n - Ownership over outcomes: You decide, you ship, you answer for the result.\n\n - High pace: We decide in days, ship in weeks, and fix what we got wrong just as quickly.\n\n - Good hearts: Direct, demanding and kind.\n\n - Hybrid in San Francisco.\n\n\nWHAT WE OFFER\n\n - Competitive salary and meaningful early-stage equity.\n\n - Medical, dental and vision for you and your dependents.\n\n - Unlimited paid time off.\n\n - Relocation support to San Francisco.\n\nHarbor is an equal opportunity employer. We hire on what you can do. If you need an accommodation during the process, tell us and we will arrange it.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/harbor/7125950d-6fea-4814-a461-242c18a6686a/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-11T14:35:24Z"
+ },
+ "output_resume": "builder/older/resumes/harbor--member-of-technical-staff--814af67a.docx",
+ "output_status": "builder/older/status/harbor--member-of-technical-staff--814af67a.json",
+ "output_answers": "builder/older/answers/harbor--member-of-technical-staff--814af67a.json",
+ "output_cover_letter": "builder/older/cover_letters/harbor--member-of-technical-staff--814af67a.docx",
+ "job_link": "https://jobs.ashbyhq.com/harbor/7125950d-6fea-4814-a461-242c18a6686a",
+ "apply_link": "https://jobs.ashbyhq.com/harbor/7125950d-6fea-4814-a461-242c18a6686a/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}
