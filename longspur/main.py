@@ -263,7 +263,7 @@ def main(argv=None):
             drops[reason] = drops.get(reason, 0) + 1
             continue
         if origin.startswith("sweep:") and not (job.via_simplify or job.listed_elsewhere):
-            ok, reason = sweep_gate(job.title, v)
+            ok, reason = sweep_gate(job.title, v, tier_loc)
             if not ok:
                 drops[reason] = drops.get(reason, 0) + 1
                 continue

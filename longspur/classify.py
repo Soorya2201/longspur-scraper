@@ -380,10 +380,15 @@ JUNIOR_TITLE = re.compile(r"\b(i|1|associate|junior|jr\.?|entry[- ]level|early[-
                           r"graduate|university|campus)\b", re.I)
 
 
-def sweep_gate(title: str, v: Verdict):
-    """(ok, reason) for a kept verdict on a role only the board sweep found."""
+def sweep_gate(title: str, v: Verdict, tier: Optional[str] = None):
+    """(ok, reason) for a kept verdict on a role only the board sweep found. A California role (Bay Area or the
+    rest of the state) needs only an engineering title, as at a listed company: classify() has already dropped
+    senior and 2+ years roles, and a plain "Software Engineer" in SF with no years stated must not be lost
+    (Padlet's SF Fullstack role was, 2026-12-11)."""
     if not ROLE_NOUN.search(title or "") or NOT_SOFTWARE_DEVELOPER.search(title or ""):
         return False, "sweep: not an engineering title"
+    if tier in ("bay", "ca"):
+        return True, ""
     if v.bucket in ("grad", "masters", "intern"):
         return True, ""
     if v.yoe_min is not None and v.yoe_min <= 1:
