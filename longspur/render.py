@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import html
+import re
 import time
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
@@ -17,6 +18,19 @@ SECTIONS = [
 ]
 TIER_COLOR = {"top": "brightgreen", "good": "yellow"}
 DEFAULT_FAANG = ["Meta", "Apple", "Amazon", "Netflix", "Google", "Microsoft", "NVIDIA", "OpenAI", "Anthropic"]
+
+
+# A quote copied out of a posting can hold a pasted image ("data:image/png;base64,...") or a long URL: one
+# unbreakable word that GitHub can't wrap, so it stretched that whole day's table to twice the width of the rest.
+_DATA_URI = re.compile(r"\[?data:[\w/+.-]*;base64,[A-Za-z0-9+/=]*\]?(?:\([^)]*\))?")
+_LONG_WORD = re.compile(r"\S{%d,}" % 36)
+
+
+def _quote(text: str, limit: int = 140) -> str:
+    """A short, wrappable quote for a table cell: images dropped, any word over 35 characters cut."""
+    text = _DATA_URI.sub("[image]", text or "")
+    text = _LONG_WORD.sub(lambda m: m.group(0)[:34] + "…", text)
+    return html.escape(" ".join(text.split())[:limit])
 
 
 def _norm(name: str) -> str:
@@ -135,11 +149,11 @@ def _row(j, profile, show_bucket=False) -> str:
     auth = auth_flag(j)
     if auth:
         marks.append("🛑" if auth[0] == "block" else "❗")
-    notes = "".join(f"<br><sub>⚠️ {esc(w)}</sub>" for w in j.get("warnings", []))
+    notes = "".join(f"<br><sub>⚠️ {_quote(w)}</sub>" for w in j.get("warnings", []))
     if auth:
         label = AUTH_LABEL.get(auth[1], auth[1]).upper() if auth[0] == "block" else "mentions sponsorship / citizenship"
         notes = (f"<br><sub>{'🛑' if auth[0] == 'block' else '❗'} <b>{esc(label)}</b>: "
-                 f"“{esc(auth[2][:140])}”</sub>") + notes
+                 f"“{_quote(auth[2])}”</sub>") + notes
     # Matched skills stay in data/jobs.json (and the builder job files); they're not shown in the tables.
     locs = j.get("locations") or ["—"]
     pin = "🌇 " if j.get("loc_tier") == "ca" and _loc.is_la(locs) else PIN.get(j.get("loc_tier"), "🌐 ")
