@@ -98,7 +98,14 @@
     "kind": "custom"
    },
    {
-    "label": "Github Link or Linkedin Link",
+    "label": "LinkedIn Link",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub Link",
     "required": true,
     "type": "Url",
     "options": [],
@@ -114,7 +121,7 @@
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 6,
-  "fetched_at": "2026-12-05T16:01:47Z"
+  "fetched_at": "2026-12-12T19:56:40Z"
  },
  "output_resume": "builder/older/resumes/livekit--software-engineer-agents--9c01115b.docx",
  "output_status": "builder/older/status/livekit--software-engineer-agents--9c01115b.json",
@@ -136,6 +143,7 @@
   "[PROFILE, required] Preferred Name",
   "[PROFILE, required] Email",
   "[PROFILE, required] Resume",
-  "[PROFILE, required] Github Link or Linkedin Link"
+  "[PROFILE, required] LinkedIn Link",
+  "[PROFILE, required] GitHub Link"
  ]
 }

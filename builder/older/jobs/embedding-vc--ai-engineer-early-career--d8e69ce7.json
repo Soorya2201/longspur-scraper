@@ -58,11 +58,25 @@
     "type": "File",
     "options": [],
     "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": false,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
    }
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 0,
-  "fetched_at": "2026-12-05T16:01:27Z"
+  "fetched_at": "2026-12-12T19:56:26Z"
  },
  "output_resume": "builder/older/resumes/embedding-vc--ai-engineer-early-career--d8e69ce7.docx",
  "output_status": "builder/older/status/embedding-vc--ai-engineer-early-career--d8e69ce7.json",
@@ -78,6 +92,8 @@
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
   "[PROFILE, optional] Phone",
-  "[PROFILE, required] Resume"
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Location",
+  "[PROFILE, optional] LinkedIn Profile"
  ]
 }
