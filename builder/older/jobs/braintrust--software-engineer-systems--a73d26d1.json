@@ -37,23 +37,105 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT THE COMPANY\n\nBraintrust is the agent observability platform. We help AI teams see how their agents behave in production, surface the patterns that matter in their traces, and run evals to improve them. Teams at Notion, Stripe, Box, OpenAI, and Cloudflare use Braintrust to build and improve their agents.\n\n\nABOUT THE ROLE\n\nWe're looking for a software engineer who loves to build high performance data processing systems. Our customers are scaled up companies who send complex, semi-structured data which they need to process and analyze in real-time. Our unique architecture allows them to store this data on-prem, while creating complex visualizations that load instantly. Check out our Brainstore blog post https://www.braintrust.dev/blog/brainstore.\n\nIf you've worked on database systems, compilers, networks, or storage systems, and want to translate this knowledge to the AI field, this could be the role for you. You will play a significant role in the foundational system architecture, technology choices, and implementation. Our founding team has deep expertise in database and ML systems, and you'll be empowered to both collaborate closely with them and explore your own ideas.\n\n\nWHAT YOU'LL DO\n\nAs a systems engineer at Braintrust, you’ll help build the core systems powering Braintrust's ability to process and query massive volumes of unstructured data at enterprise scale. Areas of ownership include:\n\n - Contribute to the storage, indexing, and query execution performance of Brainstore.\n\n - Expanding Braintrust's btql query language https://www.braintrust.dev/docs/reference/btql.\n\n - Optimizing query patterns to improve performance across our platform.\n\n\nIDEAL CANDIDATE CREDENTIALS\n\n - Expert-level understanding of systems programming (C++ or Rust, concurrency, databases, operating systems)\n\n - Previous experience founding or working at startups is a plus\n\n - Has written prompts / tinkered with GPT models and apps\n\n\nBENEFITS INCLUDE\n\n - Medical, dental, and vision insurance\n\n - Daily lunch, snacks, and beverages\n\n - Commuter benefits \n\n - Flexible time off\n\n - Competitive salary and equity\n\n - Wifi & cellphone stipend \n\n\nEQUAL OPPORTUNITY\n\nBraintrust is an equal opportunity employer. All applicants will be considered for employment without attention to race, color, religion, sex, sexual orientation, gender identity, national origin, veteran or disability status.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Braintrust/8b9cfa26-627f-442c-a358-783b0e4ef930/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you open to working in-person in either San Francisco, Seattle, or New York?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why Braintrust? (DO NOT use AI; 1-2 informal sentences is ideal)",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Additional Information",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-12T02:55:27Z"
  },
  "output_resume": "builder/older/resumes/braintrust--software-engineer-systems--a73d26d1.docx",
  "output_status": "builder/older/status/braintrust--software-engineer-systems--a73d26d1.json",
  "output_answers": "builder/older/answers/braintrust--software-engineer-systems--a73d26d1.json",
  "output_cover_letter": "builder/older/cover_letters/braintrust--software-engineer-systems--a73d26d1.docx",
  "job_link": "https://jobs.ashbyhq.com/Braintrust/8b9cfa26-627f-442c-a358-783b0e4ef930",
- "apply_link": "https://jobs.ashbyhq.com/Braintrust/8b9cfa26-627f-442c-a358-783b0e4ef930",
+ "apply_link": "https://jobs.ashbyhq.com/Braintrust/8b9cfa26-627f-442c-a358-783b0e4ef930/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, required] Are you open to working in-person in either San Francisco, Seattle, or New York?",
+  "[ANSWER, required] Why Braintrust? (DO NOT use AI; 1-2 informal sentences is ideal)",
+  "[ANSWER, optional] Additional Information",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn URL"
  ]
 }

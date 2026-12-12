@@ -38,23 +38,57 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "Company Background\nSpecter's mission is to help automate the physical world.\n\nToday, we build video sensors with state-of-the-art AI agents that answer any question, anywhere in their environments. Our systems can automatically detect and reason about any physical activity captured on camera, from security incidents (e.g. perimeter intrusion, theft, LPR), to safety monitoring (e.g. PPE detection, injured people), to operational efficiency (e.g. material tracking, congestion monitoring). We offer both long range wireless (1km range) and wired sensor variants to suit any deployment.\n\nOur co-founders Xerxes and Philip are passionate about empowering our partners in the fast approaching world of physical AI and robotics. We are a small, fast growing team who hail from Anduril, Tesla, Uber, and the U.S. Special Forces.\n\n\n﻿﻿The Role﻿\nSpecter is hiring an Embedded Software Engineer to own the full on-device software stack for our distributed wireless mesh sensor nodes, including integration with RF modules, cameras, and multi-modal sensors.\n\n\nResponsibilities:\n\n - Designing, implementing, and maintaining performant, reliable firmware and software for Specter’s current and future edge devices across a wide range of embedded platforms (embedded Linux on SoCs, RTOS, bare-metal on microcontrollers).\n\n - Owning the integration of RF modules, cameras, and multi-modal sensors (e.g., environmental, motion, acoustic) into the embedded software stack, including driver development, data pipelines, and hardware enablement.\n\n - Performing board bring-up, reading datasheets/schematics, and debugging complex hardware/software interactions using oscilloscopes, logic analyzers, JTAG/SWD, and other diagnostic tools.\n\n - Collaborating closely with Hardware Engineering (EE, RF, ME), Product Engineering, and backend software teams to co-design interfaces, support new hardware platforms, and enable rapid prototyping and iteration from concept to production deployment.\n\n - Building and maintaining reusable build, test, and deployment infrastructure for embedded targets—including CI/CD pipelines, automated testing, and over-the-air (OTA) update mechanisms—to accelerate development of new products and features.\n\n - Debugging and optimizing system performance in real-world deployments, focusing on power consumption, memory footprint, reliability, and edge-case fault tolerance.\n\n - Contributing to foundational platform components such as bootloaders, secure boot implementation, and modular driver frameworks to support fast development of next-generation devices.\n\n\n\nQualifications:\n\n - Proficiency in writing software for embedded targets using C, C++, Rust, or similar languages.\n\n - Experience with embedded Linux on System-on-Chips (SoCs), real-time operating systems (RTOS), or bare-metal programming for microcontrollers.\n\n - Hands-on experience with kernel driver development (Linux) and/or low-level peripheral drivers on microcontrollers, integrating both on-chip and external hardware peripherals.\n\n - Familiarity with a variety of communication protocols and interfaces, including low-level serial buses (e.g., SPI, I2C, UART, CAN, RS485), networking standards (e.g., Ethernet—including 10BASE-T1S, 802.11), and high-speed peripheral interfaces (e.g., MIPI CSI-2, SDIO, PCIe).\n\n - Comfortable debugging hardware using basic lab equipment including logic analyzers, oscilloscopes, spectrum analyzers, etc\n\n\n\nNice to Have\n\n - Embedded Security (e.g., OTA update infrastructure, secure boot mechanisms, hardware security modules like TPM or secure elements).\n\n - Power Electronics (e.g., software control of motors, DC-DC converters, or battery management systems in embedded environments).\n\n - Connectivity (e.g., Bluetooth, Cellular, Wi-Fi, CAN, Ethernet; including integrations like OpenWRT for wireless routing, 10Base-T1S for single-pair Ethernet, or cellular modem drivers).\n\n - Camera Integration (e.g., integrating image sensors or MIPI CSI-2 devices into embedded systems, including FPGA/DSP-based processing for video pipelines or computer vision applications).\n\n - Operating Systems & Build Infrastructure (e.g., Nix/NixOS–based systems, reproducible builds, declarative system configuration, cross-compilation, and deployment pipelines for embedded Linux).",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/specter/9c1e9fed-1ab4-487a-b211-96e8ec6fe6c5/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
   "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "fetched_at": "2026-12-12T02:54:52Z"
  },
  "output_resume": "builder/older/resumes/specter--software-engineer-embedded-systems--41c66cd0.docx",
  "output_status": "builder/older/status/specter--software-engineer-embedded-systems--41c66cd0.json",
  "output_answers": "builder/older/answers/specter--software-engineer-embedded-systems--41c66cd0.json",
  "output_cover_letter": "builder/older/cover_letters/specter--software-engineer-embedded-systems--41c66cd0.docx",
  "job_link": "https://jobs.ashbyhq.com/specter/9c1e9fed-1ab4-487a-b211-96e8ec6fe6c5",
- "apply_link": "https://jobs.ashbyhq.com/specter/9c1e9fed-1ab4-487a-b211-96e8ec6fe6c5",
+ "apply_link": "https://jobs.ashbyhq.com/specter/9c1e9fed-1ab4-487a-b211-96e8ec6fe6c5/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Linkedin",
+  "[PROFILE, required] Resume"
  ]
 }

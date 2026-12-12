@@ -38,23 +38,113 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT MIND:\n\nMind Robotics is building universally capable robots to transform industrial work, starting on the factory floor. We're vertically integrated:\n\n - We train our own foundation models.\n\n - We build our own robots.\n\n - We collect data directly in the factories where our robots will work, starting with Rivian, our first manufacturing partner, in addition to third-party data.\n\n\n\n\nABOUT THE TEAM AND THE ROLE:\n\nWe train robot foundation models that learn how the physical world behaves from large volumes of video and human demonstration, learn actions from teleoperation and on-robot data, and then adapt to specific stations on the line. You'll design and run that training, and you'll watch your models run on our robots in a production factory.\n\nThis is a research role with a production bar. Many of our open questions are open across the field: how much web-scale video adds on top of factory demonstrations, how tactile sensing changes what cameras need to see, and how quickly a model can adapt to a new station. You'll help answer them and ship the answers.\n\nWe're a flat organization, and everyone contributes directly to getting our robots deployed.\n\n\n\n\nRESPONSIBILITIES:\n\n - Pre-train and post-train multimodal robot foundation models (vision, language, proprioception, force and tactile, actions) at large scale.\n\n - Own experiments end to end: data mixture, training run, evaluation, and deployment on real robots.\n\n - Shape data strategy: what to collect at our deployment sites (human demonstration, teleoperation, recovery data), how to combine it with third-party data, how to measure quality, and which mix actually moves performance.\n\n - Build evaluation that predicts real-world success: offline metrics, simulation and on-robot trials tied to station-level task success.\n\n - Work on the robot: debug failure modes on the line and turn model outputs into smooth, reliable actions.\n\n - Help set our research agenda and write up what you learn.\n\n - Build whatever you need to succeed, including your own data and training infrastructure. You'll have strong colleagues to lean on, but you own the problem end to end.\n\n\n\n\nREQUIREMENTS:\n\n - You've designed model architectures and trained large models end to end (LLMs, VLMs, video or world models, or robot policies), and can explain what went wrong in your runs as well as what worked.\n\n - Deep understanding of modern ML, training dynamics and optimization at scale, and you keep up as the field moves.\n\n - Experience with distributed systems and data pipelines for large-scale training.\n\n - Hands-on multi-node training in PyTorch or JAX, and comfortable building the data and training tooling you need.\n\n - Strong Python and solid engineering; you write research code others can build on.\n\n - You want to work hands-on with robots, not just with models.\n\n\n\n\nNICE TO HAVE:\n\n - Robot learning: imitation learning, VLAs, RL, sim-to-real or dexterous manipulation.\n\n - Models deployed on physical systems under latency and reliability constraints.\n\n - Tactile or force sensing, multi-view video, or world models.\n\n - A PhD, publications or open-source work in robot learning or foundation models.\n\n\n\n\nWHY MIND\n\n - Real deployment. Your model is graded on a production line, with a partner committed to scaling it.\n\n - Data no one else has. Data collected directly in the factories where our robots work, alongside third-party data.\n\n - Compute isn't the bottleneck. Large-scale GPU capacity for a small team, so you won't have to fight for GPUs.\n\n - Early ownership. Meaningful equity and a direct say in architecture and research direction.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/mindrobotics/665176a1-58c3-4103-8052-0426df82da73/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why Mind Robotics?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please detail the experience you have that is relevant to this role.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What work are you most proud of? This might include projects you've created, companies you've built, or awards you've earned.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you require immigration sponsorship now or in the future?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you available to work on-site at the office location listed in the job posting?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When is the earliest you would want to start working with us?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have any deadlines or timeline considerations we should be aware of?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please link any websites you would like to share (LinkedIn profile,  GitHub, published research papers, etc...)",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 8,
+  "fetched_at": "2026-12-12T02:54:51Z"
  },
  "output_resume": "builder/older/resumes/mind-robotics--research-scientist-robot-foundation-models--686ee99e.docx",
  "output_status": "builder/older/status/mind-robotics--research-scientist-robot-foundation-models--686ee99e.json",
  "output_answers": "builder/older/answers/mind-robotics--research-scientist-robot-foundation-models--686ee99e.json",
  "output_cover_letter": "builder/older/cover_letters/mind-robotics--research-scientist-robot-foundation-models--686ee99e.docx",
  "job_link": "https://jobs.ashbyhq.com/mindrobotics/665176a1-58c3-4103-8052-0426df82da73",
- "apply_link": "https://jobs.ashbyhq.com/mindrobotics/665176a1-58c3-4103-8052-0426df82da73",
+ "apply_link": "https://jobs.ashbyhq.com/mindrobotics/665176a1-58c3-4103-8052-0426df82da73/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Why Mind Robotics?",
+  "[ANSWER, required] Please detail the experience you have that is relevant to this role.",
+  "[ANSWER, required] What work are you most proud of? This might include projects you've created, companies you've built, or awards you've earned.",
+  "[ANSWER, required] Will you require immigration sponsorship now or in the future?",
+  "[ANSWER, required] Are you available to work on-site at the office location listed in the job posting?",
+  "[ANSWER, required] When is the earliest you would want to start working with us?",
+  "[ANSWER, required] Do you have any deadlines or timeline considerations we should be aware of?",
+  "[ANSWER, optional] Please link any websites you would like to share (LinkedIn profile,  GitHub, published research papers, etc...)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
  ]
 }

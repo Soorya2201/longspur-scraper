@@ -37,23 +37,326 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "Where multiple locations are listed for this role, the position may be based in any of those locations, with priority determined according to the order of listing.\n\n\n\nWhat you’ll do\n\nAs a Research Scientist at Simular, you will:\n\n - Shape the future of agentic AI by pioneering new research directions in planning, reinforcement learning, multimodal reasoning, grounding, human-agent. interaction, and alignment (e.g. reward modeling, automated task evaluation, AI safety).\n\n - Design and execute experiments end-to-end: from data collection and benchmarking, to model training and evaluation.\n\n - Develop new methodologies that push the boundaries of AI agent capabilities and reliabilities, advancing both academic and product impacts, in collaboration with world-class scientists and engineers.\n\n - Collaborate closely with engineers to integrate research prototypes into product\n\n - Publish and present results at top-tier conferences, contributing to the broader AI research community.\n\n - Advance the science hands-on through designing methods, building datasets, running experiments, and benchmarking against state of the art.\n\n\n\n\n\nYou might be a fit if\n\n - PhD in Computer Science, Machine Learning, or related field, or equivalent research experience.\n\n - Experience owning the complete research lifestyle: leading and executing a research program from ideation all the way to publication.\n\n - Expertise in one or more of (but not limited to) the following areas:\n   \n   - Pre-training, post-training, or fine-tuning LLMs/VLMs\n   \n   - Reinforcement learning and/or LLM-based agents\n   \n   - Computer vision and multimodal learning\n   \n   - Representation learning and embeddings.\n\n - Consistent publication record as first author in leading conferences (NeurIPS, ICML, CVPR, ACL, etc.).\n\n - Strong implementation skills in modern ML frameworks (PyTorch, JAX, etc.).\n\n - Demonstrated ability to run complex experiments, analyze results, and iterate quickly.\n\n - Passion for high-impact research with real-world applications.\n\n - Ambition and vision to redefine what’s possible in AI research and deployment.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/simular/7591c872-aba9-4442-8ee0-816064dbacd8/application",
+  "questions": [
+   {
+    "label": "Full Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you authorized to work in the country this role is listed in?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "United States",
+     "Singapore",
+     "No",
+     "N.A. - this is a remote position"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you require sponsorship to continue or extend your current work authorization status, either now or in the future?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes, I will require Simular to sponsor my employment",
+     "No, I do not require sponsorship to work in this country"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "A “U.S. person” is a citizen, legal permanent resident, or legal temporary resident (i.e., a refugee or asylee) of the United States. Which of the following best describes your “U.S. person” status?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I am a U.S. person",
+     "I am a citizen of Cuba, Iran, North Korea, or Syria AND I am NOT a U.S. person",
+     "None of the above; I am a citizen of a different country"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Earliest Availaibility",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about this job?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Linkedin",
+     "Company Website",
+     "Employee Referral",
+     "Indeed",
+     "Glassdoor",
+     "University Career Center",
+     "Networking Event",
+     "Social Media (Twitter, Facebook, etc.)",
+     "Company Event/Campus Talk",
+     "Recruiting Agency",
+     "News Article or Blog",
+     "Discord/Online Community",
+     "Referred by Customer or Client",
+     "AngelList",
+     "Stack Overflow",
+     "Others"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you answered Other or Simular Employee above, please enter your source below.",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Additional Attachments",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Google Scholar  Profile (if available)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile (if available)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Github Profile (if available)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "[Research roles only] Are you willing to provide contact information for references as part of our evaluation process?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Reference 1 Name",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Reference 1 Email Address",
+    "required": false,
+    "type": "Email",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Reference 1 Relationship to you (select one)",
+    "required": false,
+    "type": "ValueSelect",
+    "options": [
+     "PhD advisor / supervisor",
+     "Postdoc advisor / supervisor",
+     "Academic collaborator",
+     "Co-author",
+     "Professor / Instructor",
+     "Manager / Team Lead",
+     "Colleague / Peer",
+     "Mentor",
+     "Industry collaborator",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Reference 1 Organization & Title",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Reference 2 Name",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Reference 2 Email Address",
+    "required": false,
+    "type": "Email",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Reference 2 Relationship to you (select one)",
+    "required": false,
+    "type": "ValueSelect",
+    "options": [
+     "PhD advisor / supervisor",
+     "Postdoc advisor / supervisor",
+     "Academic collaborator",
+     "Co-author",
+     "Professor / Instructor",
+     "Manager / Team Lead",
+     "Colleague / Peer",
+     "Mentor",
+     "Industry collaborator",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Reference 2 Organization & Title",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your desired salary range?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What makes you particularly well suited for this role?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you worked at Simular in the past in a Full-time, Part-time, contractor or Intern capacity?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have any contractual or legal restrictions (e.g., non-compete, non-solicitation, confidentiality agreements, etc.) that may affect your ability to work with us?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to undergo a background check as part of our recruitment process, if required?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you ever been convicted of a crime (other than minor traffic offenses)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Is there anything else you would like us to know about you?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "I confirm that all information provided is true and complete to the best of my knowledge. I understand that any misrepresentation or omission may lead to disqualification from the recruitment process or termination of employment. I also consent to the collection and processing of my personal data for recruitment purposes, in accordance with applicable laws and the above privacy notice.",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "I have read and agree to the above terms and privacy notice."
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 25,
+  "fetched_at": "2026-12-12T02:55:04Z"
  },
  "output_resume": "builder/older/resumes/simular--research-scientist--70ddc99f.docx",
  "output_status": "builder/older/status/simular--research-scientist--70ddc99f.json",
  "output_answers": "builder/older/answers/simular--research-scientist--70ddc99f.json",
  "output_cover_letter": "builder/older/cover_letters/simular--research-scientist--70ddc99f.docx",
  "job_link": "https://jobs.ashbyhq.com/simular/7591c872-aba9-4442-8ee0-816064dbacd8",
- "apply_link": "https://jobs.ashbyhq.com/simular/7591c872-aba9-4442-8ee0-816064dbacd8",
+ "apply_link": "https://jobs.ashbyhq.com/simular/7591c872-aba9-4442-8ee0-816064dbacd8/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Are you authorized to work in the country this role is listed in?  (options: United States | Singapore | No | N.A. - this is a remote position)",
+  "[ANSWER, required] Will you require sponsorship to continue or extend your current work authorization status, either now or in the future?  (options: Yes, I will require Simular to sponsor my employment | No, I do not require sponsorship to work in this country)",
+  "[ANSWER, required] A “U.S. person” is a citizen, legal permanent resident, or legal temporary resident (i.e., a refugee or asylee) of the United States. Which of the following best describes your “U.S. person” status?  (options: I am a U.S. person | I am a citizen of Cuba, Iran, North Korea, or Syria AND I am NOT a U.S. person | None of the above; I am a citizen of a different country)",
+  "[ANSWER, required] Earliest Availaibility",
+  "[ANSWER, required] How did you hear about this job?  (options: Linkedin | Company Website | Employee Referral | Indeed | Glassdoor | University Career Center | Networking Event | Social Media (Twitter, Facebook, etc.) | Company Event/Campus Talk | Recruiting Agency | News Article or Blog | Discord/Online Community | Referred by Customer or Client | AngelList | Stack Overflow | Others)",
+  "[ANSWER, optional] If you answered Other or Simular Employee above, please enter your source below.",
+  "[ANSWER, optional] Additional Attachments",
+  "[ANSWER, optional] Google Scholar  Profile (if available)",
+  "[ANSWER, required] [Research roles only] Are you willing to provide contact information for references as part of our evaluation process?",
+  "[ANSWER, optional] Reference 1 Name",
+  "[ANSWER, optional] Reference 1 Email Address",
+  "[ANSWER, optional] Reference 1 Relationship to you (select one)  (options: PhD advisor / supervisor | Postdoc advisor / supervisor | Academic collaborator | Co-author | Professor / Instructor | Manager / Team Lead | Colleague / Peer | Mentor | Industry collaborator | Other)",
+  "[ANSWER, optional] Reference 1 Organization & Title",
+  "[ANSWER, optional] Reference 2 Name",
+  "[ANSWER, optional] Reference 2 Email Address",
+  "[ANSWER, optional] Reference 2 Relationship to you (select one)  (options: PhD advisor / supervisor | Postdoc advisor / supervisor | Academic collaborator | Co-author | Professor / Instructor | Manager / Team Lead | Colleague / Peer | Mentor | Industry collaborator | Other)",
+  "[ANSWER, optional] Reference 2 Organization & Title",
+  "[ANSWER, required] What is your desired salary range?",
+  "[ANSWER, required] What makes you particularly well suited for this role?",
+  "[ANSWER, required] Have you worked at Simular in the past in a Full-time, Part-time, contractor or Intern capacity?",
+  "[ANSWER, required] Do you have any contractual or legal restrictions (e.g., non-compete, non-solicitation, confidentiality agreements, etc.) that may affect your ability to work with us?",
+  "[ANSWER, required] Are you willing to undergo a background check as part of our recruitment process, if required?",
+  "[ANSWER, required] Have you ever been convicted of a crime (other than minor traffic offenses)?",
+  "[ANSWER, optional] Is there anything else you would like us to know about you?",
+  "[ANSWER, required] I confirm that all information provided is true and complete to the best of my knowledge. I understand that any misrepresentation or omission may lead to disqualification from the recruitment process or termination of employment. I also consent to the collection and processing of my personal data for recruitment purposes, in accordance with applicable laws and the above privacy notice.  (options: I have read and agree to the above terms and privacy notice.)",
+  "[PROFILE, required] Full Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn Profile (if available)",
+  "[PROFILE, optional] Github Profile (if available)"
  ]
 }

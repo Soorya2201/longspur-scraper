@@ -35,23 +35,113 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "About WorkOS 🚀\n\nWorkOS builds modern developer tools and APIs that make it easy for companies to become Enterprise Ready. Our platform powers authentication, identity, authorization, and other critical infrastructure that developers need to securely scale their products to large organizations.\n\nWe recently raised a $100M Series C, valuing the company at $2B, led by Meritech and Sapphire with participation from Greenoaks, Craft, Abstract, and Audacious. WorkOS powers enterprise features for many of the fastest-growing AI companies, including OpenAI, Cursor, and Perplexity, Sierra, and Plaid.\n\nAs AI reshapes software, WorkOS is at the frontier of Human and Agent Authentication, Identity, and Access Control helping companies answer a new critical question: who are your agents, and what are they allowed to do? Our fast-growing customer base includes hundreds of modern software companies building the next generation of enterprise-ready products.\n\n\n\n\nABOUT THE ROLE\n\nWe're growing our Applied AI team to dramatically increase productivity across Engineering, Sales, Support, and Operations, and to ship AI-powered products that customers rely on directly.\n\nAs an Applied AI Engineer, you'll design and ship production AI systems that change how WorkOS builds, sells, supports, and scales. You’ll also be building things that WorkOS customers use, and systems that the entire company depends on daily.\n\nYou'll work on a small, high-ownership team that:\n\n - Chooses problems based on measurable impact\n\n - Moves from idea → prototype → production in days or weeks\n\n - Ships at both layers: internal leverage and customer-facing product\n\n - Adapts quickly as models, tools, and best practices evolve\n\nThis is a 0→1 role with company-wide visibility.\n\n\n\nWhat you'll do\n\n - Design and ship customer-facing AI products like ask.workos.com http://ask.workos.com, AI support bots embedded in customer Slack channels, and new surfaces we haven't built yet\n\n - Build internal tools that become part of people's daily work: agents, automations, and workflows that are stable, observable, and easy to maintain\n\n - Work on big bets: a unified bot framework, a sandboxed coding harness agent, and infrastructure that lets the entire company ship\n\n - Use LLMs, embeddings, retrieval, and tool-calling to plug into docs, Slack, GitHub, CRM, analytics, support systems, and internal services\n\n - Replace repetitive, multi-step manual processes with orchestrated, AI-driven flows that span multiple apps and data sources\n\n - Stay current on new models and tooling, run focused experiments, and help the team converge on patterns, libraries, and infrastructure that compound over time\n\nExample problems you might work on\n\n - A sandboxed coding harness that can safely take a bug report or feature spec all the way to a deployed change\n\n - A unified bot framework that powers every AI touchpoint, internal and customer-facing from a single, observable backbone\n\n - A GTM intelligence layer that gives reps live account context, meeting prep, and follow-up from CRM, product usage, and conversation history\n\n - Turning noisy, cross-tool workflows (tickets, Slack threads, docs) into a single agent that handles triage, routing, and suggested actions\n\n - Infrastructure that lets any WorkOS team ship a reliable internal AI app without reinventing the stack\n\nWhat we're looking for\n\n - You've taken AI-powered systems from idea to production and through at least one iteration cycle with real users\n\n - Strong engineering fundamentals. You're comfortable owning services, data flows, and integrations end-to-end\n\n - Experience building with LLM APIs\n\n - You think about failure modes, observability, and ownership, not just whether the demo works\n\n - Bias toward action. You care less about the model and more about removing real bottlenecks, saving hours, or unlocking workflows the company couldn't do before\n\n - Comfort with ambiguity and fast change. The problem, the tools, and the \"right\" patterns are all evolving, you're excited to help define them\n\nNice to have\n\n - Prior work on customer-facing AI products\n\n - Experience with embeddings, retrieval/RAG architectures, and structured tool-calling or agents\n\n - Exposure to MCP or similar protocols for connecting AI agents to real systems\n\n\n\n\n\nBenefits and Perks (US Only) 💖\n\nAt WorkOS, we offer resources that emphasize personal and familial well-being. We offer healthcare coverage for you and your family, including medical, dental, and vision. We offer parental leave, paid-time off and fully remote working arrangements.\n\n \n\n - 401k matching\n\n - Competitive Equity\n\n - Healthcare, dental and vision coverage\n\n - FSA, ST/LT Disability, Voluntary Life\n\n - Carrot fertility benefits\n\n - 20 days paid vacation + 10 holidays + unlimited sick leave\n\n - 12 weeks fully paid parental leave\n\n - Fitness: Monthly stipend for gyms, yoga classes, race registrations or whatever keeps you active\n\n - Wellness: Monthly stipend for a massage, meditations class, therapy, or activities that enhance your well-being\n\n - Commuter benefits for hybrid employees in SF/NYC\n\n - Unlimited token usage!\n\nPlease inquire directly with our recruiting team for benefits available to those working outside the US.\n\n \n\nEqual Opportunity Employer\n\nWorkOS is an equal opportunity employer, committed to diversity and inclusiveness. We will consider all qualified applicants without regard to race, color, nationality, gender, gender identity or expression, sexual orientation, religion, disability or age.\n\nWe may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/workos/5e650527-d8dd-413a-9cfb-d7d68143274b/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B, O-1, etc.)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Github",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Portfolio",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Other",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-12T02:54:45Z"
  },
  "output_resume": "builder/older/resumes/workos--applied-ai-engineer--cc5cbd50.docx",
  "output_status": "builder/older/status/workos--applied-ai-engineer--cc5cbd50.json",
  "output_answers": "builder/older/answers/workos--applied-ai-engineer--cc5cbd50.json",
  "output_cover_letter": "builder/older/cover_letters/workos--applied-ai-engineer--cc5cbd50.docx",
  "job_link": "https://jobs.ashbyhq.com/workos/5e650527-d8dd-413a-9cfb-d7d68143274b",
- "apply_link": "https://jobs.ashbyhq.com/workos/5e650527-d8dd-413a-9cfb-d7d68143274b",
+ "apply_link": "https://jobs.ashbyhq.com/workos/5e650527-d8dd-413a-9cfb-d7d68143274b/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status (e.g., H-1B, O-1, etc.)?",
+  "[ANSWER, optional] Other",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Phone Number",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] LinkedIn",
+  "[PROFILE, optional] Github",
+  "[PROFILE, optional] Portfolio"
  ]
 }

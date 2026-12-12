@@ -37,23 +37,224 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "Where multiple locations are listed for this role, the position may be based in any of those locations, with priority determined according to the order of listing.\n\n\n\nAt Simular, we’re building the next generation of computer user agents - AI systems that can actually use your computer for you. Our backend powers everything from live VM orchestration to agent planning and execution.\n\nWe’re looking for a generalist backend/infrastructure engineer who thrives in ambiguity, has strong architectural instincts, and wants to own big, evolving pieces of our system. This isn’t a narrow “DevOps” or “API engineer” role - you’ll be shaping how our platform scales and evolves over the next few years.\n\nWhat you’ll do\n\n - Design and scale the systems behind Simular Cloud and our cross-platform agents.\n\n - Own critical backend services: APIs, data flows, billing, observability, deployment pipelines.\n\n - Tackle hard infra challenges: VM orchestration, reproducibility, parallel execution, reliability.\n\n - Spot when it’s time to split/refactor services and lead that evolution.\n\n - Explore new directions as the product grows - from microVMs to multi-agent orchestration, fine-tuned model endpoints, or community task galleries.\n\n - Collaborate with product and research to turn ideas into production systems.\n   \n\nYou might be a fit if\n\n - You’re a strong programmer with solid fundamentals (Python, Go, Rust, or similar).\n\n - You have experience with some of: cloud infra, distributed systems, virtualization, CI/CD — but more importantly, you can pick up whatever’s needed.\n\n - You think in terms of architecture, not just code: you know when to hack and when to design for the long run.\n\n - You’re comfortable owning big ambiguous problems end-to-end.\n\n - Bonus: you’ve touched GPU scheduling, large-scale ML infra, or scaling SaaS systems.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/simular/1357d36a-9385-4542-98c0-139e134182b0/application",
+  "questions": [
+   {
+    "label": "Full Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you authorized to work in the country this role is listed in?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "United States",
+     "Singapore",
+     "No",
+     "N.A. - this is a remote position"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you require sponsorship to continue or extend your current work authorization status, either now or in the future?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes, I will require Simular to sponsor my employment",
+     "No, I do not require sponsorship to work in this country"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "A “U.S. person” is a citizen, legal permanent resident, or legal temporary resident (i.e., a refugee or asylee) of the United States. Which of the following best describes your “U.S. person” status?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I am a U.S. person",
+     "I am a citizen of Cuba, Iran, North Korea, or Syria AND I am NOT a U.S. person",
+     "None of the above; I am a citizen of a different country"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Earliest Availaibility",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about this job?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Linkedin",
+     "Company Website",
+     "Employee Referral",
+     "Indeed",
+     "Glassdoor",
+     "University Career Center",
+     "Networking Event",
+     "Social Media (Twitter, Facebook, etc.)",
+     "Company Event/Campus Talk",
+     "Recruiting Agency",
+     "News Article or Blog",
+     "Discord/Online Community",
+     "Referred by Customer or Client",
+     "AngelList",
+     "Stack Overflow",
+     "Others"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you answered Other or Simular Employee above, please enter your source below.",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Additional Attachments",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile (if available)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Github Profile (if available)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "What is your desired salary range?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What makes you particularly well suited for this role?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you worked at Simular in the past in a Full-time, Part-time, contractor or Intern capacity?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have any contractual or legal restrictions (e.g., non-compete, non-solicitation, confidentiality agreements, etc.) that may affect your ability to work with us?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to undergo a background check as part of our recruitment process, if required?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you ever been convicted of a crime (other than minor traffic offenses)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Is there anything else you would like us to know about you?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "I confirm that all information provided is true and complete to the best of my knowledge. I understand that any misrepresentation or omission may lead to disqualification from the recruitment process or termination of employment. I also consent to the collection and processing of my personal data for recruitment purposes, in accordance with applicable laws and the above privacy notice.",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "I have read and agree to the above terms and privacy notice."
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 15,
+  "fetched_at": "2026-12-12T02:55:03Z"
  },
  "output_resume": "builder/older/resumes/simular--software-engineer-agent-infrastructure--cb080931.docx",
  "output_status": "builder/older/status/simular--software-engineer-agent-infrastructure--cb080931.json",
  "output_answers": "builder/older/answers/simular--software-engineer-agent-infrastructure--cb080931.json",
  "output_cover_letter": "builder/older/cover_letters/simular--software-engineer-agent-infrastructure--cb080931.docx",
  "job_link": "https://jobs.ashbyhq.com/simular/1357d36a-9385-4542-98c0-139e134182b0",
- "apply_link": "https://jobs.ashbyhq.com/simular/1357d36a-9385-4542-98c0-139e134182b0",
+ "apply_link": "https://jobs.ashbyhq.com/simular/1357d36a-9385-4542-98c0-139e134182b0/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Are you authorized to work in the country this role is listed in?  (options: United States | Singapore | No | N.A. - this is a remote position)",
+  "[ANSWER, required] Will you require sponsorship to continue or extend your current work authorization status, either now or in the future?  (options: Yes, I will require Simular to sponsor my employment | No, I do not require sponsorship to work in this country)",
+  "[ANSWER, required] A “U.S. person” is a citizen, legal permanent resident, or legal temporary resident (i.e., a refugee or asylee) of the United States. Which of the following best describes your “U.S. person” status?  (options: I am a U.S. person | I am a citizen of Cuba, Iran, North Korea, or Syria AND I am NOT a U.S. person | None of the above; I am a citizen of a different country)",
+  "[ANSWER, required] Earliest Availaibility",
+  "[ANSWER, required] How did you hear about this job?  (options: Linkedin | Company Website | Employee Referral | Indeed | Glassdoor | University Career Center | Networking Event | Social Media (Twitter, Facebook, etc.) | Company Event/Campus Talk | Recruiting Agency | News Article or Blog | Discord/Online Community | Referred by Customer or Client | AngelList | Stack Overflow | Others)",
+  "[ANSWER, optional] If you answered Other or Simular Employee above, please enter your source below.",
+  "[ANSWER, optional] Additional Attachments",
+  "[ANSWER, required] What is your desired salary range?",
+  "[ANSWER, required] What makes you particularly well suited for this role?",
+  "[ANSWER, required] Have you worked at Simular in the past in a Full-time, Part-time, contractor or Intern capacity?",
+  "[ANSWER, required] Do you have any contractual or legal restrictions (e.g., non-compete, non-solicitation, confidentiality agreements, etc.) that may affect your ability to work with us?",
+  "[ANSWER, required] Are you willing to undergo a background check as part of our recruitment process, if required?",
+  "[ANSWER, required] Have you ever been convicted of a crime (other than minor traffic offenses)?",
+  "[ANSWER, optional] Is there anything else you would like us to know about you?",
+  "[ANSWER, required] I confirm that all information provided is true and complete to the best of my knowledge. I understand that any misrepresentation or omission may lead to disqualification from the recruitment process or termination of employment. I also consent to the collection and processing of my personal data for recruitment purposes, in accordance with applicable laws and the above privacy notice.  (options: I have read and agree to the above terms and privacy notice.)",
+  "[PROFILE, required] Full Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn Profile (if available)",
+  "[PROFILE, optional] Github Profile (if available)"
  ]
 }

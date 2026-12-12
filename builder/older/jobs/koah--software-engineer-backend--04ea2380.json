@@ -41,23 +41,93 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "Who We Are\n\nKoah Labs is building the ad network to power the next generation of AI-native products. Our mission is to help publishers monetize and help advertisers reach the right audience — without compromising speed, UX, or privacy.\n\nWe’re a small, tight-knit team in San Francisco with backgrounds at X, Apple, Meta and early-stage startups. We’ve raised from top investors and are growing fast with real traction on both the publisher and advertiser sides of the marketplace.\n\nWorking at Koah means joining at the ground floor: you’ll ship code that shapes the company and the ecosystem we’re building. We move quickly, operate with high trust, and care deeply about craft.\n\n\n\nOur Stack\n\n - Infra: Terraform, AWS, LGTM (Loki, Grafana, Tempo, Mimir), Tailscale, Cloudflare\n\n - Data: PostgreSQL, ClickHouse, Redis, Kafka, Python\n\n - Core Application: Ruby on Rails, React, TypeScript\n\n - SDKs: Flutter, React Native, Android, iOS\n\n\n\nExample projects\n\n - Build scalable data models that support multiple impressions for an ad request allowing us to align publisher and advertiser interests\n\n - Design abstractions that allow us to experiment and ship new formats that allow for a flexible way of tracking engagement events\n\n - Build a low-latency frequency capping system to improve an end user's experience and prevent ad fatigue\n\n - Create schemas to represent high-volume ad bidding with ad exchanges to increase the diversity of the ad demand on platform\n\n - Evolve our real-time auction and ad-decisioning systems to improve publisher, advertiser, and user outcomes\n   \n   \n\nYou might be a fit if \n\n - You like debugging and optimizing performance\n\n - You are detail oriented and like to create good abstractions that others rely on\n\n - You enjoy experimentation, measuring, and creating reliable systems\n\n - You want ownership of foundational systems\n\n - You enjoy working closely with product and data science to turn ambiguous problems into measurable outcomes",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/koahlabs/43616243-f485-480d-b31a-f89589a4b09d/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "What makes you excited about Koah? ",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you authorized to work lawfully in the US, without employer support? ",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about Koah?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "LinkedIn",
+     "Indeed",
+     "News article or press coverage",
+     "Socially - friends, family, or Koah employee",
+     "AI chat bot",
+     "Search engine",
+     "Social media",
+     "Other"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-12T02:54:37Z"
  },
  "output_resume": "builder/older/resumes/koah--software-engineer-backend--04ea2380.docx",
  "output_status": "builder/older/status/koah--software-engineer-backend--04ea2380.json",
  "output_answers": "builder/older/answers/koah--software-engineer-backend--04ea2380.json",
  "output_cover_letter": "builder/older/cover_letters/koah--software-engineer-backend--04ea2380.docx",
  "job_link": "https://jobs.ashbyhq.com/koahlabs/43616243-f485-480d-b31a-f89589a4b09d",
- "apply_link": "https://jobs.ashbyhq.com/koahlabs/43616243-f485-480d-b31a-f89589a4b09d",
+ "apply_link": "https://jobs.ashbyhq.com/koahlabs/43616243-f485-480d-b31a-f89589a4b09d/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] What makes you excited about Koah?",
+  "[ANSWER, required] Are you authorized to work lawfully in the US, without employer support?  (options: Yes | No)",
+  "[ANSWER, required] How did you hear about Koah?  (options: LinkedIn | Indeed | News article or press coverage | Socially - friends, family, or Koah employee | AI chat bot | Search engine | Social media | Other)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Linkedin"
  ]
 }

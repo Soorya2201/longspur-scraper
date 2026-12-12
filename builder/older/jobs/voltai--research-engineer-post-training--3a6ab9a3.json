@@ -31,23 +31,57 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "About Voltai\nVoltai is developing world models, and agents to learn, evaluate, plan, experiment, and interact with the physical world. We are starting out with understanding and building hardware; electronics systems and semiconductors where AI can design and create beyond human cognitive limits. \n\n\n\nAbout the Team\n\nBacked by Silicon Valley’s top investors, Stanford University, and CEOs/Presidents of Google, AMD, Broadcom, Marvell, etc. We are a team of previous Stanford professors, SAIL researchers, Olympiad medalists (IPhO, IOI, etc.), CTOs of Synopsys & GlobalFoundries, Head of Sales & CRO of Cadence, former US Secretary of Defense, National Security Advisor, and Senior Foreign-Policy Advisor to four US presidents.\n\n\n\nPost-Training\n\nIn this role, you will post-train frontier models to autonomously perform complex tasks across the semiconductor design and verification pipeline. Models you train will propose and optimize chip architectures, generate and refine RTL code, run simulations, identify verification gaps, and iteratively improve designs — accelerating the pace of semiconductor innovation.\nYou will collaborate with leading experts in hardware design, verification, and computer architecture to design rich reinforcement learning environments that capture the intricacies of chip design workflows. You’ll develop structured reward functions, scaling strategies, and evaluation frameworks that push models toward higher reliability, efficiency, and creativity in semiconductor reasoning.\nYour work will directly advance the goal of creating AI systems capable of reasoning about, designing, and verifying next-generation silicon systems. http://systems.You\n\n\n\nYou might thrive in this role if you have experience with\n\n - Creating and scaling RL environments for LLMs or multimodal agents\n\n - Building high-quality evaluation datasets and benchmarks for complex reasoning or design tasks\n\n - Working closely with domain experts in hardware and verification to define evaluation metrics, constraints, and simulation conditions\n\n - Designing reward functions and feedback pipelines that balance correctness, performance, and design efficiency\n\n - Running large-scale RL fine-tuning or post-training experiments for frontier models\n\n - Applying reinforcement learning or curriculum learning to structured reasoning or symbolic domains",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/voltai.careers/e44f5730-4fd7-447d-b085-ed435817d5b5/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "What additional information would you like to share (e.g., your interest in the role, why you might be a good fit for the role)",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-12T02:55:00Z"
  },
  "output_resume": "builder/older/resumes/voltai--research-engineer-post-training--3a6ab9a3.docx",
  "output_status": "builder/older/status/voltai--research-engineer-post-training--3a6ab9a3.json",
  "output_answers": "builder/older/answers/voltai--research-engineer-post-training--3a6ab9a3.json",
  "output_cover_letter": "builder/older/cover_letters/voltai--research-engineer-post-training--3a6ab9a3.docx",
  "job_link": "https://jobs.ashbyhq.com/voltai.careers/e44f5730-4fd7-447d-b085-ed435817d5b5",
- "apply_link": "https://jobs.ashbyhq.com/voltai.careers/e44f5730-4fd7-447d-b085-ed435817d5b5",
+ "apply_link": "https://jobs.ashbyhq.com/voltai.careers/e44f5730-4fd7-447d-b085-ed435817d5b5/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, optional] What additional information would you like to share (e.g., your interest in the role, why you might be a good fit for the role)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
  ]
 }

@@ -42,23 +42,221 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "COMPANY OVERVIEW\n\nTENEX is an AI-native, automation-first, built-for-scale Managed Detection and Response (MDR) provider. We are a force multiplier for defenders, helping organizations enhance their cybersecurity posture through advanced threat detection, rapid response, and continuous protection. Our team is composed of industry experts with deep experience in cybersecurity, automation and AI-driven solutions. Backed by leading investors, we are rapidly growing and seeking top talent to join our mission of revolutionizing the AI-Native MDR landscape.\n\nWe're a fast growing startup backed by industry experts and top tier investors led by Crosspoint Capital Partners and also backed by Shield Capital, DTCP (formerly Deutsche Telekom Capital Partners), Deepwork Capital, and the Florida Opportunity Fund. Seed round led by Andreessen Horowitz (a16z). As an early employee, you'll play a meaningful role in defining and building our culture. Get in on the ground floor. We're a small but well-funded team that just raised a substantial round – joining now comes with limited risk and unlimited upside.\n\nWe are seeking a highly motivated and versatile Full Stack Engineer to join our core engineering team. You will be instrumental in building and scaling our platform, working across the entire technology stack from designing robust backend systems to crafting engaging user interfaces. As an early team member, you'll have the opportunity to contribute to key technical decisions and help define our engineering culture. We value individuals who are proactive, enjoy problem-solving, and are eager to learn and adapt in a fast-paced environment.\n\nCulture is one of the most important things at TENEX.AI http://TENEX.AI—explore our culture deck at culture.tenex.ai http://culture.tenex.ai to witness how we embody it, prioritizing the irreplaceable collaboration and community of in-person work. \n\nLocation: This is a hybrid work model Monday - Thursday onsite, Friday remote in our San Jose, CA, Kansas City, KS or Sarasota, FL locations.\n\n\n\n\nJOB RESPONSIBILITIES\n\n - Design, develop, and deploy scalable and reliable backend services and APIs.\n\n - Build and maintain responsive and user-friendly frontend applications.\n\n - Collaborate closely with product, design, and other engineers to define and implement new features.\n\n - Write clean, well-documented, and testable code.\n\n - Participate in code reviews to ensure code quality and knowledge sharing.\n\n - Troubleshoot and debug issues across the full stack.\n\n - Contribute to the improvement of our development processes and tools.\n\n - Stay up-to-date with the latest technologies and industry trends.\n\n - Be proactive in identifying and solving technical challenges.\n\n\n\n\nQUALIFICATIONS:\n\n - Solid understanding of software engineering principles and best practices.\n\n - Experience with at least one backend programming language such as Go, Python, or an equivalent.\n\n - Experience with at least one modern frontend framework such as Next.js, TypeScript, React, Vue.js, or an equivalent.\n\n - Experience working with relational databases such as PostgreSQL or MySQL.\n\n - Familiarity with cloud platforms such as GCP or AWS.\n\n - Ability to learn new technologies quickly and independently.\n\n - Strong problem-solving and analytical skills.\n\n - Excellent communication and collaboration skills. \n\nDesired (While experience in all is not required, any of the following would be a plus):\n\n - Experience with containerization technologies like Docker and orchestration tools like Kubernetes.\n\n - Experience with CI/CD pipelines.\n\n - Exposure to AI/ML concepts and technologies, such as:\n   \n   - Prompt Engineering\n   \n   - Retrieval-Augmented Generation (RAG)\n   \n   - Supervised Fine-Tuning (SFT)\n   \n   - Vector Databases\n\n - Experience working in an early-stage startup environment.\n\n\nEDUCATION & CERTIFICATIONS\n\n - Bachelor’s degree in Computer Science, Engineering, or a related field (or equivalent experience).\n\n - GCP certifications such as Professional Cloud Developer or Professional Data Engineer are a plus.\n\n\n\n\nWHY JOIN US?\n\n - Opportunity to work with cutting-edge AI-driven cybersecurity technologies and Google SecOps solutions.\n\n - Collaborate with a talented and innovative team focused on continuously improving security operations.\n\n - Competitive salary and benefits package.\n\n - A culture of growth and development, with opportunities to expand your knowledge in AI, cybersecurity, and emerging technologies.\n\nIf you're passionate about combining cybersecurity expertise with artificial intelligence and have experience with Google SecOps and Chronicle, we encourage you to apply!\n\n\n\nTENEX.AI is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity or expression, sexual orientation, national origin, genetics, disability, age, or veteran status.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/tenex/3b828a98-6e81-4300-a966-eecd4da37a31/application",
+  "questions": [
+   {
+    "label": "Legal Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If you have any questions regarding our screening process or data privacy, please review our Background Check Policy at this link. We are committed to transparency and encourage you to familiarize yourself with these guidelines before finalizing your application.",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "​​I have reviewed the Background Check Policy"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Linkedin Profile (www.linkedin.com/in/YOURINFO):",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "What is your current job title?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Upload your resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Upload your cover letter",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Desired Compensation Range:",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you find out about this position?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Current Employee",
+     "Social Media",
+     "Search Engine",
+     "Indeed",
+     "Glassdoor",
+     "Career Fair",
+     "LinkedIn",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you were referred by a Current Employee, please list their name. If this is not applicable, please list N/A.",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Security Tool Experience: ",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Years of Experience: ",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What development languages are you most experienced with?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Go",
+     "Python",
+     "C++",
+     "Ruby",
+     "Java",
+     "Bash"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Please select all of the tools you have hands on experience with? This must be hands on experience only.",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Terraform",
+     "Ansible",
+     "Puppet",
+     "Docker",
+     "Kubernetes",
+     "GitHub CI",
+     "Jenkins",
+     "Chef"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Regarding Linux,  select the option that best fits your present Linux experience:",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I am new to Linux (foundational understanding)",
+     "Intermediate ",
+     "Experienced",
+     "Expert"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What  Cloud environments are you most experienced deploying code to?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "GCP",
+     "Azure",
+     "AWS"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 16,
+  "fetched_at": "2026-12-12T02:55:12Z"
  },
  "output_resume": "builder/older/resumes/tenex-ai--software-engineer--ca431ffb.docx",
  "output_status": "builder/older/status/tenex-ai--software-engineer--ca431ffb.json",
  "output_answers": "builder/older/answers/tenex-ai--software-engineer--ca431ffb.json",
  "output_cover_letter": "builder/older/cover_letters/tenex-ai--software-engineer--ca431ffb.docx",
  "job_link": "https://jobs.ashbyhq.com/tenex/3b828a98-6e81-4300-a966-eecd4da37a31",
- "apply_link": "https://jobs.ashbyhq.com/tenex/3b828a98-6e81-4300-a966-eecd4da37a31",
+ "apply_link": "https://jobs.ashbyhq.com/tenex/3b828a98-6e81-4300-a966-eecd4da37a31/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Legal Name",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you now or in the future require sponsorship?",
+  "[ANSWER, required] If you have any questions regarding our screening process or data privacy, please review our Background Check Policy at this link. We are committed to transparency and encourage you to familiarize yourself with these guidelines before finalizing your application.  (options: ​​I have reviewed the Background Check Policy)",
+  "[ANSWER, required] What is your current job title?",
+  "[ANSWER, required] Upload your resume",
+  "[ANSWER, optional] Upload your cover letter",
+  "[ANSWER, required] Desired Compensation Range:",
+  "[ANSWER, required] How did you find out about this position?  (options: Current Employee | Social Media | Search Engine | Indeed | Glassdoor | Career Fair | LinkedIn | Other)",
+  "[ANSWER, required] If you were referred by a Current Employee, please list their name. If this is not applicable, please list N/A.",
+  "[ANSWER, required] Security Tool Experience:",
+  "[ANSWER, required] Years of Experience:",
+  "[ANSWER, required] What development languages are you most experienced with?  (options: Go | Python | C++ | Ruby | Java | Bash)",
+  "[ANSWER, required] Please select all of the tools you have hands on experience with? This must be hands on experience only.  (options: Terraform | Ansible | Puppet | Docker | Kubernetes | GitHub CI | Jenkins | Chef)",
+  "[ANSWER, required] Regarding Linux,  select the option that best fits your present Linux experience:  (options: I am new to Linux (foundational understanding) | Intermediate  | Experienced | Expert)",
+  "[ANSWER, required] What  Cloud environments are you most experienced deploying code to?  (options: GCP | Azure | AWS)",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Linkedin Profile (www.linkedin.com/in/YOURINFO):",
+  "[PROFILE, required] Location"
  ]
 }

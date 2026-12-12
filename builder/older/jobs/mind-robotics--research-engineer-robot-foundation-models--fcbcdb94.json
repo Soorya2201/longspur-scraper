@@ -35,23 +35,113 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT MIND:\n\nMind Robotics is building universally capable robots to transform industrial work, starting on the factory floor. We're vertically integrated:\n\n - We train our own foundation models.\n\n - We build our own robots.\n\n - We collect data directly in the factories where our robots will work, starting with Rivian, our first manufacturing partner, in addition to third-party data.\n\n\n\n\nABOUT THE TEAM AND THE ROLE:\n\nOur research speed is set by how fast an idea becomes a training run, and a training run becomes a model on a robot. You'll make that loop fast: large-scale distributed training, data loading from petabyte-scale multimodal datasets, fast evaluation, and getting models running on robots.\n\nWhy this is hard:\n\n - The data is physical and big. Synchronized multi-camera video, proprioception, force and tactile streams at petabyte scale. Keeping GPUs fed from affordable storage is a core design problem.\n\n - The model ends on a robot. Inference has real-time latency budgets on compute-limited hardware in a factory.\n\nWe're a flat organization, and everyone contributes directly to getting our robots deployed. You'll run experiments alongside the researchers, not just support them.\n\n\n\n\nRESPONSIBILITIES:\n\n - Scale and harden large-scale distributed training, from parallelism strategy to checkpointing and fault tolerance.\n\n - Profile and speed up the training stack end to end, and track throughput and cost per run.\n\n - Build high-throughput data loading for multimodal robot data, from raw logs to the GPU.\n\n - Make experiments easy to launch, monitor, debug and reproduce, and run your own ablations alongside the researchers.\n\n - Make evaluation fast, and get models running on the robot within its latency budget.\n\n - Build whatever the work needs, and own the problem end to end.\n\n\n\n\nREQUIREMENTS:\n\n - You've built and scaled training for large models on large multi-node GPU clusters.\n\n - Deep knowledge of PyTorch or JAX and modern distributed training, including what happens under the hood.\n\n - You know where the time goes: you profile, find the bottleneck and fix it.\n\n - Enough understanding of how modern foundation models are trained to shape the experiments, not just run them.\n\n - Strong Python and solid engineering.\n\n\n\n\nNICE TO HAVE:\n\n - Writing custom GPU kernels or working on compilers.\n\n - Petabyte-scale data loading or video decoding on GPU.\n\n - Robotics data or real-time inference on edge hardware.\n\n - Experience as an early hire.\n\n\n\n\nWHY MIND\n\n - Your work ships to a factory. Faster training means better robots on a real line, sooner.\n\n - Greenfield. Pick the stack and design it for multimodal robot data from day one.\n\n - Compute isn't the bottleneck. Ample GPU capacity and a petabyte-scale dataset, so your work is about using compute well, not finding it.\n\n - Early ownership. Meaningful equity and a direct say in how we train and deploy models.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/mindrobotics/bdba9018-fc6a-4bd9-92b5-73f56771c46b/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why Mind Robotics?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please detail the experience you have that is relevant to this role.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What work are you most proud of? This might include projects you've created, companies you've built, or awards you've earned.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you require immigration sponsorship now or in the future?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you available to work on-site at the office location listed in the job posting?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When is the earliest you would want to start working with us?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have any deadlines or timeline considerations we should be aware of?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please link any websites you would like to share (LinkedIn profile,  GitHub, published research papers, etc...)",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 8,
+  "fetched_at": "2026-12-12T02:54:51Z"
  },
  "output_resume": "builder/older/resumes/mind-robotics--research-engineer-robot-foundation-models--fcbcdb94.docx",
  "output_status": "builder/older/status/mind-robotics--research-engineer-robot-foundation-models--fcbcdb94.json",
  "output_answers": "builder/older/answers/mind-robotics--research-engineer-robot-foundation-models--fcbcdb94.json",
  "output_cover_letter": "builder/older/cover_letters/mind-robotics--research-engineer-robot-foundation-models--fcbcdb94.docx",
  "job_link": "https://jobs.ashbyhq.com/mindrobotics/bdba9018-fc6a-4bd9-92b5-73f56771c46b",
- "apply_link": "https://jobs.ashbyhq.com/mindrobotics/bdba9018-fc6a-4bd9-92b5-73f56771c46b",
+ "apply_link": "https://jobs.ashbyhq.com/mindrobotics/bdba9018-fc6a-4bd9-92b5-73f56771c46b/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Why Mind Robotics?",
+  "[ANSWER, required] Please detail the experience you have that is relevant to this role.",
+  "[ANSWER, required] What work are you most proud of? This might include projects you've created, companies you've built, or awards you've earned.",
+  "[ANSWER, required] Will you require immigration sponsorship now or in the future?",
+  "[ANSWER, required] Are you available to work on-site at the office location listed in the job posting?",
+  "[ANSWER, required] When is the earliest you would want to start working with us?",
+  "[ANSWER, required] Do you have any deadlines or timeline considerations we should be aware of?",
+  "[ANSWER, optional] Please link any websites you would like to share (LinkedIn profile,  GitHub, published research papers, etc...)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
  ]
 }

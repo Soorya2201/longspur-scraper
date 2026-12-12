@@ -39,172 +39,14 @@
  "first_seen": "2026-10-05T20:51:52Z",
  "job_description": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.\n\nSpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.\n\nMOBILE IOS ENGINEER\n\nWe're seeking an exceptional iOS engineer to join a small, high-impact team building X for iOS, the app millions of people use every day to see what's happening and join the global town square. You’ll work in a fast paced environment and take ownership of constantly improving the app; from groundbreaking new features to micro optimizations.\n\nRESPONSIBILITIES:\n\n• Craft delightful, intuitive user experiences that redefine how people interact with the app\n\n• Obsess over every pixel, animation, and interaction, ensuring the experience feels magical and seamless\n\n• Build blazing-fast, highly performant systems where every millisecond counts\n\n• Drive technical and product decisions, collaborating with designers, backend, android and web engineers\n\n• Own the quality of the products you build - including running a/b tests, finding issues, and proactively making improvements\n\n• Be proactive in finding ways to improve the app - from user feedback and from your own daily experience on the app\n\nBASIC QUALIFICATIONS:\n\n• Experience in Swift and UIKit\n\nPREFERRED SKILLS AND EXPERIENCE:\n\n• Deep expertise in the Apple ecosystem and related development tools\n\n• Track record of shipping standout apps or standout features within apps\n\n• Deep expertise in iOS development, particularly with Swift. We seek individuals who operate at the highest levels of their craft\n\n• Excel at delivering results swiftly, often in a fraction of the time others require. Speed is a core value at SpaceXSI—we must act decisively to succeed\n\n• A sharp product sense, with an ability to empathize with users, anticipate their needs, and translate that into features that delight and deliver value\n\n• Proficient in performance optimization—memory, CPU, GPU—using low-level tools to deliver blazing-fast systems\n\n• Experienced in designing and shipping intuitive, pixel-perfect mobile UIs that redefine how users interact with UI’s\n\n• Skilled in concurrency and reactive programming (Combine) for responsive, real-time apps\n\n• Built high-throughput integrations with APIs or AI model outputs, ensuring seamless data flow\n\n• Capable of owning complex features end-to-end, from architecture to App Store deployment, with a focus on speed and scalability\n\nCOMPENSATION AND BENEFITS:\n\n$140,000 - $225,000 USD\n\nBase salary is just one part of our total rewards package at SpaceXSI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short & long-term disability insurance, life insurance, and various other discounts and perks.\n\nSpaceXSI is an equal opportunity employer. For details on data processing, view our Recruitment Privacy Notice.",
  "application": {
-  "status": "ok",
+  "status": "error",
   "source": "greenhouse",
   "apply_url": "https://job-boards.greenhouse.io/xai/jobs/4985386007",
-  "questions": [
-   {
-    "label": "First Name",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Last Name",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Email",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Phone",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Resume/CV",
-    "required": true,
-    "type": "input_file/textarea",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Full Legal Name",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "Full Legal Name in Native Language (e.g. Chinese Characters, Cyrillic, Farsi etc)",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "Current Company",
-    "required": false,
-    "type": "input_text",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Current title",
-    "required": false,
-    "type": "input_text",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "LinkedIn Profile",
-    "required": false,
-    "type": "input_text",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "GitHub Profile",
-    "required": false,
-    "type": "input_text",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Google Scholar",
-    "required": false,
-    "type": "input_text",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "X Profile",
-    "required": false,
-    "type": "input_text",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "Your Location",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "If working in the US, will you now, or in the future, require sponsorship for employment visa status (e.g., H-1B visa) to legally work in the US?",
-    "required": true,
-    "type": "multi_value_single_select",
-    "options": [
-     "Yes",
-     "No"
-    ],
-    "kind": "custom"
-   },
-   {
-    "label": "What exceptional work have you done?",
-    "required": true,
-    "type": "textarea",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "How did you hear about us?",
-    "required": true,
-    "type": "multi_value_single_select",
-    "options": [
-     "Company careers page / website",
-     "LinkedIn",
-     "Indeed",
-     "Glassdoor",
-     "Google search (or other search engine)",
-     "Employee referral",
-     "Friend, family, or personal network",
-     "Recruiter or staffing agency",
-     "X (Twitter)",
-     "Other social media",
-     "University / school (career services, professor, Handshake, etc.)",
-     "Job fair, conference, or event",
-     "Previously employed with the company",
-     "Other"
-    ],
-    "kind": "custom"
-   },
-   {
-    "label": "Longitude",
-    "required": false,
-    "type": "location",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Latitude",
-    "required": false,
-    "type": "location",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Location",
-    "required": false,
-    "type": "location",
-    "options": [],
-    "kind": "profile"
-   }
-  ],
-  "cover_letter": "not_asked",
-  "custom_question_count": 9,
-  "fetched_at": "2026-11-28T12:51:10Z"
+  "cover_letter": "unknown",
+  "questions": [],
+  "note": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs/4985386007?questions=true",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-12T02:54:59Z"
  },
  "output_resume": "builder/older/resumes/xai-spacex-ai--mobile-ios-engineer--5146a931.docx",
  "output_status": "builder/older/status/xai-spacex-ai--mobile-ios-engineer--5146a931.json",
@@ -215,27 +57,8 @@
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
  "application_questions": [
-  "[ANSWER, required] Full Legal Name",
-  "[ANSWER, required] Full Legal Name in Native Language (e.g. Chinese Characters, Cyrillic, Farsi etc)",
-  "[ANSWER, optional] Current title",
-  "[ANSWER, optional] Google Scholar",
-  "[ANSWER, optional] X Profile",
-  "[ANSWER, required] Your Location",
-  "[ANSWER, required] If working in the US, will you now, or in the future, require sponsorship for employment visa status (e.g., H-1B visa) to legally work in the US?  (options: Yes | No)",
-  "[ANSWER, required] What exceptional work have you done?",
-  "[ANSWER, required] How did you hear about us?  (options: Company careers page / website | LinkedIn | Indeed | Glassdoor | Google search (or other search engine) | Employee referral | Friend, family, or personal network | Recruiter or staffing agency | X (Twitter) | Other social media | University / school (career services, professor, Handshake, etc.) | Job fair, conference, or event | Previously employed with the company | Other)",
-  "[PROFILE, required] First Name",
-  "[PROFILE, required] Last Name",
-  "[PROFILE, required] Email",
-  "[PROFILE, required] Phone",
-  "[PROFILE, required] Resume/CV",
-  "[PROFILE, optional] Current Company",
-  "[PROFILE, optional] LinkedIn Profile",
-  "[PROFILE, optional] GitHub Profile",
-  "[PROFILE, optional] Longitude",
-  "[PROFILE, optional] Latitude",
-  "[PROFILE, optional] Location"
+  "Application form not available here (HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs/4985386007?questions=true). Open apply_link to see the questions."
  ]
 }

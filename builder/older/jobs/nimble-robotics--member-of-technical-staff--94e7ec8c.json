@@ -30,11 +30,87 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "About Nimble\n\nNimble is an AI robotics company building the autonomous supply chain to power fast, efficient and economical commerce. We’re training robot AGI to power a proprietary generalist supply chain superhumanoid, the first robot in the world capable of performing thousands of tasks across the supply chain. We’ve raised over $220M at over $1B valuation and formed a strategic alliance with FedEx to build a national network of autonomous warehouses capable of generating many billions in annual revenue. We are a hardcore and obsessed team of the world’s best engineers and operators. If you are obsessed with your craft, enjoy a high-intensity and fast moving high impact environment, are super high agency in getting hard things done and want to be part of building the world’s most legendary robotics company at the most pivotal moment in history, we want to work with you.\n\nWe are on a mission to empower and inspire mankind to accomplish legendary feats by inventing robots that liberate us from the menial. We will accomplish this by training robot AGI to invent and build the Autonomous Supply Chain – everything from the inside of factories and warehouses to your front door – powered by generalist superhumanoids.\n\nOur founding team comes from the AI labs at Stanford and Carnegie Mellon and our board of directors include famed robotics and AI legends including Fei-Fei Li (Chief Scientist of AI at Google and Director of Stanford’s AI Lab), Marc Raibert (founder of Boston Dynamics), and Sebastian Thrun (founder of GoogleX, Waymo; Stanford Professor and considered the father of autonomous vehicles).\n\nLet’s be legendary.\n\nWhy Join Nimble?\n\nAt Nimble, we are committed to building legendary products, a legendary team, and a legendary legacy. Join us and become part of an ambitious, humble, and resourceful culture where your work will leave a lasting impact on the future of robotics and commerce.\n\nNimble's Core Values:\n\nBe relentlessly resourceful - Challenge conventions and overcome obstacles.\n\nBe legendary - Be the very best and do work that inspires.\n\nBe humble - Prioritize growth, learning, and doing whatever is needed to further the mission.\n\nBe dependable - Take ownership and deliver with high agency.\n\nThe Role\n\nNimble is looking for a Member of Technical Staff to help us advance our robotics moonshot by designing, developing, training, and implementing robotic foundation models, Vision-Language-Action Models, general-purpose robotic AI models, and reinforcement learning algorithms controlling multi-agent robot fleets.\n\nYou will play a critical role in working with our all-star cross-functional team to build models with immediate applications for the world’s biggest robotics opportunity.\n\nResponsibilities\n\n• Develop and train VLAs and generalist visuomotor policies to automate thousands of tasks across the supply chain\n\n• Develop data collection pipelines\n\n• Design data annotation and labeling\n\n• Support implementation of models into production systems\n\nQualifications\n\n• P.h.D in Robotics or Computer Science\n\n• Experience training deep learning models for robotic manipulation or mobility\n\n• Experience working with real robotic hardware\n\n• Experience training models in simulation and developing simulation environments\n\n• Experience collecting custom datasets\n\n• Experience training on open-source datasets\n\n• Strong track record of publishing papers and/or deploying real-world applications\n\n• Experience with system architecture, design and development\n\nAdditional Requirements\n\n• Must be able to work extended hours and weekends as needed\n\n• Must be able to work in San Francisco\n\n$150,000 - $300,000 a year\n\nThe above range is the salary range. This position will also receive generous equity for this position.\n\nCulture:\n\nWe embrace challenges and strive to make the impossible possible each day. We’re not in this to do what’s easy or to be mediocre. We want to create something legendary and leave our mark on the world. We’re ambitious, we’re gritty, we’re humble and we’re relentlessly resourceful in pursuit of our goals. If this sounds like you then you might be a great fit!\n\nNimble Robotics, Inc. is an equal opportunity employer. We make all employment decisions based solely on merit. We provide equal employment opportunity to all applicants and employees without discrimination on the basis of race, color, religion, national origin, ancestry, disability, medical condition, genetic information, marital status, sex, gender, gender identity, gender expression, sexual orientation, age, military or veteran status, or any other characteristic protected by applicable state, federal or local laws.\n\nNimble's Benefits\n\nUnlimited Flexible Time Off\n\nEnjoy the time you need to travel, rejuvenate, and connect with friends and family.\n\nHealth Insurance\n\nNimble provides medical, dental, and vision insurance through several premier plans and options to support you and your family.\n\nPaid Parental Leave\n\nEnjoy paid bonding time following a birth.\n\nCommuter Benefits\n\nTake the stress out of commuting with access to fully-paid parking spots.\n\nReferral Bonus\n\nGet a cash bonus for any friend or colleagues that you refer to us that we end up hiring.\n\n401k\n\nContribute towards a 401k for retirement planning.\n\nEquity\n\nBe an owner in Nimble through our equity program\n\nLink: Nimble Closes $106 Million Series C Funding Round, Scales Fully Autonomous Fulfillment with FedEx\n\nLink: FedEx Announces Expansion of FedEx Fulfillment With Nimble Alliance",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://nimble.ai/careers?gh_jid=4100984009",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you require sponsorship to work in the United States now or in the future? If so, what is the status and expiration of your visa?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-12T02:54:54Z"
  },
  "output_resume": "builder/older/resumes/nimble-robotics--member-of-technical-staff--94e7ec8c.docx",
  "output_status": "builder/older/status/nimble-robotics--member-of-technical-staff--94e7ec8c.json",
@@ -45,8 +121,17 @@
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Do you require sponsorship to work in the United States now or in the future? If so, what is the status and expiration of your visa?  (options: Yes | No)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website"
  ]
 }

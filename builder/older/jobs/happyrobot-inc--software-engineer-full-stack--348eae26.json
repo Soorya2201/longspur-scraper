@@ -34,23 +34,109 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT HAPPYROBOT\n\nHappyRobot is the infrastructure for enterprises to build and orchestrate AI workforces. Our AI workers don't just communicate through voice and email - they make decisions, take action, and run operations autonomously across entire enterprise systems. Born in Y Combinator (S23) and backed by a16z, Base10, Prysm Capital and Eurazeo with over $200M raised, we power critical operations for global enterprises worldwide.\n\n\nOur platform is battle-tested in the most demanding environments, where AI has real consequences. We started in logistics, built our own voice stack, models, and orchestration layer from the ground up, and are now bringing that infrastructure to every enterprise that runs the real economy. Learn more about our vision in our manifesto. https://www.happyrobot.ai/blog/manifesto\n\n\n\nAbout The Role\n\nAt HappyRobot, Full Stack Engineers own meaningful parts of the product and infrastructure end-to-end. \n\nWe’re looking for builders who thrive in ambiguity, care deeply about craft, and want real ownership over what they create.\n\n\n\n\nWHAT WE’RE LOOKING FOR\n\n - Strong generalist — you’re excellent on either the front end or back end, and comfortable working across the stack\n\n - Front-end expertise with TypeScript and Next.js, including performance, UX, and clean architecture\n\n - Back-end experience with Go, building reliable, scalable systems\n\n - Product-minded engineer who understands tradeoffs between speed, quality, and scale.\n   \n   \n\n\nWHAT YOU’LL DO\n\n - Build and own entire sections of the product, including major parts of the web application\n\n - Design, implement, and ship features end-to-end — from UI to APIs to infrastructure\n\n - Help optimize and scale our voice AI infrastructure, improving latency, reliability, and cost\n\n - Collaborate closely with founders and teammates to shape product direction\n\n - Ship to production frequently and iterate based on real user feedback\n\n\n\n\nWHY JOIN US?\n\n - Join a world-class team of engineers and builders.\n\n - Backed by top investors including a16z, Y Combinator, Base10, Prysm Capital and Eurazeo.\n\n - Have ownership and autonomy of projects and are encouraged to ship.\n\n - Comprehensive Benefits including healthcare, dental, vision coverage.\n\n - Competitive salary + equity in a high-growth startup.\n\n\n\nOur Operating Principles\n\n\nExtreme Ownership\n\nWe take full responsibility for our work, outcomes, and team success. No excuses, no blame-shifting — if something needs fixing, we own it and make it better. This means stepping up, even when it’s not “your job.” If a ball is dropped, we pick it up. If a customer is unhappy, we fix it. If a process is broken, we redesign it. We don’t wait for someone else to solve it — we lead with accountability and expect the same from those around us.\n\n\n\nCraftsmanship\n\nPutting care and intention into every task, striving for excellence, and taking deep ownership of the quality and outcome of your work. Craftsmanship means never settling for “just fine.” We sweat the details because details compound. Whether it’s a product feature, an internal doc, or a sales call — we treat it as a reflection of our standards. We aim to deliver jaw-dropping customer experiences by being curious, meticulous, and proud of what we build — even when nobody’s watching.\n\n\n\nWe are “majos”\nBe friendly & have fun with your coworkers. Always be genuine & honest, but kind. “Majo” is our way of saying: be a good human. Be approachable, helpful, and warm. We’re building something ambitious, and it’s easier (and more fun) when we enjoy the ride together. We give feedback with kindness, challenge each other with respect, and celebrate wins together without ego.\n\n\n\nUrgency with Focus\nCreate the highest impact in the shortest amount of time. Move fast, but in the right direction. We operate with speed because time is our most limited resource. But speed without focus is chaos. We prioritize ruthlessly, act decisively, and stay aligned. We aim for high leverage: the biggest results from the simplest, smartest actions. We’re running a high-speed marathon — not a sprint with no strategy.\n\n\n\nTalent Density and Meritocracy\nHire only people who can raise the average; ‘exceptional performance is the passing grade.’ Ability trumps seniority. We believe the best teams are built on talent density — every hire should raise the bar. We reward contribution, not titles or tenure. We give ownership to those who earn it, and we all hold each other to a high standard. A-players want to work with other A-players — that’s how we win.\n\n\n\nFirst-Principles Thinking\nStrip a problem to physics-level facts, ignore industry dogma, rebuild the solution from scratch. We don’t copy-paste solutions. We go back to basics, ask why things are the way they are, and rebuild from the ground up if needed. This mindset pushes us to innovate, challenge stale assumptions, and move faster than incumbents. It’s how we build what others think is impossible.\n\n\n\n\n\n\n\n\n\nThe personal data provided in your application and during the selection process will be processed by Happyrobot, Inc., acting as Data Controller.\n\nBy sending us your CV, you consent to the processing of your personal data for the purpose of evaluating and selecting you as a candidate for the position. Your personal data will be treated confidentially and will only be used for the recruitment process of the selected job offer.\n\nIn relation to the period of conservation of your personal data, these will be eliminated after three months of inactivity in compliance with the GDPR and legislation on the protection of personal data.\n\nIf you wish to exercise your rights of access, rectification, deletion, portability or opposition in relation to your personal data, you can do so through security@happyrobot.ai subject to the GDPR.\n\nFor more information, visit https://www.happyrobot.ai/privacy-policy https://www.happyrobot.ai/privacy-policy\n\nBy submitting your request, you confirm that you have read and understood this clause and that you agree to the processing of your personal data as described.\n\n",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/happyrobot.ai/cbe3137c-2305-4368-a60e-adce4bd38c3a/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you legally authorized to work in the country in which the job you're applying for is located?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship to work in country in which the job you're applying for is located?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work in one of our offices?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes, and I already live in the location listed on the job.",
+     "Yes, but I don't live near an office and need to relocate.",
+     "No, I need to work remotely."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What makes you the right hire for this position?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-12T02:55:18Z"
  },
  "output_resume": "builder/older/resumes/happyrobot-inc--software-engineer-full-stack--348eae26.docx",
  "output_status": "builder/older/status/happyrobot-inc--software-engineer-full-stack--348eae26.json",
  "output_answers": "builder/older/answers/happyrobot-inc--software-engineer-full-stack--348eae26.json",
  "output_cover_letter": "builder/older/cover_letters/happyrobot-inc--software-engineer-full-stack--348eae26.docx",
  "job_link": "https://jobs.ashbyhq.com/happyrobot.ai/cbe3137c-2305-4368-a60e-adce4bd38c3a",
- "apply_link": "https://jobs.ashbyhq.com/happyrobot.ai/cbe3137c-2305-4368-a60e-adce4bd38c3a",
+ "apply_link": "https://jobs.ashbyhq.com/happyrobot.ai/cbe3137c-2305-4368-a60e-adce4bd38c3a/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Are you legally authorized to work in the country in which the job you're applying for is located?",
+  "[ANSWER, required] Will you now or in the future require visa sponsorship to work in country in which the job you're applying for is located?",
+  "[ANSWER, required] Are you able to work in one of our offices?  (options: Yes, and I already live in the location listed on the job. | Yes, but I don't live near an office and need to relocate. | No, I need to work remotely.)",
+  "[ANSWER, required] What makes you the right hire for this position?",
+  "[PROFILE, required] Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] LinkedIn",
+  "[PROFILE, required] Resume"
  ]
 }

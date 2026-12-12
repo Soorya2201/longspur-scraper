@@ -29,23 +29,151 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "Job Description\n\nWe are looking for engineers who are passionate about building consumer products. You have experience with metrics-driven iterative product development at a fast pace. You get excited by working on customer problems closely with our customer support and servicing teams. You care about prioritizing and measuring impact, and driving towards impact-driven goals and metrics. You have built consumer interfaces at scale. You have built consumer interfaces that work in all network conditions and gracefully degrade as the network worsens. You care about the debounce time on a typeahead, or the layout of a card on different devices. You obsess over what contrast will get you the best engagement on a specific UI element. You worry about how your current feature will interact with the existing UX.\n\n\n\nYou can expect to work on\n\nAnything and everything. At this early stage, you will find yourself:\n\n - Building a best in class credit card origination flow\n\n - Building a best in class video notarization solution\n\n - Helping us execute world-class growth & engagement tactics for our product\n\n - Architecting core product infrastructure to enable us to go from 0-to-1\n\n - Weighing in on strategy. Every voice is important to help inform our decisions\n\n - Influencing our tech stack.\n\n - Defining our culture. As a large % of the team, who you are shapes who we become.\n\n - Become an expert in our product space, such that you're able to define how products should work end-to-end.\n   \n   \n\nYou should join us if\n\n - You have led large, technically complex projects with a lot of moving parts\n\n - You have a lot of experience with a lot of disparate systems\n\n - You have worked on production grade compilers, operating systems, or large distributed systems\n\n - You can jump into a new environment and hit the ground running without much hand holding\n\n - You’re fine with us not having answers yet. You want to be part of figuring out the answers\n\n - You thrive in highly collaborative environments and are down to riff with us on anything from company mission to software architecture to user research\n\n - You enjoy diving into the deep end and feel like that’s where the greatest personal growth happens\n\n - You are fearless about learning the details, and understanding every single minute detail of an underlying system or process",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Aven/6ef922b2-8bf9-4483-b4df-f4273ab9ea55/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Transcript ",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "SAT or ACT Score ",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which university did you attend for undergrad?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "California Institute of Technology (Caltech)",
+     "Carnegie Mellon University (CMU)",
+     "Cornell University",
+     "Dartmouth College",
+     "Duke University",
+     "Georgia Institute of Technology (Georgia Tech / GaTech)",
+     "Harvard University",
+     "Harvey Mudd College",
+     "Indian Institute of Technology, Madras (IIT Madras)",
+     "Lomonosov Moscow State University (MSU)",
+     "Massachusetts Institute of Technology (MIT)",
+     "Moscow Institute of Physics and Technology (MIPT / Phystech)",
+     "National Taiwan University (NTU)",
+     "Northeastern University",
+     "Princeton University",
+     "Purdue University",
+     "Stanford University",
+     "Tsinghua University",
+     "University of California, Berkeley (UC Berkeley)",
+     "University of Chicago (UChicago)",
+     "University of Illinois at Urbana-Champaign (UIUC)",
+     "University of Massachusetts, Amherst (UMass Amherst)",
+     "University of Michigan, Ann Arbor (UMich Ann Arbor)",
+     "University of Waterloo",
+     "University of Washington, Madison (UW Madison)",
+     "University of Washington, Seattle (UW Seattle)",
+     "University of Pennsylvania (UPenn)",
+     "Yale University",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What is the highest-impact project that you have done?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is the hardest thing you have ever worked on in your life?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What do you think is your single biggest accomplishment to date?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If you were referred, please list the referrer’s name and email.",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-12-12T02:55:17Z"
  },
  "output_resume": "builder/older/resumes/aven--software-engineer--09090731.docx",
  "output_status": "builder/older/status/aven--software-engineer--09090731.json",
  "output_answers": "builder/older/answers/aven--software-engineer--09090731.json",
  "output_cover_letter": "builder/older/cover_letters/aven--software-engineer--09090731.docx",
  "job_link": "https://jobs.ashbyhq.com/Aven/6ef922b2-8bf9-4483-b4df-f4273ab9ea55",
- "apply_link": "https://jobs.ashbyhq.com/Aven/6ef922b2-8bf9-4483-b4df-f4273ab9ea55",
+ "apply_link": "https://jobs.ashbyhq.com/Aven/6ef922b2-8bf9-4483-b4df-f4273ab9ea55/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, optional] Transcript",
+  "[ANSWER, optional] SAT or ACT Score",
+  "[ANSWER, required] Which university did you attend for undergrad?  (options: California Institute of Technology (Caltech) | Carnegie Mellon University (CMU) | Cornell University | Dartmouth College | Duke University | Georgia Institute of Technology (Georgia Tech / GaTech) | Harvard University | Harvey Mudd College | Indian Institute of Technology, Madras (IIT Madras) | Lomonosov Moscow State University (MSU) | Massachusetts Institute of Technology (MIT) | Moscow Institute of Physics and Technology (MIPT / Phystech) | National Taiwan University (NTU) | Northeastern University | Princeton University | Purdue University | Stanford University | Tsinghua University | University of California, Berkeley (UC Berkeley) | University of Chicago (UChicago) | University of Illinois at Urbana-Champaign (UIUC) | University of Massachusetts, Amherst (UMass Amherst) | University of Michigan, Ann Arbor (UMich Ann Arbor) | University of Waterloo | University of Washington, Madison (UW Madison) | University of Washington, Seattle (UW Seattle) | University of Pennsylvania (UPenn) | Yale University | Other)",
+  "[ANSWER, required] What is the highest-impact project that you have done?",
+  "[ANSWER, required] What is the hardest thing you have ever worked on in your life?",
+  "[ANSWER, required] What do you think is your single biggest accomplishment to date?",
+  "[ANSWER, optional] If you were referred, please list the referrer’s name and email.",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] LinkedIn",
+  "[PROFILE, required] Resume"
  ]
 }

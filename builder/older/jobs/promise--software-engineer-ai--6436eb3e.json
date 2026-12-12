@@ -31,23 +31,137 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "Company Overview \n\nPromise modernizes how government agencies and utilities support people in financial difficulty. We build technology that makes it simple for residents to receive benefits, engage with assistance programs, set up flexible payment plans, and stay on track—while helping agencies increase efficiency, recover revenue, and deliver services with dignity. Our mission is to transform public systems so they work better for everyone, especially the most vulnerable.\n\n\n\nOur team includes experts from companies like Palantir, Google, Stripe , and esteemed government leaders. We work hard and believe deeply in what we do. We're looking for excellent people to build innovative, resilient technology.\n\n\n\nBacked by over $50 million in funding from top investors – such as Reid Hoffman, Howard Schultz, Michael Seibel, Y Combinator, 8VC, The General Partnership, First Round Capital, Kapor Capital, XYZ Ventures, and Bronze Investments – Promise has been recognized as one of Fast Company's \"World's Most Innovative Companies of 2022,” “Forbes Next Billion-Dollar Startups 2024,” and Y Combinator’s #1 GovTech startup.\n\n\n\n\n\n\nABOUT THE ROLE\n\nAt Promise, we’re transforming how people in financial difficulty connect with public services—using technology to make systems simpler, faster, and more human. As a Software Engineer - AI, you’ll design and deliver end-to-end generative AI and large language model (LLM) applications that directly power this mission.\n\nYou’ll build AI pipelines and infrastructure for prompt engineering, fine-tuning, document parsing, and RAG systems, and help bring new AI capabilities from early concept into real-world deployment. You’ll be developing AI products that will be deployed across a variety of complex customer use cases. This role requires comfort operating in ambiguity and strong technical judgment about what to build now versus what to scale over time. Your work will drive innovation, automation, and efficiency across our platform—helping government services reach people more effectively and with greater dignity.\n\nThis is a chance to be on the frontier of applied AI: shaping systems that not only push technical boundaries but also make a real-world impact at scale.\n\n\n\n\nWHAT YOU’LL DO\n\n - Build with purpose: Design and develop AI-powered applications and services, focusing on generative AI and LLMs.\n\n - Create pipelines: Implement services for generative AI integrations, document parsing, model fine tuning, and RAG systems, ensuring they are reliable and production-ready.\n\n - Drive automation: Partner across teams to identify opportunities where AI reduces friction, increases efficiency, and solves real-world challenges.\n\n - Stay ahead: Track and apply advancements in the AI landscape, guiding strategy and adoption.\n\n - Shape strategy: Contribute to the vision, goals, and roadmap for AI/ML development at Promise as an individual contributor with meaningful ownership over technical decisions.\n\n\n\n\nNICE TO HAVE \n\nWhile not required, we’re especially excited about candidates who:\n\n - Have taken a product or major feature from 0→1.\n\n - Have experience building in early-stage or high-growth environments.\n\n - Have founded or co-founded something — even if it didn’t succeed.\n\n - Have scaled AI-powered systems beyond initial prototypes.\n\n - Bring strong product instincts alongside technical depth.\n\n\n\n\nWHO THRIVES AT PROMISE\n\n\nYOU’LL LOVE IT HERE IF:\n\n - You are energized by big, complex challenges and the opportunity to solve them.\n\n - You want your work to have a real, measurable impact on people’s lives.\n\n - You take ownership and run toward problems, not away from them.\n\n - You’re energized by building in environments where not everything is fully defined yet.\n\n - You value clear, candid, and constructive communication.\n\n\nPROMISE IS NOT FOR YOU IF:\n\n - You prefer hierarchy and rigid structures. We operate with freedom and responsibility.\n\n - You are uncomfortable with change. We move fast, adapt often, and expect agility.\n\n - You want a typical corporate culture. We are mission-driven, ambitious, and direct.\n\n - You believe efficiency means “doing less.” We believe efficiency means doing better.\n\n\n\n\nHOW WE SUPPORT OUR PEOPLE\n\nAt Promise, we invest in our team’s well-being, growth, and sense of ownership.\n\n - Equity for All: All full-time employees receive stock options to share in our company’s success.\n\n - 100% Paid Health Coverage: We cover 100% of base medical, dental, and vision insurance plans for employees and their dependents.\n\n - Hybrid Work: We collaborate in the office at least four days a week to stay connected and aligned as a team.\n\n - Flexible Time Off: Self-managed FTO and 12 paid holidays — we trust you to prioritize your time.\n\nPlease note: Benefits are reviewed periodically and may be updated at the sole discretion of Promise.\n\nPromise is an equal opportunity employer and does not discriminate against any applicant or employee because of race, color, religion, sex, sexual orientation, gender identity, national origin, disability, genetic information, age, or military or veteran status. Additionally, the Company complies with applicable state and local laws governing non-discrimination in employment in every jurisdiction in which it operates. Promise is committed to promoting diversity and inclusion in the workplace. We also provide reasonable accommodations to qualified individuals with disabilities, pregnant individuals, and those with sincerely held religious beliefs, in accordance with applicable laws. To request a reasonable accommodation, please email accommodations@joinpromise.com. \n\nPromise engages in US government contracts and restricts hiring to US persons, which includes US citizens and permanent residents (e.g., Green Card holders). Additionally, candidates must reside in the US.\n\nPromise participates in E-Verify. To learn more, view E-Verify Participation Notice and Right to Work Notice. https://www.notion.so/promisehq/E-Verify-and-Right-to-Work-Notice-36c700f194288084a365f8c30fd53993?source=copy_link",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Promise/aed7d514-6a36-498b-9659-4fb6ae38dca4/application",
+  "questions": [
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred Name",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Pronouns",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Specify your city, state, and country of residence.",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about Promise?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why do you want to join Promise?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Show Off Your Excellence",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you a U.S. Citizen or Green Card holder?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B, etc.)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work in person at the Promise office  location listed in the job description at least four times per week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 8,
+  "fetched_at": "2026-12-12T02:54:42Z"
  },
  "output_resume": "builder/older/resumes/promise--software-engineer-ai--6436eb3e.docx",
  "output_status": "builder/older/status/promise--software-engineer-ai--6436eb3e.json",
  "output_answers": "builder/older/answers/promise--software-engineer-ai--6436eb3e.json",
  "output_cover_letter": "builder/older/cover_letters/promise--software-engineer-ai--6436eb3e.docx",
  "job_link": "https://jobs.ashbyhq.com/Promise/aed7d514-6a36-498b-9659-4fb6ae38dca4",
- "apply_link": "https://jobs.ashbyhq.com/Promise/aed7d514-6a36-498b-9659-4fb6ae38dca4",
+ "apply_link": "https://jobs.ashbyhq.com/Promise/aed7d514-6a36-498b-9659-4fb6ae38dca4/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, optional] Pronouns",
+  "[ANSWER, required] Specify your city, state, and country of residence.",
+  "[ANSWER, optional] How did you hear about Promise?",
+  "[ANSWER, optional] Why do you want to join Promise?",
+  "[ANSWER, optional] Show Off Your Excellence",
+  "[ANSWER, required] Are you a U.S. Citizen or Green Card holder?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status (e.g., H-1B, etc.)?",
+  "[ANSWER, required] Are you able to work in person at the Promise office  location listed in the job description at least four times per week?",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Name",
+  "[PROFILE, optional] Preferred Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone Number",
+  "[PROFILE, required] LinkedIn URL"
  ]
 }

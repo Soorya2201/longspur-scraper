@@ -34,11 +34,114 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "Intrinsic is an AI robotics group at Google aiming to reimagine the potential of industrial robotics. Our team believes that advances in AI, perception and simulation will redefine what’s possible for industrial robotics in the near future – with software and data at the core.\n\nOur mission is to make industrial robotics intelligent, accessible, and usable for millions more businesses, entrepreneurs, and developers. We are a dynamic team of engineers, roboticists, designers, and technologists who are passionate about unlocking the creative and economic potential of industrial robotics.\n\nWe encourage you to apply to this post if you’re interested in software engineering roles but don’t see the right fit in our actively posted roles. When we post new roles, our recruiting team will review applicants and will reach out in case of a potential fit.\n\nYou should not expect to hear back from us if you apply to this job post.\n\nWe especially want to hear from you if:\n\n• You think robotics should be made more widely accessible and available for manufacturing\n\n• You are interested and proficient in modern software development and have shipped a significant amount of high-quality software\n\n• You enjoy solving hard problems in rich interactive full-stack software, artificial intelligence, and robotics\n\n• You have developed (or are interested in developing) tools and intuitive interfaces for robot functionalities.\n\n• Robot functionalities include but are not limited to (in no particular order): APIs for authoring, editing, and simulating robot workcells, building scalable compute infrastructure for microservices, perception and vision algorithms, multi-step task planning, motion and grasp planning, machine learning for contact-rich tasks, knowledge and scene representation, Industry 4.0 representations, robot safety, data security and privacy.\n\n#LI-DNI\n\nAt Intrinsic, we are proud to be an equal opportunity workplace. Employment at Intrinsic is based solely on a person's merit and qualifications directly related to professional competence. Intrinsic does not discriminate against any employee or applicant because of race, creed, color, religion, gender, sexual orientation, gender identity/expression, national origin, disability, age, genetic information, veteran status, marital status, pregnancy or related condition (including breastfeeding), or any other basis protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. It is Intrinsic’s policy to comply with all applicable national, state and local laws pertaining to nondiscrimination and equal opportunity.\n\nIf you have a disability or special need that requires accommodation, please contact us at: candidate-support@intrinsic.ai.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://boards.greenhouse.io/intrinsicrobotics/jobs/4215461004?gh_jid=4215461004",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you a current or former Alphabet employee (including Google)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Current Alphabet Employee",
+     "Former Alphabet Employee",
+     "Current or Former Alphabet TVC or Intern",
+     "Never worked at Alphabet"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Work Authorization",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "I am authorized to work for any employer in the country in which this position is based",
+     "I require, or in the future will require, Intrinsic's sponsorship to obtain work authorization in the country in which this position is based",
+     "My status to work in the country in which this position is based is unknown"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Please review and acknowledge our Candidate Privacy Policy linked below:",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "I Accept"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Why are you interested in Intrinsic?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which Intrinsic location(s) are you interested in working?",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "Mountain View, CA, United States",
+     "Munich, Germany",
+     "Zurich, Switzerland",
+     "Singapore"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-12T02:55:27Z"
  },
  "output_resume": "builder/older/resumes/intrinsic--software-engineering--dbfbed44.docx",
  "output_status": "builder/older/status/intrinsic--software-engineering--dbfbed44.json",
@@ -49,8 +152,19 @@
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Are you a current or former Alphabet employee (including Google)?  (options: Current Alphabet Employee | Former Alphabet Employee | Current or Former Alphabet TVC or Intern | Never worked at Alphabet)",
+  "[ANSWER, required] Work Authorization  (options: I am authorized to work for any employer in the country in which this position is based | I require, or in the future will require, Intrinsic's sponsorship to obtain work authorization in the country in which this position is based | My status to work in the country in which this position is based is unknown)",
+  "[ANSWER, required] Please review and acknowledge our Candidate Privacy Policy linked below:  (options: I Accept)",
+  "[ANSWER, required] Why are you interested in Intrinsic?",
+  "[ANSWER, required] Which Intrinsic location(s) are you interested in working?  (options: Mountain View, CA, United States | Munich, Germany | Zurich, Switzerland | Singapore)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, optional] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile"
  ]
 }

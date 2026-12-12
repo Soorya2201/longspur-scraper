@@ -35,23 +35,113 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "Inferact's mission is to grow vLLM as the world's AI inference engine and accelerate AI progress by making inference cheaper and faster. Founded by the creators and core maintainers of vLLM, we sit at the intersection of models and hardware—a position that took years to build.\n\n \n\n\nABOUT THE ROLE\n\nWe're looking for an infrastructure engineer to build the distributed systems that power inference at global scale. You'll design and implement the foundational layers that enable vLLM to serve models across thousands of accelerators with minimal latency and maximum reliability. Tomorrow, deploying a frontier model at scale should be as straightforward as spinning up a serverless database. The complexity doesn't disappear as it gets absorbed into the infrastructure you're building.\n\n \n\n\nSKILLS AND QUALIFICATIONS\n\nMinimum qualifications:\n\n - Bachelor's degree or equivalent experience in computer science, engineering, or similar.\n\n - Strong systems programming skills in Rust, Go, or C++.\n\n - Experience designing and building high-performance distributed systems at scale.\n\n - Understanding of network protocols and high-performance I/O.\n\n - Ability to debug complex distributed systems issues.\n\nPreferred qualifications:\n\n - Experience with ML serving infrastructure and disaggregated inference architecture.\n\n - Familiarity with GPU programming models and memory hierarchies.\n\n - Knowledge of GPU interconnects (NVLink, InfiniBand, RoCE) and their performance characteristics.\n\n - Track record of improving system reliability and performance at scale.\n\nBonus points if you have:\n\n - Prior experience in supporting large‑scale model training or inference environments.\n   \n    \n\n\nLOGISTICS\n\n - Location: This role is based in San Francisco, California. Will consider remote in the US for exceptional candidates.\n\n - Compensation: Depending on background, skills, and experience, the expected annual salary range for this position is $200,000 - $400,000 USD + equity.\n\n - Visa sponsorship: We sponsor visas on a case-by-case basis.\n\n - Benefits: Inferact offers generous health, dental, and vision benefits as well as 401(k) company match.\n\n \n\nInferact, Inc. is an E-Verify company, and you may review the Notice of E-Verify Participation https://drive.google.com/file/d/1TWSDK2aZycxydMvPle230QSwuQtuNIyM/view?usp=sharing and the Right to Work posters in English and Spanish https://drive.google.com/file/d/1WxUM6hcXhb3CuJ_nWgnMmHF99XsuT9sI/view?usp=sharing.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/inferact/7f934a1b-1845-4f25-8fe4-1def2b039f60/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub Handle",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please share a link to a personal project, open-source contribution, or technical blog post that you're most proud of or find most relevant to this role.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This is an on-site role based in San Francisco. If you're not already local, would you be open to relocating?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Describe a performance or scale bottleneck you personally diagnosed in a production ML, inference, or distributed system. Which metric was bad, how did you find the real bottleneck, and what changed after the fix?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Describe a benchmark you built or corrected, and how you made it trustworthy. What did you do about baselines, warmup, workload selection, hardware variability, and correctness?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about something significant you built, fixed, or changed that nobody asked you to. What made you decide it was worth doing, how did you get it shipped, and what happened as a result?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-12T02:54:53Z"
  },
  "output_resume": "builder/older/resumes/inferact--member-of-technical-staff-performance-and-scale--30f16a47.docx",
  "output_status": "builder/older/status/inferact--member-of-technical-staff-performance-and-scale--30f16a47.json",
  "output_answers": "builder/older/answers/inferact--member-of-technical-staff-performance-and-scale--30f16a47.json",
  "output_cover_letter": "builder/older/cover_letters/inferact--member-of-technical-staff-performance-and-scale--30f16a47.docx",
  "job_link": "https://jobs.ashbyhq.com/inferact/7f934a1b-1845-4f25-8fe4-1def2b039f60",
- "apply_link": "https://jobs.ashbyhq.com/inferact/7f934a1b-1845-4f25-8fe4-1def2b039f60",
+ "apply_link": "https://jobs.ashbyhq.com/inferact/7f934a1b-1845-4f25-8fe4-1def2b039f60/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Please share a link to a personal project, open-source contribution, or technical blog post that you're most proud of or find most relevant to this role.",
+  "[ANSWER, required] This is an on-site role based in San Francisco. If you're not already local, would you be open to relocating?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, optional] Describe a performance or scale bottleneck you personally diagnosed in a production ML, inference, or distributed system. Which metric was bad, how did you find the real bottleneck, and what changed after the fix?",
+  "[ANSWER, optional] Describe a benchmark you built or corrected, and how you made it trustworthy. What did you do about baselines, warmup, workload selection, hardware variability, and correctness?",
+  "[ANSWER, optional] Tell us about something significant you built, fixed, or changed that nobody asked you to. What made you decide it was worth doing, how did you get it shipped, and what happened as a result?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] GitHub Handle",
+  "[PROFILE, required] Resume"
  ]
 }

@@ -35,23 +35,81 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "About Roam\n\nRoam is an Applied AI lab building World Models for highly retentive 3D environments. We're lifting models from the 2D plane of pixels into the full dimensionality of interactive worlds. Our work spans everything required to perceive, reason about, and create in 3D, with applications across simulation, design, and play.\n\nOur first focus is gaming: 3D environment generation and understanding for interactive entertainment, technology that enables millions of people to explore, create, and share highly engaging worlds together.\n\n\n\n\nSimilar to how TikTok turned everyone into a creator through easy-to-use tools, we will let everyone turn their ideas into games without needing any technical skills.\n\nSince founding earlier this year, we have:\n\n - Locked in 1,000+ gaming & livestream creators (100 K–10 M followers each) who will launch Roam games to an aggregate reach of 250 M+ fans.\n\n - Assembled a 12 person applied AI team spanning Ex-Moonshot (post-training & agents, diffusion model training), second-time technical founders, engineers that made 100+ games for Voodoo, Supersonic, Sidemen and built mobile apps from 0–2M DAUs.\n\n - Raised an unannounced round from investors behind Google Deepmind, Bytedance, Anduril, Together AI and Polymarket, angels from OpenAI, Anthropic, xAI, Deepmind, Cognition, & large content creators.\n\n - Acquired a consumer product studio with 11.5M+ downloads.\n\n\n\nAbout the Role:\n\nYou’ll work at the intersection of applied AI and large-scale systems, focusing on world generation pipelines, data-efficient training methods, and inference-time optimization for real-time generation. Your work will enable everyone make, play and monetize highly engaging games & 3D environments. Our current research spans:\n\n - Distributed multi-agent orchestration systems for coordinated world synthesis, spanning terrain generation, asset population, and behavior trees\n\n - Reinforcement learning pipelines for adaptive, open-ended game generation with hierarchical action spaces and dynamic difficulty adjustment\n\n - Agentic codegen & diffusion-based tooling for creating studio quality simulated environments\n\n\n\nWe’re looking for engineers who have:\n\n - Strong software fundamentals and comfort switching between production systems and research\n\n - Experience building or training large multimodal or agentic systems\n\n - Familiarity with distributed training, data curation, or large-scale vision/3D pipelines at scale\n\n - Bonus: Have worked on generative vision, world models, or RL systems.\n\nStrong candidates may also have:\n\n - Experience training or fine-tuning diffusion or other generative vision models.\n\n - Prior work in robotics, multi-agent systems, or simulation-based RL.\n\n - Familiarity with game engines or 3D simulation frameworks as experimental testbeds.\n\nCompensation:\n\n - Base salary of $200,000 – $350,000, + $165,750- $353,250 equity and benefits.\n\n - Free housing, food, and transportation.\n\n - Visa Sponsorship & relocation support.\n\n\n\nGrowth Opportunity\n\nYou’ll join a mission-driven team working at the frontier of AI world generation. We're HQ'd in SF and currently work in an intense 996. In this role, you’ll have the opportunity to:\n\n - Own large parts of Roam’s core generation and simulation stack spanning from multimodal data pipelines to agent orchestration and engagement modeling.\n\n - Define new benchmarks for fun, retention, and interactive intelligence in 3D worlds using behavioral data across thousands of environments.\n\n - Ship alongside a team that has already built products for 13M+ users, with 1000+ large creators ready to deploy our technology.\n\n\n\nIf you're excited to move fast, build at the edge of what's possible, and help define how AI inhabits 3D worlds, let's talk.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/tryroam/78a3a103-1695-4d0b-a59b-4b2c46e2e18c/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Github  & other links",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "What's the most advanced LLM / agent pipeline you've built?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work for Roam?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you authorized to work in the U.S. without current or future sponsorship?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-12T02:55:17Z"
  },
  "output_resume": "builder/older/resumes/roam--research-engineer--7a937f3b.docx",
  "output_status": "builder/older/status/roam--research-engineer--7a937f3b.json",
  "output_answers": "builder/older/answers/roam--research-engineer--7a937f3b.json",
  "output_cover_letter": "builder/older/cover_letters/roam--research-engineer--7a937f3b.docx",
  "job_link": "https://jobs.ashbyhq.com/tryroam/78a3a103-1695-4d0b-a59b-4b2c46e2e18c",
- "apply_link": "https://jobs.ashbyhq.com/tryroam/78a3a103-1695-4d0b-a59b-4b2c46e2e18c",
+ "apply_link": "https://jobs.ashbyhq.com/tryroam/78a3a103-1695-4d0b-a59b-4b2c46e2e18c/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] What's the most advanced LLM / agent pipeline you've built?",
+  "[ANSWER, required] Why do you want to work for Roam?",
+  "[ANSWER, required] Are you authorized to work in the U.S. without current or future sponsorship?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Github  & other links"
  ]
 }

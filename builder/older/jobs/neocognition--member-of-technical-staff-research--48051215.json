@@ -38,23 +38,121 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT THE ROLE\n\nAs a Member of Technical Staff [Research] at NeoCognition, you’ll be part of the core team advancing the frontier of LLM agents — systems that can reason, plan, and act reliably in the real world. We are an AI research lab focused on making LLM agents reliable, grounded, and accessible to users, developers and enterprises.\n\nYou’ll lead end-to-end research projects — from conceptualization and experimentation to building and testing product prototypes — working closely with our engineers and designers to turn cutting-edge ideas into practical, impactful systems.\n\n\n\n\nRESPONSIBILITIES\n\n - Lead research initiatives in the areas of LLM reasoning, post-training, and agentic system design.\n\n - Develop new methods to improve capability, reliability, and safety of autonomous LLM agents in real-world environments.\n\n - Collaborate with software and platform engineers to prototype and productionize research outcomes into sticky product experiences.\n\n - Design and execute experiments, benchmark performance, and analyze model behaviors to identify failure modes and opportunities.\n\n - Stay abreast of emerging work in reasoning, multi-agent systems, RLHF, tool use, and LLM fine-tuning — and contribute to publications or open-source efforts where appropriate.\n\n - Help shape the research culture and technical roadmap of the company as an early member of the team.\n\n\nQUALIFICATIONS\n\n\nREQUIRED\n\n - Strong background in machine learning, natural language processing, or AI systems, with experience in large language models (LLMs).\n\n - Deep understanding of one or more of the following areas:\n   \n   - Agentic system design (tool-use, planning, reasoning, computer-use)\n   \n   - LLM post-training (instruction tuning, RL, reasoning)\n   \n   - Data pipeline design and model evaluation\n\n - Proficiency in Python and familiarity with modern ML frameworks (e.g., PyTorch, JAX, or TensorFlow).\n\n - Demonstrated ability to design, execute, and analyze research experiments — from idea to implementation.\n\n - Strong communication skills and ability to work collaboratively in a fast-paced, cross-disciplinary environment.\n\n\nNICE TO HAVE\n\n - Experience working with open-weight models (e.g., Llama, Mistral, or similar) and training infrastructure.\n\n - Publications in top-tier AI venues (NeurIPS, ICLR, ICML, ACL, etc.).\n\n - Prior experience building research prototypes into usable tools or products.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/neocognition/b598a888-020a-44bc-97c9-042799489471/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Profile URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Role & Institution",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Education History",
+    "required": true,
+    "type": "EducationHistory",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Preferred Start Time",
+    "required": false,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Relocation",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Past Project",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Your Take on the Field",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Your Experience with AI Tools",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Skills",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 9,
+  "fetched_at": "2026-12-12T02:54:35Z"
  },
  "output_resume": "builder/older/resumes/neocognition--member-of-technical-staff-research--48051215.docx",
  "output_status": "builder/older/status/neocognition--member-of-technical-staff-research--48051215.json",
  "output_answers": "builder/older/answers/neocognition--member-of-technical-staff-research--48051215.json",
  "output_cover_letter": "builder/older/cover_letters/neocognition--member-of-technical-staff-research--48051215.docx",
  "job_link": "https://jobs.ashbyhq.com/neocognition/b598a888-020a-44bc-97c9-042799489471",
- "apply_link": "https://jobs.ashbyhq.com/neocognition/b598a888-020a-44bc-97c9-042799489471",
+ "apply_link": "https://jobs.ashbyhq.com/neocognition/b598a888-020a-44bc-97c9-042799489471/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, optional] Profile URL",
+  "[ANSWER, required] Current Role & Institution",
+  "[ANSWER, required] Education History",
+  "[ANSWER, optional] Preferred Start Time",
+  "[ANSWER, required] Relocation",
+  "[ANSWER, required] Past Project",
+  "[ANSWER, required] Your Take on the Field",
+  "[ANSWER, optional] Your Experience with AI Tools",
+  "[ANSWER, required] Skills",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
  ]
 }

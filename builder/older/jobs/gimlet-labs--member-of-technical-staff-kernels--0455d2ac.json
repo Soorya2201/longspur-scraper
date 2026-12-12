@@ -34,23 +34,105 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "About us\n\nGimlet is building the first multi-silicon neocloud designed for fast, efficient AI inference.\n\nWe combine large-scale compute infrastructure with an execution platform that partitions AI workloads and maps each stage to the hardware best suited to run it.\n\nWe work with foundation labs, hyperscalers, and AI-native companies, giving our team access to technical problems spanning frontier models, production infrastructure, and emerging hardware.\n\nAbout the role\n\nAs a Member of Technical Staff, you will build and optimize the low-level execution primitives that turn accelerator performance into production inference performance.\n\nRather than optimizing for one hardware architecture, you will work across accelerators with different execution models, memory hierarchies, capabilities, and software stacks. Your work will shape the latency, throughput, and efficiency Gimlet can achieve across established and emerging hardware architectures.\n\nYou will work close to the hardware across kernel implementation, memory access, execution behavior, profiling, and performance validation. You will develop optimizations that account for differences between accelerator architectures and partner with compiler, ML systems, and distributed systems engineers to improve performance across the full execution stack.\n\nWhat success looks like\n\nIn the first 12-18 months, you will:\n\n - Build and optimize kernels that improve latency, throughput, and hardware utilization for production AI workloads\n\n - Develop execution strategies that unlock performance across both established and emerging accelerator architectures\n\n - Improve memory efficiency, scheduling behavior, and execution characteristics across the inference stack\n\n - Partner with compiler, runtime, and distributed systems engineers to ensure end-to-end performance optimization\n\n - Influence how heterogeneous hardware is deployed and utilized within the next generation of AI infrastructure\n\n - Help establish performance engineering standards that shape the future of Gimlet's execution platform\n\nWhat you bring to the role\n\n - Strong software engineering fundamentals\n\n - Experience working on performance-critical systems close to hardware\n\n - Comfort reasoning about low-level execution behavior, memory hierarchies, and performance tradeoffs\n\n - Bachelor's degree in a relevant field, or an equivalent combination of education, training, and professional experience.\n\nStrong candidates may also have\n\n - Experience with CUDA, Triton, CUTLASS, or other accelerator programming models\n\n - Deep understanding of GPU execution models (warps/wavefronts, blocks, grids)\n\n - Experience optimizing memory access patterns (coalescing, shared memory, cache behavior)\n\n - Familiarity with occupancy, latency hiding, and instruction-level parallelism\n\n - Experience using profiling and performance analysis tools\n\n - Familiarity with multi-GPU or distributed execution is a plus\n\nWhy join now?\n\nGimlet is expanding from its core technology into a production neocloud spanning new hardware, customers, and data centers.\n\n - Solve hard problems.\n\n - Own meaningful work.\n\n - Build for production.\n\n - Help define what’s next.\n\nAgency Policy: Gimlet Labs does not accept unsolicited resumes from recruitment agencies or search firms. Any unsolicited resumes submitted without a signed agreement will be considered the property of Gimlet Labs, and no fees will be paid.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/gimlet/376f7e48-4f3f-48bc-a59f-16529364a32c/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin / Website",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Tell us about a kernel or performance-critical GPU component you personally optimized. What was slow, how did you measure it, what changes did you make, and what was the outcome?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Our engineering team is in the San Francisco office 5 days per week. Are you open to being in the SF office 5 days per week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which city and state do you currently live in?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you require relocation? ",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have any deadlines or timeline considerations we should be aware of?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you require work authorization to work in the country of origin for this position?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-12T02:54:42Z"
  },
  "output_resume": "builder/older/resumes/gimlet-labs--member-of-technical-staff-kernels--0455d2ac.docx",
  "output_status": "builder/older/status/gimlet-labs--member-of-technical-staff-kernels--0455d2ac.json",
  "output_answers": "builder/older/answers/gimlet-labs--member-of-technical-staff-kernels--0455d2ac.json",
  "output_cover_letter": "builder/older/cover_letters/gimlet-labs--member-of-technical-staff-kernels--0455d2ac.docx",
  "job_link": "https://jobs.ashbyhq.com/gimlet/376f7e48-4f3f-48bc-a59f-16529364a32c",
- "apply_link": "https://jobs.ashbyhq.com/gimlet/376f7e48-4f3f-48bc-a59f-16529364a32c",
+ "apply_link": "https://jobs.ashbyhq.com/gimlet/376f7e48-4f3f-48bc-a59f-16529364a32c/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Tell us about a kernel or performance-critical GPU component you personally optimized. What was slow, how did you measure it, what changes did you make, and what was the outcome?",
+  "[ANSWER, required] Our engineering team is in the San Francisco office 5 days per week. Are you open to being in the SF office 5 days per week?",
+  "[ANSWER, optional] Which city and state do you currently live in?",
+  "[ANSWER, optional] Do you require relocation?",
+  "[ANSWER, optional] Do you have any deadlines or timeline considerations we should be aware of?",
+  "[ANSWER, required] Do you require work authorization to work in the country of origin for this position?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Linkedin / Website",
+  "[PROFILE, required] Resume"
  ]
 }

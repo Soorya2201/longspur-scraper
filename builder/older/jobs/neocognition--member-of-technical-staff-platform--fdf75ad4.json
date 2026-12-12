@@ -38,23 +38,121 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT THE ROLE\n\nAs a Member of Technical Staff [Platform] at NeoCognition, you’ll design and build the internal systems that power everything we do — from research experiments to product deployments.\n\nYou’ll create the tooling, infrastructure, and developer experience that enable our team to iterate rapidly, deploy confidently, and scale intelligently.\n\nThis role sits at the intersection of infrastructure engineering, developer tooling, and MLOps. You’ll collaborate closely with research scientists and software engineers to ensure that our data, model, and product workflows are robust, reproducible, and efficient.\n\n\n\n\nRESPONSIBILITIES\n\n - Design, build, and maintain the core infrastructure supporting our research and product environments (cloud compute, storage, CI/CD pipelines, observability, security).\n\n - Develop and manage internal developer tools, automation systems, and shared libraries that accelerate productivity across teams.\n\n - Build reliable systems for data management, model experimentation, evaluation, and deployment in both research and production contexts.\n\n - Define and evolve our build, test, and release workflows, ensuring seamless integration from prototype to production.\n\n - Implement and monitor observability and performance metrics across services and pipelines.\n\n - Collaborate closely with research and product teams to diagnose bottlenecks, optimize workflows, and ensure reproducibility of results.\n\n - Contribute to infrastructure strategy and architecture, helping shape how we scale as the company grows.\n\n\n\n\nQUALIFICATIONS\n\n\nREQUIRED:\n\n - Strong software engineering background with experience in infrastructure, platform, or DevOps engineering.\n\n - Proficiency with cloud environments (AWS, GCP, or similar), containerization/orchestration (Docker, Kubernetes), and CI/CD systems (GitHub Actions, Terraform, etc.).\n\n - Experience building and maintaining developer tools, automation frameworks, or internal platforms.\n\n - Familiarity with data pipelines, job scheduling, or ML experimentation workflows.\n\n - Excellent problem-solving skills and a track record of improving developer velocity or system reliability.\n\n - Strong communication skills and ability to collaborate with both research and product engineering teams.\n\n\nNICE TO HAVE:\n\n - Experience with machine learning infrastructure, training pipelines, or model evaluation tooling.\n\n - Background in monitoring and observability (e.g., Prometheus, Grafana, Datadog).\n\n - Knowledge of infrastructure as code and configuration management best practices.\n\n - Interest in designing systems that support reproducible, safe, and efficient AI development.\n\n - Prior experience in an early-stage startup or small research organization.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/neocognition/56c07abd-7b45-4e52-a97d-0e331a00df20/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Profile URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Role & Institution",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Education History",
+    "required": true,
+    "type": "EducationHistory",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Preferred Start Time",
+    "required": false,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Relocation",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Past Project",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Your Take on the Field",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Your Experience with AI Tools",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Skills",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 9,
+  "fetched_at": "2026-12-12T02:54:34Z"
  },
  "output_resume": "builder/older/resumes/neocognition--member-of-technical-staff-platform--fdf75ad4.docx",
  "output_status": "builder/older/status/neocognition--member-of-technical-staff-platform--fdf75ad4.json",
  "output_answers": "builder/older/answers/neocognition--member-of-technical-staff-platform--fdf75ad4.json",
  "output_cover_letter": "builder/older/cover_letters/neocognition--member-of-technical-staff-platform--fdf75ad4.docx",
  "job_link": "https://jobs.ashbyhq.com/neocognition/56c07abd-7b45-4e52-a97d-0e331a00df20",
- "apply_link": "https://jobs.ashbyhq.com/neocognition/56c07abd-7b45-4e52-a97d-0e331a00df20",
+ "apply_link": "https://jobs.ashbyhq.com/neocognition/56c07abd-7b45-4e52-a97d-0e331a00df20/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, optional] Profile URL",
+  "[ANSWER, required] Current Role & Institution",
+  "[ANSWER, required] Education History",
+  "[ANSWER, optional] Preferred Start Time",
+  "[ANSWER, required] Relocation",
+  "[ANSWER, required] Past Project",
+  "[ANSWER, required] Your Take on the Field",
+  "[ANSWER, optional] Your Experience with AI Tools",
+  "[ANSWER, required] Skills",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
  ]
 }

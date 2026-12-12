@@ -37,23 +37,84 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT US\n\n\n\nRadical Numerics http://radicalnumerics.ai is an AI research lab building general biological intelligence. Our mission is to master the code of life, and our purpose is to reduce human suffering.\n\n\n\nOur team created Evo, and started the field of generative genomics. Our work was featured on the cover of Science https://www.science.org/doi/10.1126/science.ado9336, and presented by our CEO on the main stage of TED2025 https://www.youtube.com/watch?v=EnbfoFUFm2s. Evo was used to create the first AI-generated CRISPR-Cas9, and the first AI whole genome https://www.biorxiv.org/content/10.1101/2025.09.12.675911v1 from scratch. Evo 2 https://www.nature.com/articles/s41586-026-10176-5, featured in Nature, is the largest fully open source AI project across any domain.\n\n\n\nIn October, we introduced Omnii-1, the world's most advanced multimodal genome language model, and a leap toward general biological intelligence. It unifies 28 biological modalities, spanning DNA, RNA, proteins, epigenomics, and more, in a single model trained on trillions of tokens of biological data In a world first https://x.com/exnx/status/2112580926651904379, Omnii-1 designed the first AI-generated bacteriophages to be administered to a human patient with an antibiotic-resistant infection under compassionate use. We released this news alongside seven other project areas https://www.radicalnumerics.ai/radical-advances, showing the model’s breadth of applications.\n\n\n\nThe same generative breakthroughs that enable life-saving cures also lowers the barrier to creating engineered threats and AI-generated bioweapons. We believe these forces are inseparable. Radical Numerics was founded to develop both the power to design and the responsibility to defend.\n\n\n\nABOUT THE ROLE\n\n\nAs a Member of Technical Staff, Pre-Training Science at Radical Numerics, you will work on the science of how biological world models learn during large-scale training. You will develop new pretraining methods, study scaling behavior, and design training recipes that improve efficiency, generalization, and downstream scientific usefulness.\n\nThis role blends research and engineering. You should be excited to move fluidly between theory and implementation: reading technical literature, proposing new hypotheses, running large-scale experiments, and writing high-performance code that turns ideas into measurable progress. \n\nWe believe that biological foundation models will require advances not only in systems and scale, but also in the science of pretraining itself: how models learn from diverse biological data, what objectives produce useful representations, and how training recipes evolve as models and datasets grow. This role is focused on that core scientific agenda.\n\n\n\n\nWHAT YOU’LL DO\n\n - Research and develop new pretraining methodologies. Explore how biological world models learn from multi-modal data (eg, sequence, structure, and image data), and develop new objectives, training strategies, or architectural ideas that improve representation quality and downstream performance.\n\n - Study scaling behavior. Investigate how training dynamics change with model size, data composition, context length, and compute budget. Use empirical results to inform scaling protocols and future research priorities.\n\n - Design data curricula and sampling strategies. Build and refine mixtures, curricula, and sampling policies that improve learning efficiency, generalization, and robustness across biological modalities and tasks.\n\n - Work on architecture, algorithms, and optimization. Evaluate ideas in model design, optimization, long-context learning, and training stability that make large-scale biological pretraining more effective.\n\n - Run large-scale experiments rigorously. Design, execute, and analyze experiments with strong empirical discipline. Distinguish real effects from bugs, noise, or benchmark artifacts, and convert findings into better training recipes.\n\n - Collaborate closely with infrastructure and data teams. Work across the stack to ensure large-scale experiments are reproducible, efficient, and instrumented well enough to support fast scientific iteration.\n\n - Define evaluations for pretraining progress. Build and improve evaluation suites that measure representation quality, long-context behavior, transfer to downstream biological tasks, and scientific utility.\n   \n\n\nWHAT WE’RE LOOKING FOR\n\n - Strong track record in ML research or engineering, especially in large-scale model training, pretraining, representation learning, optimization, scaling laws, or related areas.\n\n - Ability to design, run, and analyze experiments thoughtfully, with strong research judgment and empirical rigor. \n\n - Proficiency in Python and modern deep learning tooling such as PyTorch, plus comfort debugging distributed or high-performance training systems at scale. \n\n - Experience working in distributed or high-performance computing environments.\n\n - Excellent written and verbal communication skills, especially the ability to explain complex technical findings clearly across engineering, research, and scientific collaborators.\n\n - Intellectual curiosity and a bias toward experimentation, iteration, and continuous improvement. \n   \n\n\nNICE TO HAVE\n\n - Experience training or analyzing frontier or foundation models.\n\n - Strong grasp of probability, statistics, optimization, and ML fundamentals.\n\n - Familiarity with curriculum learning, data selection, active learning, or data-quality methods for large-scale training.\n\n - Experience designing or maintaining evaluation frameworks for large models.\n\n - Contributions to open-source ML systems, datasets, or research tooling.\n\n - Background in applied math, systems, computational biology, physics, mathematics, or another strongly quantitative field. \n   \n\n\nWHY RADICAL NUMERICS\n\n - Help build the multimodal biological world models needed for rapid detection, response, and countermeasures across global health. \n\n - Work on fundamental questions in pretraining science while staying close to real scientific applications in biology.\n\n - Join a collaborative culture that values rigor, creativity, and cross-disciplinary partnership across AI labs, biotechs, hospital systems, and research institutes. \n\n - Competitive compensation, comprehensive benefits, and support for continual learning. \n\nRadical Numerics is committed to equal employment opportunity and does not discriminate in any employment opportunities or practices based on an individual's race, color, creed, gender (including gender identity and gender expression), religion (all aspects of religious beliefs, observance or practice, including religious dress or grooming practices), marital status, registered domestic partner status, age, national origin or ancestry (including language use restrictions and possession of a driver’s license issued under California Vehicle Code section 12801.9), natural hair, physical or mental disability, political affiliation, medical condition (including cancer or a record or history of cancer, and genetic characteristics), sex (including pregnancy, childbirth, breastfeeding or related medical condition), genetic information, sexual orientation, military and veteran status or any other consideration made unlawful by federal, state, or local laws. It also prohibits unlawful discrimination based on the perception that anyone has any of those characteristics, or is associated with a person who has or is perceived as having any of those characteristics.\n\nRadical Numerics participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/radical-numerics/0b3b12c1-c8ca-492b-9770-969df46004de/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Which office location(s) are you interested in working from?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Tokyo, Japan",
+     "San Francisco, CA"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-12T02:54:40Z"
  },
  "output_resume": "builder/older/resumes/radical-numerics--member-of-technical-staff-pretraining-science--3354d66d.docx",
  "output_status": "builder/older/status/radical-numerics--member-of-technical-staff-pretraining-science--3354d66d.json",
  "output_answers": "builder/older/answers/radical-numerics--member-of-technical-staff-pretraining-science--3354d66d.json",
  "output_cover_letter": "builder/older/cover_letters/radical-numerics--member-of-technical-staff-pretraining-science--3354d66d.docx",
  "job_link": "https://jobs.ashbyhq.com/radical-numerics/0b3b12c1-c8ca-492b-9770-969df46004de",
- "apply_link": "https://jobs.ashbyhq.com/radical-numerics/0b3b12c1-c8ca-492b-9770-969df46004de",
+ "apply_link": "https://jobs.ashbyhq.com/radical-numerics/0b3b12c1-c8ca-492b-9770-969df46004de/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Which office location(s) are you interested in working from?  (options: Tokyo, Japan | San Francisco, CA)",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you now or in the future require visa sponsorship?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn"
  ]
 }

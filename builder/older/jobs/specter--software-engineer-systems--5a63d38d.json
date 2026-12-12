@@ -40,23 +40,57 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "Company Background\nSpecter's mission is to help automate the physical world.\n\nToday, we build video sensors with state-of-the-art AI agents that answer any question, anywhere in their environments. Our systems can automatically detect and reason about any physical activity captured on camera, from security incidents (e.g. perimeter intrusion, theft, LPR), to safety monitoring (e.g. PPE detection, injured people), to operational efficiency (e.g. material tracking, congestion monitoring). We offer both long range wireless (1km range) and wired sensor variants to suit any deployment.\n\nOur co-founders Xerxes and Philip are passionate about empowering our partners in the fast approaching world of physical AI and robotics. We are a small, fast growing team who hail from Anduril, Tesla, Uber, and the U.S. Special Forces.\n\n\n﻿﻿The Role﻿\nSpecter is hiring a Software Systems Engineer to build the real-time device software at the heart of our platform — spanning sensor integration, video pipelines, low-latency networking, and the infrastructure that ties it all together. This role owns the full stack from hardware interface to cloud edge, working closely with ML, perception, and platform teams to ship the performant, reliable systems that power autonomous monitoring across our customers' physical environments.\n\n\nResponsibilities:\n\n - Design and build low-latency networking infrastructure connecting embedded devices and cloud systems — protocol design, congestion handling, and tuning for throughput and reliability across a distributed sensor network\n\n - Build resource-efficient pipelines to ingest and egress multimodal sensor data and telemetry, handling packetization, buffering, and backpressure across constrained device environments\n\n - Own low-latency command and control infrastructure across a distributed sensor network, with a focus on fault tolerance, deterministic timing, and graceful degradation\n\n - Integrate and fuse multimodal data streams from cameras, IMUs, and other sensors — working across driver boundaries, synchronization, and calibration to produce reliable inputs for downstream algorithms\n\n - Build and optimize video and image processing pipelines end-to-end: capture, hardware-accelerated encode/decode, streaming, and storage\n\n - Contribute to tracking and state estimation algorithms, bridging raw sensor data and meaningful system outputs in close collaboration with ML and perception teams\n\n - Build and maintain CI pipelines, test harnesses, and reliability tooling — the simulators and replay systems that let the team move fast without breaking things in the field\n\n - Instrument, profile and benchmark system performance — CPU/GPU utilization, memory pressure, network throughput and latency — and drive systematic improvements\n   \n\nQualifications:\n\n - Broad systems experience across the areas below, with demonstrable depth in at least one — whether that's networking, video/sensor pipelines, or low-level Linux systems work\n\n - Production Rust (preferred) or C++ in low-latency, embedded, or systems contexts — with real ownership of performance, reliability, and resource constraints\n\n - Deep networking knowledge (UDP, TCP, QUIC) beyond the API level — packet loss, flow control, retransmission, and tuning for real-world conditions; strong Linux systems fundamentals including IPC, scheduling, and memory management\n\n - Hands-on hardware integration experience — cameras, IMUs, or other sensors — including driver interfaces, kernel boundaries, and video pipelines (capture, encode/decode, streaming via V4L2, GStreamer, FFmpeg, or similar)\n\n - Proficiency with concurrency and parallel programming — lock-free structures, async runtimes, thread management — with a track record of shipping correct, performant,  concurrent code\n\n - Comfortable owning CI infrastructure, test harnesses, benchmarking pipelines, and observability tooling alongside feature work\n   \n\nNice to Have\n\n - Experience working alongside real-time, multimodal ML data ingestion systems — understanding the data quality, latency, and throughput requirements that make or break model performance\n\n - Hands-on experience with modern video codec implementations (H.264, H.265, AV1) across hardware platforms — encoder tuning, rate control, and platform-specific acceleration (V4L2, NVENC, etc.)\n\n - Robotics, perception, or state estimation background — familiarity with sensor fusion, localization, tracking algorithms\n\n - Experience writing Rust and Nix",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/specter/fe26a690-7934-46f4-bce2-8d8c5495a0dc/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
   "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "fetched_at": "2026-12-12T02:55:04Z"
  },
  "output_resume": "builder/older/resumes/specter--software-engineer-systems--5a63d38d.docx",
  "output_status": "builder/older/status/specter--software-engineer-systems--5a63d38d.json",
  "output_answers": "builder/older/answers/specter--software-engineer-systems--5a63d38d.json",
  "output_cover_letter": "builder/older/cover_letters/specter--software-engineer-systems--5a63d38d.docx",
  "job_link": "https://jobs.ashbyhq.com/specter/fe26a690-7934-46f4-bce2-8d8c5495a0dc",
- "apply_link": "https://jobs.ashbyhq.com/specter/fe26a690-7934-46f4-bce2-8d8c5495a0dc",
+ "apply_link": "https://jobs.ashbyhq.com/specter/fe26a690-7934-46f4-bce2-8d8c5495a0dc/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Linkedin",
+  "[PROFILE, required] Resume"
  ]
 }

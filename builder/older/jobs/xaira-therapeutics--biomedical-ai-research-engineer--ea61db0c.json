@@ -37,11 +37,187 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "About Xaira Therapeutics\n\nXaira is an innovative biotech startup focused on leveraging AI to transform drug discovery and development. The company is leading the development of generative AI models to design protein and antibody therapeutics, enabling the creation of medicines against historically hard-to-drug molecular targets. It is also developing foundation models for biology and disease to enable better target elucidation and patient stratification. Collectively, these technologies aim to continually enable the identification of novel therapies and to improve success in drug development. Xaira is headquartered in the San Francisco Bay Area, Seattle, and London.\n\nAbout the Role\n\nWe are seeking a Biomedical AI Engineer to design and deploy agentic AI systems that can reason over biomedical knowledge, plan multi-step analyses, and autonomously integrate diverse scientific data sources to accelerate therapeutic discovery.\n\nThis role goes beyond traditional LLM + RAG pipelines. You will build AI agents that can retrieve, synthesize, evaluate, and act on biomedical information across literature, omics datasets, and clinical records operating as intelligent systems embedded within discovery workflows.\n\nKey Responsibilities\n\n• Design and implement agentic AI architectures capable of multi-step reasoning, planning, and tool use in biomedical contexts.\n\n• Develop LLM-based agents that dynamically retrieve, rank, and synthesize knowledge from scientific literature, knowledge graphs, omics datasets, and clinical data.\n\n• Build memory and feedback mechanisms that allow agents to refine hypotheses, update context, and adapt to evolving data.\n\n• Integrate external tools (analysis pipelines, simulation engines, statistical models, databases) into autonomous agent workflows.\n\n• Architect scalable systems that combine structured and unstructured biomedical data within production-grade AI environments.\n\n• Collaborate closely with computational biologists, translational scientists, and software engineers to embed agentic systems into real-world discovery pipelines.\n\n• Evaluate robustness, reliability, and interpretability of autonomous systems in high-stakes biomedical settings.\n\nQualifications\n\n• Degree in Computer Science, Machine Learning, Computational Biology, Biomedical Informatics, or related field.\n\n• Strong hands-on experience with large language models, including fine-tuning, alignment, and structured prompting.\n\n• Experience building agent-based systems or complex LLM orchestration frameworks (e.g., multi-agent systems, tool-using LLMs, planning modules).\n\n• Proficiency in Python and modern ML frameworks (PyTorch, JAX, TensorFlow).\n\n• Experience working with large-scale biomedical datasets (genomics, transcriptomics, clinical records, or scientific corpora).\n\nPreferred\n\n• Experience designing autonomous research assistants or AI systems that perform multi-step scientific reasoning.\n\n• Familiarity with knowledge graphs, hybrid symbolic-neural systems, or multimodal foundation models.\n\n• Understanding of privacy, security, and regulatory considerations in healthcare AI.\n\nCompensation\n\nWe offer a competitive compensation and benefits package, seeking to provide an open, flexible, and friendly work environment to empower employees and provide them with a platform to develop their long-term careers. A Summary of Benefits is available for all applicants. We offer a competitive package that includes base salary, bonus, and equity. The base pay range for this position is expected to be $252,000 - $308,000 annually with a total cash compensation up to $296,100 - $361,900; however, the compensation offered may vary depending on the market, job-related knowledge, skills and capabilities, and experience.\n\nXaira Therapeutics an equal-opportunity employer. We believe that our strength is in our differences. Our goal to build a diverse and inclusive team began on day one, and it will never end.\n\nTO ALL RECRUITMENT AGENCIES: Xaira Therapeutics does not accept agency resumes. Please do not forward resumes to our jobs alias or employees. Xaira Therapeutics is not responsible for any fees related to unsolicited resumes.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/xairatherapeutics/jobs/5005200007",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website (Google Scholar, Github, Porftolio)",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you legally authorized to work in the country for this position without requiring employer-sponsored work authorization?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you answered 'No' to the previous question, will you require sponsorship for a work visa or other work authorization?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "This role is based in our South San Francisco, CA office and requires five days per week in-office. How does this align with your preferences?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Briefly describe your technical experience, specifically relating to developing Agentic AI architectures/LLM-based agents, and how you believe it aligns with the capabilities we are looking for in this position:",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What excites you about the opportunity to work at Xaira?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Would you like to receive communications via SMS to the number provided above about your application process? Message & data rates may apply and message frequency may vary. If you select no, we will only communicate with you via email and/or telephone calls. If you select yes and change your mind, you can always reply STOP to opt out.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 7,
+  "fetched_at": "2026-12-12T02:54:36Z"
  },
  "output_resume": "builder/older/resumes/xaira-therapeutics--biomedical-ai-research-engineer--ea61db0c.docx",
  "output_status": "builder/older/status/xaira-therapeutics--biomedical-ai-research-engineer--ea61db0c.json",
@@ -52,8 +228,28 @@
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Are you legally authorized to work in the country for this position without requiring employer-sponsored work authorization?  (options: Yes | No)",
+  "[ANSWER, required] If you answered 'No' to the previous question, will you require sponsorship for a work visa or other work authorization?  (options: Yes | No)",
+  "[ANSWER, required] This role is based in our South San Francisco, CA office and requires five days per week in-office. How does this align with your preferences?",
+  "[ANSWER, required] Briefly describe your technical experience, specifically relating to developing Agentic AI architectures/LLM-based agents, and how you believe it aligns with the capabilities we are looking for in this position:",
+  "[ANSWER, required] What excites you about the opportunity to work at Xaira?",
+  "[ANSWER, required] Would you like to receive communications via SMS to the number provided above about your application process? Message & data rates may apply and message frequency may vary. If you select no, we will only communicate with you via email and/or telephone calls. If you select yes and change your mind, you can always reply STOP to opt out.  (options: Yes | No)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, required] Website (Google Scholar, Github, Porftolio)",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
  ]
 }

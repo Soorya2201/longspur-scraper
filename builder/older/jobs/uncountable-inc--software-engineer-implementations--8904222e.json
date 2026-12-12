@@ -32,23 +32,89 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "Thank you for your interest in Uncountable Implementations Engineering!\n\n\n\n\nABOUT UNCOUNTABLE\n\nScience moves slowly — not because researchers aren't brilliant, but because their tools haven't kept up. Uncountable is changing that. We build a unified R&D platform used by the world's leading chemists, material scientists, and biologists to dramatically accelerate how new products are discovered, developed, and brought to market.\n\nFounded by engineers from MIT and Stanford, and trusted by enterprise R&D organizations across chemicals, pharmaceuticals, advanced materials, and food & beverage, Uncountable is on a mission to accelerate industrial R&D by an order of magnitude. Implementations Engineering is a small, high-velocity team — and every person here makes a real difference.\n\n\n\n\nTHE ROLE\n\nWe're looking for a scientifically-minded software engineer to join our Implementations Engineering team. This is a rare hybrid role that sits at the intersection of software development and scientific domain expertise, where you'll spend your time building real, production-grade software that connects Uncountable's platform to the actual instruments, systems, and workflows used in R&D labs around the world.\n\nWhen a biotechnology company wants their HPLC instrument to automatically push results into Uncountable, or a materials company needs their legacy LIMS data migrated and mapped into a structured format, you're the engineer who makes that happen. You'll write Python scripts, design data pipelines, connect to APIs, and work directly with customers to understand their data environments and deliver solutions that save their scientists hours every week.\n\nThis isn't a support role — it's an engineering role with a domain twist. You'll have real ownership over your work, interact directly with customers, and see the direct impact of what you build.\n\n\n\n\nWHAT YOU'LL DO\n\n - Build data integrations that ingest outputs from lab instruments (spectrometers, rheometers, HPLCs, and more) into Uncountable's platform\n\n - Design and implement automated data transfer pipelines that connect customer systems — ELNs, LIMS, spreadsheets, databases — to Uncountable\n\n - Write Python scripts and tooling to parse, validate, and transform scientific data files in a wide variety of formats\n\n - Work directly with customer technical teams to understand their data environments, map their schemas, and deliver clean, well-documented integrations\n\n - Collaborate with Uncountable's core engineering team to identify integration patterns that can be built into the product itself\n\n - Debug and maintain existing integrations as customer needs evolve and data sources change\n\n - Contribute to internal tooling and shared libraries that make future integrations faster and more reliable\n\n\n\n\nREQUIREMENTS\n\n - Programming experience: Coursework or professional experience equivalent to 4 university-level CS courses; comfort writing Python or another scripting language to process data files\n\n - Scientific background: Meaningful knowledge of chemistry, materials science, biology, or a related life/physical science — enough to understand what a researcher means when they talk about their data\n\n - Genuine curiosity about software engineering and how technology can transform scientific workflows\n\n - Problem-solving mindset: Comfortable diving into unfamiliar file formats, APIs, and data structures to figure things out\n\n\n\n\nPREFERRED QUALIFICATIONS\n\n - B.S. in Computer Science, Chemical Engineering, Materials Science, Chemistry, Bioengineering, or a related field\n\n - Experience working with APIs (REST), SQL databases, or Excel/CSV data pipelines\n\n - Exposure to lab environments, scientific instrumentation, or research data workflows\n\n - Prior experience at a startup or in a fast-paced technical environment\n\n\n\n\nWHY THIS ROLE IS EXCITING\n\n - Real-world impact: You'll directly accelerate the work of PhD scientists at major companies — what you build makes their research faster and more reproducible\n\n - Domain depth: You'll develop rare expertise at the intersection of software engineering and industrial R&D — a skillset that opens doors across biotech, materials, chemicals, and beyond\n\n - Customer exposure: Unlike most engineering roles, you'll interact directly with the people using your software, getting fast feedback and building relationships with R&D leaders at world-class organizations\n\n - Ownership from day one: At a company of our size, you won't be a cog. You'll scope, build, and ship your own integrations, and your ideas will shape how we approach future work\n\n - Engineering-first culture: We're a team that takes pride in writing high-quality code quickly. You'll learn from strong engineers and be develop quickly\n\n\n\n\nBENEFITS\n\n - Competitive salary and equity\n\n - Health and dental insurance\n\n - 401(k) with employer contribution (US locations)\n\n - Direct mentorship and fast career growth on a small, high-caliber team\n\n\n\nReady to apply? Learn more about interviewing at Uncountable → https://www.uncountable.com/interviewing-at-uncountable\n\nBy applying for this role, your personal data will be processed in accordance with our Privacy Policy https://www.uncountable.com/privacy.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/uncountable/242a7cde-f500-4a56-ae55-7327cbcd90d1/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Company / Role",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Additional Information",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-12T02:55:22Z"
  },
  "output_resume": "builder/older/resumes/uncountable-inc--software-engineer-implementations--8904222e.docx",
  "output_status": "builder/older/status/uncountable-inc--software-engineer-implementations--8904222e.json",
  "output_answers": "builder/older/answers/uncountable-inc--software-engineer-implementations--8904222e.json",
  "output_cover_letter": "builder/older/cover_letters/uncountable-inc--software-engineer-implementations--8904222e.docx",
  "job_link": "https://jobs.ashbyhq.com/uncountable/242a7cde-f500-4a56-ae55-7327cbcd90d1",
- "apply_link": "https://jobs.ashbyhq.com/uncountable/242a7cde-f500-4a56-ae55-7327cbcd90d1",
+ "apply_link": "https://jobs.ashbyhq.com/uncountable/242a7cde-f500-4a56-ae55-7327cbcd90d1/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, optional] Additional Information",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Current Location",
+  "[PROFILE, optional] Current Company / Role",
+  "[PROFILE, optional] LinkedIn"
  ]
 }

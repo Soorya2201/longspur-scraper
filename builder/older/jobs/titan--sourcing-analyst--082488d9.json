@@ -31,23 +31,76 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "SOURCING ANALYST\n\nAbout Titan\nTitan is an AI holding company transforming IT services with its Augmented AI platform. We acquire and partner with the best Managed Service Providers (MSPs) and embed AI at the core of their operations, empowering technicians to work faster, smarter, and more strategically. Our augmented AI platform enables MSPs to scale like technology companies while delivering faster resolutions, better uptime, and more proactive, personalized support for their customers.\n\n\nIn under a year, we’ve raised over $70M from General Catalyst, acquired market-leading MSPs like RFA, and deployed agents seeing real-world impact to productivity. Our team bring together AI product expertise from Scale AI, Google, MIT, and Stanford with private equity experience from H.I.G. Capital and seasoned MSP executives who have led some of the industry’s top providers. Joining Titan means helping to redefine how work is done in IT Services and building a $100B company.\n\n\n\nAbout the Role\nWe’re looking for a Sourcing Analyst to fuel Titan’s acquisition engine by building and managing a high-quality pipeline of potential MSP targets. You’ll be responsible for mapping markets, identifying and qualifying acquisition opportunities, and engaging with owners to start the conversation. This role is foundational to our growth strategy and offers direct exposure to the M&A team, leadership, and investors.\n\n\n\nWhat You’ll Do\n\n - Research and map the MSP and IT services market to identify acquisition targets.\n\n - Build, manage, and maintain Titan’s deal sourcing pipeline and CRM.\n\n - Conduct company-level analysis on size, service offerings, location, and financial potential.\n\n - Initiate contact with potential targets via email, phone, and networking channels.\n\n - Qualify opportunities based on strategic fit, market position, and deal feasibility.\n\n - Support M&A Associate and leadership with market intel and target lists.\n\n - Track outreach metrics, deal progression, and conversion rates.\n\n\n\nWho You Are\n\n - 3+ years of experience in business development, sourcing, investment banking, private equity, or lead generation.\n\n - Strong research skills and ability to synthesize market and company data into actionable insights.\n\n - Excellent written and verbal communication skills; comfortable initiating cold outreach.\n\n - Highly organized with the ability to manage multiple sourcing campaigns simultaneously.\n\n - Self-starter with a proactive mindset and comfort working in a fast-paced, high-growth environment.\n\n - Bonus: experience in IT services, SaaS, or acquisition-driven growth environments.\n\n",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/titan-msp/ba8fed64-e209-4315-a732-76fef8c0c8e0/application",
+  "questions": [
+   {
+    "label": "Preferred Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Legal Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please confirm you are able to be in-person in San Francisco, CA or New York City, NY. ",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I am able to be in-person in San Francisco or New York City",
+     "I am not able to be in-person in San Francisco or New York City"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-12T02:55:28Z"
  },
  "output_resume": "builder/older/resumes/titan--sourcing-analyst--082488d9.docx",
  "output_status": "builder/older/status/titan--sourcing-analyst--082488d9.json",
  "output_answers": "builder/older/answers/titan--sourcing-analyst--082488d9.json",
  "output_cover_letter": "builder/older/cover_letters/titan--sourcing-analyst--082488d9.docx",
  "job_link": "https://jobs.ashbyhq.com/titan-msp/ba8fed64-e209-4315-a732-76fef8c0c8e0",
- "apply_link": "https://jobs.ashbyhq.com/titan-msp/ba8fed64-e209-4315-a732-76fef8c0c8e0",
+ "apply_link": "https://jobs.ashbyhq.com/titan-msp/ba8fed64-e209-4315-a732-76fef8c0c8e0/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Legal Name",
+  "[ANSWER, required] Please confirm you are able to be in-person in San Francisco, CA or New York City, NY.  (options: I am able to be in-person in San Francisco or New York City | I am not able to be in-person in San Francisco or New York City)",
+  "[PROFILE, required] Preferred Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn URL"
  ]
 }

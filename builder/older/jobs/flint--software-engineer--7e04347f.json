@@ -36,23 +36,113 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT FLINT\n\nFlint is a self-improving system for performance marketing. Our agent continuously builds and tests landing pages matched to the campaign, ad group, or keyword behind each click, on the customer's own brand and domain. It also analyzes ad channels to find what is costing conversions, proposes the fix, and pushes it to the ad account once the marketer approves. Run together, ads and pages learn from each other. We're backed by Accel, Sheryl Sandberg's venture fund SBVP, and Neo.\n\n \n\n\nTHE VISION\n\nSandberg instantly understood Flint's vision. \"I was sharing how it took (me) five teams three months to build one A/B test just to increase conversion by 10% on our Google ad,\" Lim said. \"And then she stopped me, [and] said, 'Michelle, it was 140 people at Meta who had to do this'.\" — TechCrunch\n\nImagine a website that builds new pages, tests creative, and optimizes performance in response to real-world signals: competitive shifts, user behavior, trending search queries, the way an autonomous vehicle responds to road conditions and traffic. The marketer still owns the work that compounds and the work that requires taste: strategy, audience, creative direction, brand judgment. Flint takes the manual production off their plate so they get those hours back.\n\n\n\n\nTHE PRODUCT\n\nWhat customers have done with Flint:\n\n - Pickle tripled conversions and cut signup costs in half in 3 weeks\n\n - Forus tripled paid media conversions and saved 70 hours of manual website work\n\n - Graphite cut CAC by 50%\n\n - - 11x achieved 3x conversion and thousands of leads\n\n \n\n\nTHE TEAM\n\n\"One of the most talent-dense AI startups... each member of the early Flint team has a track record, and as a team, they perform like athletes. Amazing to watch.\" - Dan Levine, Accel\n\nFlint is led by co-founders Michelle Lim https://www.linkedin.com/in/michlimlim/, Engineer #1 turned Head of Growth and Product at Warp, and Max Levenson https://www.linkedin.com/in/max-levenson-a6102199/, engineering leadership at autonomous vehicle startup Nuro, then Engineer #2 at Vooma (YCS23).\n\nMost of our team has been a founding engineer / founder. Early stage best practices are in our team's DNA. Because of that, our team knows how to catalyze hockey stick growth, but just as critically, how to navigate it sustainably to create $XB valued companies. After all, we've done it before. We are alums of Netflix, Scale, and Shepherd (YC W21), and work together in-person in San Francisco's Financial District.\n\n \n\n\n\n\nTHE ROLE\n\nYou'll work on the system that connects a marketer's ads to their pages: agents that build and edit real production websites, agents that operate live ad accounts, and the experiments that show whether either one worked.\n\nThe team is small, so you'll move between the product, the backend, and the agents depending on where the hard problem is that week.\n\n\n\n\n\nWHAT YOU'LL DO\n\n - Build product that marketers use to run ads and pages with agents, from the chat and editor in the browser to Slack\n\n - Design the services and data models underneath: agent turns, sandboxes, ad account changes, and experiment results\n\n - Turn an agent behavior that works once into one that works across many different customer sites\n\n - Write the evals that tell us whether a change made the output better\n\n - Prototype with customers, then harden what they keep using\n\n - Own technical decisions from first sketch through production\n\n \n\n\nPROBLEMS WE'RE WORKING ON:\n\n - Agents that keep running. An agent's turn should outlive a closed tab, a deploy, or a lost VM. Teammates watch the same turn live from the editor or Slack and can redirect it partway through.\n\n - A sandbox for every conversation. Each chat gets an isolated machine with a working copy of a real site. It has to boot fast, stay cheap, and land its changes without stepping on the other chats editing that site.\n\n - Letting an agent touch a live ad account. Spend is real and mistakes are public. We work on proposing the right change, getting it approved, applying it, and being accurate about what happened.\n\n - Measuring lift honestly. Split tests on pages with modest traffic, with assignment, exposure, and decision rules that don't call a winner early.\n\n - Evals for taste. A landing page has no single right answer. We mine cases from real customer requests and compare generated pages with the ones that shipped.\n\n - Third-party systems at scale. Ad platforms, analytics, CRMs, and commerce each bring their own auth, rate limits, and failure modes.\n\n\n\n\nYOU'RE A FIT IF\n\n - You are a product-first engineer https://thezbook.com/code-first-vs-product-first who cares about the person using what you build.\n\n - You're strong across the stack. We use TypeScript, React, Next.js, and Postgres\n\n - You code with AI tools every day and can tell when their output is wrong\n\n - You take a problem from a customer complaint to a shipped fix, learning what you need along the way\n\n\n\n\nBONUS\n\n - You've shipped an LLM feature to real users and dealt with it being sometimes wrong\n\n - You've worked on ads, experimentation, or analytics products\n\n - You've worked at an early-stage startup or on a small team.\n\n\n\n\nFLINT IN THE PRESS\n\n - TechCrunch https://techcrunch.com/2025/10/14/sheryl-sandberg-backed-flint-wants-to-use-ai-to-autonomously-build-and-update-websites/ - Oct 2025\n\n - Business Insider https://www.linkedin.com/posts/michlimlim_talked-to-business-insider-about-my-journey-activity-7391519642181193728-YpNL?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB-lEvQBDMC4WORPKPe-emksA3DMuDZNghg - Nov 2025\n\n - Pragmatic Engineer podcast https://www.linkedin.com/posts/gergelyorosz_what-is-it-like-to-be-a-founding-engineer-activity-7402081224443457537-1_tA?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB-lEvQBDMC4WORPKPe-emksA3DMuDZNghg - Dec 2025\n\n - CNBC https://www.youtube.com/watch?v=h84aSoFawQE&t=1259s - Dec 2025\n\n - Follow us on Linkedin https://www.linkedin.com/company/tryflintai and X https://x.com/tryflint/?utm_source=JD\n\n\n\n\nWHAT WE OFFER\n\n🌆 Skyscraper office in the Financial District by Montgomery BART\n\n💺 A crazy upside-down battlestation - tour virtually here https://www.linkedin.com/posts/michlimlim_some-people-donate-espresso-machines-to-the-activity-7381720109918113792-_OVS?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB-lEvQBDMC4WORPKPe-emksA3DMuDZNghg\n\n🌿 20 PTO days a year and full health benefits\n\n🍽 Lunch and a fully stocked snack bar at the office, incl. Cometeer coffee pods\n\n🦮 Dog friendly\n\n🤝 Competitive salary + equity [we stand by care for our employees https://www.linkedin.com/posts/michlimlim_my-buddy-prem-nair-was-engineer-2-at-windsurf-activity-7355686617514188800-FihO/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB-lEvQBDMC4WORPKPe-emksA3DMuDZNghg]\n\n✨ More benefits coming very soon.\n\n\n\n\nOUR CULTURE\n\nWe are an intensely creative team. After work, we are (avid) readers, photographers, acapella singers, film critics (who don't hold back), bakers, yoga teachers, interior designers, and more.\n\nCatch us in action at our launch party https://www.linkedin.com/posts/michlimlim_behind-every-startup-launch-is-a-community-activity-7384241772484308993-ouxc?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB-lEvQBDMC4WORPKPe-emksA3DMuDZNghg, rock climbing https://www.linkedin.com/posts/michlimlim_were-getting-ready-to-climb-out-of-stealth-activity-7381038576362336256-uGLQ?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB-lEvQBDMC4WORPKPe-emksA3DMuDZNghg, celebrating birthdays https://www.linkedin.com/posts/michlimlim_this-week-we-had-double-the-reason-to-celebrate-activity-7370907845892022274-FZuU?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB-lEvQBDMC4WORPKPe-emksA3DMuDZNghg, hosting trivia nights https://www.linkedin.com/posts/michlimlim_another-successful-trivia-night-in-the-books-activity-7364693624766222336-wrPL?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB-lEvQBDMC4WORPKPe-emksA3DMuDZNghg, going for pilates https://www.linkedin.com/posts/michlimlim_building-a-company-is-basically-like-pilates-activity-7363985277901578244-qlf0?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB-lEvQBDMC4WORPKPe-emksA3DMuDZNghg and more.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/flint/0f65ed4b-2de8-4603-8295-8c2ea9438a88/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": false,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you learn about Flint?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Link to one specific project you built that we can open (repo, live product, or demo). Not a profile or portfolio homepage. Preferably outside of class or work.",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What did you personally build on it, and what is the most impressive functionality or outcome?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What was the hardest problem? How did you solve it?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Can you work onsite in San Francisco five days a week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you authorized to work in the US without employer sponsorship, now and in the future? (Interns: for the whole internship.)",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-12T02:54:57Z"
  },
  "output_resume": "builder/older/resumes/flint--software-engineer--7e04347f.docx",
  "output_status": "builder/older/status/flint--software-engineer--7e04347f.json",
  "output_answers": "builder/older/answers/flint--software-engineer--7e04347f.json",
  "output_cover_letter": "builder/older/cover_letters/flint--software-engineer--7e04347f.docx",
  "job_link": "https://jobs.ashbyhq.com/flint/0f65ed4b-2de8-4603-8295-8c2ea9438a88",
- "apply_link": "https://jobs.ashbyhq.com/flint/0f65ed4b-2de8-4603-8295-8c2ea9438a88",
+ "apply_link": "https://jobs.ashbyhq.com/flint/0f65ed4b-2de8-4603-8295-8c2ea9438a88/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] How did you learn about Flint?",
+  "[ANSWER, required] Link to one specific project you built that we can open (repo, live product, or demo). Not a profile or portfolio homepage. Preferably outside of class or work.",
+  "[ANSWER, required] What did you personally build on it, and what is the most impressive functionality or outcome?",
+  "[ANSWER, required] What was the hardest problem? How did you solve it?",
+  "[ANSWER, required] Can you work onsite in San Francisco five days a week?",
+  "[ANSWER, required] Are you authorized to work in the US without employer sponsorship, now and in the future? (Interns: for the whole internship.)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Linkedin",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Location"
  ]
 }

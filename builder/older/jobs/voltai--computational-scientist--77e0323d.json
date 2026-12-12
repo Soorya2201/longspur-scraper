@@ -35,23 +35,57 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "About Voltai\nVoltai is developing world models, and agents to learn, evaluate, plan, experiment, and interact with the physical world. We are starting out with understanding and building hardware; electronics systems and semiconductors where AI can design and create beyond human cognitive limits. \n\n\n\nAbout the Team\n\nBacked by Silicon Valley’s top investors, Stanford University, and CEOs/Presidents of Google, AMD, Broadcom, Marvell, etc. We are a team of previous Stanford professors, SAIL researchers, Olympiad medalists (IPhO, IOI, etc.), CTOs of Synopsys & GlobalFoundries, Head of Sales & CRO of Cadence, former US Secretary of Defense, National Security Advisor, and Senior Foreign-Policy Advisor to four US presidents.\n\n\n\nWhat You'll Work On\n\n - Develop and scale MPI+CUDA PDE solvers for electrostatics, charge transport, and electromagnetic field problems on complex 3D IC geometries across multi-node GPU clusters\n\n - Tune and extend AMG preconditioners, Krylov solvers, and mesh pipelines for performance and correctness at scale\n\n - Build and train neural operators (FNO, DeepONet, GNO, and variants) as high-fidelity surrogates for PDE-based field solvers\n\n - Design simulation pipelines that generate training data for neural operator models — including sampling strategies, mesh handling, and physical consistency checks\n\n - Validate everything: analytical solutions, published benchmarks, and cross-validation between field solvers and learned surrogates\n\n\n\nRequired\n\n - PhD in computational physics, applied mathematics, computational engineering, or a closely related field\n\n - Deep expertise in numerical PDE methods: FEM, FVM, or BEM — weak formulations, quadrature, convergence, error analysis\n\n - Strong C++ and CUDA — writing and optimizing kernels, memory hierarchy, multi-GPU programming\n\n - Multi-node HPC: MPI, domain decomposition, collective communication, strong/weak scaling\n\n - Sparse linear algebra at depth: Krylov methods, algebraic multigrid, preconditioning strategies\n\n - Hands-on experience with neural operators (FNO, DeepONet, or equivalent) — training, architecture design, and evaluation on PDE datasets\n\n - Solid understanding of AI for Science methodology: how to design datasets from simulations, handle out-of-distribution generalization, and ensure physical consistency of learned models\n\n\n\nStrongly Preferred\n\n - Experience with HYPRE, PETSc, and Trilinos\n\n - Familiarity with multi-node GPU clusters: NCCL, CUDA-aware MPI, NVLink topologies\n\n - Published work in neural operators, physics-informed ML, or scientific HPC\n\n - IC design domain knowledge: device physics, semiconductor materials, layout data formats\n   \n   ",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/voltai.careers/cbf5159b-37f9-44e6-9300-d1dee6335246/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "What additional information would you like to share (e.g., your interest in the role, why you might be a good fit for the role)",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-12T02:54:47Z"
  },
  "output_resume": "builder/older/resumes/voltai--computational-scientist--77e0323d.docx",
  "output_status": "builder/older/status/voltai--computational-scientist--77e0323d.json",
  "output_answers": "builder/older/answers/voltai--computational-scientist--77e0323d.json",
  "output_cover_letter": "builder/older/cover_letters/voltai--computational-scientist--77e0323d.docx",
  "job_link": "https://jobs.ashbyhq.com/voltai.careers/cbf5159b-37f9-44e6-9300-d1dee6335246",
- "apply_link": "https://jobs.ashbyhq.com/voltai.careers/cbf5159b-37f9-44e6-9300-d1dee6335246",
+ "apply_link": "https://jobs.ashbyhq.com/voltai.careers/cbf5159b-37f9-44e6-9300-d1dee6335246/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, optional] What additional information would you like to share (e.g., your interest in the role, why you might be a good fit for the role)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
  ]
 }

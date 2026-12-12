@@ -27,23 +27,154 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT CHAI DISCOVERY\n\nChai Discovery builds the computer-aided design suite for molecules. Eli Lilly https://endpoints.news/eli-lilly-chai-discovery-sign-ai-software-deal/, GSK https://endpoints.news/chai-discovery-signs-gsk-deal-to-make-biologics-with-ai/, Pfizer https://www.forbes.com/sites/amyfeldman/2026/06/04/why-pfizer-and-eli-lilly-are-betting-on-this-13-billion-ai-drug-discovery-startup/, Bristol Myers Squibb https://www.linkedin.com/feed/update/urn:li:activity:7496300911523246080/, argenx https://x.com/chaidiscovery/status/2077422480617267230?s=20 and Novartis https://www.chaidiscovery.com/news/novartis-partnership all use Chai to power drug discovery programs. AI is reinventing life sciences the same way it reinvented software engineering, and our team is building that future.\n\nWe train frontier models that learn the underlying foundations of biochemical structure and interaction. We pair this with a computational workspace to iterate on molecules from idea to medicine, helping scientists move faster and develop medicines beyond the reach of existing methods.\n\nWe value diverse perspectives and are ready to find greatness in unexpected places.\n\n\nABOUT THE ROLE\n\nWe are hiring research scientists with outlier insight who can open new avenues for the work we pursue. Our models have moved beyond protein structure prediction into real-world therapeutic engineering, and we have only just begun. We draw on the best ideas from within our domain and from across the field: pre-training large diffusion models, architecture design, post-training, and inference-time scaling.\n\nOur team comes from physics, math, theoretical computer science, engineering, and computational biology. What we share is a record of getting hard, open-ended problems to work, and together we foster a culture of rigor, smart risk-taking, and constant collaboration. Many of us had never worked on molecules or biology before Chai.\n\nThis is the place to apply if your strongest work happened outside AI for biology, or if you aren't sure which of our research roles fits you best.\n\n\nABOUT YOU\n\nWe are looking for researchers driven by impact. We index on grit, rigor and results.\n\n - A research record of your own, in academia or industry: first-author work, a method others adopted, or a system you got working at scale in the real world.\n\n - Strong reasoning from first principles and sound experimental design, and you're comfortable with ambiguity and messy data.\n\n - Enough engineering to be self-sufficient: you implement your own models and run your own experiments.\n\nWe value the work product more than the pedigree, and we are happy bet on rising talent. A strong signal in any field counts, from world models or autonomous systems to top placement at IMO or Putnam.\n\n\nWE OFFER\n\nThe opportunity to work at the vanguard of AI research and frontier biology, with world-class people, on a mission that matters. We protect and promote a culture of high velocity and ownership. We compensate our team accordingly.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/chaidiscovery/19fcda8f-b68a-465a-a960-edc49c7ecdb9/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Homepage or LinkedIn",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Google Scholar or Publications",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why are you interested in working at Chai?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What other roles or paths are you weighing right now?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about an insight or intuition you have about training neural networks or designing neural network architectures that you haven't seen discussed or written about.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What's the most interesting thing you've read or explored in the past month?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you prepared to work 5+ days per week in our San Francisco office?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When can you start?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which best describes your current work authorization in the United States?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "US citizen, permanent resident, or otherwise authorized without sponsorship",
+     "F-1 OPT or STEM OPT",
+     "H-1B at a university, hospital, or nonprofit research institute",
+     "H-1B at a company",
+     "O-1, TN, E-3, or L-1",
+     "J-1",
+     "Authorization through a spouse or pending green card (H-4, J-2, L-2, or I-485 EAD)",
+     "Not currently authorized to work in the US"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "When does your current work authorization expire?",
+    "required": false,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Anything else about your work authorization we should know?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 11,
+  "fetched_at": "2026-12-12T02:54:44Z"
  },
  "output_resume": "builder/older/resumes/chai-discovery--research-scientist--e33d6af6.docx",
  "output_status": "builder/older/status/chai-discovery--research-scientist--e33d6af6.json",
  "output_answers": "builder/older/answers/chai-discovery--research-scientist--e33d6af6.json",
  "output_cover_letter": "builder/older/cover_letters/chai-discovery--research-scientist--e33d6af6.docx",
  "job_link": "https://jobs.ashbyhq.com/chaidiscovery/19fcda8f-b68a-465a-a960-edc49c7ecdb9",
- "apply_link": "https://jobs.ashbyhq.com/chaidiscovery/19fcda8f-b68a-465a-a960-edc49c7ecdb9",
+ "apply_link": "https://jobs.ashbyhq.com/chaidiscovery/19fcda8f-b68a-465a-a960-edc49c7ecdb9/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Homepage or LinkedIn",
+  "[ANSWER, required] Google Scholar or Publications",
+  "[ANSWER, required] Why are you interested in working at Chai?",
+  "[ANSWER, required] What other roles or paths are you weighing right now?",
+  "[ANSWER, required] Tell us about an insight or intuition you have about training neural networks or designing neural network architectures that you haven't seen discussed or written about.",
+  "[ANSWER, required] What's the most interesting thing you've read or explored in the past month?",
+  "[ANSWER, required] Are you prepared to work 5+ days per week in our San Francisco office?",
+  "[ANSWER, required] When can you start?",
+  "[ANSWER, required] Which best describes your current work authorization in the United States?  (options: US citizen, permanent resident, or otherwise authorized without sponsorship | F-1 OPT or STEM OPT | H-1B at a university, hospital, or nonprofit research institute | H-1B at a company | O-1, TN, E-3, or L-1 | J-1 | Authorization through a spouse or pending green card (H-4, J-2, L-2, or I-485 EAD) | Not currently authorized to work in the US)",
+  "[ANSWER, optional] When does your current work authorization expire?",
+  "[ANSWER, optional] Anything else about your work authorization we should know?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Resume"
  ]
 }

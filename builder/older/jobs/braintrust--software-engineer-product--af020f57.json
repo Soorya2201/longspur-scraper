@@ -37,23 +37,105 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT THE COMPANY\n\nBraintrust is the agent observability platform. We help AI teams see how their agents behave in production, surface the patterns that matter in their traces, and run evals to improve them. Teams at Notion, Stripe, Box, OpenAI, and Cloudflare use Braintrust to build and improve their agents.\n\n\nABOUT THE ROLE\n\nWe're looking for a product engineer who is passionate about building tools that users love and use every day. You'll work on the core product, hang out with users (developers, product managers, and designers working in AI), and play a key role in shaping the roadmap.\n\nUnder the hood, Braintrust is a high performance, local-first, visualization-heavy UI built with modern Typescript and React. Our users work at some of the world's best technology companies and expect our product to be lightning fast, reliable, and intuitive.\n\n\n\n\nWHAT YOU'LL DO\n\nCore responsibilities:\n\n - Ensuring our customers always have a frictionless experience for enabling AI observability in their systems.\n\n - Contribute to foundation UI architecture that focuses on performance and efficient data loading patterns. \n\nBuild the user-facing pieces of Braintrust, such as:\n\n - A first-class prompt playground experience supporting multiple models across thousands of user inputs.\n\n - A system for prompt management, configuration, and versioned comparisons.\n\n - A fully multiplayer, scalable human review system.\n\n - LLM output analysis and comparison across arbitrarily large datasets.\n\n\n\n\nIDEAL CANDIDATE CREDENTIALS\n\n - Expert-level understanding of Typescript, React, HTML, CSS, SQL, NextJS\n\n - Previous experience founding or working at startups is a plus\n\n - Has written prompts / tinkered with GPT models and apps\n\n\nBENEFITS INCLUDE\n\n - Medical, dental, and vision insurance\n\n - Daily lunch, snacks, and beverages\n\n - Commuter benefits \n\n - Flexible time off\n\n - Competitive salary and equity\n\n - Wifi & cellphone stipend \n\n\nEQUAL OPPORTUNITY\n\nBraintrust is an equal opportunity employer. All applicants will be considered for employment without attention to race, color, religion, sex, sexual orientation, gender identity, national origin, veteran or disability status.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Braintrust/7d0a5b62-a554-48f0-b2f7-8cbac0e98ae6/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you open to working in-person in either San Francisco, Seattle, or New York?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why Braintrust? (DO NOT use AI; 1-2 informal sentences is ideal)",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Additional Information",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-12T02:55:23Z"
  },
  "output_resume": "builder/older/resumes/braintrust--software-engineer-product--af020f57.docx",
  "output_status": "builder/older/status/braintrust--software-engineer-product--af020f57.json",
  "output_answers": "builder/older/answers/braintrust--software-engineer-product--af020f57.json",
  "output_cover_letter": "builder/older/cover_letters/braintrust--software-engineer-product--af020f57.docx",
  "job_link": "https://jobs.ashbyhq.com/Braintrust/7d0a5b62-a554-48f0-b2f7-8cbac0e98ae6",
- "apply_link": "https://jobs.ashbyhq.com/Braintrust/7d0a5b62-a554-48f0-b2f7-8cbac0e98ae6",
+ "apply_link": "https://jobs.ashbyhq.com/Braintrust/7d0a5b62-a554-48f0-b2f7-8cbac0e98ae6/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, required] Are you open to working in-person in either San Francisco, Seattle, or New York?",
+  "[ANSWER, required] Why Braintrust? (DO NOT use AI; 1-2 informal sentences is ideal)",
+  "[ANSWER, optional] Additional Information",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn URL"
  ]
 }

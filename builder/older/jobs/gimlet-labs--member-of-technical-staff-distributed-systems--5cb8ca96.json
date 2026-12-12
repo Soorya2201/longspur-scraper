@@ -36,23 +36,105 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "About us\n\nGimlet is building the first multi-silicon neocloud designed for fast, efficient AI inference.\n\nWe combine large-scale compute infrastructure with an execution platform that partitions AI workloads and maps each stage to the hardware best suited to run it.\n\nWe work with foundation labs, hyperscalers, and AI-native companies, giving our team access to technical problems spanning frontier models, production infrastructure, and emerging hardware.\n\nAbout the role\n\nAs a Member of Technical Staff, you will build the systems that schedule, route, and coordinate AI workloads across Gimlet’s infrastructure.\n\nDifferent stages of an inference pipeline may run on different hardware, scale independently, and exchange state across the system. Your work will determine how those workloads are placed, coordinated, routed, recovered, and operated in production.\n\nYou will work across scheduling, orchestration, control planes, APIs, and fault tolerance. You will design systems that make distributed infrastructure easier to operate, enable workloads to run reliably across a heterogeneous fleet, and partner with compiler, ML systems, networking, and infrastructure engineers to connect the full execution stack.\n\nWhat success looks like\n\nIn the first 12-18 months, you will:\n\n - Build scheduling and orchestration systems for heterogeneous compute\n\n - Design systems that manage independently scalable stages of distributed inference pipelines\n\n - Improve the reliability and fault tolerance of production AI infrastructure\n\n - Develop control planes and APIs that simplify how workloads are deployed and managed\n\n - Improve resource management and scheduling as Gimlet expands across new accelerator types, nodes, and data centers\n\n - Help the platform scale across additional hardware, nodes, and data centers\n\nWhat you bring to the role\n\n - Experience building or operating distributed systems in production\n\n - Strong software-engineering and systems fundamentals\n\n - The ability to reason about concurrency, consistency, failure modes, and system tradeoffs\n\n - Experience with scheduling, resource management, RPC, or asynchronous messaging\n\n - A bachelor’s degree in a relevant field or equivalent practical experience\n\nStrong candidates may also have\n\n - Experience with Kubernetes or Kubernetes-adjacent systems beyond basic usage\n\n - Experience designing service-oriented architectures using RPC or asynchronous messaging\n\n - Familiarity with scheduling, queues, or resource management systems\n\n - Experience building reliable APIs and operating systems under high load\n\n - Software development experience in languages commonly used for systems development (e.g., Go, C++, Python)\n\nWhy join now?\n\nGimlet is expanding from its core technology into a production neocloud spanning new hardware, customers, and data centers.\n\n - Solve hard problems.\n\n - Own meaningful work.\n\n - Build for production.\n\n - Help define what’s next.\n\nAgency Policy: Gimlet Labs does not accept unsolicited resumes from recruitment agencies or search firms. Any unsolicited resumes submitted without a signed agreement will be considered the property of Gimlet Labs, and no fees will be paid.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/gimlet/5e313d06-240e-44ef-87d2-318edf246f1f/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin / Website",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Tell us about a time that you had a significant issue in production that was hard to diagnose. What was going wrong, what was your process for investigating the issue, and how did you remediate it?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Our engineering team is in the  San Francisco office 5 days per week. Are you open to being in the SF office 5 days per week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which city and state do you currently live in?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you require relocation?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have any deadlines or timeline considerations we should be aware of?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you require work authorization to work in the country of origin for this position?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-12T02:54:43Z"
  },
  "output_resume": "builder/older/resumes/gimlet-labs--member-of-technical-staff-distributed-systems--5cb8ca96.docx",
  "output_status": "builder/older/status/gimlet-labs--member-of-technical-staff-distributed-systems--5cb8ca96.json",
  "output_answers": "builder/older/answers/gimlet-labs--member-of-technical-staff-distributed-systems--5cb8ca96.json",
  "output_cover_letter": "builder/older/cover_letters/gimlet-labs--member-of-technical-staff-distributed-systems--5cb8ca96.docx",
  "job_link": "https://jobs.ashbyhq.com/gimlet/5e313d06-240e-44ef-87d2-318edf246f1f",
- "apply_link": "https://jobs.ashbyhq.com/gimlet/5e313d06-240e-44ef-87d2-318edf246f1f",
+ "apply_link": "https://jobs.ashbyhq.com/gimlet/5e313d06-240e-44ef-87d2-318edf246f1f/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Tell us about a time that you had a significant issue in production that was hard to diagnose. What was going wrong, what was your process for investigating the issue, and how did you remediate it?",
+  "[ANSWER, required] Our engineering team is in the  San Francisco office 5 days per week. Are you open to being in the SF office 5 days per week?",
+  "[ANSWER, optional] Which city and state do you currently live in?",
+  "[ANSWER, optional] Do you require relocation?",
+  "[ANSWER, optional] Do you have any deadlines or timeline considerations we should be aware of?",
+  "[ANSWER, required] Do you require work authorization to work in the country of origin for this position?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Linkedin / Website",
+  "[PROFILE, required] Resume"
  ]
 }

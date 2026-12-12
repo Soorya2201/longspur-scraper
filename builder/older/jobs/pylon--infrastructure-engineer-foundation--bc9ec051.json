@@ -37,23 +37,65 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "About Pylon\n\nAmerica’s $13T mortgage market is one of the most important financial systems in the world. It underwrites the middle class and is the mechanism through which millions of families build wealth. But while every other financial instrument has been simplified to an API call, mortgages are still assembled by hand.\n\nWe started from zero and created the first vertically integrated mortgage platform that turns origination into a single API.\n\nPublicly traded companies and the country’s largest originators are already building on Pylon. Revenue is compounding monthly. We’re backed by Peter Thiel, Conversion Capital, QED, Citi, Fifth Wall, and the founders of Ramp, Blend, and Mercury.\n\nWorking at Pylon isn’t for those seeking comfort. The people who thrive here have high agency, strong opinions, and a track record of delivering outcomes without direction. Many of us are former founders. We move quickly, challenge each other directly, and take full ownership of results. It’s hard work, but it will be worth it.\n\nJoin us in building America’s mortgage rails.\n\n\n\n\nTHE TEAM\n\nWe're looking for Infra Engineers to join our Foundation team. This team keeps the platform stable and the developers productive. That's it. Two jobs, both critical.\n\nWe'll be honest: we're scaling fast, and our infrastructure needs to keep up. We need people who've seen systems under pressure and know how to make them reliable — not just \"works on my machine\" reliable, but \"processes millions of dollars in mortgage transactions\" reliable.\n\nYour customers aren't borrowers — they're the engineers sitting next to you. When you make deploys faster, monitoring clearer, or incidents rarer, the entire company ships better software. The feedback loop is instant: your teammates will tell you, loudly, when something is great or when something is broken.\n\n\n\n\nHERE IS WHAT YOU'LL DO\n\n - Keep highly available systems highly available. We process mortgage transactions that can't go down. You'll design, monitor, and improve the infrastructure that makes that possible.\n\n - Make developers more productive. Slow builds, flaky tests, painful deploys — these are your enemies. You'll build tooling and infrastructure that lets the rest of the team move fast with confidence.\n\n - Be a groundskeeper of the codebase. You'll help maintain code quality, teach best practices, and mentor junior engineers. The Foundation team sets the standard for how we build software.\n\n - Fight fires and prevent them. When something breaks, you'll help fix it. More importantly, you'll build the systems and practices that keep things from breaking in the first place.\n\n - Work with instant feedback. Your customers are your coworkers. They'll tell you what's working and what's not — no surveys, no quarterly reviews, just direct, honest feedback every day.\n\n\n\n\nTECH STACK\n\n - AWS (our cloud home)\n\n - TypeScript\n\n - Graphite (stacked PRs and developer workflow)\n\n - Honeycomb (observability)\n\n - GitHub Codespaces (development environments)\n\n - Temporal.io http://Temporal.io (workflow orchestration)\n\n - SQL (PostgreSQL)\n\n - GraphQL\n\n - AI-driven development tooling and agentic infrastructure\n\n\n\n\nWHO WILL SUCCEED HERE\n\nSomeone who:\n\n - Is deeply curious\n\n - Wants to won features from design to development to deployment to maintence\n\n - Is willing to put the work in to solve the hardest of problems\n\n\n\n\nLocation: Palo Alto , CA Base Salary Range: $140,000/yr to $220,000/yr + Equity + Benefits",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/pylon/5e3de934-d746-4753-8436-ea70143baeae/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Github",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
   "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "fetched_at": "2026-12-12T02:54:36Z"
  },
  "output_resume": "builder/older/resumes/pylon--infrastructure-engineer-foundation--bc9ec051.docx",
  "output_status": "builder/older/status/pylon--infrastructure-engineer-foundation--bc9ec051.json",
  "output_answers": "builder/older/answers/pylon--infrastructure-engineer-foundation--bc9ec051.json",
  "output_cover_letter": "builder/older/cover_letters/pylon--infrastructure-engineer-foundation--bc9ec051.docx",
  "job_link": "https://jobs.ashbyhq.com/pylon/5e3de934-d746-4753-8436-ea70143baeae",
- "apply_link": "https://jobs.ashbyhq.com/pylon/5e3de934-d746-4753-8436-ea70143baeae",
+ "apply_link": "https://jobs.ashbyhq.com/pylon/5e3de934-d746-4753-8436-ea70143baeae/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Linkedin",
+  "[PROFILE, required] Github"
  ]
 }

@@ -33,23 +33,73 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "THE ROLE\n\nAs a Quant Strategist, you'll sit at the intersection of mathematics, computer science, and core business decisions. You'll have a direct impact on all facets of the business, applying your quantitative rigor directly to what drives revenue and player experience. You'll build the models and frameworks that power our most critical business decisions.\n\nYou'd be joining a small, high-output quant team (4 people today) that operates more like a trading desk than a data org. We build the mathematical systems that power Triumph's core business: pricing engines, payout distributions, matchmaking algorithms, risk models, and player behavior systems.\n\nThe team is led by a former quant trader, and current members left careers in quantitative trading to be here. The problems are as deep and interesting as what you'd find at a quant fund - constrained optimization, adversarial dynamics, risk - but with more ownership, faster feedback loops, and direct impact on what gets built. You ship something, and you see it in the numbers the next day.\n\n\n\n\nWHAT YOU'LL DO\n\n - Develop and optimize core risk-taking and revenue-generating algorithms — the pricing engines, payout structures, and edge calculations that are the mathematical backbone of Triumph's business.\n\n - Own the quantitative framework for Rips by Triumph: pricing models, pack economics, and rarity calibration.\n\n - Design and analyze experiments (A/B tests and beyond) with rigorous statistical methodology.\n\n - Identify high-leverage quantitative problems across the business and drive them from formulation to production impact.\n\n - Partner closely with engineering, product, and leadership to translate model outputs into real-time production systems and strategic decisions.\n\n - Design and build machine learning models that directly inform acquisition spend and product decisions.\n\n\n\n\nQUALIFICATIONS\n\n - Bachelor's degree in a quantitative subject: math, physics, computer science, data science, or a related discipline.\n\n - True depth and mastery over any quantitative domain: probability, statistics, applied machine learning, computer science, or math. We want spiky people who are confident that they are the best in their discipline.\n\n - Proficiency in Python and SQL.\n\n - Experience working with large amounts of data.\n\n\n\n\nPREFERRED\n\n - Prior experience as a quantitative trader or quantitative researcher.\n\n - Experience in competitive math, physics, or CS olympiads, or a graduate degree in a quantitative discipline.\n\n - Nationally competitive in any activity. Some members from our company include national champions in debate, Clash Royale, and Poker.\n\n\n\n\nWHY TRIUMPH?\n\n - High growth. Build a high-scale consumer platform that touches gaming, finance, and social with the autonomy to set our web direction.\n\n - High agency. Small, high-impact engineering team that is growing rapidly with significant opportunity for leadership and growth.\n\n - High energy. Passionate team who are proud of our work and velocity (16x year over year growth).\n\n - Competitive salary and benefits. $400/mo lunch credit, healthcare, vision, dental, 401k, etc.\n\n\n\nOur team gathers 5 days a week at Triumph’s headquarters at Levi’s Plaza in San Francisco.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/triumph-arcade/c35ac12f-5b23-4e88-ae8a-a4633bdb292b/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn, Github or Website",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you willing & excited to work 5 days a week in person in SF? ",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-12T02:54:41Z"
  },
  "output_resume": "builder/older/resumes/triumph--quant-strategist--e56f0ebf.docx",
  "output_status": "builder/older/status/triumph--quant-strategist--e56f0ebf.json",
  "output_answers": "builder/older/answers/triumph--quant-strategist--e56f0ebf.json",
  "output_cover_letter": "builder/older/cover_letters/triumph--quant-strategist--e56f0ebf.docx",
  "job_link": "https://jobs.ashbyhq.com/triumph-arcade/c35ac12f-5b23-4e88-ae8a-a4633bdb292b",
- "apply_link": "https://jobs.ashbyhq.com/triumph-arcade/c35ac12f-5b23-4e88-ae8a-a4633bdb292b",
+ "apply_link": "https://jobs.ashbyhq.com/triumph-arcade/c35ac12f-5b23-4e88-ae8a-a4633bdb292b/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Are you willing & excited to work 5 days a week in person in SF?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone Number",
+  "[PROFILE, required] LinkedIn, Github or Website",
+  "[PROFILE, required] Resume"
  ]
 }

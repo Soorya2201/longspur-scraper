@@ -33,23 +33,73 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT PHONIC\n\nPhonic is the speech-to-speech model company. Our mission is to make speaking with agents delightful, and we believe that requires models that hear and answer in native audio. To make that possible in production, we work on every layer of the stack: data, pre-training, post-training, kernels, and infrastructure. We’ve raised over $30M from top-tier investors, including First Round, Lux Capital, and Felicis. Our models power voice agents on six continents for companies like Ashby, Maven AGI, and a Fortune 50 IT infrastructure company, handling everything from customer support and patient intake to recruiting interviews and dispatch.\n\n\n\n\nABOUT THE TEAM\n\nWe’re a small team of researchers and engineers from MIT, Stanford, CMU, MosaicML, Citadel, and Genesis Therapeutics, including former founders, an IMO medalist, and an International Linguistics Olympiad medalist. We work in person in San Francisco five days a week. Everyone here is unusually obsessed with our customers: we’ll happily spend hours perfecting the way our model reasons while it talks, or the way it makes a caller feel heard, going as deep into the stack as it takes.\n\n\n\n\nTHE ROLE\n\nAs a Research Scientist at Phonic, you'll drive original research that pushes the boundary of what's possible in voice AI. You'll own research directions end-to-end - from identifying the right problems to designing experiments, developing novel methods, and seeing results through to production impact. Your work will directly shape the models at the core of Phonic's product. You'll be working alongside a team of world-class researchers and engineers who move fast and hold a high bar. This isn't a role focused on incremental improvements, we're looking for someone with the taste to identify what matters, the rigor to pursue it correctly, and the drive to ship it. You'll be fully in-person in our SF office.\n\n\n\n\nWHAT YOU’LL DO\n\n - Identify high-leverage research problems across the voice AI stac: synthesis, modeling, alignment, perception, and take full ownership of driving them forward\n\n - Design and run rigorous experiments, then translate what works into shipped improvements to our models and product\n\n - Work directly with research engineers to move fast from prototype to production\n\n - Help set the scientific direction of the team and raise the bar on how we do research\n\n\n\n\nWHAT YOU’LL BRING\n\n - A track record of original research - you've found a real problem, developed a novel approach, and seen it through\n\n - Deep expertise in at least one of: speech synthesis, ASR, audio modeling, language modeling, or multimodal learning\n\n - Fluency in the math, probability, optimization, linear algebra, and the ability to reason about model behavior from first principles\n\n - You move fluidly between ideas and implementation; you don't just write papers, you build things\n\n - Clear, precise written and verbal communication\n\n\n\n\nNICE TO HAVE\n\n - Publications at top venues (NeurIPS, ICML, ICLR, Interspeech, ICASSP, ACL, etc.)\n\n - Experience with generative modeling, diffusion, flow matching, codec-based audio, or autoregressive models\n\n - Familiarity with RLHF or preference optimization\n\n - You are a former founder\n\n\n\n\nBENEFITS\n\n - 💸 Top-tier compensation: in order to get the best talent, we provide salary and equity that recognize your skillset\n\n - 🥗 Meals: free breakfast, lunch, and dinner provided in the office\n\n - 🩺 Healthcare: Comprehensive health, dental, and vision\n\n - 🤝 We have regular off-sites and team celebrations\n\n - 👵 401(k) – Let us help you plan for the future",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/phonic/5a0bd59f-4fba-4d2b-91d5-49187fdbfe83/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "\"Will you now or in the future require visa sponsorship to work in the United States (e.g., H-1B)?\"",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-12T02:54:45Z"
  },
  "output_resume": "builder/older/resumes/phonic--member-of-technical-staff-research-scientist--061d3b6d.docx",
  "output_status": "builder/older/status/phonic--member-of-technical-staff-research-scientist--061d3b6d.json",
  "output_answers": "builder/older/answers/phonic--member-of-technical-staff-research-scientist--061d3b6d.json",
  "output_cover_letter": "builder/older/cover_letters/phonic--member-of-technical-staff-research-scientist--061d3b6d.docx",
  "job_link": "https://jobs.ashbyhq.com/phonic/5a0bd59f-4fba-4d2b-91d5-49187fdbfe83",
- "apply_link": "https://jobs.ashbyhq.com/phonic/5a0bd59f-4fba-4d2b-91d5-49187fdbfe83",
+ "apply_link": "https://jobs.ashbyhq.com/phonic/5a0bd59f-4fba-4d2b-91d5-49187fdbfe83/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] \"Will you now or in the future require visa sponsorship to work in the United States (e.g., H-1B)?\"",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Linkedin",
+  "[PROFILE, required] Resume"
  ]
 }

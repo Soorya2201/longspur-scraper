@@ -31,23 +31,102 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT WISPR\n\nWispr is an AI research and product company building the voice interface for computing. AI can now reason, code, and act. Yet, humans still do the work of the interface. We think that’s backwards. https://wisprflow.ai/post/the-master-plan\n\nOur first products are Flow, which lets you speak naturally in any application, and Notetaker, which builds context across conversations. We’re building toward an interface that can perceive, understand, and take action with earned trust. That means solving hard problems across models, systems, and product - and caring about the final human experience as deeply as the technology underneath it.\n\n\nWe’re a talent-dense team that holds strong opinions, tests them quickly, and builds technology that sparks joy. Our goal is to build the first voice interface used every day by a billion people.\n\n\n\n\n\nABOUT THE ROLE\n\nAs a ML engineer at Wispr, you’ll play a crucial role in building the first capable, habit forming voice interface that scales to a billion users. Members of our technical staff are responsible for prototyping and designing new features of our voice interface, building infrastructure to handle <500ms LLM inference for millions of requests from everywhere around the world, and scaling the personalization of our speech models and LLMs with fine-tuning and RL.\n\n\n\n\nWHAT ARE WE LOOKING FOR?\n\n - Previous founding or startup experience\n\n - Experience optimizing ML inference or engineering systems for research teams\n\n - Fluency in Python and LLM development\n\n - Attention to detail and eagerness to learn\n\n - Aptitude and clarity of thought\n\n - Creativity, excellence in engineering, and code velocity\n\n\n\n\nLOGISTICS\n\nWe sponsor H1B, O1, EB1, L1, STEM OPT, and more. We can't guarantee sponsorship for every role, but if we make you an offer we'll make every reasonable effort, with help from our immigration law firm.\n\nWe strongly encourage you to apply even if you don't meet every qualification. The strongest candidates we meet rarely do, so don't exclude yourself prematurely. We're rethinking how humans interact with AI, and doing that well demands diversity of perspective and experience.\n\nWe're committed to a fair and accessible interview process. If you need any accommodations or adjustments, please let us know.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/wispr-flow/9cf022b6-55b1-4fcc-940a-6988bd94b6d3/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please provide an example or evidence of your exceptional ability.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why are you interested in this position?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please provide a 1-2 minute video (janky talking head is great, no editing) on why Wispr Flow is the company you'd like to scale to millions of users and talk briefly about the accomplishment you're most proud of",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently located in the Bay area and willing to work on-site? ",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No, but willing to relocate",
+     "No, only open to remote",
+     "No, but willing to travel 1wk per month to San Francisco"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the US for any employer?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-12T02:55:07Z"
  },
  "output_resume": "builder/older/resumes/wispr-flow--ml-engineer--f8ad9542.docx",
  "output_status": "builder/older/status/wispr-flow--ml-engineer--f8ad9542.json",
  "output_answers": "builder/older/answers/wispr-flow--ml-engineer--f8ad9542.json",
  "output_cover_letter": "builder/older/cover_letters/wispr-flow--ml-engineer--f8ad9542.docx",
  "job_link": "https://jobs.ashbyhq.com/wispr-flow/9cf022b6-55b1-4fcc-940a-6988bd94b6d3",
- "apply_link": "https://jobs.ashbyhq.com/wispr-flow/9cf022b6-55b1-4fcc-940a-6988bd94b6d3",
+ "apply_link": "https://jobs.ashbyhq.com/wispr-flow/9cf022b6-55b1-4fcc-940a-6988bd94b6d3/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Please provide an example or evidence of your exceptional ability.",
+  "[ANSWER, required] Why are you interested in this position?",
+  "[ANSWER, optional] Please provide a 1-2 minute video (janky talking head is great, no editing) on why Wispr Flow is the company you'd like to scale to millions of users and talk briefly about the accomplishment you're most proud of",
+  "[ANSWER, required] Are you currently located in the Bay area and willing to work on-site?  (options: Yes | No, but willing to relocate | No, only open to remote | No, but willing to travel 1wk per month to San Francisco)",
+  "[ANSWER, optional] Are you legally authorized to work in the US for any employer?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Website URL",
+  "[PROFILE, required] Resume"
  ]
 }

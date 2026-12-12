@@ -40,23 +40,145 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "Job Description\n\nWe are looking for Machine Learning Engineers who have built product models from idea to delivery. You are passionate about digging into data, cleaning it, analyzing it, generating ideas, and building models. In this role, you will maintain models in production and build infrastructure to iteratively update them. You will monitor for distribution shifts in the data and adjust models accordingly. You will also be responsible for system architecture, participating in design reviews, and conducting code reviews to ensure best practices.\n\n\n\nYou can expect to work on\n\nAnything and everything. At this early stage, you will find yourself:\n\n - Building targeting models for our Direct Mail Channel\n\n - Building risk models from both existing credit bureau data and Aven customers’ performance data\n\n - Building pricing and product relevance models\n\n - Building models to automate back-office human processing of documents and other tasks\n\n - Weighing in on strategy. Every voice is important to help inform our decisions\n\n - Become an expert in our product space, such that you're able to find new opportunities from data and models\n   \n   \n\nYou should join us if\n\n - You have led large technically complex projects with a lot of moving parts\n\n - You have a lot of experience with a lot of disparate systems\n\n - You have worked on production-grade compilers, operating systems, or large distributed systems\n\n - You can jump into a new environment and hit the ground running without much hand-holding\n\n - You’re fine with us not having answers yet. You want to be part of figuring out the answers\n\n - You thrive in highly collaborative environments and are down to riff with us on anything from company mission to software architecture to user research\n\n - You enjoy diving into the deep end and feel like that’s where the greatest personal growth happens\n\n - You are fearless about learning the details and understanding every single minute detail of an underlying system or process\n\nOur Tech Stack:\n\n - AWS\n\n - PostgreSQL\n\n - Typescript\n\n - Python\n\n - VueJS (web)\n\n - Swift (iOS)\n\n - Kotlin/Java (Android)",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Aven/b1bdc3be-89c6-4645-8e79-8ea528f058da/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Publications",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which university did you attend for undergrad",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "California Institute of Technology (Caltech)",
+     "Carnegie Mellon University (CMU)",
+     "Cornell University",
+     "Dartmouth College",
+     "Duke University",
+     "Georgia Institute of Technology (Georgia Tech / GaTech)",
+     "Harvard University",
+     "Harvey Mudd College",
+     "Indian Institute of Technology, Madras (IIT Madras)",
+     "Lomonosov Moscow State University (MSU)",
+     "Massachusetts Institute of Technology (MIT)",
+     "Moscow Institute of Physics and Technology (MIPT / Phystech)",
+     "National Taiwan University (NTU)",
+     "Northeastern University",
+     "Princeton University",
+     "Purdue University",
+     "Rice University",
+     "Stanford University",
+     "Tongji University",
+     "Tsinghua University",
+     "University of California, Berkeley (UC Berkeley)",
+     "University of Chicago (UChicago)",
+     "University of Illinois at Urbana-Champaign (UIUC)",
+     "University of Massachusetts, Amherst (UMass Amherst)",
+     "University of Michigan, Ann Arbor (UMich Ann Arbor)",
+     "University of Waterloo",
+     "University of Washington, Madison (UW Madison)",
+     "University of Washington, Seattle (UW Seattle)",
+     "University of Pennsylvania (UPenn)",
+     "Yale University",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What is the highest-impact project that you have done?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is the hardest thing you have ever worked on in your life?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What do you think is your single biggest accomplishment to date?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If you were referred, please list the referrer’s name and email.",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-12T02:55:07Z"
  },
  "output_resume": "builder/older/resumes/aven--machine-learning-engineer--517b551e.docx",
  "output_status": "builder/older/status/aven--machine-learning-engineer--517b551e.json",
  "output_answers": "builder/older/answers/aven--machine-learning-engineer--517b551e.json",
  "output_cover_letter": "builder/older/cover_letters/aven--machine-learning-engineer--517b551e.docx",
  "job_link": "https://jobs.ashbyhq.com/Aven/b1bdc3be-89c6-4645-8e79-8ea528f058da",
- "apply_link": "https://jobs.ashbyhq.com/Aven/b1bdc3be-89c6-4645-8e79-8ea528f058da",
+ "apply_link": "https://jobs.ashbyhq.com/Aven/b1bdc3be-89c6-4645-8e79-8ea528f058da/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, optional] Publications",
+  "[ANSWER, required] Which university did you attend for undergrad  (options: California Institute of Technology (Caltech) | Carnegie Mellon University (CMU) | Cornell University | Dartmouth College | Duke University | Georgia Institute of Technology (Georgia Tech / GaTech) | Harvard University | Harvey Mudd College | Indian Institute of Technology, Madras (IIT Madras) | Lomonosov Moscow State University (MSU) | Massachusetts Institute of Technology (MIT) | Moscow Institute of Physics and Technology (MIPT / Phystech) | National Taiwan University (NTU) | Northeastern University | Princeton University | Purdue University | Rice University | Stanford University | Tongji University | Tsinghua University | University of California, Berkeley (UC Berkeley) | University of Chicago (UChicago) | University of Illinois at Urbana-Champaign (UIUC) | University of Massachusetts, Amherst (UMass Amherst) | University of Michigan, Ann Arbor (UMich Ann Arbor) | University of Waterloo | University of Washington, Madison (UW Madison) | University of Washington, Seattle (UW Seattle) | University of Pennsylvania (UPenn) | Yale University | Other)",
+  "[ANSWER, required] What is the highest-impact project that you have done?",
+  "[ANSWER, required] What is the hardest thing you have ever worked on in your life?",
+  "[ANSWER, required] What do you think is your single biggest accomplishment to date?",
+  "[ANSWER, optional] If you were referred, please list the referrer’s name and email.",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] LinkedIn",
+  "[PROFILE, required] Resume"
  ]
 }

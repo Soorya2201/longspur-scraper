@@ -41,23 +41,129 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT US\n\nATG (Autonomous Technologies Group) is an AI lab deploying frontier reasoning systems within financial markets. Autonomous https://becomeautonomous.com is an agentic wealth manager built on this foundation.\n\nFounders: Early GPU cloud (9 figure exit).\n\nInvestors: Led by Garry Tan / YC with participation from one of the most successful quant funds, BoxGroup (Plaid, Ramp, Stripe), and other top-tier angels.\n\n\n\nAbout the Role\n\nYou’ll drive original research at the boundaries of AI, working on new models, algorithms, and architectures for reasoning in complex environments. Your work will shape the scientific agenda of the lab and inform everything we build. You’ll have autonomy to pursue fundamental research and see your ideas deployed in real-world settings.\n\nResponsibilities\n\n - Formulate and explore open questions in deep learning, reinforcement learning, and agent-based AI.\n\n - Develop novel architectures, algorithms, and theoretical insights.\n\n - Collaborate with engineers to implement, experiment, and iterate rapidly.\n\n - Publish, present, and contribute to the broader research community.\n\n - Mentor and support the next generation of technical talent.\n\nRequirements\n\n - Demonstrated track record of impactful AI/ML research (e.g., papers, open-source, or novel deployments).\n\n - Deep expertise in at least one of: LLMs, RL, agent-based systems, generative modeling, theory of intelligence.\n\n - Strong mathematical background (probability, optimization, statistics).\n\n - Proficiency in Python and modern ML frameworks (e.g., PyTorch, JAX).\n\n - Ability to turn theory into robust, practical code.\n\n - Up-to-date on the latest research in LLMs from reading papers, articles, or re-implementing breakthroughs.\n\n - Expertise in leveraging the latest AI tools (Cursor, Claude Code, Codex, etc) to increase productivity & code output while maintaining high code quality, maintainability, and structure.\n\n\n\nWhy Join ATG\n\nWe're building a small, elite team. If you're excited by AI, markets, and building from first principles, we’d love to meet you.\n\n - Work on AI with a massive market opportunity\n\n - Early team of repeat founders backed by top investors\n\n - High agency, talent dense, zero bureaucracy ",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/ATG/8fca08cf-a5ac-4460-86d0-6e1f30351806/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub profile (or equivalent)",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Personal website (if you have one)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "When can you start a new role?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Links to projects or products you built",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What exceptional work have you done?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about a time you shipped something technically ambitious or difficult.",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Attach a coding agent session you're particularly proud of",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Additional Information",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-12-12T02:55:16Z"
  },
  "output_resume": "builder/older/resumes/atg--research-scientist--69d8e7f4.docx",
  "output_status": "builder/older/status/atg--research-scientist--69d8e7f4.json",
  "output_answers": "builder/older/answers/atg--research-scientist--69d8e7f4.json",
  "output_cover_letter": "builder/older/cover_letters/atg--research-scientist--69d8e7f4.docx",
  "job_link": "https://jobs.ashbyhq.com/ATG/8fca08cf-a5ac-4460-86d0-6e1f30351806",
- "apply_link": "https://jobs.ashbyhq.com/ATG/8fca08cf-a5ac-4460-86d0-6e1f30351806",
+ "apply_link": "https://jobs.ashbyhq.com/ATG/8fca08cf-a5ac-4460-86d0-6e1f30351806/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] When can you start a new role?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, optional] Links to projects or products you built",
+  "[ANSWER, required] What exceptional work have you done?",
+  "[ANSWER, optional] Tell us about a time you shipped something technically ambitious or difficult.",
+  "[ANSWER, optional] Attach a coding agent session you're particularly proud of",
+  "[ANSWER, optional] Additional Information",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] GitHub profile (or equivalent)",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Personal website (if you have one)"
  ]
 }

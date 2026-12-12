@@ -31,11 +31,84 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "About Goodfire\n\nGoodfire is an AI interpretability research lab. We build interpretability agents and infrastructure to understand, monitor, and align AI models.\n\nWe believe that AI is the most consequential technology of our time. Yet AI models are trained by trial and error today, with limited understanding of what drives their behavior. Our goal is to advance the research and technology needed to fully understand and align AI so humanity can trust superintelligence.\n\nGoodfire is a public benefit corporation founded by researchers who helped pioneer the field of interpretability at OpenAI and Google DeepMind. We are headquartered in San Francisco and have raised over $200M from leading investors including Lightspeed, Menlo, and B Capital.\n\nAbout the role\n\nWe’re looking for a Research Scientist to join our team and develop new techniques for understanding and steering large AI models. You’ll work closely with a small, mission-driven team of scientists and engineers to conduct novel research, build practical tools, and push the field forward.\n\nWhere you might contribute:\n\n• Interpretability mechanisms – Foundational research on how models represent and process information.\n\n• Moonshots – High-upside bets on novel techniques that could unlock breakthroughs in model understanding.\n\n• Applied research & usability – Translating research into tools for real-world users and enterprise applications.\n\nWe’ll determine your pod placement during the interview process based on your background and interests.\n\nKey responsibilities:\n\n• Conduct original research in interpretability and related fields.\n\n• Prototype techniques to visualize and manipulate internal model structures.\n\n• Collaborate with engineering to turn research into production-ready tools.\n\n• Share your work through publications, demos, and open-source contributions.\n\n• Help define and evolve our research direction.\n\nWhat you’ll bring\n\nRequired experience\n\n• PhD or equivalent experience in ML, computer science, or a quantitative science.\n\n• Deep familiarity with large models and a passion for understanding how they work.\n\n• Fluency in Python and ML frameworks such as PyTorch.\n\n• Strong writing and communication skills for explaining complex ideas.\n\n• Drive to move quickly and take ownership.\n\nPreferred qualifications\n\n• Experience leading research or contributing to open-source codebases.\n\n• Familiarity with interpretability, alignment, or safe model development.\n\n• Experience in startup or fast-paced lab environments.\n\nOur values\n\nGoodfire is looking for individuals who embody our values and share our deep commitment to making interpretability accessible. We are building a team first and foremost.\n\nPut mission and team first\n\nAll we do is in service of our mission. We trust each other, deeply care about the success of the organization, and choose to put our team above ourselves.\n\nImprove constantly\n\nWe are constantly looking to improve every piece of the business. We proactively critique ourselves and others in a kind and thoughtful way that translates to practical improvements in the organization. We are pragmatic and consistently implement the obvious fixes that work.\n\nTake ownership and initiative\n\nThere are no bystanders here. We proactively identify problems and take full responsibility over getting a strong result. We are self-driven, own our mistakes, and feel deep responsibility over what we’re building.\n\nAction today\n\nWe have a small amount of time to do something incredibly hard and meaningful. The pace and intensity of the organization is high. If we can take action today or tomorrow, we will choose to do it today.\n\nWhere we work\n\nWe are hiring for this position in our San Francisco HQ. We are in person 5 days a week, with one company-wide remote week per month.\n\nWhat we offer\n\nThis role offers market competitive salary, equity, and competitive benefits.\n\nThe expected salary range for this position is $200,000 - $400,000 USD\n\nMost importantly, you'll have the opportunity to join a vital mission at an important point in its trajectory — we are developing groundbreaking technology with a world-class team on the critical path to ensuring a safe and beneficial future for humanity. If you want to do your life’s work with us, even if you believe you do not meet every single requirement, apply now.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/goodfire/jobs/4746990008",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work at Goodfire?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-12T02:55:16Z"
  },
  "output_resume": "builder/older/resumes/goodfire--member-of-technical-staff-scientist--d0bed12b.docx",
  "output_status": "builder/older/status/goodfire--member-of-technical-staff-scientist--d0bed12b.json",
@@ -46,8 +119,17 @@
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Why do you want to work at Goodfire?",
+  "[ANSWER, required] How did you hear about us?",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website"
  ]
 }
