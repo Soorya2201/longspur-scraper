@@ -99,16 +99,6 @@
     "kind": "profile"
    },
    {
-    "label": "Clearance Eligibility",
-    "required": true,
-    "type": "multi_value_single_select",
-    "options": [
-     "Yes",
-     "No"
-    ],
-    "kind": "custom"
-   },
-   {
     "label": "Active Security Clearance(s)",
     "required": true,
     "type": "multi_value_multi_select",
@@ -210,6 +200,36 @@
     "kind": "custom"
    },
    {
+    "label": "Citizenship Status",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes, I am currently a US Citizen",
+     "No, I am not a US Citizen"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Clearance Eligibility",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "This job requires a US Q security clearance—a minimum requirement of which is to be a US Citizen. Can you confirm that you are currently a US Citizen?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes, I am currently a US Citizen",
+     "No, I am not a US Citizen"
+    ],
+    "kind": "custom"
+   },
+   {
     "label": "This job requires access to export-controlled information, a condition of which, absent certain exceptions, is US person status. Please confirm whether you are a (1) US Citizen, (2) Lawful Permanent Resident, or (3) Qualifying Asylee.",
     "required": true,
     "type": "multi_value_single_select",
@@ -281,8 +301,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 13,
-  "fetched_at": "2026-12-05T12:29:36Z"
+  "custom_question_count": 15,
+  "fetched_at": "2026-12-12T14:13:02Z"
  },
  "output_resume": "builder/older/resumes/general-matter--summer-2027-internship-information-security-engine--717846f1.docx",
  "output_status": "builder/older/status/general-matter--summer-2027-internship-information-security-engine--717846f1.json",
@@ -296,7 +316,6 @@
  "cover_letter_reason": "mid company (146 open roles on its careers board)",
  "application_questions": [
   "[ANSWER, optional] Cover Letter",
-  "[ANSWER, required] Clearance Eligibility  (options: Yes | No)",
   "[ANSWER, required] Active Security Clearance(s)  (options: Top Secret SCI with Polygraph | Top Secret SCI/SAP | Top Secret | DOE Level Q | Secret | Expired Clearance | Never held a clearance | Do not wish to disclose)",
   "[ANSWER, required] Are you legally authorized to work in the United States?  (options: I am authorized to work in the United States for any employer | I am authorized to work in the United States for my present employer only | I require sponsorship to work in the United States | I am not authorized to work in the United States | My status to work in the United States in unknown)",
   "[ANSWER, required] Do you have, or are you currently pursuing, a college degree?  (options: Yes | No)",
@@ -307,6 +326,9 @@
   "[ANSWER, required] Confirm that you will be able to commute to and from our HQ in the South Bay Area of Los Angeles through your full internship duration.  (options: Yes | No)",
   "[ANSWER, optional] Please use this space if you would like to clarify any answers above",
   "[ANSWER, required] Tell us about your proudest accomplishment",
+  "[ANSWER, required] Citizenship Status  (options: Yes, I am currently a US Citizen | No, I am not a US Citizen)",
+  "[ANSWER, required] Clearance Eligibility  (options: Yes | No)",
+  "[ANSWER, required] This job requires a US Q security clearance—a minimum requirement of which is to be a US Citizen. Can you confirm that you are currently a US Citizen?  (options: Yes, I am currently a US Citizen | No, I am not a US Citizen)",
   "[ANSWER, required] This job requires access to export-controlled information, a condition of which, absent certain exceptions, is US person status. Please confirm whether you are a (1) US Citizen, (2) Lawful Permanent Resident, or (3) Qualifying Asylee.  (options: US Citizen | Lawful Permanent Resident | Qualifying Asylee)",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
