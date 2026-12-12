@@ -109,11 +109,30 @@
     "type": "input_text",
     "options": [],
     "kind": "custom"
+   },
+   {
+    "label": "I have read and understood Da Vinci's Privacy Statement below.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "I consent to Da Vinci retaining my personal data after the recruitment process has ended so that Da Vinci may contact me about future job opportunities. I understand that I can withdraw my consent at any time.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 3,
-  "fetched_at": "2026-12-05T13:57:44Z"
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-12T17:58:18Z"
  },
  "output_resume": "builder/older/resumes/da-vinci--quant-graduate--be230ce1.docx",
  "output_status": "builder/older/status/da-vinci--quant-graduate--be230ce1.json",
@@ -129,6 +148,8 @@
   "[ANSWER, required] Source  (options: Search Engine | LinkedIn | Instagram | University Career Page | Study Association | Event | Friends/family | Other)",
   "[ANSWER, required] Do you require US visa sponsorship?  (options: Yes | No)",
   "[ANSWER, optional] If yes, please specify your citizenship (leave blank if not applicable).",
+  "[ANSWER, required] I have read and understood Da Vinci's Privacy Statement below.  (options: Yes)",
+  "[ANSWER, required] I consent to Da Vinci retaining my personal data after the recruitment process has ended so that Da Vinci may contact me about future job opportunities. I understand that I can withdraw my consent at any time.  (options: Yes | No)",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Email",

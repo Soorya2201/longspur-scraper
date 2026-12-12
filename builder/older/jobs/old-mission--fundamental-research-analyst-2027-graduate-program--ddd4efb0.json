@@ -93,6 +93,13 @@
     "kind": "custom"
    },
    {
+    "label": "SAT/ACT Score",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "Are you currently eligible to work in the United States of America?",
     "required": true,
     "type": "Boolean",
@@ -115,15 +122,15 @@
    },
    {
     "label": "LinkedIn Profile",
-    "required": false,
+    "required": true,
     "type": "Url",
     "options": [],
     "kind": "profile"
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 8,
-  "fetched_at": "2026-12-05T16:01:22Z"
+  "custom_question_count": 9,
+  "fetched_at": "2026-12-12T17:59:20Z"
  },
  "output_resume": "builder/older/resumes/old-mission--fundamental-research-analyst-2027-graduate-program--ddd4efb0.docx",
  "output_status": "builder/older/status/old-mission--fundamental-research-analyst-2027-graduate-program--ddd4efb0.json",
@@ -141,6 +148,7 @@
   "[ANSWER, optional] Cover Letter",
   "[ANSWER, required] Education History",
   "[ANSWER, required] Current Grade Point Average",
+  "[ANSWER, required] SAT/ACT Score",
   "[ANSWER, required] Are you currently eligible to work in the United States of America?",
   "[ANSWER, required] Do you now or in the future require visa sponsorship/work authorization to continue working in the United States?",
   "[ANSWER, optional] Please provide visa status and expiration (if applicable)",
@@ -148,6 +156,6 @@
   "[PROFILE, required] Resume",
   "[PROFILE, required] Phone Number",
   "[PROFILE, required] Location",
-  "[PROFILE, optional] LinkedIn Profile"
+  "[PROFILE, required] LinkedIn Profile"
  ]
 }

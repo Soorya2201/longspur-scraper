@@ -105,6 +105,16 @@
     "kind": "profile"
    },
    {
+    "label": "By selecting YES, I consent to receive recruiting SMS messages from Vercel at the phone number provided above.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
     "label": "Longitude",
     "required": true,
     "type": "location",
@@ -127,8 +137,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 1,
-  "fetched_at": "2026-12-05T13:57:42Z"
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-12T17:58:16Z"
  },
  "output_resume": "builder/2026-09-16/resumes/vercel--software-engineer-platform--cc466805.docx",
  "output_status": "builder/2026-09-16/status/vercel--software-engineer-platform--cc466805.json",
@@ -142,6 +152,7 @@
  "cover_letter_reason": "mid company (77 open roles on its careers board)",
  "application_questions": [
   "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] By selecting YES, I consent to receive recruiting SMS messages from Vercel at the phone number provided above.  (options: Yes | No)",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, optional] Preferred First Name",

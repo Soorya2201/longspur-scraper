@@ -36,166 +36,14 @@
  "first_seen": "2026-10-05T20:51:52Z",
  "job_description": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today, SpaceX is actively developing the technologies to make this possible, with the ultimate goal of making life multiplanetary and expanding consciousness to the stars.\n\nSpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.\n\nSOFTWARE ENGINEER, EVALUATION INFRASTRUCTURE\n\nThe RL infrastructure team is looking for an engineer to help develop our evaluation infrastructure.\n\nRESPONSIBILITIES:\n\n• Build highly reliable, efficient, and easy to use infrastructure that runs all our evaluations at scale\n\n• Collaborate closely with modeling & evaluation teams on developing new evals, maintaining evaluation signal quality, and building internal tooling to support training our next-generation of models\n\n• Identify and resolve performance bottlenecks in all layers of the eval infrastructure stack, including inference, capacity fleet management, asynchronous eval orchestration, and more\n\nBASIC QUALIFICATIONS:\n\n• Experience writing production-quality code in Python, PyTorch, JAX, Rust, or C++\n\nPREFERRED SKILLS AND EXPERIENCE:\n\n• Experience in building, debugging, and optimizing efficiency of large-scale distributed systems\n\n• Willingness to dive deep and solve hard problems at all levels of the stack\n\n• Experience in LLM inference\n\n• Experience in GPU compute management, workload scheduling, and dynamic resource optimization\n\n• Experience in developing interfaces for comparing models and evals\n\nCOMPENSATION AND BENEFITS:\n\n$180,000 - $440,000 USD\n\nBase salary is just one part of our total rewards package at SpaceXSI, which also includes equity, comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short & long-term disability insurance, life insurance, and various other discounts and perks.\n\nSpaceXSI is an equal opportunity employer. For details on data processing, view our Recruitment Privacy Notice.",
  "application": {
-  "status": "ok",
+  "status": "error",
   "source": "greenhouse",
   "apply_url": "https://job-boards.greenhouse.io/xai/jobs/5252714007",
-  "questions": [
-   {
-    "label": "First Name",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Last Name",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Email",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Phone",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Resume/CV",
-    "required": true,
-    "type": "input_file/textarea",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Full Legal Name",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "Full Legal Name in Native Language (e.g. Chinese Characters, Cyrillic, Farsi etc)",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "Website",
-    "required": false,
-    "type": "input_text",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "LinkedIn Profile",
-    "required": false,
-    "type": "input_text",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Google Scholar",
-    "required": false,
-    "type": "input_text",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "GitHub Profile",
-    "required": false,
-    "type": "input_text",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "X Profile",
-    "required": false,
-    "type": "input_text",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "Your Location",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "If working in the US, will you now, or in the future, require sponsorship for employment visa status (e.g., H-1B visa) to legally work in the US?",
-    "required": true,
-    "type": "multi_value_single_select",
-    "options": [
-     "Yes",
-     "No"
-    ],
-    "kind": "custom"
-   },
-   {
-    "label": "Have you worked with us before?",
-    "required": true,
-    "type": "multi_value_single_select",
-    "options": [
-     "I have never worked for SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter",
-     "I am a current or former SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter Intern",
-     "I am a current SpaceX employee",
-     "I am a current SpaceXAI employee",
-     "I am a current SpaceXSI employee",
-     "I am a former SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter employee",
-     "I am currently working or have worked at a SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter facility for another employer (i.e. contracted by a third-party employer)"
-    ],
-    "kind": "custom"
-   },
-   {
-    "label": "What exceptional work have you done?",
-    "required": true,
-    "type": "textarea",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "What makes you the ideal candidate for this position?",
-    "required": false,
-    "type": "textarea",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "How did you hear about us?",
-    "required": true,
-    "type": "multi_value_single_select",
-    "options": [
-     "Company careers page / website",
-     "LinkedIn",
-     "Indeed",
-     "Glassdoor",
-     "Google search (or other search engine)",
-     "Employee referral",
-     "Friend, family, or personal network",
-     "Recruiter or staffing agency",
-     "X (Twitter)",
-     "Other social media",
-     "University / school (career services, professor, Handshake, etc.)",
-     "Job fair, conference, or event",
-     "Previously employed with the company",
-     "Other"
-    ],
-    "kind": "custom"
-   }
-  ],
-  "cover_letter": "not_asked",
-  "custom_question_count": 10,
-  "fetched_at": "2026-11-28T12:01:01Z"
+  "cover_letter": "unknown",
+  "questions": [],
+  "note": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs/5252714007?questions=true",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-12T17:58:00Z"
  },
  "output_resume": "builder/2026-09-30/resumes/xai-spacex-ai--software-engineer-evaluation-infrastructure--3190f87b.docx",
  "output_status": "builder/2026-09-30/status/xai-spacex-ai--software-engineer-evaluation-infrastructure--3190f87b.json",
@@ -206,25 +54,8 @@
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
  "application_questions": [
-  "[ANSWER, required] Full Legal Name",
-  "[ANSWER, required] Full Legal Name in Native Language (e.g. Chinese Characters, Cyrillic, Farsi etc)",
-  "[ANSWER, optional] Google Scholar",
-  "[ANSWER, optional] X Profile",
-  "[ANSWER, required] Your Location",
-  "[ANSWER, required] If working in the US, will you now, or in the future, require sponsorship for employment visa status (e.g., H-1B visa) to legally work in the US?  (options: Yes | No)",
-  "[ANSWER, required] Have you worked with us before?  (options: I have never worked for SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter | I am a current or former SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter Intern | I am a current SpaceX employee | I am a current SpaceXAI employee | I am a current SpaceXSI employee | I am a former SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter employee | I am currently working or have worked at a SpaceXSI, SpaceX, SpaceXAI, xAI, X, or Twitter facility for another employer (i.e. contracted by a third-party employer))",
-  "[ANSWER, required] What exceptional work have you done?",
-  "[ANSWER, optional] What makes you the ideal candidate for this position?",
-  "[ANSWER, required] How did you hear about us?  (options: Company careers page / website | LinkedIn | Indeed | Glassdoor | Google search (or other search engine) | Employee referral | Friend, family, or personal network | Recruiter or staffing agency | X (Twitter) | Other social media | University / school (career services, professor, Handshake, etc.) | Job fair, conference, or event | Previously employed with the company | Other)",
-  "[PROFILE, required] First Name",
-  "[PROFILE, required] Last Name",
-  "[PROFILE, required] Email",
-  "[PROFILE, required] Phone",
-  "[PROFILE, required] Resume/CV",
-  "[PROFILE, optional] Website",
-  "[PROFILE, optional] LinkedIn Profile",
-  "[PROFILE, optional] GitHub Profile"
+  "Application form not available here (HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs/5252714007?questions=true). Open apply_link to see the questions."
  ]
 }

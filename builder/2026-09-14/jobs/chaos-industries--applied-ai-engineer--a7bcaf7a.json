@@ -155,6 +155,13 @@
     "kind": "custom"
    },
    {
+    "label": "What is your expected compensation (Base & Total Compensation) range and total compensation range?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "Longitude",
     "required": true,
     "type": "location",
@@ -215,8 +222,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 6,
-  "fetched_at": "2026-12-05T13:57:45Z"
+  "custom_question_count": 7,
+  "fetched_at": "2026-12-12T17:58:18Z"
  },
  "output_resume": "builder/2026-09-14/resumes/chaos-industries--applied-ai-engineer--a7bcaf7a.docx",
  "output_status": "builder/2026-09-14/status/chaos-industries--applied-ai-engineer--a7bcaf7a.json",
@@ -235,6 +242,7 @@
   "[ANSWER, required] Are you a U.S. Person (i.e. a U.S. Citizen, a lawful permanent resident of the U.S., or a protected individual as defined by 8 U.S.C. 1324b(a)(3))  who can obtain and maintain a Security Clearance?  (options: Yes | No)",
   "[ANSWER, required] Do you presently hold an active U.S. security clearance, or are you eligible to obtain and maintain a U.S. security clearance?  (options: Yes, I hold an active U.S. security clearance | Yes, I am eligible for a U.S. security Clearance | No)",
   "[ANSWER, required] Are you any of the following “protected individual(s)” as defined in the Immigration and Naturalization Act, 8 U.S.C. 1324b(a)(3)?  (options: A United States citizen or national | A person lawfully admitted for permanent residence of the United States (i.e., \"Green Card\" holder) | A person admitted as a refugee to the United States under 8 U.S.C. 1157 | A person admitted as an asylee to the United States under 8 U.S.C 1158 | None of the above)",
+  "[ANSWER, required] What is your expected compensation (Base & Total Compensation) range and total compensation range?",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Email",
