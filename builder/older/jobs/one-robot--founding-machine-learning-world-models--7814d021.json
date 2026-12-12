@@ -1,0 +1,176 @@
+{
+ "job_id": "one-robot--founding-machine-learning-world-models--7814d021",
+ "date_folder": "older",
+ "key": "ashby:084b67a9-db33-433b-bd81-e131a359b0a7",
+ "company": "One Robot",
+ "title": "Founding Machine Learning - World Models",
+ "url": "https://jobs.ashbyhq.com/onerobot/084b67a9-db33-433b-bd81-e131a359b0a7",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 69,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "cuda",
+  "debugging",
+  "gpu",
+  "machine learning",
+  "python",
+  "pytorch"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "$150K – $275K",
+ "posted_at": "2026-08-05T15:25:26Z",
+ "first_seen": "2026-12-12T11:40:35Z",
+ "job_description": "We build world models that simulate manipulation scenes faithfully enough to validate, and one day, train policies without touching a robot. You'll develop generative models that make this work, with the controllability and physical fidelity to match real-robot behavior.\n\nWhat you'll do:\n\n - Train video and dynamics models: Develop world models with action conditioning for manipulation policies.\n\n - Push long-horizon coherence: Develop architectures and training methods that extend rollout quality on hard physical tasks.\n\n - Own training infrastructure: Run multi-GPU clusters, write custom CUDA, debug at scale.\n\n - Build the world-model data engine: Design, implement, and improve a data engine that allows the world model to compound learning across customers and manipulation tasks.\n\nRequirements:\n\n - Very strong coding in Python and PyTorch (or similar).\n\n - Video generation experience: Deep experience training image or video generation models end-to-end.\n\n - Large-scale training: Track record operating training runs at cluster scale.\n\n - 3D vision: Working knowledge of multi-view geometry, scene reconstruction, and physical priors.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/onerobot/084b67a9-db33-433b-bd81-e131a359b0a7/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub URL (if relevant to role)",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you legally authorized to work in [Country]? (Yes/No)",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No "
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship? (Yes/No)",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about the hardest technical problem you worked on for a long time. What made it hard, what did you try, what worked, and what were the results?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about a time you taught yourself something difficult. What did you learn, why was it hard, how did you learn it, and how did you use it?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Convince us you’re gritty. Use a specific example.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why are you interested in this role? We prefer authentic answers over polished but generic ones.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If you have an open-source contribution, publication, writeup, demo, or project you’re proud of, feel free to share it here. If it was group work, tell us what you personally did.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-12-12T11:42:00Z"
+ },
+ "output_resume": "builder/older/resumes/one-robot--founding-machine-learning-world-models--7814d021.docx",
+ "output_status": "builder/older/status/one-robot--founding-machine-learning-world-models--7814d021.json",
+ "output_answers": "builder/older/answers/one-robot--founding-machine-learning-world-models--7814d021.json",
+ "output_cover_letter": "builder/older/cover_letters/one-robot--founding-machine-learning-world-models--7814d021.docx",
+ "job_link": "https://jobs.ashbyhq.com/onerobot/084b67a9-db33-433b-bd81-e131a359b0a7",
+ "apply_link": "https://jobs.ashbyhq.com/onerobot/084b67a9-db33-433b-bd81-e131a359b0a7/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you legally authorized to work in [Country]? (Yes/No)  (options: Yes | No )",
+  "[ANSWER, required] Will you now or in the future require visa sponsorship? (Yes/No)  (options: Yes | No)",
+  "[ANSWER, required] Tell us about the hardest technical problem you worked on for a long time. What made it hard, what did you try, what worked, and what were the results?",
+  "[ANSWER, required] Tell us about a time you taught yourself something difficult. What did you learn, why was it hard, how did you learn it, and how did you use it?",
+  "[ANSWER, required] Convince us you’re gritty. Use a specific example.",
+  "[ANSWER, required] Why are you interested in this role? We prefer authentic answers over polished but generic ones.",
+  "[ANSWER, required] If you have an open-source contribution, publication, writeup, demo, or project you’re proud of, feel free to share it here. If it was group work, tell us what you personally did.",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Phone",
+  "[PROFILE, optional] LinkedIn URL",
+  "[PROFILE, optional] GitHub URL (if relevant to role)"
+ ]
+}

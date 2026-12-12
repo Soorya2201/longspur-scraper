@@ -1,0 +1,388 @@
+{
+ "job_id": "tenstorrent-university--hardware-intern-architecture-ai-hw-soc-usa--048a8199",
+ "date_folder": "older",
+ "key": "greenhouse:5256691007",
+ "company": "Tenstorrent University",
+ "title": "Hardware Intern - Architecture, AI HW & SoC (USA)",
+ "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256691007",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 67,
+ "priority_company": false,
+ "locations": [
+  "Austin, Texas, United States; Boston, Massachusetts, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "c",
+  "c++",
+  "compilers",
+  "networking",
+  "python"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-07T07:17:15Z",
+ "first_seen": "2026-12-12T11:40:35Z",
+ "job_description": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and semiconductors. Our diverse team of technologists have developed a high performance RISC-V CPU from scratch, and share a passion for AI and a deep desire to build the best AI platform possible. We value collaboration, curiosity, and a commitment to solving hard problems. We are growing our team and looking for contributors of all seniorities.\n\nOverview: Before a single transistor gets placed, someone has to decide what the chip should actually be and ensure it functions to specs. This team makes those calls including System on a Chip (SoC) -level architecture, fabric/interconnect design, verification and not just core compute.\n\nWhat you might work on: This posting spans multiple teams within Hardware Architecture & AI Hardware and SoC . One application, one recruiter screen - then we match you to the specific team and location that fits best. What each team does:\n\n• Architecture: We define and evaluate the system, CPU, memory, fabric, and chiplet-level decisions that shape future products. We analyze workloads, performance, power, and system requirements, develop architectural models, do tradeoff analyses, and specifications for implementation.\n\n• AI Hardware: We design and develop the core AI accelerator IP, including compute, data movement, and other specialized hardware blocks that enable high-performance AI workloads. We take these IPs from requirements through RTL design, verification, and delivery for SoC integration.\n\n• SOC : Our team is where everything comes together. We design and verify the integration of all subsystems and the final pieces that allow the chip to interact with the outside world; scaleout, memory and on-chip system management and security. We validate cross functional and performance requirements, and ultimately take the design to silicon.\n\nThis role is on-site, based out of Boston, MA or Austin, TX or Fort Collins, CO or Santa Clara, CA.\n\nWho You Are\n\n• Currently pursuing a BS, MS, or PhD in EE, ECE, CE, or CS.\n\n• Coursework or projects in digital design, computer architecture and performance modeling.\n\n• Self-starter who brings sound judgment and practical problem-solving to every project with a solid interest in AI and hardware, along with the ability to take ownership and deliver results.\n\nWhat We Need\n\n• Familiarity with ASIC design concepts, ranging from performance simulations, RTL design / verification, and logic synthesis / timing analysis\n\n• Scripting & programming skills (example: Python, PERL, tcl, C/C++); with experience using AI coding platforms\n\n• [Architecture] Experience with architectural simulators.\n\n• Exposure to RISC-V or other open ISAs is nice to have.\n\n• FPGA design experience is nice to have.\n\nWhat You Will Learn\n\n• Taking designs from specification to RTL to verification, and learning the qualification checks and tools needed to do so.\n\n• How architectural tradeoffs (Architecture: Compute vs. memory vs. interconnect. AI HW/ SOC: Power, Performance & Area) get decided with data, not intuition.\n\n• Best practices for cross-functional collaboration, seeing firsthand how Architecture, RTL, Software, and Physical Design teams stay aligned through implementation.\n\n• Practical methods to integrate AI tools directly into your daily technical workflow.\n\n• [Architecture] Performance modeling methodology used before RTL existed.\n\nUSA Hiring Timelines\n\nThis internship opportunity is available throughout our 3 terms with the following corresponding recruitment cycles:\n\n• Winter Term: Jan–Apr work term, Sept–Dec recruit.\n\n• Summer Term: May–Aug work term, Oct–Apr recruit.\n\n• Fall Term: Sept–Dec work term, Jan–Aug recruit.\n\nPlease note these timelines are for reference only. Actual timelines may vary.\n\nCompensation for all interns at Tenstorrent ranges from $50/hr - $70/hr including base and variable compensation targets. Experience, skills, education, background and location all impact the actual offer made.\n\nTenstorrent offers a highly competitive compensation package and benefits, and we are an equal opportunity employer.\n\nThis offer of employment is contingent upon the applicant being eligible to access U.S. export-controlled technology. Due to U.S. export laws, including those codified in the U.S. Export Administration Regulations (EAR), the Company is required to ensure compliance with these laws when transferring technology to nationals of certain countries (such as EAR Country Groups D:1, E1, and E2). These requirements apply to persons located in the U.S. and all countries outside the U.S. As the position offered will have direct and/or indirect access to information, systems, or technologies subject to these laws, the offer may be contingent upon your citizenship/permanent residency status or ability to obtain prior license approval from the U.S. Commerce Department or applicable federal agency. If employment is not possible due to U.S. export laws, any offer of employment will be rescinded.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256691007",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current level of education pursuing",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "High School",
+     "Associate's Degree",
+     "Bachelor's Degree",
+     "Master's Degree",
+     "Master of Business Administration (M.B.A.)",
+     "Juris Doctor (J.D.)",
+     "Doctor of Philosophy (Ph.D.)",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website or Github",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "What is your current cumulative GPA or overall academic score?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please upload a copy of your unofficial transcript.",
+    "required": true,
+    "type": "input_file",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When do you expect to graduate from your studies?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "2025 & before",
+     "2026",
+     "2027",
+     "2028",
+     "2029",
+     "2030",
+     "2031",
+     "2032",
+     "2033",
+     "2034",
+     "2035",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What internship terms(s) are you able to work 40 hours/week in office for? Please check all that apply.",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "Winter/Spring",
+     "Summer",
+     "Fall"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What length of internship are you available for?",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "3 Months",
+     "6 Months",
+     "9 Months",
+     "12 Months",
+     "16 Months"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Depending on the needs of the role, we may have openings in multiple locations. Please choose which locations you are open to working in/relocating to. (Select all that apply)",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "Austin, TX",
+     "Santa Clara, CA",
+     "Boston, MA",
+     "Fort Collins, CO",
+     "Toronto, Canada",
+     "Remote Only"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing and able to work in the office 5 days a week?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your earliest available start date?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "October 2026",
+     "November 2026",
+     "December 2026",
+     "January 2027",
+     "February 2027",
+     "March 2027",
+     "April 2027",
+     "May 2027",
+     "June 2027",
+     "July 2027",
+     "August 2027",
+     "September 2027",
+     "October 2027",
+     "November 2027",
+     "December 2027"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about the role?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Company Event (Career Fair, Tech Talk, Info Session, Guest Lecture)",
+     "University Career Portal (e.g., Handshake)",
+     "Company Website / Careers Page",
+     "LinkedIn",
+     "Social Media",
+     "Company Recruiter Outreach",
+     "Friend / Peer / Word of Mouth",
+     "Student Organization / Club",
+     "Professor / Faculty",
+     "Alumni / Former Intern",
+     "Guest Lecture",
+     "Tech Forum (Github, Discord)",
+     "Other (please specify)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you selected \"Other,\" please specify how you heard about us",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "In compliance with federal and state laws, all persons hired will be required to verify identity and eligibility to work in the United States and to complete the required employment eligibility verification form upon hire. Are you authorized to work lawfully in the United States for Tenstorrent?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Work authorization under university programs (such as CPT) is granted solely by academic institutions. If applicable to your situation, candidates are responsible for verifying with their university’s Designated School Official (DSO) that this position and schedule align with their degree requirements prior to interviews.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "I have read and understand the Export Control statement included in the job description above.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "List down your top 2 teams of preference:",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Architecture: We define and evaluate the system, CPU, memory, fabric, and chiplet-level decisions that shape future products. We analyze workloads, performance, power, and system requirements, develop architectural models, do tradeoff analyses, and specifications for implementation.",
+     "AI Hardware: We design and develop the core AI accelerator IP, including compute, data movement, and other specialized hardware blocks that enable high-performance AI workloads. We take these IPs from requirements through RTL design, verification, and delivery for SoC integration.",
+     "SOC : Our team is where everything comes together. We design and verify the integration of all subsystems and the final pieces that allow the chip to interact with the outside world; scaleout, memory and on-chip system management and security. We validate cross functional and performance requirements, and ultimately take the design to silicon."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 16,
+  "fetched_at": "2026-12-12T11:41:54Z"
+ },
+ "output_resume": "builder/older/resumes/tenstorrent-university--hardware-intern-architecture-ai-hw-soc-usa--048a8199.docx",
+ "output_status": "builder/older/status/tenstorrent-university--hardware-intern-architecture-ai-hw-soc-usa--048a8199.json",
+ "output_answers": "builder/older/answers/tenstorrent-university--hardware-intern-architecture-ai-hw-soc-usa--048a8199.json",
+ "output_cover_letter": "builder/older/cover_letters/tenstorrent-university--hardware-intern-architecture-ai-hw-soc-usa--048a8199.docx",
+ "job_link": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256691007",
+ "apply_link": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256691007",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Current level of education pursuing  (options: High School | Associate's Degree | Bachelor's Degree | Master's Degree | Master of Business Administration (M.B.A.) | Juris Doctor (J.D.) | Doctor of Philosophy (Ph.D.) | Other)",
+  "[ANSWER, required] What is your current cumulative GPA or overall academic score?",
+  "[ANSWER, required] Please upload a copy of your unofficial transcript.",
+  "[ANSWER, required] When do you expect to graduate from your studies?  (options: 2025 & before | 2026 | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 | 2033 | 2034 | 2035 | Other)",
+  "[ANSWER, required] What internship terms(s) are you able to work 40 hours/week in office for? Please check all that apply.  (options: Winter/Spring | Summer | Fall)",
+  "[ANSWER, required] What length of internship are you available for?  (options: 3 Months | 6 Months | 9 Months | 12 Months | 16 Months)",
+  "[ANSWER, required] Depending on the needs of the role, we may have openings in multiple locations. Please choose which locations you are open to working in/relocating to. (Select all that apply)  (options: Austin, TX | Santa Clara, CA | Boston, MA | Fort Collins, CO | Toronto, Canada | Remote Only)",
+  "[ANSWER, required] Are you willing and able to work in the office 5 days a week?  (options: Yes | No)",
+  "[ANSWER, required] What is your earliest available start date?  (options: October 2026 | November 2026 | December 2026 | January 2027 | February 2027 | March 2027 | April 2027 | May 2027 | June 2027 | July 2027 | August 2027 | September 2027 | October 2027 | November 2027 | December 2027)",
+  "[ANSWER, required] How did you hear about the role?  (options: Company Event (Career Fair, Tech Talk, Info Session, Guest Lecture) | University Career Portal (e.g., Handshake) | Company Website / Careers Page | LinkedIn | Social Media | Company Recruiter Outreach | Friend / Peer / Word of Mouth | Student Organization / Club | Professor / Faculty | Alumni / Former Intern | Guest Lecture | Tech Forum (Github, Discord) | Other (please specify))",
+  "[ANSWER, optional] If you selected \"Other,\" please specify how you heard about us",
+  "[ANSWER, required] In compliance with federal and state laws, all persons hired will be required to verify identity and eligibility to work in the United States and to complete the required employment eligibility verification form upon hire. Are you authorized to work lawfully in the United States for Tenstorrent?  (options: Yes | No)",
+  "[ANSWER, required] Work authorization under university programs (such as CPT) is granted solely by academic institutions. If applicable to your situation, candidates are responsible for verifying with their university’s Designated School Official (DSO) that this position and schedule align with their degree requirements prior to interviews.  (options: Yes | No)",
+  "[ANSWER, required] I have read and understand the Export Control statement included in the job description above.  (options: Yes | No)",
+  "[ANSWER, optional] List down your top 2 teams of preference:  (options: Architecture: We define and evaluate the system, CPU, memory, fabric, and chiplet-level decisions that shape future products. We analyze workloads, performance, power, and system requirements, develop architectural models, do tradeoff analyses, and specifications for implementation. | AI Hardware: We design and develop the core AI accelerator IP, including compute, data movement, and other specialized hardware blocks that enable high-performance AI workloads. We take these IPs from requirements through RTL design, verification, and delivery for SoC integration. | SOC : Our team is where everything comes together. We design and verify the integration of all subsystems and the final pieces that allow the chip to interact with the outside world; scaleout, memory and on-chip system management and security. We validate cross functional and performance requirements, and ultimately take the design to silicon.)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, optional] Website or Github",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

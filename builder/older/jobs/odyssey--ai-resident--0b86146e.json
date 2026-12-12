@@ -1,0 +1,134 @@
+{
+ "job_id": "odyssey--ai-resident--0b86146e",
+ "date_folder": "older",
+ "key": "ashby:1af903b4-3cab-4d3b-8d8b-ce918fdf6a3d",
+ "company": "Odyssey",
+ "title": "AI Resident",
+ "url": "https://jobs.ashbyhq.com/odysseyml/1af903b4-3cab-4d3b-8d8b-ce918fdf6a3d",
+ "job_status": "open",
+ "section": "masters",
+ "match_score": 90,
+ "priority_company": false,
+ "locations": [
+  "Palo Alto",
+  "Palo Alto, California",
+  "Zurich",
+  "London"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "a/b testing",
+  "agents",
+  "debugging",
+  "embedded",
+  "machine learning",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-07-17T16:17:09Z",
+ "first_seen": "2026-12-12T11:40:35Z",
+ "job_description": "WHO WE ARE\n\nOdyssey is an AI lab pioneering world models: causal, multimodal systems that learn to simulate and interact with the world. This foundational technology promises to revolutionize robotics, autonomous driving, science, healthcare, education, gaming, defense, energy, and beyond.\n\nOdyssey’s founders previously pioneered the most complex application of physical AI: self-driving cars. They’ve now brought together a world-class research team from DeepMind, Tesla, Waymo, Meta, Apple, and Wayve, who have made significant contributions to language models (DeepMind Gemini), video models (DeepMind Veo), world models (Wayve GAIA), and autonomous systems (Tesla FSD).\n\nOdyssey has raised significant venture capital from GV, Amazon, AMD, EQT, NVIDIA, Natural Capital, In-Q-Tel, Elad Gil, Jeff Dean, Guillermo Rauch, Garry Tan, Kyle Vogt, and researchers from OpenAI, DeepMind, MSL, Recursive, and Thinking Machines.\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\nThe AI Residency is built for someone who's likely post-MS or equivalent, with real evidence they can do serious ML work, but who isn't yet operating at the level of independent, publication-driving science. You may not have direct experience in world models, generative video, multimodal learning, robotics, or multi-agent systems specifically, what matters more is that you're sharp, relentless, and capable of building that expertise fast, embedded alongside people who already have it. Residents who excel over the course of the program are extended full-time offers to join Odyssey permanently.\n\n\n\n\nWHAT YOU'LL DO\n\n - Work embedded within one of our research pods on a live project, whether that's world simulation, multimodal generation, robotics, or multi-agent systems\n\n - Take on real, scoped pieces of our roadmap under the guidance of senior researchers and engineers, not isolated side projects\n\n - Run experiments, build and debug training and evaluation pipelines, and iterate quickly on ideas with real compute behind them\n\n - Contribute to the models we ship, and see your work show up in systems used by real people\n\n - Learn the full loop of frontier research: hypothesis, implementation, experimentation, and honest evaluation of what worked and what didn't\n\n\n\n\nWHO YOU ARE\n\n - Post-MS or equivalent experience, with some demonstrated evidence of ML research ability (coursework, a thesis, prior internships, competitive results, open-source contributions, or similar)\n\n - Strong fundamentals in machine learning and software engineering, and genuinely fast at picking up new subfields\n\n - Not necessarily experienced yet in world models, generative video, multimodal learning, robotics, or multi-agent systems, but hungry to build that expertise on the job\n\n - Comfortable with ambiguity and a fast-moving, high-ownership environment; you don't need everything specified for you to make progress\n\n - Able to work in person at one of our offices in Palo Alto, London, or Zurich for the duration of the residency\n\n - Genuinely motivated by Odyssey's mission: discovering the GPT-3 moment for world models\n\n\n\n\nTHE PROCESS\n\nAs part of your application, please submit a short research proposal for a project you’d like to pursue. This should be at most a page and it is intended to help scope projects. Projects will be refined with successful applicants and the Odyssey research team.\n\nOur staff is expected to be in office at least three times a week. A lot of our progress comes from working through problems together, and we want you in the room for that.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/odysseyml/1af903b4-3cab-4d3b-8d8b-ce918fdf6a3d/application",
+  "questions": [
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Your  current location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Which office location are you applying for?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Palo Alto, CA",
+     "London, United Kingdom",
+     "Zurich, Switzerland"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "This position has an expectation of a minimum 3 days per week in the office. Are you able to accommodate the in-office requirements associated with this role and location?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please upload the project proposal.",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-12T11:41:59Z"
+ },
+ "output_resume": "builder/older/resumes/odyssey--ai-resident--0b86146e.docx",
+ "output_status": "builder/older/status/odyssey--ai-resident--0b86146e.json",
+ "output_answers": "builder/older/answers/odyssey--ai-resident--0b86146e.json",
+ "output_cover_letter": "builder/older/cover_letters/odyssey--ai-resident--0b86146e.docx",
+ "job_link": "https://jobs.ashbyhq.com/odysseyml/1af903b4-3cab-4d3b-8d8b-ce918fdf6a3d",
+ "apply_link": "https://jobs.ashbyhq.com/odysseyml/1af903b4-3cab-4d3b-8d8b-ce918fdf6a3d/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Your  current location",
+  "[ANSWER, required] Which office location are you applying for?  (options: Palo Alto, CA | London, United Kingdom | Zurich, Switzerland)",
+  "[ANSWER, required] This position has an expectation of a minimum 3 days per week in the office. Are you able to accommodate the in-office requirements associated with this role and location?",
+  "[ANSWER, required] Please upload the project proposal.",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, optional] LinkedIn"
+ ]
+}

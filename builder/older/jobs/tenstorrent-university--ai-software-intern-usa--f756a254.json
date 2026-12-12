@@ -1,0 +1,398 @@
+{
+ "job_id": "tenstorrent-university--ai-software-intern-usa--f756a254",
+ "date_folder": "older",
+ "key": "greenhouse:5258901007",
+ "company": "Tenstorrent University",
+ "title": "AI Software Intern (USA)",
+ "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5258901007",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 69,
+ "priority_company": false,
+ "locations": [
+  "Austin, Texas, United States; Santa Clara, California, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "agents",
+  "c",
+  "c++",
+  "compilers",
+  "cuda",
+  "debugging",
+  "distributed systems",
+  "inference optimization",
+  "jax",
+  "llm",
+  "machine learning",
+  "networking"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-07T07:13:47Z",
+ "first_seen": "2026-12-12T11:40:35Z",
+ "job_description": "Tenstorrent is leading the industry on cutting-edge AI technology, revolutionizing performance expectations, ease of use, and cost efficiency. With AI redefining the computing paradigm, solutions must evolve to unify innovations in software models, compilers, platforms, networking, and semiconductors. Our diverse team of technologists have developed a high performance RISC-V CPU from scratch, and share a passion for AI and a deep desire to build the best AI platform possible. We value collaboration, curiosity, and a commitment to solving hard problems. We are growing our team and looking for contributors of all seniorities.\n\nOverview: This is the team that makes \"it runs on Tenstorrent hardware\" actually true for real models, at real scale, and builds the infrastructure that keeps the rest of engineering moving fast.\n\nThis role is on-site based out of Austin, TX or Santa Clara, CA.\n\nWhat you might work on: This posting spans multiple teams within Kernels, Models, Inference, Scaleout & our Runtime teams. One application, one recruiter screen, then we match you to the specific team and location that fits best. Teams include:\n\n• Kernels: Develops high performance kernels on Tenstorrent hardware\n\n• Models: Optimizes ML models (LLMs, vision models, video and image generation, and other architectures) for our hardware\n\n• Inference Server: development and serving-side optimization\n\n• Runtime: Builds the software engine that manages memory, task scheduling, and code execution on hardware while an application is actively running.\n\n• Scale Out: communication and coordination between devices in a distributed AI system.\n\n• Compiler & Infra: Create tools that optimize AI models into high-performance programs on Tenstorrent hardware, covering memory planning, profiling, debug, and emulation.\n\nWho You Are\n\n• Currently pursuing a BS, MS, or PhD in Comp Sci, Comp Eng, Physics/Math or a related field.\n\n• Coursework or projects any of the following: parallel processing, machine learning or distributed systems.\n\n• A high comfort level as an end user of AI and agentic flows.\n\nWhat We Need\n\n• Experience with model quantization, kernel fusion, or other optimization techniques; or low level high performance programming.\n\n• Hands on experience working with Pytorch, experimenting with and deploying models, for inference or training.\n\n• Experience with C/C++ or kernel development in languages like CUDA, or Python and at least one ML framework (PyTorch, TensorFlow, JAX).\n\n• Knowledge of RTL, HDL is nice to have on certain teams.\n\nWhat You Will Learn\n\n• How models get adapted to run well on specialized hardware\n\n• How to write high performance code that can get the most out of the underlying hardware\n\n• Production ML serving infrastructure at scale\n\n• How infrastructure choices affect the velocity of an entire engineering org\n\nUSA Hiring Timelines\n\nThis internship opportunity is available throughout our 3 terms with the following corresponding recruitment cycles:\n\n• Winter Term: Jan–Apr work term, Sept–Dec recruit.\n\n• Summer Term: May–Aug work term, Oct–Apr recruit.\n\n• Fall Term: Sept–Dec work term, Jan–Aug recruit.\n\nPlease note these timelines are for reference only. Actual timelines may vary.\n\nCompensation for all interns at Tenstorrent ranges from $50/hr - $70/hr including base and variable compensation targets. Experience, skills, education, background and location all impact the actual offer made.\n\nTenstorrent offers a highly competitive compensation package and benefits, and we are an equal opportunity employer.\n\nThis offer of employment is contingent upon the applicant being eligible to access U.S. export-controlled technology. Due to U.S. export laws, including those codified in the U.S. Export Administration Regulations (EAR), the Company is required to ensure compliance with these laws when transferring technology to nationals of certain countries (such as EAR Country Groups D:1, E1, and E2). These requirements apply to persons located in the U.S. and all countries outside the U.S. As the position offered will have direct and/or indirect access to information, systems, or technologies subject to these laws, the offer may be contingent upon your citizenship/permanent residency status or ability to obtain prior license approval from the U.S. Commerce Department or applicable federal agency. If employment is not possible due to U.S. export laws, any offer of employment will be rescinded.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5258901007",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current level of education pursuing",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "High School",
+     "Associate's Degree",
+     "Bachelor's Degree",
+     "Master's Degree",
+     "Master of Business Administration (M.B.A.)",
+     "Juris Doctor (J.D.)",
+     "Doctor of Philosophy (Ph.D.)",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website or Github",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "What is your current cumulative GPA or overall academic score?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please upload a copy of your unofficial transcript.",
+    "required": true,
+    "type": "input_file",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When do you expect to graduate from your studies?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "2025 & before",
+     "2026",
+     "2027",
+     "2028",
+     "2029",
+     "2030",
+     "2031",
+     "2032",
+     "2033",
+     "2034",
+     "2035",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What internship terms(s) are you able to work 40 hours/week in office for? Please check all that apply.",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "Winter/Spring",
+     "Summer",
+     "Fall"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What length of internship are you available for?",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "3 Months",
+     "6 Months",
+     "9 Months",
+     "12 Months",
+     "16 Months"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Depending on the needs of the role, we may have openings in multiple locations. Please choose which locations you are open to working in/relocating to. (Select all that apply)",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "Austin, TX",
+     "Santa Clara, CA",
+     "Boston, MA",
+     "Fort Collins, CO",
+     "Toronto, Canada",
+     "Remote Only"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing and able to work in the office 5 days a week?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your earliest available start date?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "October 2026",
+     "November 2026",
+     "December 2026",
+     "January 2027",
+     "February 2027",
+     "March 2027",
+     "April 2027",
+     "May 2027",
+     "June 2027",
+     "July 2027",
+     "August 2027",
+     "September 2027",
+     "October 2027",
+     "November 2027",
+     "December 2027"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about the role?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Company Event (Career Fair, Tech Talk, Info Session, Guest Lecture)",
+     "University Career Portal (e.g., Handshake)",
+     "Company Website / Careers Page",
+     "LinkedIn",
+     "Social Media",
+     "Company Recruiter Outreach",
+     "Friend / Peer / Word of Mouth",
+     "Student Organization / Club",
+     "Professor / Faculty",
+     "Alumni / Former Intern",
+     "Guest Lecture",
+     "Tech Forum (Github, Discord)",
+     "Other (please specify)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you selected \"Other,\" please specify how you heard about us",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "In compliance with federal and state laws, all persons hired will be required to verify identity and eligibility to work in the United States and to complete the required employment eligibility verification form upon hire. Are you authorized to work lawfully in the United States for Tenstorrent?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Work authorization under university programs (such as CPT) is granted solely by academic institutions. If applicable to your situation, candidates are responsible for verifying with their university’s Designated School Official (DSO) that this position and schedule align with their degree requirements prior to interviews.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "I have read and understand the Export Control statement included in the job description above.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Please list down your top 2 team preferences:",
+    "required": false,
+    "type": "multi_value_multi_select",
+    "options": [
+     "Kernels: Develops high performance kernels on Tenstorrent hardware",
+     "Models: Optimizes ML models (LLMs, vision models, video and image generation, and other architectures) for our hardware",
+     "Inference Server: development and serving-side optimization",
+     "Runtime: Builds the software engine that manages memory, task scheduling, and code execution on hardware while an application is actively running.",
+     "Scale Out: communication and coordination between devices in a distributed AI system.",
+     "Compiler & Infra: Create tools that optimize AI models into high-performance programs on Tenstorrent hardware, covering memory planning, profiling, debug, and emulation."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 16,
+  "fetched_at": "2026-12-12T11:41:54Z"
+ },
+ "output_resume": "builder/older/resumes/tenstorrent-university--ai-software-intern-usa--f756a254.docx",
+ "output_status": "builder/older/status/tenstorrent-university--ai-software-intern-usa--f756a254.json",
+ "output_answers": "builder/older/answers/tenstorrent-university--ai-software-intern-usa--f756a254.json",
+ "output_cover_letter": "builder/older/cover_letters/tenstorrent-university--ai-software-intern-usa--f756a254.docx",
+ "job_link": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5258901007",
+ "apply_link": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5258901007",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Current level of education pursuing  (options: High School | Associate's Degree | Bachelor's Degree | Master's Degree | Master of Business Administration (M.B.A.) | Juris Doctor (J.D.) | Doctor of Philosophy (Ph.D.) | Other)",
+  "[ANSWER, required] What is your current cumulative GPA or overall academic score?",
+  "[ANSWER, required] Please upload a copy of your unofficial transcript.",
+  "[ANSWER, required] When do you expect to graduate from your studies?  (options: 2025 & before | 2026 | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 | 2033 | 2034 | 2035 | Other)",
+  "[ANSWER, required] What internship terms(s) are you able to work 40 hours/week in office for? Please check all that apply.  (options: Winter/Spring | Summer | Fall)",
+  "[ANSWER, required] What length of internship are you available for?  (options: 3 Months | 6 Months | 9 Months | 12 Months | 16 Months)",
+  "[ANSWER, required] Depending on the needs of the role, we may have openings in multiple locations. Please choose which locations you are open to working in/relocating to. (Select all that apply)  (options: Austin, TX | Santa Clara, CA | Boston, MA | Fort Collins, CO | Toronto, Canada | Remote Only)",
+  "[ANSWER, required] Are you willing and able to work in the office 5 days a week?  (options: Yes | No)",
+  "[ANSWER, required] What is your earliest available start date?  (options: October 2026 | November 2026 | December 2026 | January 2027 | February 2027 | March 2027 | April 2027 | May 2027 | June 2027 | July 2027 | August 2027 | September 2027 | October 2027 | November 2027 | December 2027)",
+  "[ANSWER, required] How did you hear about the role?  (options: Company Event (Career Fair, Tech Talk, Info Session, Guest Lecture) | University Career Portal (e.g., Handshake) | Company Website / Careers Page | LinkedIn | Social Media | Company Recruiter Outreach | Friend / Peer / Word of Mouth | Student Organization / Club | Professor / Faculty | Alumni / Former Intern | Guest Lecture | Tech Forum (Github, Discord) | Other (please specify))",
+  "[ANSWER, optional] If you selected \"Other,\" please specify how you heard about us",
+  "[ANSWER, required] In compliance with federal and state laws, all persons hired will be required to verify identity and eligibility to work in the United States and to complete the required employment eligibility verification form upon hire. Are you authorized to work lawfully in the United States for Tenstorrent?  (options: Yes | No)",
+  "[ANSWER, required] Work authorization under university programs (such as CPT) is granted solely by academic institutions. If applicable to your situation, candidates are responsible for verifying with their university’s Designated School Official (DSO) that this position and schedule align with their degree requirements prior to interviews.  (options: Yes | No)",
+  "[ANSWER, required] I have read and understand the Export Control statement included in the job description above.  (options: Yes | No)",
+  "[ANSWER, optional] Please list down your top 2 team preferences:  (options: Kernels: Develops high performance kernels on Tenstorrent hardware | Models: Optimizes ML models (LLMs, vision models, video and image generation, and other architectures) for our hardware | Inference Server: development and serving-side optimization | Runtime: Builds the software engine that manages memory, task scheduling, and code execution on hardware while an application is actively running. | Scale Out: communication and coordination between devices in a distributed AI system. | Compiler & Infra: Create tools that optimize AI models into high-performance programs on Tenstorrent hardware, covering memory planning, profiling, debug, and emulation.)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, optional] Website or Github",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

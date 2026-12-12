@@ -1,0 +1,88 @@
+{
+ "job_id": "onepot--research-intern-machine-learning--48969507",
+ "date_folder": "older",
+ "key": "ashby:5116ee20-adfa-4177-b120-e3f48354e7e8",
+ "company": "onepot",
+ "title": "Research Intern, Machine Learning",
+ "url": "https://jobs.ashbyhq.com/onepot/5116ee20-adfa-4177-b120-e3f48354e7e8",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 70,
+ "priority_company": false,
+ "locations": [
+  "South San Francisco, CA",
+  "South San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "data pipelines",
+  "inference optimization",
+  "llm",
+  "machine learning",
+  "pytorch",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-03T03:21:18Z",
+ "first_seen": "2026-12-12T11:40:35Z",
+ "job_description": "onepot is automating chemistry. Our goal is to enable a self-improvement loop for chemistry by combining AI and advanced robotics. In this loop, AI systems design experiments, robotic systems execute them, and the resulting data improves the next generation of models.\n\nThis goal can only be achieved by bringing together people from different backgrounds: ML engineers, chemists, computer scientists, and hardware engineers. We are building a small, unusually ambitious team and are looking for a machine learning researcher to join us to help train the next generation of chemistry models.\n\nWe train models for a wide range of tasks, including reaction planning and outcome, input material costs, and mass spectra prediction. Most of these models are state-of-the-art; many are trained on proprietary datasets that are larger, and higher quality, than what exists in the literature.\n\nOur models are primarily deployed internally for real workflows. As such, we maintain a tight feedback loop between usage, data, and model training.\n\n\nTHE ROLE\n\nIn this position, you will help train the next generation of chemistry models, and enable synthesis of previously inaccessible molecules.\n\nYour work will span the full modeling stack. You will work with lab staff on data acquisition, train models of many different shapes and sizes, and deploy models directly into experimental workflows. You will build and help maintain infrastructure and abstractions for training a diverse set of models; this includes data pipelines and various system tasks such as parallelism strategies and quantization.\n\nUltimately, your role will be to train models with superhuman chemistry intuition and experimental capabilities.\n\n\nEDUCATION\n\n - No formal education is required. Ideal candidates will have some background in a deeply quantitative field, ideally with experience training ML models.\n\n\nEXPERIENCE\n\n - Strong fundamentals in machine learning with a deep understanding of modern empirical/experimental ML\n\n - Experience developing novel model training techniques or dealing with novel tasks or datasets\n\n - Experience in a startup, research group, competition team, or other environment where you had significant ownership and limited resources is particularly relevant\n\n\nSKILLS\n\n - Familiarity with PyTorch or other machine learning frameworks\n\n - Knowledge of basic machine learning theory\n\n - Enthusiasm about working across the entire machine learning stack (data, training, inference, deployment)\n\n - Comfort working across disciplines and learning unfamiliar technical areas as necessary\n\n - Strong written and verbal communication skills\n\n - Curiosity and excitement about chemistry\n\n - A strong bias toward building, testing, and learning from real systems\n\n\nPOTENTIALLY RELEVANT EXPERIENCE\n\nExperience in any of the following areas would be useful, but we do not expect one person to have all of it:\n\n - Training LLM models (particularly mid- and post-training)\n\n - Machine learning systems (scaling, kernels, parallelism, etc.)\n\n - Familiarity with chemistry models (retrosynthesis, mass spec modeling, etc.) or cheminformatics\n\n - Active learning or other techniques suited for low-data regimes\n\n\nADDITIONAL REQUIREMENTS\n\n - Ability to work extended hours and weekends as necessary\n\n - onepot works fully in person in our South San Francisco lab\n\n - Ability to work safely in an active chemistry laboratory and around scientific equipment\n   \n   - Note: This position does not involve lab work, but some projects may require an understanding of lab workflows",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/onepot/5116ee20-adfa-4177-b120-e3f48354e7e8/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Tell us about a project you're proud of",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-12T11:41:52Z"
+ },
+ "output_resume": "builder/older/resumes/onepot--research-intern-machine-learning--48969507.docx",
+ "output_status": "builder/older/status/onepot--research-intern-machine-learning--48969507.json",
+ "output_answers": "builder/older/answers/onepot--research-intern-machine-learning--48969507.json",
+ "output_cover_letter": "builder/older/cover_letters/onepot--research-intern-machine-learning--48969507.docx",
+ "job_link": "https://jobs.ashbyhq.com/onepot/5116ee20-adfa-4177-b120-e3f48354e7e8",
+ "apply_link": "https://jobs.ashbyhq.com/onepot/5116ee20-adfa-4177-b120-e3f48354e7e8/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Tell us about a project you're proud of",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}
