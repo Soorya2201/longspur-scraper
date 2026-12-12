@@ -419,34 +419,11 @@
      "I prefer not to disclose"
     ],
     "kind": "custom"
-   },
-   {
-    "label": "What gender do you identify as?",
-    "required": false,
-    "type": "radio",
-    "options": [
-     "Female",
-     "Male",
-     "Prefer not to answer"
-    ],
-    "kind": "custom"
-   },
-   {
-    "label": "What gender do you currently identify as?",
-    "required": false,
-    "type": "radio",
-    "options": [
-     "Female",
-     "Male",
-     "Non-binary",
-     "Prefer Not to Answer"
-    ],
-    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 25,
-  "fetched_at": "2026-12-05T05:56:49Z"
+  "custom_question_count": 23,
+  "fetched_at": "2026-12-12T06:05:26Z"
  },
  "output_resume": "builder/2026-11-05/resumes/match-group--backend-engineer-intern--46a901aa.docx",
  "output_status": "builder/2026-11-05/status/match-group--backend-engineer-intern--46a901aa.json",
@@ -482,8 +459,6 @@
   "[ANSWER, optional] I identify my ethnicity as Select all that apply  (options: African American/Black | East Asian (Chinese, Japanese, Korean, Mongolian, Tibetan, Taiwanese, etc.) | Hispanic, Latinx, or Spanish origin | Middle Eastern or North African | Native American/Alaska Native/First Nations | Pacific Islander or Native Hawaiian | South Asian (Bangladeshi, Bhutanese, Indian, Nepali, Pakistani, Sri Lankan) | Southeast Asian (Burmese, Cambodian, Filipino, Hmong, Indonesia, Laotian, Malaysian, Mien, Singaporean, Thai, Vietnamese) | White/Caucasian | Bi-Racial/Mixed Race - Having 2 or more racial/ethnic groups | Another race, ethnicity, or origin | I prefer not to disclose)",
   "[ANSWER, optional] What gender do you most closely identify as?  (options: Female | Male | Non-binary | I prefer not to disclose)",
   "[ANSWER, optional] Do you identify as part of the LGBTQIA+ community?  (options: Yes | No | I prefer not to disclose)",
-  "[ANSWER, optional] What gender do you identify as?  (options: Female | Male | Prefer not to answer)",
-  "[ANSWER, optional] What gender do you currently identify as?  (options: Female | Male | Non-binary | Prefer Not to Answer)",
   "[PROFILE, optional] LinkedIn profile",
   "[PROFILE, required] Resume/CV",
   "[PROFILE, required] Full name",

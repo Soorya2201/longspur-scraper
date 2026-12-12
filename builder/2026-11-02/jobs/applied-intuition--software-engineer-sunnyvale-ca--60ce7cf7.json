@@ -145,13 +145,6 @@
     "kind": "custom"
    },
    {
-    "label": "Why Applied Intuition?",
-    "required": true,
-    "type": "LongText",
-    "options": [],
-    "kind": "custom"
-   },
-   {
     "label": "What is your preferred programming language for interviews?",
     "required": true,
     "type": "ValueSelect",
@@ -170,6 +163,20 @@
     "kind": "custom"
    },
    {
+    "label": "Why Applied Intuition?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your compensation expectations for this role?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "Will you need sponsorship to work in the U.S. now or anytime in the future?",
     "required": true,
     "type": "Boolean",
@@ -185,8 +192,8 @@
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 8,
-  "fetched_at": "2026-12-05T05:57:00Z"
+  "custom_question_count": 9,
+  "fetched_at": "2026-12-12T06:05:37Z"
  },
  "output_resume": "builder/2026-11-02/resumes/applied-intuition--software-engineer-sunnyvale-ca--60ce7cf7.docx",
  "output_status": "builder/2026-11-02/status/applied-intuition--software-engineer-sunnyvale-ca--60ce7cf7.json",
@@ -203,8 +210,9 @@
   "[ANSWER, required] Are you open to being in-office 5 days a week in Sunnyvale?",
   "[ANSWER, required] How did you hear about us?  (options: AngelList | Applied Intuition Blog Post | Career Center | Career Fair | Conference | Current Customer | Current Employee | Facebook | Fireside Chat/Technical Talk | Glassdoor | Indeed | Instagram | LinkedIn | Private Event | Recruiter Outreach | Search Engine | Simply Hired | State Job Bank / Workforce Agency | Student Organization | Team Blind | Twitter | Youtube | Other)",
   "[ANSWER, optional] If you chose \"search engine\", \"conference\", \"current customer\", \"current employee\", or \"other\", please specify here.",
-  "[ANSWER, required] Why Applied Intuition?",
   "[ANSWER, required] What is your preferred programming language for interviews?  (options: Python | C++ | C | Golang | Typescript/Javascript | React | Java | Bash | Other | Not applicable)",
+  "[ANSWER, required] Why Applied Intuition?",
+  "[ANSWER, optional] What are your compensation expectations for this role?",
   "[ANSWER, required] Will you need sponsorship to work in the U.S. now or anytime in the future?",
   "[ANSWER, required] Do you currently have an active immigration case (ex H-1B extension, green card)?",
   "[PROFILE, required] Name",
