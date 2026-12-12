@@ -197,6 +197,16 @@
     "kind": "custom"
    },
    {
+    "label": "By selecting YES, I consent to receive recruiting SMS messages from Vercel at the phone number provided above.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
     "label": "Longitude",
     "required": true,
     "type": "location",
@@ -219,8 +229,8 @@
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 8,
-  "fetched_at": "2026-12-05T20:50:43Z"
+  "custom_question_count": 9,
+  "fetched_at": "2026-12-12T22:37:16Z"
  },
  "output_resume": "builder/older/resumes/vercel--grc-analyst--86dfe40f.docx",
  "output_status": "builder/older/status/vercel--grc-analyst--86dfe40f.json",
@@ -241,6 +251,7 @@
   "[ANSWER, required] By submitting my application, I acknowledge that I have read and understand Vercel’s Job Applicant Privacy Notice - https://vercel.com/legal/job-applicant-privacy-notice  (options: Acknowledge/Confirm)",
   "[ANSWER, required] Please double-check all the information provided above. Ensuring accuracy is crucial, as any errors or omissions may impact the review of your application.  (options: I have reviewed and confirmed that all the information provided is accurate and complete.)",
   "[ANSWER, optional] Where did you first hear about this role?  (options: Events | Built In | LinkedIn | Google Search | Advertisements | Other job boards | LLMs (ChatGPT, etc.) | I'm a Vercel customer | Referral from a Vercel customer | Referral from a Vercel team member | Social media (X, Instagram, YouTube, etc.) | Other Content (news articles, podcasts, blogs) | Developer communities (GitHub, Hacker News, Reddit, etc.) | Other)",
+  "[ANSWER, required] By selecting YES, I consent to receive recruiting SMS messages from Vercel at the phone number provided above.  (options: Yes | No)",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Email",
