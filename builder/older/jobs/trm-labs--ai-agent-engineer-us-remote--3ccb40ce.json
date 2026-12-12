@@ -797,6 +797,13 @@
     "kind": "custom"
    },
    {
+    "label": "What is your expected annual performance bonus, in USD?",
+    "required": false,
+    "type": "Number",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "What is your current notice period (if applicable)?",
     "required": true,
     "type": "ValueSelect",
@@ -950,8 +957,8 @@
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 29,
-  "fetched_at": "2026-12-05T20:51:19Z"
+  "custom_question_count": 30,
+  "fetched_at": "2026-12-12T23:56:10Z"
  },
  "output_resume": "builder/older/resumes/trm-labs--ai-agent-engineer-us-remote--3ccb40ce.docx",
  "output_status": "builder/older/status/trm-labs--ai-agent-engineer-us-remote--3ccb40ce.json",
@@ -980,6 +987,7 @@
   "[ANSWER, required] What is your current job level  (options: Entry Level IC | Mid Level IC | Senior Level IC | Staff Level IC | Principal Level IC | Entry Level Manager | Mid Level Manager | Senior Manager | Director | Senior Director | Vice President)",
   "[ANSWER, required] Please share your base compensation expectations in USD:",
   "[ANSWER, required] What is your expected total equity compensation for this role over four years, in USD?",
+  "[ANSWER, optional] What is your expected annual performance bonus, in USD?",
   "[ANSWER, required] What is your current notice period (if applicable)?  (options: 1-2 weeks | 3-4 weeks | 1 month | 2 months | 3+ months)",
   "[ANSWER, required] On-Call Requirements: Are you willing and able to participate in this job's on-call requirements? (please refer to the job description's on-call requirement section)",
   "[ANSWER, required] Have you previously worked in a remote or hybrid environment?  (options: Yes, fully remote | Yes, hybrid | No)",
