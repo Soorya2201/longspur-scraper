@@ -373,7 +373,9 @@ def _classify(job, gate: TitleGate) -> Verdict:
 # 🔭 Board sweep roles come from companies nobody curated, so they need more than "no years stated":
 # an engineering role noun, and a positive entry-level signal.
 ROLE_NOUN = re.compile(r"\b(engineer\w*|developer|scientist|researcher|programmer|swe|sde|mts|"
-                       r"member of (the )?technical staff|devops|sre|quant\w*|analyst|analytics)\b", re.I)
+                       r"member of (the )?technical staff|devops|sre|quant\w*|analyst|analytics|"
+                       # "Software Development Intern" (Heartflow, SF) was dropped: "development" isn't "developer"
+                       r"software development|machine learning|ml|ai|computer vision|data science)\b", re.I)
 NOT_SOFTWARE_DEVELOPER = re.compile(r"\b(raw materials?|project|business|land|real estate|product|property|site|"
                                     r"community|fund|curriculum|talent|brand|market|residential)\s+developer", re.I)
 JUNIOR_TITLE = re.compile(r"\b(i|1|associate|junior|jr\.?|entry[- ]level|early[- ]career|new[- ]grad\w*|"
