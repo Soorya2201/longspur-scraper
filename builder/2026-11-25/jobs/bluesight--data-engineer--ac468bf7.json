@@ -116,6 +116,16 @@
     "kind": "custom"
    },
    {
+    "label": "Our standard work hours are 9am - 5pm ET.  Are you available to work these core hours?",
+    "required": true,
+    "type": "radio",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
     "label": "Please enter your address (Street Address, City, State, Zip Code)",
     "required": true,
     "type": "textarea",
@@ -151,8 +161,8 @@
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 5,
-  "fetched_at": "2026-12-05T03:54:33Z"
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-12T04:54:59Z"
  },
  "output_resume": "builder/2026-11-25/resumes/bluesight--data-engineer--ac468bf7.docx",
  "output_status": "builder/2026-11-25/status/bluesight--data-engineer--ac468bf7.json",
@@ -166,6 +176,7 @@
  "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
   "[ANSWER, required] Are you eligible to work in the US without Visa sponsorship?  (options: Yes | No, I require a work visa | I am able to work for Optional Practical Training (OPT), tied to my F-1 academic student visa | Yes, I am able to work for any US employer without work visa sponsorship)",
+  "[ANSWER, required] Our standard work hours are 9am - 5pm ET.  Are you available to work these core hours?  (options: Yes | No)",
   "[ANSWER, required] Please enter your address (Street Address, City, State, Zip Code)",
   "[ANSWER, required] Desired Pay",
   "[ANSWER, required] Do you have working skills in SQL-style or distributed (MapReduce, Spark, etc) querying, and are you comfortable with different data types, joins and aggregations?  (options: Yes | No)",

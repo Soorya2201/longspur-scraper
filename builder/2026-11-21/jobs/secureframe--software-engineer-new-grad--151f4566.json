@@ -99,6 +99,13 @@
     "kind": "custom"
    },
    {
+    "label": "Will you still be in school after January 31, 2027?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "While we are a remote company, we want the person in this role to be local to NYC. Which option best describes your situation?",
     "required": true,
     "type": "MultiValueSelect",
@@ -121,8 +128,8 @@
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 4,
-  "fetched_at": "2026-12-05T03:54:50Z"
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-12T04:55:12Z"
  },
  "output_resume": "builder/2026-11-21/resumes/secureframe--software-engineer-new-grad--151f4566.docx",
  "output_status": "builder/2026-11-21/status/secureframe--software-engineer-new-grad--151f4566.json",
@@ -137,6 +144,7 @@
  "application_questions": [
   "[ANSWER, required] Education History",
   "[ANSWER, optional] Additional information",
+  "[ANSWER, required] Will you still be in school after January 31, 2027?",
   "[ANSWER, required] While we are a remote company, we want the person in this role to be local to NYC. Which option best describes your situation?  (options: I can reliably be in NYC for in-person collaboration. | I am not currently in NYC, but I am willing to relocate. | I am not currently in NYC, and I am not open to relocating.)",
   "[ANSWER, required] Do you now, or will you in the future, need sponsorship from an employer in order to obtain, extend or renew your authorization to work in the United States?  (options: Yes | No)",
   "[PROFILE, required] Name",

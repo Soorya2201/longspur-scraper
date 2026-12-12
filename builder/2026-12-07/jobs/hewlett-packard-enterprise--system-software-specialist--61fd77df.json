@@ -1,0 +1,66 @@
+{
+ "job_id": "hewlett-packard-enterprise--system-software-specialist--61fd77df",
+ "date_folder": "2026-12-07",
+ "key": "workday:hpe:1217476",
+ "company": "Hewlett Packard Enterprise",
+ "title": "System Software Specialist",
+ "url": "https://hpe.wd5.myworkdayjobs.com/ACJobSite/job/Ft-Collins-Colorado-United-States-of-America/System-Software-Specialist_1217476-1",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 58,
+ "priority_company": false,
+ "locations": [
+  "Spring, Texas, United States of America",
+  "Ft. Collins, Colorado, United States of America"
+ ],
+ "location_tier": "tx",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "rofessional software engineering experience, with 1+ years building production services in Go (Golang).",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "backend",
+  "ci/cd",
+  "databases",
+  "debugging",
+  "distributed systems",
+  "docker",
+  "frontend",
+  "git",
+  "kafka",
+  "kubernetes",
+  "networking",
+  "react"
+ ],
+ "jd_skills_missing_from_resume": [
+  "go",
+  "grpc",
+  "microservices"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-07T08:00:00Z",
+ "first_seen": "2026-12-07T21:55:01Z",
+ "job_description": "System Software Specialist\n\nThis role has been designed as 'Hybrid' with a requirement that you will work on average 2 days per week from an HPE office.\n\nWho We Are:\n\nHewlett Packard Enterprise is the global edge-to-cloud company advancing the way people live and work. We help companies connect, protect, analyze, and act on their data and applications wherever they live, from edge to cloud, so they can turn insights into outcomes at the speed required to thrive in today’s complex world. Our culture thrives on finding new and better ways to accelerate what’s next. We know varied backgrounds are valued and succeed here. We have the flexibility to manage our work and personal needs. We make bold moves, together, and are a force for good. If you are looking to stretch and grow your career our culture will embrace you. Open up opportunities with HPE.\n\nJob Description:\n\nJob Description: Software Engineer — Go Microservices (Nonstop Platform)\n\nRole Summary\n\nHPE Nonstop has been a widely popular platform in Enterprise IT for scalable and mission-critical computing needs. It has strong penetration in industry verticals such as payment processing, retail and manufacturing. These ultra-robust systems ensure 24x7 availability, unrivaled data integrity, and virtually unlimited scalability as they are designed for 100% fault-tolerance.\n\nYou will develop and build the Go-based services for Nonstop cloud control planes including the cloud-side front end and backend components, interfacing with internal REST/gRPC services, integrating event-streaming, databases and deploying them in Greenlake cloud infrastructure. You will also develop and build the on-prem/cloud components interfacing with Nonstop REST services and secrets infrastructure deployed in a Kubernetes environment.\n\nKey Responsibilities\n\n• Design & Implement and maintain go based REST services that communicate via gRPC, REST, Kafka, and WebSocket across a hybrid cloud/on-prem boundary\n\n• Implement and maintain React based GUI components\n\n• Implement and maintain secure secret-management flows\n\n• Handle tenant identity propagation via JWT claims (customer ID, workspace ID) without breaking multi-tenant isolation.\n\n• Build and extend long-running orchestration logic (workflows/activities) that coordinate multi-step, asynchronous processes between cloud and on-prem components with retry/recovery semantics.\n\n• Produce clear technical documentation,\n\n• Instrument services with structured logging, distributed tracing, and metrics.\n\n• Write unit and integration tests, including mocked dependencies and service virtualization\n\n• Containerize services author and maintain Helm charts and Kubernetes manifests, and support Skaffold-based local dev workflows.\n\n• Build and ship FIPS-compliant, multi-stage Docker images and deploy them\n\n• Collaborate with security/compliance stakeholders to ensure credential handling, encryption, and access control meet enterprise security standards (OWASP-aligned secure coding practices).\n\n• Participate in CI/CD pipelines, dependency vendoring, and SBOM/license compliance.\n\nRequired Qualifications\n\n• 6+ years of professional software engineering experience, with 1+ years building production services in Go (Golang).\n\n• Strong understanding of distributed systems concepts: message queues (Kafka), pub/sub,\n\n• Experience with REST and gRPC API design and implementation.\n\n• Familiarity with similar secret-management systems (init/seal/unseal lifecycle, secret engines, encryption key derivation) is a strong plus.\n\n• Experience with relational databases (PostgreSQL), including schema design and transactional event processing.\n\n• Hands-on experience with Docker and Kubernetes/Helm for containerized deployments.\n\n• Working knowledge of CI/CD pipelines (Jenkins preferred) and code quality tooling (SonarQube, linters, coverage gates).\n\n• Solid grasp of application security fundamentals: encryption at rest/in transit, credential handling, least-privilege access, and secure secret storage.\n\n• Proficiency with Git-based workflows, code review practices, and writing technical documentation\n\n• Knowledge of Nonstop is good to have\n\nSoft Skills\n\n• Able to debug issues that span process & system boundaries\n\n• Able to pick up new platform skills (example Nonstop)\n\n• Comfortable navigating and reasoning about multi-repository, multi-service distributed systems.\n\n• Strong documentation habits — able to produce precise sequence/architecture diagrams for complex async protocols.\n\n• Security-conscious mindset; treats credential and secrets handling as a first-class concern, not an afterthought.\n\nSkill Area\n\nProficiency\n\nGo (Golang) language & stdlib\n\nExpert\n\nREST API design & HTTP proxying\n\nAdvanced\n\ngRPC & Protocol Buffers\n\nAdvanced\n\nAuthentication & tenant security (JWT)\n\nAdvanced\n\nSecrets management\n\nIntermediate\n\nEvent-driven / messaging systems (Kafka, CloudEvents, NATS)\n\nIntermediate\n\nDependency injection (Google Wire)\n\nIntermediate\n\nObservability (OpenTelemetry, Prometheus, structured logging)\n\nAdvanced\n\nTesting & mocking (testify, mockery, table-driven tests)\n\nAdvanced\n\nContainerization (Docker multi-stage, FIPS builds)\n\nIntermediate\n\nKubernetes & Helm\n\nIntermediate\n\nRelational databases (PostgreSQL, gorp)\n\nIntermediate\n\nCI/CD & build tooling (Make, shared build system)\n\nIntermediate\n\nSecurity engineering (FIPS 140-2, TLS, secure coding/gosec)\n\nIntermediate\n\nNetworking fundamentals (TCP, reverse tunnels, service mesh concepts)\n\nIntermediate\n\nGit / version control & code review\n\nIntermediate\n\nAccessibility\n\nHPE is committed to creating an inclusive and accessible workplace and encourages applications from all qualified individuals, including those with disabilities. If you believe you require accommodation during any stage of the application or interview process, please submit your request by completing our secure form linked here.\n\nNote: This option is reserved for applicants needing assistance/reasonable accommodation related to a disability.\n\nWhat We Can Offer You:\n\nHealth & Wellbeing\n\nWe strive to provide our team members and their loved ones with a comprehensive suite of benefits that supports their physical, financial and emotional wellbeing.\n\nPersonal & Professional Development\n\nWe also invest in your career because the better you are, the better we all are. We have specific programs catered to helping you reach any career goals you have — whether you want to become a knowledge expert in your field or apply your skills to another division.\n\nUnconditional Inclusion\n\nWe are unconditionally inclusive in the way we work and celebrate individual uniqueness. We know varied backgrounds are valued and succeed here. We have the flexibility to manage our work and personal needs. We make bold moves, together, and are a force for good.\n\nLet's Stay Connected:\n\nFollow @HPECareers on Instagram to see the latest on people, culture and tech at HPE.\n\n#unitedstates\n\nJob:\nEngineering\nJob Level:\nTCP_03\n\n\"The expected salary/wage range for this position is provided below. Actual offer may vary from this range based upon geographic location, work experience, education/training, and/or skill level.\n\n– United States of America: Annual Salary USD 116,000 - 220,000 in Colorado // 110,000 - 253,000 in Texas\n\nThe listed salary range reflects base salary. Variable incentives may also be offered.\"\n\nInformation about employee benefits offered in the US can be found at https://myhperewards.com/main/new-hire-enrollment.html\n\nThe estimated job application period closure is February 1 2027; this timeline is provided for transparency and internal planning purposes.\n\nHPE is an Equal Employment Opportunity/ Veterans/Disabled/LGBT employer. We do not discriminate on the basis of race, gender, or any other protected category, and all decisions we make are made on the basis of qualifications, merit, and business need. Our goal is to be one global team that is representative of our customers, in an inclusive environment where we can continue to innovate and grow together. Please click here: Equal Employment Opportunity.\n\nHewlett Packard Enterprise is EEO Protected Veteran/ Individual with Disabilities.\n\nHPE will comply with all applicable laws related to employer use of arrest and conviction records, including laws requiring employers to consider for employment qualified applicants with criminal histories.\n\nRecruitment Fraud Alert\n\nWe have become aware of an increase in fraudulent recruitment activities in which individuals impersonate our company or authorized recruitment agencies to offer fake employment opportunities. These scams may occur through false websites, emails, social media, or chat-based applications and often aim to obtain personal information or money. Please note that Hewlett Packard Enterprise (HPE), its direct and indirect subsidiaries and affiliated companies, and its authorized recruitment agencies/vendors will never charge a candidate a registration fee, hiring fee, or any other fee in connection with its recruitment and hiring process. We also never request personal information such as back account details, Social Security numbers, or national IDs via social media or chat applications.\n\nAll legitimate job opportunities will come through official company channels, and candidates are responsible for verifying the credentials of any third party claiming to represent the company. Any reliance on fraudulent communication is at the individual’s own risk, and HPE disclaims legal liability for any resulting damages. If you suspect recruitment fraud, do not share personal information or make any payments and report the incident to your local authorities immediately.",
+ "application": {
+  "status": "unavailable",
+  "source": "workday",
+  "apply_url": "https://hpe.wd5.myworkdayjobs.com/ACJobSite/job/Ft-Collins-Colorado-United-States-of-America/System-Software-Specialist_1217476-1",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "Workday shows its questions only after sign-in"
+ },
+ "output_resume": "builder/2026-12-07/resumes/hewlett-packard-enterprise--system-software-specialist--61fd77df.docx",
+ "output_status": "builder/2026-12-07/status/hewlett-packard-enterprise--system-software-specialist--61fd77df.json",
+ "output_answers": "builder/2026-12-07/answers/hewlett-packard-enterprise--system-software-specialist--61fd77df.json",
+ "output_cover_letter": "builder/2026-12-07/cover_letters/hewlett-packard-enterprise--system-software-specialist--61fd77df.docx",
+ "job_link": "https://hpe.wd5.myworkdayjobs.com/ACJobSite/job/Ft-Collins-Colorado-United-States-of-America/System-Software-Specialist_1217476-1",
+ "apply_link": "https://hpe.wd5.myworkdayjobs.com/ACJobSite/job/Ft-Collins-Colorado-United-States-of-America/System-Software-Specialist_1217476-1",
+ "company_size": "large",
+ "company_size_basis": "enterprise hiring system (workday)",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (enterprise hiring system (workday))",
+ "application_questions": [
+  "Application form not available here (Workday shows its questions only after sign-in). Open apply_link to see the questions."
+ ]
+}

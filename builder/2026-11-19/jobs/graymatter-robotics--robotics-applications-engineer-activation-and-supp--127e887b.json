@@ -86,7 +86,7 @@
    },
    {
     "label": "Please list any relevant experience here.",
-    "required": false,
+    "required": true,
     "type": "LongText",
     "options": [],
     "kind": "custom"
@@ -106,13 +106,6 @@
     "kind": "custom"
    },
    {
-    "label": "Will you now or in the future require visa sponsorhip to legally work in the United States?",
-    "required": true,
-    "type": "Boolean",
-    "options": [],
-    "kind": "custom"
-   },
-   {
     "label": "Interview Recording Consent",
     "required": true,
     "type": "ValueSelect",
@@ -124,8 +117,8 @@
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 5,
-  "fetched_at": "2026-12-05T03:54:58Z"
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-12T04:55:17Z"
  },
  "output_resume": "builder/2026-11-19/resumes/graymatter-robotics--robotics-applications-engineer-activation-and-supp--127e887b.docx",
  "output_status": "builder/2026-11-19/status/graymatter-robotics--robotics-applications-engineer-activation-and-supp--127e887b.json",
@@ -138,10 +131,9 @@
  "cover_letter_needed": "no",
  "cover_letter_reason": "small company (16 open roles on its careers board); form says cover letter is not asked",
  "application_questions": [
-  "[ANSWER, optional] Please list any relevant experience here.",
+  "[ANSWER, required] Please list any relevant experience here.",
   "[ANSWER, required] Are you local to Camden, AR (within a 90-minute radius) or willing to relocate?",
   "[ANSWER, required] This role requires eligibility for U.S. security clearance at various levels (Confidential, Secret, or Top Secret) due to the nature of the work. One of the key requirements for obtaining security clearance is U.S. citizenship. Do you meet the eligibility criteria to obtain security clearance in the United States?",
-  "[ANSWER, required] Will you now or in the future require visa sponsorhip to legally work in the United States?",
   "[ANSWER, required] Interview Recording Consent  (options: Yes, I consent to be recorded | Opt out of recording)",
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
