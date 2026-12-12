@@ -33,23 +33,121 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "COMPANY\n\nPramaana Labs is a frontier AI lab building the verification layer for AI. Founded in 2025 and headquartered in Palo Alto, we turn complex human knowledge, including tax codes, legal rules, clinical guidelines and security protocols, into a formal representation, so every AI answer can be traced, challenged, and proved. \n\nPramaana's architecture pairs foundation models trained to formalize and reason with a symbolic world model encoded in Lean 4. Pramaana was founded by a team out of Google, DeepMind, and Glean, combining frontier AI researchers and formal methods experts.\n\n\n\n\nTHE ROLE\n\nWe're training foundation models to natively interact with symbolic world models. As an RL Post-Training Researcher, you'll take foundation models and scale their reasoning capabilities: applying RLVR to new domains using verified rewards from the Lean kernel, pushing the frontier of autoformalization and proving, and innovating on RL algorithms, data, and evals. Your work will also define how our models leverage test-time compute to solve long-horizon logical tasks.\n\n\n\n\nWHAT YOU'LL ACTUALLY WORK ON\n\n - Scale RLVR to new, real-world domains using the Lean kernel as a deterministic reward signal.\n\n - Design and implement novel RL algorithms and test-time compute optimizations tailored for formal environments and proof search.\n\n - Push the frontier of autoformalization, training models to map highly technical natural language into strict formal specifications.\n\n - Curate data and build evals that tightly correlate with verifiable downstream reasoning capabilities.\n\n - Own the whole loop: rollout sampling, reward design, the update, the eval.\n\n\n\n\nYOU WILL THRIVE IN THIS ROLE IF YOU HAVE\n\n - Deep, hands-on research experience in reinforcement learning applied to reasoning models at scale.\n\n - Experience working with RLVR, test-time RL, or exact deterministic reward signals.\n\n - Strong algorithmic and systems intuition — comfortable writing custom RL loops, managing data pipelines, and building robust evals from scratch.\n\n - High autonomy: the ability to take a fuzzy problem area and independently drive it to state-of-the-art results without day-to-day direction.\n\n\n\n\nESPECIALLY STRONG CANDIDATES MAY ALSO HAVE\n\n - A background in formal verification (Lean, Coq, or Isabelle)\n\n - A strong publication record in top-tier venues (NeurIPS, ICML, ICLR).\n\n",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/pramaana-labs/725f2412-b0cc-4aeb-b5bd-bb225356f3e4/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where are you currently located?",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When can you start a new role?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you authorized to work in the country where the job is located?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in this country?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why Pramaana Labs? What specifically about the problem we're solving or the way we're approaching it excites you?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is the piece of work you're most proud of? What made it exceptional, and what was your personal contribution?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If you could put Pramaana to the test, what real-world problem would you try to solve with it?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-12-12T00:55:07Z"
  },
  "output_resume": "builder/older/resumes/pramaana-labs--research-scientist-reinforcement-learning--37cb4714.docx",
  "output_status": "builder/older/status/pramaana-labs--research-scientist-reinforcement-learning--37cb4714.json",
  "output_answers": "builder/older/answers/pramaana-labs--research-scientist-reinforcement-learning--37cb4714.json",
  "output_cover_letter": "builder/older/cover_letters/pramaana-labs--research-scientist-reinforcement-learning--37cb4714.docx",
  "job_link": "https://jobs.ashbyhq.com/pramaana-labs/725f2412-b0cc-4aeb-b5bd-bb225356f3e4",
- "apply_link": "https://jobs.ashbyhq.com/pramaana-labs/725f2412-b0cc-4aeb-b5bd-bb225356f3e4",
+ "apply_link": "https://jobs.ashbyhq.com/pramaana-labs/725f2412-b0cc-4aeb-b5bd-bb225356f3e4/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Where are you currently located?",
+  "[ANSWER, required] When can you start a new role?",
+  "[ANSWER, required] Are you authorized to work in the country where the job is located?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in this country?",
+  "[ANSWER, required] Why Pramaana Labs? What specifically about the problem we're solving or the way we're approaching it excites you?",
+  "[ANSWER, required] What is the piece of work you're most proud of? What made it exceptional, and what was your personal contribution?",
+  "[ANSWER, optional] If you could put Pramaana to the test, what real-world problem would you try to solve with it?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] LinkedIn Profile"
  ]
 }

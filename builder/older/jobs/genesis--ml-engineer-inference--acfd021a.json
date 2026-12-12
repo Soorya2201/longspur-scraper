@@ -40,23 +40,105 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "WHAT YOU’LL DO\n\n - Build low-latency inference pipelines for on-device deployment, enabling real-time next-token and diffusion-based control loops in robotics\n\n - Design and optimize distributed inference systems on GPU clusters, pushing throughput with large-batch serving and efficient resource utilization\n\n - Implement efficient low-level code (CUDA, Triton, custom kernels) and integrate it seamlessly into high-level frameworks\n\n - Optimize workloads for both throughput (batching, scheduling, quantization) and latency (caching, memory management, graph compilation)\n\n - Develop monitoring and debugging tools to guarantee reliability, determinism, and rapid diagnosis of regressions across both stacks\n\n\nWHAT YOU’LL BRING\n\n - Deep experience in distributed systems, ML infrastructure, or high-performance serving (8+ years)\n\n - Production-grade expertise in Python, with strong background in systems languages (C++/Rust/Go)\n\n - Low-level performance mastery: CUDA, Triton, kernel optimization, quantization, memory and compute scheduling\n\n - Proven track record scaling inference workloads in both throughput-oriented cluster environments and latency-critical on-device deployments\n\n - System-level mindset with a history of tuning hardware–software interactions for maximum efficiency, throughput, and responsiveness",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/genesis/bbbfdfda-ba1e-46be-8d6f-70313e68f928/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Personal website or GitHub",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why do you want to work at  Genesis?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your most significant accomplishments?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Your Location (City, Country)",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently legally authorized to work in the country where this role is based?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your base salary expectations?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-12T00:56:58Z"
  },
  "output_resume": "builder/older/resumes/genesis--ml-engineer-inference--acfd021a.docx",
  "output_status": "builder/older/status/genesis--ml-engineer-inference--acfd021a.json",
  "output_answers": "builder/older/answers/genesis--ml-engineer-inference--acfd021a.json",
  "output_cover_letter": "builder/older/cover_letters/genesis--ml-engineer-inference--acfd021a.docx",
  "job_link": "https://jobs.ashbyhq.com/genesis/bbbfdfda-ba1e-46be-8d6f-70313e68f928",
- "apply_link": "https://jobs.ashbyhq.com/genesis/bbbfdfda-ba1e-46be-8d6f-70313e68f928",
+ "apply_link": "https://jobs.ashbyhq.com/genesis/bbbfdfda-ba1e-46be-8d6f-70313e68f928/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Why do you want to work at  Genesis?",
+  "[ANSWER, required] What are your most significant accomplishments?",
+  "[ANSWER, required] Your Location (City, Country)",
+  "[ANSWER, required] Are you currently legally authorized to work in the country where this role is based?",
+  "[ANSWER, optional] What are your base salary expectations?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Personal website or GitHub",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Resume"
  ]
 }

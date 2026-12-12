@@ -34,23 +34,89 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "THE ROLE\n\nOpenMind is building the operating system for robotics: the models that let robots understand people, context, and norms well enough to work alongside humans safely. Our research agenda spans social world models, vision-language-action systems, cross-embodiment learning, and multi-robot orchestration. Our work is deployed on real robots with real customers within weeks, not years.\n\nYou will define and execute research that ships. You will have access to a continuous stream of real-world embodied deployment data, including egocentric video, state-action logs, and human-robot interaction at scale.\n\n\n\n\nWHAT YOU WILL DO\n\n - Conduct original research on social world models, VLA architectures, and embodied reasoning, and drive it from idea to deployed system\n\n - Design data strategies that leverage our real-world deployment data for training and evaluation\n\n - Build rigorous evaluations for socially intelligent behavior, including simulation-based benchmarks and real-world measurement\n\n - Publish at top venues (CoRL, RSS, ICRA, NeurIPS) and represent OpenMind in the research community\n\n - Collaborate directly with our platform and deployment teams so research lands on physical robots quickly\n\n\nWHAT WE LOOK FOR\n\n - MS or PhD in machine learning, robotics, or a related field, or equivalent research experience with a strong publication record\n\n - Deep expertise in at least one of: world models, VLA models, imitation or reinforcement learning, multimodal foundation models\n\n - Strong engineering fundamentals in languages such as Python, Go, and/or C++. You train your own models and write production-quality research code\n\n - A bias toward research that survives contact with the real world\n\n\nNICE TO HAVE\n\n - First-author publications at CoRL, RSS, ICRA, ICML, NeurIPS, or ICLR\n\n - Experience deploying learned policies on physical hardware\n\n - Prior work at a frontier AI lab or leading robotics research group\n\n ",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/openmind/04082299-4fb6-4fe3-92c0-4f1a043a95b3/application",
+  "questions": [
+   {
+    "label": "Full Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please upload your most recent resume here:",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Where are you currently based?",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This is a full-time onsite role based out of our office in San Francisco, CA. Are you able to commit to this requirement?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn, GitHub, or Personal Website:",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-12T00:55:14Z"
  },
  "output_resume": "builder/older/resumes/openmind--research-scientist--354a3f9d.docx",
  "output_status": "builder/older/status/openmind--research-scientist--354a3f9d.json",
  "output_answers": "builder/older/answers/openmind--research-scientist--354a3f9d.json",
  "output_cover_letter": "builder/older/cover_letters/openmind--research-scientist--354a3f9d.docx",
  "job_link": "https://jobs.ashbyhq.com/openmind/04082299-4fb6-4fe3-92c0-4f1a043a95b3",
- "apply_link": "https://jobs.ashbyhq.com/openmind/04082299-4fb6-4fe3-92c0-4f1a043a95b3",
+ "apply_link": "https://jobs.ashbyhq.com/openmind/04082299-4fb6-4fe3-92c0-4f1a043a95b3/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Please upload your most recent resume here:",
+  "[ANSWER, required] Where are you currently based?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status?",
+  "[ANSWER, required] This is a full-time onsite role based out of our office in San Francisco, CA. Are you able to commit to this requirement?",
+  "[PROFILE, required] Full Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, optional] LinkedIn, GitHub, or Personal Website:"
  ]
 }

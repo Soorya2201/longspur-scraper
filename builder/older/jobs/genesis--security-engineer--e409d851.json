@@ -31,23 +31,105 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "What You’ll Do\n\n - Design, build, and scale security infrastructure from the ground up across our systems, networks, endpoints, and products\n\n - Own and evolve security architecture across endpoint security, network security, application security, product security, and data security\n\n - Develop and maintain detection, monitoring, and incident response capabilities across cloud and on-prem environments\n\n - Establish security controls, policies, and operational processes that enable the company to scale securely\n\n - Partner closely with engineering teams to integrate security throughout the software development lifecycle (SDLC)\n\n - Drive vulnerability management programs, including identification, prioritization, remediation, and validation\n\n - Lead risk assessments across infrastructure, applications, vendors, and internal systems\n\n - Build and improve security education and awareness programs across the organization\n\n - Collaborate with a team of driven individuals committed to building general-purpose Physical AI\n\n - Own IT Infrastructure in the interim\n\nWhat You’ll Bring\n\n - Excellent software engineering and infrastructure skills (Python, Go, or similar)\n\n - Extensive experience building and operating security infrastructure in fast-moving environments\n\n - Deep understanding of modern security domains including endpoint, network, application, product, and data security\n\n - Experience designing and implementing detection and response systems\n\n - Strong understanding of security controls, risk management, and vulnerability management best practices\n\n - Experience integrating security into engineering and infrastructure workflows across the SDLC\n\n - Hands-on experience operating production infrastructure and cloud environments\n\n - Ability to operate independently, prioritize effectively, and build systems from zero to scale\n\n - Experience leading or mentoring security teams, while remaining highly hands-on as an individual contributor\n\n - Bonus: Experience securing AI systems, robotics platforms, or large-scale distributed infrastructure\n\n - Excellent software engineering and infrastructure skills (Python, Go, or similar)\n\n - Extensive experience building and operating security infrastructure in fast-moving environments\n\n - Deep understanding of modern security domains including endpoint, network, application, product, and data security\n\n - Experience designing and implementing detection and response systems\n\n - Strong understanding of security controls, risk management, and vulnerability management best practices\n\n - Experience integrating security into engineering and infrastructure workflows across the SDLC\n\n - Hands-on experience operating production infrastructure and cloud environments\n\n - Ability to operate independently, prioritize effectively, and build systems from zero to scale\n\n - Experience leading or mentoring security teams, while remaining highly hands-on as an individual contributor\n\n - Bonus: Experience securing AI systems, robotics platforms, or large-scale distributed infrastructure",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/genesis/3a6f87d1-01d8-4cf4-ba9e-26b70f7ef8a1/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Personal website or GitHub",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why do you want to work at  Genesis?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your most significant accomplishments?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Your Location (City, Country)",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently legally authorized to work in the country where this role is based?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your base salary expectations?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-12T00:56:42Z"
  },
  "output_resume": "builder/older/resumes/genesis--security-engineer--e409d851.docx",
  "output_status": "builder/older/status/genesis--security-engineer--e409d851.json",
  "output_answers": "builder/older/answers/genesis--security-engineer--e409d851.json",
  "output_cover_letter": "builder/older/cover_letters/genesis--security-engineer--e409d851.docx",
  "job_link": "https://jobs.ashbyhq.com/genesis/3a6f87d1-01d8-4cf4-ba9e-26b70f7ef8a1",
- "apply_link": "https://jobs.ashbyhq.com/genesis/3a6f87d1-01d8-4cf4-ba9e-26b70f7ef8a1",
+ "apply_link": "https://jobs.ashbyhq.com/genesis/3a6f87d1-01d8-4cf4-ba9e-26b70f7ef8a1/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Why do you want to work at  Genesis?",
+  "[ANSWER, required] What are your most significant accomplishments?",
+  "[ANSWER, required] Your Location (City, Country)",
+  "[ANSWER, required] Are you currently legally authorized to work in the country where this role is based?",
+  "[ANSWER, optional] What are your base salary expectations?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Personal website or GitHub",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Resume"
  ]
 }

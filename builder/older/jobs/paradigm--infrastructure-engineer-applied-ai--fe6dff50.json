@@ -34,23 +34,49 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "INFRASTRUCTURE ENGINEER, APPLIED AI\n\n\n\nThe Firm\n\nParadigm https://www.paradigm.xyz/ is a San Francisco-based investment firm focused on frontier technologies across the globe, with over $11 billion in assets under management. We make investments in companies and protocols at all stages, ranging from early-stage venture financing rounds to growth equity to liquid assets.\n\n\n\nParadigm was co-founded in 2018 and is co-led by Matt Huang https://www.linkedin.com/in/kmhuang/ and Alana Palmedo https://www.linkedin.com/in/askorniakoffpalmedo/.  We’ve been hard at work investigating the world’s most beautiful technical problems since day one.  Our research-driven approach helps us build relationships with founders and entrepreneurs, but it also reflects our broader goal of accelerating the progress of frontier technology.\n\n\n\nThe Role\n\nOver the last eight years Paradigm has built some of the most used open-source software in the crypto industry, including Reth https://github.com/paradigmxyz/reth and Foundry https://github.com/foundry-rs/foundry.  Earlier this year we published EVMBench https://paradigm.xyz/evmbench with OpenAI, launched Optimization Arena https://www.optimizationarena.com/ and hosted the Auto Research https://paradigm.xyz/automated-research-hackathon/ hackathon.  More recently, we open-sourced Centaur https://www.paradigm.xyz/writing/open-sourcing-centaur-multiplayer-self-hosted-secure-agents, a self-hosted runtime for multiplayer AI agents, which we’ve been using to transform how we work at Paradigm and Tempo.\n\n\n\nAll of these were done part-time by people on Paradigm’s Investing & Research team. This has made us realize that we are people-bound, not idea or impact bound.  We need to grow our team to achieve our ambitions.\n\n\n\nWe want to do three things:\n\n 1. Experiment aggressively. We will push the capabilities of models, harnesses and infrastructure to the limit in service of Paradigm’s broader goals in investing, research, and building.\n\n 2. Build in public. We will get our hands dirty building useful open-source products.\n\n 3. Invest. We will leverage our infrastructure - an area we think is still ripe for disruption with AI - to be better investors. By understanding infrastructure gaps experientially, we may incubate companies that will accrue value by addressing these gaps.\n\n\n\nAs we deploy more long-running agentic capabilities, we may get into fundamental research, forecasting, model cost optimizations etc., but that is not our focus yet.\n\n\n\nWe are looking for fearless engineers for this project who understand infrastructure, security, AI models, harnesses, and Slackbots. You will work directly with Georgios, Arjun, Matt Slipper, and the broader Paradigm team, alongside Tempo, and other companies that are themselves operating at the frontier.\n\n\n\nYour work will directly impact how Paradigm operates every day. If this sounds like you, reach out.\n\n\n\nResponsibilities\n\n - Control plane and durability: Own the core services that coordinate agent runs, keeping execution state durable and recoverable through restarts, failovers, and everything that goes wrong in production.\n\n - Execution runtime: Build and harden the sandboxed, Kubernetes-based runtime that isolates agent sessions, covering provisioning, lifecycle, and the network controls that make untrusted agent code safe to run.\n\n - Secrets and secure egress: Maintain the credential model that lets agents call third-party APIs without ever holding raw keys.\n\n - Reliability and observability: Own monitoring, alerting, incident response, and the failure-recovery behavior the system relies on.\n\n - Self-hosted deployment: Keep Centaur something any organization can run inside its own walls, with clean deployment, sane configuration, and painless upgrades.\n\n\n\nQualifications and Experience\n\n - A track record of building world-class products\n\n - Experience applying modern AI and software systems to solve complex, ambiguous problems end-to-end\n\n - Comfortable navigating everything from foundational models to full-stack product delivery\n\n - Pragmatic, product-minded builder who cares about solving real problems rather than overfitting to academic ML goals\n\n - Ability to work autonomously and as a collaborator on the team\n\n\n\nAttributes\n\n - Exceptional team player\n\n - Extreme open-mindedness\n\n - Clarity of thought\n\n - Clear and concise communication (both written and verbal)\n\n - Technical depth; analytical; rigorous\n\n - Highly curious; fast learner\n\n - Ability to bridge technical and investing mindsets\n\n - Interest in frontier technologies and crypto markets",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Paradigm/c18c1fb4-9ad7-4657-8366-bc0f5078d3ca/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
   "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "fetched_at": "2026-12-12T00:56:02Z"
  },
  "output_resume": "builder/older/resumes/paradigm--infrastructure-engineer-applied-ai--fe6dff50.docx",
  "output_status": "builder/older/status/paradigm--infrastructure-engineer-applied-ai--fe6dff50.json",
  "output_answers": "builder/older/answers/paradigm--infrastructure-engineer-applied-ai--fe6dff50.json",
  "output_cover_letter": "builder/older/cover_letters/paradigm--infrastructure-engineer-applied-ai--fe6dff50.docx",
  "job_link": "https://jobs.ashbyhq.com/Paradigm/c18c1fb4-9ad7-4657-8366-bc0f5078d3ca",
- "apply_link": "https://jobs.ashbyhq.com/Paradigm/c18c1fb4-9ad7-4657-8366-bc0f5078d3ca",
+ "apply_link": "https://jobs.ashbyhq.com/Paradigm/c18c1fb4-9ad7-4657-8366-bc0f5078d3ca/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
  ]
 }

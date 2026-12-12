@@ -30,23 +30,73 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "We help physicians to achieve independence by making it easier to start, operate, and grow their practices. We believe that the future of healthcare will not come from bureaucratic health care systems, but individual physicians. We are reducing the barriers for physicians to own their practice and make healthcare better for everyone.\n\nWe're a small team obsessed with deep thinking, speed, craftsmanship, and a customer-focused approach, committed to building the best care experience in healthcare with a 30-year horizon.\n\nOur team has built and launched numerous products from 0-to-1, scaled startups from 10 to 300+ employees and from inception to over $1B in valuation, $60M+ ARR, and 100M+ MAU.\n\nWe are a group of technologists, physicians, engineers, and designers that are uniquely positioned to design and distribute the product in the healthcare industry.\n\nThe Role\n\nWe're building an agentic platform at the intersection of medicine and law, transforming complex, high-stakes casework into structured, actionable context. Our system handles patient records, legal workflows, and sensitive decisions, so reliability, clarity, and thoughtful engineering matter deeply.\n\nAs a software engineer, you'll work across the full stack: agent architectures, evals, the data and context that feed them, and the surfaces to interact with the platform and its harness.\n\nIn a given week, that might mean\n\n• building and shipping a new workflow that takes over a step of the case process, driven by something a physician or our ops team flagged\n\n• designing the eval framework that decides whether an agent's output is reliable enough to ship, while piping the feedback into our synthesized knowledge base\n\n• improving how the platform ingests, indexes, and assembles the right case context for an agent to work from\n\n• adding new tooling to the interfaces users interact with day to day, bringing more of the platform's context and agent capabilities into their workflow\n\n• iterating quickly on a feature with direct input from users, refining the agents based on real-world usage and feedback\n\n• setting the patterns and tooling for AI-native development that the rest of the team builds on\n\nYou'll be a great fit if you\n\n• engineer for correctness and reliability, not just functionality\n\n• are excited to work with frontier models, and care as much about the evals and guardrails around them as the models themselves.\n\n• ship high-quality code fast, and can take a vague problem to a shipped solution without a spec.\n\n• own problems end-to-end, from the agent logic to the interface a user actually uses.\n\n• care about craft and the gap between something that works and something genuinely good to use.\n\n• want to play long-term games with long-term people. We're building for a 30-year horizon, not a quick exit.\n\nTraction / PMF\n\n• We have strong product-market fit ($10MM+ ARR in under 14 months).\n\n• We are profitable and funded by top-tier VCs in the healthcare vertical.\n\n• We are looking for a generalist to work together to scale to hundreds of customers. You'll fit in if you want to take ownership of a product, codebase, or company from 1 to 100.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/embedding-vc/4b7b35d9-6a2c-43a2-8c36-2bf6974e3b0f/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": false,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
   "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "fetched_at": "2026-12-12T00:55:20Z"
  },
  "output_resume": "builder/older/resumes/embedding-vc--software-engineer-applied-ai-product--8a12c9c6.docx",
  "output_status": "builder/older/status/embedding-vc--software-engineer-applied-ai-product--8a12c9c6.json",
  "output_answers": "builder/older/answers/embedding-vc--software-engineer-applied-ai-product--8a12c9c6.json",
  "output_cover_letter": "builder/older/cover_letters/embedding-vc--software-engineer-applied-ai-product--8a12c9c6.docx",
  "job_link": "https://jobs.ashbyhq.com/embedding-vc/4b7b35d9-6a2c-43a2-8c36-2bf6974e3b0f",
- "apply_link": "https://jobs.ashbyhq.com/embedding-vc/4b7b35d9-6a2c-43a2-8c36-2bf6974e3b0f",
+ "apply_link": "https://jobs.ashbyhq.com/embedding-vc/4b7b35d9-6a2c-43a2-8c36-2bf6974e3b0f/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Location",
+  "[PROFILE, optional] LinkedIn Profile"
  ]
 }

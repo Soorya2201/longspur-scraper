@@ -33,23 +33,73 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT KERNEL\n\nKERNEL is infrastructure for AI agents to use the internet. Agents buy things, run back-office operations and test apps on KERNEL cloud browsers designed for performance, reliability and scale, with identity, observability and payments built in. KERNEL works with any agent harness or model and is trusted by Town, Middesk, Framer, Vercel and more than 20,000 teams. Founded in 2025, we recently raised a $60M Series B led by Lightspeed, bringing our total funding to $82M from top investors including Accel and Y Combinator.\n\nOur vision is to be the Internet runtime for agents. Agent traffic now outpaces human traffic. The web needs new rails for access, identity, and trust and we’re building them.\n\n\nhttps://www.onkernel.com/docs/careers/devrel-engineer#about-the-role\n\nAbout the role\n\nDevelopers are our core users, so developer experience is our product. Developer Relations at Kernel sits within Product & Growth. You’ll own how developers find, learn and succeed with Kernel, from the first npm install to running agents in production. You’ll ship code, docs and content that make developers successful. You’ll also be the most direct line between the builders on the frontier of agents and the team building Kernel.\n\n\n\nWhat you’ll do\n\n - Own the path to a developer’s first success\n\n - Treat Kernel's developer documentation as a first-class product surface\n\n - Build OSS tools, SDK integrations, cookbooks, and integrations that make Kernel’s developer experience more powerful and easier to use\n\n - Create technical content that teaches, including tutorials, blogs, guides, and demos showcasing Kernel's core and emerging capabilities\n\n - Close the feedback loop between our developer community and product insights\n\n - Partner on launches with product and engineering to ensure releases are well documented and are easy to adopt from day one\n\n - Grow the community on GitHub/Slack/Discord/Twitter and in-person events, answering questions and amplifying cool projects\n   \n   \n\nWhat we’re looking for\n\n - Professional work experience in DevRel, developer experience, or as an engineer.\n   \n   - Early-stage or founder experience is a plus.\n\n - You’re a hands-on builder with LLMs and agents. You have shipped things with browser automation, agent frameworks or model APIs, and you have a GitHub to show for it.\n\n - You have a strong engineering foundation. Your background is in software engineering, applied AI or developer tools. You can debug a developer’s integration, write production-quality samples and build lightweight apps end to end.\n\n - You think like a product person. You care about funnels, friction and data. You can turn anecdotes into patterns and patterns into roadmap input.\n\n - You have developer empathy. You know what excites developers, what annoys them and how to speak their language. Our inspirations are Stripe, Supabase, Modal and PlanetScale.\n\n - You communicate clearly. Your style is clear and engaging in writing, video and live talks, and you can explain complex systems simply.\n\n - You have high agency and curiosity. You notice a broken thing and fix it without being asked.\n\n\nhttps://www.onkernel.com/docs/careers/devrel-engineer#what-you-can-expect-as-a-kernel\n\nWhat you can expect as a Kernel\n\n - Industry-competitive salary and equity\n\n - Premium medical + dental coverage + dependent coverage\n\n - Small, high-trust team of senior + staff engineers\n\n - Default async with minimal bureaucracy\n\n - Daily lunches on us\n\n - Unlimited PTO\n\n - 401k + company match\n\n - Relocation assistance\n\n\nhttps://www.onkernel.com/docs/careers/devrel-engineer#hiring-process\n\nHiring process\n\nWe have a simple process focused on real world collaboration and jointly getting to know each other:\n\n 1. 30 minute intro call with one of Kernel’s co-founders\n\n 2. 45-minute technical interview (virtual)\n\n 3. Half-day on-site (virtual or in-person) working with our team on relevant challenges.\n\n 4. Offer!",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/usekernel/b6fa4e1c-ec90-441e-afa1-1abd70ef4700/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn profile",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Twitter handle",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Something you've built in public",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-12T00:56:32Z"
  },
  "output_resume": "builder/older/resumes/kernel--developer-relations--70feec65.docx",
  "output_status": "builder/older/status/kernel--developer-relations--70feec65.json",
  "output_answers": "builder/older/answers/kernel--developer-relations--70feec65.json",
  "output_cover_letter": "builder/older/cover_letters/kernel--developer-relations--70feec65.docx",
  "job_link": "https://jobs.ashbyhq.com/usekernel/b6fa4e1c-ec90-441e-afa1-1abd70ef4700",
- "apply_link": "https://jobs.ashbyhq.com/usekernel/b6fa4e1c-ec90-441e-afa1-1abd70ef4700",
+ "apply_link": "https://jobs.ashbyhq.com/usekernel/b6fa4e1c-ec90-441e-afa1-1abd70ef4700/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Something you've built in public",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn profile",
+  "[PROFILE, required] Twitter handle"
  ]
 }

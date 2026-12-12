@@ -39,11 +39,135 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "About Harbinger\n\nHarbinger is an American industrial technology platform company reinventing the critical systems the world depends on across mobility, power, defense, autonomy and components. The company develops advanced electrification technologies, including all-electric and hybrid medium-duty vehicle platforms, battery and drivetrain systems, energy storage and auxiliary power solutions, autonomous driving technology and defense applications. Harbinger engineers systems from first principles, using deep vertical integration to design safer, more reliable, more capable and more efficient solutions at economic parity. Its technologies serve a range of applications, including medium-duty trucks, recreational vehicles (RVs), mobile healthcare units, power infrastructure and defense vehicles. Harbinger’s mission is to solve the problems industry stopped questioning and raise the standard for what customers should expect.\n\nHarbinger: Familiar Forms. Revolutionary Foundations.\n\nAbout Us\n\nHarbinger is an American commercial electric vehicle (EV) company on a mission to transform an industry starving for innovation. Harbinger’s best-in-class team of EV, battery, and drivetrain experts have pooled their deep experience to bring a first-of-its-kind EV platform to support the growing demand for medium-duty EVs and Hybrids. Harbinger: Familiar Form, Revolutionary Foundation.\n\nRole Overview\n\nThe Software Engineer will serve as our internal technical lead for ADAS. You will ensure the integrity of software components and interfaces while collaborating with our external partners (HL Clemonts/HL Mando). A primary focus of this role is system performance, specifically CPU and memory profiling, to measure and optimize stack performance.\n\nKey Responsibilities\n\n• Oversee and maintain software components and interfaces for ADAS .\n\n• Conduct detailed CPU and memory profiling to monitor stack performance.\n\n• Act as the key integration contact for external partners, ensuring high-quality deliverables.\n\n• Lead integration projects end-to-end with a high degree of autonomy and minimal supervision.\n\n• Integrate and validate ADAS software components across ECUs, sensors, and vehicle platforms.\n\n• Bring up and troubleshoot embedded Linux and automotive software stacks.\n\n• Debug communication issues across CAN, CAN FD, Automotive Ethernet, SOME/IP, DoIP, UDP, and TCP networks.\n\n• Support software releases, deployment, and vehicle integration activities.\n\n• Develop and maintain test, validation, and automation frameworks using Python and scripting tools.\n\n• Analyze logs, traces, and network captures to identify and resolve system-level issues.\n\n• Collaborate with perception, controls, platform, systems, and validation teams to ensure feature readiness.\n\n• Support SIL, HIL, replay, and vehicle-level testing activities.\n\n• Maintain software configuration, branching, and release management processes.\n\n• Create and maintain technical documentation, interface definitions, and integration procedures.\n\n• Performance Analysis: CPU, memory, task scheduling, latency analysis, and optimization on embedded multi-core MCU/SoC platforms.\n\nRequired Skills & Experience\n\n• Significant experience in development, specifically with microcontrollers.\n\n• Strong proficiency in C/C++ and Python.\n\n• Experience with Embedded Linux development and debugging.\n\n• Solid understanding of CAN, CAN FD, Automotive Ethernet, SOME/IP, and UDP/TCP networking.\n\n• Experience with automotive diagnostics (UDS, DTCs).\n\n• Familiarity with DDS, or similar middleware technologies.\n\n• Experience with CI/CD pipelines, Git, and modern build systems.\n\n• Proficiency with debugging tools such as Wireshark, CANoe, CANalyzer, GDB, and tcpdump.\n\n• Experience with log analysis, replay systems, and validation workflows.\n\nPreferred Qualifications\n\n• Proficiency with Ethernet, CAN\n\n• Experience with AUTOSAR.\n\n• Knowledge of ISO 26262 functional safety concepts.\n\n• Experience with MCAP, ROS bag, and large-scale data collection systems.\n\n• Exposure to vehicle testing, HIL/SIL environments, and ADAS development workflows.\n\n• Experience supporting software integration through production vehicle launches.\n\n• Understand state-of-the-art Agentic Coding\n\nKey Benefits & Perks:\n\n• Comprehensive Health, Dental & Vision (HDV) – 100% employee covered\n\n• Early-stage Stock Options\n\n• Robust Retirement Savings (401k, HSA, FSA)\n\n• Generous Paid Time Off (PTO) & Parental Leave\n\n• Annual Vacation Bonus\n\n• Wellness & Fertility Benefits\n\n• Cell Phone Stipend\n\n• Complimentary Meals & Stocked Kitchens\n\nCalifornia Pay Range\n\n$120,000—$180,000 USD\n\nEqual Opportunity\n\nHarbinger is an equal opportunity employer and complies with all applicable federal, state, and local fair employment practices laws. All qualified applicants will receive consideration for employment without regard to race, color, religion, national origin, ancestry, sex, sexual orientation, gender, gender expression, gender identity, genetic information or characteristics, physical or mental disability, marital/domestic partner status, age, military/veteran status, medical condition, or any other characteristic protected by law.\n\nHarbinger is committed to ensuring that our hiring process is accessible for persons with disabilities. If you have a disability or limitation, such as those covered by the Americans with Disabilities Act, that requires accommodations to assist you in the search and application process, please email us at info@harbingermotors.com.\n\nCandidate Data Privacy\n\nHarbinger may collect, use and disclose your personal information or personal data (within the meaning of the applicable data protection laws) when you apply for employment and/or participate in our recruitment processes (“Candidate Personal Data”). This data includes contact, demographic, communications, educational, professional, employment, social media/website, network/device, recruiting system usage/interaction, security and preference information. Harbinger may use your Candidate Personal Data for the purposes of (i) tracking interactions with our recruiting system; (ii) carrying out, analyzing and improving our application and recruitment process, including assessing you and your application and conducting employment, background and reference checks; (iii) establishing an employment relationship or entering into an employment contract with you; (iv) complying with our legal, regulatory and corporate governance obligations; (v) recordkeeping; (vi) ensuring network and information security and preventing fraud; and (vii) as otherwise required or permitted by applicable law.\n\nHarbinger may share your Candidate Personal Data with (i) internal personnel who have a need to know such information in order to perform their duties, including individuals on our HR, legal, and finance teams, and the team(s) with the position(s) for which you are applying; (ii) Harbinger affiliates; and (iii) Harbinger’s service providers, including providers of background checks, staffing services, and cloud services.\n\nHarbinger may transfer or store internationally your Candidate Personal Data, including to or in the United States, Canada, the United Kingdom, and the European Union and in the cloud, and this data may be subject to the laws and accessible to the courts, law enforcement and national security authorities of such jurisdictions.\n\nPlease note that we are currently not accepting applications from third party application services. Any unsolicited resumes or candidate profiles submitted in response to our job posting shall be considered the property of Harbinger and are not subject to payment of referral or placement fees if any such candidate is later hired by Harbinger unless you have a signed written agreement in place with us which covers the applicable job posting.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/harbingermotors/jobs/5173416007",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "If you do not currently reside near the location in which this role is located, are you willing to relocate?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require Harbinger Motors to commence (“sponsor”) an immigration case in order to employ you (for example, H-1B or other employment-based immigration cases)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-12T00:56:20Z"
  },
  "output_resume": "builder/older/resumes/harbinger-motors-inc--software-engineer-adas--e21750c7.docx",
  "output_status": "builder/older/status/harbinger-motors-inc--software-engineer-adas--e21750c7.json",
@@ -54,8 +178,21 @@
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] If you do not currently reside near the location in which this role is located, are you willing to relocate?  (options: Yes | No)",
+  "[ANSWER, required] Will you now or in the future require Harbinger Motors to commence (“sponsor”) an immigration case in order to employ you (for example, H-1B or other employment-based immigration cases)?  (options: Yes | No)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] Website",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
  ]
 }

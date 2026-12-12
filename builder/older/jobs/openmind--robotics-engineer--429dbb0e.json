@@ -29,23 +29,97 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "About OpenMind\n\nOpenMind builds robots (hardware + software) that operate proficiently in the real world. We're looking for Robotics Engineers who can dream of new robot capabilities (navigation, sensing, autonomy, and others), help build working prototypes, and help to take them to final manufactured and deployed robots. You'll be surrounded by robot engineers, rapid prototyping hardware, and lots of different parts and sensors. You will work with engineers, researchers, and designers to solve problems across software, autonomy, and hardware.\n\n \n\nWhat you will do\n\n - Think, invent, and build.\n\n \n\nWe are looking for a combination of these skills and experiences\n\n - You've built a robot yourself. You've designed, built, and tested a rover, drone, or fixed-wing aircraft in the real world. We want to understand what you built, the decisions you made, and what happened when you tested it.\n\n - You've written the software that makes it work. You have a GitHub repository containing software you wrote to control, guide, or make your robot autonomous, and you can explain its architecture and implementation.\n\n - You're enthusiastic about learning across the full stack. You're willing to work across software, autonomy, and robotics hardware, including areas you haven't mastered yet.\n\n - You're comfortable with your hands. You're good at taking things apart, finding what's wrong, and fixing them.\n\n \n\nWork & Benefits\n\n - Full-time, based on-site in San Francisco, and other sites for field testing\n\n - Responsibility and ownership of real-world robotics projects\n\n - Unlimited PTO\n\n - Compensation: $130K to 250K\n\n - Equity\n\n - Opportunity to build and deploy Physical AI solutions on real robots across diverse applications",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/openmind/1ce67677-727e-4a6b-89f8-57a2542fc708/application",
+  "questions": [
+   {
+    "label": "Full Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please upload your most recent resume here:",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Where are you currently based?",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This is a full-time onsite role based out of our office in San Francisco, CA. Are you able to commit to this requirement?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "GitHub",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Personal projects",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-12T00:56:43Z"
  },
  "output_resume": "builder/older/resumes/openmind--robotics-engineer--429dbb0e.docx",
  "output_status": "builder/older/status/openmind--robotics-engineer--429dbb0e.json",
  "output_answers": "builder/older/answers/openmind--robotics-engineer--429dbb0e.json",
  "output_cover_letter": "builder/older/cover_letters/openmind--robotics-engineer--429dbb0e.docx",
  "job_link": "https://jobs.ashbyhq.com/openmind/1ce67677-727e-4a6b-89f8-57a2542fc708",
- "apply_link": "https://jobs.ashbyhq.com/openmind/1ce67677-727e-4a6b-89f8-57a2542fc708",
+ "apply_link": "https://jobs.ashbyhq.com/openmind/1ce67677-727e-4a6b-89f8-57a2542fc708/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Please upload your most recent resume here:",
+  "[ANSWER, required] Where are you currently based?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status?",
+  "[ANSWER, required] This is a full-time onsite role based out of our office in San Francisco, CA. Are you able to commit to this requirement?",
+  "[ANSWER, required] Personal projects",
+  "[PROFILE, required] Full Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] GitHub"
  ]
 }

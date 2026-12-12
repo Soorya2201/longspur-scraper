@@ -41,23 +41,65 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "MEMBER OF TECHNICAL STAFF - ML PERFORMANCE\n\n\nABOUT US\n\nVeeda AI is building the next generation of multimodal foundation world models for Physical AI. We're a small, fast-moving team of engineers and researchers from leading AI labs, tackling some of the most challenging problems at the intersection of AI, robotics, and embodied intelligence. If you're excited about pushing the boundaries of what's possible with Physical AI, you'll have the opportunity to make an outsized impact from day one.\n\n\n\n\nRESPONSIBILITIES\n\n - Distributed Training Throughput: Own step time and model FLOPs utilization for multi-node video world model training, choosing the tensor, context, and expert parallelism mix in PyTorch FSDP2 and Megatron-Core rather than inheriting a default.\n\n - Inference Throughput Optimization: Profile end-to-end latency, GPU utilization, memory pressure, and kernel efficiency with PyTorch Profiler, Nsight Systems, Nsight Compute, and torch.utils.benchmark, then improve throughput through torch.compile/Inductor, CUDA Graphs, mixed and low precision, quantization, operator fusion, and multi-GPU serving.\n\n - Precision & Numerical Stability: Take BF16, FP8, and NVFP4 recipes from running to converging on Blackwell, chasing scaling-factor and accumulation bugs into the video tokenizer and VAE layers where the activation outliers actually live.\n\n - Kernels & Compilation: Write and tune the CUDA and Triton kernels PyTorch does not give us, driving FlashAttention-4, FlexAttention, and torch.compile integration so quadratic attention over long video sequences stops setting step time.\n\n - Communication & Overlap: Tune NCCL collectives and compute/communication overlap across NVLink domains and the fabric, using the NCCL flight recorder to turn a watchdog timeout into a named rank and collective, not a restart.\n\n - Fault Diagnostics & Recovery: Build the detection layer for silent data corruption (SDC), stuck CUDA kernels, and \"card-freeze\" hangs, plus asynchronous and tiered checkpointing that makes an interruption cost minutes rather than a day.\n\n\n\n\nREQUIREMENTS\n\n - Bachelor's degree or equivalent hands-on experience in Computer Science, Computer Engineering, or a related technical field.\n\n - Deep hands-on experience with PyTorch and at least one large-scale parallelism stack (FSDP2, Megatron-Core, TorchTitan, or DeepSpeed) on real multi-node jobs, not single-node approximations.\n\n - Fluency in Python and C++/CUDA with the ability to predict where a kernel will stall from its memory access pattern before profiling.\n\n - Experience profiling live training and inference runs with Nsight Systems or the PyTorch profiler and translating traces into quantifiable step-time or MFU improvements.\n\n - Expertise in at least one of low-precision numerics, kernel authoring, or large-run fault diagnosis, and credibility in the others.\n\n\n\n\nNICE TO HAVE\n\n - Experience optimizing training or inference workloads across very large GPU clusters, including topology-aware placement, scaling efficiency, performance isolation, and diagnosing failures that emerge only at fleet scale.\n\n - Experience writing Triton, CUTLASS, or CuTe-DSL kernels, or contributing to open-source kernel libraries.\n\n - Experience implementing context or sequence parallelism for long-horizon video or high-token-count models.\n\n - Experience running or porting large training workloads on AMD GPUs (ROCm) or Google TPUs (JAX/XLA).\n\n - Experience building fault-tolerant training with elastic world size, dynamic node re-queueing, or asynchronous distributed checkpointing.\n\n - Experience optimizing generative inference for interactive rollouts, including few-step samplers, distillation, and KV or latent caching.\n\n - Publications or presentations on machine learning systems, compilers, or high-performance kernels.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/veeda-ai/a1867d78-1e57-4799-9a15-a9dbab797bc6/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why do you want to work at Veeda AI?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Describe your most significant accomplishment",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-12T00:55:10Z"
  },
  "output_resume": "builder/older/resumes/veeda-ai--member-of-technical-staff-ml-performance--34ab9643.docx",
  "output_status": "builder/older/status/veeda-ai--member-of-technical-staff-ml-performance--34ab9643.json",
  "output_answers": "builder/older/answers/veeda-ai--member-of-technical-staff-ml-performance--34ab9643.json",
  "output_cover_letter": "builder/older/cover_letters/veeda-ai--member-of-technical-staff-ml-performance--34ab9643.docx",
  "job_link": "https://jobs.ashbyhq.com/veeda-ai/a1867d78-1e57-4799-9a15-a9dbab797bc6",
- "apply_link": "https://jobs.ashbyhq.com/veeda-ai/a1867d78-1e57-4799-9a15-a9dbab797bc6",
+ "apply_link": "https://jobs.ashbyhq.com/veeda-ai/a1867d78-1e57-4799-9a15-a9dbab797bc6/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Why do you want to work at Veeda AI?",
+  "[ANSWER, required] Describe your most significant accomplishment",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
  ]
 }

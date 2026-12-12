@@ -33,23 +33,73 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "Augrade is an AI Native platform Accelerating construction workflows to help Owners, Real estate developers & GCs, predict project risk, prevent delays & protect their margins across every stage of the project, from concept to completion & beyond.\n\nWe’ve been around for 3 yrs but started active projects in the last 11 months, have since then completed 120+ projects worth $5.8B across 5 countries with a small highly technical team of 32 people. We have 2 main offices in SF & Blr with 2 more opening soon in Dubai & Saudi Arabia.\n\nIf you're interested in joining an early stage AI startup building foundational models, geometric and physics engines from scratch to transform how the world designs and builds infrastructure, with real autonomy and the resources to solve hard problems, apply or reach out to us today.\n\n\n\n\nABOUT THE ROLE\n\nAugrade is building an AI-native Digital construction platform to automate how the physical world is modeled, estimated, and constructed. We are moving beyond manual & tedious workflows towards fully automated building generation from raw 2D or spatial data using AI. As a Founding AI Engineer for Scan-to-BIM on our core AI/3D team, you will own the problem end-to-end: from raw 3D data to semantically rich building models. This is not a BIM modeling role. It is a systems and algorithms role focused on building the pipelines that make BIM modeling obsolete. You have built real systems on 3D spatial data — point clouds, meshes, or volumetric representations — and you understand the gap between academic reconstruction benchmarks and messy, production-scale building scans. You have debugged geometry pipelines, wrestled with coordinate systems and registration drift, and shipped something that ran on data you did not control.\n\n\n\n\nWHAT YOU'LL OWN\n\n - End-to-end pipeline ownership. You design and ship the full scan-to-BIM stack — ingestion, registration, semantic segmentation, geometric reasoning, and parametric model generation. You set the accuracy bar and you own it when it breaks.\n\n - 3D scene understanding at building scale. Build and improve algorithms for classifying, segmenting, and reconstructing building elements — walls, floors, ceilings, MEP — from real-world, noisy, incomplete scan data. You're not running benchmarks. You're solving problems that benchmarks don't cover yet.\n\n - BIM generation, not BIM consumption. Translate model outputs into IFC-compliant, Revit-compatible structures that AEC teams can actually build from. Own the bridge layer between AI predictions and production BIM — understand both the geometry and the downstream contractual requirements.\n\n - Define what \"correct\" means. Build the evaluation frameworks, accuracy benchmarks, and validation pipelines that measure not just model performance, but constructibility and real-world usability. If there's no metric for it yet, you create it.\n\n\nABOUT YOU\n\n - Hands-on experience with 3D computer vision, LiDAR/point cloud processing, or large-scale geometric reconstruction — in production, not just research.\n\n - Strong Python and/or C++; you can architect and ship a pipeline end-to-end, not just contribute components.\n\n - Working knowledge of Open3D, PCL, or equivalent 3D processing frameworks.\n\n - Ability to move fast in ambiguous problem spaces — first principles thinking, not playbook execution.\n\n\nNICE TO HAVE\n\n - Experience with semantic or instance segmentation of 3D data (e.g., walls, floors, ceilings)\n\n - Exposure to graph neural networks or learning on 3D/graph-structured data\n\n - Background in digital twins, reality capture, or building reconstruction systems\n\n - Experience with procedural or parametric model generation\n\n - Prior work bridging AI outputs with CAD/BIM tools\n\n\nBENEFITS\n\n - Generous PTO / sick leave\n\n - ESOPs (commensurate with impact)\n\n - Visa sponsorship (for select candidates)\n\n - More as the team grows",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/augrade/743809df-cc8b-41f6-ac98-f54138623c0b/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you open to relocating if needed and able to work from our downtown San Francisco office four days per week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-12T00:57:05Z"
  },
  "output_resume": "builder/older/resumes/augrade-inc--founding-ai-engineer-scan-to-bim--4210b7a2.docx",
  "output_status": "builder/older/status/augrade-inc--founding-ai-engineer-scan-to-bim--4210b7a2.json",
  "output_answers": "builder/older/answers/augrade-inc--founding-ai-engineer-scan-to-bim--4210b7a2.json",
  "output_cover_letter": "builder/older/cover_letters/augrade-inc--founding-ai-engineer-scan-to-bim--4210b7a2.docx",
  "job_link": "https://jobs.ashbyhq.com/augrade/743809df-cc8b-41f6-ac98-f54138623c0b",
- "apply_link": "https://jobs.ashbyhq.com/augrade/743809df-cc8b-41f6-ac98-f54138623c0b",
+ "apply_link": "https://jobs.ashbyhq.com/augrade/743809df-cc8b-41f6-ac98-f54138623c0b/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Are you open to relocating if needed and able to work from our downtown San Francisco office four days per week?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone Number",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn Profile"
  ]
 }

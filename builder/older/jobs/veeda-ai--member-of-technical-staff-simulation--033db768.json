@@ -38,23 +38,65 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "MEMBER OF TECHNICAL STAFF - SIMULATION\n\n\nABOUT US\n\nVeeda AI is building the next generation of multimodal foundation world models for Physical AI. We're a small, fast-moving team of engineers and researchers from leading AI labs, tackling some of the most challenging problems at the intersection of AI, robotics, and embodied intelligence. If you're excited about pushing the boundaries of what's possible with Physical AI, you'll have the opportunity to make an outsized impact from day one.\n\n \n\n\nRESPONSIBILITIES\n\n - Simulator integration: Help us connect our world models to existing simulator APIs that customers are familiar with (Isaac Lab, Carla, etc).\n\n - Harness engineering: Rethink \"classical\" to become a physical AI equivalent of an LLM coding harness.\n\n - Synthetic data generation: Own the moment when the world model and policy close the loop, collect success/failure cases of both algorithms.\n\n - Scene & Asset Pipelines: Build procedural scene generation and articulated asset authoring on OpenUSD, URDF, and MJCF, with automated convex decomposition, inertial-property assignment, and the QA that stops a broken asset reaching a training run.\n\n - Throughput & Determinism: Help us keep rollouts replayable under a fixed seed and configuration so a regression can be bisected.\n\n - Environment API & Fidelity: Own the interface policy training runs against (Gymnasium-style APIs, Isaac Lab managers) and the regression benchmarks that score both task success and divergence from real-hardware traces.\n\n \n\n\nREQUIREMENTS\n\n - Bachelor's degree or equivalent hands-on experience in Computer Science, Computer Graphics, Robotics, or a related technical field.\n\n - Experience building or substantially extending a physics engine or simulation framework (Newton, MuJoCo, PhysX, or something proprietary).\n\n - Strong C++ and Python skills and experience writing GPU code in CUDA, NVIDIA Warp, or an equivalent data-parallel framework.\n\n - Fluency in 3D content pipelines (OpenUSD, glTF, meshes, materials, coordinate frames, units, inertias) and their intricacies.\n\n - Ability to measure simulation fidelity and close quantified gaps between simulators and the hardware they model.\n\n \n\n\nNICE TO HAVE\n\n - Development experience with OpenUSD tooling or Omniverse Kit extensions.\n\n - Scalable procedural content generation skills (Infinigen, Houdini, Blender Geometry Nodes).\n\n - Experience with differentiable simulation or gradient-based system identification.\n\n - Experience building 3D Gaussian splatting or NeRF reconstruction pipelines with simulatable outputs.\n\n - Sensor modeling skills using real device characterization data (lidar, radar, event cameras, tactile arrays).\n\n - Contributions to open-source simulation projects (Newton, MuJoCo Warp, Isaac Lab, mjlab).",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/veeda-ai/36412e0a-cc60-497a-8244-c475b4616aa6/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why do you want to work at Veeda AI?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Describe your most significant accomplishment",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-12T00:56:47Z"
  },
  "output_resume": "builder/older/resumes/veeda-ai--member-of-technical-staff-simulation--033db768.docx",
  "output_status": "builder/older/status/veeda-ai--member-of-technical-staff-simulation--033db768.json",
  "output_answers": "builder/older/answers/veeda-ai--member-of-technical-staff-simulation--033db768.json",
  "output_cover_letter": "builder/older/cover_letters/veeda-ai--member-of-technical-staff-simulation--033db768.docx",
  "job_link": "https://jobs.ashbyhq.com/veeda-ai/36412e0a-cc60-497a-8244-c475b4616aa6",
- "apply_link": "https://jobs.ashbyhq.com/veeda-ai/36412e0a-cc60-497a-8244-c475b4616aa6",
+ "apply_link": "https://jobs.ashbyhq.com/veeda-ai/36412e0a-cc60-497a-8244-c475b4616aa6/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Why do you want to work at Veeda AI?",
+  "[ANSWER, required] Describe your most significant accomplishment",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
  ]
 }

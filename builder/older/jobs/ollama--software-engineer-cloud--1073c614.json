@@ -35,23 +35,97 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "Ollama is the most popular way for developers to access open models. What started as an open-source, local-first runtime is now the largest developer network in the open-model ecosystem: 8.9 million monthly active developers and over 67,000+ community-built integrations. We're backed by Y Combinator, Benchmark, 8VC, and Theory Ventures.\n\nOur team is small and talent dense. We're flat, low-ego, and fast-moving. We like people who are truth-seeking, passionate, design-driven, and who enjoy shipping code.\n\n\n\n\nABOUT THE ROLE\n\nYou'll build Ollama’s cloud, a scalable inference platform that lets developers run large, capable open models in their workflow. You'll work on high-throughput, low-latency distributed systems — inference serving, GPU fleet management, routing, metering, and the platform that Pro, Max, Team, and Enterprise customers rely on to process trillions of tokens.\n\n\n\n\nWHAT YOU'LL DO\n\n - Build and scale the inference platform that serves every request from ollama.com http://ollama.com.\n\n - Design the routing and capacity layer that places workloads across GPUs and regions for cost, latency, and availability.\n\n - Own multi-tenant infrastructure: isolation, quotas, usage metering, billing, and Pro/Max/team/enterprise tiering.\n\n - Build the reliability, observability, and cost controls for our team and customers\n\n\n\n\nYOU MAY BE A FIT IF\n\n - You have deep experience with high-throughput, low-latency distributed systems — inference serving, traffic routing, real-time data pipelines, or large-scale APIs.\n\n - You're comfortable with cost/performance tradeoffs at scale and have owned a production service end-to-end.\n\n - You've worked with Kubernetes, GPU scheduling, or inference infrastructure.\n\n - You think in terms of reliability, SLOs, and honest capacity planning.\n\n - Bonus: experience building an inference platform, GPU fleet management, or billing/metering for an AI service.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/ollama/567a71e0-dd66-4af9-8a53-4135c87b06bd/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Location",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "In the SF / Palo Alto area now and able to come into the office",
+     "Interested in fully or mostly remote roles only",
+     "Able to relocate"
+    ],
+    "kind": "profile"
+   },
+   {
+    "label": "Require visa sponsorship?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "No, I'm eligible to work indefinitely without employer sponsorship",
+     "No, OPT or might need sponsorship later",
+     "Yes, require H1B or other sponsorship"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you hear about this role?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Optional: Anything else you would like to share?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-12T00:56:07Z"
  },
  "output_resume": "builder/older/resumes/ollama--software-engineer-cloud--1073c614.docx",
  "output_status": "builder/older/status/ollama--software-engineer-cloud--1073c614.json",
  "output_answers": "builder/older/answers/ollama--software-engineer-cloud--1073c614.json",
  "output_cover_letter": "builder/older/cover_letters/ollama--software-engineer-cloud--1073c614.docx",
  "job_link": "https://jobs.ashbyhq.com/ollama/567a71e0-dd66-4af9-8a53-4135c87b06bd",
- "apply_link": "https://jobs.ashbyhq.com/ollama/567a71e0-dd66-4af9-8a53-4135c87b06bd",
+ "apply_link": "https://jobs.ashbyhq.com/ollama/567a71e0-dd66-4af9-8a53-4135c87b06bd/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Require visa sponsorship?  (options: No, I'm eligible to work indefinitely without employer sponsorship | No, OPT or might need sponsorship later | Yes, require H1B or other sponsorship)",
+  "[ANSWER, optional] How did you hear about this role?",
+  "[ANSWER, optional] Optional: Anything else you would like to share?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Current Location  (options: In the SF / Palo Alto area now and able to come into the office | Interested in fully or mostly remote roles only | Able to relocate)",
+  "[PROFILE, required] LinkedIn Profile"
  ]
 }

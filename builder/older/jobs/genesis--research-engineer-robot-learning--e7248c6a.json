@@ -33,23 +33,105 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "What You’ll Do\n\n - Develop and optimize a learning-based robotic manipulation control stack\n\n - Design and maintain a teleoperation system with smooth, precise motion and low latency\n\n - Train robotic policies for manipulation and locomotion with reinforcement learning and imitation learning\n\n - Deploy robotic policies and diagnose latency or bottlenecks in the control pipeline\n\n - Analyze and minimize the sim-to-real gap by co-optimizing simulation and real-world robot behavior\n\n - Collaborate with a team of driven individuals committed to building general-purpose Physical AI\n\n\n\nWhat You’ll Bring\n\n - Passion for your craft and demonstrated excellence in robotics engineering\n\n - Exceptional ownership and initiative—finding and solving problems independently\n\n - Focus, attention to detail, patience, and a methodical approach to complex tasks\n\n - Production-level expertise in modern Python or C++\n\n - Extensive experience building and deploying real-world learning-based robotic systems (5+ years)\n\n - Bonus: Hands-on experience troubleshooting and maintaining robotic systems across mechanical, electrical, and software components",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/genesis/25cf2fe6-6d4f-4c57-a012-d2780afaaa98/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Personal website or GitHub",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why do you want to work at  Genesis?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your most significant accomplishments?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Your Location (City, Country)",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently legally authorized to work in the country where this role is based?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your base salary expectations?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-12T00:56:59Z"
  },
  "output_resume": "builder/older/resumes/genesis--research-engineer-robot-learning--e7248c6a.docx",
  "output_status": "builder/older/status/genesis--research-engineer-robot-learning--e7248c6a.json",
  "output_answers": "builder/older/answers/genesis--research-engineer-robot-learning--e7248c6a.json",
  "output_cover_letter": "builder/older/cover_letters/genesis--research-engineer-robot-learning--e7248c6a.docx",
  "job_link": "https://jobs.ashbyhq.com/genesis/25cf2fe6-6d4f-4c57-a012-d2780afaaa98",
- "apply_link": "https://jobs.ashbyhq.com/genesis/25cf2fe6-6d4f-4c57-a012-d2780afaaa98",
+ "apply_link": "https://jobs.ashbyhq.com/genesis/25cf2fe6-6d4f-4c57-a012-d2780afaaa98/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Why do you want to work at  Genesis?",
+  "[ANSWER, required] What are your most significant accomplishments?",
+  "[ANSWER, required] Your Location (City, Country)",
+  "[ANSWER, required] Are you currently legally authorized to work in the country where this role is based?",
+  "[ANSWER, optional] What are your base salary expectations?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Personal website or GitHub",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Resume"
  ]
 }

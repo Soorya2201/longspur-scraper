@@ -38,23 +38,65 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT THE ROLE\n\nJoin a pre-seed AI startup as Engineer #4 on the founding team, working directly with the CTO and fellow founding engineers. This is a high-ownership, fast-paced role where you'll ship features to production daily and own entire product areas from concept to deployment. The company is building fully agentic systems that automate complex workflows — technically challenging, high-impact work at the earliest stage.\n\n\nWHAT YOU'LL DO\n\n - Ship features to production on a daily cadence\n\n - Own end-to-end product areas from initial concept through deployment\n\n - Design, build, and consume REST APIs on the backend\n\n - Build scalable frontend interfaces with React\n\n - Integrate AI/ML capabilities using providers such as OpenAI or Claude\n\n - Collaborate closely with the CTO and founding team to define technical direction\n\n - Model and manage data using PostgreSQL and Supabase\n\n\nWHAT WE'RE LOOKING FOR\n\nRequired:\n\n - Proficiency in full-stack development with TypeScript/JavaScript and Python\n\n - Backend experience with Node.js and REST API design/consumption\n\n - Frontend experience with React for building scalable UIs\n\n - Experience with PostgreSQL and Supabase for data modeling and storage\n\n - Hands-on experience integrating AI/ML features via providers like OpenAI or Claude\n\n - Ability to thrive in a founding-stage startup environment — owning features and shipping rapidly\n\n - Strong communication and cross-functional collaboration skills\n\n - Willingness to work on-site in San Francisco (hackerhouse environment) or commute as needed\n\n\nLOCATION & WORK ARRANGEMENT\n\nThis role is based on-site in San Francisco, CA. The team works out of a shared hackerhouse/office environment. Visa sponsorship is available.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Clera/57346380-14a8-43ce-ae53-a0f2007e281a/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you have work authorization to work in that country?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-12T00:56:37Z"
  },
  "output_resume": "builder/older/resumes/clera--founding-engineer--39d53839.docx",
  "output_status": "builder/older/status/clera--founding-engineer--39d53839.json",
  "output_answers": "builder/older/answers/clera--founding-engineer--39d53839.json",
  "output_cover_letter": "builder/older/cover_letters/clera--founding-engineer--39d53839.docx",
  "job_link": "https://jobs.ashbyhq.com/Clera/57346380-14a8-43ce-ae53-a0f2007e281a",
- "apply_link": "https://jobs.ashbyhq.com/Clera/57346380-14a8-43ce-ae53-a0f2007e281a",
+ "apply_link": "https://jobs.ashbyhq.com/Clera/57346380-14a8-43ce-ae53-a0f2007e281a/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Do you have work authorization to work in that country?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn"
  ]
 }

@@ -40,23 +40,113 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "Inferact's mission is to grow vLLM as the world's AI inference engine and accelerate AI progress by making inference cheaper and faster. Founded by the creators and core maintainers of vLLM, we sit at the intersection of models and hardware—a position that took years to build.\n\n \n\n\nABOUT THE ROLE\n\nWe're looking for an inference runtime engineer to push the boundaries of what's possible in LLM and diffusion model serving. Models grow larger. Architectures shift: mixture-of-experts, multimodal, agentic. Every breakthrough demands innovations on the inference engine itself. You'll work at the core of vLLM, optimizing how models execute across diverse hardware and architectures. Your work will directly impact how the world runs AI inference.\n\n \n\n\nSKILLS AND QUALIFICATIONS\n\nMinimum qualifications:\n\n - Bachelor's degree or equivalent experience in computer science, engineering, or similar.\n\n - Deep understanding of transformer architectures and their variants.\n\n - Strong programming skills in Python with experience in PyTorch internals.\n\n - Experience with LLM inference systems (vLLM, TensorRT-LLM, SGLang, TGI).\n\n - Ability to read and implement model architectures and inference techniques from research papers.\n\n - Demonstrate the ability to contribute performant and maintainable code and debug in complex ML codebases.\n\nPreferred qualifications:\n\n - Deep understanding of KV-cache memory management, prefix caching, and hybrid model serving.\n\n - Familiarity with RL frameworks and algorithms for LLMs.\n\n - Experience with multimodal inference (audio/image/video/text).\n\n - Contributions to open-source ML or system infrastructure projects.\n\nBonus points if you have:\n\n - Implemented core features in vLLM or other inference engine projects.\n\n - Contributed to vLLM integrations (verl, OpenRLHF, Unsloth, LlamaFactory, etc).\n\n - Written widely-shared technical blogs or side projects on vLLM or LLM inference.\n   \n    \n\n\nLOGISTICS\n\n - Location: This role is based in San Francisco, California. Will consider remote in the US for exceptional candidates.\n\n - Compensation: Depending on background, skills, and experience, the expected annual salary range for this position is $200,000 - $400,000 USD + equity.\n\n - Visa sponsorship: We sponsor visas on a case-by-case basis.\n\n - Benefits: Inferact offers generous health, dental, and vision benefits as well as 401(k) company match.\n\n \n\nInferact, Inc. is an E-Verify company, and you may review the Notice of E-Verify Participation https://drive.google.com/file/d/1TWSDK2aZycxydMvPle230QSwuQtuNIyM/view?usp=sharing and the Right to Work posters in English and Spanish https://drive.google.com/file/d/1WxUM6hcXhb3CuJ_nWgnMmHF99XsuT9sI/view?usp=sharing.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/inferact/43c0ca54-fcf5-41fa-83a1-38800c75ccc0/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub Handle",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please share a link to a personal project, open-source contribution, or technical blog post that you're most proud of or find most relevant to this role.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This is an on-site role based in San Francisco. If you're not already local, would you be open to relocating?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Describe an inference serving, runtime, or model-serving system you personally built or owned that represents your work. Be specific about which part you owned, built, or contributed to.",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Describe one latency, throughput, memory, or reliability optimization you shipped on an inference path. To the extent possible, please include before-and-after numbers and how you measured them.",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about something significant you built, fixed, or changed that nobody asked you to. What made you decide it was worth doing, how did you get it shipped, and what happened as a result?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-12T00:56:24Z"
  },
  "output_resume": "builder/older/resumes/inferact--member-of-technical-staff-inference--4dc785d0.docx",
  "output_status": "builder/older/status/inferact--member-of-technical-staff-inference--4dc785d0.json",
  "output_answers": "builder/older/answers/inferact--member-of-technical-staff-inference--4dc785d0.json",
  "output_cover_letter": "builder/older/cover_letters/inferact--member-of-technical-staff-inference--4dc785d0.docx",
  "job_link": "https://jobs.ashbyhq.com/inferact/43c0ca54-fcf5-41fa-83a1-38800c75ccc0",
- "apply_link": "https://jobs.ashbyhq.com/inferact/43c0ca54-fcf5-41fa-83a1-38800c75ccc0",
+ "apply_link": "https://jobs.ashbyhq.com/inferact/43c0ca54-fcf5-41fa-83a1-38800c75ccc0/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Please share a link to a personal project, open-source contribution, or technical blog post that you're most proud of or find most relevant to this role.",
+  "[ANSWER, required] This is an on-site role based in San Francisco. If you're not already local, would you be open to relocating?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, optional] Describe an inference serving, runtime, or model-serving system you personally built or owned that represents your work. Be specific about which part you owned, built, or contributed to.",
+  "[ANSWER, optional] Describe one latency, throughput, memory, or reliability optimization you shipped on an inference path. To the extent possible, please include before-and-after numbers and how you measured them.",
+  "[ANSWER, optional] Tell us about something significant you built, fixed, or changed that nobody asked you to. What made you decide it was worth doing, how did you get it shipped, and what happened as a result?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] GitHub Handle",
+  "[PROFILE, required] Resume"
  ]
 }

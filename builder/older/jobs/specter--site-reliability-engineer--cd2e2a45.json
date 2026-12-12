@@ -38,23 +38,57 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "Company Background\nSpecter's mission is to help automate the physical world.\n\nToday, we build video sensors with state-of-the-art AI agents that answer any question, anywhere in their environments. Our systems can automatically detect and reason about any physical activity captured on camera, from security incidents (e.g. perimeter intrusion, theft, LPR), to safety monitoring (e.g. PPE detection, injured people), to operational efficiency (e.g. material tracking, congestion monitoring). We offer both long range wireless (1km range) and wired sensor variants to suit any deployment.\n\nOur co-founders Xerxes and Philip are passionate about empowering our partners in the fast approaching world of physical AI and robotics. We are a small, fast growing team who hail from Anduril, Tesla, Uber, and the U.S. Special Forces.\n\n\n﻿﻿The Role﻿\nWe're hiring a Site Reliability Engineer to own the operational health of our connected sensor platform — spanning a live fleet of edge hardware deployed at customer sites and the cloud infrastructure behind it.\n\nThis is a high-ownership role at the intersection of ops and platform engineering. You'll drive reliability across our sensor fleet — triaging issues in the field, building the systems that prevent them from recurring, and owning the observability that keeps us ahead of problems as we scale. \n\nYou set your own priorities across all three:\nResponsibilities:\nReactive — Triage & Recovery\n\n - Debug and triage issues across a live fleet of diverse Linux-based sensor nodes and edge appliances deployed at customer sites.\n\n - SSH into field hardware to diagnose, patch, and recover systems — often with limited remote access and incomplete information.\n\n - Own site bring-ups end to end; be the person who gets things back online.\n\nSystems Builder — Close the Loop\n\n - Build and maintain fleet management systems: OTA update pipelines, device health tracking, remote diagnostics, and lifecycle tooling.\n\n - Identify repeat fires and eliminate them — build tooling, pre-deployment checks, and root cause processes that prevent recurrence.\n\n - Automate toil relentlessly: if you're doing something twice, you should be scripting it.\n\n - Collaborate with embedded systems, and platform teams to define reliability and deployment requirements.\n\nObservability Owner — Fleet Visibility\n\n - Design and implement observability (logging, metrics, alerting) across edge devices and cloud infrastructure (AWS).\n\n - Surface and close telemetry gaps; build fleet-wide visibility that enables data-driven reliability decisions.\n\n - Develop runbooks, incident response procedures, and participate in on-call rotations.\n\n\n\nQualifications:\n\n - Strong Linux systems administration — comfortable working over SSH in production, not just dev environments.\n\n - Experience with edge or on-prem hardware alongside cloud infrastructure.\n\n - Solid networking fundamentals: DNS, firewalls, VPNs, subnets, secure remote access.\n\n - Scripting or programming in Python, Go, or Bash for operational tooling.\n\n - Familiarity with containerization (Docker, Kubernetes a plus).\n\n - Embedded systems experience — reading firmware logs, understanding hardware-software boundaries, and reasoning about what's happening below the OS is a meaningful edge in this role.\n\n - Deeper cloud experience (AWS infrastructure, IAM, networking, observability tooling) is a strong plus for owning the cloud side of the fleet.\n\n - Rust or C experience — we have firmware in both; being able to read and reason about low-level code accelerates triage significantly.\n\n",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/specter/5442f447-03cc-4734-b9c1-b6723aa818c8/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
   "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "fetched_at": "2026-12-12T00:56:17Z"
  },
  "output_resume": "builder/older/resumes/specter--site-reliability-engineer--cd2e2a45.docx",
  "output_status": "builder/older/status/specter--site-reliability-engineer--cd2e2a45.json",
  "output_answers": "builder/older/answers/specter--site-reliability-engineer--cd2e2a45.json",
  "output_cover_letter": "builder/older/cover_letters/specter--site-reliability-engineer--cd2e2a45.docx",
  "job_link": "https://jobs.ashbyhq.com/specter/5442f447-03cc-4734-b9c1-b6723aa818c8",
- "apply_link": "https://jobs.ashbyhq.com/specter/5442f447-03cc-4734-b9c1-b6723aa818c8",
+ "apply_link": "https://jobs.ashbyhq.com/specter/5442f447-03cc-4734-b9c1-b6723aa818c8/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Linkedin",
+  "[PROFILE, required] Resume"
  ]
 }

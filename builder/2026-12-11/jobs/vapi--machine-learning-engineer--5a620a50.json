@@ -1,0 +1,137 @@
+{
+ "job_id": "vapi--machine-learning-engineer--5a620a50",
+ "date_folder": "2026-12-11",
+ "key": "ashby:1bbff9a1-31a0-49cf-b65a-12dd6158f7c1",
+ "company": "Vapi",
+ "title": "Machine Learning Engineer",
+ "url": "https://jobs.ashbyhq.com/vapi/1bbff9a1-31a0-49cf-b65a-12dd6158f7c1",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 86,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California",
+  "New York"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "data pipelines",
+  "distributed training",
+  "fine-tuning",
+  "gpu",
+  "inference optimization",
+  "llm",
+  "machine learning",
+  "mlops",
+  "python",
+  "pytorch",
+  "reinforcement learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "$230K – $300K • Offers Equity",
+ "posted_at": "2026-12-11T20:35:37Z",
+ "first_seen": "2026-12-12T00:53:58Z",
+ "job_description": "Vapi (/ˈVɑːpi/):\n\n - Voice AI that resolves, not transfers\n\n - Powering 1 billion calls for companies like Amazon Ring, Intuit, ServiceTitan, and New York Life\n\n - Trusted by 1 million developers building the future of voice agents\n\n - Backed by Peak XV, Bessemer, Kleiner Perkins, M12, Y Combinator, and more with $72M raised\n\n - Try talking to Vapi now! https://vapi.ai/\n\n\n\nWhy We’re Hiring This Role:\n\nWe’re investing in our own models across the full voice stack — speech-to-text, LLMs, and text-to-speech — and need an engineer who can take them from training to production.\n\nOur models run on live calls at massive scale, so training is only half the job. Reliable pipelines, evaluation, and deployment matter just as much.\n\nYou’ll own the end-to-end pipeline: data, post-training, evaluation, and the infrastructure that serves models in production. What you build directly shapes how our voice agents sound, understand, and respond.\n\n\n\n\n\nWHAT YOU’LL DO:\n\n30 days: Ramp on Vapi’s voice pipeline and model stack. Audit our current training, evaluation, and deployment workflows and identify the biggest gaps.\n\n60 days: Ship improvements to the training and serving pipeline — reproducible experiments, automated evaluation, versioning, and monitoring. Run your first post-training iteration on a production model.\n\n90 days: Own the end-to-end model lifecycle for at least one part of the voice stack (STT, LLM, or TTS), from data curation and post-training (SFT, preference tuning, RL) through evaluation and production rollout.\n\nOngoing: Build the MLOps foundation the team scales on. Partner with Engineering and Product to turn real call data into better models, and keep models fast, reliable, and cost-efficient in production.\n\n\n\n\n\nWHO YOU ARE:\n\n - You’re a senior or staff-level machine learning engineer with [3–5+] years of hands-on MLOps experience — building training pipelines, model serving, evaluation, and monitoring in production.\n\n - You’ve post-trained models yourself: fine-tuning, SFT, RLHF/DPO, or similar, and you know how to measure whether it worked.\n\n - You’ve trained or adapted speech models — TTS and/or STT — not only large language models.\n\n - You’re comfortable owning the full pipeline, from data and training to deployment and operations, and you can move between research and production without losing rigor.\n\n - You’re fluent in Python and PyTorch, and experienced with distributed training and GPU infrastructure.\n\n - You write clearly, make pragmatic trade-offs, and like shipping fast in a high-growth environment.\n\n - Experience with real-time or low-latency inference, audio data pipelines, or speech evaluation (WER, MOS, latency) is a strong plus.\n   \n   \n   \n   Bonus: You’ve built your own startup.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/vapi/1bbff9a1-31a0-49cf-b65a-12dd6158f7c1/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you able to work in our San Francisco office 3 - 5 days a week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you  authorized to work in the US?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-12T00:54:57Z"
+ },
+ "output_resume": "builder/2026-12-11/resumes/vapi--machine-learning-engineer--5a620a50.docx",
+ "output_status": "builder/2026-12-11/status/vapi--machine-learning-engineer--5a620a50.json",
+ "output_answers": "builder/2026-12-11/answers/vapi--machine-learning-engineer--5a620a50.json",
+ "output_cover_letter": "builder/2026-12-11/cover_letters/vapi--machine-learning-engineer--5a620a50.docx",
+ "job_link": "https://jobs.ashbyhq.com/vapi/1bbff9a1-31a0-49cf-b65a-12dd6158f7c1",
+ "apply_link": "https://jobs.ashbyhq.com/vapi/1bbff9a1-31a0-49cf-b65a-12dd6158f7c1/application",
+ "company_size": "small",
+ "company_size_basis": "4 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (4 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you able to work in our San Francisco office 3 - 5 days a week?",
+  "[ANSWER, required] Are you  authorized to work in the US?",
+  "[ANSWER, required] Will you now or in the future require visa sponsorship?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Linkedin",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location"
+ ]
+}

@@ -38,23 +38,101 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT THE ROLE\n\nDitto is building the agentic social network — where AI agents don’t just assist users, they run the system: understanding people, making decisions, learning from outcomes, and continuously improving how humans meet in the real world.\n\nThis is not a traditional full-stack role.\n\nWe are looking for engineers who want to build systems where AI is the execution layer and humans design, guide, and govern those systems.\n\nIn this role, you will help bring Ditto’s autonomous matchmaking and engagement engine to life. You will build both customer-facing experiences powered by agents and the internal tooling that allows humans and AI to observe, debug, and improve those agents. You will collaborate closely with product, research, and infrastructure to shape the core of Ditto’s agentic platform.\n\n\n\nIN THIS ROLE, YOU WILL\n\n - Build agent-driven product flows across matching, chat, scheduling, and re-engagement\n\n - Own customer-facing social experiences powered by autonomous AI systems\n\n - Design and implement AI-orchestrated pipelines that replace manual workflows\n\n - Create internal tools for humans and AIs to:\n   \n   - inspect system state\n   \n   - debug agent behavior\n   \n   - evaluate outcomes\n   \n   - steer system direction\n\n - Implement feedback loops connecting:\n   \n   - user behavior\n   \n   - agent decisions\n   \n   - real-world outcomes (matches, replies, dates, retention)\n\n - Optimize the system for reliability, speed, and scale\n\n\n\n\nHOW YOU WILL WORK\n\nYou will operate as a manager of AI agents.\n\nYour job is not to write every line of code — it is to:\n\n - Define what agents should do\n\n - Provide the right context\n\n - Design the tools they use\n\n - Validate their outputs\n\n - Build the infrastructure that lets them learn from experience\n\nYou will continuously turn:\n\nHuman workflows → Autonomous systems → Measurable outcomes\n\n\n\n\nWHAT WE’RE LOOKING FOR\n\nWe are looking for engineers who think in systems, loops, and leverage, not just features.\n\nYou should:\n\n - Have built real production systems\n\n - Be comfortable across frontend, backend, and AI\n\n - Understand stateful and autonomous systems\n\n - Be excited by AI as the execution layer, not just an API\n\n\nYOUR BACKGROUND LIKELY INCLUDES\n\n - Strong TypeScript and/or Python with modern web frameworks (React, Next.js, etc.)\n\n - Experience building backend systems (Node, Bun, NestJS, FastAPI, or similar)\n\n - Experience with event-driven or distributed systems (RabbitMQ, queues, workers)\n\n - Experience with stateful systems (Redis, MongoDB, or similar)\n\n - Exposure to LLM pipelines, agents, or orchestration frameworks (LangGraph, LangChain, custom agents, etc.)\n\n - Experience with A/B testing, experimentation, or growth loops\n\n - Experience building autonomous or AI-driven workflows\n\n - Experience with observability, logging, and debugging of AI systems\n\n - A mindset of:\n   \n   - shipping fast\n   \n   - measuring real outcomes\n   \n   - iterating based on data\n\n\nBONUS (NOT REQUIRED)\n\n - Experience with reinforcement learning, evaluation, or ranking systems\n\n\n\n\nABOUT DITTO\n\nDitto is reimagining how people meet — starting with dating.\n\nWe’re building the first fully agentic social platform, where AI does the heavy lifting: understanding preferences, finding compatible matches, and even setting up real-world dates.\n\nOur co-founders dropped out of UC Berkeley to build this vision. Since then, Ditto has gone viral across campuses, set up tens of thousands of real dates, and raised funding from Google and top-tier VCs, alongside engineers and researchers from MIT, Stanford, Berkeley, and DeepMind.\n\nDating is just the beginning.\n\nWe are building the operating system for human connection — and rewriting how people meet, interact, and form relationships in an AI-native world.\n\nIf that excites you, come build with us.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/dittoai/c3ecca63-e3e7-4572-afd2-7727b1bfaf3a/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "We value in-person collaboration on an everyday basis. Are you able to work from our SF Bay  office 5 days/week?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes, and I already live in the Bay Area",
+     "Yes, and I am willing to relocate",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What's the most interesting thing you've built using AI?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why should we hire you? (in under 50 words)",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-12T00:56:42Z"
  },
  "output_resume": "builder/older/resumes/ditto--member-of-technical-staff--4b5dd118.docx",
  "output_status": "builder/older/status/ditto--member-of-technical-staff--4b5dd118.json",
  "output_answers": "builder/older/answers/ditto--member-of-technical-staff--4b5dd118.json",
  "output_cover_letter": "builder/older/cover_letters/ditto--member-of-technical-staff--4b5dd118.docx",
  "job_link": "https://jobs.ashbyhq.com/dittoai/c3ecca63-e3e7-4572-afd2-7727b1bfaf3a",
- "apply_link": "https://jobs.ashbyhq.com/dittoai/c3ecca63-e3e7-4572-afd2-7727b1bfaf3a",
+ "apply_link": "https://jobs.ashbyhq.com/dittoai/c3ecca63-e3e7-4572-afd2-7727b1bfaf3a/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] We value in-person collaboration on an everyday basis. Are you able to work from our SF Bay  office 5 days/week?  (options: Yes, and I already live in the Bay Area | Yes, and I am willing to relocate | No)",
+  "[ANSWER, optional] What's the most interesting thing you've built using AI?",
+  "[ANSWER, optional] Why should we hire you? (in under 50 words)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn",
+  "[PROFILE, required] GitHub",
+  "[PROFILE, required] Location"
  ]
 }

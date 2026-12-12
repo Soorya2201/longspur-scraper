@@ -7,7 +7,7 @@
  "url": "https://jobs.ashbyhq.com/genesis/3cc5a4c4-0f7f-4753-8257-33c5055436f0",
  "job_status": "open",
  "section": "no_yoe",
- "match_score": 82,
+ "match_score": 81,
  "priority_company": false,
  "locations": [
   "San Carlos, CA",
@@ -35,23 +35,105 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "WHAT YOU’LL DO\n\n - Build sim-ready digital twin environments for real work assets, scenes, and tasks.\n\n - Build a pipeline that can generate simulation environment at scale.\n\n - Tune physics, rendering, geometry, robot settings to reduce sim-to-real gap.\n\n - Work closely with simulation engine, rendering, asset, AI, and robotics teams to improve realism, coverage, and usefulness of simulation.\n\n - Develop pipeline for iterating on simulation environment to boost model performance.\n\n\n\n\nWHAT YOU’LL BRING\n\n - Strong software engineering skills in Python, C++, or similar language.\n\n - Experience building simulation systems, robotics infrastructure, evaluation platforms, or large-scale experimentation tools.\n\n - Strong understanding of software architecture, data pipelines, distributed systems, and production engineering practices.\n\n - Ability to work across robotics, simulation, ML, and infrastructure teams to turn ambiguous needs into robust systems.\n\n\n\n\nBONUS POINTS\n\n - Built closed-loop or log-replay evaluation at scale.\n\n - Experience with robotics simulation tools such as genesis-world, Isaac Sim, MuJoCo, Newton, Drake, Gazebo, or similar platforms.\n\n - Experience with synthetic data, scene generation, asset pipelines, sim-to-real, or robotics benchmarks.\n\n - Experience with robot manipulation, mobile manipulation, humanoids, or embodied AI systems.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/genesis/3cc5a4c4-0f7f-4753-8257-33c5055436f0/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Personal website or GitHub",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why do you want to work at  Genesis?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your most significant accomplishments?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Your Location (City, Country)",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently legally authorized to work in the country where this role is based?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your base salary expectations?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-12T00:56:20Z"
  },
  "output_resume": "builder/older/resumes/genesis--software-engineer-agentic-simulation--dcdcf06c.docx",
  "output_status": "builder/older/status/genesis--software-engineer-agentic-simulation--dcdcf06c.json",
  "output_answers": "builder/older/answers/genesis--software-engineer-agentic-simulation--dcdcf06c.json",
  "output_cover_letter": "builder/older/cover_letters/genesis--software-engineer-agentic-simulation--dcdcf06c.docx",
  "job_link": "https://jobs.ashbyhq.com/genesis/3cc5a4c4-0f7f-4753-8257-33c5055436f0",
- "apply_link": "https://jobs.ashbyhq.com/genesis/3cc5a4c4-0f7f-4753-8257-33c5055436f0",
+ "apply_link": "https://jobs.ashbyhq.com/genesis/3cc5a4c4-0f7f-4753-8257-33c5055436f0/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Why do you want to work at  Genesis?",
+  "[ANSWER, required] What are your most significant accomplishments?",
+  "[ANSWER, required] Your Location (City, Country)",
+  "[ANSWER, required] Are you currently legally authorized to work in the country where this role is based?",
+  "[ANSWER, optional] What are your base salary expectations?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Personal website or GitHub",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Resume"
  ]
 }

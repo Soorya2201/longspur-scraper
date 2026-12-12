@@ -35,23 +35,65 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT US\n\nVast.ai https://vast.ai’s cloud powers AI projects and businesses all over the world. We are democratizing and decentralizing AI computing—reshaping our future for the benefit of humanity.\n\nWe are a growing and highly motivated team dedicated to an ambitious technical plan. Our structure is flat, our ambitions are out‑sized, and leadership is earned by shipping excellence.\n\nWe seek engineers with strong intrinsic drive, a true passion for advancing the state of the art, and a mix of architecture, coding, and communication skills.\n\nLOCATION: On-site at our office in Westwood, Los Angeles.\n\n\nABOUT THE ROLE\n\nWe are seeking a skilled Security Engineer to join our dynamic team. We hire people with broad skill sets who also exhibit deep expertise. The ideal candidate will have experience in both offensive and defensive security, strong software development skills, and deep knowledge of Linux systems and containerization. This role provides the opportunity to work on cutting-edge GPU cloud technologies, tackle complex security challenges at scale, and directly enhance the resilience and trustworthiness of our infrastructure and services.\n\n\nYOU ARE\n\n - A problem-solver who thrives in a fast-paced environment\n\n - Committed to continuous improvement and staying updated with the latest security practices and cloud technologies\n\n - A team player with strong communication skills, able to bridge the gap between development and security\n\n\nRESPONSIBILITIES\n\n - Collaborate with Operations Team: Partner with our operations team to ensure compliance with relevant standards such as SOC 2, ISO 27001, and GDPR\n\n - Secure Architecture Design: Develop and implement secure architectures for our GPU cloud platform\n\n - Security Assessments: Conduct security assessments, threat modeling, code reviews, and penetration testing\n\n - Security Improvements: Develop and implement security fixes and improvements in collaboration with engineering teams\n\n - Security Tools Management: Implement and manage security tools and systems, including SIEM, WAF, and EDR\n\n - Documentation: Create and maintain security documentation, including policies, procedures, and technical guidelines\n\n - Security Training: Provide security guidance and training to engineering teams to foster a security-first culture\n\n - Incident Response: Participate in incident response activities and contribute to post-incident analysis and improvements\n\n\nREQUIRED QUALIFICATIONS\n\n - Educational: Bachelor's degree in Computer Science, Cybersecurity, or a related field.\n\n - Programming: Strong programming skills in at least one language, ideally Python or C.\n\n - Linux and Virtualization: Extensive knowledge of Linux kernel internals, containerization technologies, and virtualization\n\n - Isolation Techniques: Deep understanding of workload and network isolation techniques in multi-tenant environments\n\n - Cloud Security: Experience in securing and hardening cloud infrastructure, particularly in environments with untrusted workloads\n\n - Network and Application Security: Strong background in network security, application security, and cloud-native security practices\n\n - Security Testing Tools: Experience with security testing tools and methodologies, such as OWASP, Burp Suite, and static/dynamic analysis tools\n\n - Cybersecurity Frameworks: Familiarity with common cybersecurity frameworks, including SOC 2, NIST, and CIS Controls\n\n\nPREFERRED QUALIFICATIONS\n\n - Security Certifications: Relevant security certifications such as CISSP, CCSP, or OSCP.\n\n - DevSecOps Experience: Experience with DevSecOps practices and tools in cloud environments.\n\n - Regulatory Compliance: Familiarity with regulatory compliance requirements for operating cloud services.\n\n - GPU Security: Experience with GPU programming and an understanding of GPU-specific security concerns.\n\n\nINTERVIEW PROCESS\n\nAfter submitting your application, our technical team reviews your credentials. If selected, you'll proceed through the following stages:\n\n - 15 min - Initial screening (virtual)\n\n - 45 min - Quick dive into Vast, work history (virtual)\n\n - 45 min - Systems and architectures (virtual)\n\n - 1 hour - LLM-assisted coding assessment (virtual)\n\n - 2 hours - Meet and greet with coding assessment (on-site)\n\nOur goal is to complete the interview process in two weeks.\n\n\nBENEFITS\n\n - Comprehensive health, dental, vision, and life insurance\n\n - 401(k) with company match\n\n - Meaningful early-stage equity\n\n - Onsite meals, snacks, and close collaboration with founders/tech leaders\n\n - Ambitious, fast-paced startup culture where initiative is rewarded",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/vastai/a582c45e-c237-4fd2-b144-642fe423f3a9/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you able to work in person in SF or LA 5 days a week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require company sponsorship to retain or extend your work authorization where the job is located?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-12T00:56:15Z"
  },
  "output_resume": "builder/older/resumes/vast-ai--software-engineer-security--bcbfa3a8.docx",
  "output_status": "builder/older/status/vast-ai--software-engineer-security--bcbfa3a8.json",
  "output_answers": "builder/older/answers/vast-ai--software-engineer-security--bcbfa3a8.json",
  "output_cover_letter": "builder/older/cover_letters/vast-ai--software-engineer-security--bcbfa3a8.docx",
  "job_link": "https://jobs.ashbyhq.com/vastai/a582c45e-c237-4fd2-b144-642fe423f3a9",
- "apply_link": "https://jobs.ashbyhq.com/vastai/a582c45e-c237-4fd2-b144-642fe423f3a9",
+ "apply_link": "https://jobs.ashbyhq.com/vastai/a582c45e-c237-4fd2-b144-642fe423f3a9/application",
  "company_size": "large",
- "company_size_basis": "201 open roles on its careers board",
+ "company_size_basis": "203 open roles on its careers board",
  "cover_letter_needed": "yes",
- "cover_letter_reason": "large company (201 open roles on its careers board)",
+ "cover_letter_reason": "large company (203 open roles on its careers board)",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Are you able to work in person in SF or LA 5 days a week?",
+  "[ANSWER, required] Will you now or in the future require company sponsorship to retain or extend your work authorization where the job is located?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
  ]
 }

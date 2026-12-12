@@ -31,23 +31,159 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT FLUIDSTACK\n\nWe exist to make humanity more free. For most of human history, you farmed or you starved. Technology gave people more time for the things they wanted to do, instead of things they had to do. Powerful AI will be the biggest lever for human choice we've ever built - but only if models are aligned with what humanity actually wants. There are groups building AI who don't share these goals. Whoever deploys frontier compute infrastructure fastest will decide whether AI expands human freedom or shrinks it. \n\n\nWe're singularly focused on delivering 10 to 100s of GWs of compute faster than anyone else, rethinking every layer of the stack. We acquire power, design and build data centers, and operate them - with teams spanning hardware and software. Speed and scale are our key differentiators. Come be a part of building civilization-scale infrastructure for AI.\n\n\nWe hire people who care deeply about this problem space. If that is you, please apply!\n\n\n\n\nHOW WE OPERATE\n\n - Be a barrel. Full autonomy. Own things end to end, take on scope without being asked, no permission required to operate outside your core role.\n\n - Insane urgency. We drive everything forward as fast as possible.\n\n - Reason from first principles. Challenge every assumption. Zero analogy thinking, no egos, the best idea wins.\n\n - Love of the game. The frontier of AI is the most interesting problem of our time. We put in long hours at high intensity to push the frontier forward.\n\n - Build something that actually matters. If you're going to spend your time, spend it on something that matters to the world.\n\n\n\n\nTHE SECURITY TEAM\n\nExamples of key problems the team is working on\n\n - You're securing the frontier of AI. The model weights training on our infrastructure are the most valuable and most targeted artifacts in technology, and we're standing up the compute to hold them faster than anyone ever has. A breach isn't a leak, it's the frontier walking out the door.\n\n - Build the entire security program from scratch. Most leaders inherit someone else's system and spend a career patching it. Here you own it end to end, bare metal to boardroom, as we scale across continents.\n\n - Your threat surface is measured in gigawatts. The customers running on our infrastructure are building the most consequential technology in human history, and being responsible for the physical and logical security of that work makes everything else feel small.\n\n\nROLE SCOPE\n\n - Secure the corporate environment end to end: identity, endpoints, SaaS, and email for a workforce growing 10x.\n\n - Build detection and response for the corp attack surface, from phishing to token theft to insider risk.\n\n - Engineer zero-trust access: SSO, device trust, and least-privilege provisioning that scale with hiring instead of against it.\n\n - Automate the controls so security runs as code and policy, not tickets and exceptions.\n\n\nWHAT WE'RE LOOKING FOR\n\n - The below is a starting point. We always make space for exceptional people, so if you don't fit this role exactly, tell us where you would https://jobs.ashbyhq.com/fluidstack/05c2e69c-42f9-4fcb-9cf0-a467aaf98f1c.\n\n - You've secured a fast-growing company's corp stack hands-on: IdP, MDM, email, SaaS.\n\n - You've built detections that caught real attacks, and tuned out the noise that buries teams.\n\n - You treat identity as the perimeter and have implemented that in practice.\n\n - You automate anything you do twice, in code, not runbooks.\n\n - You've responded to live incidents and made the containment call under pressure.\n\n - Bonus: Okta or equivalent at depth. SIEM and SOAR engineering. macOS and Windows fleet security. Insider-risk programs.\n\n\nSALARY & BENEFITS\n\n - Competitive total compensation: salary plus equity (RSUs).\n\n - Medical, dental, and vision insurance for you and your dependents, plus an Employee Assistance Program.\n\n - Life and AD&D insurance, short-term and long-term disability insurance, and voluntary accident, hospital indemnity, critical illness insurance, and legal services plan.\n\n - 401(k) retirement plan with a 4% company match, vested immediately.\n\n - 15 days of PTO, 11 paid holidays, and 10 days of paid sick and safe leave each year.\n\n - 16 weeks of paid parental leave for primary caregivers and 8 weeks for secondary caregivers, plus paid bereavement leave.\n\n - An annual learning and development budget.\n\nPhysical Requirements\n\n - Work in non-climate-controlled environments, including active construction areas, data halls, electrical and mechanical rooms, and outdoor spaces. Temperatures can be high or low, and conditions can be humid, loud or dusty.\n\n - Lift, carry, push and pull up to 40 pounds on your own.\n\n - Sit, stand, walk, kneel, bend and crouch for long periods, including full shifts on your feet.\n\n - Wear the required personal protective equipment (PPE), such as hard hats, safety glasses, steel-toed boots, gloves and hearing protection, and follow site safety rules.\n\n - Climb stairs and ladders, and move around equipment, cable trays and uneven surfaces.\n\nWe are committed to pay equity and transparency.\n\nFluidstack is an Equal Employment Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability and protected veterans’ status, or any other characteristic protected by law. Fluidstack will consider for employment qualified applicants with arrest and conviction records pursuant to applicable law.\n\n\nApplicant Privacy Notice https://fluidstack.io/legal/applicant-privacy-notice\nAI Screening Notice https://fluidstack.io/legal/ai-screening-notice\nAshby Bias Audit https://fluidstack.io/legal/ashby-bias-audit\n\n\n\nYou will receive a confirmation email once your application has successfully been accepted. If there is an error with your submission and you did not receive a confirmation email, please email careers@fluidstack.io with your resume/CV, the role you've applied for, and the date you submitted your application--  someone from our recruiting team will be in touch. \n",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/fluidstack/7e0c0ca1-c6ea-47f4-987c-bfb71ca88384/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you open to travel?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you  open to relocation?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Office Location",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Austin, Texas",
+     "London, United Kingdom",
+     "New York, New York",
+     "San Francisco, California",
+     "Phoenix, Arizona",
+     "Seattle, Washington",
+     "N/A - This is a remote role"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "I am authorized to work in the United States.",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "I will now or in the future need assistance with a work visa.",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently subject to any agreement (such as a non‑compete, non‑solicitation, non‑disclosure, or similar restriction) that could limit your ability to perform this role?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No",
+     "Not Sure",
+     "N/A"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If presented with an offer, when would be the earliest you would be available to start?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "One week",
+     "Two weeks",
+     "Three weeks",
+     "One month",
+     "One month +"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about something you’ve built/done that you think is genuinely cool, big or small, work or personal.",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about this job opportunity?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Agency or Non-Fluidstack Recruiter",
+     "Fluidstack Recruiter",
+     "Fluidstack Website",
+     "Job Board (Indeed, Glassdoor, etc.)",
+     "LinkedIn",
+     "Newsletter",
+     "Recruiting Event",
+     "Referral",
+     "X",
+     "Other"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 9,
+  "fetched_at": "2026-12-12T00:56:19Z"
  },
  "output_resume": "builder/older/resumes/fluidstack--security-engineer-corp-it--eae9ccbd.docx",
  "output_status": "builder/older/status/fluidstack--security-engineer-corp-it--eae9ccbd.json",
  "output_answers": "builder/older/answers/fluidstack--security-engineer-corp-it--eae9ccbd.json",
  "output_cover_letter": "builder/older/cover_letters/fluidstack--security-engineer-corp-it--eae9ccbd.docx",
  "job_link": "https://jobs.ashbyhq.com/fluidstack/7e0c0ca1-c6ea-47f4-987c-bfb71ca88384",
- "apply_link": "https://jobs.ashbyhq.com/fluidstack/7e0c0ca1-c6ea-47f4-987c-bfb71ca88384",
+ "apply_link": "https://jobs.ashbyhq.com/fluidstack/7e0c0ca1-c6ea-47f4-987c-bfb71ca88384/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Are you open to travel?",
+  "[ANSWER, required] Are you  open to relocation?",
+  "[ANSWER, required] Office Location  (options: Austin, Texas | London, United Kingdom | New York, New York | San Francisco, California | Phoenix, Arizona | Seattle, Washington | N/A - This is a remote role)",
+  "[ANSWER, required] I am authorized to work in the United States.",
+  "[ANSWER, required] I will now or in the future need assistance with a work visa.",
+  "[ANSWER, required] Are you currently subject to any agreement (such as a non‑compete, non‑solicitation, non‑disclosure, or similar restriction) that could limit your ability to perform this role?  (options: Yes | No | Not Sure | N/A)",
+  "[ANSWER, required] If presented with an offer, when would be the earliest you would be available to start?  (options: One week | Two weeks | Three weeks | One month | One month +)",
+  "[ANSWER, optional] Tell us about something you’ve built/done that you think is genuinely cool, big or small, work or personal.",
+  "[ANSWER, required] How did you hear about this job opportunity?  (options: Agency or Non-Fluidstack Recruiter | Fluidstack Recruiter | Fluidstack Website | Job Board (Indeed, Glassdoor, etc.) | LinkedIn | Newsletter | Recruiting Event | Referral | X | Other)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn Profile"
  ]
 }

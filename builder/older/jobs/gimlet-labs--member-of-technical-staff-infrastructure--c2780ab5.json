@@ -38,23 +38,94 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "About us\n\nGimlet is building the first multi-silicon neocloud designed for fast, efficient AI inference.\n\nWe combine large-scale compute infrastructure with an execution platform that partitions AI workloads and maps each stage to the hardware best suited to run it.\n\nWe work with foundation labs, hyperscalers, and AI-native companies, giving our team access to technical problems spanning frontier models, production infrastructure, and emerging hardware.\n\nAbout the role\n\nAs an Infrastructure Platform Engineer, you will build the systems that turn heterogeneous accelerator hardware into reliable production infrastructure for Gimlet's AI cloud.\n\nGimlet's fleet spans hardware with different architectures, software stacks, operational characteristics, and failure modes. Your work will determine how new hardware is brought online, how clusters are provisioned and operated, and how production inference systems remain reliable as the fleet scales.\n\nYou will work across bare metal, Linux, Kubernetes, cluster scheduling, observability, and automation. You will build systems that abstract differences between accelerator architectures, make new hardware production-ready, and improve the reliability and operability of Gimlet’s infrastructure.\n\nWhat success looks like\n\nIn your first 12–18 months, you will:\n\n - Deploy and operate production clusters across different accelerator architectures\n\n - Automate hardware provisioning, validation, upgrades, and fleet lifecycle management\n\n - Improve cluster scheduling, resource utilization, isolation, and capacity management\n\n - Build observable infrastructure that enables faster debugging, incident response, and recovery\n\n - Partner across distributed systems, runtime, compiler, networking, and hardware teams to bring new accelerators into production\n\nWhat you bring to the role\n\n - Experience in infrastructure, cluster engineering, platform engineering, SRE, or HPC\n\n - Strong Linux systems knowledge and production debugging experience\n\n - Experience operating Kubernetes, Slurm, Nomad, or similar orchestration systems\n\n - Experience automating infrastructure with Python, Go, Terraform, Ansible, or similar tools\n\n - Experience with GPU or accelerator infrastructure, including drivers, firmware, or CUDA/ROCm\n\n - The ability to build systems that are observable, recoverable, and reliable in production\n\n - A bachelor’s degree in a relevant field or equivalent practical experience\n\nStrong candidates may also have\n\n - Experience building or operating AI inference, training, HPC, or neocloud infrastructure\n\n - Experience with bare-metal provisioning, PXE/iPXE, image pipelines, BIOS/firmware management, or rack bring-up\n\n - Experience with multi-tenant cluster isolation, quota systems, fair scheduling, or usage accounting\n\n - Experience debugging distributed workload performance across compute, memory, network, and storage bottlenecks\n\n - Experience building observability platforms using technologies such as Prometheus, OpenTelemetry, Grafana, or similar tooling\n\n - Familiarity with heterogeneous hardware environments across NVIDIA, AMD, Intel, ARM, or emerging accelerators\n\nWhy join now?\n\nGimlet is expanding from its core technology into a production neocloud spanning new hardware, customers, and data centers.\n\n - Solve hard problems.\n\n - Own meaningful work.\n\n - Build for production.\n\n - Help define what’s next.\n\nAgency Policy: Gimlet Labs does not accept unsolicited resumes from recruitment agencies or search firms. Any unsolicited resumes submitted without a signed agreement will be considered the property of Gimlet Labs, and no fees will be paid.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/gimlet/187f53a3-a1d2-4704-a866-f32817390e07/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin / Website",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Which city and state do you currently live in?",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This role requires in-office presence Monday through Friday. Are you able to work out of the San Francisco office five (5) days of the week?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No",
+     "Yes, but I will need to relocate ",
+     "Yes, I am able to do so but prefer a hybrid work model"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you require work authorization to work in the country of origin for this position?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have any deadlines or timeline considerations we should be aware of?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-12T00:56:30Z"
  },
  "output_resume": "builder/older/resumes/gimlet-labs--member-of-technical-staff-infrastructure--c2780ab5.docx",
  "output_status": "builder/older/status/gimlet-labs--member-of-technical-staff-infrastructure--c2780ab5.json",
  "output_answers": "builder/older/answers/gimlet-labs--member-of-technical-staff-infrastructure--c2780ab5.json",
  "output_cover_letter": "builder/older/cover_letters/gimlet-labs--member-of-technical-staff-infrastructure--c2780ab5.docx",
  "job_link": "https://jobs.ashbyhq.com/gimlet/187f53a3-a1d2-4704-a866-f32817390e07",
- "apply_link": "https://jobs.ashbyhq.com/gimlet/187f53a3-a1d2-4704-a866-f32817390e07",
+ "apply_link": "https://jobs.ashbyhq.com/gimlet/187f53a3-a1d2-4704-a866-f32817390e07/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Which city and state do you currently live in?",
+  "[ANSWER, required] This role requires in-office presence Monday through Friday. Are you able to work out of the San Francisco office five (5) days of the week?  (options: Yes | No | Yes, but I will need to relocate  | Yes, I am able to do so but prefer a hybrid work model)",
+  "[ANSWER, required] Do you require work authorization to work in the country of origin for this position?",
+  "[ANSWER, optional] Do you have any deadlines or timeline considerations we should be aware of?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Linkedin / Website",
+  "[PROFILE, required] Resume"
  ]
 }

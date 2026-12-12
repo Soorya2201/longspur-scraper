@@ -38,23 +38,81 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT COLLINEAR\n\nAt Collinear, we help teams fearlessly ship AI.\n\nFrontier labs and AI-native companies use our SimLab to find capability gaps in their agents and generate high-quality data to close them. We believe that the next generation of AI progress won't come from just bigger models, but from more rigorous, long-horizon simulation and programmatic verification.\n\nSimLab allows researchers to spin up realistic environments, run agents through complex tasks, and surface failure modes under real-world conditions. We then close the loop by generating targeted synthetic data to retrain models, delivering measurable quality lift on the metrics that actually matter.\n\n\n\n\nABOUT THE ROLE\n\nWe are looking for a talented Member of Technical Staff (MTS - Engineering) with expertise in React and NextJs (JavaScript frameworks) for frontend development and backend development in Python and Fast API. The ideal candidate will have hands-on experience in DevOps technologies, testing frameworks, database management, and exposure to AI/ML or NLP/LLM projects.\n\nKey responsibilities include:\n\n - Develop scalable, responsive web applications using modern frontend frameworks (React/Next.js)\n\n - Design and implement high-performance backend solutions using Python and FastAPI, ensuring reliability and scalability\n\n - Collaborate with cross-functional teams to define features, enhancements, and deliver product updates\n\n - Implement and maintain DevOps best practices for continuous integration and deployment using tools like Jenkins, AWS, Docker, and Kubernetes\n\n - Write and maintain comprehensive unit, integration, and end-to-end tests using testing frameworks\n\n - Troubleshoot and debug frontend and backend issues, ensuring timely resolution and system optimization.\n\n - Work with both SQL and NoSQL databases, optimizing queries for efficient data management\n\n - Collaborate with AI/ML teams to build and deploy applications leveraging NLP and LLM technologies\n\n\nABOUT YOU\n\nThere are a few specific things we’ll be looking for that will help you succeed in this role:\n\n - Bachelor’s or Master’s degree in Computer Science/Engineering, or a related field \n\n - Experience in full stack development with a focus on both frontend and backend technologies\n\n - Proficiency in JavaScript frameworks (React/Next.js) for frontend development\n\n - Strong backend development skills in Python (FastAPI) or similar languages\n\n - Experience with DevOps tools such as Jenkins, AWS, Docker, and Kubernetes for CI/CD pipelines\n\n - Hands-on experience with testing frameworks and a Test-Driven Development (TDD) approach\n\n - Expertise in SQL and NoSQL databases, with a solid understanding of database design and optimization\n\n - Experience in AI/ML or NLP/LLM projects is highly desirable\n\n - Contributions to open-source projects, with an active GitHub portfolio showcasing innovation and expertise, are preferred\n\n - Strong problem-solving skills and the ability to work in a fast-paced, collaborative environment\n\n - Prior experience in top-tier technology companies or startups is a plus\n\n\n\nCollinear is an equal opportunity employer and values diversity. We do not discriminate on the basis of race, color, religion, sex, gender identity, sexual orientation, national origin, age, disability, veteran status, or any other characteristic protected by applicable law.\n\nThe base salary range for this role in California is $150,000 to $300,000 per year, depending on experience, skills, and qualifications. This role will also be eligible for equity, benefits, and bonuses.\n\nCollinear provides reasonable accommodations for candidates with disabilities throughout the application and hiring process. If you need an accommodation, please contact us.\n\nPursuant to applicable local ordinances, we will consider qualified applicants with arrest and conviction records.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/collinear-ai/72bb3260-8663-4fe3-ae62-cefaac59ba1c/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you now or in the future require visa sponsorship to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "If you are not located in the Bay Area, are you open to relocation?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-12T00:56:55Z"
  },
  "output_resume": "builder/older/resumes/collinear-ai--mts-engineering--ea376d7d.docx",
  "output_status": "builder/older/status/collinear-ai--mts-engineering--ea376d7d.json",
  "output_answers": "builder/older/answers/collinear-ai--mts-engineering--ea376d7d.json",
  "output_cover_letter": "builder/older/cover_letters/collinear-ai--mts-engineering--ea376d7d.docx",
  "job_link": "https://jobs.ashbyhq.com/collinear-ai/72bb3260-8663-4fe3-ae62-cefaac59ba1c",
- "apply_link": "https://jobs.ashbyhq.com/collinear-ai/72bb3260-8663-4fe3-ae62-cefaac59ba1c",
+ "apply_link": "https://jobs.ashbyhq.com/collinear-ai/72bb3260-8663-4fe3-ae62-cefaac59ba1c/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Do you now or in the future require visa sponsorship to work in the United States?",
+  "[ANSWER, optional] If you are not located in the Bay Area, are you open to relocation?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location",
+  "[PROFILE, optional] LinkedIn"
  ]
 }

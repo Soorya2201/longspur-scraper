@@ -34,23 +34,105 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "What You'll Do\n\n - Build machine learning models for robotics control end-to-end: data curation, careful evaluation, model architecture, training/inference stacks, rigorous experiments \n\n - Collaborate with simulation and real-world robotics teams to curate high-quality, diverse, and large-scale datasets\n\n - Curate the world’s best Internet-scale datasets for embodied perception and first-person robot video generation\n\n - Design new generative simulation techniques to expand simulation data scale and diversity, training and evaluating generative models of 3D objects and environments, and language/code models to generate tasks and reward functions\n\n - Collaborate with a team of driven individuals committed to building general-purpose Physical AI\n\n\n\nWhat You'll Bring\n\n - Passion for your craft and demonstrated excellence in full-stack foundation model research and engineering\n\n - Exceptional ownership and initiative—finding and solving problems independently\n\n - Extensive experience pioneering new machine learning ideas or refining existing methods, supported by first-author publications or impactful projects (5+ years)\n\n - A relentless commitment to data and code quality, rigorous evaluation, and meticulous attention to detail\n\n - Production-level expertise in modern Python\n\n - Bonus: Experience with Vision-Language-Action models for robotics or web agents, embodied perception, or video generation",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/genesis/e9641fe8-5575-424d-9c35-84ce0ada0060/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Personal website or GitHub",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why do you want to work at  Genesis?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your most significant accomplishments?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Your Location (City, Country)",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently legally authorized to work in the country where this role is based?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your base salary expectations?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-12T00:56:59Z"
  },
  "output_resume": "builder/older/resumes/genesis--research-scientist-research-engineer-foundation-mo--d2b6af9e.docx",
  "output_status": "builder/older/status/genesis--research-scientist-research-engineer-foundation-mo--d2b6af9e.json",
  "output_answers": "builder/older/answers/genesis--research-scientist-research-engineer-foundation-mo--d2b6af9e.json",
  "output_cover_letter": "builder/older/cover_letters/genesis--research-scientist-research-engineer-foundation-mo--d2b6af9e.docx",
  "job_link": "https://jobs.ashbyhq.com/genesis/e9641fe8-5575-424d-9c35-84ce0ada0060",
- "apply_link": "https://jobs.ashbyhq.com/genesis/e9641fe8-5575-424d-9c35-84ce0ada0060",
+ "apply_link": "https://jobs.ashbyhq.com/genesis/e9641fe8-5575-424d-9c35-84ce0ada0060/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Why do you want to work at  Genesis?",
+  "[ANSWER, required] What are your most significant accomplishments?",
+  "[ANSWER, required] Your Location (City, Country)",
+  "[ANSWER, required] Are you currently legally authorized to work in the country where this role is based?",
+  "[ANSWER, optional] What are your base salary expectations?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Personal website or GitHub",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Resume"
  ]
 }

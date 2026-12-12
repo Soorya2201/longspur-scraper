@@ -41,23 +41,97 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "Our mission is general causal intelligence; AI that is capable of (1) predicting the future and (2) identifying the actions to alter it.\n\n\n\nTo achieve this breakthrough, we are building a Large Physics foundation Model (LPM) because physical systems, unlike text or images, are governed by verifiable cause and effect. We believe that scaling on physics will enable an understanding of causality required to predict and control physical systems, starting with weather.\n\n\n\nOur founding team has built and deployed AI against the physical world in robotics, drug discovery, and particle physics at institutions like DeepMind, Waymo, Cruise, Insitro, Nabla Bio, and CERN.\n\n\n\nWe look for software engineers who are excited to tackle unsolved problems. As our models reach the real world, predictions must arrive reliably, on hard deadlines, in whatever environment our customers operate. Your mission is to own the path from trained model to customer value — the production systems that serve predictions, the surfaces customers touch, and the demos that turn frontier research into a product, making every deployment easier than the one before it.\n\n\n\nResponsibilities\n\n - Build and operate the production systems that deliver model predictions to customers around hard real-time deadlines — owning reliability end to end, from cost efficiency to monitoring, alerting, and incident response\n\n - Design and build the full product surface: backend APIs and data delivery, integration patterns, and frontend dashboards and visualizations that make predictions actionable\n\n - Own the packaging, security, observability, and upgrade machinery to deploy our product into customer environments — cloud, VPC, on-prem, and restricted networks\n\n - Create product demos and prototypes with and for prospective customers, iterating rapidly alongside go-to-market\n\n - Work directly in customer environments when needed: integrate with their data and systems, ship solutions on-site, and translate what you learn into requirements for research and product\n\n - Design the tooling and playbooks that let solutions built for one customer generalize to the next\n\n\n\nWhat we're looking for\n\nWe value a relentless approach to problem-solving, rapid execution, and the ability to quickly learn in unfamiliar domains.\n\n - Strong generalist software engineering skills across the stack: backend systems, APIs, cloud infrastructure (GCP, AWS, or Azure), and modern frontend frameworks\n\n - Experience deploying and operating ML systems in production, ideally across diverse or customer-controlled environments\n\n - Familiarity with containerization, orchestration, and infrastructure-as-code (e.g. Kubernetes, Docker, Terraform)\n\n - Comfort working directly with customers: scoping ambiguous problems, building demos under time pressure, and representing the company technically\n\n - Background in scalable model serving & deployment architectures and the systems around them\n\n - Owns deliverables end-to-end, from requirements through autonomous execution\n\n ",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/causal/2cb5da89-e32f-4132-9980-c06bc221f2b6/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "This role is in-person only. Are you open to working in-person 5 days a week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Publications (e.g. Google Scholar) URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is something particularly impressive that you've built?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What accomplishment are you most proud of? Why?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why Causal Labs?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-12T00:55:25Z"
  },
  "output_resume": "builder/older/resumes/causal-labs--member-of-technical-staff-product-engineering--ff45fd05.docx",
  "output_status": "builder/older/status/causal-labs--member-of-technical-staff-product-engineering--ff45fd05.json",
  "output_answers": "builder/older/answers/causal-labs--member-of-technical-staff-product-engineering--ff45fd05.json",
  "output_cover_letter": "builder/older/cover_letters/causal-labs--member-of-technical-staff-product-engineering--ff45fd05.docx",
  "job_link": "https://jobs.ashbyhq.com/causal/2cb5da89-e32f-4132-9980-c06bc221f2b6",
- "apply_link": "https://jobs.ashbyhq.com/causal/2cb5da89-e32f-4132-9980-c06bc221f2b6",
+ "apply_link": "https://jobs.ashbyhq.com/causal/2cb5da89-e32f-4132-9980-c06bc221f2b6/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] This role is in-person only. Are you open to working in-person 5 days a week?",
+  "[ANSWER, optional] Publications (e.g. Google Scholar) URL",
+  "[ANSWER, required] What is something particularly impressive that you've built?",
+  "[ANSWER, optional] What accomplishment are you most proud of? Why?",
+  "[ANSWER, optional] Why Causal Labs?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn URL"
  ]
 }

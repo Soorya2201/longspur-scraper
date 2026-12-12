@@ -31,23 +31,97 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "Our mission is general causal intelligence; AI that is capable of (1) predicting the future and (2) identifying the actions to alter it.\n\n \n\nTo achieve this breakthrough, we are building a Large Physics foundation Model (LPM) because physical systems, unlike text or images, are governed by verifiable cause and effect. We believe that scaling on physics will enable an understanding of causality required to predict and control physical systems, starting with weather.\n\n \n\nOur founding team has built and deployed AI against the physical world in robotics, drug discovery, and particle physics at institutions like DeepMind, Waymo, Cruise, Insitro, Nabla Bio, and CERN.\n\n \n\nWe look for domain experts who are excited to tackle unsolved problems. Our thesis is that scaling on physics yields a model capable of understanding the causal structure to predict and alter the future. Your mission is to ensure the model evolves towards this thesis: grounded in physical law, evaluated against it, and ready to generalize across domains.\n\n\n\nWe look for researchers who are excited to tackle unsolved problems. Our mission is to build models capable of learning the underlying causal structures of physical systems and interpretability is how we will know whether they have. Before anyone acts on a model's prediction or its recommended intervention, we need to understand what the model has actually learned. Your mission is to open the model up: to understand its internal representations, explain its outputs, and build the trust that acting on physical systems demands.\n\n\n\nResponsibilities\n\n - Probe the model's internal representations for physical quantities, structure, and conservation laws\n\n - Develop methods to explain individual predictions and the model's reasoning about interventions\n\n - Investigate whether interventions in the model's internal state produce physically coherent responses\n\n - Build tools and techniques for debugging model failures and understanding rollout behavior\n\n - Partner with model, evaluation, and domain teams to turn interpretability findings into better models and greater trust\n\n\n\nWhat we're looking for\n\nWe value a relentless approach to problem-solving, rapid execution, and the ability to quickly learn in unfamiliar domains.\n\n - Strong grasp of machine learning fundamentals and the internals of modern neural network architectures\n\n - Experience or strong interest in interpretability, representation analysis, or related research\n\n - Strong engineering skills for building interpretability tooling and running careful experiments\n\n - A rigorous, hypothesis-driven approach to understanding model behavior\n\n - A track record of turning open-ended research questions into concrete findings\n\n\n\n ",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/causal/fa803558-a6b4-4721-9909-4295fb3256b0/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "This role is in-person only. Are you open to working in-person 5 days a week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Publications (e.g. Google Scholar) URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is something particularly impressive that you've built?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What accomplishment are you most proud of? Why?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why Causal Labs?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-12T00:55:25Z"
  },
  "output_resume": "builder/older/resumes/causal-labs--member-of-technical-staff-ml-research-interpretabi--1e87d5b1.docx",
  "output_status": "builder/older/status/causal-labs--member-of-technical-staff-ml-research-interpretabi--1e87d5b1.json",
  "output_answers": "builder/older/answers/causal-labs--member-of-technical-staff-ml-research-interpretabi--1e87d5b1.json",
  "output_cover_letter": "builder/older/cover_letters/causal-labs--member-of-technical-staff-ml-research-interpretabi--1e87d5b1.docx",
  "job_link": "https://jobs.ashbyhq.com/causal/fa803558-a6b4-4721-9909-4295fb3256b0",
- "apply_link": "https://jobs.ashbyhq.com/causal/fa803558-a6b4-4721-9909-4295fb3256b0",
+ "apply_link": "https://jobs.ashbyhq.com/causal/fa803558-a6b4-4721-9909-4295fb3256b0/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] This role is in-person only. Are you open to working in-person 5 days a week?",
+  "[ANSWER, optional] Publications (e.g. Google Scholar) URL",
+  "[ANSWER, required] What is something particularly impressive that you've built?",
+  "[ANSWER, optional] What accomplishment are you most proud of? Why?",
+  "[ANSWER, optional] Why Causal Labs?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn URL"
  ]
 }

@@ -35,23 +35,81 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT HARPER\n\nHarper is an AI-native commercial insurance brokerage for small businesses. We built our own software for nearly every step, so our people spend their time where trust matters. We use AI to earn that trust.\n\nOur AI runs thousands of operations at once. You build the systems that keep them fast, reliable, and cheap as the number grows.\n\nA new agent workload doubles overnight. Your queue absorbs the spike, retries land cleanly, and the dashboard shows a business-level silent failure before anyone on the floor sees it. The next morning, a product engineer ships on top of the abstraction you built, in days instead of weeks.\n\nAt most companies, infrastructure is invisible until it fails. Here it is the reason product ships fast, and every improvement you make compounds across every other engineer.\n\n\n\n\n\nWHAT YOU'LL DO\n\n - Own core infrastructure. Databases, AWS services, networking, and CI/CD: the systems every engineer depends on.\n\n - Build for scale. Thousands of concurrent AI operations, sub-second responses, and costs that hold under load.\n\n - Make failures loud. Build observability that catches system errors and silent business failures, so an alert finds the problem before a person does.\n\n - Orchestrate agentic workloads. Keep many parallel agents running reliably and cost-effectively as their number grows.\n\n - Own reliability end to end. SLOs, on-call, incident response, and post-mortems that make the next incident rarer.\n\n - Build the eval infrastructure. Measure whether our AI is getting better, not just running.\n\n\n\n\nWHAT YOU NEED\n\n - You have owned production systems at scale and been paged when they broke.\n\n - You have depth in at least two of databases (Postgres), AWS, networking, observability, or CI/CD, and you code in Python, TypeScript, Go, or similar.\n\n - You write code with AI tools like Cursor or Claude Code, and you treat the tools other engineers use as your product.\n\nExperience with AI workloads at scale, real-time or voice systems, or a hypergrowth startup helps, and it is not required. We hire across levels and set the level during interviews. If you meet most of this, apply.\n\n\n\n\n\nTHE REALITY: READ THIS BEFORE YOU APPLY\n\nWhen something breaks at 2 a.m., you are the one who gets paged. The job is to build the system that prevents the next page, while the business keeps growing on top of it. When speed and reliability pull against each other, you find the answer that keeps both.\n\nThis is not the seat if you want to contribute to systems someone else owns, if you would rather firefight than fix the cause, or if you need a remote or hybrid schedule.\n\nIt is the seat if being the reason everyone else ships faster sounds like the work you want.\n\n\n\n\nHOW WE HIRE\n\n 1. A 60-minute technical screen: a deep dive on a past project and a system design.\n\n 2. A conversation with an engineering lead on fit and how you work.\n\n 3. A superday in the office, meeting the team and doing real work alongside us.\n\n\n\n\nTHE BASICS\n\n - Pay: $140,000 to $280,000 base, depending on level. Bonus and equity eligible.\n\n - Where: On-site, five days a week, in the room with the team. San Francisco at 425 Market Street.\n\n - Benefits: Health, dental, and vision. San Francisco adds three meals a day in the office, commuter benefits, and a gym membership.\n\n\n\n\nHOW TO APPLY\n\nSend your resume and a link to a system or tool you built that other engineers depended on. Tell us the problem it solved, how you knew it worked, and what it did for the business.\n\n\n\n\nEQUAL OPPORTUNITY EMPLOYER\n\nHarper is an equal opportunity employer. We consider all qualified applicants for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other characteristic protected by applicable law.\n\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/harperinsure/3f450d2b-a1ae-4fe6-8ffc-76eaadcd5b43/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why Harper? What attracted you to this role?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Linkedin",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Can you work full-time from our San Francisco office?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-12T00:55:22Z"
  },
  "output_resume": "builder/older/resumes/harper--platform-engineer--df0fc651.docx",
  "output_status": "builder/older/status/harper--platform-engineer--df0fc651.json",
  "output_answers": "builder/older/answers/harper--platform-engineer--df0fc651.json",
  "output_cover_letter": "builder/older/cover_letters/harper--platform-engineer--df0fc651.docx",
  "job_link": "https://jobs.ashbyhq.com/harperinsure/3f450d2b-a1ae-4fe6-8ffc-76eaadcd5b43",
- "apply_link": "https://jobs.ashbyhq.com/harperinsure/3f450d2b-a1ae-4fe6-8ffc-76eaadcd5b43",
+ "apply_link": "https://jobs.ashbyhq.com/harperinsure/3f450d2b-a1ae-4fe6-8ffc-76eaadcd5b43/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Why Harper? What attracted you to this role?",
+  "[ANSWER, required] Can you work full-time from our San Francisco office?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Linkedin"
  ]
 }

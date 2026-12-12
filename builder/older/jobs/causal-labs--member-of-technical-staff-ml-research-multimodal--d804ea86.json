@@ -34,23 +34,97 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "Our mission is general causal intelligence; AI that is capable of (1) predicting the future and (2) identifying the actions to alter it.\n\n \n\nTo achieve this breakthrough, we are building a Large Physics foundation Model (LPM) because physical systems, unlike text or images, are governed by verifiable cause and effect. We believe that scaling on physics will enable an understanding of causality required to predict and control physical systems, starting with weather.\n\n \n\nOur founding team has built and deployed AI against the physical world in robotics, drug discovery, and particle physics at institutions like DeepMind, Waymo, Cruise, Insitro, Nabla Bio, and CERN.\n\n\n\nWe look for researchers who are excited to tackle unsolved problems. Predicting how physical systems evolve means learning from observations that language and vision models were not built for — sparse sensors, point clouds, hyperspectral imagery, physical fields — at a scale that dwarfs what is used to train even today's frontier LLMs. Your mission is to design the architectures and training recipes that turn these multimodal observations into a model that predicts the future of the physical world.\n\n\n\nResponsibilities\n\n - Design and implement novel model architectures and training algorithms for learning from massive, multimodal physical data\n\n - Solve core modeling problems unique to physical prediction: encoding heterogeneous and irregularly-sampled modalities, stable long-horizon rollouts, and probabilistic forecasting\n\n - Run experiments and ablations that connect modeling and data decisions to predictive skill, including which data sources and mixtures most improve the model\n\n - Work across the full ML stack — data, model, eval, and infrastructure — to take ideas from prototype to scaled training runs\n\n - Stay up-to-date on research to bring new ideas to work\n\n\n\nWhat we're looking for\n\nWe value a relentless approach to problem-solving, rapid execution, and the ability to quickly learn in unfamiliar domains.\n\n - Strong grasp of machine learning fundamentals, with depth in at least one relevant domain (e.g. sequence or world models, computer vision, sensor fusion, generative modeling, physics-informed NNs)\n\n - Experience training large-scale models and the ability to understand experimental results through careful analysis and ablation studies\n\n - Familiarity with distributed training and the systems considerations of scaling models\n\n - A track record of turning open-ended research problems into production models\n\n",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/causal/8af4b1fc-8d7f-464d-afea-47a738f889ef/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "This role is in-person only. Are you open to working in-person 5 days a week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Publications (e.g. Google Scholar) URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is something particularly impressive that you've built?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What accomplishment are you most proud of? Why?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why Causal Labs?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-12T00:55:24Z"
  },
  "output_resume": "builder/older/resumes/causal-labs--member-of-technical-staff-ml-research-multimodal--d804ea86.docx",
  "output_status": "builder/older/status/causal-labs--member-of-technical-staff-ml-research-multimodal--d804ea86.json",
  "output_answers": "builder/older/answers/causal-labs--member-of-technical-staff-ml-research-multimodal--d804ea86.json",
  "output_cover_letter": "builder/older/cover_letters/causal-labs--member-of-technical-staff-ml-research-multimodal--d804ea86.docx",
  "job_link": "https://jobs.ashbyhq.com/causal/8af4b1fc-8d7f-464d-afea-47a738f889ef",
- "apply_link": "https://jobs.ashbyhq.com/causal/8af4b1fc-8d7f-464d-afea-47a738f889ef",
+ "apply_link": "https://jobs.ashbyhq.com/causal/8af4b1fc-8d7f-464d-afea-47a738f889ef/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] This role is in-person only. Are you open to working in-person 5 days a week?",
+  "[ANSWER, optional] Publications (e.g. Google Scholar) URL",
+  "[ANSWER, required] What is something particularly impressive that you've built?",
+  "[ANSWER, optional] What accomplishment are you most proud of? Why?",
+  "[ANSWER, optional] Why Causal Labs?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn URL"
  ]
 }

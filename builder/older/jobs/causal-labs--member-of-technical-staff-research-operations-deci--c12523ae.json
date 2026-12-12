@@ -32,23 +32,97 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "Our mission is general causal intelligence; AI that is capable of (1) predicting the future and (2) identifying the actions to alter it.\n\n \n\nTo achieve this breakthrough, we are building a Large Physics foundation Model (LPM) because physical systems, unlike text or images, are governed by verifiable cause and effect. We believe that scaling on physics will enable an understanding of causality required to predict and control physical systems, starting with weather.\n\n \n\nOur founding team has built and deployed AI against the physical world in robotics, drug discovery, and particle physics at institutions like DeepMind, Waymo, Cruise, Insitro, Nabla Bio, and CERN.\n\n \n\nWe look for domain experts who are excited to tackle unsolved problems. A prediction matters most when it leads to better decisions — and evaluating decision quality in high-stakes operational environments is a challenge on its own. Your mission is to bring that discipline to our reasoning research: defining the objectives our models optimize toward and the methods by which we judge whether their decisions are actually good.\n\n\n\nResponsibilities\n\n - Formulate the objectives, constraints, and decision problems that our reasoning models optimize toward\n\n - Develop methodology for evaluating decision quality under uncertainty, including counterfactual reasoning about outcomes\n\n - Translate the realities of complex operational environments into well-posed optimization and decision problems\n\n - Bring rigor to how optimization and decision-making models are validated for real-world use\n\n - Partner with reasoning, evaluation, and product teams to connect research to the decisions it ultimately informs\n\n\n\nWhat we're looking for\n\nWe value a relentless approach to problem-solving, rapid execution, and the ability to quickly learn in unfamiliar domains.\n\n - Deep expertise in operations research, decision science, or a closely related field (typically a PhD or equivalent experience)\n\n - Strong grasp of optimization and decision-making under uncertainty, ideally including stochastic methods\n\n - Experience in high-stakes operational settings where forecasts drive consequential decisions\n\n - Particular strength in evaluating the quality of optimization or decision models, not just building them\n\n - Ability to collaborate closely with ML researchers and translate operational realities into technical problems",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/causal/84df5ed7-325a-4e75-bd20-db6e2f4f7e07/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "This role is in-person only. Are you open to working in-person 5 days a week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Publications (e.g. Google Scholar) URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is something particularly impressive that you've built?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What accomplishment are you most proud of? Why?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why Causal Labs?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-12T00:55:24Z"
  },
  "output_resume": "builder/older/resumes/causal-labs--member-of-technical-staff-research-operations-deci--c12523ae.docx",
  "output_status": "builder/older/status/causal-labs--member-of-technical-staff-research-operations-deci--c12523ae.json",
  "output_answers": "builder/older/answers/causal-labs--member-of-technical-staff-research-operations-deci--c12523ae.json",
  "output_cover_letter": "builder/older/cover_letters/causal-labs--member-of-technical-staff-research-operations-deci--c12523ae.docx",
  "job_link": "https://jobs.ashbyhq.com/causal/84df5ed7-325a-4e75-bd20-db6e2f4f7e07",
- "apply_link": "https://jobs.ashbyhq.com/causal/84df5ed7-325a-4e75-bd20-db6e2f4f7e07",
+ "apply_link": "https://jobs.ashbyhq.com/causal/84df5ed7-325a-4e75-bd20-db6e2f4f7e07/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] This role is in-person only. Are you open to working in-person 5 days a week?",
+  "[ANSWER, optional] Publications (e.g. Google Scholar) URL",
+  "[ANSWER, required] What is something particularly impressive that you've built?",
+  "[ANSWER, optional] What accomplishment are you most proud of? Why?",
+  "[ANSWER, optional] Why Causal Labs?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn URL"
  ]
 }

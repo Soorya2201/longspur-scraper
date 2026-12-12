@@ -40,23 +40,89 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "COMPANY BACKGROUND:\n\nSpecter is creating a software-defined \"control plane\" for the physical world. We are starting with providing ubiquitous perception over physical assets.\n\nTo do so, we are creating a connected hardware-software ecosystem on top of multi-modal wireless mesh sensing technology. This allows us to drive down the cost and time of deploying sensors by 10x. Our platform will ultimately become the perception engine for a company's physical footprint, enabling real-time perimeter visibility and autonomous operations management.\n\nOur co-founders Xerxes https://www.linkedin.com/in/xerxes-libsch/ and Philip https://www.linkedin.com/in/philip-clark-883a41126/ are passionate about empowering our partners in the fast approaching world of physical AI and robotics. We are a small, fast growing team who hail from Anduril, Tesla, Uber, and the U.S. Special Forces.\n\n\n\n\nTHE ROLE\n\nSpecter is hiring an applied AI software engineer to own the path from model to product. You'll take detection, tracking, and vision-language models from research prototypes to reliable production systems running across a distributed fleet of edge devices and cloud inference services, then close the loop by measuring how those models actually perform in the field and feeding that signal back into the next iteration. This role sits between our research team and our product surfaces, owning the evaluation infrastructure, data pipelines, and deployment mechanics that determine whether a model improvement becomes a customer-visible improvement.\n\n\n\nRESPONSIBILITIES:\n\n - Productionize models from the research team, spanning containerization, inference optimization, and deployment to edge devices and cloud GPU infrastructure.\n\n - Build and own offline and online evaluation systems that measure model quality against production traffic, not just benchmark datasets.\n\n - Design data feedback loops that surface failure cases, route them to labeling, and turn them into training and evaluation sets.\n\n - Define and instrument the metrics that matter for perception quality in deployment (false positives per camera per day, identity switch rate, latency budgets, drift over time).\n\n - Ship product features that depend on new model capabilities, working end to end from inference service to API to the behavior a customer sees.\n\n - Run experiments and staged rollouts across the fleet, including shadow deployments and A/B comparisons between model versions.\n\n - Manage inference cost and performance tradeoffs across hardware targets, from constrained edge compute to serverless GPU providers.\n\n - Collaborate with research and platform to make model iteration a routine deployment rather than a bespoke project.\n\n\n\nQUALIFICATIONS:\n\n - Experience taking ML models from research code to production systems that real users depend on.\n\n - Strong Python skills, with working knowledge of PyTorch and modern inference runtimes (ONNX, TensorRT, or similar).\n\n - Track record building evaluation pipelines and defining metrics for model performance in deployment, including handling distribution shift and unlabeled production data.\n\n - Experience with data pipelines and annotation workflows for computer vision or other perception domains.\n\n - Comfort with infrastructure: Docker, Kubernetes, cloud GPU services, and CI/CD for model artifacts.\n\n - Familiarity with computer vision (object detection, multi-object tracking, re-identification) or vision-language models.\n\n - Experience with streaming or event-driven data systems (Kafka, Redpanda, or equivalent).\n\n - Product instinct — you can reason about which model improvements will actually change what a customer experiences.\n\n - Interest in physical AI, IoT, or large-scale distributed sensing systems.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/specter/4129379f-8d85-4929-affd-1e5fd604b0a9/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "This role is on-site in San Francisco. Does that work for you?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future need visa sponsorship to work in the US?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about something you built, at work, school, or on your own, where you went well past what anyone asked for or would have noticed. What did you own, and what did you work out from the fundamentals?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-12T00:55:06Z"
  },
  "output_resume": "builder/older/resumes/specter--software-engineer-applied-ai--a60acd43.docx",
  "output_status": "builder/older/status/specter--software-engineer-applied-ai--a60acd43.json",
  "output_answers": "builder/older/answers/specter--software-engineer-applied-ai--a60acd43.json",
  "output_cover_letter": "builder/older/cover_letters/specter--software-engineer-applied-ai--a60acd43.docx",
  "job_link": "https://jobs.ashbyhq.com/specter/4129379f-8d85-4929-affd-1e5fd604b0a9",
- "apply_link": "https://jobs.ashbyhq.com/specter/4129379f-8d85-4929-affd-1e5fd604b0a9",
+ "apply_link": "https://jobs.ashbyhq.com/specter/4129379f-8d85-4929-affd-1e5fd604b0a9/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] This role is on-site in San Francisco. Does that work for you?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you now or in the future need visa sponsorship to work in the US?",
+  "[ANSWER, required] Tell us about something you built, at work, school, or on your own, where you went well past what anyone asked for or would have noticed. What did you own, and what did you work out from the fundamentals?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Linkedin",
+  "[PROFILE, required] Resume"
  ]
 }

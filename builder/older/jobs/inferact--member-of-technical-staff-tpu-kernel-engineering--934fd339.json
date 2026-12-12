@@ -40,23 +40,113 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "Inferact's mission is to grow vLLM as the world's AI inference engine and accelerate AI progress by making inference cheaper and faster. Founded by the creators and core maintainers of vLLM, we sit at the intersection of models and hardware, a position that took years to build.\n\n \n\nAbout the Role\n\nWe're looking for a TPU kernel engineer to make vLLM a first-class inference engine on Google TPUs. A large part of this role is designing, writing, and optimizing kernels for TPU in Pallas and JAX, for the operations that dominate LLM inference: attention, GEMM, sampling, KV cache, and fused operations.\n\nYou'll work at the boundary of kernels, compilers, inference systems, and hardware architecture. You'll profile production-relevant models on TPU, find the bottleneck, and write the kernel or compiler change that removes it, with clear correctness, latency, and throughput benchmarks. Your work will help make TPU support in vLLM usable, fast, benchmarked, and maintainable.\n\nInferact has three kernel roles. If your kernel work is mostly on Google TPUs (Pallas, JAX), apply to TPU Kernel Engineering. If it is mostly on AMD GPUs (HIP, CK, AITER), apply to AMD GPU Kernel Engineering. For NVIDIA GPUs and cross-platform kernel work, apply to Kernel Engineering. Apply to one; we route you to the best fit.\n\n \n\nSkills and Qualifications\n\nMinimum qualifications:\n\n - Bachelor's degree or equivalent experience in computer science, engineering, systems, machine learning, or similar.\n\n - Hands-on experience designing and implementing kernels for TPUs or other ML accelerators, in Pallas, Triton, CUDA, or a similar kernel language.\n\n - Hands-on experience building or optimizing TPU workloads using JAX, XLA, Pallas, or related compiler and runtime tooling.\n\n - Deep understanding of TPU execution, memory behavior, compilation, and performance constraints for ML workloads.\n\n - Experience optimizing ML kernels such as attention, GEMM, sampling, KV cache, or fused kernels.\n\n - Strong performance profiling and benchmarking skills, with the ability to use measurements, compiler artifacts, correctness tests, and reproducible benchmarks to guide optimization work.\n\nPreferred qualifications:\n\n - Experience with vLLM, SGLang, TensorRT-LLM, XLA-based serving, or other LLM inference systems.\n\n - Familiarity with batching, KV cache, decoding, serving tradeoffs, and backend performance constraints in production inference systems.\n\n - Experience with compiler technologies such as XLA, MLIR, LLVM, Pallas, or other kernel DSLs, including lowering, fusion, and backend code generation.\n\n - Knowledge of quantization methods such as INT8, FP8, mixed precision, or TPU-specific numeric formats, including accuracy and performance tradeoffs.\n\n - Experience building quantitative models of system performance, such as roofline analysis, simulation, or hardware microbenchmarking, and using them to guide kernel work.\n\nBonus points if you have:\n\n - Contributed to vLLM, JAX/XLA, Pallas, PyTorch/XLA, compiler projects, or other open-source ML infrastructure.\n\n - Built TPU benchmarking infrastructure or automated performance regression detection for accelerator workloads.\n\n - Worked directly with Google TPU ecosystem stakeholders, accelerator platform teams, or early-access programs to ship backend, compiler, or inference performance improvements.\n\nRepresentative projects\n\n - Write a Pallas attention or MoE kernel that beats the current XLA lowering for a production model.\n\n - Implement low-latency, high-throughput sampling for large language models on TPU.\n\n - Adapt existing models for low-precision inference on TPU.\n\n - Debug kernel performance at the compiler-artifact or assembly level.\n\nLogistics\n\n - Location: This role is based in San Francisco, California. Will consider remote in the US for exceptional candidates.\n\n - Compensation: Depending on background, skills, and experience, the expected annual salary range for this position is $200,000 - $400,000 USD + equity.\n\n - Visa sponsorship: We sponsor visas on a case-by-case basis.\n\n - Benefits: Inferact offers generous health, dental, and vision benefits as well as 401(k) company match.\n\n \n\nInferact, Inc. is an E-Verify company, and you may review the Notice of E-Verify Participation https://drive.google.com/file/d/1TWSDK2aZycxydMvPle230QSwuQtuNIyM/view?usp=sharing and the Right to Work posters in English and Spanish https://drive.google.com/file/d/1WxUM6hcXhb3CuJ_nWgnMmHF99XsuT9sI/view?usp=sharing.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/inferact/24ea1266-bc29-4838-9a61-8adc1d5bb2c6/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub Handle",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please share a link to a personal project, open-source contribution, or technical blog post that you're most proud of or find most relevant to this role.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This is an on-site role based in San Francisco. If you're not already local, would you be open to relocating?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Describe a TPU workload you built or optimized using JAX, XLA, Pallas, or PyTorch/XLA. Be specific about which part was yours: model code, kernel path, a compiler or lowering issue, the runtime path, sharding, benchmarking, or infrastructure.",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Describe a TPU performance or correctness issue you improved and how you measured the result. Include your metrics, benchmark setup, and any compiler artifacts you worked from.",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about something significant you built, fixed, or changed that nobody asked you to. What made you decide it was worth doing, how did you get it shipped, and what happened as a result?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-12T00:56:25Z"
  },
  "output_resume": "builder/older/resumes/inferact--member-of-technical-staff-tpu-kernel-engineering--934fd339.docx",
  "output_status": "builder/older/status/inferact--member-of-technical-staff-tpu-kernel-engineering--934fd339.json",
  "output_answers": "builder/older/answers/inferact--member-of-technical-staff-tpu-kernel-engineering--934fd339.json",
  "output_cover_letter": "builder/older/cover_letters/inferact--member-of-technical-staff-tpu-kernel-engineering--934fd339.docx",
  "job_link": "https://jobs.ashbyhq.com/inferact/24ea1266-bc29-4838-9a61-8adc1d5bb2c6",
- "apply_link": "https://jobs.ashbyhq.com/inferact/24ea1266-bc29-4838-9a61-8adc1d5bb2c6",
+ "apply_link": "https://jobs.ashbyhq.com/inferact/24ea1266-bc29-4838-9a61-8adc1d5bb2c6/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Please share a link to a personal project, open-source contribution, or technical blog post that you're most proud of or find most relevant to this role.",
+  "[ANSWER, required] This is an on-site role based in San Francisco. If you're not already local, would you be open to relocating?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, optional] Describe a TPU workload you built or optimized using JAX, XLA, Pallas, or PyTorch/XLA. Be specific about which part was yours: model code, kernel path, a compiler or lowering issue, the runtime path, sharding, benchmarking, or infrastructure.",
+  "[ANSWER, optional] Describe a TPU performance or correctness issue you improved and how you measured the result. Include your metrics, benchmark setup, and any compiler artifacts you worked from.",
+  "[ANSWER, optional] Tell us about something significant you built, fixed, or changed that nobody asked you to. What made you decide it was worth doing, how did you get it shipped, and what happened as a result?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] GitHub Handle",
+  "[PROFILE, required] Resume"
  ]
 }

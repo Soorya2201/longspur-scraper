@@ -35,23 +35,113 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT MIND:\n\nMind Robotics is building Physical AI for real-world industrial deployment, starting with the factory floor. We believe the hardest problems in AI are solved when researchers and engineers are hands-on with the physical world every day - and we're looking for people who are passionate about robotics, value ownership, and are excited to tackle difficult problems. Join us if you want to move beyond digital intelligence and put intelligence into motion.\n\n\n\n\nABOUT THE TEAM AND THE ROLE:\n\nAt Mind Robotics, we're building generalized physical AI—robotic systems capable of dexterous, adaptive, and reasoning-intensive work in real-world industrial environments. Firmware is the connective tissue between intelligence and action; the layer where commands become motion.\n\nWe're looking for a Firmware Engineer to own the embedded software that brings our robots to life — from low-level motor control and real-time scheduling to the communication buses that tie the whole system together.\n\n\n\n\nRESPONSIBILITIES:\n\n - Write, test, and maintain production-quality firmware in C/C++ or Rust for microcontrollers and embedded processors across the robot.\n\n - Implement and debug embedded communication protocols — CAN, EtherCAT, I2C, SPI, UART — across distributed hardware nodes.\n\n - Configure and manage microcontroller peripherals — GPIO, ADC, PWM, timers, and DMA — to interface with sensors, actuators, and power electronics.\n\n - Integrate sensors (encoders, IMUs, torque sensors, force/torque arrays) into the robot's real-time pipeline.\n\n - Work closely with electrical engineers on board bring-up, pinout definitions, and hardware-software interface design.\n\n - Develop and tune real-time control loops for motors, actuators, and other physical systems under hard timing constraints.\n\n - Build tooling to support firmware validation, regression testing, and hardware-in-the-loop systems.\n\n - Triage and debug complex interactions between firmware, hardware, and higher-level software during development and field deployment.\n\n\n\n\nREQUIREMENTS:\n\n - Technical degree in Electrical Engineering, Computer Engineering, or equivalent experience.\n\n - Demonstrated experience (through work, research, or projects) building firmware for real physical systems — robots, motors, power electronics, or similar.\n\n - Deep fluency in C/C++ and/or Rust for embedded targets; comfort reading datasheets and writing drivers.\n\n - Hands-on experience with RTOS environments (FreeRTOS, Zephyr, or similar) — task scheduling, priority management, and real-time guarantees.\n\n - Strong working knowledge of embedded communication protocols: CAN, EtherCAT, I2C, SPI, UART.\n\n - Direct experience configuring microcontroller peripherals (GPIO, ADC, PWM, timers, DMA) and understanding their impact on system timing and performance.\n\n - Experience integrating sensors and actuators at the firmware level — not just using libraries, but understanding the hardware underneath.\n\n - Proven ability to debug across the hardware/software boundary with oscilloscopes, logic analyzers, and JTAG.\n\n - You are comfortable with ambiguity, move fast, and have an \"engineering curiosity\" that drives you to understand how the entire system works, not just your part.\n\n\n\n\nNICE TO HAVE:\n\n - Experience with safety-critical or deterministic real-time systems (IEC 61508, ISO 26262, or similar).\n\n - Familiarity with field-oriented control (FOC) or other motor control algorithms.\n\n - Experience with Linux-based embedded systems and the boundary between RTOS and application layers.\n\n - Python scripting for test automation, data logging, or hardware validation.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/mindrobotics/7a25a448-1da5-4e42-9e36-58dada498c15/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why Mind Robotics?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please detail the experience you have that is relevant to this role.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What work are you most proud of? This might include projects you've created, companies you've built, or awards you've earned.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you require immigration sponsorship now or in the future?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you available to work on-site at the office location listed in the job posting?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When is the earliest you would want to start working with us?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have any deadlines or timeline considerations we should be aware of?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please link any websites you would like to share (LinkedIn profile,  GitHub, published research papers, etc...)",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 8,
+  "fetched_at": "2026-12-12T00:56:26Z"
  },
  "output_resume": "builder/older/resumes/mind-robotics--firmware-engineer--543ec0dd.docx",
  "output_status": "builder/older/status/mind-robotics--firmware-engineer--543ec0dd.json",
  "output_answers": "builder/older/answers/mind-robotics--firmware-engineer--543ec0dd.json",
  "output_cover_letter": "builder/older/cover_letters/mind-robotics--firmware-engineer--543ec0dd.docx",
  "job_link": "https://jobs.ashbyhq.com/mindrobotics/7a25a448-1da5-4e42-9e36-58dada498c15",
- "apply_link": "https://jobs.ashbyhq.com/mindrobotics/7a25a448-1da5-4e42-9e36-58dada498c15",
+ "apply_link": "https://jobs.ashbyhq.com/mindrobotics/7a25a448-1da5-4e42-9e36-58dada498c15/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Why Mind Robotics?",
+  "[ANSWER, required] Please detail the experience you have that is relevant to this role.",
+  "[ANSWER, required] What work are you most proud of? This might include projects you've created, companies you've built, or awards you've earned.",
+  "[ANSWER, required] Will you require immigration sponsorship now or in the future?",
+  "[ANSWER, required] Are you available to work on-site at the office location listed in the job posting?",
+  "[ANSWER, required] When is the earliest you would want to start working with us?",
+  "[ANSWER, required] Do you have any deadlines or timeline considerations we should be aware of?",
+  "[ANSWER, optional] Please link any websites you would like to share (LinkedIn profile,  GitHub, published research papers, etc...)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
  ]
 }

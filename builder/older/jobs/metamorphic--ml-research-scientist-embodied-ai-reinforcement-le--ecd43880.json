@@ -35,23 +35,113 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT METAMORPHIC\n\nMetamorphic is developing new approaches to intelligence by combining machine learning with large-scale experimental neuroscience, informed by the principles that make the brain efficient, flexible, and robust. We are building foundation models trained on rich, continuous neural data — a high-resolution model of the brain at a scale never before possible.\n\nOur founding team spans machine learning, neuroscience, and neurotechnology, with prior work including the MICrONS project https://www.nature.com/immersive/d42859-025-00001-w/index.html, Neuropixels http://neuropixels.org/, and the Enigma project https://www.enigmaproject.ai/, as well as foundational scientific contributions in AI, neural computation, and embodied intelligence. Our work sits at the frontier of AI research, and we believe the highest-impact discoveries will come from researchers and engineers working as a single, tightly collaborative team.\n\nThe name Metamorphic reflects our belief that the next advances in intelligence will come from a change in form, beyond scale — from artificial to natural intelligence.\n\n\n\n\nABOUT THE ROLE\n\nWe are hiring a Research Scientist to advance the learning algorithms and models that drive our neuro-aligned embodied agents. You will design, train, and evaluate the methods that connect our foundation models to physical systems, working across areas such as world models, action models, reinforcement learning, and learning from demonstration. A central part of your work will be exploring how principles drawn from our neuroscience research can shape better representations, dynamics, and behaviors in embodied agents.\n\nUnlike most labs working in this space, Metamorphic approaches embodied intelligence from the joint perspective of machine learning and large-scale neuroscience. This interdisciplinary research paradigm unlocks a new path towards safe AGI, and you will have substantial input into it. You will own end-to-end significant pieces of the research agenda from problem formulation through experimentation, scaling, and evaluation in both simulation and the real world. You will work closely with researchers and engineers across the team, with substantial autonomy over how methods and infrastructure evolve as the work scales.\n\n\n\nYou'll thrive in this role if you:\n\n - Are excited about working in a fast-paced, production-focused research lab that often requires moving between algorithmic research, large-scale experimentation, and hands-on work in the same week\n\n - Have strong research taste and engineering instincts, and can move quickly between writing, shipping experiments, and rigorous evaluation\n\n - Are comfortable owning a research direction end-to-end — formulating the problem, designing experiments, running them at scale, and interpreting results carefully\n\n - Enjoy pair programming and deeply collaborative work, including hands-on time with researchers and engineers across disciplines\n\n - Are eager to engage seriously with neuroscience and to let biological principles shape the algorithms you build, rather than treating them as decoration\n\n - Are enthusiastic to work at an organization that functions as a single, cohesive team pursuing large-scale AI research\n\n - Have ambitious goals for AI progress and are excited to create the best outcomes over the long term\n\n\n\nWe offer:\n\n - The chance to work on one of the most scientifically consequential AI projects being pursued today\n\n - A small, world-class team where your contributions directly shape the science and the company\n\n - Competitive compensation and benefits, along with visa sponsorship\n\n - Strong mentorship and career development\n\n\n\n\nSALARY RANGE\n\n$175,000 - $250,000 USD\n\nBased on experience. We additionally offer a competitive equity package and comprehensive benefits, as well as visa sponsorship for international candidates.\n\n\n\n\nMINIMUM QUALIFICATIONS\n\n - PhD in Machine Learning, Robotics, Computer Science, Computational Neuroscience, or a related field — or equivalent research experience demonstrated through publications and shipped systems\n\n - Strong publication record or technical track record in one or more of: reinforcement learning, world models, action models, imitation learning, or embodied AI\n\n - Deep working knowledge of modern deep learning, including large-scale training, distributed optimization, and rigorous evaluation methodology\n\n - Strong software engineering skills and strong working proficiency in Python and a modern deep learning framework; ability to write training and evaluation infrastructure that other researchers can build on\n\n - Hands-on experience training and evaluating policies in simulation\n\n - Comfort collaborating closely with engineers and researchers to deploy and evaluate methods in real-world settings, and to iterate across models, environments, and hardware\n\n - Scientific rigor in experimental design, ablations, and interpretation of results\n\n\n\n\nNICE TO HAVE\n\n - Experience designing or extending world models, action models, or related architectures for embodied agents\n\n - Experience deploying learned policies on real robotic systems, including bimanual or humanoid platforms\n\n - Experience with sim-to-real transfer and co-training across simulated and real data\n\n - Background in computational or systems neuroscience — neural population analysis, motor control, sensorimotor learning, or biologically-plausible learning rules\n\n - Experience using neural data to constrain or evaluate machine learning models\n\n - Familiarity with multimodal foundation models and large-scale pretraining\n\n - Experience with planning, model-predictive control, or hybrid learning-and-planning approaches\n\n - Interest in the relationship between biological and artificial intelligence, and an appetite for cross-disciplinary work\n\n\n\nWe encourage you to apply even if you do not believe you meet every single qualification. If you don't see a role that fits, we encourage you to submit a general application and tell us how you'd like to contribute to our mission.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/metamorphic/549c8d6c-9477-4daa-8cf8-0b3d7f339d96/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin profile",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Add a link (GitHub, website, etc.)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Add a file (cover letter, portfolio, etc.)",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why are you interested in working at Metamorphic?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about a time you showed exceptional effort and perseverance on a technical project.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you require visa sponsorship to work in the United States?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your preferred start date?",
+    "required": false,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Where or how did you hear about us? ",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 7,
+  "fetched_at": "2026-12-12T00:56:36Z"
  },
  "output_resume": "builder/older/resumes/metamorphic--ml-research-scientist-embodied-ai-reinforcement-le--ecd43880.docx",
  "output_status": "builder/older/status/metamorphic--ml-research-scientist-embodied-ai-reinforcement-le--ecd43880.json",
  "output_answers": "builder/older/answers/metamorphic--ml-research-scientist-embodied-ai-reinforcement-le--ecd43880.json",
  "output_cover_letter": "builder/older/cover_letters/metamorphic--ml-research-scientist-embodied-ai-reinforcement-le--ecd43880.docx",
  "job_link": "https://jobs.ashbyhq.com/metamorphic/549c8d6c-9477-4daa-8cf8-0b3d7f339d96",
- "apply_link": "https://jobs.ashbyhq.com/metamorphic/549c8d6c-9477-4daa-8cf8-0b3d7f339d96",
+ "apply_link": "https://jobs.ashbyhq.com/metamorphic/549c8d6c-9477-4daa-8cf8-0b3d7f339d96/application",
  "company_size": "large",
  "company_size_basis": "FAANG+",
  "cover_letter_needed": "yes",
  "cover_letter_reason": "large company (FAANG+)",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, optional] Add a link (GitHub, website, etc.)",
+  "[ANSWER, optional] Add a file (cover letter, portfolio, etc.)",
+  "[ANSWER, required] Why are you interested in working at Metamorphic?",
+  "[ANSWER, required] Tell us about a time you showed exceptional effort and perseverance on a technical project.",
+  "[ANSWER, optional] Do you require visa sponsorship to work in the United States?",
+  "[ANSWER, optional] What is your preferred start date?",
+  "[ANSWER, optional] Where or how did you hear about us?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Linkedin profile"
  ]
 }

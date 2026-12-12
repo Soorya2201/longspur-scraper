@@ -35,23 +35,73 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT HEDRA\n\nHedra is a research and infrastructure lab advancing post-training and inference for multimodal and physical AI. Our ambition is to bring recursive self-improvement to models that learn from and interact with the real world.\n\nWe combine reinforcement learning research with GPU compute and optimized inference to help teams post-train, serve and continuously improve models they own.\n\nWe're backed by Index Ventures, a16z and Abstract Ventures. Our team works fully in person in San Francisco.\n\nWe're looking for people with startup experience who take ownership of their work and care deeply about the problems our customers need to solve. You'll help build the technology, products and business that turn this research into a lasting company.\n\n\n\n\nWHAT YOU'LL DO:\n\n - Define and lead research directions in action-conditioned world models, physical AI, and generative modeling for embodied systems\n\n - Design novel architectures, training objectives, and evaluation frameworks for VLMs, VLAs, and world models\n\n - Direct research efforts with the goal of publishing in top journals.\n\n - Partner with industrial collaborators to ground research in real-world physical AI use cases\n\n - Mentor research engineers and collaborate cross-functionally to move research into production\n\n - Stay at the frontier of the field — synthesizing relevant literature and identifying opportunities for impactful contributions\n\n - Contribute to Hedra's research culture and external scientific reputation\n\n\n\n\nQUALIFICATIONS:\n\n - PhD in Machine Learning, Computer Science, Robotics, or a related field, with publications at top ML or robotics venues\n\n - Deep expertise in generative modeling, world models, or vision-language(-action) models\n\n - Strong publication record at NeurIPS, ICML, ICLR, CVPR, CoRL, or equivalent venues\n\n - Experience with large-scale model training and modern deep learning infrastructure\n\n - Ability to independently drive research projects from ideation through publication\n\n - Background in embodied AI, robotic manipulation, or sim-to-real transfer is highly desirable\n\n - Experience with RLHF, DPO, or preference optimization for model alignment is a plus\n\n - Strong collaboration and communication skills — comfortable bridging research and applied teams\n\n\n\n\nBENEFITS:\n\n - Competitive compensation and equity\n\n - 401k (no match)\n\n - Healthcare (Silver PPO Medical, Vision, Dental)\n\n - Lunch and snacks at the office\n\nWe encourage you to apply even if you don't fully meet all the listed requirements; we value potential and diverse perspectives, and your unique skills could be a great asset to our team.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/hedra/0558c340-1810-4a6f-8f23-8a46952f488d/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Personal Website or Portfolio",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Portfolio URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)?`",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-12T00:57:06Z"
  },
  "output_resume": "builder/older/resumes/hedra--research-scientist--0972b510.docx",
  "output_status": "builder/older/status/hedra--research-scientist--0972b510.json",
  "output_answers": "builder/older/answers/hedra--research-scientist--0972b510.json",
  "output_cover_letter": "builder/older/cover_letters/hedra--research-scientist--0972b510.docx",
  "job_link": "https://jobs.ashbyhq.com/hedra/0558c340-1810-4a6f-8f23-8a46952f488d",
- "apply_link": "https://jobs.ashbyhq.com/hedra/0558c340-1810-4a6f-8f23-8a46952f488d",
+ "apply_link": "https://jobs.ashbyhq.com/hedra/0558c340-1810-4a6f-8f23-8a46952f488d/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)?`",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Personal Website or Portfolio",
+  "[PROFILE, optional] LinkedIn Portfolio URL"
  ]
 }

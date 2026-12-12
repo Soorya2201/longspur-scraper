@@ -34,23 +34,136 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "WHY JOIN IVO?\n\nContracts are the oldest business technology in human history. They allow us to collaborate: they define what we promise each other, how we work together, and what happens when things go wrong. \n\nIvo builds AI products that helps companies like Meta, Uber, IBM, Intel, DoorDash, Mitsubishi Electric, and Coinbase solve their most difficult contracting problems. We think that large language models have created an opportunity to fundamentally change how businesses collaborate with each other.\n\nAt Ivo you will work on challenging problems with colleagues who have high standards for each other, move fast, and care deeply about their craft. \n\n\nROLE: BACKEND ENGINEER\n\nOur software solves all these problems (and more) at scale, and our Backend Engineers make it possible.\n\n\n\n\nENGINEERING AT IVO\n\nEngineers at Ivo are inventors. Ivo was first-to-market with:\n\n - An AI agent that lives in MS word and edits the document for you [2023]\n\n - Ditching imprecise embeddings models in favor of agentic RAG [2023]\n\n - Large-scale LLM-based legal fact extraction [2024]\n\n - A legal assistant that can search large contract databases, without sacrificing accuracy [2024]\n\n - Clustering legal documents descended from the same family [2025]\n\n - Automatic deviation analysis to locate buried risk in huge contract databases [2025]\n\n - Merging contracts with their amendments to make a time series of “composite” contracts (a customer actually cried when we showed her this) [2025]\n\n \n\n\nYOU’LL WORK ON:\n\n• Building systems that process and analyze millions of contracts reliably\n\n• Designing pipelines that orchestrate LLMs, data extraction, and clustering algorithms at scale\n\n• Creating the most accurate search and retrieval systems on the market\n\n• Collaborating with lawyers and product to build the newly possible when LLMs change every few months\n\n\n\n\nIVO MIGHT BE A GOOD FIT FOR YOU IF YOU:\n\n - You love writing code, but you love having impact more: We’re a team of engineers at heart, but our #1 goal is building the best possible product. That means making pragmatic choices and looking for 80/20 solutions.\n\n - Would describe yourself as being relentlessly resourceful http://www.paulgraham.com/relres.html.\n\n - You have a strong internal sense of urgency. You have a bias towards doing things *today*, rather than tomorrow.\n\n - Experience working in a startup environment is preferred but not required.\n\n - Are excited about the adventure of building a company!\n   \n   \n\n\nWHAT WE OFFER\n\n - Competitive Compensation: Final offer details are determined based on experience, expertise, and overall fit.\n\n - Equity: Meaningful ownership in a company that's scaling fast\n\n - Relocation and Visa Support: We also offer relocation assistance for successful applicants moving to SF, as well as support for visa and green card applications where applicable.\n\n - Health & Wellness: Comprehensive medical, dental, and vision plans to suit the needs of you and your family.\n\n - Flexible Spending & Insurance: Access to HSA and FSA accounts, plus life insurance coverage.\n\n - 401(k) Program: Save for the future with our 401(k) program.\n\n - Commuter Benefits: We help make getting to and from the office easier and more convenient.\n\n - Unlimited PTO: So you can take the time you need to recharge, stay healthy, and bring your best self to work.\n\n - Office Perks: Enjoy a vibrant Downtown San Francisco office with catered lunch five days a week, premium snacks and coffee, an in-building gym, and a dog-friendly environment.\n\nFAQ\n\n - What stage of growth is Ivo at?: We recently raised our Series B after growing 6x in 12 months.\n\n - Is this a chill gig?: Startups are very hard, especially if they’re growing fast. You’ll have a ton of responsibility, and there’s always an enormous amount of stuff to do. It’s hard work but the payoff is uncapped.\n\nIvo is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/ivo-inc/0d634e18-8312-447a-a421-2bf4e2231f36/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Portfolios & Personal Websites",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently authorized to work in the United States without employer sponsorship?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require employer sponsorship to maintain authorization to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "At Ivo, we believe in-person collaboration is key to how we work as a team and move quickly. This role requires five days per week in office. Are you comfortable with this expectation?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you located near one of Ivo's US Offices?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I'm located in the San Francisco Bay Area",
+     "I'm located in the New York Area",
+     "I'm not located near an Ivo Office"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How would you prefer to receive updates about your candidacy after speaking with a member of the Ivo team?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "By Phone",
+     "By Email"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about Ivo?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-12-12T00:57:10Z"
  },
  "output_resume": "builder/older/resumes/ivo-inc--software-engineer-backend--aa8152cf.docx",
  "output_status": "builder/older/status/ivo-inc--software-engineer-backend--aa8152cf.json",
  "output_answers": "builder/older/answers/ivo-inc--software-engineer-backend--aa8152cf.json",
  "output_cover_letter": "builder/older/cover_letters/ivo-inc--software-engineer-backend--aa8152cf.docx",
  "job_link": "https://jobs.ashbyhq.com/ivo-inc/0d634e18-8312-447a-a421-2bf4e2231f36",
- "apply_link": "https://jobs.ashbyhq.com/ivo-inc/0d634e18-8312-447a-a421-2bf4e2231f36",
+ "apply_link": "https://jobs.ashbyhq.com/ivo-inc/0d634e18-8312-447a-a421-2bf4e2231f36/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, optional] Portfolios & Personal Websites",
+  "[ANSWER, required] Are you currently authorized to work in the United States without employer sponsorship?",
+  "[ANSWER, required] Will you now or in the future require employer sponsorship to maintain authorization to work in the United States?",
+  "[ANSWER, required] At Ivo, we believe in-person collaboration is key to how we work as a team and move quickly. This role requires five days per week in office. Are you comfortable with this expectation?",
+  "[ANSWER, required] Are you located near one of Ivo's US Offices?  (options: I'm located in the San Francisco Bay Area | I'm located in the New York Area | I'm not located near an Ivo Office)",
+  "[ANSWER, required] How would you prefer to receive updates about your candidacy after speaking with a member of the Ivo team?  (options: By Phone | By Email)",
+  "[ANSWER, optional] How did you hear about Ivo?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] LinkedIn"
  ]
 }

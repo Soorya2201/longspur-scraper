@@ -32,23 +32,57 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "About Polymath\n\nPolymath is an applied research lab focused on advancing long-horizon agent capabilities through reinforcement learning. We design and scale simulation environments where agents learn to operate safely and autonomously. We work with the world’s leading model labs to push the frontier of agent capabilities. We've raised >$8M from Base10, Cervin Ventures, Founders Future, Y Combinator, and other incredible investors & angels.\n\n\n\nAbout the role\n\nWe’re hiring a Founding Member of Technical Staff - Engineering to build the systems that power our RL and contributor platforms. You’ll be a member of the founding team and should expect to wear multiple hats. While this role is engineering-leaning, we’re looking for people who are energized by hard technical problems and excited to operate at the intersection between engineering, research, and product. Examples of projects you could work on include:\n\n - Developing platforms that allow contributors to create RL environments\n\n - Designing QA agents to ensure data quality\n\n - Tooling to improve environment and task creation processes\n\n\n\nYou’ll be a good fit if you:\n\n - Have strong engineering fundamentals and are a prolific user of AI tools\n\n - Have experience with full-stack product development\n\n - Have experience with infrastructure, containerization, networking, and distributed systems\n\n - Have an interest in reinforcement learning environments\n\n\n\nPerks:\n\n - 🪷 Comprehensive health, dental, and vision insurance\n\n - 🍽 Free meals with the team\n\n - 🧘 Free Bay Club membership (right next door to our Embarcadero office!)\n\n - 🚞 Commuter benefits\n\n - 🏦 401(k)\n\n - 🌎 Unlimited PTO\n\n - 💻 Top of the line tech\n\n - 🌁 Frequent team activities and outings\n\n\n\nCulture:\n\n - Polymath is a team of researchers, engineers, and operators focused on advancing the frontier of safe, superintelligent AI agents.\n\n - We have a flat organizational structure. We believe that people do their best work when they’re self-motivated and driven by a desire to learn, contribute to the team’s goals, and advance scientific progress.\n\n - We’re looking for folks who ship fast, set high standards for themselves, and are great team players. You’ll be a member of our founding team: have fun, learn a lot, and do high-impact work alongside great people.\n\n",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/polymath/3ca0fc20-761d-4cac-996d-d3fae18bf657/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you require visa sponsorship?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-12T00:57:11Z"
  },
  "output_resume": "builder/older/resumes/polymath--member-of-technical-staff-engineering--dbad442e.docx",
  "output_status": "builder/older/status/polymath--member-of-technical-staff-engineering--dbad442e.json",
  "output_answers": "builder/older/answers/polymath--member-of-technical-staff-engineering--dbad442e.json",
  "output_cover_letter": "builder/older/cover_letters/polymath--member-of-technical-staff-engineering--dbad442e.docx",
  "job_link": "https://jobs.ashbyhq.com/polymath/3ca0fc20-761d-4cac-996d-d3fae18bf657",
- "apply_link": "https://jobs.ashbyhq.com/polymath/3ca0fc20-761d-4cac-996d-d3fae18bf657",
+ "apply_link": "https://jobs.ashbyhq.com/polymath/3ca0fc20-761d-4cac-996d-d3fae18bf657/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Do you require visa sponsorship?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
  ]
 }

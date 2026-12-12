@@ -34,23 +34,102 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "About Juicebox\n\nJuicebox is on a mission to help teams win the talent war.\n\nIn the age of AI, human ingenuity is the ultimate scarce resource. Recruiting is a zero-sum game where you either compete or lose.\n\nTeams at Ramp, Notion, and leading AI labs use Juicebox to power their hiring, alongside 5,000+ customers from early-stage startups to Fortune 500 companies.\n\nWe are on the path to $100M in ARR with 20%+ monthly growth, powering thousands of searches every day and making Juicebox one of the fastest-growing AI SaaS companies in the world.\n\nJuicebox has raised over $116M in funding from lead investors including Sequoia Capital, DST Global, and NFDG. Read more about our $80M Series B https://juicebox.ai/blog/series-b here. Additional investors in Juicebox include Y Combinator, Coatue, Bond, Lux, Verified Capital, and Committed Capital.\n\n\n\nAbout the Role\n\nWe’re looking for a Security Engineer to build the security foundation for Juicebox from first principles.\n\nYou’ll work directly on the systems that secure our infrastructure, data, and products; designing secure-by-default primitives that scale with the company without slowing engineering down.\n\nYou’ll operate across identity, cloud infrastructure, application security, observability, and internal platform systems.\n\nThe ideal person has strong security instincts, a bias toward automation, and engineering experience.\n\n\n\nYou may be a fit if\n\n - You're passionate about LLMs and securing agentic systems\n\n - You have strong opinions about building systems that are both secure and developer-friendly.\n\n - You have battle-tested infrastructure or platform engineering instincts.\n\n - You think like an attacker and surface security vulnerabilities before they happen\n\n - You have experience securing systems in fast-paced environments\n\n - You’re comfortable working without heavy PM overhead; you will take ownership in solving the underlying business goal \n\n\n\nSample projects include\n\n - Develop sandboxing and secure execution patterns for AI-powered workflows and agents.\n\n - Implement secure-by-default infrastructure guardrails across AWS using Terraform and GitOps workflows.\n\n - Build automated systems that reduce operational risk.\n\n - Create paved-road security tooling that helps engineers ship securely by default.\n\n - Build a unified identity and access system across internal tooling, infrastructure, and production systems.\n\n - Design secrets management and credential rotation systems with strong auditing and least-privilege guarantees.\n\n - Improve application security around authentication, authorization, API protection, and multi-tenant isolation.\n\n - Build security observability pipelines for logging, detection, and incident response.\n\n\n\nWhat we’re looking for\n\n - Strong background in application security, infrastructure, DevOps, or platform engineering.\n\n - Experience designing and shipping production systems end-to-end.\n\n - Hands-on experience with AWS infrastructure and security primitives (IAM, networking, RDS, etc.).\n\n - Experience with infrastructure-as-code tools like Terraform.\n\n - Familiarity with identity systems such as SSO, IAM, or IdPs.\n\n - Strong communication skills and the ability to drive projects independently.\n\n\n\nBonus Points If You…\n\n - Interest in AI/LLM security, prompt injection, data poisoning, model extraction, etc. and mitigations.\n\n - Experience with tools like Wiz, Doppler, or 1Password.\n\n - Experience with SIEM or security event pipelines.\n\n - Kubernetes or service mesh security experience.\n\n - Experience with sandboxing or secure execution environments.\n\n\n\nWhy this role\n\n - Build foundational security systems at one of the fastest-growing AI SaaS companies worldwide.\n\n - Shape systems that will support the next decade of company growth.\n\n - Work on hard technical problems with real ownership and impact.\n\n - Join a small team that values speed, autonomy, and strong engineering taste.\n\nPerks & Benefits for all Full Time Employees\n\n - Top-of-market compensation with meaningful equity, because everyone should share in our success.\n\n - Daily meals provided: breakfast catering, lunch order via DoorDash corporate, and for those who like to work late, dinner if staying after 7pm\n\nFor US Employees:\n\n - Comprehensive healthcare with 100% employer-paid medical coverage for employees (PPO Platinum plan with $0 deductible). 90% employer contribution for dependents. Dental & Vision: 90% employer covered; 85% for dependents.\n\n - $2,000 annual wellness stipend to support your physical, mental, and financial well-being.\n\n - $300/month commuting stipend to help cover the cost of getting to and from the office.\n\nFor UK Employees:\n\n - Comprehensive private medical insurance with £0 excess, full outpatient cover, comprehensive cancer care, mental health treatment, and 24/7 GP access.\n\n - £1,500 annual wellness stipend to support your physical, mental, and financial well-being\n\n - £3,500/year commuting stipend to help cover the cost of getting to and from the office.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Juicebox/ad92e89b-d908-4b6a-ac1e-7c3ce81a2f71/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you able to work onsite in our San Francisco, CA office five days per week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If you are not currently located in the San Francisco Bay Area, would you be willing to relocate?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes, I'm already planning to relocate",
+     "Yes",
+     "Unsure",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "[Optional] Any other URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-12T00:57:05Z"
  },
  "output_resume": "builder/older/resumes/juicebox--security-engineer--caa229d3.docx",
  "output_status": "builder/older/status/juicebox--security-engineer--caa229d3.json",
  "output_answers": "builder/older/answers/juicebox--security-engineer--caa229d3.json",
  "output_cover_letter": "builder/older/cover_letters/juicebox--security-engineer--caa229d3.docx",
  "job_link": "https://jobs.ashbyhq.com/Juicebox/ad92e89b-d908-4b6a-ac1e-7c3ce81a2f71",
- "apply_link": "https://jobs.ashbyhq.com/Juicebox/ad92e89b-d908-4b6a-ac1e-7c3ce81a2f71",
+ "apply_link": "https://jobs.ashbyhq.com/Juicebox/ad92e89b-d908-4b6a-ac1e-7c3ce81a2f71/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Are you able to work onsite in our San Francisco, CA office five days per week?",
+  "[ANSWER, required] If you are not currently located in the San Francisco Bay Area, would you be willing to relocate?  (options: Yes, I'm already planning to relocate | Yes | Unsure | No)",
+  "[ANSWER, optional] [Optional] Any other URL",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] LinkedIn URL"
  ]
 }

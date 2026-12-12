@@ -30,23 +30,81 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "We've run agents across 6M patient records and over 10M workflows in the last year, all on our platform, Carebricks.\n\nWe're hiring a founding forward deployed engineer to take us through the next 100M.\n\nHealthcare is messy. The distance between a good clinical idea and a working system is enormous, and most of that distance is unglamorous: legacy system integrations that fight back, FHIR resources that arrive malformed from production endpoints, edge cases that change what happens to a patient. The rest is frontier AI work, where there's nothing to copy because nobody has built it yet.\n\nAs our first FDE, a typical week looks like:\n\n - Stakeholder meetings. Physicians, hospital IT, clinical and operational champions. Anyone with an idea worth putting into production.\n\n - Use case scoping. Work with internal and external champions to figure out how to productionize an idea, what success actually measures, and the path to get there.\n\n - Use case building. Translate loosely defined ideas into concrete agents inside Carebricks. Build evals to ensure agents are doing what they're supposed to.\n\n - Use case alignment. Ensure use cases continue to deliver value, whether that means updates to agents, updates based on the latest clinical guidelines, or updates based on operational considerations.\n\n - Core engineering. Change the platform based on what you learned from users, and from using Carebricks yourself all week.\n\nWe're looking for great engineers who want real ownership. The loop from \"a physician told me this is broken\" to \"the platform no longer works that way\" should close in days, and you own the whole loop.\n\nThis role needs someone who can hold a conversation with a clinical champion in the morning and debug a production pipeline in the afternoon, and be customer outcome obsessed. If this sounds like a challenge you're up for, we want to meet you.\n\n \n\nOur engineering team has 3 core values:\n\n - Build for the patient: We do what we do so that patients get better healthcare.\n\n - Own it and ship it: Own everything you do, and make sure you're always shipping.\n\n - Be bold together: Be part of a high performance team where we take big bets and have each others' backs.\n\nIf you want to be a part of making healthcare enterprises around the world AI native, apply and tell us what makes you the ideal fit. This position is based in our San Francisco office (4 days/week in-person), and we are happy to assist with relocation if needed.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/bunkerhillhealth/548ba6a6-b90f-462b-9f89-0f50de4557fe/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Company, most recent company, OR School?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you willing to work from our office in SF 4 days per week?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What excites you about Bunkerhill Health?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-12T00:55:15Z"
  },
  "output_resume": "builder/older/resumes/bunkerhill-health--forward-deployed-engineer--c750a624.docx",
  "output_status": "builder/older/status/bunkerhill-health--forward-deployed-engineer--c750a624.json",
  "output_answers": "builder/older/answers/bunkerhill-health--forward-deployed-engineer--c750a624.json",
  "output_cover_letter": "builder/older/cover_letters/bunkerhill-health--forward-deployed-engineer--c750a624.docx",
  "job_link": "https://jobs.ashbyhq.com/bunkerhillhealth/548ba6a6-b90f-462b-9f89-0f50de4557fe",
- "apply_link": "https://jobs.ashbyhq.com/bunkerhillhealth/548ba6a6-b90f-462b-9f89-0f50de4557fe",
+ "apply_link": "https://jobs.ashbyhq.com/bunkerhillhealth/548ba6a6-b90f-462b-9f89-0f50de4557fe/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Are you willing to work from our office in SF 4 days per week?",
+  "[ANSWER, required] What excites you about Bunkerhill Health?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] LinkedIn",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Current Company, most recent company, OR School?"
  ]
 }

@@ -1,0 +1,99 @@
+{
+ "job_id": "true-talent-solutions-partners--applied-ai-engineer--6d9a29bf",
+ "date_folder": "2026-12-11",
+ "key": "ashby:e8a686a3-f8a2-485b-9cf2-15af78ae0b43",
+ "company": "True Talent Solutions Partners",
+ "title": "Applied AI Engineer",
+ "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/e8a686a3-f8a2-485b-9cf2-15af78ae0b43",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 85,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 0.0,
+ "yoe_evidence": "- Typically 0 to 3 years of experience, with demonstrated ability to ship production systems.",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "databases",
+  "gcp",
+  "information retrieval",
+  "llm",
+  "recommender systems",
+  "redis",
+  "rest apis"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$200K – $250K",
+ "posted_at": "2026-12-11T17:41:57Z",
+ "first_seen": "2026-12-12T00:53:58Z",
+ "job_description": "ABOUT THE ROLE\n\nBuild and own production AI systems that generate personalized playable ads and short-form video. You will work across models, agent orchestration, and infrastructure, connecting generated creative to a live recommendation system and measurable campaign outcomes.\n\n\nWHAT YOU'LL DO\n\n - Build agents that turn advertiser briefs into working, on-brand HTML5 playable ads.\n\n - Create automated quality checks to catch broken playable builds before release.\n\n - Develop multimodal pipelines that generate short-form video ads and creative variations using image and video models.\n\n - Connect creative generation to recommendation and ranking systems, using engagement, click-through rates, installs, and return on ad spend to improve personalization.\n\n - Build orchestration, evaluation, and reliability systems that support production workloads.\n\n - Work across backend infrastructure, data, and serving systems on Google Cloud Platform.\n\n\nWHAT WE'RE LOOKING FOR\n\n - Typically 0 to 3 years of experience, with demonstrated ability to ship production systems.\n\n - Experience shipping an LLM, multimodal, or agentic system, including orchestration, evaluations, and reliability beyond basic API integrations.\n\n - End-to-end backend infrastructure, data, and serving experience, with familiarity with Google Cloud Platform, Redis, MongoDB, or Temporal.\n\n - Experience building playable or interactive content, such as HTML5 builds or games.\n\n - Experience connecting generated content to performance metrics such as engagement, click-through rates, installs, or return on ad spend.\n\n - Experience with video generation, frontier image or video models, advertising technology, or early-stage teams is useful.\n\n\nCOMPENSATION & BENEFITS\n\nBase salary: $200,000 to $250,000 annually. Equity is offered. Visa sponsorship policy was not provided.\n\n\nLOCATION\n\nOn-site in San Francisco, California, United States.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/e8a686a3-f8a2-485b-9cf2-15af78ae0b43/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you have work authorization for the country this role is based in?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-12T00:55:17Z"
+ },
+ "output_resume": "builder/2026-12-11/resumes/true-talent-solutions-partners--applied-ai-engineer--6d9a29bf.docx",
+ "output_status": "builder/2026-12-11/status/true-talent-solutions-partners--applied-ai-engineer--6d9a29bf.json",
+ "output_answers": "builder/2026-12-11/answers/true-talent-solutions-partners--applied-ai-engineer--6d9a29bf.json",
+ "output_cover_letter": "builder/2026-12-11/cover_letters/true-talent-solutions-partners--applied-ai-engineer--6d9a29bf.docx",
+ "job_link": "https://jobs.ashbyhq.com/true-talent-solutions-partners/e8a686a3-f8a2-485b-9cf2-15af78ae0b43",
+ "apply_link": "https://jobs.ashbyhq.com/true-talent-solutions-partners/e8a686a3-f8a2-485b-9cf2-15af78ae0b43/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Do you have work authorization for the country this role is based in?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn Profile URL"
+ ]
+}

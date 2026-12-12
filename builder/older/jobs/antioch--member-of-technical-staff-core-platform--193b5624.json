@@ -40,23 +40,105 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "WHO ARE WE?\n\nAntioch is the simulation platform for physical AI. We allow teams to develop, evaluate, and generate synthetic data for their physical systems in high-fidelity cloud simulation, accelerated by 3D-native agents.\n\nWith Antioch, teams create precision-calibrated digital twins, generate testing environments, and run massively parallel simulation scenarios. By moving development out of the field and into software, Antioch drastically reduces dependence on expensive, slow, and incomplete real-world testing.\n\nWe work with leading robotics, autonomy, and perception teams to make the deployment of physical autonomous systems safer, faster, and more cost-effective.\n\n \n\n\nWHO ARE WE LOOKING FOR?\n\nWe're hiring Platform Engineers to build the cloud infrastructure, customer-facing application, internal development tools, and agentic harness that power Antioch.\n\nThis is an early, high-ownership builder role: you'll design and ship the systems that customers and internal teams depend on every day, from the orchestration layer running massively parallel sims to the web app where engineers author scenarios and review results. You'll work across backend, frontend, infrastructure, and developer tooling.\n\nIf you like the 0 → 1 grind and want your work to directly determine whether autonomous systems succeed in the real world, you'll fit right in.\n\n \n\n\nWHAT YOU'LL DO\n\n - Build and operate the cloud infrastructure that runs Antioch’s cloud-based simulations: orchestration, scheduling, GPU pools, storage, and observability.\n\n - Build the customer-facing web app where teams author scenarios, manage runs, visualize and replay simulations, and review results.\n\n - Build internal tooling that lets simulation engineers, 3D artists, and customers move quickly: SDKs, CLIs, dashboards, and deployment pipelines.\n\n - Build the agentic harness that lets coding agents drive simulation work end to end: APIs, MCP servers, tool wrappers, evals, and the feedback loops agents need to iterate reliably.\n\n - Own performance, reliability, and cost: profile bottlenecks, reduce compute spend, and harden the system as customer load grows.\n\n - Partner directly with customers to integrate Antioch into their development workflows: APIs, CI hooks, data exchange, and authentication.\n\n - Communicate clearly with customers and internal teams about tradeoffs, constraints, and roadmap.\n\nYou'll work alongside Antioch's founders, simulation engineers building digital twins and sim tooling, and 3D technical artists producing platform assets.\n\n \n\n\nWHAT WE'RE LOOKING FOR\n\nYou don't need every box checked. We're looking for strength in most of these:\n\n - Strong full-stack engineering background, with production experience designing and operating cloud systems (GCP/AWS/Azure, Kubernetes, container orchestration, data pipelines).\n\n - Deep fluency in Python. Fluency in Rust/C++ is a plus.\n\n - Comfort across the stack: backend services and APIs, plus modern web frontends.\n\n - Experience designing and shipping developer-facing products: SDKs, APIs, CLIs, or internal tools that other engineers depend on.\n\n - Strong instincts for performance, reliability, and observability: profiling, debugging distributed systems, and designing for failure.\n\n - Fluent use of coding agents (Claude, Codex, Cursor, and the like) as a force multiplier on top of strong engineering fundamentals, not as a substitute for them.\n\n - Interest in building agentic workflows: shipping things that LLMs and agents call into, with the evals and guardrails to make them reliable.\n\n - A track record of shipping production-ready systems, not just prototypes.\n\n \n\n\nNICE-TO-HAVES\n\n - Experience operating GPU-heavy workloads (rendering, simulation, ML training)\n\n - Experience building MCP servers, agent tool interfaces, or LLM eval harnesses\n\n - Experience with 3D, graphics, or rendering pipelines\n\n \n\n\nYOU MAY BE A GREAT FIT IF…\n\n - You're in NYC or open to relocating\n\n - You're a high-agency builder: you don't wait to be told what to do, you go figure it out\n\n - You give a shit — you care deeply about what you ship and reflexively take accountability\n\n - You like the 0 → 1 environment and chose it on purpose\n\n - You balance craft and pragmatism: you push for excellence, but ship what's needed now\n\n - You're comfortable with uncertainty and love diving across the stack to solve a problem\n\n - You're customer-obsessed and want the thing to work for real people\n\n \n\n\nWHY ANTIOCH\n\n - Real problems, real stakes. Our customers build physical autonomous systems that have to behave correctly in the real world, and our work directly affects whether they get there.\n\n - High ownership. You'll own systems end-to-end rather than narrow tasks, with fast iteration and direct customer feedback.\n\n - Team caliber. Work with a founding team who have previously built and sold companies, and worked at leading companies like Google Deepmind, Tesla Autopilot, Meta Reality Labs, and more.\n\n - Build the company, not just the product. Early team members help define engineering culture, product direction, and how we win.\n\n \n\n\nINTERVIEW PROCESS\n\n 1. Application review\n\n 2. Introduction call\n\n 3. Technical Interview (a sample technical and programming interview that closely emulates work you'll do in the role)\n\n 4. Project Deep Dive (one of your past projects, in detail)\n\n 5. Onsite with the Antioch team in New York City",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/antioch/e1addc39-2020-4096-91e6-25541f37dfb8/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub Profile",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please describe the project you're most proud of, whether professional or academic.",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please explain what excites you about this role!",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-12T00:57:00Z"
  },
  "output_resume": "builder/older/resumes/antioch--member-of-technical-staff-core-platform--193b5624.docx",
  "output_status": "builder/older/status/antioch--member-of-technical-staff-core-platform--193b5624.json",
  "output_answers": "builder/older/answers/antioch--member-of-technical-staff-core-platform--193b5624.json",
  "output_cover_letter": "builder/older/cover_letters/antioch--member-of-technical-staff-core-platform--193b5624.docx",
  "job_link": "https://jobs.ashbyhq.com/antioch/e1addc39-2020-4096-91e6-25541f37dfb8",
- "apply_link": "https://jobs.ashbyhq.com/antioch/e1addc39-2020-4096-91e6-25541f37dfb8",
+ "apply_link": "https://jobs.ashbyhq.com/antioch/e1addc39-2020-4096-91e6-25541f37dfb8/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, optional] Please describe the project you're most proud of, whether professional or academic.",
+  "[ANSWER, required] Please explain what excites you about this role!",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone Number",
+  "[PROFILE, required] Location",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] GitHub Profile",
+  "[PROFILE, optional] Website URL",
+  "[PROFILE, required] Resume"
  ]
 }

@@ -33,23 +33,97 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "Our mission is general causal intelligence; AI that is capable of (1) predicting the future and (2) identifying the actions to alter it.\n\n \n\nTo achieve this breakthrough, we are building a Large Physics foundation Model (LPM) because physical systems, unlike text or images, are governed by verifiable cause and effect. We believe that scaling on physics will enable an understanding of causality required to predict and control physical systems, starting with weather.\n\n \n\nOur founding team has built and deployed AI against the physical world in robotics, drug discovery, and particle physics at institutions like DeepMind, Waymo, Cruise, Insitro, Nabla Bio, and CERN.\n\n\n\nWe look for domain experts who are excited to tackle unsolved problems. Weather is our first proving ground — the most well-observed physical system on Earth — and getting it right demands deep atmospheric expertise embedded directly in the research. Your mission is to bring that expertise to bear on every part of the model: what data we learn from, how we know the model is correct, and where it still falls short.\n\n\n\nResponsibilities\n\n - Guide the sourcing and validation of atmospheric data, advising on observation systems, their characteristics, and their pathologies\n\n - Define what forecast quality means, bringing rigorous verification methodology to how we evaluate the model\n\n - Run case studies on high-impact events to probe model behavior and surface failure modes\n\n - Benchmark against operational numerical weather prediction baselines and the state of the field\n\n - Partner with model, evaluation, and product teams to translate atmospheric expertise into research direction and credible results\n\n\n\nWhat we're looking for\n\nWe value a relentless approach to problem-solving, rapid execution, and the ability to quickly learn in unfamiliar domains.\n\n - Deep expertise in atmospheric science, meteorology, or a closely related field (typically a PhD or equivalent research experience)\n\n - Familiarity with operational forecasting, numerical weather prediction, and forecast verification methods\n\n - Comfort working with large observational and reanalysis datasets\n\n - Ability to collaborate closely with ML researchers and translate domain knowledge into technical requirements\n\n - A rigorous, evidence-driven approach to evaluating model quality",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/causal/c31c9ca8-fe7e-4ab8-8da8-5b8d985d63df/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "This role is in-person only. Are you open to working in-person 5 days a week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Publications (e.g. Google Scholar) URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is something particularly impressive that you've built?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What accomplishment are you most proud of? Why?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why Causal Labs?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-12T00:55:23Z"
  },
  "output_resume": "builder/older/resumes/causal-labs--member-of-technical-staff-research-atmospheric-sci--503d0b00.docx",
  "output_status": "builder/older/status/causal-labs--member-of-technical-staff-research-atmospheric-sci--503d0b00.json",
  "output_answers": "builder/older/answers/causal-labs--member-of-technical-staff-research-atmospheric-sci--503d0b00.json",
  "output_cover_letter": "builder/older/cover_letters/causal-labs--member-of-technical-staff-research-atmospheric-sci--503d0b00.docx",
  "job_link": "https://jobs.ashbyhq.com/causal/c31c9ca8-fe7e-4ab8-8da8-5b8d985d63df",
- "apply_link": "https://jobs.ashbyhq.com/causal/c31c9ca8-fe7e-4ab8-8da8-5b8d985d63df",
+ "apply_link": "https://jobs.ashbyhq.com/causal/c31c9ca8-fe7e-4ab8-8da8-5b8d985d63df/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] This role is in-person only. Are you open to working in-person 5 days a week?",
+  "[ANSWER, optional] Publications (e.g. Google Scholar) URL",
+  "[ANSWER, required] What is something particularly impressive that you've built?",
+  "[ANSWER, optional] What accomplishment are you most proud of? Why?",
+  "[ANSWER, optional] Why Causal Labs?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn URL"
  ]
 }

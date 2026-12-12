@@ -40,23 +40,93 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "WHO WE ARE\n\nOdyssey is an AI lab pioneering world models: causal, multimodal systems that learn to simulate and interact with the world. This foundational technology promises to revolutionize robotics, autonomous driving, science, healthcare, education, gaming, defense, energy, and beyond.\n\nOdyssey’s founders previously pioneered the most complex application of physical AI: self-driving cars. They’ve now brought together a world-class research team from DeepMind, Tesla, Waymo, Meta, Apple, and Wayve, who have made significant contributions to language models (DeepMind Gemini), video models (DeepMind Veo), world models (Wayve GAIA), and autonomous systems (Tesla FSD).\n\nOdyssey has raised significant venture capital from GV, Amazon, AMD, EQT, NVIDIA, Natural Capital, In-Q-Tel, Elad Gil, Jeff Dean, Guillermo Rauch, Garry Tan, Kyle Vogt, and researchers from OpenAI, DeepMind, MSL, Recursive, and Thinking Machines.\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\nWe are looking for an engineer who thrives on building the engines that make groundbreaking research and products possible. You think in systems, love performance, and get energy from turning theoretical bottlenecks into beautifully efficient reality. You’re excited to design and support infrastructure not just for scale, but for speed, creativity, and discovery. You want to build the compute substrate that lets Odyssey’s world models imagine, act, and interact in real time.\n\n\n\n\nWHAT YOU’LL DO\n\n - Develop and operate our low-latency model inference platform, ensuring high availability, scalability, and efficient resource utilization for Odyssey’s world models.\n\n - Engineer and scale our core data processing infrastructure (e.g., Flyte, Ray with k8s) to handle petabyte-scale datasets.\n\n - Design, build, and maintain our large-scale, GPU-based training clusters for deep learning, focusing on usability, high throughput and reliability.\n\n - Automate infrastructure provisioning, configuration, monitoring, and alerting using Infrastructure as Code (IaC) principles.\n\n - Drive performance tuning, cost optimization, and reliability improvements across the entire stack.\n\n - Collaborate closely with researchers and product developers to understand their requirements, optimize their workflows, and improve platform usability.\n\n\n\n\nWHO YOU ARE\n\n - Motivated by building for the frontier: you want to shape the compute and infrastructure foundation of a lab redefining how people create and interact with media.\n\n - Strong programming skills (e.g., Python, Go, or similar) and a solid understanding of software engineering best practices.\n\n - Deep, hands-on experience with containerization (e.g., Docker), container orchestration (Kubernetes) and Infrastructure as Code (Terraform).\n\n - Proven experience building and managing large-scale, distributed systems with GPU computational workloads (e.g., compute platforms, data pipelines, or high-availability services).\n\n - A collaborative mindset and excellent communication skills, with a passion for building developer-friendly platforms.\n\nOur staff is expected to be in office at least three times a week. A lot of our progress comes from working through problems together, and we want you in the room for that.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/odysseyml/a63ab9cd-8236-4928-a969-f0914d9d2d43/application",
+  "questions": [
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Your  current location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Which office location are you applying for?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Palo Alto, CA",
+     "London, United Kingdom",
+     "Zurich, Switzerland"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "This position has an expectation of a minimum 3 days per week in the office. Are you able to accommodate the in-office requirements associated with this role and location?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-12T00:55:09Z"
  },
  "output_resume": "builder/older/resumes/odyssey--member-of-technical-staff-infrastructure-engineer--3355e7c5.docx",
  "output_status": "builder/older/status/odyssey--member-of-technical-staff-infrastructure-engineer--3355e7c5.json",
  "output_answers": "builder/older/answers/odyssey--member-of-technical-staff-infrastructure-engineer--3355e7c5.json",
  "output_cover_letter": "builder/older/cover_letters/odyssey--member-of-technical-staff-infrastructure-engineer--3355e7c5.docx",
  "job_link": "https://jobs.ashbyhq.com/odysseyml/a63ab9cd-8236-4928-a969-f0914d9d2d43",
- "apply_link": "https://jobs.ashbyhq.com/odysseyml/a63ab9cd-8236-4928-a969-f0914d9d2d43",
+ "apply_link": "https://jobs.ashbyhq.com/odysseyml/a63ab9cd-8236-4928-a969-f0914d9d2d43/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Your  current location",
+  "[ANSWER, required] Which office location are you applying for?  (options: Palo Alto, CA | London, United Kingdom | Zurich, Switzerland)",
+  "[ANSWER, required] This position has an expectation of a minimum 3 days per week in the office. Are you able to accommodate the in-office requirements associated with this role and location?",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, optional] LinkedIn"
  ]
 }

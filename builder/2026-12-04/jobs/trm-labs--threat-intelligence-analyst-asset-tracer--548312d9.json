@@ -840,6 +840,13 @@
     "kind": "custom"
    },
    {
+    "label": "What is your expected annual performance bonus, in USD?",
+    "required": false,
+    "type": "Number",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "What is your current notice period (if applicable)?",
     "required": true,
     "type": "ValueSelect",
@@ -993,8 +1000,8 @@
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 32,
-  "fetched_at": "2026-12-04T15:13:35Z"
+  "custom_question_count": 33,
+  "fetched_at": "2026-12-12T00:55:03Z"
  },
  "output_resume": "builder/2026-12-04/resumes/trm-labs--threat-intelligence-analyst-asset-tracer--548312d9.docx",
  "output_status": "builder/2026-12-04/status/trm-labs--threat-intelligence-analyst-asset-tracer--548312d9.json",
@@ -1003,9 +1010,9 @@
  "job_link": "https://jobs.ashbyhq.com/trm-labs/2bbd8b6c-1bf0-473f-82b6-f9fedd9e09e2",
  "apply_link": "https://jobs.ashbyhq.com/trm-labs/2bbd8b6c-1bf0-473f-82b6-f9fedd9e09e2/application",
  "company_size": "mid",
- "company_size_basis": "111 open roles on its careers board",
+ "company_size_basis": "107 open roles on its careers board",
  "cover_letter_needed": "yes",
- "cover_letter_reason": "mid company (111 open roles on its careers board)",
+ "cover_letter_reason": "mid company (107 open roles on its careers board)",
  "application_questions": [
   "[ANSWER, required] Select your country of employment  (options: Afghanistan | Albania | Algeria | Andorra | Angola | Antigua and Barbuda | Argentina | Armenia | Australia | Austria | Azerbaijan | Bahamas | Bahrain | Bangladesh | Barbados | Belarus | Belgium | Belize | Benin | Bhutan | Bolivia | Bosnia and Herzegovina | Botswana | Brazil | Brunei | Bulgaria | Burkina Faso | Burundi | Cabo Verde | Cambodia | Cameroon | Canada | Central African Republic | Chad | Chile | China | Colombia | Comoros | Congo (Democratic Republic) | Congo (Republic) | Costa Rica | Croatia | Cuba | Cyprus | Czechia (Czech Republic) | Côte d'Ivoire | Denmark | Djibouti | Dominica | Dominican Republic | Ecuador | Egypt | El Salvador | Equatorial Guinea | Eritrea | Estonia | Eswatini (Swaziland) | Ethiopia | Fiji | Finland | France | Gabon | Gambia | Georgia | Germany | Ghana | Greece | Grenada | Guatemala | Guinea | Guinea-Bissau | Guyana | Haiti | Honduras | Hungary | Iceland | India | Indonesia | Iran | Iraq | Ireland | Israel | Italy | Jamaica | Japan | Jordan | Kazakhstan | Kenya | Kiribati | Korea (North) | Korea (South) | Kuwait | Kyrgyzstan | Laos | Latvia | Lebanon | Lesotho | Liberia | Libya | Liechtenstein | Lithuania | Luxembourg | Madagascar | Malawi | Malaysia | Maldives | Mali | Malta | Marshall Islands | Mauritania | Mauritius | Mexico | Micronesia | Moldova | Monaco | Mongolia | Montenegro | Morocco | Mozambique | Myanmar | Namibia | Nauru | Nepal | Netherlands | New Zealand | Nicaragua | Niger | Nigeria | North Macedonia | Norway | Oman | Pakistan | Palau | Panama | Papua New Guinea | Paraguay | Peru | Philippines | Poland | Portugal | Qatar | Romania | Russia | Rwanda | Saint Kitts and Nevis | Saint Lucia | Saint Vincent and the Grenadines | Samoa | San Marino | Saudi Arabia | Senegal | Serbia | Seychelles | Sierra Leone | Singapore | Slovakia | Slovenia | Solomon Islands | Somalia | South Africa | South Sudan | Spain | Sri Lanka | Sudan | Suriname | Sweden | Switzerland | Syria | São Tomé and Príncipe | Taiwan | Tajikistan | Tanzania | Thailand | Timor-Leste | Togo | Tonga | Trinidad and Tobago | Tunisia | Turkey | Turkmenistan | Tuvalu | Uganda | Ukraine | United Arab Emirates | United Kingdom | United States | Uruguay | Uzbekistan | Vanuatu | Vatican City (Holy See) | Venezuela | Vietnam | Yemen | Zambia | Zimbabwe)",
   "[ANSWER, required] Which of the following have you personally worked on hands-on, doing the investigating yourself? Select all that apply.  (options: Professional money laundering networks or underground banking | Illicit gambling or online casino networks | Scam and fraud operations (e.g., pig butchering, investment fraud) | Narcotics trafficking finance | Sanctions evasion | Corruption, bribery or politically exposed persons | Tax evasion or offshore structures | Insolvency, civil fraud or asset recovery disputes | State-sponsored theft or laundering | None of the above)",
@@ -1026,6 +1033,7 @@
   "[ANSWER, required] What is your current job level  (options: Entry Level IC | Mid Level IC | Senior Level IC | Staff Level IC | Principal Level IC | Entry Level Manager | Mid Level Manager | Senior Manager | Director | Senior Director | Vice President)",
   "[ANSWER, required] Please share your base compensation expectations in USD:",
   "[ANSWER, required] What is your expected total equity compensation for this role over four years, in USD?",
+  "[ANSWER, optional] What is your expected annual performance bonus, in USD?",
   "[ANSWER, required] What is your current notice period (if applicable)?  (options: 1-2 weeks | 3-4 weeks | 1 month | 2 months | 3+ months)",
   "[ANSWER, required] On-Call Requirements: Are you willing and able to participate in this job's on-call requirements? (please refer to the job description's on-call requirement section)",
   "[ANSWER, required] Have you previously worked in a remote or hybrid environment?  (options: Yes, fully remote | Yes, hybrid | No)",

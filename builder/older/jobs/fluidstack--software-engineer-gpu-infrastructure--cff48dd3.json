@@ -38,23 +38,159 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT FLUIDSTACK\n\nWe exist to make humanity more free. For most of human history, you farmed or you starved. Technology gave people more time for the things they wanted to do, instead of things they had to do. Powerful AI will be the biggest lever for human choice we've ever built - but only if models are aligned with what humanity actually wants. There are groups building AI who don't share these goals. Whoever deploys frontier compute infrastructure fastest will decide whether AI expands human freedom or shrinks it. \n\n\nWe're singularly focused on delivering 10 to 100s of GWs of compute faster than anyone else, rethinking every layer of the stack. We acquire power, design and build data centers, and operate them - with teams spanning hardware and software. Speed and scale are our key differentiators. Come be a part of building civilization-scale infrastructure for AI.\n\n\nWe hire people who care deeply about this problem space. If that is you, please apply!\n\n\n\n\nHOW WE OPERATE\n\n - Be a barrel. Full autonomy. Own things end to end, take on scope without being asked, no permission required to operate outside your core role.\n\n - Insane urgency. We drive everything forward as fast as possible.\n\n - Reason from first principles. Challenge every assumption. Zero analogy thinking, no egos, the best idea wins.\n\n - Love of the game. The frontier of AI is the most interesting problem of our time. We put in long hours at high intensity to push the frontier forward.\n\n - Build something that actually matters. If you're going to spend your time, spend it on something that matters to the world.\n\n\n\n\nTHE PRODUCTION ENGINEERING TEAM\n\nExamples of key exciting problems the team is working on\n\n - Build the repair pipeline that keeps pace with a fleet of 10s to 100s of GWs: at our scale, a GPU failure isn't a ticket. It's a throughput problem. We're building the automation that takes a chip from fault detection through triage, RMA, and return to service without human intervention.\n\n - Qualify every new GPU generation inside a 6-month build window: our platform covers burn-in, performance baselining, and NPI execution. It has to define \"production-ready\" before a site goes live, not after. New hardware gets certified at speeds unheard of in the industry.\n\n - Migrate live compute at construction speed: we're converting clusters across production sites simultaneously, bringing new sites online, and making Kubernetes-orchestrated bare metal sustainable at the pace we're building – multiple GW annually.\n\n - See and own the entire fleet in real time, at any scale: build the observability and orchestration layer that makes hyperscale AI compute actually operable. Debug, tune, and performance-test infrastructure that grows by another site every few months.\n\n\nROLE SCOPE\n\n - Own compute fleet health end to end. Build the metrics pipelines, alerting, and unified health view that tell you the true state of every GPU in production — across Kubernetes-orchestrated workloads and bare metal, at scale.\n\n - Turn deployment/repair into a pipeline, not a procedure. Build and own the automation that takes a compute failure from detection through triage, parts management, and return to service. No one-off scripts, no heroics.\n\n - Design and expand the GPU qualification platform. Burn-in, performance baselining, and NPI execution for every new GPU generation. You define what \"good\" looks like before hardware goes into production.\n\n - Own Redfish and BMC tooling. Firmware-level telemetry, log collection at fleet scale, and the low-level access layer that repair automation and health tooling depend on.\n\n - Own end-to-end reliability, scalability, and operation of the compute fleet at-scale. Fluidstack is building one of the largest GPU fleets in the world and that can only be accomplished with aggressive automation, tooling, and incident discipline.\n\n\nWHAT WE'RE LOOKING FOR\n\nThe below is a starting point. We always make space for exceptional people, so if you don't fit this role exactly, tell us where you would. https://jobs.ashbyhq.com/fluidstack/05c2e69c-42f9-4fcb-9cf0-a467aaf98f1c\n\n - You treat toil as a bug. Manual steps in a repair workflow are a backlog item, not a job description.\n\n - You have an instinct for hardware. You're comfortable reasoning about failure modes at the firmware and silicon level, not just the software stack above it.\n\n - You move toward ambiguity, not away from it. You walk into the fog, build the map, and explain it to everyone else.\n\n - You learn at a steep slope. You reach real competence in an unfamiliar domain fast. We value this over existing expertise.\n\n - You carry a pager without flinching. You run the incident, write the postmortem, fix the systemic cause, and move on.\n\n - You're fluent with AI tooling. LLM APIs, MCP servers, and agentic frameworks, and you drive Claude Code, Cursor, or similar every day.\n\n - You've shipped production automation that other teams depend on, and you're comfortable in any language using AI coding tools.\n\n - Bonus: Hardware lifecycle management and RMA automation. BMC/Redfish or IPMI tooling. GPU qualification or burn-in frameworks. Workflow and orchestration engines (Temporal, Cadence). Metrics and alerting pipelines (Prometheus, Grafana). Go or Python...\n\n\nSALARY & BENEFITS\n\n - Competitive total compensation package (salary + equity).\n\n - Retirement or pension plan, in line with local norms.\n\n - Health, dental, and vision insurance.\n\n - Generous PTO policy, in line with local norms.\n\nTotal compensation may also include equity in the form of restricted stock units.\n\nWe are committed to pay equity and transparency.\n\nFluidstack is an Equal Employment Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability and protected veterans’ status, or any other characteristic protected by law. Fluidstack will consider for employment qualified applicants with arrest and conviction records pursuant to applicable law.\n\n\nApplicant Privacy Notice https://fluidstack.io/legal/applicant-privacy-notice\nAI Screening Notice https://fluidstack.io/legal/ai-screening-notice\nAshby Bias Audit https://fluidstack.io/legal/ashby-bias-audit\n\n\n\nYou will receive a confirmation email once your application has successfully been accepted. If there is an error with your submission and you did not receive a confirmation email, please email careers@fluidstack.io with your resume/CV, the role you've applied for, and the date you submitted your application--  someone from our recruiting team will be in touch. \n",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/fluidstack/474c1a81-c4ee-4504-8751-3ff9bee9759f/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you open to travel?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you  open to relocation?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Office Location",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Austin, Texas",
+     "London, United Kingdom",
+     "New York, New York",
+     "San Francisco, California",
+     "Phoenix, Arizona",
+     "Seattle, Washington",
+     "N/A - This is a remote role"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "I am authorized to work in the United States.",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "I will now or in the future need assistance with a work visa.",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently subject to any agreement (such as a non‑compete, non‑solicitation, non‑disclosure, or similar restriction) that could limit your ability to perform this role?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No",
+     "Not Sure",
+     "N/A"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If presented with an offer, when would be the earliest you would be available to start?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "One week",
+     "Two weeks",
+     "Three weeks",
+     "One month",
+     "One month +"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about something you’ve built/done that you think is genuinely cool, big or small, work or personal.",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about this job opportunity?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Agency or Non-Fluidstack Recruiter",
+     "Fluidstack Recruiter",
+     "Fluidstack Website",
+     "Job Board (Indeed, Glassdoor, etc.)",
+     "LinkedIn",
+     "Newsletter",
+     "Recruiting Event",
+     "Referral",
+     "X",
+     "Other"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 9,
+  "fetched_at": "2026-12-12T00:55:29Z"
  },
  "output_resume": "builder/older/resumes/fluidstack--software-engineer-gpu-infrastructure--cff48dd3.docx",
  "output_status": "builder/older/status/fluidstack--software-engineer-gpu-infrastructure--cff48dd3.json",
  "output_answers": "builder/older/answers/fluidstack--software-engineer-gpu-infrastructure--cff48dd3.json",
  "output_cover_letter": "builder/older/cover_letters/fluidstack--software-engineer-gpu-infrastructure--cff48dd3.docx",
  "job_link": "https://jobs.ashbyhq.com/fluidstack/474c1a81-c4ee-4504-8751-3ff9bee9759f",
- "apply_link": "https://jobs.ashbyhq.com/fluidstack/474c1a81-c4ee-4504-8751-3ff9bee9759f",
+ "apply_link": "https://jobs.ashbyhq.com/fluidstack/474c1a81-c4ee-4504-8751-3ff9bee9759f/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Are you open to travel?",
+  "[ANSWER, required] Are you  open to relocation?",
+  "[ANSWER, required] Office Location  (options: Austin, Texas | London, United Kingdom | New York, New York | San Francisco, California | Phoenix, Arizona | Seattle, Washington | N/A - This is a remote role)",
+  "[ANSWER, required] I am authorized to work in the United States.",
+  "[ANSWER, required] I will now or in the future need assistance with a work visa.",
+  "[ANSWER, required] Are you currently subject to any agreement (such as a non‑compete, non‑solicitation, non‑disclosure, or similar restriction) that could limit your ability to perform this role?  (options: Yes | No | Not Sure | N/A)",
+  "[ANSWER, required] If presented with an offer, when would be the earliest you would be available to start?  (options: One week | Two weeks | Three weeks | One month | One month +)",
+  "[ANSWER, optional] Tell us about something you’ve built/done that you think is genuinely cool, big or small, work or personal.",
+  "[ANSWER, required] How did you hear about this job opportunity?  (options: Agency or Non-Fluidstack Recruiter | Fluidstack Recruiter | Fluidstack Website | Job Board (Indeed, Glassdoor, etc.) | LinkedIn | Newsletter | Recruiting Event | Referral | X | Other)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn Profile"
  ]
 }

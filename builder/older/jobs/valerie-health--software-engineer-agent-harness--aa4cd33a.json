@@ -32,23 +32,73 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT THE COMPANY\n\nValerie Health is the AI front office for independent provider groups. We are reimagining how independent practices operate by using AI to modernize patient/provider communication, enhance care, and drive industry-changing operational efficiencies.\n\nWhy join us now?\n\n - Team: We are led by Pete Shalek https://www.linkedin.com/in/petershalek/ (2x health tech exits, including a $600M acquisition by Optum) and Nitin Joshi https://www.linkedin.com/in/njoshi023/ (scaled Uber Eats + Health, Stripe Connect, and Bridge–acquired by Stripe for $1.1B). Beyond our Founders, our team brings decades of experience from Stripe, Uber, and Meta, combining deep expertise in ML systems, large-scale infrastructure, and product design.\n\n - Trajectory: We partner with leading independent provider groups across the U.S., automating hundreds of thousands of tasks each month. Scaling at 7x year-over-year with 300% NRR as customers consistently expand usage.\n\n - Funding: We have raised $39m from world-class investors including Redpoint Ventures, General Catalyst, Primary Ventures, and BoxGroup.\n\n\nABOUT THE ROLE\n\nAs a Software Engineer on the Agents team at Valerie, you'll build agent platforms that power complex workflows across computer-vision, patient communication, and computer-use. The work spans building multi-step agent harnesses, sandboxed environments, evaluation frameworks, and agentic infrastructure.\n\n\n\n\nABOUT YOU\n\n - You have a deep interest in agentic systems and have built and shipped them to real users in production\n\n - Strong software engineering fundamentals. You ship fast and ship well\n\n - Experience building eval datasets or frameworks is a plus\n\n - Experience with real-time voice systems is a plus\n   \n\n\nWHAT WE OFFER\n\n - Competitive salary, equity and benefits including medical, dental, vision, 401(k) and PTO\n\n - Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender perception or identity, national origin, age, marital status, protected veteran status, or disability status\n\n - SF office: Daily catered lunch and dinner reimbursement",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/valeriehealth/8ea2e108-4679-4162-a7e3-80a0122320a6/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you currently based in the SF Bay Area, or willing to relocate, and able to work from our Downtown SF office 4 days per week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-12T00:56:31Z"
  },
  "output_resume": "builder/older/resumes/valerie-health--software-engineer-agent-harness--aa4cd33a.docx",
  "output_status": "builder/older/status/valerie-health--software-engineer-agent-harness--aa4cd33a.json",
  "output_answers": "builder/older/answers/valerie-health--software-engineer-agent-harness--aa4cd33a.json",
  "output_cover_letter": "builder/older/cover_letters/valerie-health--software-engineer-agent-harness--aa4cd33a.docx",
  "job_link": "https://jobs.ashbyhq.com/valeriehealth/8ea2e108-4679-4162-a7e3-80a0122320a6",
- "apply_link": "https://jobs.ashbyhq.com/valeriehealth/8ea2e108-4679-4162-a7e3-80a0122320a6",
+ "apply_link": "https://jobs.ashbyhq.com/valeriehealth/8ea2e108-4679-4162-a7e3-80a0122320a6/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Are you currently based in the SF Bay Area, or willing to relocate, and able to work from our Downtown SF office 4 days per week?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn"
  ]
 }

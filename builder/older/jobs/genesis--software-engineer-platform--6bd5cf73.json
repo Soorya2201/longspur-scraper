@@ -31,23 +31,105 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "WHAT YOU'LL DO\n\n - Design, build, and maintain foundational frameworks and tools to empower expert teams to experiment fast and turn ideas into full-fledged and production-ready systems.\n\n - Collaborate with expert teams to validate uses cases and build robust solutions, bringing cross-team perspective and aiming for modular and reusable components.\n\n - Identify and mitigate high-level code design flaws and development workflow inefficiencies that cause friction, hinder productivity, and create silos across the organization.\n\n - Advocate for good practices and maintain high code quality through code reviews, documentation, and training.\n\n\nWHAT YOU'LL BRING\n\n - Excellent software engineering skills (e.g., in Python, Go, or Rust).\n\n - Extensive experience designing, building, and maintaining modular and reusable systems.\n\n - Experience collaborating with engineers and researchers of any fields, understanding complex requirements, and providing clear and simple solutions.\n\n - Ability to implement large-impact changes across the organization with minimal disruption.\n\n - Experience building internal tooling to accelerate AI research and development workflows (e.g., debugging, evaluation, experiment tracking and versioning, CI automation, etc.).",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/genesis/5a9a58b4-3c11-4eb0-bc1f-58f8b34d676c/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Personal website or GitHub",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why do you want to work at  Genesis?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your most significant accomplishments?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Your Location (City, Country)",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently legally authorized to work in the country where this role is based?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your base salary expectations?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-12T00:56:59Z"
  },
  "output_resume": "builder/older/resumes/genesis--software-engineer-platform--6bd5cf73.docx",
  "output_status": "builder/older/status/genesis--software-engineer-platform--6bd5cf73.json",
  "output_answers": "builder/older/answers/genesis--software-engineer-platform--6bd5cf73.json",
  "output_cover_letter": "builder/older/cover_letters/genesis--software-engineer-platform--6bd5cf73.docx",
  "job_link": "https://jobs.ashbyhq.com/genesis/5a9a58b4-3c11-4eb0-bc1f-58f8b34d676c",
- "apply_link": "https://jobs.ashbyhq.com/genesis/5a9a58b4-3c11-4eb0-bc1f-58f8b34d676c",
+ "apply_link": "https://jobs.ashbyhq.com/genesis/5a9a58b4-3c11-4eb0-bc1f-58f8b34d676c/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Why do you want to work at  Genesis?",
+  "[ANSWER, required] What are your most significant accomplishments?",
+  "[ANSWER, required] Your Location (City, Country)",
+  "[ANSWER, required] Are you currently legally authorized to work in the country where this role is based?",
+  "[ANSWER, optional] What are your base salary expectations?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Personal website or GitHub",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Resume"
  ]
 }

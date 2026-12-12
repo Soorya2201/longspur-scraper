@@ -30,23 +30,73 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "Ando is a messaging platform where AI agents take on work alongside their human teammates. We’re rebuilding Slack from the ground up around two core ideas: durable memory and agents as first-class participants.\n\nWe have real, longitudinal, multi-party workspace data, and human / agent users whose behavior tells you whether the systems you're designing are actually meaningfully improving. Working with live business communication means permissions, redaction, and security are things we have to think about as well. If you want to have your research come into contact with reality, Ando is the place for it.\n\nSome concrete research problems on our plate right now:\n\n - Proactivity: An agent embedded in a team's channels has to decide, message by message, whether to ignore, quietly track, or intervene. Evaluating that judgment means building benchmarks where the ground truth includes silence. Existing agent benchmarks are almost entirely reactive.\n\n - Memory: What should a workspace agent remember across weeks and months of participation, in what representation, and how do you measure whether memory is helping versus hurting agent usefulness?\n\n - Continual Learning: How much does basic memory, retrieval, and context impact agent performance, vs where do we genuinely need RL and continual learning?\n\nWhat you’ll be doing at Ando\n\nYou'll be one of the first members of a small research team, working close to both the data and the product.\n\n - Build evaluation from real data - Mine production workspace data (carefully, with consent and redaction pipelines you'll help design) into benchmarks and labeled datasets. Design label schemas, run labeling with real inter-rater rigor, and build the harnesses that make expert judgment cheap to capture and hard to corrupt.\n\n - Run experiments that ship - Initial work happens on offline workspace data; the destination is production systems used by every Ando customer. The distance between \"the benchmark improved\" and \"the feature shipped\" should be weeks and you'll own both ends.\n\n - Decide what we build versus who we partner with - We won't do everything in-house. Part of the job is evaluating frontier vendors and research teams (eval infrastructure, observability, continual-learning tooling) and choosing who we build with. \n\n - Publish when we have something real - We expect the team to publish as we make meaningful progress. But ideas are not Ando's moat; execution, product quality, and customer experience are. Research here is in service of customers first, and the publications will be better for it: they'll describe things that actually worked on real data.\n\n\nWHAT WE'RE LOOKING FOR\n\n - Strong applied research background, with depth in model evaluation, benchmarking, and/or failure analysis. You've built evals you trusted enough to make decisions with.\n\n - Evidence over credentials. Work samples or code that demonstrate the skills: eval frameworks, benchmark suites, failure-analysis reports or tooling, labeling infrastructure. Show us something you built to find out whether a system actually worked.\n\n - Strong technical communication. You can explain complex ideas simply and hold high-bandwidth, generative technical conversations with researchers and with our product team.\n\n - Comfort with mess. Real workspace data is incomplete, ambiguous, and full of edge cases that break clean abstractions. You treat that as signal, not noise.\n\n - Bonus: familiarity with simulation (Park et al. https://arxiv.org/abs/2304.03442), human-in-the-loop evaluation (Scale HIL leaderboard https://labs.scale.com/leaderboard/hil), Cartridges https://arxiv.org/abs/2506.06266 and related context/memory-compression work, memory for multi-party long-running settings, or agent observability standards (setting up Langsmith or similar).\n\nHiring process\n\n 1. 30 min intro call\n\n 2. Technical conversation - walk us through an app you've shipped\n\n 3. Paid take-home or IRL work trial\n\nBenefits\n\n - Free Equinox membership & other health perks\n\n - Generous equity grant vested over 4 years\n\n - Health, dental, vision insurance",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/ando/2d7c68ad-a05a-4906-983e-58699bc08f58/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you authorized to work in the US?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-12T00:55:46Z"
  },
  "output_resume": "builder/older/resumes/ando--research-engineer--46eed884.docx",
  "output_status": "builder/older/status/ando--research-engineer--46eed884.json",
  "output_answers": "builder/older/answers/ando--research-engineer--46eed884.json",
  "output_cover_letter": "builder/older/cover_letters/ando--research-engineer--46eed884.docx",
  "job_link": "https://jobs.ashbyhq.com/ando/2d7c68ad-a05a-4906-983e-58699bc08f58",
- "apply_link": "https://jobs.ashbyhq.com/ando/2d7c68ad-a05a-4906-983e-58699bc08f58",
+ "apply_link": "https://jobs.ashbyhq.com/ando/2d7c68ad-a05a-4906-983e-58699bc08f58/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Are you authorized to work in the US?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Location"
  ]
 }

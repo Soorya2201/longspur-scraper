@@ -37,11 +37,98 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "About Vmax\n\nVmax is an applied research lab developing AI capable of open-ended learning. We are building systems to exceed humans in all capacities by optimising beyond the local maxima of learning from human expertise.\n\nAbout the role\n\nThis role is for strong infrastructure engineers who can build the systems layer for RL at scale: distributed rollouts, training orchestration, inference, evals, data pipelines, observability, and reliability. You will create the durable platform that enables researchers and applied ML engineers to run, debug, and reproduce large-scale RL experiments.\n\nResponsibilities\n\n• Build infrastructure for distributed RL training and inference across thousands of GPUs\n\n• Improve the reliability, debuggability, and throughput of RL experiments.\n\n• Build interfaces that allow researchers and applied ML engineers to launch, inspect, compare, and reproduce experiments easily.\n\n• Own infrastructure projects end to end, from architecture and implementation through deployment, documentation, and long-term maintenance.\n\n• Identify and eliminate bottlenecks in training, rollout generation, eval execution, data movement, and cluster utilization.\n\n• Maintain engineering standards for RL infrastructure, including testing, observability, versioning, and reproducibility.\n\nMinimum Requirements\n\n• Strong software engineering experience.\n\n• Experience building infrastructure for LLM inference and/or RL training.\n\n• Experience with GPU clusters, distributed training, model serving, or high-throughput inference systems.\n\n• Familiarity with vLLM, SGLang and modern LLM-RL training frameworks\n\n• Strong understanding of system reliability, observability, testing, debugging, and performance optimization.\n\n• Ability to work closely with ML researchers and translate messy experimental workflows into durable infrastructure.\n\n• Experience building tools, platforms, or services used by other technical users.\n\n• Strong judgment around technical tradeoffs: when to prototype, when to harden, when to simplify, and when to redesign.\n\n• Clear written and verbal communication, especially around system design, operational risks, and engineering tradeoffs.\n\nNice to have\n\n• Experience supporting research teams or fast-moving ML teams.\n\n• Experience at a high engineering bar organization where reliability, ownership, and code quality were central.\n\n• Evidence of strong independent technical work, such as open-source projects, infrastructure projects, competitions, or substantial systems built from scratch.\n\n• Experience reducing operational complexity in systems that had become brittle, slow, or hard to debug.\n\nRole specific location policy\n\n• This role is based in our San Francisco office; for exceptional candidates we are willing to consider a hybrid arrangement\n\nCompensation\n\nThe expected salary range for this position is $300,000 - $500,000 USD",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/vmax/jobs/4253287009",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "What is the most relevant project, paper, open-source contribution, or deployed system you have worked on for this role?",
+    "required": false,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please share one technical artifact you are proud of. This could be a paper, blog post, demo, benchmark etc.",
+    "required": false,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is one research question you would be excited to explore at Vmax?",
+    "required": false,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-12T00:56:43Z"
  },
  "output_resume": "builder/older/resumes/vmax--member-of-technical-staff-rl-infrastructure--916502a7.docx",
  "output_status": "builder/older/status/vmax--member-of-technical-staff-rl-infrastructure--916502a7.json",
@@ -52,8 +139,19 @@
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, optional] What is the most relevant project, paper, open-source contribution, or deployed system you have worked on for this role?",
+  "[ANSWER, optional] Please share one technical artifact you are proud of. This could be a paper, blog post, demo, benchmark etc.",
+  "[ANSWER, optional] What is one research question you would be excited to explore at Vmax?",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website"
  ]
 }

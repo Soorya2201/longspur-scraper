@@ -28,23 +28,65 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT BUILD AI\n\nBuild AI is the data hyperscaler for Physical AI. We're vertically integrated across hardware, manufacturing, logistics, collection, and model training to scale the physical labor dataset orders of magnitude faster than anyone in the world.\n\n\nJOB SUMMARY\n\nThis role exists to hillclimb the dataset objective: the ideal dataset, the objective function, the taxonomy, and the value of incremental data. You take that objective and maximize it: incentives, marketplace design, and collection behavior so the next hour we collect actually moves the score.\n\n\nKEY RESPONSIBILITIES\n\n - Treat the Dataset & Quality objective / value function as the thing you optimize — not raw hours, not vanity volume\n\n - Design marketplace mechanics (task mix, targeting, bonuses, payouts, eligibility) so collectors produce high-value data\n\n - Run experiments: treatment assignment, holdouts, pay and bonus tests; keep the ones that hillclimb the objective and kill the rest\n\n - Measure whether incremental collection is improving the dataset under the value function, and report that in language ops can act on\n\n - Work with software to ship incentive and payout changes into the collection product (not a spreadsheet that never lands)\n\n - Watch for Goodhart: collectors optimizing the proxy instead of the objective, and close those holes\n\n\nYOU MAY BE A GOOD FIT IF YOU HAVE (MUST-HAVE QUALIFICATIONS)\n\n - Quantitative: you can take someone else’s objective function and optimize against it\n\n - Comfortable designing and reading experiments (assignment, holdouts, power, leakage)\n\n - Comfortable with messy field / collection data\n\n - You like iteration: small changes, measured against the objective, shipped again\n\n\nSTRONG CANDIDATES MAY ALSO HAVE EXPERIENCE WITH (NICE-TO-HAVE QUALIFICATIONS)\n\n - Experience with marketplaces, incentives, pricing, or growth experimentation (gig, two-sided, or similar)\n\n - Experience with payouts, bonuses, or pay systems that moved real money\n\n - You have shipped experiment results into a product, not only a notebook\n\n\nBENEFITS\n\n - Competitive pay\n\n - Medical, dental, and vision packages with generous premium coverage\n\n - $500 per month credit for waiving medical benefits\n\n - Housing subsidy of $2k per month for those living within walking distance of the office\n\n - Relocation support for those moving to San Francisco (Financial District) or Shenzhen (Nanshan)\n\n - Various wellness benefits covering fitness, mental health, and more\n\n - Daily lunch and dinner in our office\n\n - Unlimited compute budget subject to ROI justification\n\n - Unlimited Codex and Claude credits\n\n - Travel\n\n\nHOW WE'RE DIFFERENT\n\nBuild believes in the Bitter Lesson http://www.incompleteideas.net/IncIdeas/BitterLesson.html. By taking a general approach of learning from humans, our addressable market is all physical labor.\n\nWe are a fully in-person team in San Francisco (Financial District) and Shenzhen (Nanshan), and greatly value engineering skills. We do not have boundaries between engineering and research, and we expect all of our technical staff to contribute to both and work across disciplines as needed.\n\nBuild AI is an equal opportunity employer. We review every application. If you do not meet every bullet, still apply. Questions: research@build.ai",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/build-ai/493a31c5-edd4-4bd2-8ea3-5cbad3d38e47/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn or Homepage",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Other Comments",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-12T00:55:04Z"
  },
  "output_resume": "builder/older/resumes/build-ai--data-scientist-marketplace-incentives--a6bbdd16.docx",
  "output_status": "builder/older/status/build-ai--data-scientist-marketplace-incentives--a6bbdd16.json",
  "output_answers": "builder/older/answers/build-ai--data-scientist-marketplace-incentives--a6bbdd16.json",
  "output_cover_letter": "builder/older/cover_letters/build-ai--data-scientist-marketplace-incentives--a6bbdd16.docx",
  "job_link": "https://jobs.ashbyhq.com/build-ai/493a31c5-edd4-4bd2-8ea3-5cbad3d38e47",
- "apply_link": "https://jobs.ashbyhq.com/build-ai/493a31c5-edd4-4bd2-8ea3-5cbad3d38e47",
+ "apply_link": "https://jobs.ashbyhq.com/build-ai/493a31c5-edd4-4bd2-8ea3-5cbad3d38e47/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, optional] Other Comments",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn or Homepage"
  ]
 }

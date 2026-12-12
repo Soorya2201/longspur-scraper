@@ -1,0 +1,134 @@
+{
+ "job_id": "reflection-ai--mts-shared-services-security--992d1c42",
+ "date_folder": "2026-12-11",
+ "key": "ashby:e3895d12-7afd-4a9e-b568-61be03729838",
+ "company": "Reflection AI",
+ "title": "MTS - Shared Services, Security",
+ "url": "https://jobs.ashbyhq.com/reflectionai/e3895d12-7afd-4a9e-b568-61be03729838",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 69,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA",
+  "San Francisco, California",
+  "London",
+  "New York, NY"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "c",
+  "c++",
+  "docker",
+  "linux",
+  "python",
+  "reinforcement learning",
+  "rest apis",
+  "rust",
+  "security",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-12-11T14:27:40Z",
+ "first_seen": "2026-12-12T00:53:58Z",
+ "job_description": "OUR MISSION\n\nReflection is a research lab making intelligence open and accessible for everyone to use, customize, and build on. We build open models that let anyone control their intelligence and help shape the future of AI. Our mission: make intelligence open and accessible to all.\n\nOur mission\nReflection is a research lab making intelligence open and accessible for everyone to use, customize, and build on. We build open models that let anyone control their intelligence and help shape the future of AI.\n\n\nRole overview\nOur models write and run code millions of times a day on our infrastructure, sharing machines, networks, and hardware across runs. Each release gets better at finding edge cases in our sandboxes, and our scale turns small gaps into immediate problems. Today that code comes from our own models during reinforcement learning. Soon it will include untrusted models we did not train, bringing new threat classes like agentic misuse, prompt-injection tool use, and model self-exfiltration.\nYou will own sandbox security across the fleet. The underlying stack (runtimes, clouds, schedulers, and hardware) will change, and so will the escape paths. You will define the isolation boundary, prove it holds, and rebuild it as the stack changes. You will sit inside the team that operates the fleet and carry the same latency and cost budgets they do. A control that adds a second of startup latency will not ship.\n\n\nWhat you will own\n\n - Isolation: Own the runtime boundary executing untrusted code (containers, microVMs, or whatever replaces them), the privileges it holds, and what an escape can reach.\n\n - Network: Bound egress, exfiltration, and lateral movement between runs, along with the control and interception paths that enforce those limits.\n\n - Side channels: Stop cross-tenant leakage through shared CPUs, caches, memory, and accelerators. When a new hardware or kernel vulnerability drops, you decide whether it affects us and what mitigation costs.\n\n - Covert channels and persistence: Prevent runs from communicating with each other or leaving state behind for future sandboxes to pick up.\n\n - Admission and external access: Control what images, packages, and data can run at execution time, and who can reach a sandbox from outside. Security owns the registry and its supply chain.\n\n - Evidence (with Security): Build lineage clear enough to show what a containment failure touched, plus the quarantine rules for when it happens. Security owns fleet detection, forensics, and incident response.\n\n - Proof: Turn known escapes into permanent regression tests in CI, and fix every finding from Security’s independent red team.\n\nRequired qualifications\nYou do not need to check every box below on day one. We are looking for deep strength in your core area and the range to learn the rest:\n\n - Isolation internals: Hands-on experience with Linux isolation primitives (namespaces, cgroups, seccomp, capabilities, LSMs, or hypervisors) OR production experience building and running sandboxes with gVisor, Kata, Firecracker, or equivalent.\n\n - Adversarial mindset: Experience running multi-tenant infrastructure for untrusted or hostile workloads OR hands-on offensive experience finding and fixing container, runtime, or VM escapes.\n\n - Depth in at least one layer: Deep expertise in kernel and runtime isolation, network containment, OR hardware and microarchitectural side channels, with curiosity to work across the others as threats shift.\n\n - Production engineering: Production Go, Rust, C/C++, or Python shipped and operated at scale, with a pragmatic approach to balancing security controls against latency and cost.\n\nNice to have\n\n - Container-escape, hypervisor, or side-channel vulnerability research.\n\n - Upstream contributions to a container runtime, hypervisor, or the Linux kernel.\n\n - Experience with AI agent sandboxing and abuse paths such as prompt-injection tool use.\n\n\nWHAT WE OFFER:\n\nWe believe that to make intelligence open and accessible to all, you need to start at the foundation. Joining Reflection means building from the ground up as part of a talent-dense team. You will help define our future as a company, and help define the future of open foundational models.\n\nWe want you to do the most impactful work of your career with the confidence that you and the people you care about most are supported.\n\n - Top-tier compensation: Salary and equity structured to recognize and retain our talent globally.\n\n - Stock options: Everyone who joins and contributes to Reflection's success gets to share in the upside through stock options.\n\n - Health & wellness: Comprehensive medical, dental, vision, and life, with an annual wellness allowance.\n\n - Meals: Lunch and dinner are provided in the office daily.\n\n - Life & family: 22 weeks paid parental leave for all new birthing and non-birthing parents, including adoptive and surrogate journeys.\n\n - Vacation days: Unlimited paid time off in the U.S. and 30 days in the U.K.\n\n - Sponsorship support: We sponsor visas to help exceptional talent join our team and support long-term immigration pathways where applicable.\n\n - Team building: We have regular off-sites, happy hours, and team celebrations.\n\nExport Control Notice: This position may require access to technology or source code subject to the U.S. Export Administration Regulations. Any offer of employment for this role may be conditioned on the Company's ability to provide the candidate with access to such technology or source code in compliance with applicable U.S. export control laws, which may require the Company to seek government authorization.\n\n\n\nEqual Employment Opportunity Statement\nReflection AI is an equal opportunity employer. We do not discriminate on the basis of race, color, religion, sex (including pregnancy), sexual orientation, gender identity or expression, national origin, ancestry, age, marital status, disability, genetic information, veteran or military status, or any other characteristic protected by applicable law. We encourage applicants from all backgrounds to apply.\n\nWe provide reasonable accommodations throughout the hiring process for applicants with disabilities, pregnancy-related limitations, or religious needs. If you need an accommodation, contact us at accommodations@reflection.ai.\n\nWe will consider for employment qualified applicants with arrest and conviction records in accordance with applicable law, including the San Francisco Fair Chance Ordinance and the California Fair Chance Act.\n\n\n\nCandidate and Employee Privacy Notice: We collect and process personal data about applicants for the purposes described in our Candidate and Employee Privacy Notice https://cdn.sanity.io/files/irpbdun9/production/ee08c38bf22bd45a3f3a81f6a7abddb9210726b7.pdf",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/reflectionai/e3895d12-7afd-4a9e-b568-61be03729838/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Office location of choice",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "New York",
+     "San Francisco",
+     "London",
+     "Washington, D.C."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States or the United Kingdom?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship (e.g., a work visa) to work in the United States or the United Kingdom?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How soon can you start full-time?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-12T00:55:00Z"
+ },
+ "output_resume": "builder/2026-12-11/resumes/reflection-ai--mts-shared-services-security--992d1c42.docx",
+ "output_status": "builder/2026-12-11/status/reflection-ai--mts-shared-services-security--992d1c42.json",
+ "output_answers": "builder/2026-12-11/answers/reflection-ai--mts-shared-services-security--992d1c42.json",
+ "output_cover_letter": "builder/2026-12-11/cover_letters/reflection-ai--mts-shared-services-security--992d1c42.docx",
+ "job_link": "https://jobs.ashbyhq.com/reflectionai/e3895d12-7afd-4a9e-b568-61be03729838",
+ "apply_link": "https://jobs.ashbyhq.com/reflectionai/e3895d12-7afd-4a9e-b568-61be03729838/application",
+ "company_size": "small",
+ "company_size_basis": "40 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (40 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Office location of choice  (options: New York | San Francisco | London | Washington, D.C.)",
+  "[ANSWER, required] Are you legally authorized to work in the United States or the United Kingdom?",
+  "[ANSWER, required] Will you now or in the future require sponsorship (e.g., a work visa) to work in the United States or the United Kingdom?",
+  "[ANSWER, required] How soon can you start full-time?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn URL"
+ ]
+}

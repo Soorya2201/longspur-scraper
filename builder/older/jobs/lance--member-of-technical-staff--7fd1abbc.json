@@ -32,23 +32,131 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "Company Description\n\nLance (YC W26) develops autonomous AI agents that handle calls, close sales, and manage operations, enabling your team to focus on providing excellent guest experiences. Trusted by leading hotel groups across the U.S., Lance supports 50+ hotels with brands like Marriott, Hilton, and Hyatt. Using advanced Computer Use Agent technology, Lance agents integrate seamlessly with existing hotel software to make real-time decisions and efficiently manage complex tasks.\n\n\n\nRole Description\n\nThis is a full-time on-site role for a Founding Software Engineer based in San Francisco, CA. The Founding Engineer will be responsible for leading the design, development, and deployment of cutting-edge software solutions. Key responsibilities include collaborating with the core team to architect and build scalable infrastructure, optimizing system performance, and driving innovative features for autonomous AI agents. As an integral team member, the Founding Engineer will impact product direction, tackle complex technical challenges, and shape the future of the company.\n\n\n\nQualifications\n\n - Work 996 In-Person San Francisco\n\n - Proficiency in software development, programming languages (e.g., Python, JavaScript, or similar), and architectural design\n\n - Experience with machine learning, AI development, or related technologies\n\n - Ability to design and build scalable systems, including knowledge of cloud infrastructure and deployment pipelines\n\n - Strong problem-solving skills, debugging, and optimizing performance of applications\n\n - Excellent team collaboration, communication skills, and ownership mentality\n\n - Interest in working in a startup environment with a focus on innovation and growth\n\n - Bachelor's degree or higher in Computer Science, Engineering, or relevant field\n\n - Previous experience in the hospitality or travel technology sector is a plus\n\n\n\nTotal Compensation\n\n$160,000-$300,000 Cash + Equity + Bonus\n\nMonthly Health and Wellness Stipend\n\nComplimentary In Office Meals",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Lance/0f86cbc1-f89e-49e7-bf31-c112b223c87d/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where are you currently located?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When can you start?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to work 996?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to work in the San Francisco office?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you authorized to work in the country where the job is located?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in this country?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "At Lance, our mission is to automate hotel operations. We believe this starts with our own work. Describe a manual, broken, or low-value process from a previous role that you found frustrating. Then, briefly outline the system or tool you would build to eliminate it entirely.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "I hereby certify that I have not knowingly withheld any information that might adversely affect my chances for employment and that the answers given by me are true and correct to the best of my knowledge. I further certify that I, the undersigned applicant, have personally completed this application. I understand that, to the extent permitted by applicable law, any omission or misstatement of material fact on this application or on any document used to secure employment shall be grounds for rejection of this application or for immediate discharge if I am employed, regardless of the time elapsed before discovery. Lance is not seeking, nor should you disclose, any information that may be subject to confidentiality obligations to third parties, including but not limited to, your current employer.",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "I confirm I have read the above."
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 8,
+  "fetched_at": "2026-12-12T00:56:54Z"
  },
  "output_resume": "builder/older/resumes/lance--member-of-technical-staff--7fd1abbc.docx",
  "output_status": "builder/older/status/lance--member-of-technical-staff--7fd1abbc.json",
  "output_answers": "builder/older/answers/lance--member-of-technical-staff--7fd1abbc.json",
  "output_cover_letter": "builder/older/cover_letters/lance--member-of-technical-staff--7fd1abbc.docx",
  "job_link": "https://jobs.ashbyhq.com/Lance/0f86cbc1-f89e-49e7-bf31-c112b223c87d",
- "apply_link": "https://jobs.ashbyhq.com/Lance/0f86cbc1-f89e-49e7-bf31-c112b223c87d",
+ "apply_link": "https://jobs.ashbyhq.com/Lance/0f86cbc1-f89e-49e7-bf31-c112b223c87d/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Where are you currently located?",
+  "[ANSWER, required] When can you start?",
+  "[ANSWER, required] Are you willing to work 996?",
+  "[ANSWER, required] Are you willing to work in the San Francisco office?",
+  "[ANSWER, required] Are you authorized to work in the country where the job is located?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in this country?",
+  "[ANSWER, required] At Lance, our mission is to automate hotel operations. We believe this starts with our own work. Describe a manual, broken, or low-value process from a previous role that you found frustrating. Then, briefly outline the system or tool you would build to eliminate it entirely.",
+  "[ANSWER, required] I hereby certify that I have not knowingly withheld any information that might adversely affect my chances for employment and that the answers given by me are true and correct to the best of my knowledge. I further certify that I, the undersigned applicant, have personally completed this application. I understand that, to the extent permitted by applicable law, any omission or misstatement of material fact on this application or on any document used to secure employment shall be grounds for rejection of this application or for immediate discharge if I am employed, regardless of the time elapsed before discovery. Lance is not seeking, nor should you disclose, any information that may be subject to confidentiality obligations to third parties, including but not limited to, your current employer.  (options: I confirm I have read the above.)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] LinkedIn",
+  "[PROFILE, required] Resume"
  ]
 }

@@ -38,23 +38,97 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "WHAT WE'RE BUILDING:\n\nIf you want to shape the future of science, come build with us. Medra is building Physical AI Scientists: robotic systems that work hand-in-hand with leading biopharma partners to enable scientific breakthroughs faster than ever before.\n\n\n\n🤖 Physical AI that can operate scientific instruments with human-level dexterity.\n\n🧪 Scientific AI that can analyze results, reason about next steps, and close the loop autonomously.\n\nWe shipped our first production system over a year ago, recently raised a $52M Series A, and are opening one of the largest autonomous labs in the US. We're a small, ambitious team and you'd be joining early.\n\n\n\n\nTHE TEAM:\n\n - We’re a team of passionate, mission-driven engineers from companies like Tesla, Amazon, SpaceX, and Neuralink. We’re collaborative and love moving fast, both with our product and on team trips skiing or go-karting!\n\n - As a team, we love nerding out about engineering and robotics — plus other topics like race cars or cooking. We like learning new things and then sharing our new knowledge with each other.\n\n - Our team is opinionated and straightforward. We don’t mind intense discussions about design tradeoffs. If we have arguments or miscommunication, we resolve conflicts quickly and empathetically.\n\n\n\n\nIN THIS ROLE, YOU WILL:\n\n - Build and own the tools our customers use to design, monitor, and analyze autonomous experiments\n\n - Develop internal systems that help our team deploy, operate, and debug a growing fleet of robots in real lab environments\n\n - Work across the full stack, from React frontends to Node and Python services to AWS infrastructure, shipping features end-to-end\n\n - Collaborate directly with scientists, operations, and robotics engineers to understand their workflows and build software that makes their work easier and faster\n\n - Shape the engineering culture and technical direction of a product that's redefining how life science R&D gets done\n   \n   \n\nLet's talk if you have:\n\n - Full-stack engineering experience at product-driven companies\n\n - Practical experience building AI-driven workflows into products\n\n - Strong proficiency in Python and TypeScript, with experience building production React applications\n\n - Comfort working across the stack: frontend UI, backend services, cloud infrastructure (AWS)\n\n - A track record of shipping end-to-end. You've taken features from idea to production, not just written code to spec\n\n - A bias toward action and ownership. You thrive when things are loosely defined and move fast\n\n - Genuine curiosity about what you're building and who you're building it for\n\n",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/medraai/4b14a964-094b-4bb8-9e92-d0ae183b8e1b/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn profile",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you authorized to work in the U.S?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now or in the future require visa sponsorship to continue working in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "We're a fully in-person team. Please confirm you can work in-office 5 days a week in San Francisco. ",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is it about this role or Medra that led you to apply?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please provide a link to your portfolio, github or any other relevant links.",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-12T00:56:53Z"
  },
  "output_resume": "builder/older/resumes/medra--full-stack-software-engineer--5d9a87ff.docx",
  "output_status": "builder/older/status/medra--full-stack-software-engineer--5d9a87ff.json",
  "output_answers": "builder/older/answers/medra--full-stack-software-engineer--5d9a87ff.json",
  "output_cover_letter": "builder/older/cover_letters/medra--full-stack-software-engineer--5d9a87ff.docx",
  "job_link": "https://jobs.ashbyhq.com/medraai/4b14a964-094b-4bb8-9e92-d0ae183b8e1b",
- "apply_link": "https://jobs.ashbyhq.com/medraai/4b14a964-094b-4bb8-9e92-d0ae183b8e1b",
+ "apply_link": "https://jobs.ashbyhq.com/medraai/4b14a964-094b-4bb8-9e92-d0ae183b8e1b/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Are you authorized to work in the U.S?",
+  "[ANSWER, required] Do you now or in the future require visa sponsorship to continue working in the United States?",
+  "[ANSWER, required] We're a fully in-person team. Please confirm you can work in-office 5 days a week in San Francisco.",
+  "[ANSWER, required] What is it about this role or Medra that led you to apply?",
+  "[ANSWER, optional] Please provide a link to your portfolio, github or any other relevant links.",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn profile"
  ]
 }

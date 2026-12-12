@@ -36,25 +36,107 @@
  "salary": "",
  "posted_at": "2026-07-13T17:23:28Z",
  "first_seen": "2026-12-11T14:32:34Z",
- "job_description": "ABOUT THE COMPANY\n\nBraintrust is the agent observability platform. By actively applying intelligence to agent traces and automatically surfacing the most critical patterns, Braintrust gives teams the visibility to understand how agents behave in production and the tools to improve them.\n\nTeams at Notion, Stripe, Box, OpenAI, and Cloudflare use Braintrust to trace their agents, find the issues in their observability data, and run evals that tell them how to improve.\n\n\nABOUT THE ROLE\n\nBraintrust is growing quickly across enterprise and self-serve customers, and our internal systems need to scale with us. You will establish our data foundation, make architectural decisions, work directly with our executive team, and help shape the data function as it grows. This is a founding, hands on role. You will decide what good looks like, and be able to build it. \n\nThe core of the job is analytics engineering. That means defining the business entities and metrics the company runs on, modeling them so they can be trusted, and making them accessible without a data person in the loop. Around that core, you will own the ingestion pipelines that feed it, the architecture decisions that hold it together, and the reliability of the whole path.\n\nYou'll partner with stakeholders across the business, and directly with executives. You will work with Product and Engineering on usage data and event schemas, with Finance on revenue and consumption reporting, and with Sales, RevOps, and Marketing on the pipeline and customer data they operate from.\n\n\n\nWHAT YOU WILL DO\n\n - Define the business entities, metrics, and semantics that Product, Finance, and GTM all build on\n\n - Design and build the core data models in SQL and dbt\n\n - Build and own ingestion from product events, CRM, and other business systems, including vendor APIs, webhooks, and sync gaps\n\n - Make architectural decisions by determining how storage, orchestration, and transformation evolve from here\n\n - Stand up self-serve analytics that includes building semantic models and trusted metrics that stakeholders can query without filing a ticket \n\n - Partner with Engineering and Product on usage data and event schemas as the product surface grows\n\n - Treat governance and reliability as part of the data model\n\n - Use AI to accelerate your own build, and keep the foundation clean and well-described enough that AI tooling on top of it has something reliable to stand on.\n\nWhere You’ll Work in the Stack:\n\n - Ingestion: Product events, CRM, and other business data sources\n\n - Modeling: SQL, dbt, business entities, and shared metric definitions\n\n - Storage and orchestration: The current environment includes Snowflake; you’ll help determine how the architecture evolves\n\n - Analytics: Semantic models and self-serve access to trusted metrics\n\n - Governance and reliability: Data quality, access controls, lineage, monitoring, and debugging\n\n\nABOUT YOU\n\n - You've defined business entities and metrics, and built the models behind them\n\n - Strong command of SQL and dbt, and experience with a cloud warehouse (Snowflake or equivalent) and an orchestrator (Dagster, Airflow, or similar)\n\n - Enough engineering depth to own pipelines end to end. You can write and maintain production code, not only transformation models.\n\n - Clear judgment about data modeling, schema evolution, contracts, and lineage\n\n - Strong debugging instincts across a multi-system path, and the patience to trace a wrong number to its source\n\n - Ability to work directly with executives and functional leaders: clarifying vague requests, explaining how the data works, and negotiating priorities and tradeoffs\n\n - Comfort operating as the only data hire, balancing foundational architecture against urgent business needs\n\n\nBONUS POINTS\n\n - You've built a data foundation from scratch, rather than inheriting a mature one\n\n - Startup experience, especially as an early or first data hire\n\n - Experience across multiple business functions that includes Product, Finance, and GTM\n\n - Familiarity with usage-based pricing, consumption models, or PLG-plus-sales-assisted funnels\n\n - Experience with our stack, or close equivalents: Snowflake, dbt, Dagster, AWS Batch/Lambda, Fivetran, Terraform, GitHub Actions, Soda, or semantic-layer tools like Omni or Looker\n\n - You've built or used agents for internal workflows and analysis\n\n - Braintrust user :)\n\n\nWHAT SUCCESS LOOKS LIKE\n\n - Braintrust has a governed set of core entities and metrics that Product, Finance, and GTM all build on\n\n - Product usage data is reliable enough that people act on it without checking it against something else first\n\n - Stakeholders can answer their own questions through trusted, self-serve models\n\n - Every automated decision and every metric has a traceable path back to its source\n\n - The foundation is documented and maintainable. Simple enough for a startup team to run solo, structured enough to hand to a larger data team as it grows.\n   \n\n\nBENEFITS INCLUDE\n\n - Medical, dental, and vision insurance\n\n - Daily lunch, snacks, and beverages\n\n - Commuter benefits \n\n - Flexible time off\n\n - Competitive salary and equity\n\n - Wifi & cellphone stipend \n\n\nEQUAL OPPORTUNITY\n\nBraintrust is an equal opportunity employer. All applicants will be considered for employment without attention to race, color, religion, sex, sexual orientation, gender identity, national origin, veteran or disability status.",
+ "job_description": "ABOUT THE COMPANY\n\nBraintrust is the agent observability platform. We help AI teams see how their agents behave in production, surface the patterns that matter in their traces, and run evals to improve them. Teams at Notion, Stripe, Box, OpenAI, and Cloudflare use Braintrust to build and improve their agents.\n\n\nABOUT THE ROLE\n\nBraintrust is growing quickly across enterprise and self-serve customers, and our internal systems need to scale with us. You will establish our data foundation, make architectural decisions, work directly with our executive team, and help shape the data function as it grows. This is a founding, hands on role. You will decide what good looks like, and be able to build it. \n\nThe core of the job is analytics engineering. That means defining the business entities and metrics the company runs on, modeling them so they can be trusted, and making them accessible without a data person in the loop. Around that core, you will own the ingestion pipelines that feed it, the architecture decisions that hold it together, and the reliability of the whole path.\n\nYou'll partner with stakeholders across the business, and directly with executives. You will work with Product and Engineering on usage data and event schemas, with Finance on revenue and consumption reporting, and with Sales, RevOps, and Marketing on the pipeline and customer data they operate from.\n\n\n\nWHAT YOU WILL DO\n\n - Define the business entities, metrics, and semantics that Product, Finance, and GTM all build on\n\n - Design and build the core data models in SQL and dbt\n\n - Build and own ingestion from product events, CRM, and other business systems, including vendor APIs, webhooks, and sync gaps\n\n - Make architectural decisions by determining how storage, orchestration, and transformation evolve from here\n\n - Stand up self-serve analytics that includes building semantic models and trusted metrics that stakeholders can query without filing a ticket \n\n - Partner with Engineering and Product on usage data and event schemas as the product surface grows\n\n - Treat governance and reliability as part of the data model\n\n - Use AI to accelerate your own build, and keep the foundation clean and well-described enough that AI tooling on top of it has something reliable to stand on.\n\nWhere You’ll Work in the Stack:\n\n - Ingestion: Product events, CRM, and other business data sources\n\n - Modeling: SQL, dbt, business entities, and shared metric definitions\n\n - Storage and orchestration: The current environment includes Snowflake; you’ll help determine how the architecture evolves\n\n - Analytics: Semantic models and self-serve access to trusted metrics\n\n - Governance and reliability: Data quality, access controls, lineage, monitoring, and debugging\n\n\nABOUT YOU\n\n - You've defined business entities and metrics, and built the models behind them\n\n - Strong command of SQL and dbt, and experience with a cloud warehouse (Snowflake or equivalent) and an orchestrator (Dagster, Airflow, or similar)\n\n - Enough engineering depth to own pipelines end to end. You can write and maintain production code, not only transformation models.\n\n - Clear judgment about data modeling, schema evolution, contracts, and lineage\n\n - Strong debugging instincts across a multi-system path, and the patience to trace a wrong number to its source\n\n - Ability to work directly with executives and functional leaders: clarifying vague requests, explaining how the data works, and negotiating priorities and tradeoffs\n\n - Comfort operating as the only data hire, balancing foundational architecture against urgent business needs\n\n\nBONUS POINTS\n\n - You've built a data foundation from scratch, rather than inheriting a mature one\n\n - Startup experience, especially as an early or first data hire\n\n - Experience across multiple business functions that includes Product, Finance, and GTM\n\n - Familiarity with usage-based pricing, consumption models, or PLG-plus-sales-assisted funnels\n\n - Experience with our stack, or close equivalents: Snowflake, dbt, Dagster, AWS Batch/Lambda, Fivetran, Terraform, GitHub Actions, Soda, or semantic-layer tools like Omni or Looker\n\n - You've built or used agents for internal workflows and analysis\n\n - Braintrust user :)\n\n\nWHAT SUCCESS LOOKS LIKE\n\n - Braintrust has a governed set of core entities and metrics that Product, Finance, and GTM all build on\n\n - Product usage data is reliable enough that people act on it without checking it against something else first\n\n - Stakeholders can answer their own questions through trusted, self-serve models\n\n - Every automated decision and every metric has a traceable path back to its source\n\n - The foundation is documented and maintainable. Simple enough for a startup team to run solo, structured enough to hand to a larger data team as it grows.\n   \n\n\nBENEFITS INCLUDE\n\n - Medical, dental, and vision insurance\n\n - Daily lunch, snacks, and beverages\n\n - Commuter benefits \n\n - Flexible time off\n\n - Competitive salary and equity\n\n - Wifi & cellphone stipend \n\n\nEQUAL OPPORTUNITY\n\nBraintrust is an equal opportunity employer. All applicants will be considered for employment without attention to race, color, religion, sex, sexual orientation, gender identity, national origin, veteran or disability status.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Braintrust/d1756ad8-be7c-4acd-961e-7e81e4f69024/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you open to working in-person in either San Francisco, Seattle, or New York?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why Braintrust? (DO NOT use AI; 1-2 informal sentences is ideal)",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Additional Information",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-12T00:56:05Z"
  },
  "output_resume": "builder/older/resumes/braintrust--founding-data-engineer--d6dcc854.docx",
  "output_status": "builder/older/status/braintrust--founding-data-engineer--d6dcc854.json",
  "output_answers": "builder/older/answers/braintrust--founding-data-engineer--d6dcc854.json",
  "output_cover_letter": "builder/older/cover_letters/braintrust--founding-data-engineer--d6dcc854.docx",
  "job_link": "https://jobs.ashbyhq.com/Braintrust/d1756ad8-be7c-4acd-961e-7e81e4f69024",
- "apply_link": "https://jobs.ashbyhq.com/Braintrust/d1756ad8-be7c-4acd-961e-7e81e4f69024",
+ "apply_link": "https://jobs.ashbyhq.com/Braintrust/d1756ad8-be7c-4acd-961e-7e81e4f69024/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, required] Are you open to working in-person in either San Francisco, Seattle, or New York?",
+  "[ANSWER, required] Why Braintrust? (DO NOT use AI; 1-2 informal sentences is ideal)",
+  "[ANSWER, optional] Additional Information",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn URL"
  ]
 }

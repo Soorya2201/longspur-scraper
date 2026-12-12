@@ -34,23 +34,81 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT\n\n\nMonogram is the first visual interface for AI.\n\nOur brains are wired for vision. Half of our neural horsepower is dedicated to visual input. Evolution didn't train us to parse bullet points—it trained us to spot tigers in the bushes. That's why we process visuals 60,000 times faster than text and that’s why we are building Monogram, a visual user interface for AI.\n\nMonogram is the first platform that lets LLMs control the entire user experience. By combining voice with UI generated on the fly, we create an experience that’s far more powerful and engaging than a chatbot. We believe this paradigm will redefine how software is built.\n\nThis user experience is consistent, as if a single designer crafted entire flows, hundreds of thousands of different interfaces, just for you, just for what you are trying to do at a moment in time, \"on the fly\", in just 1 or 2 seconds.\n\nWe're a deeply technical team of engineers and designers, tucked away in San Carlos, obsessively shaping the next interface for AI. Backed by top-tier investors behind category-defining companies like OpenAI, Anthropic, Meta, Airbnb, Robinhood, Stripe, DoorDash, Shopify, and Slack.\n\nWe're building a consumer app powered by this new technology stack. To do this, we're looking for the best Android Engineers in the world.\n\n\n\n\n\nWHAT YOU’LL WORK ON \n\nYou will create the building blocks for Monogram's User Interface.\n\nIncluding:\n\n - Build the interfaces and components that power Monogram’s AI-native app\n\n - Build state of the art transitions and animations to bring the app to life\n\n - Create a core navigation and architecture for our Android app\n\n - Craft elegant, pixel perfect and beautiful interfaces\n\n - Work hand in hand with engineers and designers\n\n\nYOU’D BE A GREAT FIT IF\n\n - You’re curious and excited to explore new design paradigms enabled by AI\n\n - You can operate with ambiguity and thrive in a startup environment\n\n - You can build quickly and iteratively\n\n - You care deeply about pixel-perfect execution, motion design, and high-fidelity animations\n\n - You’ve built native Android apps or features that you’re proud of and eager to showcase\n\n - You’re fluent in Kotlin and have deep experience with the Android ecosystem, including Jetpack Compose and the Android View system\n\n - You have a strong understanding of modern client-server networking patterns and technologies, including WebSockets and gRPC",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/monogram/586ce112-e626-469f-89f7-e5536ac0d366/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What specifically about Monogram caught your attention?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What's a project you've worked on that you're proud of?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-12T00:55:18Z"
  },
  "output_resume": "builder/older/resumes/monogram--android-engineer--9ce1eb6f.docx",
  "output_status": "builder/older/status/monogram--android-engineer--9ce1eb6f.json",
  "output_answers": "builder/older/answers/monogram--android-engineer--9ce1eb6f.json",
  "output_cover_letter": "builder/older/cover_letters/monogram--android-engineer--9ce1eb6f.docx",
  "job_link": "https://jobs.ashbyhq.com/monogram/586ce112-e626-469f-89f7-e5536ac0d366",
- "apply_link": "https://jobs.ashbyhq.com/monogram/586ce112-e626-469f-89f7-e5536ac0d366",
+ "apply_link": "https://jobs.ashbyhq.com/monogram/586ce112-e626-469f-89f7-e5536ac0d366/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Are you authorized to work in the United States?",
+  "[ANSWER, required] Will you now or in the future require sponsorship to work in the United States?",
+  "[ANSWER, required] What specifically about Monogram caught your attention?",
+  "[ANSWER, optional] What's a project you've worked on that you're proud of?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
  ]
 }

@@ -40,23 +40,73 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT PHONIC\n\nPhonic is the speech-to-speech model company. Our mission is to make speaking with agents delightful, and we believe that requires models that hear and answer in native audio. To make that possible in production, we work on every layer of the stack: data, pre-training, post-training, kernels, and infrastructure. We’ve raised over $30M from top-tier investors, including First Round, Lux Capital, and Felicis. Our models power voice agents on six continents for companies like Ashby, Maven AGI, and a Fortune 50 IT infrastructure company, handling everything from customer support and patient intake to recruiting interviews and dispatch.\n\n\n\n\nABOUT THE TEAM\n\nWe’re a small team of researchers and engineers from MIT, Stanford, CMU, MosaicML, Citadel, and Genesis Therapeutics, including former founders, an IMO medalist, and an International Linguistics Olympiad medalist. We work in person in San Francisco five days a week. Everyone here is unusually obsessed with our customers: we’ll happily spend hours perfecting the way our model reasons while it talks, or the way it makes a caller feel heard, going as deep into the stack as it takes.\n\n\n\n\nTHE ROLE\n\nAs a Platform Engineer at Phonic, you'll build the foundation that lets our engineering team move fast without breaking things. Real-time voice AI at our scale is unforgiving — latency is visible, reliability is everything, and our systems need to perform flawlessly across hundreds of thousands of mission-critical calls every day. You'll own the infrastructure, tooling, and deployment systems that make that possible, freeing our backend and research teams to focus on pushing the frontier.\n\n\n\n\nWHAT YOU'LL DO\n\n - Design and maintain the core infrastructure that powers Phonic's real-time voice AI platform - cloud infrastructure, deployment pipelines, and observability systems\n\n - Build internal tooling and abstractions that improve engineering velocity across the team\n\n - Own reliability and performance at scale - define SLOs, instrument monitoring, and lead incident response when things go wrong\n\n - Partner closely with backend engineers and researchers to translate cutting-edge AI capabilities into production-ready systems\n\n - Drive improvements to how we build, test, and ship software - reducing friction across the entire development lifecycle\n\n\n\n\nWHAT YOU'LL BRING\n\n - Strong experience with cloud infrastructure - GCP, AWS, or Azure - and containerized deployments (Docker, Kubernetes)\n\n - Proficiency with infrastructure-as-code tooling (Terraform or equivalent)\n\n - A track record of improving reliability and developer experience in high-throughput, latency-sensitive systems\n\n - Ownership mindset: you don't wait to be asked and you see problems through to the end\n\n - Comfort dropping below the abstraction layer - able to debug at the level of bits and bytes when it's called for\n\n - Strong system design instincts - clean architecture, high availability, and as few moving parts as possible\n\n - A track record of driving performance at scale - pushing requests-per-second toward best-in-class efficiency\n\n\n\n\nNICE TO HAVE\n\n - Experience with real-time or streaming systems (WebSockets, WebRTC, or similar)\n\n - Familiarity with ML/AI infrastructure — model serving, GPU workloads, or inference optimization\n\n - Strong proficiency in TypeScript and Python\n\n - You are a former founder\n\n\n\n\nBENEFITS\n\n - 💸 Top-tier compensation: in order to get the best talent, we provide salary and equity that recognize your skillset\n\n - 🥗 Meals: free breakfast, lunch, and dinner provided in the office\n\n - 🩺 Healthcare: Comprehensive health, dental, and vision\n\n - 🤝 We have regular off-sites and team celebrations\n\n - 👵 401(k) – Let us help you plan for the future",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/phonic/f52c5568-a7e0-4d1b-9962-56399c2e8bac/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "\"Will you now or in the future require visa sponsorship to work in the United States (e.g., H-1B)?\"",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-12T00:56:20Z"
  },
  "output_resume": "builder/older/resumes/phonic--member-of-technical-staff-platform-engineer--ffe1ae1c.docx",
  "output_status": "builder/older/status/phonic--member-of-technical-staff-platform-engineer--ffe1ae1c.json",
  "output_answers": "builder/older/answers/phonic--member-of-technical-staff-platform-engineer--ffe1ae1c.json",
  "output_cover_letter": "builder/older/cover_letters/phonic--member-of-technical-staff-platform-engineer--ffe1ae1c.docx",
  "job_link": "https://jobs.ashbyhq.com/phonic/f52c5568-a7e0-4d1b-9962-56399c2e8bac",
- "apply_link": "https://jobs.ashbyhq.com/phonic/f52c5568-a7e0-4d1b-9962-56399c2e8bac",
+ "apply_link": "https://jobs.ashbyhq.com/phonic/f52c5568-a7e0-4d1b-9962-56399c2e8bac/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] \"Will you now or in the future require visa sponsorship to work in the United States (e.g., H-1B)?\"",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Linkedin",
+  "[PROFILE, required] Resume"
  ]
 }

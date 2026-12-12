@@ -35,23 +35,148 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "About Tacit\n\nWe are an early-stage, deep tech startup based in San Francisco, developing innovative hardware that rethinks human-computer interaction. We are backed by General Catalyst, Khosla Ventures, and Greylock Partners, with a founding team from Stanford, BrainGate, Oculus, and Tesla. While we can’t reveal too much just yet, our team is tackling cutting-edge engineering challenges to bring revolutionary products to life.\n\nAbout the role\nAs a Machine Learning Scientist, you will develop cutting-edge AI models to integrate and decode complex, multimodal data streams from our custom sensing hardware. You’ll play a pivotal role in advancing our technology stack by building and optimizing models for real-time applications. This position spans foundational research in deep learning, hands-on model development, and applying algorithms to scale across diverse data sources and users.\n\nResponsibilities:\n\n - Design and implement state-of-the-art machine learning algorithms for processing multimodal biosignals, including time series, spatial, and spectral data.\n\n - Build and optimize neural network architectures.\n\n - Develop and evaluate multimodal learning techniques to fuse information from multiple sensor modalities.\n\n - Iterate rapidly on model prototypes for real-time inference on custom hardware.\n\n - Create and maintain a robust evaluation framework for benchmarking model performance across datasets and participants.\n\n - Collaborate closely with a diverse team, including hardware engineers, neuroscientists, and product, to align models with user needs.\n\nRequirements:\n\n - PhD in computer science, machine learning, computational neuroscience, or related fields (or equivalent industry experience).\n\n - Expertise in deep learning frameworks (e.g., PyTorch, TensorFlow) and fluency in Python.\n\n - Track record of publishing or deploying machine learning models in real-world systems.\n\n - Independent work ethic, flexibility, and resourcefulness.\n\n - Effective communication and collaboration skills.\n\n - Comfortable in fast moving startup environment, excited to build independently\n\nPreferred Qualifications:\n\n - Familiarity with human-machine interaction systems such as automatic speech recognition or neural interfaces.\n\n - Hands-on experience with consumer wearables or custom hardware.\n\n - Knowledge of low-latency inference techniques and model optimization for edge devices.\n\nDetails:\n\n - This position is full time, onsite in San Francisco (SOMA)\n\n - Company size: 30-40 people\n\n\nCompensation Range\n\n$180,000 - $270,000/year\n\n\n\nBENEFITS\n\n - Competitive equity package\n\n - Comprehensive medical, dental, and vision insurance\n\n - Unlimited PTO\n\n - Visa sponsorship\n\n - 4% 401k matching\n\n",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/tacit/0134f596-4493-4658-ba09-6a5b201959c3/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile URL",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where can we learn more about you? (GitHub, portfolio, publications, personal site, etc.)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Where are you currently located?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "San Francisco Bay Area",
+     "Other US location (open to relocation)",
+     "Outside the US (open to relocation)"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now, or in the future, require sponsorship for employment visa status (e.g. H-1B visa status)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to commit to working in-person at SF office 5 days/week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When are you available to start?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Where did you hear about this position?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Friend",
+     "Community Post",
+     "LinkedIn",
+     "VC",
+     "Other",
+     "Substack"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If  you were referred, who referred you?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Anything else you'd like us to know?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 9,
+  "fetched_at": "2026-12-12T00:55:23Z"
  },
  "output_resume": "builder/older/resumes/tacit--machine-learning-scientist--533247a5.docx",
  "output_status": "builder/older/status/tacit--machine-learning-scientist--533247a5.json",
  "output_answers": "builder/older/answers/tacit--machine-learning-scientist--533247a5.json",
  "output_cover_letter": "builder/older/cover_letters/tacit--machine-learning-scientist--533247a5.docx",
  "job_link": "https://jobs.ashbyhq.com/tacit/0134f596-4493-4658-ba09-6a5b201959c3",
- "apply_link": "https://jobs.ashbyhq.com/tacit/0134f596-4493-4658-ba09-6a5b201959c3",
+ "apply_link": "https://jobs.ashbyhq.com/tacit/0134f596-4493-4658-ba09-6a5b201959c3/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, optional] Where can we learn more about you? (GitHub, portfolio, publications, personal site, etc.)",
+  "[ANSWER, required] Where are you currently located?  (options: San Francisco Bay Area | Other US location (open to relocation) | Outside the US (open to relocation))",
+  "[ANSWER, required] Will you now, or in the future, require sponsorship for employment visa status (e.g. H-1B visa status)?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Are you able to commit to working in-person at SF office 5 days/week?",
+  "[ANSWER, required] When are you available to start?",
+  "[ANSWER, required] Where did you hear about this position?  (options: Friend | Community Post | LinkedIn | VC | Other | Substack)",
+  "[ANSWER, optional] If  you were referred, who referred you?",
+  "[ANSWER, optional] Anything else you'd like us to know?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] LinkedIn Profile URL"
  ]
 }

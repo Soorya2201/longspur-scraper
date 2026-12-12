@@ -36,23 +36,65 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT THE ROLE\n\nJoin a well-funded AI and robotics startup tackling some of the hardest open problems in the field. This is a senior individual contributor role for engineers who are obsessed with novel, technically difficult challenges — the kind that don't have existing solutions. You'll work across systems-level infrastructure, real-time AI state management, custom OS development, and UX grounded in human psychology and organisational behaviour.\n\n\nWHAT YOU'LL DO\n\n - Design and build custom database and memory systems from scratch.\n\n - Implement real-time LLM token state management at large scale.\n\n - Develop custom Unix OS distributions tailored for both humans and AI agents.\n\n - Rethink UX paradigms using insights from organisational behaviour and human psychology.\n\n - Pursue compounding micro-optimisations across the full stack.\n\n - Work onsite 5 days a week in San Francisco.\n\n\nWHAT WE'RE LOOKING FOR\n\n - Required: Deep obsession with novel, overlooked, or technically unsolved problems.\n\n - Required: Demonstrated ability to build large, complex, and maintainable systems in roughly one-third the time most engineers consider possible.\n\n - Required: Proficiency in one or more of: TypeScript, Rust, Python.\n\n - Required: Experience with graph databases, flexible data pipelines, or ontological modelling.\n\n - Comfort applying psychology and organisational behaviour insights to product and UX decisions.\n\n - Signal of outlier intelligence — top academic background or standout real-world experience (non-traditional backgrounds welcome).\n\n\nCOMPENSATION & BENEFITS\n\n - Cash compensation: $200,000 – $400,000 USD annually\n\n - Variable equity on top of cash\n\n - Visa sponsorship available\n\n\nLOCATION\n\nOn-site in San Francisco, CA (South Park neighbourhood). This is a fully in-person role — remote work is not available.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Clera/6c8acf8b-e1d8-4c02-b2fa-44c0c4494aaa/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you have work authorization to work in that country?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-12T00:56:37Z"
  },
  "output_resume": "builder/older/resumes/clera--member-of-technical-staff--b626e1d1.docx",
  "output_status": "builder/older/status/clera--member-of-technical-staff--b626e1d1.json",
  "output_answers": "builder/older/answers/clera--member-of-technical-staff--b626e1d1.json",
  "output_cover_letter": "builder/older/cover_letters/clera--member-of-technical-staff--b626e1d1.docx",
  "job_link": "https://jobs.ashbyhq.com/Clera/6c8acf8b-e1d8-4c02-b2fa-44c0c4494aaa",
- "apply_link": "https://jobs.ashbyhq.com/Clera/6c8acf8b-e1d8-4c02-b2fa-44c0c4494aaa",
+ "apply_link": "https://jobs.ashbyhq.com/Clera/6c8acf8b-e1d8-4c02-b2fa-44c0c4494aaa/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Do you have work authorization to work in that country?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn"
  ]
 }

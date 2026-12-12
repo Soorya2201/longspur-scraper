@@ -5,12 +5,13 @@
  "company": "Skyryse",
  "title": "Junior Software Engineer",
  "url": "https://job-boards.greenhouse.io/skyryse/jobs/8384242",
- "job_status": "closed",
+ "job_status": "open",
  "section": "grad",
  "match_score": 74,
  "priority_company": false,
  "locations": [
-  "El Segundo, CA"
+  "El Segundo, CA",
+  "Los Angeles, California, United States"
  ],
  "location_tier": "ca",
  "yoe_required_min": null,
@@ -20,6 +21,7 @@
   "c",
   "c++",
   "ci/cd",
+  "debugging",
   "docker",
   "embedded",
   "matlab",
@@ -127,6 +129,20 @@
     "kind": "custom"
    },
    {
+    "label": "Why are you interested in joining Skyryse?",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "I'm actively looking for a new opportunity",
+     "I'm passionate about aviation and flight",
+     "Skyryse's mission of making flying safer",
+     "I want to work on embedded or safety-critical software",
+     "I want to grow my early career by learning from senior engineers",
+     "I'm excited by the pace and growth of an early-stage company"
+    ],
+    "kind": "custom"
+   },
+   {
     "label": "Longitude",
     "required": true,
     "type": "location",
@@ -187,8 +203,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 5,
-  "fetched_at": "2026-11-12T22:03:53Z"
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-12T00:55:02Z"
  },
  "output_resume": "builder/2026-11-12/resumes/skyryse--junior-software-engineer--c4433d3d.docx",
  "output_status": "builder/2026-11-12/status/skyryse--junior-software-engineer--c4433d3d.json",
@@ -197,15 +213,16 @@
  "job_link": "https://job-boards.greenhouse.io/skyryse/jobs/8384242",
  "apply_link": "https://job-boards.greenhouse.io/skyryse/jobs/8384242",
  "company_size": "small",
- "company_size_basis": "25 open roles on its careers board",
+ "company_size_basis": "27 open roles on its careers board",
  "cover_letter_needed": "no",
- "cover_letter_reason": "small company (25 open roles on its careers board); form says cover letter is optional",
+ "cover_letter_reason": "small company (27 open roles on its careers board); form says cover letter is optional",
  "application_questions": [
   "[ANSWER, optional] Cover Letter",
   "[ANSWER, required] This is a full-time onsite role based in El Segundo, CA. Are you within a commutable distance or willing to relocate?  (options: Yes | No)",
   "[ANSWER, required] Are you currently legally authorized to work in the United States for Skyryse?  (options: Yes | No)",
   "[ANSWER, required] Will you now or at any time in the future require Skyryse to sponsor, petition for, transfer, extend, or otherwise obtain or maintain employment-based immigration status or work authorization on your behalf?\n\nExamples may include H-1B, O-1, TN, E-3, or other employer-dependent immigration authorization. Please answer “Yes” even if you do not expect to need Skyryse’s assistance for several years.  (options: Yes | No)",
   "[ANSWER, required] What is your desired salary for this role?",
+  "[ANSWER, required] Why are you interested in joining Skyryse?  (options: I'm actively looking for a new opportunity | I'm passionate about aviation and flight | Skyryse's mission of making flying safer | I want to work on embedded or safety-critical software | I want to grow my early career by learning from senior engineers | I'm excited by the pace and growth of an early-stage company)",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Email",

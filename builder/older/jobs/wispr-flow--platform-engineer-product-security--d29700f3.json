@@ -32,23 +32,94 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT WISPR\n\nWispr is an AI research and product company building the voice interface for computing. AI can now reason, code, and act. Yet, humans still do the work of the interface. We think that’s backwards. https://wisprflow.ai/post/the-master-plan\n\nOur first products are Flow, which lets you speak naturally in any application, and Notetaker, which builds context across conversations. We’re building toward an interface that can perceive, understand, and take action with earned trust. That means solving hard problems across models, systems, and product - and caring about the final human experience as deeply as the technology underneath it.\n\n\nWe’re a talent-dense team that holds strong opinions, tests them quickly, and builds technology that sparks joy. Our goal is to build the first voice interface used every day by a billion people.\n\n\n\n\n\nABOUT THE ROLE\n\nWispr works with people’s private thoughts and increasingly acts on their behalf. Earning that trust requires making security a property of the product. You’ll own product security across Wispr’s agentic, client, and cloud surfaces.\n\n\n\nWHAT YOU’LL DO\n\n - Rank threats across the product and drive the highest-risk issues through closure\n\n - Embed security and privacy by design into the SDLC and CI/CD pipeline\n\n - Build trusted SAST, DAST, SCA, and AI-assisted vulnerability discovery and remediation\n\n - Lead threat modeling and assessments across desktop, mobile, web, UI, and API surfaces\n\n\n\nYOU MAY BE A FIT IF\n\n - You’ve personally built and operated security systems other engineers depend on\n\n - You’ve owned a high-volume vulnerability queue and can separate urgent risk from noise\n\n - You have hands-on product-security experience across client and service surfaces\n\n - You’ve applied security and privacy practices throughout the development lifecycle\n\n - You treat security controls as a developer product\n\n\nVoice, ML, and experience across every client platform are not required.\n\n\n\nGET TO KNOW US\n\n - Our operating principles https://wisprflow.ai/post/our-operating-principles\n\n - Our Series B https://wisprflow.ai/post/series-b\n\n - Advancing HCI https://wisprflow.ai/post/advancing-hci\n\n - Introducing Wispr Advanced Interfaces Lab https://wisprflow.ai/post/wispr-labs\n\n\n\n\nLOGISTICS\n\nWe sponsor H1B, O1, EB1, L1, STEM OPT, and more. We can't guarantee sponsorship for every role, but if we make you an offer we'll make every reasonable effort, with help from our immigration law firm.\n\nWe strongly encourage you to apply even if you don't meet every qualification. The strongest candidates we meet rarely do, so don't exclude yourself prematurely. We're rethinking how humans interact with AI, and doing that well demands diversity of perspective and experience.\n\nWe're committed to a fair and accessible interview process. If you need any accommodations or adjustments, please let us know.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/wispr-flow/8c6a3c2a-c893-4c48-bf54-8d290f04e9e0/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please provide an example or evidence of your exceptional ability.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why are you interested in this position?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently located in the Bay area and willing to work on-site? ",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No, but willing to relocate",
+     "No, only open to remote",
+     "No, but willing to travel 1wk per month to San Francisco"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Current Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you require work authorization or sponsorship to work in the US?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-12T00:55:20Z"
  },
  "output_resume": "builder/older/resumes/wispr-flow--platform-engineer-product-security--d29700f3.docx",
  "output_status": "builder/older/status/wispr-flow--platform-engineer-product-security--d29700f3.json",
  "output_answers": "builder/older/answers/wispr-flow--platform-engineer-product-security--d29700f3.json",
  "output_cover_letter": "builder/older/cover_letters/wispr-flow--platform-engineer-product-security--d29700f3.docx",
  "job_link": "https://jobs.ashbyhq.com/wispr-flow/8c6a3c2a-c893-4c48-bf54-8d290f04e9e0",
- "apply_link": "https://jobs.ashbyhq.com/wispr-flow/8c6a3c2a-c893-4c48-bf54-8d290f04e9e0",
+ "apply_link": "https://jobs.ashbyhq.com/wispr-flow/8c6a3c2a-c893-4c48-bf54-8d290f04e9e0/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] Please provide an example or evidence of your exceptional ability.",
+  "[ANSWER, required] Why are you interested in this position?",
+  "[ANSWER, required] Are you currently located in the Bay area and willing to work on-site?  (options: Yes | No, but willing to relocate | No, only open to remote | No, but willing to travel 1wk per month to San Francisco)",
+  "[ANSWER, required] Do you require work authorization or sponsorship to work in the US?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Current Location"
  ]
 }

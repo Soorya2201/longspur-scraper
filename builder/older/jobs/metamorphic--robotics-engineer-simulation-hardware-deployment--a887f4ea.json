@@ -35,23 +35,113 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT METAMORPHIC\n\nMetamorphic is developing new approaches to intelligence by combining machine learning with large-scale experimental neuroscience, informed by the principles that make the brain efficient, flexible, and robust. We are building foundation models trained on rich, continuous neural data — a high-resolution digital twin of the brain at a scale never before possible.\n\nOur founding team spans machine learning, neuroscience, and neurotechnology, with prior work including the MICrONS project https://www.nature.com/immersive/d42859-025-00001-w/index.html, Neuropixels http://neuropixels.org/, and the Enigma project https://www.enigmaproject.ai/, as well as foundational scientific contributions in AI, neural computation, and embodied intelligence. Our work sits at the frontier of AI research, and we believe the highest-impact discoveries will come from researchers and engineers working as a single, tightly collaborative team.\n\nThe name Metamorphic reflects our belief that the next advances in intelligence will come from a change in form, beyond scale — from artificial to natural intelligence.\n\n\n\n\nABOUT THE ROLE\n\nA core part of our mission is bringing our neuro-aligned models into the physical world. We are hiring a robotics engineer to advance this mission. You will own the end-to-end loop that takes a policy from simulation onto physical hardware and back again: integrating and maintaining physics simulators, building and operating teleoperation rigs for demonstration collection, bringing up and maintaining real robot platforms, and ensuring our software stack, drivers, calibration pipelines, and data recording infrastructure are reliable enough for both rapid iteration and reproducible experiments.\n\nThis role sits at the intersection of robotics engineering, scientific infrastructure, and applied research. You will have substantial autonomy over how our simulation environments, hardware integrations, and teleoperation workflows are designed and evolved as our research scales from single-arm tabletop manipulation toward bimanual and humanoid platforms.\n\n\n\nYou'll thrive in this role if you:\n\n - Are excited about working in a fast-paced, production-focused research lab that often requires switching between simulation, hardware, and software work in the same day\n\n - Have strong systems and software engineering instincts and can move quickly without sacrificing rigor or safety around physical equipment\n\n - Are comfortable debugging across the full stack — from URDFs and controller gains to ROS nodes, GPU drivers, and Python deployment code\n\n - Enjoy pair programming and deeply collaborative work, including hands-on time in the lab with researchers and hardware engineers\n\n - Are eager to learn more about machine learning research and neuroscience in a novel scientific domain\n\n - Are enthusiastic to work at an organization that functions as a single, cohesive team pursuing large-scale AI research\n\n - Have ambitious goals for AI progress and are excited to create the best outcomes over the long term\n\n\n\nWe offer:\n\n - The chance to work on one of the most scientifically consequential AI projects being pursued today, at the point where it touches the physical world\n\n - A small, world-class team where your contributions directly shape the science and the company\n\n - Competitive compensation and benefits, along with visa sponsorship\n\n - Strong mentorship and career development\n   \n   \n\n\nSALARY RANGE\n\n$175,000 - $250,000 USD\n\nBased on experience. We additionally offer a competitive equity package and comprehensive benefits, as well as visa sponsorship for international candidates.\n\n\n\n\nMINIMUM QUALIFICATIONS\n\n - Bachelor's degree or equivalent experience in Robotics, Computer Science, Mechanical/Electrical Engineering, or a related field\n\n - Strong software engineering skills and strong working proficiency in Python; comfort with C++ for real-time and driver-level work\n\n - Hands-on experience operating, debugging, and developing robotics simulation pipelines\n\n - Hands-on experience bringing up and operating real robot hardware including end-effector integration, calibration, and safety procedures\n\n - Working knowledge of the ROS/ROS 2 stack, including writing and debugging nodes, working with TF, message types, launch files, and integrating sensors (RGB-D cameras, force/torque sensors, IMUs)\n\n - Experience collecting, recording, and validating robot trajectory data, including handling synchronization across cameras, proprioception, and action streams\n\n - Comfort working closely with ML researchers to deploy and evaluate policies, diagnose sim-to-real gaps, and iterate on the integration between models, environment, and hardware\n\n\n\n\nNICE TO HAVE\n\n - Experience designing and operating teleoperation systems\n\n - Familiarity with sim-to-real transfer techniques\n\n - Ability to read and debug GPU code when diagnosing performance issues in simulators or inference stacks\n\n - Experience with motion planning, inverse kinematics, and classical control stacks\n\n - Familiarity with containerization and reproducible environments for robotics workloads\n\n - Background in computer vision, particularly multi-view geometry, camera calibration, and 3D scene representation\n\n\n\nWe encourage you to apply even if you do not believe you meet every single qualification. If you don't see a role that fits, we encourage you to submit a general application and tell us how you'd like to contribute to our mission.",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/metamorphic/c58ddc03-4887-4add-855c-bcf6391ef575/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin profile",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Add a link (GitHub, website, etc.)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Add a file (cover letter, portfolio, etc.)",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why are you interested in working at Metamorphic?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about a time you showed exceptional effort and perseverance on a technical project.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you require visa sponsorship to work in the United States?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your preferred start date?",
+    "required": false,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Where or how did you hear about us? ",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 7,
+  "fetched_at": "2026-12-12T00:56:36Z"
  },
  "output_resume": "builder/older/resumes/metamorphic--robotics-engineer-simulation-hardware-deployment--a887f4ea.docx",
  "output_status": "builder/older/status/metamorphic--robotics-engineer-simulation-hardware-deployment--a887f4ea.json",
  "output_answers": "builder/older/answers/metamorphic--robotics-engineer-simulation-hardware-deployment--a887f4ea.json",
  "output_cover_letter": "builder/older/cover_letters/metamorphic--robotics-engineer-simulation-hardware-deployment--a887f4ea.docx",
  "job_link": "https://jobs.ashbyhq.com/metamorphic/c58ddc03-4887-4add-855c-bcf6391ef575",
- "apply_link": "https://jobs.ashbyhq.com/metamorphic/c58ddc03-4887-4add-855c-bcf6391ef575",
+ "apply_link": "https://jobs.ashbyhq.com/metamorphic/c58ddc03-4887-4add-855c-bcf6391ef575/application",
  "company_size": "large",
  "company_size_basis": "FAANG+",
  "cover_letter_needed": "yes",
  "cover_letter_reason": "large company (FAANG+)",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, optional] Add a link (GitHub, website, etc.)",
+  "[ANSWER, optional] Add a file (cover letter, portfolio, etc.)",
+  "[ANSWER, required] Why are you interested in working at Metamorphic?",
+  "[ANSWER, required] Tell us about a time you showed exceptional effort and perseverance on a technical project.",
+  "[ANSWER, optional] Do you require visa sponsorship to work in the United States?",
+  "[ANSWER, optional] What is your preferred start date?",
+  "[ANSWER, optional] Where or how did you hear about us?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Linkedin profile"
  ]
 }

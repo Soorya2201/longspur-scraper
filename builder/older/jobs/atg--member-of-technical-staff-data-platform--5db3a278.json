@@ -34,23 +34,129 @@
  "first_seen": "2026-12-11T14:32:34Z",
  "job_description": "ABOUT US\n\nATG (Autonomous Technologies Group) is an AI lab deploying frontier reasoning systems within financial markets. Autonomous https://becomeautonomous.com is an agentic wealth manager built on this foundation.\n\nFounders: Early GPU cloud (9 figure exit).\n\nInvestors: Led by Garry Tan / YC with participation from one of the most successful quant funds, BoxGroup (Plaid, Ramp, Stripe), and other top-tier angels.\n\n\n\n\nABOUT THE ROLE\n\nYou’ll design, build, and maintain the robust data pipelines and infrastructure required for large-scale AI research, applied AI, production systems. We are building a data lake that ingests a broad and growing set of financial and market datasets from many vendors and sources. You will take ownership of it end to end: hardening what exist today, making the core architectural calls on storage, orchestration, and data modeling, and building out the rest.\n\nYour job is to ingest all of it, model it correctly, and make it queryable, versioned, and trustworthy for both humans and AI agents.\n\n\nRESPONSIBILITIES\n\n - Own the data platform end to end: ingestion, storage, transformation, cataloging, governance, and access across research and production.\n\n - Build reliable pipelines: onboard large, heterogeneous datasets; handle schema changes, late data, revisions, backfills, and vendor failures.\n\n - Guarantee research-grade correctness: point-in-time data, lineage, versioning, and reproducibility; prevent look-ahead and survivorship bias.\n\n - Create trusted data products: normalize identifiers, timestamps, corporate actions, reference data, and unstructured sources into accessible datasets and APIs.\n\n - Enable AI-native systems: build permission-aware interfaces, metadata, datasets, and benchmarks designed for both researchers and agents.\n\n - Partner across the team: work directly with research and engineering to turn ambiguous problems into durable data capabilities.\n\n\nREQUIREMENTS\n\n - Exceptional software and data engineering skills: strong Python and SQL, plus experience with distributed processing and modern data infrastructure.\n\n - Production ownership: demonstrated ability to design, deploy, operate, and improve business-critical data systems at scale.\n\n - Temporal-data expertise: revisions, event time versus knowledge time, reproducibility, and point-in-time querying.\n\n - Strong data judgment: messy, changing, unstructured, or adversarial data; rigor about correctness, provenance, and privacy.\n\n - AI-native workflow: uses coding agents daily and builds data systems that are safe, well-described, and machine-consumable, for agents as much as humans.\n\n - Financial-data experience strongly preferred: market data, security identifiers, corporate actions, or quantitative research.\n\n\n\nWhy Join ATG\n\nWe're building a small, elite team. If you're excited by AI, markets, and building from first principles, we’d love to meet you.\n\n - Work on AI with a massive market opportunity\n\n - Early team of repeat founders backed by top investors\n\n - High agency, talent dense, zero bureaucracy ",
  "application": {
-  "status": "pending",
-  "cover_letter": "unknown",
-  "questions": [],
-  "custom_question_count": 0,
-  "note": "application form not fetched yet"
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/ATG/f3f3bb80-520f-48ab-9df1-4f19d7a387e5/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub profile (or equivalent)",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Personal website (if you have one)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "When can you start a new role?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Links to projects or products you built",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What exceptional work have you done?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about a time you shipped something technically ambitious or difficult.",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Attach a coding agent session you're particularly proud of",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Additional Information",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-12-12T00:55:17Z"
  },
  "output_resume": "builder/older/resumes/atg--member-of-technical-staff-data-platform--5db3a278.docx",
  "output_status": "builder/older/status/atg--member-of-technical-staff-data-platform--5db3a278.json",
  "output_answers": "builder/older/answers/atg--member-of-technical-staff-data-platform--5db3a278.json",
  "output_cover_letter": "builder/older/cover_letters/atg--member-of-technical-staff-data-platform--5db3a278.docx",
  "job_link": "https://jobs.ashbyhq.com/ATG/f3f3bb80-520f-48ab-9df1-4f19d7a387e5",
- "apply_link": "https://jobs.ashbyhq.com/ATG/f3f3bb80-520f-48ab-9df1-4f19d7a387e5",
+ "apply_link": "https://jobs.ashbyhq.com/ATG/f3f3bb80-520f-48ab-9df1-4f19d7a387e5/application",
  "company_size": "unknown",
  "company_size_basis": "not one of the crawled companies (found via a job feed)",
  "cover_letter_needed": "no",
- "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "Application form not fetched yet; it will appear after the next scan."
+  "[ANSWER, required] When can you start a new role?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, optional] Links to projects or products you built",
+  "[ANSWER, required] What exceptional work have you done?",
+  "[ANSWER, optional] Tell us about a time you shipped something technically ambitious or difficult.",
+  "[ANSWER, optional] Attach a coding agent session you're particularly proud of",
+  "[ANSWER, optional] Additional Information",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] GitHub profile (or equivalent)",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Personal website (if you have one)"
  ]
 }
