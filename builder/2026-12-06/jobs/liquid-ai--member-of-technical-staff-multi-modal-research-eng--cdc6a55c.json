@@ -99,7 +99,7 @@
    },
    {
     "label": "Links",
-    "required": true,
+    "required": false,
     "type": "LongText",
     "options": [],
     "kind": "custom"
@@ -125,6 +125,17 @@
     "kind": "custom"
    },
    {
+    "label": "Work authorization (US)",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Required",
+     "Transfer",
+     "Not required (Citizen, Perm resident)"
+    ],
+    "kind": "custom"
+   },
+   {
     "label": "How did you hear about us?",
     "required": false,
     "type": "ValueSelect",
@@ -146,8 +157,8 @@
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 8,
-  "fetched_at": "2026-12-06T22:53:39Z"
+  "custom_question_count": 9,
+  "fetched_at": "2026-12-13T23:57:08Z"
  },
  "output_resume": "builder/2026-12-06/resumes/liquid-ai--member-of-technical-staff-multi-modal-research-eng--cdc6a55c.docx",
  "output_status": "builder/2026-12-06/status/liquid-ai--member-of-technical-staff-multi-modal-research-eng--cdc6a55c.json",
@@ -163,9 +174,10 @@
   "[ANSWER, required] Area of focus  (options: Multimodal data | Model architecture | Training methods and recipes | RL and training infrastructure)",
   "[ANSWER, required] Modality  (options: Audio and speech | Vision and video | Omni-modal)",
   "[ANSWER, required] Track  (options: Research | Engineering | Technical lead)",
-  "[ANSWER, required] Links",
+  "[ANSWER, optional] Links",
   "[ANSWER, required] Where are you based?",
   "[ANSWER, required] Which of these would work for you?  (options: Boston | San Francisco | Seattle | New York City | Remote (US))",
+  "[ANSWER, required] Work authorization (US)  (options: Required | Transfer | Not required (Citizen, Perm resident))",
   "[ANSWER, optional] How did you hear about us?  (options: LinkedIn | Referral | Conference or event | Liquid AI website | Other)",
   "[ANSWER, optional] Referred by",
   "[PROFILE, required] Name",
