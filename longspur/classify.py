@@ -378,6 +378,16 @@ ROLE_NOUN = re.compile(r"\b(engineer\w*|developer|scientist|researcher|programme
                        r"software development|machine learning|ml|ai|computer vision|data science)\b", re.I)
 NOT_SOFTWARE_DEVELOPER = re.compile(r"\b(raw materials?|project|business|land|real estate|product|property|site|"
                                     r"community|fund|curriculum|talent|brand|market|residential)\s+developer", re.I)
+# A title whose only engineering word is "AI", "ML", "analyst" and the like also needs to not be one of these:
+# AI-training gig work, operations, sales, policy and product roles (Prolific's ~650 "AI Training" listings,
+# Innodata's "Generative AI Associate", "AI Strategist" ... came in with "ai" on 2026-12-12).
+STRONG_ROLE_NOUN = re.compile(r"\b(engineer\w*|developer|scientist|researcher|programmer|swe|sde|mts|"
+                              r"member of (the )?technical staff|software development)\b", re.I)
+NOT_ENGINEERING_ROLE = re.compile(r"\b(ai\s+train\w*|trainers?|participants?|contributor|annotat\w*|"
+                                  r"generative ai associate|data entry|linguist|translator|coach|strateg\w*|"
+                                  r"specialist|operations|program officer|product manag\w*|product builder|founder|"
+                                  r"implementation|investment banking|privacy|storyteller|general interest|"
+                                  r"biologist|reviewer|sales|marketing|recruit\w*|counsel|attorney)\b", re.I)
 JUNIOR_TITLE = re.compile(r"\b(i|1|associate|junior|jr\.?|entry[- ]level|early[- ]career|new[- ]grad\w*|"
                           r"graduate|university|campus)\b", re.I)
 
@@ -388,6 +398,8 @@ def sweep_gate(title: str, v: Verdict, tier: Optional[str] = None):
     senior and 2+ years roles, and a plain "Software Engineer" in SF with no years stated must not be lost
     (Padlet's SF Fullstack role was, 2026-12-11)."""
     if not ROLE_NOUN.search(title or "") or NOT_SOFTWARE_DEVELOPER.search(title or ""):
+        return False, "sweep: not an engineering title"
+    if not STRONG_ROLE_NOUN.search(title or "") and NOT_ENGINEERING_ROLE.search(title or ""):
         return False, "sweep: not an engineering title"
     if tier in ("bay", "ca"):
         return True, ""

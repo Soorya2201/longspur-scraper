@@ -23,3 +23,19 @@ def test_software_development_and_ml_titles_count_as_engineering():
                   "Machine Learning Intern", "AI Intern, Summer 2027", "Data Science Intern"):
         assert sweep_gate(title, v, "bay") == (True, ""), title
     assert sweep_gate("Marketing Associate Contractor", v, "bay")[0] is False
+
+
+def test_ai_gig_and_non_engineering_ai_titles_dropped():
+    v = Verdict(keep=True, bucket="no_yoe")
+    for title in ("Computer Sciences - Graduates - AI Training - Fresno, US",      # Prolific
+                  "AI Training Contributor - Spanish (US) - Remote",               # LILT
+                  "Generative AI Associate - Flexible Hours",                      # Innodata
+                  "AI Strategist", "AI Operations Specialist", "AI Product Management Intern",
+                  "Data Privacy and AI Associate", "Break Into AI Careers Coach", "AI Biologist - Microscopy",
+                  "Program Officer, AI Resources", "SG&A AI Implementation Intern",
+                  "Junior Doctor - AI Research Participants - United States (Remote)"):
+        assert sweep_gate(title, v, "bay") == (False, "sweep: not an engineering title"), title
+    for title in ("AI Resident", "Founding AI/ML Engineer", "AI Research Intern (PhD)", "ML Research Intern",
+                  "Research Engineer, AI Evals", "Machine Learning Engineer L3", "AI/ML Intern Summer 2027",
+                  "Spring '27 Intern - ML / Perception / Robotics", "Software Engineer, Operations Platform"):
+        assert sweep_gate(title, v, "bay") == (True, ""), title
