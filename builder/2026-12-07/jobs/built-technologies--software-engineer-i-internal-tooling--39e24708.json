@@ -168,6 +168,16 @@
     "kind": "custom"
    },
    {
+    "label": "This is a full-time position with an anticipated start in Nashville within the next two months. Will you be available to work full-time by then?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
     "label": "Longitude",
     "required": true,
     "type": "location",
@@ -228,8 +238,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 9,
-  "fetched_at": "2026-12-07T21:56:01Z"
+  "custom_question_count": 10,
+  "fetched_at": "2026-12-14T21:57:00Z"
  },
  "output_resume": "builder/2026-12-07/resumes/built-technologies--software-engineer-i-internal-tooling--39e24708.docx",
  "output_status": "builder/2026-12-07/status/built-technologies--software-engineer-i-internal-tooling--39e24708.json",
@@ -251,6 +261,7 @@
   "[ANSWER, required] This role is based onsite in our Nashville office five days a week. Are you currently in Nashville, or committed to relocating to Nashville for the role?  (options: Yes | No)",
   "[ANSWER, required] Tell us about an application you built yourself. What was the problem you were solving, how did you build it, how did you measure success of the application?",
   "[ANSWER, required] This role doesn't require professional experience -- it requires the right instincts. Tell us about a time you took ownership of something difficult, figured it out without a playbook, and saw it through. Could be academic, a side project, a job, anything.",
+  "[ANSWER, required] This is a full-time position with an anticipated start in Nashville within the next two months. Will you be available to work full-time by then?  (options: Yes | No)",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Email",

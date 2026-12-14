@@ -120,11 +120,18 @@
     "type": "Boolean",
     "options": [],
     "kind": "custom"
+   },
+   {
+    "label": "Do you have at least four years of industry experience in software engineering?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 7,
-  "fetched_at": "2026-12-07T21:56:03Z"
+  "custom_question_count": 8,
+  "fetched_at": "2026-12-14T21:57:04Z"
  },
  "output_resume": "builder/2026-12-09/resumes/wayve--full-stack-software-engineer-evaluation-tools--4b4da458.docx",
  "output_status": "builder/2026-12-09/status/wayve--full-stack-software-engineer-evaluation-tools--4b4da458.json",
@@ -144,6 +151,7 @@
   "[ANSWER, required] Are you eligible to work in the country where you're applying?",
   "[ANSWER, required] This role is based in Sunnyvale, CA, and follows a hybrid schedule. Are you able to work on-site in Sunnyvale, either by commuting or relocating?",
   "[ANSWER, required] Have you written Python code that was used in production?",
+  "[ANSWER, required] Do you have at least four years of industry experience in software engineering?",
   "[PROFILE, required] Email",
   "[PROFILE, required] Resume",
   "[PROFILE, optional] Website link",
