@@ -4,9 +4,9 @@ Personal job radar for **new-grad, Master's-graduate and no-experience** roles i
 
 [![scan](../../actions/workflows/scan.yml/badge.svg)](../../actions/workflows/scan.yml)
 
-**678 roles posted in the last 10 days** · 🎓 25 Master's/grad · 🌱 248 new grad · 🆓 324 no-YOE · 💼 81 internships · 🆕 22 first seen in the last 24h · last change Dec 14, 2026 16:30 UTC
+**673 roles posted in the last 10 days** · 🎓 24 Master's/grad · 🌱 244 new grad · 🆓 323 no-YOE · 💼 82 internships · 🆕 28 first seen in the last 24h · last change Dec 14, 2026 16:50 UTC
 
-Sorted newest first; on the same day 🔥 FAANG+ come first, then 🎯 priority companies. Older roles (4036 still open) are kept out of this page: see [lists/](lists/) for every open role and [data/all_jobs.csv](data/all_jobs.csv) for everything ever found, plus [data/companies.csv](data/companies.csv) for every company sourced.
+Sorted newest first; on the same day 🔥 FAANG+ come first, then 🎯 priority companies. Older roles (4032 still open) are kept out of this page: see [lists/](lists/) for every open role and [data/all_jobs.csv](data/all_jobs.csv) for everything ever found, plus [data/companies.csv](data/companies.csv) for every company sourced.
 
 > Match scores are computed against **`resume/Soorya_resume_master.docx`**.
 
@@ -16,19 +16,20 @@ Sorted newest first; on the same day 🔥 FAANG+ come first, then 🎯 priority 
 
 📊 **How many companies we scan, how, and what counts as a target:** [see the stats section](#-what-longspur-scans-and-what-it-looks-for).
 
-## 🗂️ New Openings by Day (678)
+## 🗂️ New Openings by Day (673)
 
 Every role from every section posted in the last 10 days, one table per day (America/Los Angeles time), today first. Today's table puts the most recently posted role on top (same time: 🔥 FAANG+, then 🎯 priority, then match). Yesterday and earlier are sorted by best match to your resume first. The section is shown above each title.
 
-### 📅 Today · 14-12-2026 (4)
+### 📅 Today · 14-12-2026 (5)
 
 <table>
 <thead><tr><th><small>Company</small></th><th><small>Role · match</small></th><th><small>Location</small></th><th><small>YOE</small></th><th><small>Age</small></th><th><small>Link</small></th></tr></thead>
 <tbody>
+<tr><td><small>🔥 <b>OpenAI</b></small></td><td><small>🟡 <img src="https://img.shields.io/badge/match-82-yellow?style=flat-square" alt="match 82" height="16"><br><sub>🆓 No YOE</sub><br>Data Engineer, People Innovation Labs 🆕 🎯</small></td><td><small>📍 San Francisco <sub>+2</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small><1h</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Duke University</b></small></td><td><small>⚪ match 30<br><sub>🌱 New grad</sub><br>IT Analyst - Integration Services - Level 1 or 2 🆕<br><sub>⚠️ asks 4+ yrs</sub></small></td><td><small>🌐 Remote, NC, US, 27710</small></td><td align="center"><small>4+</small></td><td align="center"><small><1h</small></td><td align="center"><small><a href="https://careers.duke.edu/job/Remote-IT-Analyst-Integration-Services-Level-1-or-2-NC-27710/1458334400/"><b>Apply</b></a></small></td></tr>
 <tr><td><small>🔥 <b>Google</b></small></td><td><small>🟢 <img src="https://img.shields.io/badge/match-83-brightgreen?style=flat-square" alt="match 83" height="16"><br><sub>🆓 No YOE</sub><br><b>Software Engineer, Geo, Computer Vision</b> 🆕 🎯 🎓<br><sub>⚠️ prefers 2+ yrs</sub></small></td><td><small>📍 Mountain View, CA, USA</small></td><td align="center"><small>1</small></td><td align="center"><small>1h</small></td><td align="center"><small><a href="https://www.google.com/about/careers/applications/jobs/results/84857276581454534-software-engineer-geo-computer-vision"><b>Apply</b></a></small></td></tr>
-<tr><td><small><b>Tennr</b></small></td><td><small>⚪ match 54<br><sub>🌱 New grad</sub><br>Associate Forward Deployed Engineer 🔭</small></td><td><small>💵 New York City Office <sub>+1</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>1h</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/tennr/4b19b1ec-a7ee-43ba-9882-f75bed884b62"><b>Apply</b></a></small></td></tr>
-<tr><td><small>🔥 <b>Google</b></small></td><td><small>⚪ match 76<br><sub>🆓 No YOE</sub><br>Research Scientist, Google Research 🆕 🎯</small></td><td><small>💵 United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>1h</small></td><td align="center"><small><a href="https://www.google.com/about/careers/applications/jobs/results/76958385047511750-research-scientist-google-research"><b>Apply</b></a></small></td></tr>
+<tr><td><small><b>Tennr</b></small></td><td><small>⚪ match 54<br><sub>🌱 New grad</sub><br>Associate Forward Deployed Engineer 🔭</small></td><td><small>💵 New York City Office <sub>+1</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>2h</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/tennr/4b19b1ec-a7ee-43ba-9882-f75bed884b62"><b>Apply</b></a></small></td></tr>
+<tr><td><small>🔥 <b>Google</b></small></td><td><small>⚪ match 76<br><sub>🆓 No YOE</sub><br>Research Scientist, Google Research 🆕 🎯</small></td><td><small>💵 United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>2h</small></td><td align="center"><small><a href="https://www.google.com/about/careers/applications/jobs/results/76958385047511750-research-scientist-google-research"><b>Apply</b></a></small></td></tr>
 </tbody>
 </table>
 
@@ -56,7 +57,7 @@ Every role from every section posted in the last 10 days, one table per day (Ame
 </tbody>
 </table>
 
-### 📅 Saturday · 12-12-2026 (19)
+### 📅 Saturday · 12-12-2026 (18)
 
 <table>
 <thead><tr><th><small>Company</small></th><th><small>Role · match</small></th><th><small>Location</small></th><th><small>YOE</small></th><th><small>Age</small></th><th><small>Link</small></th></tr></thead>
@@ -71,7 +72,6 @@ Every role from every section posted in the last 10 days, one table per day (Ame
 <tr><td><small><b>True Talent Solutions Partners</b></small></td><td><small>⚪ match 75<br><sub>🆓 No YOE</sub><br>Software Engineer 🔭</small></td><td><small>💵 New York <sub>+1</sub></small></td><td align="center"><small>1</small></td><td align="center"><small>1d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/true-talent-solutions-partners/b53a7432-d9e4-477a-9a20-28acd8bef540"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>TransUnion</b></small></td><td><small>⚪ match 75<br><sub>🆓 No YOE</sub><br>DevOps Engineer (Cloud &amp; Hybrid Infrastructure) 🆕</small></td><td><small>💵 Chicago, Illinois <sub>+3</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>2d</small></td><td align="center"><small><a href="https://transunion.wd5.myworkdayjobs.com/TransUnion/job/Chicago-Illinois/DevOps-Engineer--Cloud---Hybrid-Infrastructure-_19043198"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Persona AI</b></small></td><td><small>⚪ match 60<br><sub>🌱 New grad</sub><br>Engineer 1 - Perception 🆕 🔁</small></td><td><small>🤠 Houston, TX</small></td><td align="center"><small>0 ✅</small></td><td align="center"><small>1d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6/application?embed=true"><b>Apply</b></a></small></td></tr>
-<tr><td><small><b>American Electric Power</b></small></td><td><small>⚪ match 42<br><sub>🌱 New grad</sub><br>TFS Asset Analyst Associate 🆕 🔁<br><sub>⚠️ asks 2+ yrs</sub></small></td><td><small>🗽 Tulsa, OK</small></td><td align="center"><small>2+</small></td><td align="center"><small>1d</small></td><td align="center"><small><a href="https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Tulsa-OK/TFS-Asset-Analyst-Assc_R20814"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 33<br><sub>🌱 New grad</sub><br>Front End Entry Level </small></td><td><small>📍 Mountain View, CA, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>1d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/803194"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br><sub>🌱 New grad</sub><br>Front End Entry Level </small></td><td><small>🤠 Trophy Club, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>1d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/790968"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br><sub>🌱 New grad</sub><br>Front End Entry Level </small></td><td><small>🤠 Fort Worth, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>1d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/803186"><b>Apply</b></a></small></td></tr>
@@ -233,7 +233,6 @@ Every role from every section posted in the last 10 days, one table per day (Ame
 <tr><td><small><b>Anduril</b></small></td><td><small>⚪ match 78<br><sub>🆓 No YOE</sub><br>Software Engineer, Robotics Tracking and Fusion ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “• Eligible to obtain and maintain an active U.S. Top Secret security clearance.”</sub></small></td><td><small>💵 Washington, District of Columbia, United States <sub>+1</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://boards.greenhouse.io/andurilindustries/jobs/5323632007?gh_jid=5323632007"><b>Apply</b></a></small></td></tr>
 <tr><td><small>🔥 <b>Amazon</b></small></td><td><small>⚪ match 77<br><sub>🆓 No YOE</sub><br>Applied Scientist- Simulation, Fauna 🎯<br><sub>⚠️ senior-leaning wording</sub></small></td><td><small>💵 New York, New York, USA</small></td><td align="center"><small>not stated</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://www.amazon.jobs/en/jobs/10627329/applied-scientist-simulation-fauna"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Qualcomm</b></small></td><td><small>⚪ match 76<br><sub>🆓 No YOE</sub><br>CAD Software Engineer 🎯</small></td><td><small>🌴 San Diego, CA, US</small></td><td align="center"><small>not stated</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://careers.qualcomm.com/careers/job/446722648303"><b>Apply</b></a></small></td></tr>
-<tr><td><small><b>Faith Technologies</b></small></td><td><small>⚪ match 76<br><sub>🎓 Master's/grad</sub><br>Data Solutions Analyst 1 🎓 🔁</small></td><td><small>🗽 Menasha, WI</small></td><td align="center"><small>0 ✅</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Solutions-Analyst-I_R13289"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>FormFactor</b></small></td><td><small>⚪ match 76<br><sub>💼 Internship</sub><br>Intern, Automation Software Engineer 🆕 🎓</small></td><td><small>📍 Livermore, CA</small></td><td align="center"><small>not stated</small></td><td align="center"><small>4d</small></td><td align="center"><small><a href="https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Intern--Automation-Software-Engineer_JR101588"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Duly Health and Care</b></small></td><td><small>⚪ match 75<br><sub>🌱 New grad</sub><br>Power BI Analyst 1 🔁</small></td><td><small>🗽 Downers Grove, IL</small></td><td align="center"><small>0 ✅</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Power-BI-Analyst-I_JR119991"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Unisys</b></small></td><td><small>⚪ match 75<br><sub>🆓 No YOE</sub><br>Application Sustainment Developer (.NET/Java) - Federal Civilian ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “• U.S. citizenship or U.S. lawful permanent residency (green card) is required for this position due to federal contract requirements.”</sub><br><sub>⚠️ senior-leaning wording</sub></small></td><td><small>🌐 Remote, PA, United States of America</small></td><td align="center"><small>not stated</small></td><td align="center"><small>4d</small></td><td align="center"><small><a href="https://unisys.wd5.myworkdayjobs.com/External/job/Remote-PA-United-States-of-America/Application-Sustainment-Developer--NET-Java----Federal-Civilian_REQ577561"><b>Apply</b></a></small></td></tr>
@@ -244,6 +243,7 @@ Every role from every section posted in the last 10 days, one table per day (Ame
 <tr><td><small><b>Synopsys</b></small></td><td><small>⚪ match 71<br><sub>💼 Internship</sub><br>Summer 2027: Agentic AI for Design &amp; Verification Intern 🎯 🎓</small></td><td><small>📍 Sunnyvale, California, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://careers.synopsys.com/job/sunnyvale/summer-2027-agentic-ai-for-design-and-verification-intern/44408/104487393584"><b>Apply</b></a></small></td></tr>
 <tr><td><small>🔥 <b>NVIDIA</b></small></td><td><small>⚪ match 70<br><sub>💼 Internship</sub><br>Research Intern, AI Agent Evaluation and Generation - Summer 2027 🎯</small></td><td><small>📍 US, CA, Santa Clara</small></td><td align="center"><small>not stated</small></td><td align="center"><small>4d</small></td><td align="center"><small><a href="https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Ancestry</b></small></td><td><small>⚪ match 70<br><sub>💼 Internship</sub><br>AI Discovery Co-Op - Agentic Personalization 🎓</small></td><td><small>🌐 Remote</small></td><td align="center"><small>not stated</small></td><td align="center"><small>4d</small></td><td align="center"><small><a href="https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511"><b>Apply</b></a></small></td></tr>
+<tr><td><small><b>Humble Robotics</b></small></td><td><small>⚪ match 68<br><sub>💼 Internship</sub><br>Autonomy Engineer, Data - 2027 Internship 🆕 🎓 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “We seek applicants of all backgrounds and identities, across race, color, ethnicity, national origin or ancestry, age, citizenship, religion”</sub></small></td><td><small>📍 San Francisco</small></td><td align="center"><small>not stated</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://jobs.lever.co/humble-robotics/01948ad0-47d3-48c0-9961-340c0d8e6aeb"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Intuitive Machines (Lanteris Space)</b></small></td><td><small>⚪ match 68<br><sub>💼 Internship</sub><br>Intern, Data Analytics and Automation ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “This position may involve access to technology or technical data subject to U.S. export-control regulations, including the ITAR and EAR.”</sub></small></td><td><small>📍 Palo Alto, CA</small></td><td align="center"><small>not stated</small></td><td align="center"><small>4d</small></td><td align="center"><small><a href="https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--Data-Analytics-and-Automation_R24625"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Proofpoint</b></small></td><td><small>⚪ match 68<br><sub>💼 Internship</sub><br>AI Intern — Education </small></td><td><small>📍 Sunnyvale, CA <sub>+2</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>4d</small></td><td align="center"><small><a href="https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Draper-UT/AI-Intern---Education_R15115"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>The Home Depot</b></small></td><td><small>⚪ match 65<br><sub>🆓 No YOE</sub><br>Machine Learning 2 (Remote) </small></td><td><small>💵 LOUISIANA - VIRTUAL - LA01</small></td><td align="center"><small>not stated</small></td><td align="center"><small>4d</small></td><td align="center"><small><a href="https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/LOUISIANA---VIRTUAL---LA01/Machine-Learning-2--Remote-_Req200423"><b>Apply</b></a></small></td></tr>
@@ -261,10 +261,10 @@ Every role from every section posted in the last 10 days, one table per day (Ame
 <tr><td><small><b>University of Wisconsin-Madison</b></small></td><td><small>⚪ match 48<br><sub>🌱 New grad</sub><br>Data Engineer 🔁</small></td><td><small>🗽 Madison, WI</small></td><td align="center"><small>not stated</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://wisconsin.wd1.myworkdayjobs.com/UW_Madison/job/Madison-WI/CCANDL-Data-Engineer_JR10017126"><b>Apply</b></a></small></td></tr>
 <tr><td><small>🔥 <b>NVIDIA</b></small></td><td><small>⚪ match 47<br><sub>🌱 New grad</sub><br>Research Scientist, Advanced Packaging - PhD New College Grad 2027 🎯 🔁</small></td><td><small>📍 US, CA, Santa Clara</small></td><td align="center"><small>not stated</small></td><td align="center"><small>4d</small></td><td align="center"><small><a href="https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Advanced-Packaging---PhD-New-College-Grad-2027_JR2031378"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Mayo Clinic</b></small></td><td><small>⚪ match 38<br><sub>🌱 New grad</sub><br>Associate AI/ML Engineer 🔁</small></td><td><small>🗽 Rochester, MN</small></td><td align="center"><small>not stated</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/390863"><b>Apply</b></a></small></td></tr>
+<tr><td><small><b>SpaceX</b></small></td><td><small>⚪ match 38<br><sub>🆓 No YOE</sub><br>Build Engineer (Starship) 🎓 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “ITAR REQUIREMENTS: • To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, p”</sub></small></td><td><small>🤠 Starbase, TX <sub>+1</sub></small></td><td align="center"><small>1</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://boards.greenhouse.io/spacex/jobs/8970088002?gh_jid=8970088002"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>JPMorgan Chase</b></small></td><td><small>⚪ match 37<br><sub>🆓 No YOE</sub><br>Stress Framework Implementation - Wholesale Credit Risk- Analyst 🎯</small></td><td><small>🤠 Plano, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813597"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>SpaceX</b></small></td><td><small>⚪ match 37<br><sub>🆓 No YOE</sub><br>Build Engineer (Super Heavy Booster) 🎓 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “ITAR REQUIREMENTS: • To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, p”</sub></small></td><td><small>🤠 Starbase, TX <sub>+1</sub></small></td><td align="center"><small>1</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://boards.greenhouse.io/spacex/jobs/8970095002?gh_jid=8970095002"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>SpaceX</b></small></td><td><small>⚪ match 37<br><sub>🆓 No YOE</sub><br>Build Engineer (Starship) - Nights 🎓 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “ITAR REQUIREMENTS: • To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, p”</sub></small></td><td><small>🤠 Starbase, TX <sub>+1</sub></small></td><td align="center"><small>1</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://boards.greenhouse.io/spacex/jobs/8970094002?gh_jid=8970094002"><b>Apply</b></a></small></td></tr>
-<tr><td><small><b>SpaceX</b></small></td><td><small>⚪ match 37<br><sub>🆓 No YOE</sub><br>Build Engineer (Starship) 🎓 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “ITAR REQUIREMENTS: • To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, p”</sub></small></td><td><small>🤠 Starbase, TX <sub>+1</sub></small></td><td align="center"><small>1</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://boards.greenhouse.io/spacex/jobs/8970088002?gh_jid=8970088002"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>HPE</b></small></td><td><small>⚪ match 32<br><sub>💼 Internship</sub><br>AI Efficiency Intern 🎯</small></td><td><small>📍 San Jose, California, United States of America</small></td><td align="center"><small>not stated</small></td><td align="center"><small>4d</small></td><td align="center"><small><a href="https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/San-Jose-California-United-States-of-America/AI-Efficiency-Intern_1216068"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Houlihan Lokey</b></small></td><td><small>⚪ match 32<br><sub>🌱 New grad</sub><br>2027 Investment Banking Summer Financial Analyst (Class of 2028) – Atlanta Business Services ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “Houlihan Lokey is not currently hiring individuals for this position who now or in the future require sponsorship for employment visa status”</sub></small></td><td><small>🗽 Atlanta, GA, USA</small></td><td align="center"><small>not stated</small></td><td align="center"><small>4d</small></td><td align="center"><small><a href="https://hl.wd1.myworkdayjobs.com/Campus/job/Atlanta-GA-USA/XMLNAME-2027-Investment-Banking-Summer-Financial-Analyst--Class-of-2028----Atlanta-Business-Services_R2863"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>FanDuel</b></small></td><td><small>⚪ match 30<br><sub>🌱 New grad</sub><br>Commercial Analyst 🔁 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)?*”</sub></small></td><td><small>🗽 NYC</small></td><td align="center"><small>not stated</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://boards.greenhouse.io/embed/job_app?token=8412171"><b>Apply</b></a></small></td></tr>
@@ -383,7 +383,7 @@ Every role from every section posted in the last 10 days, one table per day (Ame
 </tbody>
 </table>
 
-### 📅 Tuesday · 08-12-2026 (99)
+### 📅 Tuesday · 08-12-2026 (96)
 
 <table>
 <thead><tr><th><small>Company</small></th><th><small>Role · match</small></th><th><small>Location</small></th><th><small>YOE</small></th><th><small>Age</small></th><th><small>Link</small></th></tr></thead>
@@ -477,20 +477,17 @@ Every role from every section posted in the last 10 days, one table per day (Ame
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br><sub>🌱 New grad</sub><br>Front End Entry Level </small></td><td><small>🌴 Oakley, CA, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/769322"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br><sub>🌱 New grad</sub><br>Front End Entry Level </small></td><td><small>🤠 Lewisville, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/801921"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br><sub>🌱 New grad</sub><br>Front End Entry Level </small></td><td><small>🤠 Wichita Falls, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/801942"><b>Apply</b></a></small></td></tr>
-<tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br><sub>🌱 New grad</sub><br>Front End Entry Level </small></td><td><small>🤠 Coppell, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/801998"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br><sub>🌱 New grad</sub><br>Front End Entry Level </small></td><td><small>🤠 Amarillo, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/802057"><b>Apply</b></a></small></td></tr>
-<tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br><sub>🌱 New grad</sub><br>Front End Entry Level </small></td><td><small>🤠 Katy, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/802123"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br><sub>🌱 New grad</sub><br>Front End Entry Level </small></td><td><small>🌇 Monrovia, CA, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/802216"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br><sub>🌱 New grad</sub><br>Front End Entry Level </small></td><td><small>🤠 Dallas, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/802228"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br><sub>🌱 New grad</sub><br>Front End Entry Level </small></td><td><small>🤠 Argyle, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/802235"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Hyperbolic</b></small></td><td><small>⚪ match 28<br><sub>🆓 No YOE</sub><br>MTS - Compute Market 🔭</small></td><td><small>📍 San Francisco, CA <sub>+1</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/hyperbolic/3f7af14e-c91e-4e9d-89c8-53bf68b790e5"><b>Apply</b></a></small></td></tr>
-<tr><td><small><b>JPMorgan Chase</b></small></td><td><small>⚪ match 27<br><sub>🆓 No YOE</sub><br>Client Onboarding Analyst 🎯</small></td><td><small>🤠 Plano, TX, United States <sub>+2</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815285"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Republic Services</b></small></td><td><small>⚪ match 25<br><sub>🆓 No YOE</sub><br>Logistics Analyst (CA - In-person) - Dispatcher <br><sub>⚠️ prefers 2+ yrs</sub></small></td><td><small>🌇 Gardena, CA, USA</small></td><td align="center"><small>not stated</small></td><td align="center"><small>6d</small></td><td align="center"><small><a href="https://republic.wd5.myworkdayjobs.com/Republic/job/Gardena-CA-USA/Logistics-Analyst_R-189755"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>MobilityWare</b></small></td><td><small>⚪ match 24<br><sub>🆓 No YOE</sub><br>QA Analyst 🔭</small></td><td><small>🌴 Irvine, Ca</small></td><td align="center"><small>1</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="http://boards.greenhouse.io/mobilityware/jobs/8460899?gh_jid=8460899"><b>Apply</b></a></small></td></tr>
 </tbody>
 </table>
 
-### 📅 Monday · 07-12-2026 (98)
+### 📅 Monday · 07-12-2026 (96)
 
 <table>
 <thead><tr><th><small>Company</small></th><th><small>Role · match</small></th><th><small>Location</small></th><th><small>YOE</small></th><th><small>Age</small></th><th><small>Link</small></th></tr></thead>
@@ -539,7 +536,6 @@ Every role from every section posted in the last 10 days, one table per day (Ame
 <tr><td><small><b>Astera Labs</b></small></td><td><small>⚪ match 72<br><sub>🌱 New grad</sub><br>Platform Software Diagnostics Engineer 🎯 🔁</small></td><td><small>📍 San Jose, CA</small></td><td align="center"><small>not stated</small></td><td align="center"><small>6d</small></td><td align="center"><small><a href="https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724097005"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Cisco</b></small></td><td><small>⚪ match 72<br><sub>🆓 No YOE</sub><br>AI Researcher, AISWP (Hybrid) 🎓</small></td><td><small>📍 Milpitas, California, US <sub>+1</sub></small></td><td align="center"><small>0 ✅</small></td><td align="center"><small>7d</small></td><td align="center"><small><a href="https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/AI-Researcher--AISWP--Hybrid-_2025643"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Cloudflare</b></small></td><td><small>⚪ match 71<br><sub>🆓 No YOE</sub><br>Security Research Analyst, WAF Managed Rules 🎯 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “This position may require access to information protected under U.S. export control laws, including the U.S. Export Administration Regulatio”</sub></small></td><td><small>📍 San Francisco, CA, United States <sub>+5</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>6d</small></td><td align="center"><small><a href="https://boards.greenhouse.io/cloudflare/jobs/8457916?gh_jid=8457916"><b>Apply</b></a></small></td></tr>
-<tr><td><small><b>American Express</b></small></td><td><small>⚪ match 71<br><sub>🆓 No YOE</sub><br>Software Engineer - Java/ Go, RestAPI - GNST ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “• Depending on factors such as business unit requirements, the nature of the position, cost and applicable laws, American Express may provid”</sub></small></td><td><small>🌴 CA, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>6d</small></td><td align="center"><small><a href="https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016944"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Proofpoint</b></small></td><td><small>⚪ match 71<br><sub>💼 Internship</sub><br>Professional Services Operations Business Analyst Intern </small></td><td><small>📍 Sunnyvale, CA <sub>+2</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>7d</small></td><td align="center"><small><a href="https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Sunnyvale-CA/Professional-Services-Operations-Business-Analyst-Intern_R15096-1"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Armstrong World Industries</b></small></td><td><small>⚪ match 70<br><sub>🌱 New grad</sub><br>Junior Data Analyst 🔁</small></td><td><small>💵 Lancaster, PA</small></td><td align="center"><small>not stated</small></td><td align="center"><small>6d</small></td><td align="center"><small><a href="https://jobs.armstrong.com/job/Lancaster-Junior-Data-Analyst-Job-PA-17603/1456600300/?ats=successfactors"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Intuitive Surgical</b></small></td><td><small>⚪ match 70<br><sub>💼 Internship</sub><br>Computer Vision Engineering Intern 🎓 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “U.S. Export Controls Disclaimer: In accordance with the U.S. Export Administration Regulations (15 CFR §743.13(b)), some roles at Intuitive ”</sub></small></td><td><small>📍 Sunnyvale, CA, US</small></td><td align="center"><small>not stated</small></td><td align="center"><small>6d</small></td><td align="center"><small><a href="https://jobs.smartrecruiters.com/Intuitive/744000165830379-computer-vision-engineering-intern"><b>Apply</b></a></small></td></tr>
@@ -550,7 +546,6 @@ Every role from every section posted in the last 10 days, one table per day (Ame
 <tr><td><small><b>1five</b></small></td><td><small>⚪ match 66<br><sub>🆓 No YOE</sub><br>Post-Training Research Scientist 🔭</small></td><td><small>📍 San Francisco</small></td><td align="center"><small>not stated</small></td><td align="center"><small>6d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/1five/df2562c3-5c46-4161-9a49-e7ceef640c68"><b>Apply</b></a></small></td></tr>
 <tr><td><small>🔥 <b>Apple</b></small></td><td><small>⚪ match 65<br><sub>🆓 No YOE</sub><br>Mixed-Signal IP Firmware Engineer 🎯</small></td><td><small>📍 Cupertino, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>6d</small></td><td align="center"><small><a href="https://jobs.apple.com/en-us/details/200698171/mixed-signal-ip-firmware-engineer"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Underwriters Laboratories</b></small></td><td><small>⚪ match 64<br><sub>💼 Internship</sub><br>Summer 2027 Data Science Intern - Fire Safety Research Institute </small></td><td><small>🌐 Remote</small></td><td align="center"><small>not stated</small></td><td align="center"><small>7d</small></td><td align="center"><small><a href="https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1"><b>Apply</b></a></small></td></tr>
-<tr><td><small><b>Keysight</b></small></td><td><small>⚪ match 63<br><sub>🌱 New grad</sub><br>AI Productivity Specialist, Corporate Communications 🎯 🔁</small></td><td><small>📍 Santa Rosa, California</small></td><td align="center"><small>0 ✅</small></td><td align="center"><small>6d</small></td><td align="center"><small><a href="https://jobs.keysight.com/jobs/58059"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Austin Sensing Company</b></small></td><td><small>⚪ match 63<br><sub>💼 Internship</sub><br>Software Test Engineer Intern 🔭</small></td><td><small>🤠 Austin, TX <sub>+1</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>6d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/austinsensing/d22b37f7-0d13-406b-a7aa-527f824d036d"><b>Apply</b></a></small></td></tr>
 <tr><td><small>🔥 <b>Amazon</b></small></td><td><small>⚪ match 58<br><sub>🆓 No YOE</sub><br>System Development Engineer, Robotics Delivery &amp; Packaging Innovation (RDPI), RDPI Hardware Solutions 🎯</small></td><td><small>💵 Westborough, Massachusetts, USA</small></td><td align="center"><small>1</small></td><td align="center"><small>6d</small></td><td align="center"><small><a href="https://www.amazon.jobs/en/jobs/10622795/system-development-engineer-robotics-delivery-packaging-innovation-rdpi-rdpi-hardware-solutions"><b>Apply</b></a></small></td></tr>
 <tr><td><small>🔥 <b>Amazon</b></small></td><td><small>⚪ match 58<br><sub>🆓 No YOE</sub><br>System Development Engineer, Software, Controls and Science 🎯</small></td><td><small>💵 Bellevue, Washington, USA</small></td><td align="center"><small>not stated</small></td><td align="center"><small>6d</small></td><td align="center"><small><a href="https://www.amazon.jobs/en/jobs/10623719/system-development-engineer-software-controls-and-science"><b>Apply</b></a></small></td></tr>
@@ -704,7 +699,7 @@ Every role from every section posted in the last 10 days, one table per day (Ame
 <tr><td><small><b>Skydio</b></small></td><td><small>⚪ match 65<br><sub>🆓 No YOE</sub><br>Autonomy Engineer - Planning and Controls <br><sub>⚠️ senior-leaning wording</sub></small></td><td><small>📍 San Mateo, California, United States <sub>+1</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>9d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/skydio/50f20574-661f-44d6-8b5f-8b442dd23b38"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>TRM Labs</b></small></td><td><small>⚪ match 65<br><sub>🆓 No YOE</sub><br>Threat Intelligence Analyst, Asset Tracer </small></td><td><small>💵 United States <sub>+1</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>10d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/trm-labs/2bbd8b6c-1bf0-473f-82b6-f9fedd9e09e2"><b>Apply</b></a></small></td></tr>
 <tr><td><small>🔥 <b>Apple</b></small></td><td><small>⚪ match 64<br><sub>🆓 No YOE</sub><br>Machine Learning and Computer Vision Engineer 🎯 🎓</small></td><td><small>📍 Cupertino, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>9d</small></td><td align="center"><small><a href="https://jobs.apple.com/en-us/details/200697592/machine-learning-and-computer-vision-engineer"><b>Apply</b></a></small></td></tr>
-<tr><td><small><b>Rescale</b></small></td><td><small>⚪ match 64<br><sub>💼 Internship</sub><br>Intern - HPC Engineer, Services 🔭 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “- US Person due to the nature of our work”</sub></small></td><td><small>🌐 Remote (United States)</small></td><td align="center"><small>not stated</small></td><td align="center"><small>9d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/rescale/e9345800-2ed2-4871-a08a-69ef0470619a"><b>Apply</b></a></small></td></tr>
+<tr><td><small><b>Rescale</b></small></td><td><small>⚪ match 64<br><sub>💼 Internship</sub><br>Intern - HPC Engineer, Services 🔭 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “- US Person due to the nature of our work”</sub></small></td><td><small>🌐 Remote (United States)</small></td><td align="center"><small>not stated</small></td><td align="center"><small>10d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/rescale/e9345800-2ed2-4871-a08a-69ef0470619a"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Axcelis Technologies</b></small></td><td><small>⚪ match 64<br><sub>🆓 No YOE</sub><br>Business Analyst 🔁</small></td><td><small>💵 Beverly, MA</small></td><td align="center"><small>not stated</small></td><td align="center"><small>10d</small></td><td align="center"><small><a href="https://axcelis.wd1.myworkdayjobs.com/Axcelis/job/Beverly-MA/Business-Analyst_12204"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Applied Materials</b></small></td><td><small>⚪ match 61<br><sub>🎓 Master's/grad</sub><br>Software Engineer New College Grad - BS/MS Degree (Santa Clara, CA) 🎓 🔁</small></td><td><small>📍 Santa Clara,CA</small></td><td align="center"><small>not stated</small></td><td align="center"><small>10d</small></td><td align="center"><small><a href="https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Amentum</b></small></td><td><small>⚪ match 58<br><sub>🌱 New grad</sub><br>C/C++ GUI Developer 🔁</small></td><td><small>🤠 Houston, TX</small></td><td align="center"><small>not stated</small></td><td align="center"><small>9d</small></td><td align="center"><small><a href="https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TX-Houston/Part-time-C-C---GUI-Developer_R0174735-3"><b>Apply</b></a></small></td></tr>
@@ -715,7 +710,7 @@ Every role from every section posted in the last 10 days, one table per day (Ame
 <tr><td><small><b>Cognition</b></small></td><td><small>⚪ match 42<br><sub>🆓 No YOE</sub><br>Developer Field Marketer 🎯 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “The calendar spans third-party conferences, booths and sponsorships, side events, intimate dinners, and our own field events.”</sub></small></td><td><small>📍 North America | San Francisco, New York City</small></td><td align="center"><small>0 ✅</small></td><td align="center"><small>9d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/cognition/573974fd-64ec-479a-8d15-6bfbafaf0cbd"><b>Apply</b></a></small></td></tr>
 <tr><td><small>🔥 <b>Apple</b></small></td><td><small>⚪ match 39<br><sub>🆓 No YOE</sub><br>Incubation Software Engineer - Proactive 🎯</small></td><td><small>📍 Cupertino, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>9d</small></td><td align="center"><small><a href="https://jobs.apple.com/en-us/details/200698026/incubation-software-engineer-proactive"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Attentive</b></small></td><td><small>⚪ match 39<br><sub>🆓 No YOE</sub><br>Analyst, GTM FP&amp;A 🔭</small></td><td><small>💵 New York, NY (Hybrid)</small></td><td align="center"><small>1</small></td><td align="center"><small>9d</small></td><td align="center"><small><a href="https://job-boards.greenhouse.io/attentive/jobs/4516928009"><b>Apply</b></a></small></td></tr>
-<tr><td><small><b>Rescale</b></small></td><td><small>⚪ match 39<br><sub>💼 Internship</sub><br>Intern - Agentic AI Solutions 🔭 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “- US Person due to the nature of our work”</sub></small></td><td><small>🌐 Remote (United States)</small></td><td align="center"><small>not stated</small></td><td align="center"><small>9d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3"><b>Apply</b></a></small></td></tr>
+<tr><td><small><b>Rescale</b></small></td><td><small>⚪ match 39<br><sub>💼 Internship</sub><br>Intern - Agentic AI Solutions 🔭 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “- US Person due to the nature of our work”</sub></small></td><td><small>🌐 Remote (United States)</small></td><td align="center"><small>not stated</small></td><td align="center"><small>10d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>GE Vernova</b></small></td><td><small>⚪ match 39<br><sub>🆓 No YOE</sub><br>Customs Data  and Compliance Analytics <br><sub>⚠️ senior-leaning wording</sub></small></td><td><small>🌐 Remote <sub>+2</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>10d</small></td><td align="center"><small><a href="https://gevernova.wd5.myworkdayjobs.com/Only_Confidential_Executive_Recruiting/job/Rugby/Customs-Data--and-Compliance-Analytics_R5059680-1"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Everest</b></small></td><td><small>⚪ match 38<br><sub>🆓 No YOE</sub><br>Financial Systems Analyst </small></td><td><small>💵 Warren, NJ</small></td><td align="center"><small>1</small></td><td align="center"><small>10d</small></td><td align="center"><small><a href="https://wd5.myworkdaysite.com/recruiting/everestre/careers/job/Warren-NJ/Financial-Systems-Analyst_R7535-1"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>ONEOK</b></small></td><td><small>⚪ match 37<br><sub>🆓 No YOE</sub><br>Motor Fuel Tax Analyst ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “• Hearing: Perceiving the nature of sound by the ear (Frequently)”</sub></small></td><td><small>💵 Tulsa, OK</small></td><td align="center"><small>not stated</small></td><td align="center"><small>10d</small></td><td align="center"><small><a href="https://oneok.wd1.myworkdayjobs.com/ONEOK/job/Tulsa-OK/Motor-Fuel-Tax-Analyst_R9318-1"><b>Apply</b></a></small></td></tr>
@@ -863,7 +858,7 @@ Roles in LA, Long Beach, Santa Monica, El Segundo, Culver City, Pasadena, Burban
 </table>
 
 
-[All 191 open LA-area roles, any age →](lists/LA.md) · [every LA-area company we check →](data/la_companies.csv)
+[All 190 open LA-area roles, any age →](lists/LA.md) · [every LA-area company we check →](data/la_companies.csv)
 
 ## 🎓 USC: research labs, CARC, ISI & student roles (8)
 
@@ -886,7 +881,7 @@ Every open USC role we track, any age: USC staff software / research positions (
 
 [All USC roles →](lists/USC.md)
 
-## 🎓 Master's / Graduate Entry-Level (25)
+## 🎓 Master's / Graduate Entry-Level (24)
 
 New-grad, university or entry-level roles whose posting mentions a Master's degree. These come first.
 
@@ -901,7 +896,6 @@ New-grad, university or entry-level roles whose posting mentions a Master's degr
 <tr><td><small><b>Duly Health and Care</b></small></td><td><small>🟢 <img src="https://img.shields.io/badge/match-91-brightgreen?style=flat-square" alt="match 91" height="16"><br><b>Data Scientist 1</b> 🎓 🔁</small></td><td><small>🗽 Downers Grove, IL</small></td><td align="center"><small>0 ✅</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Scientist-I_JR119988"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Cotiviti</b></small></td><td><small>🟢 <img src="https://img.shields.io/badge/match-87-brightgreen?style=flat-square" alt="match 87" height="16"><br><b>Data Scientist I - AI/ML</b> 🎓</small></td><td><small>🌐 Remote, UNAVAILABLE, US</small></td><td align="center"><small>1</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://careers-cotiviti.icims.com/jobs/24250/job"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Clera</b></small></td><td><small>🟢 <img src="https://img.shields.io/badge/match-87-brightgreen?style=flat-square" alt="match 87" height="16"><br><b>Founding Engineer, Inference</b> 🎓 🔭</small></td><td><small>🌐 remote</small></td><td align="center"><small>not stated</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/Clera/92e64f73-6788-48dc-acad-6eabf4f4744e"><b>Apply</b></a></small></td></tr>
-<tr><td><small><b>Faith Technologies</b></small></td><td><small>⚪ match 76<br>Data Solutions Analyst 1 🎓 🔁</small></td><td><small>🗽 Menasha, WI</small></td><td align="center"><small>0 ✅</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Solutions-Analyst-I_R13289"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>St. Jude Children&#x27;s Research Hospital</b></small></td><td><small>⚪ match 75<br>AI Scientific Computing Engineer 🎓 🔁</small></td><td><small>💵 Memphis, TN</small></td><td align="center"><small>1</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://stjude.wd1.myworkdayjobs.com/stjude/job/Memphis-TN/AI-Scientific-Computing-Engineer_JR8286-1"><b>Apply</b></a></small></td></tr>
 <tr><td><small>🔥 <b>Microsoft</b></small></td><td><small>🟢 <img src="https://img.shields.io/badge/match-87-brightgreen?style=flat-square" alt="match 87" height="16"><br><b>Firmware Engineer (SCHIE)</b> 🎯 🎓 🔁 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “• Citizenship &amp; Citizenship Verification: This role will require access to information that is controlled for export under export control re”</sub><br><sub>⚠️ asks 2+ yrs</sub></small></td><td><small>📍 Mountain View, CA, US <sub>+1</sub></small></td><td align="center"><small>2+</small></td><td align="center"><small>4d</small></td><td align="center"><small><a href="https://apply.careers.microsoft.com/careers/job/1970393557039426"><b>Apply</b></a></small></td></tr>
 <tr><td><small>🔥 <b>Amazon</b></small></td><td><small>🟢 <img src="https://img.shields.io/badge/match-85-brightgreen?style=flat-square" alt="match 85" height="16"><br><b>Applied Scientist I, Amazon Lists</b> 🎯 🎓</small></td><td><small>💵 Seattle, Washington, USA</small></td><td align="center"><small>not stated</small></td><td align="center"><small>4d</small></td><td align="center"><small><a href="https://www.amazon.jobs/en/jobs/10626301/applied-scientist-i-amazon-lists"><b>Apply</b></a></small></td></tr>
@@ -922,23 +916,22 @@ New-grad, university or entry-level roles whose posting mentions a Master's degr
 </table>
 
 
-[All 194 open roles in this section, any age →](lists/MASTERS.md)
+[All 193 open roles in this section, any age →](lists/MASTERS.md)
 
-## 🌱 New Grad & Entry-Level (248)
+## 🌱 New Grad & Entry-Level (244)
 
 Roles labelled new grad / university / early career / entry level / Engineer I, or listed on Simplify's new-grad board.
 
 <table>
 <thead><tr><th><small>Company</small></th><th><small>Role · match</small></th><th><small>Location</small></th><th><small>YOE</small></th><th><small>Age</small></th><th><small>Link</small></th></tr></thead>
 <tbody>
-<tr><td><small><b>Tennr</b></small></td><td><small>⚪ match 54<br>Associate Forward Deployed Engineer 🔭</small></td><td><small>💵 New York City Office <sub>+1</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>1h</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/tennr/4b19b1ec-a7ee-43ba-9882-f75bed884b62"><b>Apply</b></a></small></td></tr>
+<tr><td><small><b>Tennr</b></small></td><td><small>⚪ match 54<br>Associate Forward Deployed Engineer 🔭</small></td><td><small>💵 New York City Office <sub>+1</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>2h</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/tennr/4b19b1ec-a7ee-43ba-9882-f75bed884b62"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Duke University</b></small></td><td><small>⚪ match 30<br>IT Analyst - Integration Services - Level 1 or 2 🆕<br><sub>⚠️ asks 4+ yrs</sub></small></td><td><small>🌐 Remote, NC, US, 27710</small></td><td align="center"><small>4+</small></td><td align="center"><small><1h</small></td><td align="center"><small><a href="https://careers.duke.edu/job/Remote-IT-Analyst-Integration-Services-Level-1-or-2-NC-27710/1458334400/"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br>Front End Entry Level </small></td><td><small>🤠 Hereford, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>16h</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/796036"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br>Front End Entry Level 🆕</small></td><td><small>🌇 Los Angeles, CA, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>16h</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/803324"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br>Front End Entry Level 🆕</small></td><td><small>🤠 Colleyville, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>16h</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/803396"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br>Front End Entry Level 🆕</small></td><td><small>🤠 University Park, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>16h</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/803408"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Persona AI</b></small></td><td><small>⚪ match 60<br>Engineer 1 - Perception 🆕 🔁</small></td><td><small>🤠 Houston, TX</small></td><td align="center"><small>0 ✅</small></td><td align="center"><small>1d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6/application?embed=true"><b>Apply</b></a></small></td></tr>
-<tr><td><small><b>American Electric Power</b></small></td><td><small>⚪ match 42<br>TFS Asset Analyst Associate 🆕 🔁<br><sub>⚠️ asks 2+ yrs</sub></small></td><td><small>🗽 Tulsa, OK</small></td><td align="center"><small>2+</small></td><td align="center"><small>1d</small></td><td align="center"><small><a href="https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Tulsa-OK/TFS-Asset-Analyst-Assc_R20814"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 33<br>Front End Entry Level </small></td><td><small>📍 Mountain View, CA, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>1d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/803194"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br>Front End Entry Level </small></td><td><small>🤠 Trophy Club, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>1d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/790968"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br>Front End Entry Level </small></td><td><small>🤠 Fort Worth, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>1d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/803186"><b>Apply</b></a></small></td></tr>
@@ -1048,16 +1041,13 @@ Roles labelled new grad / university / early career / entry level / Engineer I, 
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br>Front End Entry Level </small></td><td><small>🌴 Oakley, CA, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/769322"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br>Front End Entry Level </small></td><td><small>🤠 Lewisville, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/801921"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br>Front End Entry Level </small></td><td><small>🤠 Wichita Falls, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/801942"><b>Apply</b></a></small></td></tr>
-<tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br>Front End Entry Level </small></td><td><small>🤠 Coppell, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/801998"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br>Front End Entry Level </small></td><td><small>🤠 Amarillo, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/802057"><b>Apply</b></a></small></td></tr>
-<tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br>Front End Entry Level </small></td><td><small>🤠 Katy, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/802123"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br>Front End Entry Level </small></td><td><small>🌇 Monrovia, CA, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/802216"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br>Front End Entry Level </small></td><td><small>🤠 Dallas, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/802228"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br>Front End Entry Level </small></td><td><small>🤠 Argyle, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/802235"><b>Apply</b></a></small></td></tr>
 <tr><td><small>🔥 <b>Amazon</b></small></td><td><small>⚪ match 67<br>Robotics Systems Engineer I, Robotics Delivery &amp; Packaging Innovations (RDPI) - Technology Deployment 🎯</small></td><td><small>🤠 Austin, Texas, USA</small></td><td align="center"><small>1</small></td><td align="center"><small>6d</small></td><td align="center"><small><a href="https://www.amazon.jobs/en/jobs/10622796/robotics-systems-engineer-i-robotics-delivery-packaging-innovations-rdpi-technology-deployment"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Pure Storage (Everpure)</b></small></td><td><small>🟡 <img src="https://img.shields.io/badge/match-81-yellow?style=flat-square" alt="match 81" height="16"><br>Software Engineer, Hyperscale CI and Testfleet Support 🎯</small></td><td><small>📍 Santa Clara, California <sub>+1</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>6d</small></td><td align="center"><small><a href="https://job-boards.greenhouse.io/purestorage/jobs/8442717"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Astera Labs</b></small></td><td><small>⚪ match 72<br>Platform Software Diagnostics Engineer 🎯 🔁</small></td><td><small>📍 San Jose, CA</small></td><td align="center"><small>not stated</small></td><td align="center"><small>6d</small></td><td align="center"><small><a href="https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724097005"><b>Apply</b></a></small></td></tr>
-<tr><td><small><b>Keysight</b></small></td><td><small>⚪ match 63<br>AI Productivity Specialist, Corporate Communications 🎯 🔁</small></td><td><small>📍 Santa Rosa, California</small></td><td align="center"><small>0 ✅</small></td><td align="center"><small>6d</small></td><td align="center"><small><a href="https://jobs.keysight.com/jobs/58059"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Built Technologies</b></small></td><td><small>🟢 <img src="https://img.shields.io/badge/match-85-brightgreen?style=flat-square" alt="match 85" height="16"><br><b>Software Engineer I - Internal Tooling</b> 🔁 🔭</small></td><td><small>💵 Nashville, Tennessee, United States</small></td><td align="center"><small>0 ✅</small></td><td align="center"><small>6d</small></td><td align="center"><small><a href="https://job-boards.greenhouse.io/getbuilt/jobs/4761399005"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Little Caesars Enterprises</b></small></td><td><small>🟢 <img src="https://img.shields.io/badge/match-83-brightgreen?style=flat-square" alt="match 83" height="16"><br><b>Applied AI Engineer 1</b> 🔁 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “All qualified applicants will receive consideration for employment without regards to that individual’s race, color, religion or creed, nati”</sub></small></td><td><small>🗽 Detroit, MI</small></td><td align="center"><small>not stated</small></td><td align="center"><small>6d</small></td><td align="center"><small><a href="https://ilitch.wd5.myworkdayjobs.com/lc/job/Detroit-MI/Applied-AI-Engineer-I_R9639"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Nebo</b></small></td><td><small>🟡 <img src="https://img.shields.io/badge/match-82-yellow?style=flat-square" alt="match 82" height="16"><br>Entry-Level Full Stack Engineering 🔁</small></td><td><small>🗽 Atlanta, GA</small></td><td align="center"><small>not stated</small></td><td align="center"><small>6d</small></td><td align="center"><small><a href="https://neboagency.applytojob.com/apply/oQXkB2Hsrw/EntryLevel-Full-Stack-Engineering-or-Externship"><b>Apply</b></a></small></td></tr>
@@ -1131,13 +1121,17 @@ Roles labelled new grad / university / early career / entry level / Engineer I, 
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br>Front End Entry Level </small></td><td><small>🌴 Soquel, CA, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>7d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/801381"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br>Front End Entry Level </small></td><td><small>🤠 Wichita Falls, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>7d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/801404"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>HPE</b></small></td><td><small>⚪ match 78<br>Cloud Software Developer 🎯 🔁</small></td><td><small>📍 Sunnyvale, California, United States of America</small></td><td align="center"><small>0 ✅</small></td><td align="center"><small>8d</small></td><td align="center"><small><a href="https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Software-Developer_1216528-2"><b>Apply</b></a></small></td></tr>
+<tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 33<br>Front End Entry Level </small></td><td><small>📍 Santa Rosa, CA, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>8d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/800729"><b>Apply</b></a></small></td></tr>
+<tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br>Front End Entry Level </small></td><td><small>🌴 San Anselmo, CA, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>8d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/777836"><b>Apply</b></a></small></td></tr>
+<tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br>Front End Entry Level </small></td><td><small>🤠 Waxahachie, TX, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>8d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/800728"><b>Apply</b></a></small></td></tr>
+<tr><td><small><b>Albertsons</b></small></td><td><small>⚪ match 29<br>Front End Entry Level </small></td><td><small>🌴 Folsom, CA, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>8d</small></td><td align="center"><small><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/800741"><b>Apply</b></a></small></td></tr>
 </tbody>
 </table>
 
 
-[All 1147 open roles in this section, any age →](lists/GRAD.md)
+[All 1139 open roles in this section, any age →](lists/GRAD.md)
 
-## 🆓 No Experience Required (0–1 YOE) (324)
+## 🆓 No Experience Required (0–1 YOE) (323)
 
 Not labelled new grad, but the posting asks for no years of experience, or at most 1.
 
@@ -1145,7 +1139,8 @@ Not labelled new grad, but the posting asks for no years of experience, or at mo
 <thead><tr><th><small>Company</small></th><th><small>Role · match</small></th><th><small>Location</small></th><th><small>YOE</small></th><th><small>Age</small></th><th><small>Link</small></th></tr></thead>
 <tbody>
 <tr><td><small>🔥 <b>Google</b></small></td><td><small>🟢 <img src="https://img.shields.io/badge/match-83-brightgreen?style=flat-square" alt="match 83" height="16"><br><b>Software Engineer, Geo, Computer Vision</b> 🆕 🎯 🎓<br><sub>⚠️ prefers 2+ yrs</sub></small></td><td><small>📍 Mountain View, CA, USA</small></td><td align="center"><small>1</small></td><td align="center"><small>1h</small></td><td align="center"><small><a href="https://www.google.com/about/careers/applications/jobs/results/84857276581454534-software-engineer-geo-computer-vision"><b>Apply</b></a></small></td></tr>
-<tr><td><small>🔥 <b>Google</b></small></td><td><small>⚪ match 76<br>Research Scientist, Google Research 🆕 🎯</small></td><td><small>💵 United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>1h</small></td><td align="center"><small><a href="https://www.google.com/about/careers/applications/jobs/results/76958385047511750-research-scientist-google-research"><b>Apply</b></a></small></td></tr>
+<tr><td><small>🔥 <b>OpenAI</b></small></td><td><small>🟡 <img src="https://img.shields.io/badge/match-82-yellow?style=flat-square" alt="match 82" height="16"><br>Data Engineer, People Innovation Labs 🆕 🎯</small></td><td><small>📍 San Francisco <sub>+2</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small><1h</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62"><b>Apply</b></a></small></td></tr>
+<tr><td><small>🔥 <b>Google</b></small></td><td><small>⚪ match 76<br>Research Scientist, Google Research 🆕 🎯</small></td><td><small>💵 United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>2h</small></td><td align="center"><small><a href="https://www.google.com/about/careers/applications/jobs/results/76958385047511750-research-scientist-google-research"><b>Apply</b></a></small></td></tr>
 <tr><td><small>🔥 <b>Microsoft</b></small></td><td><small>⚪ match 73<br>Software Engineer - Red Team 🆕 🎯</small></td><td><small>💵 Redmond, WA, US</small></td><td align="center"><small>not stated</small></td><td align="center"><small>23h</small></td><td align="center"><small><a href="https://apply.careers.microsoft.com/careers/job/1970393557136543"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Clera</b></small></td><td><small>🟢 <img src="https://img.shields.io/badge/match-85-brightgreen?style=flat-square" alt="match 85" height="16"><br><b>Founding AI/ML Engineer</b> 🆕 🎓 🔭</small></td><td><small>📍 San Jose <sub>+1</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>23h</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/Clera/51400881-fbf6-470d-a089-54c64d7bdea8"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Rainmaker</b></small></td><td><small>⚪ match 75<br>Software Engineer, Product </small></td><td><small>🌇 El Segundo, CA</small></td><td align="center"><small>not stated</small></td><td align="center"><small>11h</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/rainmaker/e620c6ff-0f88-43ee-8e83-f369ba66907d"><b>Apply</b></a></small></td></tr>
@@ -1241,9 +1236,9 @@ Not labelled new grad, but the posting asks for no years of experience, or at mo
 <tr><td><small><b>Super Micro Computer</b></small></td><td><small>⚪ match 53<br>Product Engineer 🎓</small></td><td><small>📍 San Jose, California, United States</small></td><td align="center"><small>not stated</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://jobs.supermicro.com/job/San-Jose-Product-Engineer-Cali/1419847000/"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Ivo Inc.</b></small></td><td><small>⚪ match 52<br>Forward Deployed Engineer 🔭 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “- Relocation and Visa Support: We also offer relocation assistance for successful applicants moving to SF, as well as support for visa and g”</sub></small></td><td><small>📍 San Francisco, CA <sub>+1</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/ivo-inc/8464ce4e-f72a-4776-99af-e84b40fe1c19"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>True Talent Solutions Partners</b></small></td><td><small>⚪ match 51<br>Full-Stack Product Engineer 🔭</small></td><td><small>📍 San Francisco <sub>+1</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/true-talent-solutions-partners/ce7ec950-a4cd-415c-ab57-d4c15db3fc2a"><b>Apply</b></a></small></td></tr>
+<tr><td><small><b>SpaceX</b></small></td><td><small>⚪ match 38<br>Build Engineer (Starship) 🎓 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “ITAR REQUIREMENTS: • To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, p”</sub></small></td><td><small>🤠 Starbase, TX <sub>+1</sub></small></td><td align="center"><small>1</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://boards.greenhouse.io/spacex/jobs/8970088002?gh_jid=8970088002"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>SpaceX</b></small></td><td><small>⚪ match 37<br>Build Engineer (Super Heavy Booster) 🎓 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “ITAR REQUIREMENTS: • To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, p”</sub></small></td><td><small>🤠 Starbase, TX <sub>+1</sub></small></td><td align="center"><small>1</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://boards.greenhouse.io/spacex/jobs/8970095002?gh_jid=8970095002"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>SpaceX</b></small></td><td><small>⚪ match 37<br>Build Engineer (Starship) - Nights 🎓 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “ITAR REQUIREMENTS: • To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, p”</sub></small></td><td><small>🤠 Starbase, TX <sub>+1</sub></small></td><td align="center"><small>1</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://boards.greenhouse.io/spacex/jobs/8970094002?gh_jid=8970094002"><b>Apply</b></a></small></td></tr>
-<tr><td><small><b>SpaceX</b></small></td><td><small>⚪ match 37<br>Build Engineer (Starship) 🎓 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “ITAR REQUIREMENTS: • To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, p”</sub></small></td><td><small>🤠 Starbase, TX <sub>+1</sub></small></td><td align="center"><small>1</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://boards.greenhouse.io/spacex/jobs/8970088002?gh_jid=8970088002"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Axos Bank</b></small></td><td><small>⚪ match 31<br>Commercial Underwriting Analyst I ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “Responsibilities: • Analyze commercial real estate transactions across various property types, assessing collateral quality, property perfor”</sub></small></td><td><small>🌴 HQ - San Diego, CA</small></td><td align="center"><small>0 ✅</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Commercial-Underwriting-Analyst-I_JR6046"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Pacific Life</b></small></td><td><small>⚪ match 26<br>SVP, AI Center of Excellence <br><sub>⚠️ senior-leaning wording</sub></small></td><td><small>🌴 Newport Beach CA-700</small></td><td align="center"><small>not stated</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://pacificlife.wd1.myworkdayjobs.com/PacificLifeCareers/job/Newport-Beach-CA-700/SVP--AI-Center-of-Excellence_R18353"><b>Apply</b></a></small></td></tr>
 <tr><td><small>🔥 <b>OpenAI</b></small></td><td><small>🟡 <img src="https://img.shields.io/badge/match-81-yellow?style=flat-square" alt="match 81" height="16"><br>Applied Scientist, Life Sciences - Computational Biology 🎯<br><sub>⚠️ senior-leaning wording</sub></small></td><td><small>📍 San Francisco <sub>+1</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>4d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/openai/d2b97783-e212-4914-beda-5646c14581e1"><b>Apply</b></a></small></td></tr>
@@ -1309,7 +1304,6 @@ Not labelled new grad, but the posting asks for no years of experience, or at mo
 <tr><td><small><b>OpenArt</b></small></td><td><small>⚪ match 68<br>Forward Deployed Creatives_Webinars &amp; Events 🎯</small></td><td><small>📍 San Francisco Bay Area <sub>+1</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/openart/9dcd42a2-aab7-427c-ae55-d80d856912d0"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Krea</b></small></td><td><small>⚪ match 55<br>AI Growth Specialist (BDR) 🎯 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “- Sponsorship: We&#x27;re open to sponsoring international visas where we can (e.g., STEM OPT, OPT, H-1B, O-1, E-3).”</sub></small></td><td><small>📍 San Francisco <sub>+1</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/krea/01717154-6926-4446-95bc-a54ce2b98b71"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>University of Southern California</b></small></td><td><small>⚪ match 53<br>Degree Progress Analyst 🎯<br><sub>⚠️ asks 2+ yrs</sub></small></td><td><small>🌇 Los Angeles, CA - University Park Campus</small></td><td align="center"><small>2+</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://usc.wd5.myworkdayjobs.com/ExternalUSCCareers/job/Los-Angeles-CA---University-Park-Campus/Degree-Progress-Analyst_REQ20183595"><b>Apply</b></a></small></td></tr>
-<tr><td><small><b>JPMorgan Chase</b></small></td><td><small>⚪ match 27<br>Client Onboarding Analyst 🎯</small></td><td><small>🤠 Plano, TX, United States <sub>+2</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815285"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Inferact</b></small></td><td><small>🟡 <img src="https://img.shields.io/badge/match-82-yellow?style=flat-square" alt="match 82" height="16"><br>MTS, Full-Stack Product Engineer 🔭</small></td><td><small>📍 San Francisco <sub>+1</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/inferact/74bb71b7-71a0-4fc8-a203-b752d2d03ca3"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>World Mechanics</b></small></td><td><small>🟡 <img src="https://img.shields.io/badge/match-81-yellow?style=flat-square" alt="match 81" height="16"><br>Research Engineer 🔭</small></td><td><small>📍 San Francisco Bay Area <sub>+1</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/worldmechanics/97a40bf8-26df-4f0e-a7b7-779e09270b2b"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Citi</b></small></td><td><small>🟡 <img src="https://img.shields.io/badge/match-81-yellow?style=flat-square" alt="match 81" height="16"><br>Agentic AI Developer 🎓<br><sub>⚠️ senior-leaning wording</sub></small></td><td><small>🤠 Irving Texas United States <sub>+1</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>5d</small></td><td align="center"><small><a href="https://citi.wd5.myworkdayjobs.com/2/job/Tampa-Florida-United-States/Agentic-AI-Developer_261013133"><b>Apply</b></a></small></td></tr>
@@ -1348,9 +1342,9 @@ Not labelled new grad, but the posting asks for no years of experience, or at mo
 </table>
 
 
-[All 2749 open roles in this section, any age →](lists/NO_YOE.md)
+[All 2750 open roles in this section, any age →](lists/NO_YOE.md)
 
-## 💼 Internships (81)
+## 💼 Internships (82)
 
 Internships that don't require going back to school afterwards: a summer 2027 internship after the May 2027 graduation can turn into a full-time offer.
 
@@ -1374,6 +1368,7 @@ Internships that don't require going back to school afterwards: a summer 2027 in
 <tr><td><small><b>Samsung Research America</b></small></td><td><small>⚪ match 78<br>2027 Summer Intern, Software Engineer, Knox Security 🎓</small></td><td><small>📍 665 Clyde Avenue, Mountain View,  CA, USA <sub>+1</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>T-Mobile</b></small></td><td><small>⚪ match 74<br>Summer 2027 FinTech Platforms Software Engineer Internship 🎓</small></td><td><small>🤠 Frisco, Texas</small></td><td align="center"><small>not stated</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>T-Mobile</b></small></td><td><small>⚪ match 71<br>Summer 2027 Software Engineering Internship 🎓</small></td><td><small>🤠 Frisco, Texas</small></td><td align="center"><small>not stated</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-Software-Engineering-Internship_REQ384375"><b>Apply</b></a></small></td></tr>
+<tr><td><small><b>Humble Robotics</b></small></td><td><small>⚪ match 68<br>Autonomy Engineer, Data - 2027 Internship 🆕 🎓 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “We seek applicants of all backgrounds and identities, across race, color, ethnicity, national origin or ancestry, age, citizenship, religion”</sub></small></td><td><small>📍 San Francisco</small></td><td align="center"><small>not stated</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://jobs.lever.co/humble-robotics/01948ad0-47d3-48c0-9961-340c0d8e6aeb"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Bose</b></small></td><td><small>⚪ match 65<br>Audio Machine Learning Research Intern | Summer 2027 </small></td><td><small>💵 US, MA - Framingham</small></td><td align="center"><small>not stated</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Toyota Research Institute</b></small></td><td><small>⚪ match 55<br>Human-Centered AI Research Intern, Human Computer Interaction </small></td><td><small>📍 Los Altos, CA</small></td><td align="center"><small>not stated</small></td><td align="center"><small>3d</small></td><td align="center"><small><a href="https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e"><b>Apply</b></a></small></td></tr>
 <tr><td><small>🔥 <b>NVIDIA</b></small></td><td><small>⚪ match 70<br>Research Intern, AI Agent Evaluation and Generation - Summer 2027 🎯</small></td><td><small>📍 US, CA, Santa Clara</small></td><td align="center"><small>not stated</small></td><td align="center"><small>4d</small></td><td align="center"><small><a href="https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956"><b>Apply</b></a></small></td></tr>
@@ -1433,16 +1428,16 @@ Internships that don't require going back to school afterwards: a summer 2027 in
 <tr><td><small><b>Cisco</b></small></td><td><small>⚪ match 29<br>Business Analyst I (Intern) United States </small></td><td><small>📍 San Jose, California, US <sub>+2</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>7d</small></td><td align="center"><small><a href="https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Business-Analyst-I--Intern--United-States_2024552-1"><b>Apply</b></a></small></td></tr>
 <tr><td><small>🔥 <b>Microsoft</b></small></td><td><small>⚪ match 66<br>Research Intern - AI System Architecture Modeling and Performance 🎯</small></td><td><small>💵 Redmond, WA, US <sub>+1</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>9d</small></td><td align="center"><small><a href="https://apply.careers.microsoft.com/careers/job/1970393557115280"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Seven Research</b></small></td><td><small>⚪ match 76<br>Machine Learning Engineer - Summer Intern 🎓 🔭</small></td><td><small>💵 New York</small></td><td align="center"><small>not stated</small></td><td align="center"><small>9d</small></td><td align="center"><small><a href="https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008"><b>Apply</b></a></small></td></tr>
-<tr><td><small><b>Rescale</b></small></td><td><small>⚪ match 64<br>Intern - HPC Engineer, Services 🔭 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “- US Person due to the nature of our work”</sub></small></td><td><small>🌐 Remote (United States)</small></td><td align="center"><small>not stated</small></td><td align="center"><small>9d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/rescale/e9345800-2ed2-4871-a08a-69ef0470619a"><b>Apply</b></a></small></td></tr>
-<tr><td><small><b>Rescale</b></small></td><td><small>⚪ match 39<br>Intern - Agentic AI Solutions 🔭 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “- US Person due to the nature of our work”</sub></small></td><td><small>🌐 Remote (United States)</small></td><td align="center"><small>not stated</small></td><td align="center"><small>9d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3"><b>Apply</b></a></small></td></tr>
 <tr><td><small>🔥 <b>NVIDIA</b></small></td><td><small>🟢 <img src="https://img.shields.io/badge/match-85-brightgreen?style=flat-square" alt="match 85" height="16"><br><b>Agentic AI Engineer Intern - Summer 2027</b> 🎯 🎓</small></td><td><small>📍 US, CA, Santa Clara</small></td><td align="center"><small>not stated</small></td><td align="center"><small>10d</small></td><td align="center"><small><a href="https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Sunday Robotics</b></small></td><td><small>🟡 <img src="https://img.shields.io/badge/match-80-yellow?style=flat-square" alt="match 80" height="16"><br>Robotics Systems Engineering Intern - Spring 2027 🎓 🔭</small></td><td><small>📍 Redwood City, CA <sub>+1</sub></small></td><td align="center"><small>not stated</small></td><td align="center"><small>10d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50"><b>Apply</b></a></small></td></tr>
 <tr><td><small><b>Toyota Research Institute</b></small></td><td><small>⚪ match 68<br>Robotics Intern, Research Transfer and Operations 🎓</small></td><td><small>📍 Los Altos, CA</small></td><td align="center"><small>not stated</small></td><td align="center"><small>10d</small></td><td align="center"><small><a href="https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3"><b>Apply</b></a></small></td></tr>
+<tr><td><small><b>Rescale</b></small></td><td><small>⚪ match 64<br>Intern - HPC Engineer, Services 🔭 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “- US Person due to the nature of our work”</sub></small></td><td><small>🌐 Remote (United States)</small></td><td align="center"><small>not stated</small></td><td align="center"><small>10d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/rescale/e9345800-2ed2-4871-a08a-69ef0470619a"><b>Apply</b></a></small></td></tr>
+<tr><td><small><b>Rescale</b></small></td><td><small>⚪ match 39<br>Intern - Agentic AI Solutions 🔭 ❗<br><sub>❗ <b>mentions sponsorship / citizenship</b>: “- US Person due to the nature of our work”</sub></small></td><td><small>🌐 Remote (United States)</small></td><td align="center"><small>not stated</small></td><td align="center"><small>10d</small></td><td align="center"><small><a href="https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3"><b>Apply</b></a></small></td></tr>
 </tbody>
 </table>
 
 
-[All 624 open roles in this section, any age →](lists/INTERN.md)
+[All 623 open roles in this section, any age →](lists/INTERN.md)
 
 ## 📊 What Longspur scans and what it looks for
 
@@ -1450,9 +1445,9 @@ _Rebuilt by every scan from `config/companies.yaml`, `config/profile.yaml` and t
 
 ### How many companies, and how
 
-**1098 companies** are crawled directly on their own careers site every 2 hours (**1071** responded on the last scan, 222 of them 🎯 priority). On top of that:
+**1099 companies** are crawled directly on their own careers site every 2 hours (**1072** responded on the last scan, 222 of them 🎯 priority). On top of that:
 
-- 🔭 **Board sweep:** 2458 more Greenhouse / Ashby boards of companies not in the list (1511 Ashby, 947 Greenhouse); 2438 responded, 1090 roles kept that no other source had.
+- 🔭 **Board sweep:** 2458 more Greenhouse / Ashby boards of companies not in the list (1511 Ashby, 947 Greenhouse); 2438 responded, 1088 roles kept that no other source had.
 - 🔁 **SimplifyJobs New-Grad feed:** catches new-grad roles at companies we don't crawl.
 - **a16z speedrun talent network:** startup roles, refreshed daily.
 
@@ -1460,15 +1455,15 @@ _Rebuilt by every scan from `config/companies.yaml`, `config/profile.yaml` and t
 |---|---:|---:|---:|
 | Workday | 450 | 429 | 1599 |
 | Greenhouse | 206 | 203 | 1627 |
-| Ashby | 197 | 194 | 1485 |
-| Lever | 56 | 56 | 171 |
-| Oracle Cloud | 49 | 49 | 378 |
+| Ashby | 197 | 194 | 1486 |
+| Lever | 57 | 57 | 180 |
+| Oracle Cloud | 49 | 49 | 377 |
 | iCIMS | 42 | 42 | 115 |
 | SmartRecruiters | 28 | 28 | 121 |
 | SuccessFactors | 17 | 17 | 25 |
 | Workable | 8 | 8 | 7 |
 | Jibe | 7 | 7 | 157 |
-| Company site (Firecrawl) | 5 | 5 | 50 |
+| Company site (Firecrawl) | 5 | 5 | 49 |
 | Rippling | 5 | 5 | 12 |
 | Gem | 4 | 4 | 17 |
 | Taleo | 3 | 3 | 6 |
@@ -1482,12 +1477,12 @@ _Rebuilt by every scan from `config/companies.yaml`, `config/profile.yaml` and t
 | Eightfold | 1 | 1 | 25 |
 | Apple (own site) | 1 | 1 | 812 |
 | Avature | 1 | 1 | 0 |
+| IBM (own site) | 1 | 1 | 177 |
 | Phenom | 1 | 1 | 2 |
-| IBM (own site) | 1 | 1 | 173 |
 | Google (own site) | 1 | 1 | 86 |
-| Amazon (own site) | 1 | 1 | 1054 |
-| Microsoft (own site) | 1 | 1 | 74 |
-| **Total** | **1098** | **1071** | **8135** |
+| Amazon (own site) | 1 | 1 | 1053 |
+| Microsoft (own site) | 1 | 1 | 75 |
+| **Total** | **1099** | **1072** | **8147** |
 
 ### What counts as a target
 
@@ -1500,14 +1495,14 @@ _Rebuilt by every scan from `config/companies.yaml`, `config/profile.yaml` and t
 
 ### Last scan
 
-**13216** postings had a matching title and location → **4665** kept. Most common reasons a role was dropped: requires 2+ yrs (4721) · sweep: not an engineering title (1911) · no visa sponsorship (584) · requires US citizenship (568) · requires security clearance (US citizens only) (531) · sweep: no entry-level signal (148).
+**13220** postings had a matching title and location → **4668** kept. Most common reasons a role was dropped: requires 2+ yrs (4723) · sweep: not an engineering title (1911) · no visa sponsorship (583) · requires US citizenship (568) · requires security clearance (US citizens only) (529) · sweep: no entry-level signal (148).
 
 
 ## 🛰️ Coverage
 
 Scraper self-check (recall vs Simplify, companies we don't crawl yet, failing sources): [docs/COVERAGE.md](docs/COVERAGE.md).
 
-🎯 **217/223 priority sources** and **1074/1101 sources overall** scanned cleanly. Full list: [data/companies_of_interest.txt](data/companies_of_interest.txt).
+🎯 **217/223 priority sources** and **1075/1102 sources overall** scanned cleanly. Full list: [data/companies_of_interest.txt](data/companies_of_interest.txt).
 
 <details><summary>Sources checked on the last scan</summary>
 
@@ -1526,7 +1521,7 @@ Scraper self-check (recall vs Simplify, companies we don't crawl yet, failing so
 
 | 🎯 AllSpice | ashby | 0 | ✅ |
 
-| 🎯 Amazon | amazon | 1054 | ✅ |
+| 🎯 Amazon | amazon | 1053 | ✅ |
 
 | 🎯 Ambarella | workday | 0 | ✅ |
 
@@ -1692,7 +1687,7 @@ Scraper self-check (recall vs Simplify, companies we don't crawl yet, failing so
 
 | 🎯 Hugging Face | workable | 1 | ✅ |
 
-| 🎯 IBM | ibm | 173 | ✅ |
+| 🎯 IBM | ibm | 177 | ✅ |
 
 | 🎯 Imbue | greenhouse | 1 | ✅ |
 
@@ -1746,13 +1741,13 @@ Scraper self-check (recall vs Simplify, companies we don't crawl yet, failing so
 
 | 🎯 Meshy | ashby | 0 | ✅ |
 
-| 🎯 Meta | firecrawl | 1 | ✅ |
+| 🎯 Meta | firecrawl | 0 | ✅ |
 
 | 🎯 Micas Networks | greenhouse | 0 | ✅ |
 
 | 🎯 Micron | workday | 12 | ✅ |
 
-| 🎯 Microsoft | microsoft | 74 | ✅ |
+| 🎯 Microsoft | microsoft | 75 | ✅ |
 
 | 🎯 MinIO | greenhouse | 0 | ✅ |
 
@@ -1790,7 +1785,7 @@ Scraper self-check (recall vs Simplify, companies we don't crawl yet, failing so
 
 | 🎯 Omilia | workable | 0 | ✅ |
 
-| 🎯 OpenAI | ashby | 236 | ✅ |
+| 🎯 OpenAI | ashby | 237 | ✅ |
 
 | 🎯 OpenArt | ashby | 6 | ✅ |
 
@@ -1966,7 +1961,7 @@ Scraper self-check (recall vs Simplify, companies we don't crawl yet, failing so
 
 | 7-Eleven | workday | 0 | ✅ |
 
-| ABB | workday | 0 | ❌ Deferred: left to the Mac&#x27;s Workday run (wd3 refused 3 tenants in a row thi |
+| ABB | workday | 0 | ❌ RateLimited: 429 from https://abb.wd3.myworkdayjobs.com after 0 waits |
 
 | AbbVie | smartrecruiters | 1 | ✅ |
 
@@ -2006,7 +2001,7 @@ Scraper self-check (recall vs Simplify, companies we don't crawl yet, failing so
 
 | Albemarle | workday | 0 | ✅ |
 
-| Albertsons | oracle | 205 | ✅ |
+| Albertsons | oracle | 204 | ✅ |
 
 | Alchemy | ashby | 2 | ✅ |
 
@@ -2144,7 +2139,7 @@ Scraper self-check (recall vs Simplify, companies we don't crawl yet, failing so
 
 | Baptist Health | workday | 0 | ✅ |
 
-| Barclays | workday | 0 | ❌ RateLimited: 429 from https://barclays.wd3.myworkdayjobs.com after 0 waits |
+| Barclays | workday | 0 | ❌ Deferred: refreshed by the Mac&#x27;s daily Workday run (Workday refuses GitHub  |
 
 | Base Power | ashby | 26 | ✅ |
 
@@ -2200,7 +2195,7 @@ Scraper self-check (recall vs Simplify, companies we don't crawl yet, failing so
 
 | BlueCross BlueShield of South Carolina | workday | 0 | ✅ |
 
-| Board sweep | sweep | 4724 | ✅ |
+| Board sweep | sweep | 4723 | ✅ |
 
 | Boeing | workday | 8 | ✅ |
 
@@ -2480,7 +2475,7 @@ Scraper self-check (recall vs Simplify, companies we don't crawl yet, failing so
 
 | Elekta | workday | 0 | ✅ |
 
-| Elsevier | workday | 0 | ❌ Deferred: left to the Mac&#x27;s Workday run (wd3 refused 3 tenants in a row thi |
+| Elsevier | workday | 0 | ❌ RateLimited: relx.wd3.myworkdayjobs.com is rate-limiting this scan |
 
 | Eluvio | workable | 1 | ✅ |
 
@@ -2710,6 +2705,8 @@ Scraper self-check (recall vs Simplify, companies we don't crawl yet, failing so
 
 | Humana | workday | 5 | ✅ |
 
+| Humble Robotics | lever | 9 | ✅ |
+
 | Hyliion | greenhouse | 0 | ✅ |
 
 | Hyster-Yale Materials Handling | workday | 1 | ✅ |
@@ -2820,7 +2817,7 @@ Scraper self-check (recall vs Simplify, companies we don't crawl yet, failing so
 
 | Lennox International | icims | 14 | ✅ |
 
-| LexisNexis Risk Solutions | workday | 0 | ❌ Deferred: left to the Mac&#x27;s Workday run (wd3 refused 3 tenants in a row thi |
+| LexisNexis Risk Solutions | workday | 0 | ❌ RateLimited: 429 from https://relx.wd3.myworkdayjobs.com after 0 waits |
 
 | Liberty Mutual | icims | 1 | ✅ |
 
@@ -2874,7 +2871,7 @@ Scraper self-check (recall vs Simplify, companies we don't crawl yet, failing so
 
 | Match Group | lever | 5 | ✅ |
 
-| MatrixCare | workday | 0 | ❌ RateLimited: resmed.wd3.myworkdayjobs.com is rate-limiting this scan |
+| MatrixCare | workday | 0 | ❌ Deferred: refreshed by the Mac&#x27;s daily Workday run (Workday refuses GitHub  |
 
 | Mattel | smartrecruiters | 3 | ✅ |
 
@@ -2888,7 +2885,7 @@ Scraper self-check (recall vs Simplify, companies we don't crawl yet, failing so
 
 | McDonald&#x27;s | successfactors | 0 | ✅ |
 
-| McKesson | workday | 0 | ❌ Deferred: left to the Mac&#x27;s Workday run (wd3 refused 3 tenants in a row thi |
+| McKesson | workday | 0 | ❌ RateLimited: 429 from https://mckesson.wd3.myworkdayjobs.com after 0 waits |
 
 | Mecka | ashby | 6 | ✅ |
 
@@ -2992,7 +2989,7 @@ Scraper self-check (recall vs Simplify, companies we don't crawl yet, failing so
 
 | Northwood Space | ashby | 11 | ✅ |
 
-| Novartis | workday | 0 | ❌ RateLimited: 429 from https://novartis.wd3.myworkdayjobs.com after 0 waits |
+| Novartis | workday | 0 | ❌ Deferred: refreshed by the Mac&#x27;s daily Workday run (Workday refuses GitHub  |
 
 | NRG Energy | successfactors | 0 | ✅ |
 
@@ -3180,7 +3177,7 @@ Scraper self-check (recall vs Simplify, companies we don't crawl yet, failing so
 
 | Reliable Robotics | ashby | 9 | ✅ |
 
-| RELX | workday | 0 | ❌ Deferred: left to the Mac&#x27;s Workday run (wd3 refused 3 tenants in a row thi |
+| RELX | workday | 0 | ❌ RateLimited: 429 from https://relx.wd3.myworkdayjobs.com after 0 waits |
 
 | Remitly | workday | 0 | ✅ |
 
@@ -3192,7 +3189,7 @@ Scraper self-check (recall vs Simplify, companies we don't crawl yet, failing so
 
 | Resideo | oracle | 0 | ✅ |
 
-| Resmed | workday | 0 | ❌ RateLimited: 429 from https://resmed.wd3.myworkdayjobs.com after 0 waits |
+| Resmed | workday | 0 | ❌ Deferred: refreshed by the Mac&#x27;s daily Workday run (Workday refuses GitHub  |
 
 | Restaurant Technologies | workday | 0 | ✅ |
 
@@ -3204,7 +3201,7 @@ Scraper self-check (recall vs Simplify, companies we don't crawl yet, failing so
 
 | RingCentral | workday | 1 | ✅ |
 
-| Rio Tinto | workday | 0 | ❌ RateLimited: 429 from https://riotinto.wd3.myworkdayjobs.com after 0 waits |
+| Rio Tinto | workday | 0 | ❌ Deferred: refreshed by the Mac&#x27;s daily Workday run (Workday refuses GitHub  |
 
 | Riot Games | greenhouse | 2 | ✅ |
 
@@ -3254,7 +3251,7 @@ Scraper self-check (recall vs Simplify, companies we don't crawl yet, failing so
 
 | Sanford Health | workday | 0 | ✅ |
 
-| Sanofi | workday | 0 | ❌ Deferred: left to the Mac&#x27;s Workday run (wd3 refused 3 tenants in a row thi |
+| Sanofi | workday | 0 | ❌ RateLimited: 429 from https://sanofi.wd3.myworkdayjobs.com after 0 waits |
 
 | Santander | workday | 0 | ✅ |
 
