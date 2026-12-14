@@ -377,12 +377,30 @@ def _fetch_live(company: dict, ctx, market: list) -> list:
     if limited:   # a partial list would drop (and later close) roles: fail the refresh, keep the last good one
         raise limited[0]
 
+    if not scope_us and loc.new_grad_cfg(ctx.profile):
+        # 🗽 the location facets above only list CA / TX roles: also ask for new-grad roles anywhere (first page of
+        # each search, ranked by relevance), keeping only titles that say new grad / early career (2026-12-14)
+        have = {p.get("externalPath") for p in postings}
+        for q in ("new grad", "early career", "university graduate"):
+            try:
+                rows = post_json(f"{base}/jobs", {"appliedFacets": {}, "limit": PAGE, "offset": 0, "searchText": q},
+                                 headers=headers).get("jobPostings", [])
+            except Exception as exc:           # never let the extra search fail the tenant's refresh
+                log.debug("%s: Workday new-grad search %r failed: %s", company["name"], q, exc)
+                continue
+            for p in rows:
+                if p.get("externalPath") not in have and loc.NEW_GRAD_TITLE.search(p.get("title", "")):
+                    have.add(p.get("externalPath"))
+                    p["_new_grad_search"] = True
+                    postings.append(p)
+
     candidates = []
     for p in postings:
         title = p.get("title", "")
         lt = p.get("locationsText", "")
         # "3 Locations" can't be judged until the detail call; otherwise check now.
-        known = None if (re.match(r"^\d+ Locations?$", lt) or (facets and not scope_us)) else [lt]
+        known = None if (re.match(r"^\d+ Locations?$", lt) or (facets and not scope_us and not p.get("_new_grad_search"))) \
+            else [lt]
         if scope_us:
             ok = ctx.gate.check(title, company["name"])[0] if known is None else \
                 ctx.screen(title, known, company["name"]) is not None
@@ -425,7 +443,7 @@ def _fetch_live(company: dict, ctx, market: list) -> list:
         # CA / TX / remote-US (and FAANG+ anywhere in the US) -> jobs; elsewhere in the US -> the 💵 pool.
         # Before: everything outside CA/TX/remote was dropped here, so NVIDIA's Seattle roles never got the 💵 check.
         verdict = ctx.screen(p["title"], locs, company["name"]) if scope_us else \
-            ("keep" if loc.wanted(loc.classify(locs), ctx.profile) else None)
+            ("keep" if ctx.prefilter(p["title"], locs, company["name"]) else None)   # 🗽 new-grad titles anywhere in the US
         if not verdict:
             continue
         posted = None
