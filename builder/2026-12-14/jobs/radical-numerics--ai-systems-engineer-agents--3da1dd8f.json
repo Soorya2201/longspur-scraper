@@ -1,0 +1,120 @@
+{
+ "job_id": "radical-numerics--ai-systems-engineer-agents--3da1dd8f",
+ "date_folder": "2026-12-14",
+ "key": "ashby:bd571212-07dd-41f6-a8a8-ae29cd08e83a",
+ "company": "Radical Numerics",
+ "title": "AI Systems Engineer, Agents",
+ "url": "https://jobs.ashbyhq.com/radical-numerics/bd571212-07dd-41f6-a8a8-ae29cd08e83a",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 86,
+ "priority_company": false,
+ "locations": [
+  "San Francisco"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "agents",
+  "c++",
+  "databases",
+  "debugging",
+  "docker",
+  "inference optimization",
+  "optimization",
+  "perception",
+  "python",
+  "reinforcement learning",
+  "rust"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-14T23:40:32Z",
+ "first_seen": "2026-12-14T23:56:39Z",
+ "job_description": "ABOUT US\n\n\n\nRadical Numerics http://radicalnumerics.ai is an AI research lab building general biological intelligence. Our mission is to master the code of life, and our purpose is to reduce human suffering.\n\n\n\nOur team created Evo, and started the field of generative genomics. Our work was featured on the cover of Science https://www.science.org/doi/10.1126/science.ado9336, and presented by our CEO on the main stage of TED2025 https://www.youtube.com/watch?v=EnbfoFUFm2s. Evo was used to create the first AI-generated CRISPR-Cas9, and the first AI whole genome https://www.biorxiv.org/content/10.1101/2025.09.12.675911v1 from scratch. Evo 2 https://www.nature.com/articles/s41586-026-10176-5, featured in Nature, is the largest fully open source AI project across any domain.\n\n\n\nIn October, we introduced Omnii-1, the world's most advanced multimodal genome language model, and a leap toward general biological intelligence. It unifies 28 biological modalities, spanning DNA, RNA, proteins, epigenomics, and more, in a single model trained on trillions of tokens of biological data In a world first https://x.com/exnx/status/2112580926651904379, Omnii-1 designed the first AI-generated bacteriophages to be administered to a human patient with an antibiotic-resistant infection under compassionate use. We released this news alongside seven other project areas https://www.radicalnumerics.ai/radical-advances, showing the model’s breadth of applications.\n\n\n\nThe same generative breakthroughs that enable life-saving cures also lowers the barrier to creating engineered threats and AI-generated bioweapons. We believe these forces are inseparable. Radical Numerics was founded to develop both the power to design and the responsibility to defend.\n\n\nABOUT THE ROLE\n\nAs an AI Systems Engineer, Agents at Radical Numerics, you will own agent harness engineering across training, evaluation, and deployment. You will design, build, and optimize the software that enables our models to reason, interact with tools, and carry out complex scientific workflows.\n\nOur work brings together models that learn directly from biological data with the reasoning and planning capabilities of language models. This introduces a range of new systems challenges, from enabling models to interact across modalities and computational environments to managing long-running tasks involving large biological contexts, specialized models, and scientific software.\n\nThis role is ideal for someone who enjoys building systems from first principles and working closely with researchers to understand how engineering decisions influence model capabilities. You will have substantial ownership over the design of our agent systems from their earliest stages, helping define the abstractions, interfaces, and engineering practices that future research and applications will build on.\n\n\nWHAT YOU’LL DO\n\n - Design and build agent harnesses. Own the architecture and implementation of our agent harnesses, including system prompts, model-facing interfaces, context construction, tool representations, action parsing, execution loops, and termination policies. Develop mechanisms for managing token, time, and computational budgets.\n\n - Develop tool interfaces and integrations. Build extensible interfaces that enable agents to interact with biological world models, language models, scientific software, databases, and computational resources. Define input and output specifications, permissions, error handling, and artifact management.\n\n - Build interactive execution environments. Develop isolated, reproducible environments for tool use, code execution, and interaction with scientific data. Support environment initialization, reset, state management, and parallel execution across training and evaluation workloads.\n\n - Develop context and memory systems. Implement and experiment with approaches to context construction, compression, retrieval, and persistent memory that enable agents to operate over large biological contexts and extended interactions.\n\n - Engineer reliable long-running workflows. Build systems for asynchronous execution, multi-agent coordination, durable task state, checkpointing, safe retries, and recovery from process and service failures.\n\n - Build trajectory and debugging infrastructure. Capture versioned records of models, prompts, tools, observations, actions, environment state, and intermediate artifacts. Develop visualization, replay, and debugging tools that make agent behavior understandable and reproducible.\n\n - Improve agent performance through experimentation. Run controlled experiments and ablations across models, system prompts, tool interfaces, context management strategies, and harness architectures. Analyze agent trajectories to distinguish model limitations from harness, inference, and execution failures, and use these findings to improve task completion, reliability, latency, and cost.\n\n - Connect agent training, evaluation, and deployment. Develop shared execution components across these workflows, identify discrepancies in agent behavior, and partner with inference and post-training infrastructure teams to support large-scale trajectory generation.\n\n\nWHAT WE’RE LOOKING FOR\n\n - Hands-on experience with agent harness engineering, including building or substantially extending an agent runtime, tool execution framework, or comparable system for model-driven interaction.\n\n - Practical understanding of language model behavior in agentic systems, including tool calling, context limitations, structured outputs, and common failure modes in multi-step execution.\n\n - Strong software engineering background, with experience turning experimental software into reusable systems that researchers and engineers depend on.\n\n - Experience developing model interfaces, managing context and state, or orchestrating multi-step and asynchronous execution.\n\n - Experience designing reliable stateful systems, including practical knowledge of concurrency, isolation, distributed execution, failure recovery, and the challenges of executing long-running workflows.\n\n - Proficiency in Python and the ability to debug complex systems across multiple layers of the software stack.\n\n - Experience using empirical measurements and controlled experiments to improve system behavior and performance.\n\n\nNICE TO HAVE\n\n - Experience building or substantially contributing to coding agents, autonomous research systems, or open-source agent frameworks.\n\n - Experience improving agent performance through systematic experimentation with prompts, context management, tool interfaces, or harness architectures.\n\n - Experience with large-scale inference, rollout generation, or reinforcement learning infrastructure.\n\n - Familiarity with model serving, inference optimization, caching, and context management.\n\n - Experience with sandboxing, containerization, virtualization, or distributed execution environments.\n\n - Experience developing high-performance systems in Rust or C++.\n\n - Experience working with multimodal models or scientific computing systems.\n\n\nWHY RADICAL NUMERICS\n\n - Help build the next generation of multimodal biological world models aimed at advancing scientific discovery and improving how we detect, understand, and respond to problems in global health.\n\n - Build the agent harnesses and execution systems that connect frontier biological models, language reasoning, and scientific computing, and directly influence how these models are trained, evaluated, and deployed.\n\n - Join a collaborative culture that values rigor, creativity, and cross-disciplinary partnership across AI labs, biotechs, hospital systems, and research institutes.\n\n - Competitive compensation, comprehensive benefits, and support for continual learning.\n\nRadical Numerics is committed to equal employment opportunity and does not discriminate in any employment opportunities or practices based on an individual's race, color, creed, gender (including gender identity and gender expression), religion (all aspects of religious beliefs, observance or practice, including religious dress or grooming practices), marital status, registered domestic partner status, age, national origin or ancestry (including language use restrictions and possession of a driver’s license issued under California Vehicle Code section 12801.9), natural hair, physical or mental disability, political affiliation, medical condition (including cancer or a record or history of cancer, and genetic characteristics), sex (including pregnancy, childbirth, breastfeeding or related medical condition), genetic information, sexual orientation, military and veteran status or any other consideration made unlawful by federal, state, or local laws. It also prohibits unlawful discrimination based on the perception that anyone has any of those characteristics, or is associated with a person who has or is perceived as having any of those characteristics.\n\nRadical Numerics participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/radical-numerics/bd571212-07dd-41f6-a8a8-ae29cd08e83a/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Which office location(s) are you interested in working from?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Tokyo, Japan",
+     "San Francisco, CA"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-14T23:58:02Z"
+ },
+ "output_resume": "builder/2026-12-14/resumes/radical-numerics--ai-systems-engineer-agents--3da1dd8f.docx",
+ "output_status": "builder/2026-12-14/status/radical-numerics--ai-systems-engineer-agents--3da1dd8f.json",
+ "output_answers": "builder/2026-12-14/answers/radical-numerics--ai-systems-engineer-agents--3da1dd8f.json",
+ "output_cover_letter": "builder/2026-12-14/cover_letters/radical-numerics--ai-systems-engineer-agents--3da1dd8f.docx",
+ "job_link": "https://jobs.ashbyhq.com/radical-numerics/bd571212-07dd-41f6-a8a8-ae29cd08e83a",
+ "apply_link": "https://jobs.ashbyhq.com/radical-numerics/bd571212-07dd-41f6-a8a8-ae29cd08e83a/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Which office location(s) are you interested in working from?  (options: Tokyo, Japan | San Francisco, CA)",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you now or in the future require visa sponsorship?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn"
+ ]
+}
