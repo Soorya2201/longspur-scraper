@@ -330,6 +330,18 @@
     "kind": "custom"
    },
    {
+    "label": "This position requires an Active or the eligibility to obtain  a U.S. DoW Secret Security Clearance (U.S. Citizenship Required).",
+    "required": false,
+    "type": "ValueSelect",
+    "options": [
+     "Actively hold a clearance",
+     "Previously held a clearance",
+     "Eligible to obtain",
+     "Unable to Obtain"
+    ],
+    "kind": "custom"
+   },
+   {
     "label": "Are you authorized to work in the United States?",
     "required": true,
     "type": "Boolean",
@@ -399,8 +411,8 @@
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 32,
-  "fetched_at": "2026-12-07T06:56:38Z"
+  "custom_question_count": 33,
+  "fetched_at": "2026-12-14T16:31:08Z"
  },
  "output_resume": "builder/2026-12-06/resumes/shield-ai--engineer-i-software-integration-new-grad-6214--c4edd7d7.docx",
  "output_status": "builder/2026-12-06/status/shield-ai--engineer-i-software-integration-new-grad-6214--c4edd7d7.json",
@@ -437,6 +449,7 @@
   "[ANSWER, optional] If you selected international, what location(s)?",
   "[ANSWER, required] This position may require access to information and technology that is subject to export controls, such as EAR. Are you any of the following?  (options: A United States Citizen | A lawful permanent resident of the United States (i.e. Greencard holder) | A protected individual | Other)",
   "[ANSWER, optional] If you selected \"A protected Individual\" OR \"Other\" to the above question, please explain further.",
+  "[ANSWER, optional] This position requires an Active or the eligibility to obtain  a U.S. DoW Secret Security Clearance (U.S. Citizenship Required).  (options: Actively hold a clearance | Previously held a clearance | Eligible to obtain | Unable to Obtain)",
   "[ANSWER, required] Are you authorized to work in the United States?",
   "[ANSWER, required] Will you require sponsorship for employment now or in the future?",
   "[ANSWER, optional] If yes, what type of sponsorship?",
