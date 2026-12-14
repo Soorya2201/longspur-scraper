@@ -8,6 +8,7 @@ from __future__ import annotations
 import time
 from datetime import datetime
 
+from .. import locations as loc
 from ..http import get_json
 from ..models import Job
 from ..text import html_to_text
@@ -15,22 +16,34 @@ from ..text import html_to_text
 
 def fetch(company: dict, ctx) -> list:
     jobs, seen = [], set()
-    for where in company.get("locations") or [company.get("location", "California")]:
-        for j in _fetch_location(company, ctx, where):
+    searches = [(where, None) for where in company.get("locations") or [company.get("location", "California")]]
+    if loc.new_grad_cfg(ctx.profile) and not company.get("keywords"):
+        # 🗽 new-grad roles in every other US state too (the prefilter keeps only new-grad titles there)
+        searches += [("United States", q) for q in loc.NEW_GRAD_QUERIES]
+    for where, query in searches:
+        try:
+            got = _fetch_location(company, ctx, where, query)
+        except Exception:
+            if query is None:
+                raise
+            continue                      # a failed extra 🗽 search must not lose the CA / TX roles
+        for j in got:
             if j.native_id not in seen:
                 seen.add(j.native_id)
                 jobs.append(j)
     return jobs
 
 
-def _fetch_location(company: dict, ctx, where: str) -> list:
+def _fetch_location(company: dict, ctx, where: str, query=None) -> list:
     host = company["host"]
     jobs, page = [], 1
-    while page <= int(company.get("max_pages", 40)):
+    while page <= (3 if query else int(company.get("max_pages", 40))):
         params = {"page": page, "limit": 100, "location": where, "stretch": "0",
                   "sortBy": "posted_date", "descending": "true"}
         if company.get("keywords"):  # shared multi-brand sites (Publicis -> Epsilon)
             params["keywords"] = company["keywords"]
+        if query:
+            params["keywords"] = query
         data = get_json(f"https://{host}/api/jobs", params=params)
         rows = data.get("jobs") or []
         for row in rows:

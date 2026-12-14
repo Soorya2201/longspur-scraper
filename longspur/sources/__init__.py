@@ -82,7 +82,14 @@ class Ctx:
             return True
         if loc.wanted(loc.classify(locations), self.profile):
             return True
-        return loc.us_wide(company, self.profile) and loc.is_us(locations)
+        if not loc.is_us(locations):
+            return False
+        # 🗽 a title that says new grad / early career passes anywhere in the US, at every crawler: the 🗽 rule
+        # in main.py used to see only the Greenhouse / Lever / Ashby pool, so a Workday / Eightfold / iCIMS
+        # "Software Engineer - Early Career" outside CA / TX was dropped here first (2026-12-14)
+        if loc.new_grad_cfg(self.profile) and loc.NEW_GRAD_TITLE.search(title or ""):
+            return True
+        return loc.us_wide(company, self.profile)
 
     @property
     def detail_budget(self) -> int:

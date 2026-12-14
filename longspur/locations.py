@@ -198,6 +198,11 @@ NEW_GRAD_DESC = re.compile(
     r"university grad(uate)?s?|college grad(uate)?s?|class of 20\d\d)\b", re.I)
 
 
+# 🗽 Searches run US-wide at career sites crawled only for CA / TX (jibe, Eightfold PCSX), so their new-grad roles
+# in other states are found too; the prefilter keeps only titles that say new grad / early career.
+NEW_GRAD_QUERIES = ("new grad", "early career", "university graduate", "college graduate")
+
+
 def new_grad_cfg(profile: dict) -> dict:
     cfg = (profile.get("locations", {}) or {}).get("us_new_grad") or {}
     return cfg if cfg.get("enabled") else {}

@@ -18,15 +18,25 @@ def fetch(company: dict, ctx) -> list:
     domain = company.get("domain", "microsoft.com")
     jobs_raw, start = [], 0
     wide = loc.us_wide(company["name"], ctx.profile)        # 💵 FAANG+: every US location
-    for where in (["United States"] if wide else company.get("locations", ["California"])):
+    searches = [(w, "") for w in (["United States"] if wide else company.get("locations", ["California"]))]
+    if not wide and loc.new_grad_cfg(ctx.profile):
+        # 🗽 new-grad roles in every other US state too (the prefilter keeps only new-grad titles there)
+        searches += [("United States", q) for q in loc.NEW_GRAD_QUERIES]
+    for where, query in searches:
         start = 0
         while True:
-            data = get_json(f"https://{host}/api/pcsx/search",
-                            params={"domain": domain, "query": "", "location": where, "start": start, "sort_by": "timestamp"})["data"]
+            try:
+                data = get_json(f"https://{host}/api/pcsx/search",
+                                params={"domain": domain, "query": query, "location": where, "start": start,
+                                        "sort_by": "timestamp"})["data"]
+            except Exception:
+                if not query:
+                    raise
+                break                     # a failed extra 🗽 search must not lose the CA / TX roles
             positions = data.get("positions", [])
             jobs_raw.extend(positions)
             start += len(positions)
-            if not positions or start >= data.get("count", 0) or start >= 5000:
+            if not positions or start >= data.get("count", 0) or start >= (300 if query else 5000):
                 break
             time.sleep(0.4)  # this host rate-limits bursts hard
 

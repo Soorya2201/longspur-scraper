@@ -75,3 +75,14 @@ def test_new_grad_rule_keeps_us_roles_outside_california(profile):
 ])
 def test_los_angeles_area(locs, la):
     assert L.is_la(locs) == la
+
+
+def test_new_grad_titles_pass_the_crawl_prefilter_anywhere_in_the_us(ctx):
+    """🗽 A new-grad / early-career title outside CA / TX must reach the 🗽 rule at every crawler (Workday,
+    Eightfold, iCIMS ...), not only Greenhouse / Lever / Ashby (2026-12-14)."""
+    for title, locs in (("Software Engineer Asc - Early Career", ["King of Prussia, PA"]),
+                        ("Software Engineer - New Grad", ["New York, New York"]),
+                        ("Software Engineer, University Grad 2027", ["Seattle, WA"])):
+        assert ctx.prefilter(title, locs, "Some Company"), title
+    assert not ctx.prefilter("Software Engineer", ["Seattle, WA"], "Some Company")          # no new-grad wording
+    assert not ctx.prefilter("Software Engineer - New Grad", ["London, UK"], "Some Company")  # outside the US
