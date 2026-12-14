@@ -1,5 +1,5 @@
 {
- "data_changed_at": 1797270352.0957112,
+ "data_changed_at": 1797270881.6705499,
  "jobs": {
   "amazon:10406284": {
    "auth": null,
@@ -5912,7 +5912,7 @@
   "amazon:10628296": {
    "auth": null,
    "bucket": "masters",
-   "closed_at": 1797270352.0957112,
+   "closed_at": 1797270881.6705499,
    "company": "Amazon",
    "first_seen": 1797267545.5132208,
    "loc_tier": "us_pay",
@@ -12631,7 +12631,7 @@
   "apple:200692268": {
    "auth": null,
    "bucket": "no_yoe",
-   "closed_at": 1797270352.0957112,
+   "closed_at": 1797270881.6705499,
    "company": "Apple",
    "first_seen": 1794264647.3003786,
    "loc_tier": "ca",
@@ -62492,7 +62492,7 @@
   "ashby:93b2ed3a-36ba-4084-bc15-245c9d80ef81": {
    "auth": null,
    "bucket": "no_yoe",
-   "closed_at": null,
+   "closed_at": 1797270881.6705499,
    "company": "True Talent Solutions Partners",
    "first_seen": 1796842544.8534858,
    "loc_tier": "bay",
@@ -62517,7 +62517,7 @@
    "salary": "$120K \u2013 $190K",
    "score": 71,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "Member of Technical Staff",
    "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/93b2ed3a-36ba-4084-bc15-245c9d80ef81",
    "via_simplify": false,
@@ -110719,7 +110719,7 @@
   "greenhouse:4683873006": {
    "auth": null,
    "bucket": "no_yoe",
-   "closed_at": 1797270352.0957112,
+   "closed_at": 1797270881.6705499,
    "company": "NewsBreak",
    "first_seen": 1791530552.5177994,
    "loc_tier": "bay",
@@ -121649,7 +121649,7 @@
   "greenhouse:5312170007": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1797270881.6705499,
    "company": "Esri",
    "first_seen": 1796254179.11352,
    "loc_tier": "ca",
@@ -121680,7 +121680,7 @@
    "salary": "",
    "score": 76,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "C++ Software Developer I - Raster Analysis",
    "url": "https://www.esri.com/careers/5312170007?gh_jid=5312170007",
    "via_simplify": false,
@@ -127217,7 +127217,7 @@
    "posted_at": 1795121960.0,
    "priority": false,
    "salary": "",
-   "score": 70,
+   "score": 71,
    "sponsorship": "",
    "status": "open",
    "title": "Software Engineer, Runtimes",
@@ -129643,7 +129643,7 @@
   "greenhouse:6284031004": {
    "auth": null,
    "bucket": "intern",
-   "closed_at": 1797270352.0957112,
+   "closed_at": 1797270881.6705499,
    "company": "Mercury",
    "first_seen": 1796770358.6302729,
    "loc_tier": "bay",
@@ -156114,7 +156114,7 @@
    "first_seen": 1797036838.8988543,
    "loc_tier": "us_pay",
    "locations": [
-    "Tysons, Virginia"
+    "Tysons, VA"
    ],
    "masters": false,
    "matched_skills": [
@@ -156131,15 +156131,15 @@
     "kotlin",
     "swift"
    ],
-   "origin": "sweep:greenhouse:alarmcom",
+   "origin": "Simplify New-Grad feed",
    "phd": false,
-   "posted_at": 1797021816.0,
+   "posted_at": 1797021816,
    "priority": false,
    "salary": "",
    "score": 70,
    "sponsorship": "Other",
    "status": "open",
-   "title": "Software Engineer",
+   "title": "Software Engineer 1 \u2013 Android",
    "url": "https://job-boards.greenhouse.io/alarmcom/jobs/8958980002",
    "via_simplify": true,
    "warnings": [],
@@ -162940,7 +162940,7 @@
   "icims:54886": {
    "auth": null,
    "bucket": "intern",
-   "closed_at": 1797270352.0957112,
+   "closed_at": 1797270881.6705499,
    "company": "Lennox International",
    "first_seen": 1795536109.2487228,
    "loc_tier": "tx",
@@ -187492,7 +187492,7 @@
   "oracle:796036": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": 1797270352.0957112,
+   "closed_at": 1797270881.6705499,
    "company": "Albertsons",
    "first_seen": 1795870140.1541536,
    "loc_tier": "tx",
@@ -195986,6 +195986,37 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "oracle:803483": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Albertsons",
+   "first_seen": 1797270881.6705499,
+   "loc_tier": "tx",
+   "locations": [
+    "Houston, TX, United States"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "frontend"
+   ],
+   "missing_skills": [],
+   "origin": "Albertsons",
+   "phd": false,
+   "posted_at": 1797206400.0,
+   "priority": false,
+   "salary": "",
+   "score": 29,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Front End Entry Level",
+   "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/803483",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "oracle:85560": {
    "auth": null,
    "bucket": "masters",
@@ -197996,7 +198027,7 @@
     "Oracle is not in a position now, nor in the future, to offer US immigration sponsorship for this role which includes, but is not limited to, support of H-1B, TN, O-1, green card or F-1 e.g. OPT, CPT, "
    ],
    "bucket": "intern",
-   "closed_at": 1797270352.0957112,
+   "closed_at": 1797270881.6705499,
    "company": "Oracle",
    "first_seen": 1795231766.2917504,
    "loc_tier": "us_pay",
@@ -198248,7 +198279,7 @@
   "simplify:20da7626-fb21-4296-9403-2ab3cd9b0492": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1797270881.6705499,
    "company": "Tesla",
    "first_seen": 1797036838.8988543,
    "loc_tier": "us_grad",
@@ -198265,7 +198296,7 @@
    "salary": "",
    "score": 48,
    "sponsorship": "Other",
-   "status": "open",
+   "status": "closed",
    "title": "Data Analyst - Production Control - Powerwall",
    "url": "https://www.tesla.com/careers/search/job/292493",
    "via_simplify": true,
@@ -223387,7 +223418,7 @@
   "workday:bcbst:R": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1797270881.6705499,
    "company": "BCBST",
    "first_seen": 1796313993.9102845,
    "loc_tier": "remote_us",
@@ -223404,7 +223435,7 @@
    "salary": "",
    "score": 48,
    "sponsorship": "Other",
-   "status": "open",
+   "status": "closed",
    "title": "Associate Data Engineer 1",
    "url": "https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187",
    "via_simplify": true,
@@ -255392,7 +255423,7 @@
     "\u2022 Active Top-Secret/SCI clearance with Poly"
    ],
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1797270881.6705499,
    "company": "Trinzic",
    "first_seen": 1795838143.0721378,
    "loc_tier": "us_grad",
@@ -255415,7 +255446,7 @@
    "salary": "",
    "score": 85,
    "sponsorship": "Other",
-   "status": "open",
+   "status": "closed",
    "title": "Junior Data Engineer",
    "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Chantilly-Virginia/Data-Engineer--JR_R2128783",
    "via_simplify": true,
