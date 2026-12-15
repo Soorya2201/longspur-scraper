@@ -1,0 +1,126 @@
+{
+ "job_id": "aevius-labs--research-scientist--10750854",
+ "date_folder": "2026-12-09",
+ "key": "ashby:0ed02e0e-b32a-4439-812a-d42ae2c4f88f",
+ "company": "Aevius Labs",
+ "title": "Research Scientist",
+ "url": "https://jobs.ashbyhq.com/aevius/0ed02e0e-b32a-4439-812a-d42ae2c4f88f",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "San Francisco Bay Area",
+  "New York City",
+  "Boston"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "evaluation",
+  "fine-tuning",
+  "llm",
+  "machine learning",
+  "python",
+  "pytorch",
+  "rest apis",
+  "statistics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "$210K – $350K • Offers Equity • Multiple Ranges",
+ "posted_at": "2026-12-10T00:11:39Z",
+ "first_seen": "2026-12-15T07:29:25Z",
+ "job_description": "ABOUT AEVIUS\n\nAevius is making medicine computable. We build multimodal foundation models that learn from each patient's whole history over time, from records and labs to notes and imaging. We believe learning from the whole patient, not fragments of a record, will change how medicine understands disease, develops new treatments, and cares for patients.\n\nOur team brings together physician-scientists, machine learning researchers, engineers, and commercial leaders from Harvard, MIT, Stanford, and industry, with a track record of building biomedical foundation models and publishing in leading scientific and AI venues. We recently raised a $22 million seed round led by Insight Partners.\n\n\nABOUT THE ROLE\n\nWe’re hiring a Research Scientist at Senior or Staff level to find where our foundation models can make the biggest difference, and then develop the new models, fine-tunes, and post-training methods to deliver it. You'll decide how we measure each model, find new ways to use them, and help decide which data we learn from next.\n\nYou'll work closely with the rest of our research team, our ML and platform engineers, and the customers and partners whose questions shape the work.\n\nWe're looking for an experienced ML researcher on biomedical data who can shape a research direction, carry it out hands-on, and wants their work used as well as published. We will set scope and level based on demonstrated experience and impact.\n\n\nWHAT YOU'LL DO\n\n - Benchmark the models: Design the benchmarks that show what each model version improves, from clinical prediction to the analyses AI agents run with our models.\n\n - Find new use cases: Find the new kinds of questions our models could open up in research, care, and business, and test the most promising with customers and partners.\n\n - Build new models: Develop new models, fine-tunes, and post-training methods that open up new use cases.\n\n - Shape our data: Help decide which data we train and evaluate on, judged by the questions it lets us answer.\n\n - Publish: Write papers, technical reports, and posts that share what we learn.\n\n\nWHAT WE'RE LOOKING FOR\n\n - Research experience: A PhD in machine learning, computer science, statistics, computational biology, biomedical informatics, or a related field, or equivalent research experience in industry.\n\n - Foundation models on biomedical data: Strong grounding in best practices for training and evaluating large models, and hands-on experience adapting them to biomedical data, especially longitudinal records, claims, or multimodal data.\n\n - A record of impact: First-author work at leading ML or biomedical venues, and models or results that clinicians, researchers, or industry teams have put to use.\n\n - Research judgment: Experience choosing which questions, and which data, are worth the investment, and taking research from question to result.\n\n - Hands-on engineering: Strong Python and PyTorch, and experience running training and evaluation at scale.\n\n\nNICE TO HAVES\n\n - Healthcare data (EHR, claims, OMOP, or clinical notes) and clinical vocabularies.\n\n - Survival or time-to-event modelling, causal inference, or real-world evidence.\n\n - Designing benchmarks or shared evaluation tasks for biomedical models.\n\n - Evaluating or curating large health datasets.\n\n - LLMs or AI agents, in research or applied to clinical data.\n\n\nWHY JOIN US\n\n - Health benefits for full-time employees.\n\n - This is a remote role. We prioritize candidates in the San Francisco Bay Area, New York, or Boston and may consider exceptional candidates elsewhere.\n\n - Your work directly shapes the product and the company.\n\n - Work that helps make the information collected across a patient's life something medicine can keep learning from.\n\nTo apply: Please submit your application through this posting.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/aevius/0ed02e0e-b32a-4439-812a-d42ae2c4f88f/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Briefly describe a biomedical ML research direction you led. What question did you choose, how did you test it, and what was your contribution? Please share a relevant paper or project link if available.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require Aevius to sponsor a work visa or employment authorization in the country where you would work?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No",
+     "Not sure"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you based in, or open to relocating to, the San Francisco Bay Area, New York City, or Boston?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes, I'm based in one of these locations",
+     "Open to relocating",
+     "No"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-15T07:30:29Z"
+ },
+ "output_resume": "builder/2026-12-09/resumes/aevius-labs--research-scientist--10750854.docx",
+ "output_status": "builder/2026-12-09/status/aevius-labs--research-scientist--10750854.json",
+ "output_answers": "builder/2026-12-09/answers/aevius-labs--research-scientist--10750854.json",
+ "output_cover_letter": "builder/2026-12-09/cover_letters/aevius-labs--research-scientist--10750854.docx",
+ "job_link": "https://jobs.ashbyhq.com/aevius/0ed02e0e-b32a-4439-812a-d42ae2c4f88f",
+ "apply_link": "https://jobs.ashbyhq.com/aevius/0ed02e0e-b32a-4439-812a-d42ae2c4f88f/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Briefly describe a biomedical ML research direction you led. What question did you choose, how did you test it, and what was your contribution? Please share a relevant paper or project link if available.",
+  "[ANSWER, required] Will you now or in the future require Aevius to sponsor a work visa or employment authorization in the country where you would work?  (options: Yes | No | Not sure)",
+  "[ANSWER, required] Are you based in, or open to relocating to, the San Francisco Bay Area, New York City, or Boston?  (options: Yes, I'm based in one of these locations | Open to relocating | No)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location"
+ ]
+}

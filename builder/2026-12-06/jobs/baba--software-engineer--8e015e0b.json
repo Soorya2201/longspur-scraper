@@ -60,7 +60,7 @@
    },
    {
     "label": "LinkedIn Profile",
-    "required": true,
+    "required": false,
     "type": "Url",
     "options": [],
     "kind": "profile"
@@ -89,7 +89,7 @@
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 1,
-  "fetched_at": "2026-12-08T02:56:38Z"
+  "fetched_at": "2026-12-15T07:30:30Z"
  },
  "output_resume": "builder/2026-12-06/resumes/baba--software-engineer--8e015e0b.docx",
  "output_status": "builder/2026-12-06/status/baba--software-engineer--8e015e0b.json",
@@ -106,7 +106,7 @@
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
   "[PROFILE, optional] Phone",
-  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, optional] LinkedIn Profile",
   "[PROFILE, required] Location",
   "[PROFILE, required] Resume or CV"
  ]
