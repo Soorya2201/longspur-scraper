@@ -1,41 +1,132 @@
 [
  {
-  "company": "Radical Health",
-  "title": "Software Engineer",
-  "url": "https://jobs.ashbyhq.com/radical-health/b45a4041-309a-4086-ad51-ecba054f2d9c/application?embed=true",
+  "company": "Mistral AI",
+  "title": "AI Scientist, Safety",
+  "url": "https://jobs.ashbyhq.com/mistral.ai/f20d30c4-28bd-445c-bd43-b9ddb65cbb24",
   "locations": [
-   "SF"
+   "Palo Alto",
+   "San Francisco",
+   "Paris",
+   "New York",
+   "Montreal",
+   "London",
+   "Paris, Ile-de-France"
   ],
   "loc_tier": "bay",
-  "bucket": "grad",
-  "score": 84,
+  "bucket": "no_yoe",
+  "score": 69,
   "matched_skills": [
+   "agents",
+   "evaluation",
+   "fine-tuning",
    "full stack",
    "python",
-   "react",
-   "typescript"
+   "pytorch",
+   "security"
   ],
   "missing_skills": [],
   "yoe_min": null,
   "yoe_preferred": null,
   "yoe_snippet": "",
   "masters": false,
-  "phd": true,
+  "phd": false,
+  "warnings": [
+   "senior-leaning wording"
+  ],
+  "auth": null,
+  "via_simplify": false,
+  "sponsorship": "",
+  "salary": "",
+  "posted_at": 1796810032.372,
+  "first_seen": 1797344393.2350907,
+  "status": "open",
+  "closed_at": null,
+  "origin": "Mistral AI",
+  "priority": true,
+  "key": "ashby:f20d30c4-28bd-445c-bd43-b9ddb65cbb24"
+ },
+ {
+  "company": "Clera",
+  "title": "Member of Technical Staff, Computer Vision",
+  "url": "https://jobs.ashbyhq.com/Clera/8aa2fe47-86a5-4c58-bfa0-23740583bf86",
+  "locations": [
+   "San Francisco",
+   "San Francisco, California"
+  ],
+  "loc_tier": "bay",
+  "bucket": "no_yoe",
+  "score": 80,
+  "matched_skills": [
+   "computer vision",
+   "cuda",
+   "data pipelines",
+   "debugging",
+   "gpu",
+   "optimization",
+   "python",
+   "pytorch",
+   "robotics"
+  ],
+  "missing_skills": [
+   "tensorrt"
+  ],
+  "yoe_min": null,
+  "yoe_preferred": null,
+  "yoe_snippet": "",
+  "masters": false,
+  "phd": false,
   "warnings": [],
   "auth": [
    "mention",
    "mentions sponsorship / citizenship",
-   "- \u2708\ufe0f Visa and relocation support (O-1/H-1B)"
+   "Visa sponsorship and relocation support are available."
   ],
-  "via_simplify": true,
-  "sponsorship": "Other",
-  "salary": "",
-  "posted_at": 1797292800,
-  "first_seen": 1797339413.1732254,
+  "via_simplify": false,
+  "sponsorship": "",
+  "salary": "$130K \u2013 $250K",
+  "posted_at": 1797343434.344,
+  "first_seen": 1797344393.2350907,
   "status": "open",
   "closed_at": null,
-  "origin": "Simplify New-Grad feed",
+  "origin": "sweep:ashby:clera",
   "priority": false,
-  "key": "ashby:b45a4041-309a-4086-ad51-ecba054f2d9c"
+  "key": "ashby:8aa2fe47-86a5-4c58-bfa0-23740583bf86"
+ },
+ {
+  "company": "StoneX Group",
+  "title": "Associate, Applied AI & Data Analytics",
+  "url": "https://careers-stonex.icims.com/jobs/18188/job",
+  "locations": [
+   "Birmingham, AL, US"
+  ],
+  "loc_tier": "us_grad",
+  "bucket": "masters",
+  "score": 84,
+  "matched_skills": [
+   "agents",
+   "llm",
+   "python",
+   "rest apis",
+   "sql",
+   "statistics"
+  ],
+  "missing_skills": [],
+  "yoe_min": 1.0,
+  "yoe_preferred": null,
+  "yoe_snippet": "\u2022 1\u20134 years of relevant experience in analytics, quantitative, data, or technical",
+  "masters": true,
+  "phd": false,
+  "warnings": [],
+  "auth": null,
+  "via_simplify": false,
+  "sponsorship": "",
+  "salary": "",
+  "posted_at": 1734271971.195,
+  "first_seen": 1797344393.2350907,
+  "status": "open",
+  "closed_at": null,
+  "origin": "StoneX Group",
+  "priority": false,
+  "key": "icims:18188"
  }
 ]
