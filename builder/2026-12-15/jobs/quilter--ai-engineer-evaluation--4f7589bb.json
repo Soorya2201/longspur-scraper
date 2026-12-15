@@ -1,0 +1,130 @@
+{
+ "job_id": "quilter--ai-engineer-evaluation--4f7589bb",
+ "date_folder": "2026-12-15",
+ "key": "ashby:2b86fe2e-f018-419f-b8a6-320cbc53ecfb",
+ "company": "Quilter",
+ "title": "AI Engineer, Evaluation",
+ "url": "https://jobs.ashbyhq.com/quilter/2b86fe2e-f018-419f-b8a6-320cbc53ecfb",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 78,
+ "priority_company": false,
+ "locations": [
+  "Los Angeles, California",
+  "Remote - US"
+ ],
+ "location_tier": "ca",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "agents",
+  "compilers",
+  "evaluation",
+  "llm",
+  "machine learning",
+  "python",
+  "statistics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$180K – $200K • Offers Equity",
+ "posted_at": "2026-12-15T19:28:35Z",
+ "first_seen": "2026-12-15T19:58:41Z",
+ "job_description": "ABOUT QUILTER\n\n\n\nAt Quilter, we are helping electrical engineers save time and accomplish more by automating the tedious and time-consuming task of designing printed circuit boards (PCBs). Our small team is composed of experts in electrical engineering, electromagnetic simulation, ML/AI, and high-performance computing (HPC). We are inventing and leveraging novel techniques to solve the decades-old problem of automating circuit board design where today hundreds of billions of dollars are spent. We have raised $25 million in Series B funding from some of the very best and are charging full-speed toward our goal.\n\nNo matter where we come from, we're united by a common vision for the future and a core set of values we think will get us there:\n\n 1. Curiosity\n\n 2. Conviction\n\n 3. Rigor\n    \n    \n\nThe science and engineering of evaluating agentic systems are still emerging, and they are critical to building AI that works.\n\nOur team owns the benchmarks and A/B testing models for our PCB compiler, a system of LLM agents that designs real circuit boards. We also own the pipelines that collect the data and run evaluations reliably at a reasonable cost. Starting from real usage (user prompts and interactions, model traces, customer and expert feedback), you’ll turn what we learn into evaluations that steer the whole system: agent design, tool use, prompts and model choice.\n\nYou’ll work with AI researchers, infrastructure engineers, and our physics and electrical engineering experts to turn evaluation results into better boards for customers. We value rigor and move fast.\n\n\n\n\nYOU WILL\n\n - Build advanced statistical models to test hypotheses, explain results in detail, and guide automated decisions on what ships.\n\n - Build physics-based evaluations with our physics team, turning signal integrity, electromagnetic and manufacturability checks into metrics the compiler can be judged on.\n\n - Build pipelines that capture user prompts, UI interactions and model traces, and turn these weak signals into evaluation data.\n\n - Collect and structure feedback from in-house experts and customers, and use it to build benchmarks and calibrate automated graders.\n\n - Build LLM-as-judge and rubric-based graders, and check them against deterministic verifiers and expert labels.\n\n - Diagnose failures by tracing the internal logic of the multi-agent system, and turn results into concrete fixes, weighing quality against runtime and cost.\n\n\nREQUIREMENTS\n\n - Strong Python and production software engineering.\n\n - Hands-on experience evaluating LLM or agentic systems, including benchmark curation and synthetic data.\n\n - Solid statistics and experiment design: statistical modeling and testing, power analysis, sampling, automated decisions\n\n - Familiarity with evaluation methods and their trade-offs: deterministic metrics, LLM-as-a-judge, pairwise grading, human labeling and judge calibration.\n\n - Strong analytical skills: you dig into traces and failure cases and use data to explain why quality moved.\n\n - No prior PCB experience required; we’ll teach you the domain.\n\n\nPREFERRED\n\n - Advanced statistical modeling and testing (frequentist or Bayesian methods).\n\n - Product telemetry or learning from implicit feedback.\n\n - A background in physics or electrical engineering.\n\n - Exposure to EDA tools.\n\n\n\nPlease note: We are an equal opportunity employer. At this time, we are focused on hiring primarily within the US, with occasional exception to accommodate exceptional talent.\n\n\n\n\nWHAT WE OFFER:\n\n - Interesting and challenging work\n\n - Competitive salary and equity benefits\n\n - Health, dental, and vision insurance\n\n - Regular team events and offsites (~4x / year)\n\n - Unlimited paid time off\n\n - Paid parental leave \n\nWant to learn more about Quilter, our vision, and our investors? Visit our About http://quilter.ai/about page and visit our Blog https://quilter.ai/blog.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/quilter/2b86fe2e-f018-419f-b8a6-320cbc53ecfb/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why do you want to work at Quilter?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn profile (optional)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "X / Twitter handle (optional)",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require employment visa sponsorship to work in the United States or Canada?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-15T19:59:54Z"
+ },
+ "output_resume": "builder/2026-12-15/resumes/quilter--ai-engineer-evaluation--4f7589bb.docx",
+ "output_status": "builder/2026-12-15/status/quilter--ai-engineer-evaluation--4f7589bb.json",
+ "output_answers": "builder/2026-12-15/answers/quilter--ai-engineer-evaluation--4f7589bb.json",
+ "output_cover_letter": "builder/2026-12-15/cover_letters/quilter--ai-engineer-evaluation--4f7589bb.docx",
+ "job_link": "https://jobs.ashbyhq.com/quilter/2b86fe2e-f018-419f-b8a6-320cbc53ecfb",
+ "apply_link": "https://jobs.ashbyhq.com/quilter/2b86fe2e-f018-419f-b8a6-320cbc53ecfb/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Why do you want to work at Quilter?",
+  "[ANSWER, optional] X / Twitter handle (optional)",
+  "[ANSWER, required] Will you now or in the future require employment visa sponsorship to work in the United States or Canada?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location",
+  "[PROFILE, optional] LinkedIn profile (optional)"
+ ]
+}

@@ -7,7 +7,7 @@
  "url": "https://jobs.ashbyhq.com/specter/2ebe32a2-8917-41cb-ae90-956cbb6efe34",
  "job_status": "open",
  "section": "no_yoe",
- "match_score": 80,
+ "match_score": 78,
  "priority_company": false,
  "locations": [
   "San Francisco",
@@ -18,29 +18,27 @@
  "yoe_evidence": "",
  "masters_mentioned": false,
  "resume_skills_matched": [
-  "agents",
   "backend",
   "databases",
   "docker",
-  "frontend",
   "full stack",
   "javascript",
-  "kafka",
   "kubernetes",
   "node.js",
-  "optimization",
-  "perception"
+  "perception",
+  "python",
+  "react",
+  "rest apis",
+  "robotics"
  ],
  "jd_skills_missing_from_resume": [
   "graphql"
  ],
- "warnings": [
-  "senior-leaning wording"
- ],
+ "warnings": [],
  "salary": "",
  "posted_at": "2026-01-13T18:23:01Z",
  "first_seen": "2026-12-11T14:32:34Z",
- "job_description": "Company Background\nSpecter's mission is to help automate the physical world.\n\nToday, we build video sensors with state-of-the-art AI agents that answer any question, anywhere in their environments. Our systems can automatically detect and reason about any physical activity captured on camera, from security incidents (e.g. perimeter intrusion, theft, LPR), to safety monitoring (e.g. PPE detection, injured people), to operational efficiency (e.g. material tracking, congestion monitoring). We offer both long range wireless (1km range) and wired sensor variants to suit any deployment.\n\nOur co-founders Xerxes and Philip are passionate about empowering our partners in the fast approaching world of physical AI and robotics. We are a small, fast growing team who hail from Anduril, Tesla, Uber, and the U.S. Special Forces.\n\n\n﻿﻿The Role﻿\nSpecter is hiring a full stack engineer to build and scale the applications that bring our sensing and perception platform to life. You'll be responsible for developing intuitive, high-performance interfaces and APIs that connect users to a world of real-time physical intelligence, spanning video, sensor data, and alerts across our distributed infrastructure. This role bridges Specter's cloud infrastructure and customer-facing experiences, owning the reliability, performance, and usability of the software surfaces that define how operators interact with the physical world.\n\n\nResponsibilities:\n\n - Design and implement scalable full-stack web applications that visualize live sensor and video data.\n\n - Build high-performance APIs and data models in PostgreSQL, ensuring low-latency reads and writes for time-series and event data.\n\n - Develop rich, reactive dashboards and control interfaces using React, TypeScript, and TanStack Query/Router/Table.\n\n - Integrate real-time updates from WebSockets, Kafka streams, or REST APIs into intuitive front-end components.\n\n - Collaborate cross-functionally to optimize performance across the edge–cloud pipeline.\n\n - Implement secure authentication, role-based access control, and enterprise-grade user management.\n\n - Own end-to-end feature development (from schema design to front-end polish) in mission-critical applications.\n\n\n\nQualifications:\n\n - Deep experience with React, TypeScript, and modern web app patterns (hooks, context, component-driven design).\n\n - Strong backend experience with Node.js or Python, and relational database design in PostgreSQL.\n\n - Expertise in TanStack (Query, Router, Table) for state management, data synchronization, and UI responsiveness.\n\n - Familiarity with WebSockets, GraphQL, or real-time event delivery systems.\n\n - Experience building and deploying applications in Docker or Kubernetes environments.\n\n - Solid understanding of data modeling, caching, and API performance optimization.\n\n - Experience visualizing spatial, temporal, or operational data (e.g., with Mapbox, Recharts, D3).\n\n - Interest in physical AI, IoT, or large-scale distributed sensing systems.",
+ "job_description": "TURN PHYSICAL AI CAPABILITY INTO A PRODUCT PEOPLE CAN USE\n\nA system can understand something about the physical world and still leave its user unsure what to do. At Specter, you'll build the software that makes new capabilities understandable, responsive, and useful.\n\nYou'll make those choices across Specter's software platform, carrying a feature through its data model, API, and interface. Working with backend, systems, and AI engineers gives you access to the reasoning behind the capabilities you bring into the product. This role suits an engineer who wants to decide how a feature should work and stay responsible for how people experience it.\n\n\nWHY SPECTER\n\nSpecter is building physical AI. Wireless coverage, models that can answer open-ended questions, and compute at the edge are converging. We believe that opens the door to a new industrial revolution. We're starting with long-range wireless sensors and a software platform, designed together. That puts hardware, models, and software in the same engineering problem, with decisions in each shaping what the whole system can do.\n\nOur mission is to win the robotics race and automate the physical world. We will do this by first understanding the physical world with perception, and then manipulating it with actuation. We believe the company that understands the physical world at scale will be the company best positioned to automate it.\n\n\nYOUR CHARTER\n\n - Turn loosely defined problems into complete features across schemas, APIs, and interfaces. Make behavior clear under real-time updates and partial failure.\n\n - Measure and improve responsiveness through data modeling, caching, state management, and performance work.\n\n - Build permissions, tests, and safe releases into each feature. Use feedback to revisit the product decision as well as the code.\n\n\nWHAT YOU'LL BRING\n\n - Deep React and TypeScript experience, including hooks, context, and component-driven design.\n\n - Strong Node.js or Python, PostgreSQL data modeling, caching, and API performance skills.\n\n - Expertise in TanStack Query, Router, and Table, plus real-time delivery through WebSockets, GraphQL, or similar systems.\n\n - Experience deploying applications with Docker or Kubernetes and visualizing spatial, temporal, or operational data.\n\n - Interest in physical AI, connected hardware, or distributed sensing, and the judgment to carry a feature through release.\n\nYou will work across schema design, API behavior, permissions, and the finished interface.\n\n\nPAY\n\nThe base salary range for this role is $100,000 to $240,000, depending on level and experience. Equity is offered in addition to base salary and is not included in this range.",
  "application": {
   "status": "ok",
   "source": "ashby",

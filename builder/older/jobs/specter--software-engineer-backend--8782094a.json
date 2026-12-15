@@ -7,7 +7,7 @@
  "url": "https://jobs.ashbyhq.com/specter/e4046807-31e3-4974-82d0-50971972b2ed",
  "job_status": "open",
  "section": "no_yoe",
- "match_score": 81,
+ "match_score": 82,
  "priority_company": false,
  "locations": [
   "San Francisco",
@@ -18,29 +18,25 @@
  "yoe_evidence": "",
  "masters_mentioned": false,
  "resume_skills_matched": [
-  "agents",
   "aws",
   "backend",
-  "ci/cd",
-  "computer vision",
-  "data pipelines",
   "databases",
   "distributed systems",
   "docker",
-  "full stack",
   "javascript",
-  "kafka"
+  "kubernetes",
+  "networking",
+  "node.js",
+  "optimization",
+  "perception",
+  "python"
  ],
- "jd_skills_missing_from_resume": [
-  "terraform"
- ],
- "warnings": [
-  "senior-leaning wording"
- ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
  "salary": "",
  "posted_at": "2025-10-03T06:53:52Z",
  "first_seen": "2026-12-11T14:32:34Z",
- "job_description": "Company Background\nSpecter's mission is to help automate the physical world.\n\nToday, we build video sensors with state-of-the-art AI agents that answer any question, anywhere in their environments. Our systems can automatically detect and reason about any physical activity captured on camera, from security incidents (e.g. perimeter intrusion, theft, LPR), to safety monitoring (e.g. PPE detection, injured people), to operational efficiency (e.g. material tracking, congestion monitoring). We offer both long range wireless (1km range) and wired sensor variants to suit any deployment.\n\nOur co-founders Xerxes and Philip are passionate about empowering our partners in the fast approaching world of physical AI and robotics. We are a small, fast growing team who hail from Anduril, Tesla, Uber, and the U.S. Special Forces.\n\n\n﻿﻿The Role﻿\nSpecter is hiring a backend engineer to design and scale the distributed systems that power our cloud-based perception platform. You'll build the services, data pipelines, and infrastructure that ingest, process, and serve real-time video, sensor, and computer vision data at scale. This role sits at the foundation of Specter's product stack—owning the reliability, performance, and scalability of the backend systems that everything else is built on.\n\n\n\nResponsibilities:\n\n - Architect and implement scalable backend services and data pipelines for high-throughput, real-time streams of video, sensor, and detection data.\n\n - Design and optimize distributed storage and compute systems for low-latency data access and high availability.\n\n - Develop and maintain infrastructure-as-code using Terraform to manage cloud resources in AWS.\n\n - Build and operate Kubernetes-based deployments with a focus on reliability, observability, and efficient resource utilization.\n\n - Design relational and time-series data models in PostgreSQL, optimizing for ingestion throughput and query performance.\n\n - Develop event-driven architectures using Kafka, SQS, or similar messaging systems.\n\n - Collaborate with perception and full-stack teams to define API contracts and data flow designs across real-time and analytical workloads.\n\n - Own the reliability of core backend systems, including on-call, incident response, and capacity planning.\n   \n   \n   \n\nQualifications:\n\n - Strong experience designing and operating distributed systems in production.\n\n - Deep proficiency in Python, Go, or Node.js with a solid foundation in systems-level thinking.\n\n - Extensive experience with AWS (EC2, ECS/EKS, S3, RDS, SQS, Lambda, VPC networking).\n\n - Hands-on experience with Terraform or equivalent infrastructure-as-code tools.\n\n - Strong PostgreSQL skills—schema design, query optimization, and migration strategies.\n\n - Experience with containerized deployments (Docker, Kubernetes) and CI/CD automation.\n\n - Familiarity with event-driven and streaming architectures (Kafka, Kinesis, or equivalent).\n\n - Solid understanding of networking, security, and identity management in cloud environments.\n\n - Interest in physical AI, IoT, or large-scale distributed sensing systems.",
+ "job_description": "BUILD THE SYSTEMS THAT MAKE PHYSICAL AI USABLE AT SCALE\n\nSpecter's ambition starts with understanding the physical world. That takes more than a capable model. The data has to arrive, the system has to recover, and another engineer has to be able to build on what you ship.\n\nYou'll design the services and data infrastructure behind our software platform, from ingestion and storage to the APIs other engineers build on. The scope runs from architecture through production operation. You get to make a design choice, see where it holds up under load, and improve it with the people whose work depends on it.\n\n\nWHY SPECTER\n\nSpecter is building physical AI. Wireless coverage, models that can answer open-ended questions, and compute at the edge are converging. We believe that opens the door to a new industrial revolution. We're starting with long-range wireless sensors and a software platform, designed together. That puts hardware, models, and software in the same engineering problem, with decisions in each shaping what the whole system can do.\n\nOur mission is to win the robotics race and automate the physical world. We will do this by first understanding the physical world with perception, and then manipulating it with actuation. We believe the company that understands the physical world at scale will be the company best positioned to automate it.\n\n\nYOUR CHARTER\n\n - Design ingestion pipelines and backend services that preserve sensor data through failure. Make recovery and replay part of the design.\n\n - Choose data models and API boundaries that make the platform useful to other engineers. Carry schema changes and migrations through safely.\n\n - Operate what you build. Instrument performance, automate infrastructure, plan capacity, and take part in incident response and on-call.\n\n\nWHAT YOU'LL BRING\n\n - Experience designing and operating distributed systems in production, with strong Python, Go, or Node.js skills.\n\n - Depth in PostgreSQL, data modeling, query optimization, and safe migrations, plus experience with streaming or event-driven systems.\n\n - Hands-on AWS, infrastructure as code, containers, Kubernetes, and automated delivery.\n\n - Sound judgment about networking, security, and identity, and the ability to make infrastructure useful to the engineers who depend on it.\n\n - Interest in physical AI, connected hardware, or distributed sensing.\n\n\nPAY\n\nThe base salary range for this role is $100,000 to $250,000, depending on level and experience. Equity is offered in addition to base salary and is not included in this range.",
  "application": {
   "status": "ok",
   "source": "ashby",

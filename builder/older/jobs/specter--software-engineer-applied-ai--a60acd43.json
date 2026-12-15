@@ -7,7 +7,7 @@
  "url": "https://jobs.ashbyhq.com/specter/4129379f-8d85-4929-affd-1e5fd604b0a9",
  "job_status": "open",
  "section": "no_yoe",
- "match_score": 82,
+ "match_score": 81,
  "priority_company": false,
  "locations": [
   "San Francisco",
@@ -18,18 +18,18 @@
  "yoe_evidence": "",
  "masters_mentioned": false,
  "resume_skills_matched": [
+  "agents",
+  "algorithms",
   "ci/cd",
-  "computer vision",
-  "data pipelines",
   "docker",
   "evaluation",
   "gpu",
-  "inference optimization",
   "kafka",
   "kubernetes",
   "machine learning",
   "onnx",
-  "optimization"
+  "optimization",
+  "perception"
  ],
  "jd_skills_missing_from_resume": [
   "tensorrt"
@@ -38,7 +38,7 @@
  "salary": "",
  "posted_at": "2026-08-28T18:32:24Z",
  "first_seen": "2026-12-11T14:32:34Z",
- "job_description": "COMPANY BACKGROUND:\n\nSpecter is creating a software-defined \"control plane\" for the physical world. We are starting with providing ubiquitous perception over physical assets.\n\nTo do so, we are creating a connected hardware-software ecosystem on top of multi-modal wireless mesh sensing technology. This allows us to drive down the cost and time of deploying sensors by 10x. Our platform will ultimately become the perception engine for a company's physical footprint, enabling real-time perimeter visibility and autonomous operations management.\n\nOur co-founders Xerxes https://www.linkedin.com/in/xerxes-libsch/ and Philip https://www.linkedin.com/in/philip-clark-883a41126/ are passionate about empowering our partners in the fast approaching world of physical AI and robotics. We are a small, fast growing team who hail from Anduril, Tesla, Uber, and the U.S. Special Forces.\n\n\n\n\nTHE ROLE\n\nSpecter is hiring an applied AI software engineer to own the path from model to product. You'll take detection, tracking, and vision-language models from research prototypes to reliable production systems running across a distributed fleet of edge devices and cloud inference services, then close the loop by measuring how those models actually perform in the field and feeding that signal back into the next iteration. This role sits between our research team and our product surfaces, owning the evaluation infrastructure, data pipelines, and deployment mechanics that determine whether a model improvement becomes a customer-visible improvement.\n\n\n\nRESPONSIBILITIES:\n\n - Productionize models from the research team, spanning containerization, inference optimization, and deployment to edge devices and cloud GPU infrastructure.\n\n - Build and own offline and online evaluation systems that measure model quality against production traffic, not just benchmark datasets.\n\n - Design data feedback loops that surface failure cases, route them to labeling, and turn them into training and evaluation sets.\n\n - Define and instrument the metrics that matter for perception quality in deployment (false positives per camera per day, identity switch rate, latency budgets, drift over time).\n\n - Ship product features that depend on new model capabilities, working end to end from inference service to API to the behavior a customer sees.\n\n - Run experiments and staged rollouts across the fleet, including shadow deployments and A/B comparisons between model versions.\n\n - Manage inference cost and performance tradeoffs across hardware targets, from constrained edge compute to serverless GPU providers.\n\n - Collaborate with research and platform to make model iteration a routine deployment rather than a bespoke project.\n\n\n\nQUALIFICATIONS:\n\n - Experience taking ML models from research code to production systems that real users depend on.\n\n - Strong Python skills, with working knowledge of PyTorch and modern inference runtimes (ONNX, TensorRT, or similar).\n\n - Track record building evaluation pipelines and defining metrics for model performance in deployment, including handling distribution shift and unlabeled production data.\n\n - Experience with data pipelines and annotation workflows for computer vision or other perception domains.\n\n - Comfort with infrastructure: Docker, Kubernetes, cloud GPU services, and CI/CD for model artifacts.\n\n - Familiarity with computer vision (object detection, multi-object tracking, re-identification) or vision-language models.\n\n - Experience with streaming or event-driven data systems (Kafka, Redpanda, or equivalent).\n\n - Product instinct — you can reason about which model improvements will actually change what a customer experiences.\n\n - Interest in physical AI, IoT, or large-scale distributed sensing systems.",
+ "job_description": "MAKE THE BETTER MODEL BECOME A BETTER PRODUCT\n\nMost companies in this space ship a new product for every use case. We build one system: the same models and the same representation of a site, whatever the customer needs from it. That makes every model improvement a product improvement, if it survives the path from research code to the system people use. You'd own that path.\n\nYou'll prototype the features and algorithms that turn new model capabilities into product, then ship them with research, infrastructure and product partners. Your work continues after release: you'll maintain the harnesses that find failures, separate model errors from system problems, and feed what you learn back into the next model. When a work order says a job was done, our system should be able to say whether it happened. You'd make that answer trustworthy.\n\n\nWHY SPECTER\n\nRobots, AI agents and autonomous systems are starting to share the same physical spaces, and each one sees only what is in front of it. Frontier models keep getting smarter, but they can't watch a site, because a working facility produces far more video than any network can carry to the cloud. Something on the ground has to understand that video in real time and turn it into structure that people, agents and machines can all use. We build that layer: long-range wireless sensors and on-device video models, designed together.\n\nThat layer has to exist no matter whose robots win, and it gets more valuable as frontier models improve.\n\n\nYOUR CHARTER\n\n - Take models into production through building features and algorithms around them, containerization, runtime optimization, and edge or cloud deployment. Manage quality, latency, and inference-cost tradeoffs.\n\n - Build offline and online evaluation, production metrics, and failure-data feedback into labeling and training. Test behavior beyond benchmark datasets.\n\n - Ship capabilities with product and platform partners, from inference services through APIs and user-visible behavior. Run staged experiments and model comparisons and make iteration repeatable.\n\n\nWHAT YOU'LL BRING\n\n - Experience taking ML models from research into production systems and staying responsible for their measured behavior.\n\n - Familiarity with detection, multi-object tracking, re-identification, or vision-language models, and judgment about which improvements matter to the product.\n\n - Strong Python, working PyTorch knowledge, and inference runtimes such as ONNX or TensorRT.\n\n - Experience building evaluation pipelines for production, including distribution shift and unlabeled data, plus perception-data and annotation workflows.\n\n - Comfort with Docker, Kubernetes, cloud GPU services, model CI/CD, and streaming systems such as Kafka or Redpanda.\n\nInterest in physical AI, connected hardware, or distributed sensing.\n\n\nPAY\n\nThe base salary range for this role is $110,000 to $305,000, depending on level and experience. Equity is offered in addition to base salary and is not included in this range.",
  "application": {
   "status": "ok",
   "source": "ashby",

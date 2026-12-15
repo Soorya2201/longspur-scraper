@@ -7,7 +7,7 @@
  "url": "https://jobs.ashbyhq.com/specter/fe26a690-7934-46f4-bce2-8d8c5495a0dc",
  "job_status": "open",
  "section": "no_yoe",
- "match_score": 84,
+ "match_score": 82,
  "priority_company": false,
  "locations": [
   "San Francisco",
@@ -18,27 +18,24 @@
  "yoe_evidence": "",
  "masters_mentioned": false,
  "resume_skills_matched": [
-  "agents",
-  "algorithms",
   "c++",
   "embedded",
   "evaluation",
-  "full stack",
   "gpu",
   "linux",
   "machine learning",
   "networking",
   "perception",
-  "rest apis"
+  "robotics",
+  "rust",
+  "systems programming"
  ],
  "jd_skills_missing_from_resume": [],
- "warnings": [
-  "senior-leaning wording"
- ],
+ "warnings": [],
  "salary": "",
  "posted_at": "2025-10-03T06:54:03Z",
  "first_seen": "2026-12-11T14:32:34Z",
- "job_description": "Company Background\nSpecter's mission is to help automate the physical world.\n\nToday, we build video sensors with state-of-the-art AI agents that answer any question, anywhere in their environments. Our systems can automatically detect and reason about any physical activity captured on camera, from security incidents (e.g. perimeter intrusion, theft, LPR), to safety monitoring (e.g. PPE detection, injured people), to operational efficiency (e.g. material tracking, congestion monitoring). We offer both long range wireless (1km range) and wired sensor variants to suit any deployment.\n\nOur co-founders Xerxes and Philip are passionate about empowering our partners in the fast approaching world of physical AI and robotics. We are a small, fast growing team who hail from Anduril, Tesla, Uber, and the U.S. Special Forces.\n\n\n﻿﻿The Role﻿\nSpecter is hiring a Software Systems Engineer to build the real-time device software at the heart of our platform — spanning sensor integration, video pipelines, low-latency networking, and the infrastructure that ties it all together. This role owns the full stack from hardware interface to cloud edge, working closely with ML, perception, and platform teams to ship the performant, reliable systems that power autonomous monitoring across our customers' physical environments.\n\n\nResponsibilities:\n\n - Design and build low-latency networking infrastructure connecting embedded devices and cloud systems — protocol design, congestion handling, and tuning for throughput and reliability across a distributed sensor network\n\n - Build resource-efficient pipelines to ingest and egress multimodal sensor data and telemetry, handling packetization, buffering, and backpressure across constrained device environments\n\n - Own low-latency command and control infrastructure across a distributed sensor network, with a focus on fault tolerance, deterministic timing, and graceful degradation\n\n - Integrate and fuse multimodal data streams from cameras, IMUs, and other sensors — working across driver boundaries, synchronization, and calibration to produce reliable inputs for downstream algorithms\n\n - Build and optimize video and image processing pipelines end-to-end: capture, hardware-accelerated encode/decode, streaming, and storage\n\n - Contribute to tracking and state estimation algorithms, bridging raw sensor data and meaningful system outputs in close collaboration with ML and perception teams\n\n - Build and maintain CI pipelines, test harnesses, and reliability tooling — the simulators and replay systems that let the team move fast without breaking things in the field\n\n - Instrument, profile and benchmark system performance — CPU/GPU utilization, memory pressure, network throughput and latency — and drive systematic improvements\n   \n\nQualifications:\n\n - Broad systems experience across the areas below, with demonstrable depth in at least one — whether that's networking, video/sensor pipelines, or low-level Linux systems work\n\n - Production Rust (preferred) or C++ in low-latency, embedded, or systems contexts — with real ownership of performance, reliability, and resource constraints\n\n - Deep networking knowledge (UDP, TCP, QUIC) beyond the API level — packet loss, flow control, retransmission, and tuning for real-world conditions; strong Linux systems fundamentals including IPC, scheduling, and memory management\n\n - Hands-on hardware integration experience — cameras, IMUs, or other sensors — including driver interfaces, kernel boundaries, and video pipelines (capture, encode/decode, streaming via V4L2, GStreamer, FFmpeg, or similar)\n\n - Proficiency with concurrency and parallel programming — lock-free structures, async runtimes, thread management — with a track record of shipping correct, performant,  concurrent code\n\n - Comfortable owning CI infrastructure, test harnesses, benchmarking pipelines, and observability tooling alongside feature work\n   \n\nNice to Have\n\n - Experience working alongside real-time, multimodal ML data ingestion systems — understanding the data quality, latency, and throughput requirements that make or break model performance\n\n - Hands-on experience with modern video codec implementations (H.264, H.265, AV1) across hardware platforms — encoder tuning, rate control, and platform-specific acceleration (V4L2, NVENC, etc.)\n\n - Robotics, perception, or state estimation background — familiarity with sensor fusion, localization, tracking algorithms\n\n - Experience writing Rust and Nix",
+ "job_description": "MAKE THE WHOLE DEVICE DO WHAT ITS COMPONENTS CAN'T DO ALONE\n\nA capable model is limited by the data that reaches it. A camera, radio, and processor have to work together under tight timing, memory, and power constraints. At Specter, you can change that behavior in the software between them.\n\nAt Specter, you'll work on the software between sensing hardware and our platform, alongside engineers building the devices and models. A better data path or runtime decision can change what the complete system can do. Bring depth in networking, media, or systems programming and use it across those boundaries, with measurements that tell you whether your design worked.\n\n\nWHY SPECTER\n\nSpecter is building physical AI. Wireless coverage, models that can answer open-ended questions, and compute at the edge are converging. We believe that opens the door to a new industrial revolution. We're starting with long-range wireless sensors and a software platform, designed together. That puts hardware, models, and software in the same engineering problem, with decisions in each shaping what the whole system can do.\n\nOur mission is to win the robotics race and automate the physical world. We will do this by first understanding the physical world with perception, and then manipulating it with actuation. We believe the company that understands the physical world at scale will be the company best positioned to automate it.\n\n\nYOUR CHARTER\n\n - Build runtime components and data paths with deliberate behavior under backpressure, packet loss, and resource pressure.\n\n - Trace bottlenecks across CPU, GPU, memory, storage, and network use. Measure the effect of your changes on throughput, latency, and recovery.\n\n - Define interfaces with embedded and ML engineers. Build replay tools, tests, and observability that let the team investigate failures and change the system safely.\n\n\nWHAT YOU'LL BRING\n\n - Broad systems experience with depth in networking, video or sensor pipelines, or low-level Linux systems work.\n\n - Production Rust, preferred, or C++, with ownership of performance and reliability and experience shipping correct concurrent code.\n\n - Deep UDP, TCP, and QUIC knowledge, including loss, flow control, retransmission, and tuning; strong Linux IPC, scheduling, and memory-management fundamentals.\n\n - Hands-on sensor integration across driver and kernel boundaries, plus video capture, encode/decode, and streaming with tools such as V4L2, GStreamer, or FFmpeg.\n\n - Experience owning CI, test harnesses, benchmarks, and observability alongside feature development.\n\nMultimodal ML ingestion, video codecs and hardware acceleration, robotics or state estimation, and Nix experience are useful.\n\n\nPAY\n\nThe base salary range for this role is $100,000 to $290,000, depending on level and experience. Equity is offered in addition to base salary and is not included in this range.",
  "application": {
   "status": "ok",
   "source": "ashby",

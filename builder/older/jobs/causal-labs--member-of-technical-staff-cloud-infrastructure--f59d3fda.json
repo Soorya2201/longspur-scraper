@@ -1,0 +1,139 @@
+{
+ "job_id": "causal-labs--member-of-technical-staff-cloud-infrastructure--f59d3fda",
+ "date_folder": "older",
+ "key": "ashby:0e4b6384-5170-4bd9-a86e-bcf200795de5",
+ "company": "Causal Labs",
+ "title": "Member of Technical Staff — Cloud Infrastructure",
+ "url": "https://jobs.ashbyhq.com/causal/0e4b6384-5170-4bd9-a86e-bcf200795de5",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California",
+  "Singapore"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "azure",
+  "ci/cd",
+  "distributed training",
+  "docker",
+  "gcp",
+  "git",
+  "gpu",
+  "kubernetes",
+  "linux",
+  "machine learning"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-10-01T07:07:09Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "Our mission is general causal intelligence; AI that is capable of (1) predicting the future and (2) identifying the actions to alter it.\n\n \n\nTo achieve this breakthrough, we are building a Large Physics foundation Model (LPM) because physical systems, unlike text or images, are governed by verifiable cause and effect. We believe that scaling on physics will enable an understanding of causality required to predict and control physical systems, starting with weather.\n\n \n\nOur founding team has built and deployed AI against the physical world in robotics, drug discovery, and particle physics at institutions like DeepMind, Waymo, Cruise, Insitro, Nabla Bio, and CERN.\n\n \n\nWe look for infrastructure engineers who are excited to tackle unsolved problems. Training and serving these models takes large amounts of GPU compute across many clouds, and every part of our work (research, training, inference, customer deployments) moves only as fast as the infrastructure underneath it. Your mission is to design, build and operate that foundation: a secure, scalable, pluggable cloud platform that works across hyperscalers and GPU neo clouds, so researchers and engineers can train and ship models without thinking about where they run.\n\n\n\n\nRESPONSIBILITIES\n\n - Design and build our multi-cloud foundation across hyperscalers (e.g. GCP, OCI) and GPU neo clouds: accounts and projects, networking and cross-cloud interconnects, storage, IAM, secrets and encryption\n\n - Stand up, scale and operate GPU clusters on Kubernetes, including GPU scheduling, autoscaling, upgrades, node health and burn-in, so large training runs and inference jobs get capacity quickly and reliably\n\n - Make the infrastructure pluggable: one consistent, codified setup so adding a new cloud or GPU provider takes days, not months\n\n - Own infrastructure-as-code (Terraform, GitOps), CI/CD, and build and test infrastructure so research and product code ship quickly and safely\n\n - Build the base monitoring, alerting and on-call for our infrastructure and customer-facing services, so we catch failures before users do\n\n - Own security and compliance on the cloud side: least-privilege access, audit logs, data residency, and groundwork for SOC 2 and customer security reviews\n\n - Own compute cost: track and cut spend across clouds, keep GPUs busy, and use the right mix of on-demand, reserved and spot capacity\n\n - Partner closely with ML platform, data and research engineers to find what slows down training and serving, then remove it\n\nWhat we’re looking for\nWe value a relentless approach to problem-solving, rapid execution, and the ability to learn quickly in unfamiliar domains.\n\n - Strong systems background: Linux, networking, containers and orchestration (e.g. Docker, Kubernetes)\n\n - Deep experience with infrastructure-as-code (e.g. Terraform, Pulumi) and GitOps (e.g. Argo CD, Flux)\n\n - Hands-on experience running production infrastructure on at least one major cloud (GCP, AWS, OCI or Azure), with best practices for security and observability\n\n - Experience operating GPU workloads at scale: drivers, scheduling, cluster health, and keeping expensive capacity well used\n\n - Experience building CI/CD and developer tooling (e.g. GitHub Actions, Buildkite, Bazel, Nix)\n\n - Track record of measurably improving reliability, cost or engineering velocity\n\n - AI-native: uses coding agents daily to move faster\n\n - Owns deliverables end to end, from requirements through production and on-call\n\nNice to have\n\n - Experience running workloads across multiple clouds, especially GPU neo clouds (e.g. CoreWeave, Lambda, Crusoe, Nebius)\n\n - High-performance networking for distributed training (InfiniBand, RDMA, NCCL tuning)\n\n - Experience supporting ML training and inference infrastructure (e.g. Flyte, Ray, Triton, KServe)\n\n - Large-scale data movement across clouds, with attention to egress cost and throughput\n\n - Security and compliance work (SOC 2, data residency, customer security reviews)\n\n - Building internal infrastructure for agentic development, such as sandboxes and tool access for coding agents",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/causal/0e4b6384-5170-4bd9-a86e-bcf200795de5/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "This role is in-person only. Are you open to working in-person 5 days a week?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Publications (e.g. Google Scholar) URL",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is something particularly impressive that you've built?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What accomplishment are you most proud of? Why?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why Causal Labs?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-11T14:35:38Z"
+ },
+ "output_resume": "builder/older/resumes/causal-labs--member-of-technical-staff-cloud-infrastructure--f59d3fda.docx",
+ "output_status": "builder/older/status/causal-labs--member-of-technical-staff-cloud-infrastructure--f59d3fda.json",
+ "output_answers": "builder/older/answers/causal-labs--member-of-technical-staff-cloud-infrastructure--f59d3fda.json",
+ "output_cover_letter": "builder/older/cover_letters/causal-labs--member-of-technical-staff-cloud-infrastructure--f59d3fda.docx",
+ "job_link": "https://jobs.ashbyhq.com/causal/0e4b6384-5170-4bd9-a86e-bcf200795de5",
+ "apply_link": "https://jobs.ashbyhq.com/causal/0e4b6384-5170-4bd9-a86e-bcf200795de5/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] This role is in-person only. Are you open to working in-person 5 days a week?",
+  "[ANSWER, optional] Publications (e.g. Google Scholar) URL",
+  "[ANSWER, required] What is something particularly impressive that you've built?",
+  "[ANSWER, optional] What accomplishment are you most proud of? Why?",
+  "[ANSWER, optional] Why Causal Labs?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn URL"
+ ]
+}
