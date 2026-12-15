@@ -1,0 +1,120 @@
+{
+ "job_id": "genesis--deployment-platform-engineer--277edc98",
+ "date_folder": "2026-12-15",
+ "key": "ashby:b0852329-0862-4a02-85d1-e1806282b246",
+ "company": "Genesis",
+ "title": "Deployment Platform Engineer",
+ "url": "https://jobs.ashbyhq.com/genesis/b0852329-0862-4a02-85d1-e1806282b246",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 80,
+ "priority_company": false,
+ "locations": [
+  "San Carlos, CA",
+  "San Carlos , California "
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "backend",
+  "c++",
+  "ci/cd",
+  "debugging",
+  "distributed systems",
+  "full stack",
+  "linux",
+  "networking",
+  "python",
+  "rest apis",
+  "robotics",
+  "rust"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-12-15T17:29:44Z",
+ "first_seen": "2026-12-15T18:04:50Z",
+ "job_description": "ABOUT GENESIS\n\nWe are a full-stack general-purpose robot company, born across San Francisco and Paris and bound by a single mission: to make general-purpose robots a reality, unlocking infinite physical labor for the world and freeing people for creativity, exploration, and the pursuits they love for their own sake.\n\nWe are French and American by birth and global by nature. We are backed by partners who share our vision, including Eclipse, Khosla Ventures, Bpifrance, and HSG, alongside Eric Schmidt, Xavier Niel, Daniela Rus, and Vladlen Koltun. Our people work across the Bay Area and Europe, building the engine that will teach robots to do real work in the real world. We recently unveiled Eno, our wheeled, dexterous robot powered by our GENE foundation model, and we are starting to put it to work with real customers.\n\n\n\n\nWHAT YOU'LL DO\n\n - Design and build the cloud backend that powers robot deployments: services, APIs, operator workflows and customer environments.\n\n - Own the deployment related infrastructure across robot provisioning, configuration management, software updates, system monitoring, logging, and remote diagnostics.\n\n - Develop APIs, backend services, and integration that connect robot systems, AI models, operator workflows, and customer environments.\n\n - Build tools that accelerate deployment engineering, including system setup, testing, performance evaluation, debugging, and troubleshooting.\n\n - Work closely with deployment, robotics, research, and infrastructure teams to identify recurring operational challenges and turn one-off solutions into reusable platform capabilities.\n\n - Establish reliable software architecture and engineering practices that allow the platform to scale from early customer pilots to production deployments across multiple sites.\n\n\nWHAT YOU'LL BRING\n\n - Strong software engineering background with experience building production systems, backend services, developer tools, or infrastructure platforms.\n\n - Deep proficiency in statically-typed, high-performance languages such as Rust, C++ or Go. Experience with modern Python (structured concurrency, type hints) is a plus.\n\n - Experience working in Linux environments, API design, distributed systems, device identity management, authorization protocols.\n\n - Track record of building reliable systems that interact with real-world hardware, services, or operational workflows.\n\n - Strong debugging skills across software layers, with the ability to investigate complex failures spanning applications, infrastructure, networking, and hardware interfaces.\n\n - Ability to design pragmatic, reusable solutions while balancing immediate deployment needs with long-term platform scalability.\n\n - Comfort operating in a fast-moving environment, working across teams, and taking ownership from system design through production operation.\n\n - Bonus: Experience with robotics, ROS/ROS 2, fleet management, remote operations, observability, or CI/CD.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/genesis/b0852329-0862-4a02-85d1-e1806282b246/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Personal website or GitHub",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why do you want to work at  Genesis?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your most significant accomplishments?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-15T18:06:14Z"
+ },
+ "output_resume": "builder/2026-12-15/resumes/genesis--deployment-platform-engineer--277edc98.docx",
+ "output_status": "builder/2026-12-15/status/genesis--deployment-platform-engineer--277edc98.json",
+ "output_answers": "builder/2026-12-15/answers/genesis--deployment-platform-engineer--277edc98.json",
+ "output_cover_letter": "builder/2026-12-15/cover_letters/genesis--deployment-platform-engineer--277edc98.docx",
+ "job_link": "https://jobs.ashbyhq.com/genesis/b0852329-0862-4a02-85d1-e1806282b246",
+ "apply_link": "https://jobs.ashbyhq.com/genesis/b0852329-0862-4a02-85d1-e1806282b246/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Why do you want to work at  Genesis?",
+  "[ANSWER, required] What are your most significant accomplishments?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Personal website or GitHub",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Resume"
+ ]
+}
