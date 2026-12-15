@@ -86,8 +86,6 @@
      "Seattle Office",
      "Raleigh Office",
      "Washington DC Office",
-     "Remote US",
-     "Remote Canada",
      "London Office",
      "Amsterdam Office"
     ],
@@ -169,14 +167,7 @@
     "kind": "custom"
    },
    {
-    "label": "Working from the office at least 3 days per week is a requirement for this role. Will you be able to work from the Plaid office associated with this role at least 3 days per week, with or without a reasonable accommodation?",
-    "required": true,
-    "type": "Boolean",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "Preferred Location",
+    "label": "Preferred Location(s)",
     "required": true,
     "type": "MultiValueSelect",
     "options": [
@@ -185,17 +176,22 @@
      "Seattle Office",
      "Raleigh Office",
      "Washington DC Office",
-     "Remote US",
-     "Remote Canada",
      "London Office",
      "Amsterdam Office"
     ],
+    "kind": "custom"
+   },
+   {
+    "label": "Working from the office 5 days per week is a requirement for this role. Will you be able to work from the Plaid office associated with this role at least 5 days per week, with or without a reasonable accommodation?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
     "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 10,
-  "fetched_at": "2026-12-08T00:56:30Z"
+  "fetched_at": "2026-12-15T02:55:03Z"
  },
  "output_resume": "builder/2026-12-07/resumes/plaid--software-engineer-security-engineering--6224276a.docx",
  "output_status": "builder/2026-12-07/status/plaid--software-engineer-security-engineering--6224276a.json",
@@ -209,15 +205,15 @@
  "cover_letter_reason": "mid company (135 open roles on its careers board)",
  "application_questions": [
   "[ANSWER, optional] Education History",
-  "[ANSWER, optional] Preferred Work Location  (options: San Francisco HQ | New York City Office | Seattle Office | Raleigh Office | Washington DC Office | Remote US | Remote Canada | London Office | Amsterdam Office)",
+  "[ANSWER, optional] Preferred Work Location  (options: San Francisco HQ | New York City Office | Seattle Office | Raleigh Office | Washington DC Office | London Office | Amsterdam Office)",
   "[ANSWER, required] Current/Last Company",
   "[ANSWER, optional] Other URL",
   "[ANSWER, required] Have you ever been previously employed by Plaid, Quovo or Cognito?",
   "[ANSWER, required] Will you now or in the future require Plaid to provide immigration-related support or sponsorship in order to employ you?",
   "[ANSWER, required] Why are you interested in working at Plaid? Select all that apply.  (options: Plaid's Mission | Passion for Fintech Industry | Plaid's Products & Technical Innovation | Ability to Use and Build AI Products | Company Culture)",
   "[ANSWER, required] Based on your current impression, how would you rate Plaid’s position in AI compared to other tech companies?  (options: 1 - Slightly below average | 2 - About average | 3 - Above average | 4 - Among the leaders in the industry | N/A - Not enough information on Plaid's AI work to say)",
-  "[ANSWER, required] Working from the office at least 3 days per week is a requirement for this role. Will you be able to work from the Plaid office associated with this role at least 3 days per week, with or without a reasonable accommodation?",
-  "[ANSWER, required] Preferred Location  (options: San Francisco HQ | New York City Office | Seattle Office | Raleigh Office | Washington DC Office | Remote US | Remote Canada | London Office | Amsterdam Office)",
+  "[ANSWER, required] Preferred Location(s)  (options: San Francisco HQ | New York City Office | Seattle Office | Raleigh Office | Washington DC Office | London Office | Amsterdam Office)",
+  "[ANSWER, optional] Working from the office 5 days per week is a requirement for this role. Will you be able to work from the Plaid office associated with this role at least 5 days per week, with or without a reasonable accommodation?",
   "[PROFILE, required] Resume",
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
