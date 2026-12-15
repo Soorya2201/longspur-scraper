@@ -1,0 +1,139 @@
+{
+ "job_id": "datologyai--software-engineer-data-infrastructure-distributed---48e535de",
+ "date_folder": "2026-12-15",
+ "key": "ashby:7a64144a-c612-4af8-bdf8-cdfff03240cc",
+ "company": "DatologyAI",
+ "title": "Software Engineer, Data Infrastructure & Distributed Systems",
+ "url": "https://jobs.ashbyhq.com/DatologyAI/7a64144a-c612-4af8-bdf8-cdfff03240cc",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "priority_company": false,
+ "locations": [
+  "San Mateo HQ",
+  "San Mateo, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "distributed systems",
+  "fine-tuning",
+  "gpu",
+  "machine learning",
+  "rest apis",
+  "spark",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-12-15T21:13:24Z",
+ "first_seen": "2026-12-15T21:55:14Z",
+ "job_description": "ABOUT THE COMPANY\n\nModels are what they eat. But a large portion of training compute is wasted training on data that are already learned, irrelevant, or even harmful, leading to worse models that cost more to train and deploy.\n\n\n\nAt DatologyAI, we’ve built a state of the art data curation suite to automatically curate and optimize petabytes of data to create the best possible training data for your models. Training on curated data can dramatically reduce training time and cost (7-40x faster training depending on the use case), dramatically increase model performance as if you had trained on >10x more raw data without increasing the cost of training, and allow smaller models with fewer than half the parameters to outperform larger models despite using far less compute at inference time, substantially reducing the cost of deployment. For more details, check out our recent research on synthetic data scaling (BeyondWeb https://www.datologyai.com/blog/beyondweb) and pretraining with domain-specific data (The Finetuner’s Fallacy https://www.datologyai.com/blog/finetuners-fallacy).\n\n\n\nWe raised a total of $57.5M in two rounds, a Seed and Series A. Our investors include Felicis Ventures, Radical Ventures, Amplify Partners, Microsoft, Amazon, and AI visionaries like Geoff Hinton, Yann LeCun, Jeff Dean, and many others who deeply understand the importance and difficulty of identifying and optimizing the best possible training data for models. Our team has pioneered this frontier research area and has the deep expertise on both data research and data engineering necessary to solve this incredibly challenging problem and make data curation easy for anyone who wants to train their own model on their own data.\n\n\n\nThis role is based in San Mateo, CA. We are in office 4 days a week. \n\n\n\n\nABOUT THE ROLE\n\nBuild the distributed execution engines and data systems at the heart of our curation platform, rather than simply building pipelines on top of existing infrastructure. Your work will make petabyte-scale processing reliable, efficient and easy to use, both for customers and our research teams.\n\n\n\n\nWHAT YOU'LL WORK ON\n\n - Design scalable ingestion and registration for heterogeneous datasets without bespoke adapters.\n\n - Build fault-tolerant execution, retries, checkpointing and restart mechanisms for long-running pipelines.\n\n - Develop reusable data operators and mechanisms for incremental computation, intermediate asset reuse and efficient recomputation.\n\n - Design data management systems for metadata, lineage, versioning, reproducibility and lifecycle management at scale.\n\n - Improve throughput, resource utilization and cost across distributed CPU and GPU workloads.\n\n - Build validation and observability for intermediate and final datasets.\n\n - Design stable APIs and abstractions that let product and research engineers build on shared infrastructure.\n   \n   \n\n\nABOUT YOU\n\n - Demonstrated software engineering experience and technical depth relevant to the role. We are hiring across multiple seniority levels.\n\n - Experience building production distributed systems or large-scale data processing infrastructure.\n\n - Strong programming skills and understanding of concurrency, partitioning, consistency and fault tolerance.\n\n - Experience with object storage, columnar formats or distributed execution frameworks.\n\n - Ability to measure performance, diagnose bottlenecks and design reliable interfaces.\n\n - You take ownership of complex problems end to end, exercise strong engineering judgment, and drive projects from initial design through production delivery.\n\n - You actively embrace AI-assisted software development and continuously look for opportunities to automate repetitive engineering work.\n   \n   \n\n\nNICE TO HAVE\n\n - Ray, Spark, Arrow, Parquet or comparable technologies; experience building distributed execution engines, query engines or storage systems.\n\n - Workflow orchestration, distributed schedulers or ML data loaders.\n\n - Petabyte-scale datasets or multi-tenant data platforms.\n\n\n\n\nCOMPENSATION\n\nAt DatologyAI, we are dedicated to rewarding talent with competitive salary and meaningful equity. The salary for this position ranges from $180,000 to $300,000.\n\n - Starting pay is based on job-related skills, experience, qualifications, and interview performance.\n\n\n\n\nBENEFITS\n\n - 100% covered health benefits (medical, vision, and dental).\n\n - 401(k) plan with a generous 4% company match.\n\n - Unlimited PTO policy\n\n - Paid Parental Leave of 12 weeks, plus 6 months of WFH flexibility.\n\n - Annual $2,000 wellness stipend.\n\n - Annual $1,000 learning and development stipend.\n\n - Daily lunches and snacks are provided in our office!\n\n - Relocation assistance for employees moving to the Bay Area.\n\n\n\n\n\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/DatologyAI/7a64144a-c612-4af8-bdf8-cdfff03240cc/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What part of DatologyAI's work are you most excited to contribute to, and why?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "[Optional] What's something you've built or done that you're proud of?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "[Optional] Is there anything else you'd like to add in support of your application?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-15T21:56:18Z"
+ },
+ "output_resume": "builder/2026-12-15/resumes/datologyai--software-engineer-data-infrastructure-distributed---48e535de.docx",
+ "output_status": "builder/2026-12-15/status/datologyai--software-engineer-data-infrastructure-distributed---48e535de.json",
+ "output_answers": "builder/2026-12-15/answers/datologyai--software-engineer-data-infrastructure-distributed---48e535de.json",
+ "output_cover_letter": "builder/2026-12-15/cover_letters/datologyai--software-engineer-data-infrastructure-distributed---48e535de.docx",
+ "job_link": "https://jobs.ashbyhq.com/DatologyAI/7a64144a-c612-4af8-bdf8-cdfff03240cc",
+ "apply_link": "https://jobs.ashbyhq.com/DatologyAI/7a64144a-c612-4af8-bdf8-cdfff03240cc/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, required] How did you hear about us?",
+  "[ANSWER, required] What part of DatologyAI's work are you most excited to contribute to, and why?",
+  "[ANSWER, optional] [Optional] What's something you've built or done that you're proud of?",
+  "[ANSWER, optional] [Optional] Is there anything else you'd like to add in support of your application?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location"
+ ]
+}

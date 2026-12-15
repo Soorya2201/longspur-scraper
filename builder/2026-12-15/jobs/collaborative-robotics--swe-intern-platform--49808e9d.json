@@ -1,0 +1,196 @@
+{
+ "job_id": "collaborative-robotics--swe-intern-platform--49808e9d",
+ "date_folder": "2026-12-15",
+ "key": "ashby:e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a",
+ "company": "Collaborative Robotics",
+ "title": "SWE Intern, Platform",
+ "url": "https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 68,
+ "priority_company": false,
+ "locations": [
+  "Santa Clara",
+  "Santa Clara, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c++",
+  "ci/cd",
+  "debugging",
+  "docker",
+  "embedded",
+  "git",
+  "linux",
+  "python",
+  "react",
+  "robotics",
+  "rust",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-15T21:47:36Z",
+ "first_seen": "2026-12-15T21:55:14Z",
+ "job_description": "The Software Platform team at Collaborative Robotics builds the systems that take software from a developer’s pull request to a robot operating at a customer site. We maintain the Linux systems and services that run on each robot and build the pipelines that package software, run automated tests, and deploy updates across the fleet. Our release process combines repeatable tests in simulation with testing on physical robots so engineers can catch regressions early and verify how a release behaves on hardware.\n\n\n\nIn this role, you’ll work alongside platform engineers on projects that connect simulation, robot hardware, and release tooling. You might turn a cart-handling failure into a repeatable simulation test, add that test to a GitHub Actions pipeline so engineers get feedback on each pull request, or improve the logs that help developers reproduce a failed run. You could also build an on-robot check that verifies each computer is running the expected software version and its services have started successfully after an update.\n\n\n\nJoin us to reimagine the future of human-robot interaction.\n\n\n\nCollaborative Robotics is a team of innovators and builders redefining the future of human-robot interaction. We are working to realize a world where robots are a trusted extension of your surroundings. They work, adapt, and react around you — not the other way around.\n\n\n\nThis role is located at our Santa Clara, CA headquarters.\n\nThis is a full-time, 3-month (12-week) internship for Summer 2027, with a start date in May or June.\n\n\n\n\nKEY RESPONSIBILITIES\n\n - Build and improve the pipelines that compile, test, package, and deploy software across the robot fleet.\n\n - Develop simulation tests for workflows and integrate them into continuous integration (CI) so engineers can catch regressions before deployment.\n\n - Validate releases on physical robots and use logs and test results to reproduce failures and verify fixes.\n\n - Improve the Linux tools and services that start robot software, check hardware readiness, and report whether an update succeeded.\n\n\n\n\nMINIMUM QUALIFICATIONS\n\n - Currently pursuing a bachelor’s or master’s degree in computer science, computer engineering, robotics, or a related field.\n\n - Able to write and debug software in Python, C++, Rust, or a similar language, and comfortable working with Git and the Linux command line.\n\n - Experience building and testing a software project through coursework, research, an internship, open source, or independent work.\n\n - Highly motivated teammate with excellent oral and written communication skills.\n\n - Enjoy working in a fast paced, collaborative and dynamic start-up environment as part of a small team.\n\n - Able to work full-time (around 40 hours/week) onsite in Santa Clara, CA for the duration of the internship.\n\n - Must have and maintain US work authorization.\n\n\n\n\nPREFERRED QUALIFICATIONS\n\n - Experience with GitHub Actions or another CI system, build tooling, or release automation.\n\n - Exposure to robotics software or testing through ROS 2, simulation, or hands-on work with robot hardware.\n\n - Familiarity with Docker, Linux services, or software deployment on embedded computers.\n\n - Experience using logs, metrics, or traces to diagnose a failure and writing a test that catches it if it happens again.\n   \n   \n\nThe non-exempt hourly range for this intern position is $20-$25/hr. Our ranges are determined by role and experience level. The range reflects the minimum and maximum target for intern rates for the position in Santa Clara, CA. Within the range, individual pay is determined by additional factors, including job-related skills, experience, and relevant education or training. Please note: relocation assistance is not provided – applicants must already be located within commuting distance of Santa Clara, CA.\n\n\n\nCobot is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to legally protected characteristics. We are committed to providing reasonable accommodations for candidates with disabilities in our recruiting process. If you need any assistance or accommodations due to a disability, please let your recruiter know.\n\n\n\nTo all recruitment agencies: Collaborative Robotics does not accept agency resumes. Please do not forward resumes to our employees. Collaborative Robotics is not responsible for any fees related to unsolicited resumes.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a/application",
+  "questions": [
+   {
+    "label": "Full Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred Name",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Pronouns",
+    "required": false,
+    "type": "MultiValueSelect",
+    "options": [
+     "She/Her",
+     "He/HIm",
+     "They/Them",
+     "Prefer not to say",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Portfolio Link",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you currently eligible to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now or in the future require visa sponsorship to continue working in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you pursuing an undergraduate degree in one of the related fields listed in the Minimum Qualifications section above?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you be entering your freshman, sophomore, or junior year of your undergraduate degree program in Fall 2027?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work a full-time, 3-month (12-week) internship during the Summer of 2027?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing and able to work fully onsite in Santa Clara, CA?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have prior robotics experience through coursework, personal projects, research, student organizations, or internships?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What interests you about this internship, and why Cobot?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 9,
+  "fetched_at": "2026-12-15T21:56:18Z"
+ },
+ "output_resume": "builder/2026-12-15/resumes/collaborative-robotics--swe-intern-platform--49808e9d.docx",
+ "output_status": "builder/2026-12-15/status/collaborative-robotics--swe-intern-platform--49808e9d.json",
+ "output_answers": "builder/2026-12-15/answers/collaborative-robotics--swe-intern-platform--49808e9d.json",
+ "output_cover_letter": "builder/2026-12-15/cover_letters/collaborative-robotics--swe-intern-platform--49808e9d.docx",
+ "job_link": "https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a",
+ "apply_link": "https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a/application",
+ "company_size": "small",
+ "company_size_basis": "12 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (12 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Pronouns  (options: She/Her | He/HIm | They/Them | Prefer not to say | Other)",
+  "[ANSWER, required] Are you currently eligible to work in the United States?",
+  "[ANSWER, required] Do you now or in the future require visa sponsorship to continue working in the United States?",
+  "[ANSWER, required] Are you pursuing an undergraduate degree in one of the related fields listed in the Minimum Qualifications section above?",
+  "[ANSWER, required] Will you be entering your freshman, sophomore, or junior year of your undergraduate degree program in Fall 2027?",
+  "[ANSWER, required] Are you able to work a full-time, 3-month (12-week) internship during the Summer of 2027?",
+  "[ANSWER, required] Are you willing and able to work fully onsite in Santa Clara, CA?",
+  "[ANSWER, required] Do you have prior robotics experience through coursework, personal projects, research, student organizations, or internships?",
+  "[ANSWER, required] What interests you about this internship, and why Cobot?",
+  "[PROFILE, required] Full Name",
+  "[PROFILE, optional] Preferred Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, optional] Portfolio Link"
+ ]
+}
