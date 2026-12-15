@@ -55,13 +55,6 @@
     "kind": "profile"
    },
    {
-    "label": "Preferred First Name",
-    "required": false,
-    "type": "input_text",
-    "options": [],
-    "kind": "profile"
-   },
-   {
     "label": "Email",
     "required": true,
     "type": "input_text",
@@ -90,7 +83,7 @@
     "kind": "custom"
    },
    {
-    "label": "This role is based out of our El Segundo, CA office. Are you open to commuting/relocating for this role?",
+    "label": "This is a full-time onsite role based in El Segundo, CA. Are you within a commutable distance or willing to relocate?",
     "required": true,
     "type": "multi_value_single_select",
     "options": [
@@ -202,7 +195,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 5,
-  "fetched_at": "2026-12-08T22:53:20Z"
+  "fetched_at": "2026-12-15T23:55:43Z"
  },
  "output_resume": "builder/2026-12-08/resumes/skyryse--app-developer--3435a44c.docx",
  "output_status": "builder/2026-12-08/status/skyryse--app-developer--3435a44c.json",
@@ -216,13 +209,12 @@
  "cover_letter_reason": "small company (26 open roles on its careers board); form says cover letter is optional",
  "application_questions": [
   "[ANSWER, optional] Cover Letter",
-  "[ANSWER, required] This role is based out of our El Segundo, CA office. Are you open to commuting/relocating for this role?  (options: Yes | No)",
+  "[ANSWER, required] This is a full-time onsite role based in El Segundo, CA. Are you within a commutable distance or willing to relocate?  (options: Yes | No)",
   "[ANSWER, required] Are you currently legally authorized to work in the United States for Skyryse?  (options: Yes | No)",
   "[ANSWER, required] Will you now or at any time in the future require Skyryse to sponsor, petition for, transfer, extend, or otherwise obtain or maintain employment-based immigration status or work authorization on your behalf?\n\nExamples may include H-1B, O-1, TN, E-3, or other employer-dependent immigration authorization. Please answer “Yes” even if you do not expect to need Skyryse’s assistance for several years.  (options: Yes | No)",
   "[ANSWER, required] What is your desired salary for this role?",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
-  "[PROFILE, optional] Preferred First Name",
   "[PROFILE, required] Email",
   "[PROFILE, required] Phone",
   "[PROFILE, required] Resume/CV",
