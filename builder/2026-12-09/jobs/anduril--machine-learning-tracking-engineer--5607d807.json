@@ -88,6 +88,164 @@
     "kind": "custom"
    },
    {
+    "label": "If you are not local to Colorado, are you willing to relocate?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to share your academic transcripts?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If willing to share your transcripts, please upload them here.",
+    "required": false,
+    "type": "input_file",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Additional Transcripts (feel free to upload here)",
+    "required": false,
+    "type": "input_file",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "CLEARANCE ELIGIBILITY - This position requires eligibility to obtain and maintain a U.S. security clearance.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes, I hold an active U.S. security clearance",
+     "Yes, I am eligible for a U.S. security clearance",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you have held a U.S. security clearance in the past, what clearance level have you held?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "N/A - have never held U.S. security clearance",
+     "Confidential",
+     "Secret",
+     "Top Secret"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "EXPORT CONTROLS - This position requires access to information and technology that is subject to U.S. export controls. Your responses to the questions below will be used solely to determine your eligibility under U.S. law to receive information and materials subject to U.S. export controls.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "A United States citizen or national",
+     "A person lawfully admitted for permanent residence of the United States (i.e., “Green Card” holder)",
+     "A person admitted as a refugee to the United States under 8 U.S.C. 1157",
+     "A person admitted as an asylee to the United States under 8 U.S.C. 1158",
+     "None of the above"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "U.S. WORK AUTHORIZATION",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you require sponsorship from Anduril for employment now or in the future (e.g, H1B visa)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "HISTORY WITH ANDURIL",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you ever been employed by Anduril or any company that Anduril has acquired?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "CONFLICT OF INTEREST",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "By checking 'Yes', I consent to receiving SMS outreach from Anduril about future job opportunities. I understand that I may opt out of SMS notifications at any time by responding \"STOP\".",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Legal First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Legal Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "VeteranStatus",
     "required": false,
     "type": "multi_value_single_select",
@@ -127,8 +285,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 1,
-  "fetched_at": "2026-12-09T22:58:22Z"
+  "custom_question_count": 16,
+  "fetched_at": "2026-12-16T23:57:00Z"
  },
  "output_resume": "builder/2026-12-09/resumes/anduril--machine-learning-tracking-engineer--5607d807.docx",
  "output_status": "builder/2026-12-09/status/anduril--machine-learning-tracking-engineer--5607d807.json",
@@ -137,16 +295,33 @@
  "job_link": "https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007",
  "apply_link": "https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007",
  "company_size": "large",
- "company_size_basis": "2622 open roles on its careers board",
+ "company_size_basis": "2624 open roles on its careers board",
  "cover_letter_needed": "yes",
- "cover_letter_reason": "large company (2622 open roles on its careers board)",
+ "cover_letter_reason": "large company (2624 open roles on its careers board)",
  "application_questions": [
   "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] If you are not local to Colorado, are you willing to relocate?  (options: Yes | No)",
+  "[ANSWER, required] Are you willing to share your academic transcripts?  (options: Yes | No)",
+  "[ANSWER, optional] If willing to share your transcripts, please upload them here.",
+  "[ANSWER, optional] Additional Transcripts (feel free to upload here)",
+  "[ANSWER, required] CLEARANCE ELIGIBILITY - This position requires eligibility to obtain and maintain a U.S. security clearance.  (options: Yes, I hold an active U.S. security clearance | Yes, I am eligible for a U.S. security clearance | No)",
+  "[ANSWER, required] If you have held a U.S. security clearance in the past, what clearance level have you held?  (options: N/A - have never held U.S. security clearance | Confidential | Secret | Top Secret)",
+  "[ANSWER, required] EXPORT CONTROLS - This position requires access to information and technology that is subject to U.S. export controls. Your responses to the questions below will be used solely to determine your eligibility under U.S. law to receive information and materials subject to U.S. export controls.  (options: A United States citizen or national | A person lawfully admitted for permanent residence of the United States (i.e., “Green Card” holder) | A person admitted as a refugee to the United States under 8 U.S.C. 1157 | A person admitted as an asylee to the United States under 8 U.S.C. 1158 | None of the above)",
+  "[ANSWER, required] U.S. WORK AUTHORIZATION  (options: Yes | No)",
+  "[ANSWER, required] Will you require sponsorship from Anduril for employment now or in the future (e.g, H1B visa)?  (options: Yes | No)",
+  "[ANSWER, required] HISTORY WITH ANDURIL  (options: Yes | No)",
+  "[ANSWER, required] Have you ever been employed by Anduril or any company that Anduril has acquired?  (options: Yes | No)",
+  "[ANSWER, required] CONFLICT OF INTEREST  (options: Yes | No)",
+  "[ANSWER, optional] By checking 'Yes', I consent to receiving SMS outreach from Anduril about future job opportunities. I understand that I may opt out of SMS notifications at any time by responding \"STOP\".  (options: Yes | No)",
+  "[ANSWER, required] Legal First Name",
+  "[ANSWER, required] Legal Last Name",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Email",
   "[PROFILE, required] Phone",
   "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] Website",
+  "[PROFILE, optional] LinkedIn Profile",
   "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
   "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
   "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
