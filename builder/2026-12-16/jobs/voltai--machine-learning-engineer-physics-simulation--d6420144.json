@@ -1,0 +1,90 @@
+{
+ "job_id": "voltai--machine-learning-engineer-physics-simulation--d6420144",
+ "date_folder": "2026-12-16",
+ "key": "ashby:9ee75ca9-3175-4e46-82e7-5d7f1678b55c",
+ "company": "Voltai",
+ "title": "Machine Learning Engineer, Physics Simulation",
+ "url": "https://jobs.ashbyhq.com/voltai.careers/9ee75ca9-3175-4e46-82e7-5d7f1678b55c",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 80,
+ "priority_company": false,
+ "locations": [
+  "Palo Alto Office",
+  "Palo Alto , California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "deep learning",
+  "distributed training",
+  "gpu",
+  "machine learning",
+  "optimization",
+  "python",
+  "pytorch"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-16T11:53:39Z",
+ "first_seen": "2026-12-16T12:55:27Z",
+ "job_description": "About Voltai\n\nVoltai builds AI-native engines for chip design. One proves a design correct in every state it can reach, or shows exactly where it breaks. Another models electrical, thermal and mechanical behavior together on GPUs, so 3D-stacked designs work as drawn. Both are built for AI agents to drive, so every design idea is checked against proof or physics at machine speed. The goal is to help teams take a frontier chip from idea to working silicon in months, right the first time.\n\n \n\nAbout the Team\n\nThe team includes researchers, former Stanford professors and olympiad medalists, among them the inventors of IC3, Murphi and symbolic model checking. We are backed by Sequoia, General Catalyst and Stanford, along with the Chairman of Alphabet, the former President of AMD and the CEO of Altera.\n\n \n\nAbout this Role\n\nYou own the learning side of our multiphysics engine. A full coupled solve of a 3D-stacked package is exact but slow; engineers need answers in seconds to explore thousands of options. You build the learned models that give those answers, the pipelines that train them on our multiphysics engine's own simulations, and the checks that tell you when to trust them and when to fall back to the solver.\n\n \n\nWhat You'll Do\n\n - Take neural operator and graph-network surrogates for thermal, power integrity and stress from research to production, on real package geometries.\n\n - Build the data engine: run our multiphysics engine at scale to generate training sets, choose which simulations to run next, and keep every sample physically consistent.\n\n - Quantify uncertainty and detect out-of-distribution inputs, so a fast answer never silently replaces a correct one.\n\n - Use surrogates inside optimization loops over stack-ups, materials and power maps, with the solver confirming every result.\n\n - Train and serve on multi-GPU clusters, within latency and cost budgets.\n\nWhat We're Looking For\n\n - Strong ML engineering, with models you have taken from idea to production.\n\n - Hands-on experience with neural operators, graph neural networks or other models of physical systems.\n\n - Solid grounding in PDEs and numerical simulation, enough to tell when a model is wrong.\n\n - Strong Python and PyTorch, and solid software engineering habits.\n\nBonus Points\n\n - Active learning, Bayesian optimization or uncertainty quantification.\n\n - Experience with FEM or CFD tools, or with thermal, electrical or mechanical analysis.\n\n - Publications in scientific machine learning.\n\n - Large-scale distributed training.\n\n \n\nLocation, Visa and Benefits\n\n - Palo Alto, California, or remote within the US.\n\n - Visa sponsorship available.\n\n - Medical, dental and vision insurance, a 401(k), and equity.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/voltai.careers/9ee75ca9-3175-4e46-82e7-5d7f1678b55c/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "What additional information would you like to share (e.g., your interest in the role, why you might be a good fit for the role)",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-16T12:56:31Z"
+ },
+ "output_resume": "builder/2026-12-16/resumes/voltai--machine-learning-engineer-physics-simulation--d6420144.docx",
+ "output_status": "builder/2026-12-16/status/voltai--machine-learning-engineer-physics-simulation--d6420144.json",
+ "output_answers": "builder/2026-12-16/answers/voltai--machine-learning-engineer-physics-simulation--d6420144.json",
+ "output_cover_letter": "builder/2026-12-16/cover_letters/voltai--machine-learning-engineer-physics-simulation--d6420144.docx",
+ "job_link": "https://jobs.ashbyhq.com/voltai.careers/9ee75ca9-3175-4e46-82e7-5d7f1678b55c",
+ "apply_link": "https://jobs.ashbyhq.com/voltai.careers/9ee75ca9-3175-4e46-82e7-5d7f1678b55c/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] What additional information would you like to share (e.g., your interest in the role, why you might be a good fit for the role)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

@@ -19,19 +19,18 @@
  "masters_mentioned": false,
  "resume_skills_matched": [
   "agents",
-  "fine-tuning",
+  "evaluation",
   "gpu",
   "llm",
-  "machine learning"
+  "machine learning",
+  "python"
  ],
  "jd_skills_missing_from_resume": [],
- "warnings": [
-  "senior-leaning wording"
- ],
+ "warnings": [],
  "salary": "",
  "posted_at": "2025-09-18T23:08:23Z",
  "first_seen": "2026-12-11T14:32:34Z",
- "job_description": "About Voltai\nVoltai builds engines for superintelligence, built for hardware. Bitlevel proves a chip design right in every state it can reach, or shows exactly where it breaks. Voltaire models electrical, thermal and mechanical behavior together on GPUs, so 3D-stacked designs work as drawn. Our goal is a frontier chip in two to three months, from a small team, right the first time. We build tools that AI agents drive, so every idea is tested against proof or physics at machine speed.\n\n\n\nAbout the Team\n\nThe team includes researchers, former Stanford professors and olympiad medalists, among them the inventors of IC3, Murphi and symbolic model checking. We are backed by Sequoia, General Catalyst and Stanford, with John Hennessy as an advisor.\n\n\n\nWhat we're Looking For \n\n - Strong AI/ML engineering skills from top tier CS, EECS, Math and Physics programs.\n\n - Proven track record of delivering AI/ML projects from concept to production.\n\n - Hands-on experience fine-tuning and deploying large language models (LLMs) in production environments.\n\n - Prior experience working with multi-modal models (e.g., combining text, image, or audio inputs).\n\n\n\nBonus Points\n\n - Background in competitive programming.\n\n - Contributions to open-source initiatives.\n\n - Notable awards or publications in leading journals/conferences.\n\n - Experience thriving in a fast-paced, hyper-growth startup environment.",
+ "job_description": "About Voltai\n\nVoltai builds AI-native engines for chip design. One proves a design correct in every state it can reach, or shows exactly where it breaks. Another models electrical, thermal and mechanical behavior together on GPUs, so 3D-stacked designs work as drawn. Both are built for AI agents to drive, so every design idea is checked against proof or physics at machine speed. The goal is to help teams take a frontier chip from idea to working silicon in months, right the first time.\n\n \n\nAbout the Team\n\nThe team includes researchers, former Stanford professors and olympiad medalists, among them the inventors of IC3, Murphi and symbolic model checking. We are backed by Sequoia, General Catalyst and Stanford, along with the Chairman of Alphabet, the former President of AMD and the CEO of Altera.\n\n \n\nAbout this Role\n\nYou own the learning side of our formal verification engine. The engine checks every guess exactly, so this is one of the few places where models get a perfect answer at scale. Your job is to turn that into models that make formal verification faster and more automatic every month.\n\n \n\nWhat You'll Do\n\n - Own the models inside our formal verification engine that propose invariants, properties and proof strategies, and the loop that checks them against the engine.\n\n - Turn millions of engine runs into datasets where every label is exact: proved, refuted or timed out.\n\n - Build benchmarks that measure real progress: bugs injected into real designs, graded by the engine rather than by a judge model.\n\n - Serve models at scale: thousands of parallel calls feeding a solver farm, within latency and cost budgets.\n\n - Take ideas from ML for reasoning and search into production, and measure whether they work.\n\nWhat We're Looking For\n\n - Strong ML engineering, with models you have taken from idea to production.\n\n - Hands-on experience with large language models: training, evaluation, inference and agents.\n\n - Strong Python and solid software engineering habits.\n\n - A habit of measuring before believing.\n\nBonus Points\n\n - Background in formal methods, SAT/SMT, program synthesis or theorem proving.\n\n - ML for code, math or reasoning.\n\n - Competitive programming or olympiad results.\n\n - Publications at NeurIPS, ICML, ICLR or similar.\n\n \n\nLocation, Visa and Benefits\n\n - Palo Alto, California, or remote within the US.\n\n - Visa sponsorship available.\n\n - Medical, dental and vision insurance, a 401(k), and equity.",
  "application": {
   "status": "ok",
   "source": "ashby",
