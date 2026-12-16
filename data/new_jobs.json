@@ -1,53 +1,100 @@
 [
  {
-  "company": "Apple",
-  "title": "Associate Platform Specialist, Apple Ads",
-  "url": "https://jobs.apple.com/en-us/details/200689535/associate-platform-specialist-apple-ads",
+  "company": "Lambda",
+  "title": "People Data & Insights Analyst",
+  "url": "https://jobs.ashbyhq.com/Lambda/7b851647-7146-462a-a3ed-ea7edded7dd4",
   "locations": [
-   "New York City, United States"
+   "San Francisco Office (Second St)",
+   "San Jose Office (First St)",
+   "San Francisco, California",
+   "Bellevue Office"
   ],
-  "loc_tier": "us_pay",
+  "loc_tier": "bay",
   "bucket": "no_yoe",
-  "score": 27,
-  "matched_skills": [],
+  "score": 67,
+  "matched_skills": [
+   "gpu",
+   "machine learning",
+   "python",
+   "sql"
+  ],
   "missing_skills": [],
-  "yoe_min": 1.0,
+  "yoe_min": null,
   "yoe_preferred": null,
-  "yoe_snippet": "1-2 years of relevant experience in digital marketing, advertising, or closely",
+  "yoe_snippet": "",
   "masters": false,
   "phd": false,
-  "warnings": [
-   "senior-leaning wording"
+  "warnings": [],
+  "auth": null,
+  "via_simplify": false,
+  "sponsorship": "",
+  "salary": "$152K \u2013 $225K \u2022 Multiple Ranges",
+  "posted_at": 1797444012.477,
+  "first_seen": 1797444767.0515459,
+  "status": "open",
+  "closed_at": null,
+  "origin": "Lambda",
+  "priority": true,
+  "key": "ashby:7b851647-7146-462a-a3ed-ea7edded7dd4"
+ },
+ {
+  "company": "Anthropic",
+  "title": "Policy Development, Technical AI Governance",
+  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499863008",
+  "locations": [
+   "New York City, NY; San Francisco, CA",
+   "US"
   ],
+  "loc_tier": "bay",
+  "bucket": "no_yoe",
+  "score": 33,
+  "matched_skills": [],
+  "missing_skills": [],
+  "yoe_min": null,
+  "yoe_preferred": null,
+  "yoe_snippet": "",
+  "masters": false,
+  "phd": false,
+  "warnings": [],
   "auth": [
    "mention",
    "mentions sponsorship / citizenship",
-   "We help advertisers connect with captivated audiences with our sponsorship integrations and experiences in live sports on Apple TV."
+   "However, we aren't able to successfully sponsor visas for every role and every candidate."
   ],
   "via_simplify": false,
   "sponsorship": "",
   "salary": "",
-  "posted_at": 1797434602.0,
-  "first_seen": 1797440132.289548,
+  "posted_at": 1797443852.0,
+  "first_seen": 1797444767.0515459,
   "status": "open",
   "closed_at": null,
-  "origin": "Apple",
+  "origin": "Anthropic",
   "priority": true,
-  "key": "apple:200689535"
+  "key": "greenhouse:5499863008"
  },
  {
-  "company": "Synopsys",
-  "title": "Physics AI Internship (Summer 2027)",
-  "url": "https://careers.synopsys.com/job/sunnyvale/physics-ai-internship-summer-2027/44408/102664345008",
+  "company": "Tesla",
+  "title": "Software Engineer, Frontier SI Infrastructure",
+  "url": "https://www.tesla.com/careers/search/job/software-engineer-frontier-si-infrastructure-274102",
   "locations": [
-   "Sunnyvale, California, United States"
+   "Bay Area, CA"
   ],
   "loc_tier": "bay",
-  "bucket": "intern",
-  "score": 42,
+  "bucket": "no_yoe",
+  "score": 81,
   "matched_skills": [
+   "a/b testing",
+   "c++",
+   "cuda",
+   "data pipelines",
+   "debugging",
    "deep learning",
-   "machine learning"
+   "distributed systems",
+   "distributed training",
+   "gpu",
+   "machine learning",
+   "networking",
+   "optimization"
   ],
   "missing_skills": [],
   "yoe_min": null,
@@ -60,20 +107,111 @@
   "via_simplify": false,
   "sponsorship": "",
   "salary": "",
-  "posted_at": 1793318400.0,
-  "first_seen": 1796921809.3425043,
+  "posted_at": null,
+  "first_seen": 1797444767.0515459,
   "status": "open",
   "closed_at": null,
-  "origin": "Synopsys",
+  "origin": "Tesla",
   "priority": true,
-  "key": "jsonld:https://careers.synopsys.com/job/sunnyvale/physics-ai-internship-summer-2027/44408/102664345008"
+  "key": "firecrawl:https://www.tesla.com/careers/search/job/software-engineer-frontier-si-infrastructure-274102"
+ },
+ {
+  "company": "Zscaler",
+  "title": "Software Development Engineer",
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
+  "locations": [
+   "Santa Clara, California, USA",
+   "Santa Clara, California, USA"
+  ],
+  "loc_tier": "bay",
+  "bucket": "no_yoe",
+  "score": 85,
+  "matched_skills": [
+   "agents",
+   "airflow",
+   "algorithms",
+   "azure",
+   "backend",
+   "data pipelines",
+   "databases",
+   "debugging",
+   "distributed systems",
+   "docker",
+   "evaluation",
+   "gcp"
+  ],
+  "missing_skills": [
+   "grpc"
+  ],
+  "yoe_min": 0.0,
+  "yoe_preferred": null,
+  "yoe_snippet": "\u2022 0-2 years of professional software engineering experience building ba",
+  "masters": false,
+  "phd": false,
+  "warnings": [
+   "senior-leaning wording"
+  ],
+  "auth": null,
+  "via_simplify": false,
+  "sponsorship": "",
+  "salary": "",
+  "posted_at": 1795196320.0,
+  "first_seen": 1795212321.3244576,
+  "status": "open",
+  "closed_at": null,
+  "origin": "Zscaler",
+  "priority": true,
+  "key": "greenhouse:5283494007"
+ },
+ {
+  "company": "Microsoft",
+  "title": "Research Intern - Efficient AI",
+  "url": "https://apply.careers.microsoft.com/careers/job/1970393557139312",
+  "locations": [
+   "Redmond, WA, US"
+  ],
+  "loc_tier": "us_pay",
+  "bucket": "intern",
+  "score": 68,
+  "matched_skills": [
+   "agents",
+   "c++",
+   "cuda",
+   "deep learning",
+   "distributed systems",
+   "gpu",
+   "inference optimization",
+   "llm",
+   "machine learning",
+   "networking",
+   "optimization",
+   "python"
+  ],
+  "missing_skills": [],
+  "yoe_min": null,
+  "yoe_preferred": null,
+  "yoe_snippet": "",
+  "masters": false,
+  "phd": false,
+  "warnings": [],
+  "auth": null,
+  "via_simplify": false,
+  "sponsorship": "",
+  "salary": "",
+  "posted_at": 1797438114,
+  "first_seen": 1797444767.0515459,
+  "status": "open",
+  "closed_at": null,
+  "origin": "Microsoft",
+  "priority": true,
+  "key": "eightfold:200071502"
  },
  {
   "company": "Albertsons",
   "title": "Front End Entry Level",
-  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/804350",
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/795192",
   "locations": [
-   "San Diego, CA, United States"
+   "Victorville, CA, United States"
   ],
   "loc_tier": "ca",
   "bucket": "grad",
@@ -92,18 +230,18 @@
   "via_simplify": false,
   "sponsorship": "",
   "salary": "",
-  "posted_at": 1797379200.0,
-  "first_seen": 1797440132.289548,
+  "posted_at": 1794960000.0,
+  "first_seen": 1795870140.1541536,
   "status": "open",
   "closed_at": null,
   "origin": "Albertsons",
   "priority": false,
-  "key": "oracle:804350"
+  "key": "oracle:795192"
  },
  {
   "company": "Albertsons",
   "title": "Front End Entry Level",
-  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/804342",
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/804397",
   "locations": [
    "Fort Worth, TX, United States"
   ],
@@ -125,59 +263,25 @@
   "sponsorship": "",
   "salary": "",
   "posted_at": 1797379200.0,
-  "first_seen": 1797440132.289548,
+  "first_seen": 1797444767.0515459,
   "status": "open",
   "closed_at": null,
   "origin": "Albertsons",
   "priority": false,
-  "key": "oracle:804342"
+  "key": "oracle:804397"
  },
  {
-  "company": "Motorola Solutions",
-  "title": "Software Engineer - Java / Python",
-  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Software-Engineer---Java---Python_R69271",
+  "company": "Albertsons",
+  "title": "Front End Entry Level",
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/804417",
   "locations": [
-   "Chicago, IL",
-   "Schaumburg, IL"
-  ],
-  "loc_tier": "us_grad",
-  "bucket": "grad",
-  "score": 58,
-  "matched_skills": [
-   "java",
-   "python"
-  ],
-  "missing_skills": [],
-  "yoe_min": null,
-  "yoe_preferred": null,
-  "yoe_snippet": "",
-  "masters": false,
-  "phd": false,
-  "warnings": [],
-  "auth": null,
-  "via_simplify": true,
-  "sponsorship": "Other",
-  "salary": "",
-  "posted_at": 1793145600,
-  "first_seen": 1797440132.289548,
-  "status": "open",
-  "closed_at": null,
-  "origin": "Simplify New-Grad feed",
-  "priority": false,
-  "key": "workday:motorolasolutions:R69271"
- },
- {
-  "company": "Tesla",
-  "title": "Firmware Software Development Engineer - SI Hardware",
-  "url": "https://www.tesla.com/careers/search/job/291734",
-  "locations": [
-   "Austin, TX"
+   "Dallas, TX, United States"
   ],
   "loc_tier": "tx",
   "bucket": "grad",
-  "score": 45,
+  "score": 29,
   "matched_skills": [
-   "embedded"
+   "frontend"
   ],
   "missing_skills": [],
   "yoe_min": null,
@@ -187,28 +291,30 @@
   "phd": false,
   "warnings": [],
   "auth": null,
-  "via_simplify": true,
-  "sponsorship": "Other",
+  "via_simplify": false,
+  "sponsorship": "",
   "salary": "",
-  "posted_at": 1796252772,
-  "first_seen": 1796259362.0178273,
+  "posted_at": 1797379200.0,
+  "first_seen": 1797444767.0515459,
   "status": "open",
   "closed_at": null,
-  "origin": "Simplify New-Grad feed",
-  "priority": true,
-  "key": "simplify:8ad9e3e1-8643-45f2-9720-8299198971f7"
+  "origin": "Albertsons",
+  "priority": false,
+  "key": "oracle:804417"
  },
  {
-  "company": "Pekin Insurance",
-  "title": "Data Engineer 1",
-  "url": "https://recruiting.ultipro.com/PEK1000PEKIN/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a",
+  "company": "Albertsons",
+  "title": "Front End Entry Level",
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/797517",
   "locations": [
-   "Pekin, IL"
+   "Grand Prairie, TX, United States"
   ],
-  "loc_tier": "us_grad",
+  "loc_tier": "tx",
   "bucket": "grad",
-  "score": 41,
-  "matched_skills": [],
+  "score": 29,
+  "matched_skills": [
+   "frontend"
+  ],
   "missing_skills": [],
   "yoe_min": null,
   "yoe_preferred": null,
@@ -217,15 +323,193 @@
   "phd": false,
   "warnings": [],
   "auth": null,
-  "via_simplify": true,
-  "sponsorship": "Other",
+  "via_simplify": false,
+  "sponsorship": "",
   "salary": "",
-  "posted_at": 1797292495,
-  "first_seen": 1797303253.1856005,
+  "posted_at": 1795651200.0,
+  "first_seen": 1795870140.1541536,
   "status": "open",
   "closed_at": null,
-  "origin": "Simplify New-Grad feed",
+  "origin": "Albertsons",
   "priority": false,
-  "key": "simplify:7d09d6b7-8e44-4532-a634-d53d9d9c7d0d"
+  "key": "oracle:797517"
+ },
+ {
+  "company": "Albertsons",
+  "title": "Front End Entry Level",
+  "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/794505",
+  "locations": [
+   "Seminole, TX, United States"
+  ],
+  "loc_tier": "tx",
+  "bucket": "grad",
+  "score": 29,
+  "matched_skills": [
+   "frontend"
+  ],
+  "missing_skills": [],
+  "yoe_min": null,
+  "yoe_preferred": null,
+  "yoe_snippet": "",
+  "masters": false,
+  "phd": false,
+  "warnings": [],
+  "auth": null,
+  "via_simplify": false,
+  "sponsorship": "",
+  "salary": "",
+  "posted_at": 1795478400.0,
+  "first_seen": 1795536109.2487228,
+  "status": "open",
+  "closed_at": null,
+  "origin": "Albertsons",
+  "priority": false,
+  "key": "oracle:794505"
+ },
+ {
+  "company": "True Talent Solutions Partners",
+  "title": "Member of Technical Staff",
+  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/8ec49a51-8376-4932-b683-b2f69d6d7a94",
+  "locations": [
+   "San Francisco",
+   "San Francisco, California"
+  ],
+  "loc_tier": "bay",
+  "bucket": "no_yoe",
+  "score": 72,
+  "matched_skills": [
+   "agents",
+   "backend",
+   "python",
+   "rag"
+  ],
+  "missing_skills": [
+   "terraform"
+  ],
+  "yoe_min": 0.0,
+  "yoe_preferred": null,
+  "yoe_snippet": "- 0 to 1 years of professional backend software development experience.",
+  "masters": false,
+  "phd": false,
+  "warnings": [],
+  "auth": null,
+  "via_simplify": false,
+  "sponsorship": "",
+  "salary": "$120K \u2013 $190K",
+  "posted_at": 1797443715.522,
+  "first_seen": 1797444767.0515459,
+  "status": "open",
+  "closed_at": null,
+  "origin": "sweep:ashby:true-talent-solutions-partners",
+  "priority": false,
+  "key": "ashby:8ec49a51-8376-4932-b683-b2f69d6d7a94"
+ },
+ {
+  "company": "Anduril",
+  "title": "Production Operations Analyst",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5328934007?gh_jid=5328934007",
+  "locations": [
+   "Waltham, Massachusetts, United States",
+   "Waltham, Massachusetts, United States"
+  ],
+  "loc_tier": "us_pay",
+  "bucket": "no_yoe",
+  "score": 40,
+  "matched_skills": [
+   "computer vision",
+   "networking"
+  ],
+  "missing_skills": [],
+  "yoe_min": null,
+  "yoe_preferred": 2.0,
+  "yoe_snippet": "\u2022 2+ years of experience in operations analysis, production planning, FP&A, or a",
+  "masters": false,
+  "phd": false,
+  "warnings": [
+   "prefers 2+ yrs"
+  ],
+  "auth": [
+   "mention",
+   "mentions sponsorship / citizenship",
+   "\u2022 Eligible to obtain and maintain an active U.S. Secret security clearance."
+  ],
+  "via_simplify": false,
+  "sponsorship": "",
+  "salary": "",
+  "posted_at": 1797444007.0,
+  "first_seen": 1797444767.0515459,
+  "status": "open",
+  "closed_at": null,
+  "origin": "Anduril",
+  "priority": false,
+  "key": "greenhouse:5328934007"
+ },
+ {
+  "company": "Ford Motor Company",
+  "title": "ADAS Feature and Software Engineer",
+  "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73872",
+  "locations": [
+   "Dearborn, MI, United States"
+  ],
+  "loc_tier": "us_pay",
+  "bucket": "no_yoe",
+  "score": 62,
+  "matched_skills": [
+   "debugging",
+   "embedded",
+   "systems programming"
+  ],
+  "missing_skills": [],
+  "yoe_min": 1.0,
+  "yoe_preferred": null,
+  "yoe_snippet": "sed on requirements, designs, and specifications. 1 year of experience with each of the following skills is required: 1. Debug",
+  "masters": false,
+  "phd": false,
+  "warnings": [],
+  "auth": null,
+  "via_simplify": false,
+  "sponsorship": "",
+  "salary": "",
+  "posted_at": 1793664000.0,
+  "first_seen": 1793859709.2118042,
+  "status": "open",
+  "closed_at": null,
+  "origin": "Ford Motor Company",
+  "priority": false,
+  "key": "oracle:73872"
+ },
+ {
+  "company": "Clera",
+  "title": "US Founding Engineer",
+  "url": "https://jobs.ashbyhq.com/Clera/410b383c-4dad-41f0-9c86-ecd33542a720",
+  "locations": [
+   "New York",
+   "New York, New York"
+  ],
+  "loc_tier": "us_pay",
+  "bucket": "no_yoe",
+  "score": 49,
+  "matched_skills": [
+   "backend",
+   "system design"
+  ],
+  "missing_skills": [],
+  "yoe_min": 1.0,
+  "yoe_preferred": null,
+  "yoe_snippet": "ftware engineering experience, including at least 1 year in an early-stage or small startup.",
+  "masters": false,
+  "phd": false,
+  "warnings": [],
+  "auth": null,
+  "via_simplify": false,
+  "sponsorship": "",
+  "salary": "$200K \u2013 $400K",
+  "posted_at": 1797441901.169,
+  "first_seen": 1797444767.0515459,
+  "status": "open",
+  "closed_at": null,
+  "origin": "sweep:ashby:clera",
+  "priority": false,
+  "key": "ashby:410b383c-4dad-41f0-9c86-ecd33542a720"
  }
 ]

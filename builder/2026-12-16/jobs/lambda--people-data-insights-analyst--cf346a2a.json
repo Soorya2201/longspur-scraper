@@ -1,0 +1,152 @@
+{
+ "job_id": "lambda--people-data-insights-analyst--cf346a2a",
+ "date_folder": "2026-12-16",
+ "key": "ashby:7b851647-7146-462a-a3ed-ea7edded7dd4",
+ "company": "Lambda",
+ "title": "People Data & Insights Analyst",
+ "url": "https://jobs.ashbyhq.com/Lambda/7b851647-7146-462a-a3ed-ea7edded7dd4",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 67,
+ "priority_company": true,
+ "locations": [
+  "San Francisco Office (Second St)",
+  "San Jose Office (First St)",
+  "San Francisco, California",
+  "Bellevue Office"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "gpu",
+  "machine learning",
+  "python",
+  "sql"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$152K – $225K • Multiple Ranges",
+ "posted_at": "2026-12-16T18:00:12Z",
+ "first_seen": "2026-12-16T18:12:47Z",
+ "job_description": "Lambda, The Superintelligence Cloud, is a leader in AI cloud infrastructure serving tens of thousands of customers. Our customers range from AI researchers to enterprises and hyperscalers. Lambda's mission is to make compute as ubiquitous as electricity and give everyone the power of superintelligence. One person, one GPU.\n\n\n\nIf you'd like to build the world's best AI cloud, join us.\n\n\n\n\n\n*Note: This position requires presence in our San Francisco, San Jose, or Bellevue office location 4 days per week; Lambda’s designated work from home day is currently Tuesday.\n\n \n\nWhat You'll Do\n\n - Own the People data layer end-to-end: clean, transform, and connect data from disparate HR systems (HRIS, ATS, comp, performance) into a single reliable source of truth.\n\n - Build and maintain Lambda's HR data warehouse — the foundation other People, TA, and business analytics get built on top of.\n\n - Partner closely with the Talent Acquisition team on recruiting funnel, pipeline, and hiring analytics that directly inform sourcing and hiring decisions.\n\n - Build dashboards and reports that give People, TA, and business leaders self-serve visibility into headcount, hiring, and workforce trends.\n\n - Turn messy, real-world HR data into datasets people actually trust and want to use.\n\n - Use AI tools to move faster on data cleaning, analysis, and reporting.\n\n - Safeguard sensitive and confidential data with the utmost care and compliance.\n\n - Partner with the Head of People Analytics, HRBPs and People leadership to answer ad hoc questions, translating business questions into analysis.\n\nYou\n\n - Have real-world HR / People experience — this role is built for someone who understands people, business and process, not just data.\n\n - Are comfortable in Python, R, spreadsheets and SQL for data cleaning, analysis, and building repeatable pipelines and tools.\n\n - Have experience building or maintaining a data model / data warehouse, ideally with HR or people data.\n\n - Have worked closely with, or directly supported, a Talent Acquisition / Recruiting team.\n\n - Are comfortable using AI tools (e.g. Claude Code, Codex) as part of your daily workflow.\n\n - Can work independently — connecting disparate systems and ambiguous data without a fully defined roadmap.\n\n - Communicate clearly with both technical and non-technical stakeholders.\n\nNice to Have\n\n - Experience with HRIS/ATS platforms (e.g. Workday, Rippling, Ashby).\n\n - Exposure to compensation, workforce planning, or recruiting analytics.\n\n - Experience with ML and forecasting.\n\nSalary Range Information\n\nThe annual salary range for this position has been set based on market data and other factors. However, a salary higher or lower than this range may be appropriate for a candidate whose qualifications differ meaningfully from those listed in the job description.\n\n\n\n\n\nAbout Lambda\n\n - Founded in 2012, with 500+ employees, and growing fast\n\n - Our investors notably include TWG Global, US Innovative Technology Fund (USIT), Andra Capital, SGW, Andrej Karpathy, ARK Invest, Fincadia Advisors, G Squared, In-Q-Tel (IQT), KHK & Partners, NVIDIA, Pegatron, Supermicro, Wistron, Wiwynn, Gradient Ventures, Mercato Partners, SVB, 1517, and Crescent Cove\n\n - We have research papers accepted at top machine learning and graphics conferences, including NeurIPS, ICCV, SIGGRAPH, and TOG\n\n - Our values are publicly available: https://lambda.ai/careers\n\n - We offer generous cash & equity compensation\n\n - Health, dental, and vision coverage for you and your dependents\n\n - Wellness and commuter stipends for select roles\n\n - 401k Plan with 2% company match (USA employees)\n\n - Flexible paid time off plan that we all actually use\n\nEqual Opportunity Employer\n\nLambda is an Equal Opportunity employer. Applicants are considered without regard to race, color, religion, creed, national origin, age, sex, gender, marital status, sexual orientation and identity, genetic information, veteran status, citizenship, or any other factors prohibited by local, state, or federal law.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Lambda/7b851647-7146-462a-a3ed-ea7edded7dd4/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Most Recent Company",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Interview Recording Consent",
+    "required": false,
+    "type": "ValueSelect",
+    "options": [
+     "Yes, I consent to be recorded",
+     "Opt out of recording"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Lambda may agree to sponsor individuals to obtain work authorization (such as H-1B, TN or O-1 visa status). Will you now or in the future require sponsorship from Lambda to maintain your work authorization in the U.S.?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which Lambda office location(s) are you willing & able to work out of 4 days per week? (Lambda’s designated work from home day is currently Tuesday)",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "San Francisco",
+     "San Jose",
+     "Bellevue",
+     "None of the above"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-16T18:13:35Z"
+ },
+ "output_resume": "builder/2026-12-16/resumes/lambda--people-data-insights-analyst--cf346a2a.docx",
+ "output_status": "builder/2026-12-16/status/lambda--people-data-insights-analyst--cf346a2a.json",
+ "output_answers": "builder/2026-12-16/answers/lambda--people-data-insights-analyst--cf346a2a.json",
+ "output_cover_letter": "builder/2026-12-16/cover_letters/lambda--people-data-insights-analyst--cf346a2a.docx",
+ "job_link": "https://jobs.ashbyhq.com/Lambda/7b851647-7146-462a-a3ed-ea7edded7dd4",
+ "apply_link": "https://jobs.ashbyhq.com/Lambda/7b851647-7146-462a-a3ed-ea7edded7dd4/application",
+ "company_size": "mid",
+ "company_size_basis": "112 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (112 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Most Recent Company",
+  "[ANSWER, optional] Interview Recording Consent  (options: Yes, I consent to be recorded | Opt out of recording)",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Lambda may agree to sponsor individuals to obtain work authorization (such as H-1B, TN or O-1 visa status). Will you now or in the future require sponsorship from Lambda to maintain your work authorization in the U.S.?",
+  "[ANSWER, required] Which Lambda office location(s) are you willing & able to work out of 4 days per week? (Lambda’s designated work from home day is currently Tuesday)  (options: San Francisco | San Jose | Bellevue | None of the above)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, required] Location"
+ ]
+}
