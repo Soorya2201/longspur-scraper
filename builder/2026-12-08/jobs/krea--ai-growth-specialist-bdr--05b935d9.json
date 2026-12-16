@@ -69,30 +69,23 @@
     "kind": "custom"
    },
    {
-    "label": "Tell us about the most challenging project you worked on.",
+    "label": "Why Krea?",
     "required": true,
     "type": "LongText",
     "options": [],
     "kind": "custom"
    },
    {
-    "label": "How does your background or future goals align with Krea?",
+    "label": "LinkedIn Profile",
     "required": true,
     "type": "LongText",
     "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "Share relevant links from your work or portfolio.",
-    "required": true,
-    "type": "LongText",
-    "options": [],
-    "kind": "custom"
+    "kind": "profile"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 5,
-  "fetched_at": "2026-12-09T00:56:51Z"
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-16T01:57:15Z"
  },
  "output_resume": "builder/2026-12-08/resumes/krea--ai-growth-specialist-bdr--05b935d9.docx",
  "output_status": "builder/2026-12-08/status/krea--ai-growth-specialist-bdr--05b935d9.json",
@@ -107,11 +100,10 @@
  "application_questions": [
   "[ANSWER, required] Do you require visa sponsorship?",
   "[ANSWER, optional] Are you available to work full-time in-person in SF?",
-  "[ANSWER, required] Tell us about the most challenging project you worked on.",
-  "[ANSWER, required] How does your background or future goals align with Krea?",
-  "[ANSWER, required] Share relevant links from your work or portfolio.",
+  "[ANSWER, required] Why Krea?",
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
-  "[PROFILE, required] Resume"
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn Profile"
  ]
 }

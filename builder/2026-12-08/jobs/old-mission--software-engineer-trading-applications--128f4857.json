@@ -45,8 +45,15 @@
   "apply_url": "https://jobs.ashbyhq.com/old-mission-capital/cf9d4753-5dfd-4fb4-9f1c-54df3acc7203/application",
   "questions": [
    {
-    "label": "Name",
+    "label": "Legal Name",
     "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Preferred Name (if different from legal name)",
+    "required": false,
     "type": "String",
     "options": [],
     "kind": "profile"
@@ -64,11 +71,67 @@
     "type": "File",
     "options": [],
     "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": false,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Education History",
+    "required": false,
+    "type": "EducationHistory",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently eligible to work in the United States of America?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now or in the future require visa sponsorship/work authorization to continue working in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please provide visa status and expiration (if applicable)",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current or Most Recent Employer",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 0,
-  "fetched_at": "2026-12-09T00:56:51Z"
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-16T01:57:15Z"
  },
  "output_resume": "builder/2026-12-08/resumes/old-mission--software-engineer-trading-applications--128f4857.docx",
  "output_status": "builder/2026-12-08/status/old-mission--software-engineer-trading-applications--128f4857.json",
@@ -81,8 +144,17 @@
  "cover_letter_needed": "no",
  "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "[PROFILE, required] Name",
+  "[ANSWER, required] Legal Name",
+  "[ANSWER, optional] Education History",
+  "[ANSWER, required] Are you currently eligible to work in the United States of America?",
+  "[ANSWER, required] Do you now or in the future require visa sponsorship/work authorization to continue working in the United States?",
+  "[ANSWER, optional] Please provide visa status and expiration (if applicable)",
+  "[ANSWER, required] Current or Most Recent Employer",
+  "[PROFILE, optional] Preferred Name (if different from legal name)",
   "[PROFILE, required] Email",
-  "[PROFILE, required] Resume"
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, optional] Location",
+  "[PROFILE, required] LinkedIn Profile"
  ]
 }
