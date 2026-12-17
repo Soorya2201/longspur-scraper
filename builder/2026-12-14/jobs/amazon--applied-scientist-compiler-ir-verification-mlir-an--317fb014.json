@@ -1,0 +1,59 @@
+{
+ "job_id": "amazon--applied-scientist-compiler-ir-verification-mlir-an--317fb014",
+ "date_folder": "2026-12-14",
+ "key": "amazon:10629027",
+ "company": "Amazon",
+ "title": "Applied Scientist, Compiler IR & Verification (MLIR), Annapurna Neuron ARG",
+ "url": "https://www.amazon.jobs/en/jobs/10629027/applied-scientist-compiler-ir-verification-mlir-annapurna-neuron-arg",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 80,
+ "priority_company": true,
+ "locations": [
+  "Cupertino, California, USA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "aws",
+  "c++",
+  "compilers",
+  "generative ai",
+  "jax",
+  "llm",
+  "machine learning",
+  "pytorch",
+  "rust",
+  "scala"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-15T00:00:00Z",
+ "first_seen": "2026-12-17T20:05:27Z",
+ "job_description": "AWS Neuron is the software stack that runs AI models on Amazon's custom AI accelerators, Trainium and Inferentia. At its core is a compiler that lowers models from frameworks such as PyTorch and JAX into highly efficient code for our custom silicon. The Automated Reasoning Group raises the code-quality bar across this compiler stack, applying program analysis and automated reasoning to catch bugs, prove correctness properties, and make aggressive optimizations safe.\n\nIn this role you will design and build analyzers and verification tools that operate directly on the compiler's intermediate representations (IRs). You will work in and around MLIR, building passes, dataflow analyses, and correctness checks over the IR as models are progressively lowered toward Trainium. Your work will directly determine how correctly and efficiently large language models, vision models, and other GenAI workloads run on AWS hardware. You will partner closely with compiler engineers and the Trainium hardware team, prototype new analysis and verification ideas, publish when there is novelty, and then harden those ideas into robust tools the team and our customers depend on. You will also mentor engineers and scientists and help set technical direction for automated reasoning in Neuron. The team works heavily in Lean, and you will develop and verify Lean code as a core part of this role; experience with any interactive theorem prover transfers well.\n\nKey job responsibilities\n\nDesign and implement analyzers and verification passes over the Neuron compiler's intermediate representations (MLIR and related IRs).\n\nProve correctness and safety properties of compiler transformations, and build checks that catch miscompilations and silent correctness bugs in the lowering path.\n\nDevelop program-analysis techniques (abstract interpretation, dataflow analysis, SMT-based reasoning) that scale to large, real-world models.\n\nCollaborate with compiler engineers and the Trainium hardware team to make optimizations both aggressive and provably safe.\n\nTranslate research into production-grade tools; opportunity to publish novel results at leading venues.\nBasic Qualifications\n- PhD or equivalent research experience\n\n- PhD, or Master's degree and equivalent experience, in Computer Science or a related field, OR equivalent practical experience in programming languages, compilers, and formal methods.\n\n- Strong background in programming languages and compilers.\n\n- Experience with compiler infrastructure and intermediate representations (e.g., MLIR, LLVM).\n\n- Experience with one or more of: static analysis, formal verification, theorem proving, or program synthesis.\n\n- Experience with an interactive theorem prover or proof assistant (e.g., Lean, Rocq/Coq, Dafny, Isabelle).\n\n- Proficiency in a systems or functional programming language (e.g., C++, Rust, OCaml, Haskell, Scala).\nPreferred Qualifications\n- Hands-on experience building compiler passes, IR transformations, or optimizing compilers (e.g., MLIR dialects, LLVM passes, TVM).\n\n- Experience with abstract interpretation, SMT solvers, or building program analyzers that caught real production issues.\n\n- Publications at top-tier programming-languages or verification venues (PLDI, POPL, OOPSLA, ICFP, CAV, MLSys).\n\n- Experience applying machine learning or automated reasoning to systems/compiler problems.\n\n- Familiarity with ML accelerators and deep-learning compiler stacks is appreciated but not required.\n\nAmazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.\n\nLos Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.\n\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.\n\nThe base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.\n\nUSA, CA, Cupertino - 192,200.00 - 260,000.00 USD annually\n\nUSA, NY, New York - 183,800.00 - 248,700.00 USD annually\n\nUSA, TX, Austin - 167,100.00 - 226,100.00 USD annually\n\nUSA, WA, Seattle - 167,100.00 - 226,100.00 USD annually",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://www.amazon.jobs/en/jobs/10629027/applied-scientist-compiler-ir-verification-mlir-annapurna-neuron-arg",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/2026-12-14/resumes/amazon--applied-scientist-compiler-ir-verification-mlir-an--317fb014.docx",
+ "output_status": "builder/2026-12-14/status/amazon--applied-scientist-compiler-ir-verification-mlir-an--317fb014.json",
+ "output_answers": "builder/2026-12-14/answers/amazon--applied-scientist-compiler-ir-verification-mlir-an--317fb014.json",
+ "output_cover_letter": "builder/2026-12-14/cover_letters/amazon--applied-scientist-compiler-ir-verification-mlir-an--317fb014.docx",
+ "job_link": "https://www.amazon.jobs/en/jobs/10629027/applied-scientist-compiler-ir-verification-mlir-annapurna-neuron-arg",
+ "apply_link": "https://www.amazon.jobs/en/jobs/10629027/applied-scientist-compiler-ir-verification-mlir-annapurna-neuron-arg",
+ "company_size": "large",
+ "company_size_basis": "FAANG+",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (FAANG+)",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}
