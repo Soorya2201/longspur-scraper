@@ -1,0 +1,241 @@
+{
+ "job_id": "mistral-ai--site-reliability-engineer-fleet-health-delivery--a8daff08",
+ "date_folder": "2026-12-17",
+ "key": "ashby:f078ad53-b68e-49df-b682-39c6eb966fe8",
+ "company": "Mistral AI",
+ "title": "Site Reliability Engineer, Fleet Health & Delivery",
+ "url": "https://jobs.ashbyhq.com/mistral.ai/f078ad53-b68e-49df-b682-39c6eb966fe8",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 64,
+ "priority_company": true,
+ "locations": [
+  "Austin",
+  "Paris",
+  "New York",
+  "Montreal",
+  "Toronto",
+  "Paris, Ile-de-France"
+ ],
+ "location_tier": "tx",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "debugging",
+  "full stack",
+  "gpu",
+  "kubernetes",
+  "linux",
+  "machine learning",
+  "networking",
+  "python",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-17T10:17:42Z",
+ "first_seen": "2026-12-17T10:56:37Z",
+ "job_description": "ABOUT MISTRAL\n\nMistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms.\n\nWe are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited.\n\n\n\nThe Role\nAt Mistral, you’ll build and support the infrastructure behind sovereign AI. As a Site Reliability Engineer in the Fleet team, you’ll work at the intersection of frontier models, products, and compute, ensuring our large-scale Linux environments, cloud systems, and AI workloads run reliably. This role is about more than just systems, it’s about enabling customers to leverage Mistral’s sovereign AI solutions with confidence, while helping us evolve toward modern, cloud-native technologies.\n\n \n\nWhat You Will Do\n\n - Own and operate the infrastructure powering Mistral’s sovereign AI, including Linux environments, cloud systems, and AI workloads.\n\n - Troubleshoot and resolve incidents to ensure high availability, performance, and security for our models, products, and compute platforms.\n\n - Collaborate with research, product, and infrastructure teams to align systems with AI and customer needs.\n\n - Provide technical support to customers and internal teams, diagnosing issues, guiding solutions, and ensuring smooth operations.\n\n - Explore and contribute to modern cloud-native technologies, including Kubernetes and GPU orchestration, as we evolve our sovereign AI platform.\n\n \n\nWhat We're Looking For\n\n - Strong Linux system administration experience at scale, backed by skills in Python or Go.\n\n - Proficiency in Slurm and/or Kubernetes to manage workloads effectively.\n\n - Familiarity with distributed storage, high performance networking, cloud security, or GPU/AI/ML workloads is a plus.\n\n - Customer-focused mindset: Ability to diagnose, explain, and resolve technical issues for users leveraging Mistral’s AI solutions.\n\n - Pragmatic, collaborative, and hands-on - you thrive at the intersection of AI, infrastructure, and customer success, and are eager to drive modernisation in a fast-evolving landscape.\n\n\n\n\nWHAT WE OFFER\n\nWe offer a comprehensive benefits package designed to support your well-being, growth, and work-life balance. Benefits vary by country and may include healthcare coverage, parental leave, retirement plans, relocation support, wellness programs, meal and transportation allowances, and other location-specific perks.\n\nFor the most up-to-date details on benefits available in your location, please refer to our Benefits page https://app.notion.com/p/mistralai/Benefits-at-Mistral-36e6ba59a7fe836b93dd01737fcc27ef?source=copy_link.\n\n\n\n\nPRIVACY POLICY\n\nYour privacy matters to us. You can learn more about how we handle your personal data in our Applicant Privacy Policy https://legal.mistral.ai/terms/applicant-privacy-policy.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/mistral.ai/f078ad53-b68e-49df-b682-39c6eb966fe8/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Location",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Twitter",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Google Scholar",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Design Portfolio",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Anything you would like to share with us?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is the largest fleet of physical (bare-metal) servers you have been directly responsible for operating (e.g. on-call, fixing failures, maintenance)?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I haven't operated physical servers (cloud/virtual only)",
+     "Fewer than 50",
+     "50–500",
+     "500– 2000",
+     "2000–10000",
+     "More than 10000"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "When a server's hardware failed in your environment, what was your role?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I haven't dealt with server hardware failures",
+     "I didn't deal with hardware; the cloud provider or another team handled it",
+     "I reported it and another team fixed it",
+     "I diagnosed it and coordinated the repair with technicians or vendors",
+     "I diagnosed it, managed the repair and built automation to handle similar failures"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Which of these have you used hands-on?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "NVIDIA DCGM",
+     "NCCL tests",
+     "InfiniBand or RoCE",
+     "BMC, IPMI or Redfish",
+     "Lustre, GPFS, Weka or VAST",
+     "Terraform",
+     "Docker",
+     "None of these"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Which workload schedulers have you operated in production, and at what scale?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I haven't operated Slurm or Kubernetes in production",
+     "I've used them as a user (submitting jobs or deploying apps), not as an operator",
+     "I've operated Slurm or Kubernetes clusters with fewer than 100 nodes",
+     "I've operated Slurm or Kubernetes clusters with 100–1000 nodes",
+     "I've operated Slurm or Kubernetes clusters with more than 1000 nodes"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How would you describe your coding for infrastructure work?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I don't write code; I use existing tools and dashboards",
+     "I write simple shell scripts and adapt existing ones",
+     "I write and maintain my own tools in Python or Go (e.g. health checks, automation, monitoring exporters)",
+     "I've built automation used by my whole team or across the fleet (e.g. auto-remediation, provisioning or bring-up pipelines), with code review and tests"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What time zone are you located in?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Eastern Time (ET) - New York, Boston, Washington D.C., Miami, Atlanta",
+     "Central Time (CT) - Chicago, Dallas, Houston, Minneapolis, New Orleans",
+     "Mountain Time (MT) - Denver, Salt Lake City, Albuquerque, Boise",
+     "Arizona Time - Phoenix, Tucson (most of Arizona)",
+     "Pacific Time (PT) - San Francisco, Los Angeles, Seattle, Las Vegas, Portland",
+     "Alaska Time (AKT) - Anchorage, Juneau",
+     "Hawaii Time (HT) - Honolulu",
+     "Outside the US"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 9,
+  "fetched_at": "2026-12-17T10:58:02Z"
+ },
+ "output_resume": "builder/2026-12-17/resumes/mistral-ai--site-reliability-engineer-fleet-health-delivery--a8daff08.docx",
+ "output_status": "builder/2026-12-17/status/mistral-ai--site-reliability-engineer-fleet-health-delivery--a8daff08.json",
+ "output_answers": "builder/2026-12-17/answers/mistral-ai--site-reliability-engineer-fleet-health-delivery--a8daff08.json",
+ "output_cover_letter": "builder/2026-12-17/cover_letters/mistral-ai--site-reliability-engineer-fleet-health-delivery--a8daff08.docx",
+ "job_link": "https://jobs.ashbyhq.com/mistral.ai/f078ad53-b68e-49df-b682-39c6eb966fe8",
+ "apply_link": "https://jobs.ashbyhq.com/mistral.ai/f078ad53-b68e-49df-b682-39c6eb966fe8/application",
+ "company_size": "large",
+ "company_size_basis": "296 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (296 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Google Scholar",
+  "[ANSWER, optional] Design Portfolio",
+  "[ANSWER, optional] Anything you would like to share with us?",
+  "[ANSWER, required] What is the largest fleet of physical (bare-metal) servers you have been directly responsible for operating (e.g. on-call, fixing failures, maintenance)?  (options: I haven't operated physical servers (cloud/virtual only) | Fewer than 50 | 50–500 | 500– 2000 | 2000–10000 | More than 10000)",
+  "[ANSWER, required] When a server's hardware failed in your environment, what was your role?  (options: I haven't dealt with server hardware failures | I didn't deal with hardware; the cloud provider or another team handled it | I reported it and another team fixed it | I diagnosed it and coordinated the repair with technicians or vendors | I diagnosed it, managed the repair and built automation to handle similar failures)",
+  "[ANSWER, required] Which of these have you used hands-on?  (options: NVIDIA DCGM | NCCL tests | InfiniBand or RoCE | BMC, IPMI or Redfish | Lustre, GPFS, Weka or VAST | Terraform | Docker | None of these)",
+  "[ANSWER, required] Which workload schedulers have you operated in production, and at what scale?  (options: I haven't operated Slurm or Kubernetes in production | I've used them as a user (submitting jobs or deploying apps), not as an operator | I've operated Slurm or Kubernetes clusters with fewer than 100 nodes | I've operated Slurm or Kubernetes clusters with 100–1000 nodes | I've operated Slurm or Kubernetes clusters with more than 1000 nodes)",
+  "[ANSWER, required] How would you describe your coding for infrastructure work?  (options: I don't write code; I use existing tools and dashboards | I write simple shell scripts and adapt existing ones | I write and maintain my own tools in Python or Go (e.g. health checks, automation, monitoring exporters) | I've built automation used by my whole team or across the fleet (e.g. auto-remediation, provisioning or bring-up pipelines), with code review and tests)",
+  "[ANSWER, required] What time zone are you located in?  (options: Eastern Time (ET) - New York, Boston, Washington D.C., Miami, Atlanta | Central Time (CT) - Chicago, Dallas, Houston, Minneapolis, New Orleans | Mountain Time (MT) - Denver, Salt Lake City, Albuquerque, Boise | Arizona Time - Phoenix, Tucson (most of Arizona) | Pacific Time (PT) - San Francisco, Los Angeles, Seattle, Las Vegas, Portland | Alaska Time (AKT) - Anchorage, Juneau | Hawaii Time (HT) - Honolulu | Outside the US)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, optional] Resume",
+  "[PROFILE, required] Current Location",
+  "[PROFILE, required] LinkedIn",
+  "[PROFILE, optional] Twitter",
+  "[PROFILE, optional] GitHub"
+ ]
+}
