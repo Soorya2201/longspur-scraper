@@ -1,0 +1,216 @@
+{
+ "job_id": "mistral-ai--applied-scientist-chip-design-semiconductor--684f073e",
+ "date_folder": "2026-12-16",
+ "key": "ashby:cf419ddf-d782-4d1b-94a4-d38c51ff7aa0",
+ "company": "Mistral AI",
+ "title": "Applied Scientist - Chip Design / Semiconductor",
+ "url": "https://jobs.ashbyhq.com/mistral.ai/cf419ddf-d782-4d1b-94a4-d38c51ff7aa0",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "Paris",
+  "New York",
+  "London",
+  "Paris, Ile-de-France"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "debugging",
+  "evaluation",
+  "full stack",
+  "gpu",
+  "jax",
+  "llm",
+  "machine learning",
+  "python",
+  "pytorch",
+  "reinforcement learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-17T00:01:47Z",
+ "first_seen": "2026-12-17T00:25:32Z",
+ "job_description": "ABOUT MISTRAL\n\nMistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance, manufacturing, defense, healthcare, and the public sector, co-creating customized AI systems that they can run on their terms.\n\nWe are a dynamic, collaborative team passionate about AI and its potential to transform society. Our diverse workforce thrives in competitive environments and is committed to driving innovation. Our teams are distributed between Europe, North America, Asia and the Middle East. We are creative, low-ego and team-spirited.\n\n\n\n\nABOUT THE JOB\n\nMistral AI is seeking Applied Scientists and Research Engineers with deep domain and industrial expertise in semiconductors and chip design. You will post-train SOTA large language models to excel at building chips - from specification and RTL design through verification, synthesis and physical implementation - and apply them to real-world use cases with leading enterprises in the semiconductor industry.\n\nYou will contribute across the full stack: leveraging your hands-on chip design experience to understand the hardest problems in the design flow, curating high-quality hardware datasets, training and evaluating models, and delivering production-grade AI solutions directly to engineering teams. Our goal is for our models to meet real silicon standards - not just benchmark metrics.\n\nWorking cross-functionally with both external and internal science, engineering, and product teams you will deliver high-impact AI solutions.\n\n\n\n\nWHAT YOU WILL DO\n\n - Run pre-training, post-training and deploy state of the art models on clusters with thousands of GPUs.\n\n - Generate and curate datasets for hardware design (RTL in Verilog / SystemVerilog / VHDL, HLS, specifications, testbenches, constraints, netlists etc.), and build evaluators and benchmarks for chip design tasks.\n\n - Use EDA tools as verifiers - simulators, linters, synthesis, formal and equivalence checking, timing and PPA reports - to build reward signals for reinforcement learning.\n\n - Build agentic LLM workflows across the design cycle: RTL generation, verification (UVM, testbench and SVA assertion generation), debug, synthesis, physical design and timing closure.\n\n - Develop the necessary tools and frameworks to facilitate data generation, model training, evaluation and deployment.\n\n - Collaborate with cross-functional teams and semiconductor customers to tackle complex use cases, and diagnose failure modes arising from data gaps or model limitations.\n\n - Manage research projects and communications with client research and engineering teams.\n\n\n\n\nABOUT YOU\n\n - Fluent in English with excellent communication skills.\n\n - Expert with PyTorch or JAX.\n\n - Experience training large language models for reasoning, code, mathematics or agentic tasks.\n\n - Strong hands-on industry or research experience in semiconductors, in one or more of: digital design, design verification, physical design, DFT, or EDA tool development.\n\n - Practical experience with industry EDA tools and/or open-source flows (Yosys, OpenROAD, Verilator, Icarus, cocotb).\n\n - Not afraid of contributing to a big codebase; finds their way around independently with little guidance.\n\n - Writes clean, readable, high-performance, fault-tolerant Python code.\n\n - Doesn't need roadmaps: moves independently and navigates uncertainty with confidence.\n\n - Low-ego, collaborative and eager to learn at the intersection of hardware and ML.\n\n - Track record of success through personal projects, professional projects or academia.\n\n\n\n\nNICE TO HAVE\n\n - PhD / Master in a relevant field (Electrical Engineering, Computer Engineering, Computer Science, Machine Learning) - exceptional candidates from other backgrounds welcome.\n\n - Ex-founder or builder\n\n - Industry experience at a semiconductor, fabless, foundry or EDA company.\n\n - Experience applying ML / LLMs to EDA problems (e.g. RTL generation, verification, placement, timing prediction).\n\n - Publications in top academic journals or conferences.\n\n\n\n\nWHAT WE OFFER\n\nWe offer a comprehensive benefits package designed to support your well-being, growth, and work-life balance. Benefits vary by country and may include healthcare coverage, parental leave, retirement plans, relocation support, wellness programs, meal and transportation allowances, and other location-specific perks.\n\nFor the most up-to-date details on benefits available in your location, please refer to our Benefits page https://app.notion.com/p/mistralai/Benefits-at-Mistral-36e6ba59a7fe836b93dd01737fcc27ef?source=copy_link.\n\n\n\n\nPRIVACY POLICY\n\nYour privacy matters to us. You can learn more about how we handle your personal data in our Applicant Privacy Policy https://legal.mistral.ai/terms/applicant-privacy-policy.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/mistral.ai/cf419ddf-d782-4d1b-94a4-d38c51ff7aa0/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Location",
+    "required": false,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred Office Location",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your notice period / earliest start date?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your salary expectations for this role (base pay and/or total compensation)?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Twitter",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Google Scholar",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Design Portfolio",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have the authorization to work in the country you are applying to?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This role involves occasional travel, roughly once a month. Are you comfortable with this?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What spoken languages are you fluent in?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What’s your most complex project with LLM? ",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This role involves regular direct interaction with clients and customers (calls, demos, presentations). Describe a time you had to explain a complex topic to a non-expert. What was the situation, and how did you handle it?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What should we know about you?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 11,
+  "fetched_at": "2026-12-17T00:26:21Z"
+ },
+ "output_resume": "builder/2026-12-16/resumes/mistral-ai--applied-scientist-chip-design-semiconductor--684f073e.docx",
+ "output_status": "builder/2026-12-16/status/mistral-ai--applied-scientist-chip-design-semiconductor--684f073e.json",
+ "output_answers": "builder/2026-12-16/answers/mistral-ai--applied-scientist-chip-design-semiconductor--684f073e.json",
+ "output_cover_letter": "builder/2026-12-16/cover_letters/mistral-ai--applied-scientist-chip-design-semiconductor--684f073e.docx",
+ "job_link": "https://jobs.ashbyhq.com/mistral.ai/cf419ddf-d782-4d1b-94a4-d38c51ff7aa0",
+ "apply_link": "https://jobs.ashbyhq.com/mistral.ai/cf419ddf-d782-4d1b-94a4-d38c51ff7aa0/application",
+ "company_size": "large",
+ "company_size_basis": "296 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (296 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Preferred Office Location",
+  "[ANSWER, required] What is your notice period / earliest start date?",
+  "[ANSWER, required] What are your salary expectations for this role (base pay and/or total compensation)?",
+  "[ANSWER, optional] Google Scholar",
+  "[ANSWER, optional] Design Portfolio",
+  "[ANSWER, required] Do you have the authorization to work in the country you are applying to?",
+  "[ANSWER, required] This role involves occasional travel, roughly once a month. Are you comfortable with this?",
+  "[ANSWER, required] What spoken languages are you fluent in?",
+  "[ANSWER, required] What’s your most complex project with LLM?",
+  "[ANSWER, required] This role involves regular direct interaction with clients and customers (calls, demos, presentations). Describe a time you had to explain a complex topic to a non-expert. What was the situation, and how did you handle it?",
+  "[ANSWER, required] What should we know about you?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Current Location",
+  "[PROFILE, required] LinkedIn",
+  "[PROFILE, optional] Twitter",
+  "[PROFILE, optional] GitHub"
+ ]
+}
