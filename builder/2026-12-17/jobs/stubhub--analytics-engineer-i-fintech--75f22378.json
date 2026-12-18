@@ -1,0 +1,240 @@
+{
+ "job_id": "stubhub--analytics-engineer-i-fintech--75f22378",
+ "date_folder": "2026-12-17",
+ "key": "greenhouse:5059525101",
+ "company": "StubHub",
+ "title": "Analytics Engineer I - FinTech",
+ "url": "https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5059525101",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 61,
+ "priority_company": false,
+ "locations": [
+  "New York, New York, United States",
+  "New York, New York, United States"
+ ],
+ "location_tier": "us_pay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "airflow",
+  "snowflake",
+  "sql"
+ ],
+ "jd_skills_missing_from_resume": [
+  "dbt",
+  "swift"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-17T22:07:55Z",
+ "first_seen": "2026-12-17T23:59:47Z",
+ "job_description": "StubHub is on a mission to redefine the live event experience on a global scale. Whether someone is looking to attend their first event or their hundredth, we’re here to delight them all the way from the moment they start looking for a ticket until they step through the gate. The same goes for our sellers. From fans selling a single ticket to the promoters of a worldwide stadium tour, we want StubHub to be the safest, most convenient way to offer a ticket to the millions of fans who browse our platform around the world.\n\nAbout the Team\n\nStubHub’s FinTech Analytics Engineering team develops the data models, pipelines, and reporting that Finance uses to reconcile transactions, close the books, and monitor financial performance. The team partners with Finance, Product, and Engineering to automate recurring processes and improve the accuracy and traceability of financial data.\n\nAs an Analytics Engineer I, you will own tax analytics workflows with support from the FinTech and Finance teams. You will extend StubHub’s automated tax calculation engine and maintain the data models and pipelines that support tax reporting, reconciliation, and month-end close.\n\nLocation: Hybrid (3 days in office/2 days remote) – New York, NY\n\nWhat You’ll Do:\n\n• Develop and maintain SQL and dbt models and Airflow workflows that support tax calculations, reporting, and reconciliation.\n\n• Partner with Tax and Finance to translate changes in tax rules, product features, and business processes into tested, documented updates to data models and workflows.\n\n• Deliver recurring tax reports and analyses, investigate discrepancies, and trace reported figures to source transactions.\n\n• Automate recurring reporting, reconciliation, and data quality checks. Maintain tests and runbooks to support reliable operations and auditability.\n\n• Participate in code reviews to verify that changes are accurate, tested, and maintainable before deployment.\n\nWhat You’ve Done:\n\n• Used SQL to join, aggregate, and transform data, validate results, and investigate discrepancies.\n\n• Built or maintained a data model, pipeline, or recurring report used by others. Relevant experience may come from analytics engineering, data engineering, business intelligence, or a hands-on analyst role.\n\n• Worked with stakeholders to clarify requirements and communicate data logic, findings, or discrepancies.\n\nPreferred Qualifications:\n\n• Experience with dbt, Airflow, or a cloud data warehouse such as Snowflake.\n\n• Experience automating a manual reporting, reconciliation, or data quality process.\n\n• Exposure to accounting, financial reporting, reconciliation, or audit controls.\n\n• Experience working with transaction data in fintech, e-commerce, a marketplace, or a similar environment.\n\nPrior tax experience is a plus. You can build tax domain knowledge on the job.\n\nWhat We Offer:\n\n• Accelerated Growth Environment: An environment designed for swift skill and knowledge enhancement, where you have the autonomy to lead experiments and tests on a massive scale.\n\n• Top Tier Compensation Package: Competitive base, equity, and upside that tracks with your impact.\n\n• Flexible Time Off: Enjoy unlimited Flex Time Off, giving you the flexibility to manage your schedule and take time to recharge as needed.\n\n• Comprehensive Benefits Package: Prioritize your well-being with a comprehensive benefits package, featuring 401k, and premium Health, Vision, and Dental Insurance options.\n\nThe anticipated gross base pay range is below for this role. Actual compensation will vary depending on factors such as a candidate’s qualifications, skills, experience, and competencies. Base annual salary is one component of StubHub’s total compensation and competitive benefits package, which includes equity, 401(k), paid time off, paid parental leave, and comprehensive health benefits.\n\nSalary Range\n\n$120,000—$180,000 USD\n\nAbout Us\n\nStubHub is the world’s leading marketplace to buy and sell tickets to any live event, anywhere. Through StubHub in North America and viagogo, our international platform, we service customers in 195 countries in 33 languages and 49 available currencies. With more than 300 million tickets available annually on our platform to events around the world -- from sports to music, comedy to dance, festivals to theater -- StubHub offers the safest, most convenient way to buy or sell tickets to the most memorable live experiences. Come join our team for a front-row seat to the action.\n\nFor California Residents: California Job Applicant Privacy Notice found here\n\nWe are an equal opportunity employer and value diversity on our team. We do not discriminate on the basis of race, color, religion, sex, national origin, gender, sexual orientation, age, disability, veteran status, or any other legally protected status.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5059525101",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile URL:",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status (e.g, H-1B visa status) to work at StubHub?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "This role requires a hybrid work schedule, with 3 days per week in the office at the specified location in the description. Are you willing, and able to work on this schedule for this role?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you personally written SQL that joins multiple datasets, aggregates the results, and checks that the joins didn’t inflate counts or amounts?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you built or maintained a recurring report, data model, or pipeline that other people depended on?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you used SQL to trace a discrepancy in a reported count or amount back to the underlying records?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "You receive a report and its source data for the first time. Their grand totals match. Is that enough to confirm the totals match for each day?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you consent to the use of an AI interview assistant to help with note-taking during your conversation?",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "Yes, I consent.",
+     "No, I've updated my preference in the link below."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "By submitting this application, I affirm that all statements and information provided in my application, resume, and any supporting documents are accurate and truthful to the best of my knowledge. I understand that any falsification, misrepresentation, or omission may result in disqualification from the hiring process or termination if employed.",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "I agree"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 8,
+  "fetched_at": "2026-12-18T00:00:50Z"
+ },
+ "output_resume": "builder/2026-12-17/resumes/stubhub--analytics-engineer-i-fintech--75f22378.docx",
+ "output_status": "builder/2026-12-17/status/stubhub--analytics-engineer-i-fintech--75f22378.json",
+ "output_answers": "builder/2026-12-17/answers/stubhub--analytics-engineer-i-fintech--75f22378.json",
+ "output_cover_letter": "builder/2026-12-17/cover_letters/stubhub--analytics-engineer-i-fintech--75f22378.docx",
+ "job_link": "https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5059525101",
+ "apply_link": "https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5059525101",
+ "company_size": "mid",
+ "company_size_basis": "57 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (57 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status (e.g, H-1B visa status) to work at StubHub?  (options: Yes | No)",
+  "[ANSWER, required] This role requires a hybrid work schedule, with 3 days per week in the office at the specified location in the description. Are you willing, and able to work on this schedule for this role?  (options: Yes | No)",
+  "[ANSWER, required] Have you personally written SQL that joins multiple datasets, aggregates the results, and checks that the joins didn’t inflate counts or amounts?  (options: Yes | No)",
+  "[ANSWER, required] Have you built or maintained a recurring report, data model, or pipeline that other people depended on?  (options: Yes | No)",
+  "[ANSWER, required] Have you used SQL to trace a discrepancy in a reported count or amount back to the underlying records?  (options: Yes | No)",
+  "[ANSWER, required] You receive a report and its source data for the first time. Their grand totals match. Is that enough to confirm the totals match for each day?  (options: Yes | No)",
+  "[ANSWER, required] Do you consent to the use of an AI interview assistant to help with note-taking during your conversation?  (options: Yes, I consent. | No, I've updated my preference in the link below.)",
+  "[ANSWER, required] By submitting this application, I affirm that all statements and information provided in my application, resume, and any supporting documents are accurate and truthful to the best of my knowledge. I understand that any falsification, misrepresentation, or omission may result in disqualification from the hiring process or termination if employed.  (options: I agree)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] LinkedIn Profile URL:",
+  "[PROFILE, optional] GitHub Profile",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}
