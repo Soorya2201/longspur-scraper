@@ -1,0 +1,148 @@
+{
+ "job_id": "mecka--robotics-simulation-engineer-real-to-sim--e0f9ad49",
+ "date_folder": "2026-12-17",
+ "key": "ashby:8a5af5c9-ac3a-4d90-b673-74f1032b5548",
+ "company": "Mecka",
+ "title": "Robotics Simulation Engineer, Real-to-Sim",
+ "url": "https://jobs.ashbyhq.com/mecka.ai/8a5af5c9-ac3a-4d90-b673-74f1032b5548",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 68,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "Toronto GTA",
+  "Toronto, ON"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c++",
+  "cuda",
+  "python",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$180K – $275K • Offers Equity",
+ "posted_at": "2026-12-17T21:56:12Z",
+ "first_seen": "2026-12-18T22:05:59Z",
+ "job_description": "ABOUT MECKA AI\n\nMecka AI is building the data infrastructure layer for robotics and embodied AI.\nWe design and operate global systems for data capture, data labeling, and hardware-enabled workflows used by leading AI labs and robotics companies to train and validate humanoid and embodied AI systems.\nWe work closely with frontier robotics teams to bridge real-world data, simulation, learning-based systems, and deployed hardware.\n\n\nTHE ROLE\n\nAt Mecka, you’ll turn recordings of real manipulation tasks into simulations that robotics teams can use to train and evaluate policies. You’ll own the physics of each task and show where simulated behavior matches what happens on a real robot.\n\n\nWHAT YOU'LL DO\n\n - Reconstruct workspaces from camera recordings, scans and robot logs. Align the scene, objects and robot in a common coordinate frame.\n\n - Build reusable models of articulated objects. For a drawer, use measured motion and force to tune joint limits, friction and resistance.\n\n - Turn demonstrations into repeatable tasks with reset conditions, meaningful variations and automatic success checks.\n\n - Replay the same actions in simulation and on hardware. Compare trajectories, contact timing and failure cases to find the source of mismatches.\n\n - Work with robot learning engineers to test whether policies that improve in simulation also perform better on the physical task.\n\n - Write Python tools to catch unstable contacts, broken resets and changes in task difficulty when assets or physics engines change.\n\n\nWHAT YOU BRING\n\nMust-have\n\n - You’ve built and shipped robotics simulations in industry that other engineers used for training, testing or evaluating robots.\n\n - You know at least one simulation stack in depth, such as NVIDIA Isaac Sim, Isaac Lab, Newton or MuJoCo. You can diagnose solver and contact issues in your own code.\n\n - You’ve built a real-to-sim or real-to-sim-to-real pipeline for a physical task. You can explain how you measured the gap, what you changed and how you verified the result.\n\nNice-to-have\n\n - Experience estimating physical parameters from sensor data or robot trajectories.\n\n - Experience scaling parallel simulation or extending a physics engine in C++ or CUDA.\n\n\n\nIf you don't check every box above but believe you can do the job, we encourage you to apply — we're looking for capability and trajectory, not a perfect checklist match.\n\nWe strive to create an inclusive work environment for all; we welcome applicants from all backgrounds and are committed to providing equal opportunities. Should you require any accommodations during the recruitment process, we will partner with you to meet your needs.\n\nWe may use AI-assisted tools to help evaluate applications against the requirements of this role. These tools support our recruiting team in identifying qualified candidates but do not replace human judgment or limit which applications may be reviewed or considered.\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/mecka.ai/8a5af5c9-ac3a-4d90-b673-74f1032b5548/application",
+  "questions": [
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin ",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you authorized to work in the country you currently reside in?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now or in the future require sponsorship to work in the country you reside in?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are your compensation expectations within the posted range for this role?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When are you available to start a new role?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Immediate",
+     "1 weeks' notice",
+     "2 weeks' notice",
+     "More than 2 weeks notice"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you regularly use AI coding tools as a core part of your software development workflow—including generating and reviewing code, debugging, testing, and parallelizing development tasks—to materially increase your engineering velocity?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-18T22:07:06Z"
+ },
+ "output_resume": "builder/2026-12-17/resumes/mecka--robotics-simulation-engineer-real-to-sim--e0f9ad49.docx",
+ "output_status": "builder/2026-12-17/status/mecka--robotics-simulation-engineer-real-to-sim--e0f9ad49.json",
+ "output_answers": "builder/2026-12-17/answers/mecka--robotics-simulation-engineer-real-to-sim--e0f9ad49.json",
+ "output_cover_letter": "builder/2026-12-17/cover_letters/mecka--robotics-simulation-engineer-real-to-sim--e0f9ad49.docx",
+ "job_link": "https://jobs.ashbyhq.com/mecka.ai/8a5af5c9-ac3a-4d90-b673-74f1032b5548",
+ "apply_link": "https://jobs.ashbyhq.com/mecka.ai/8a5af5c9-ac3a-4d90-b673-74f1032b5548/application",
+ "company_size": "small",
+ "company_size_basis": "45 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (45 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you authorized to work in the country you currently reside in?",
+  "[ANSWER, required] Do you now or in the future require sponsorship to work in the country you reside in?",
+  "[ANSWER, required] Are your compensation expectations within the posted range for this role?",
+  "[ANSWER, required] When are you available to start a new role?  (options: Immediate | 1 weeks' notice | 2 weeks' notice | More than 2 weeks notice)",
+  "[ANSWER, required] Do you regularly use AI coding tools as a core part of your software development workflow—including generating and reviewing code, debugging, testing, and parallelizing development tasks—to materially increase your engineering velocity?",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Linkedin",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Phone number"
+ ]
+}

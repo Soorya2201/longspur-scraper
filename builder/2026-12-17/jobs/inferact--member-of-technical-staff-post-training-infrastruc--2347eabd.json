@@ -1,0 +1,157 @@
+{
+ "job_id": "inferact--member-of-technical-staff-post-training-infrastruc--2347eabd",
+ "date_folder": "2026-12-17",
+ "key": "ashby:cd7571a3-4c85-4321-aaa0-e9c3134e8b3c",
+ "company": "Inferact",
+ "title": "Member of Technical Staff - Post-Training Infrastructure",
+ "url": "https://jobs.ashbyhq.com/inferact/cd7571a3-4c85-4321-aaa0-e9c3134e8b3c/application?embed=true",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 84,
+ "priority_company": false,
+ "locations": [
+  "SF",
+  "Remote in USA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "- At least 1 year of experience working on distributed ML, training infrastructure, or",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "debugging",
+  "distributed training",
+  "gpu",
+  "llm",
+  "machine learning",
+  "mixture of experts",
+  "optimization",
+  "vllm"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-18T00:00:00Z",
+ "first_seen": "2026-12-18T22:05:59Z",
+ "job_description": "OVERVIEW\n\nInferact’s mission is to grow vLLM as the world’s AI inference engine and accelerate AI progress by making inference cheaper and faster. Founded by the creators and core maintainers of vLLM, we sit at the intersection of models and hardware, a position that took years to build.\n\n\nABOUT THE ROLE\n\nAt Inferact, you’ll build and operate distributed training and rollout infrastructure for large-scale LLM and multimodal post-training. Working across training frameworks and vLLM, you’ll improve throughput, ensure correctness, and increase system reliability.\n\nYou’ll work closely with internal researchers to support live training runs, debug time-sensitive failures, and restore runs quickly and safely. You may also work directly with customers and external research teams on their post-training infrastructure and workloads. You’ll also contribute to vLLM and related open-source projects.\n\n\nRESPONSIBILITIES\n\n - Own the infrastructure behind distributed post-training and large-scale rollouts, from design through day-to-day operation on GPU clusters.\n\n - Improve end-to-end throughput by optimizing model execution, parallelization, communication, and kernels.\n\n - Ensure correctness across training and inference, including numerical stability, low-precision behavior, and train/serve consistency.\n\n - Make long-running workloads resilient through effective checkpointing, automated recovery, observability, and incident response.\n\n - Enable agent-training workflows and partner with researchers to bring new workloads into production, contributing reusable improvements back to vLLM and related open-source projects.\n\n\nMINIMUM QUALIFICATIONS\n\n - At least 1 year of experience working on distributed ML, training infrastructure, or high-performance inference. Exceptional new graduates with strong relevant research, internship, or open-source experience are also encouraged to apply.\n\n - Hands-on experience with both distributed training and high-performance inference systems, with practical exposure to technologies such as Megatron-LM, FSDP, TorchTitan, vLLM, SGLang, or TensorRT-LLM.\n\n - Strong fundamentals in at least one relevant systems area, with the range and curiosity to work across training, inference, and orchestration.\n\n\nPREFERRED QUALIFICATIONS\n\n - Applied knowledge of PPO, GRPO, or related post-training approaches.\n\n - Experience with veRL, SkyRL, Prime-RL, Miles, slime, or AReaL.\n\n - Experience supporting live training or post-training systems in close collaboration with algorithm researchers, including on-call incident response and root-cause analysis.\n\n - GPU programming, communication optimization, large-scale MoE workloads, influential open-source contributions, or systems research publications.\n\n\nLOGISTICS\n\n - Location: This role is based in San Francisco, California. Will consider remote in the US for exceptional candidates.\n\n - Compensation: Depending on background, skills, and experience, the expected annual salary range for this position is $200,000 - $400,000 USD + equity.\n\n - Visa sponsorship: We sponsor visas on a case-by-case basis.\n\n - Benefits: Inferact offers generous health, dental, and vision benefits as well as 401(k) company match.\n\n \n\nInferact, Inc. is an E-Verify company, and you may review the Notice of E-Verify Participation https://drive.google.com/file/d/1TWSDK2aZycxydMvPle230QSwuQtuNIyM/view?usp=sharing and the Right to Work posters in English and Spanish https://drive.google.com/file/d/1WxUM6hcXhb3CuJ_nWgnMmHF99XsuT9sI/view?usp=sharing.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/inferact/cd7571a3-4c85-4321-aaa0-e9c3134e8b3c/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub Handle",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please share a link to a personal project, open-source contribution, or technical blog post that you're most proud of or find most relevant to this role.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This is an on-site role based in San Francisco. If you're not already local, would you be open to relocating?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about a time you worked hands-on on distributed training infrastructure, such as Megatron-LM, FSDP, or TorchTitan. What was your part, and what did you build or change?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about a time you worked hands-on on a high-performance inference system, such as vLLM, SGLang, or TensorRT-LLM. What did you own, and what did you improve?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about a time a live distributed training or post-training run failed or stalled. How did you diagnose it, restore it, and keep it from happening again?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about your work with post-training or RL frameworks, such as veRL, SkyRL, Prime-RL, Miles, slime, or AReaL. What was your role, and what did you build or change?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-12-18T22:07:06Z"
+ },
+ "output_resume": "builder/2026-12-17/resumes/inferact--member-of-technical-staff-post-training-infrastruc--2347eabd.docx",
+ "output_status": "builder/2026-12-17/status/inferact--member-of-technical-staff-post-training-infrastruc--2347eabd.json",
+ "output_answers": "builder/2026-12-17/answers/inferact--member-of-technical-staff-post-training-infrastruc--2347eabd.json",
+ "output_cover_letter": "builder/2026-12-17/cover_letters/inferact--member-of-technical-staff-post-training-infrastruc--2347eabd.docx",
+ "job_link": "https://jobs.ashbyhq.com/inferact/cd7571a3-4c85-4321-aaa0-e9c3134e8b3c/application?embed=true",
+ "apply_link": "https://jobs.ashbyhq.com/inferact/cd7571a3-4c85-4321-aaa0-e9c3134e8b3c/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Please share a link to a personal project, open-source contribution, or technical blog post that you're most proud of or find most relevant to this role.",
+  "[ANSWER, required] This is an on-site role based in San Francisco. If you're not already local, would you be open to relocating?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, optional] Tell us about a time you worked hands-on on distributed training infrastructure, such as Megatron-LM, FSDP, or TorchTitan. What was your part, and what did you build or change?",
+  "[ANSWER, optional] Tell us about a time you worked hands-on on a high-performance inference system, such as vLLM, SGLang, or TensorRT-LLM. What did you own, and what did you improve?",
+  "[ANSWER, optional] Tell us about a time a live distributed training or post-training run failed or stalled. How did you diagnose it, restore it, and keep it from happening again?",
+  "[ANSWER, optional] Tell us about your work with post-training or RL frameworks, such as veRL, SkyRL, Prime-RL, Miles, slime, or AReaL. What was your role, and what did you build or change?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] GitHub Handle",
+  "[PROFILE, required] Resume"
+ ]
+}
