@@ -1,0 +1,206 @@
+{
+ "job_id": "nooks--member-of-technical-staff--0a4662a0",
+ "date_folder": "2026-12-17",
+ "key": "ashby:0459c81d-6eae-411a-b4e4-cfb396146fa6",
+ "company": "Nooks",
+ "title": "Member of Technical Staff",
+ "url": "https://jobs.ashbyhq.com/nooks/0459c81d-6eae-411a-b4e4-cfb396146fa6",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 57,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Fransisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "debugging"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$230K – $325K • Offers Equity",
+ "posted_at": "2026-12-17T23:55:27Z",
+ "first_seen": "2026-12-18T02:06:09Z",
+ "job_description": "ABOUT NOOKS.AI http://Nooks.ai:\n\nNooks is the Revenue Agent Platform where human sellers and AI agents work together to drive pipeline and win more deals. Sellers and agents operate within a single platform, sharing account context and infrastructure across the entire revenue lifecycle, from first touch to renewal. Trained on over a billion real sales interactions, Nooks agents learn and improve outcomes with every deal. More than 2,000 companies run their revenue teams on Nooks. We are backed by General Catalyst CVF, Kleiner Perkins, Lachy Groom and other investors.\n\n\n\n\nBUILD THE FUTURE OF AI-POWERED WORK\n\nAt Nooks, we're building AI agents that automate the most important function for every company: revenue generation.\n\nAs an Applied AI Researcher, you’ll train the models that power agents our customers interact with every day. The work is hands-on, with a focus on training models from scratch. You’ll own the outcome from the first experiment through deployment, then use what you learn in production to improve the next model.\n\n\n\n\nWHAT YOU'LL DO\n\n - Train models from scratch. Design and run experiments, make decisions about training data and model architecture, and diagnose issues as they arise during training.\n\n - Build evaluations that show whether a model is ready to ship. Use ablations and failure analysis to understand which changes improved performance and where the model still falls short.\n\n - Own the path from research to production. Work with engineering to deploy models, monitor their performance, and investigate failures that surface in real customer use.\n\n - Work with Product and Engineering to turn customer feedback and production observations into research questions and measurable improvements.\n\n - Communicate results clearly. Document what you tested, what the evidence supports, and which tradeoffs matter for the next experiment or release.\n\n\nWHAT WE'RE LOOKING FOR\n\n - You’ve trained models hands-on and shipped them into production. You can explain the decisions you owned, how you evaluated the model, and what you learned after launch.\n\n - You have experience training models from scratch and can reason about how data, architecture, and training choices affect model behavior.\n\n - You design rigorous experiments and write the code to run them. You can debug a training run, interpret an ambiguous result, and decide what to test next.\n\n - You communicate clearly across research, engineering, and product. You can explain both a technical finding and what it means for customers.\n\n - Industry experience training models for agents is a plus. A PhD or published research is welcome, and we put the most weight on the models you’ve trained and shipped.\n\n - You can work a hybrid schedule from our San Francisco office.\n\n\nHOW WE WORK\n\n - Ownership. You’ll follow your work through deployment and stay accountable for how it performs in production.\n\n - Customer Empathy. You’ll learn how customers use our agents and use that context to decide which model failures are worth solving first.\n\n - Intensity. We move quickly on problems that matter to customers and follow through until we see an improvement.\n\n - Agency. The ideas that can change the trajectory of a product or company can come from anywhere.\n\n - AI-native. We use AI tools in our own work and share what helps us do that work better.\n\n\n\n\nEQUAL EMPLOYMENT OPPORTUNITY STATEMENT\n\nNooks is an equal opportunity employer committed to fostering a diverse and inclusive workforce. We believe in providing equal employment opportunities to all individuals regardless of race, color, religion, gender, gender identity, sexual orientation, national origin, age, disability, veteran status, or any other characteristic protected by law.  \n\nNooks does not discriminate in hiring, promotion, compensation, or any other employment practices, and we are committed to ensuring a workplace that is free from discrimination, harassment, and retaliation. We encourage individuals from all backgrounds to apply and join our team.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/nooks/0459c81d-6eae-411a-b4e4-cfb396146fa6/application",
+  "questions": [
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Full Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email Address",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "It's ok to text me updates on my application.",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you able to come in to the San Francisco office, at least, on a hybrid basis?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes, I live locally",
+     "Yes, but I will need to relocate",
+     "No. I do not live locally nor do I plan to relocate"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Where did you hear about us?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What gender do you identify with?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Female",
+     "Male",
+     "Decline to self identify"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Are you Hispanic/Latino?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No",
+     "Decline to self identify"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you a protected Veteran?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "No, I am not a protected veteran",
+     "Yes, I identify as one or more of the classifications of a protected veteran",
+     "I don't wish to answer"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Disability Status",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I have a disability, or have had one in the past",
+     "I do not have a disability and have not had one in the past",
+     "I do not want to answer"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States? (Yes/No)",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B, TN, etc.)?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If yes, please let us know what kind and the expiration date.",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-12-18T02:07:21Z"
+ },
+ "output_resume": "builder/2026-12-17/resumes/nooks--member-of-technical-staff--0a4662a0.docx",
+ "output_status": "builder/2026-12-17/status/nooks--member-of-technical-staff--0a4662a0.json",
+ "output_answers": "builder/2026-12-17/answers/nooks--member-of-technical-staff--0a4662a0.json",
+ "output_cover_letter": "builder/2026-12-17/cover_letters/nooks--member-of-technical-staff--0a4662a0.docx",
+ "job_link": "https://jobs.ashbyhq.com/nooks/0459c81d-6eae-411a-b4e4-cfb396146fa6",
+ "apply_link": "https://jobs.ashbyhq.com/nooks/0459c81d-6eae-411a-b4e4-cfb396146fa6/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] It's ok to text me updates on my application.",
+  "[ANSWER, required] Are you able to come in to the San Francisco office, at least, on a hybrid basis?  (options: Yes, I live locally | Yes, but I will need to relocate | No. I do not live locally nor do I plan to relocate)",
+  "[ANSWER, optional] Where did you hear about us?",
+  "[ANSWER, required] Are you Hispanic/Latino?  (options: Yes | No | Decline to self identify)",
+  "[ANSWER, required] Are you legally authorized to work in the United States? (Yes/No)  (options: Yes | No)",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status (e.g., H-1B, TN, etc.)?  (options: Yes | No)",
+  "[ANSWER, optional] If yes, please let us know what kind and the expiration date.",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn Profile URL",
+  "[PROFILE, required] Full Name",
+  "[PROFILE, required] Email Address",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Location",
+  "[EEO - do not auto-answer, required] What gender do you identify with?  (options: Female | Male | Decline to self identify)",
+  "[EEO - do not auto-answer, required] Are you a protected Veteran?  (options: No, I am not a protected veteran | Yes, I identify as one or more of the classifications of a protected veteran | I don't wish to answer)",
+  "[EEO - do not auto-answer, required] Disability Status  (options: I have a disability, or have had one in the past | I do not have a disability and have not had one in the past | I do not want to answer)"
+ ]
+}
