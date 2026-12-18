@@ -1,0 +1,86 @@
+{
+ "job_id": "composio--search-and-optimization-engineer--24bdedf1",
+ "date_folder": "2026-12-17",
+ "key": "ashby:3b53bba3-0f24-400a-b095-89800c559976",
+ "company": "Composio",
+ "title": "Search and Optimization Engineer",
+ "url": "https://jobs.ashbyhq.com/composio/3b53bba3-0f24-400a-b095-89800c559976",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 84,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "agents",
+  "databases",
+  "embeddings",
+  "evaluation",
+  "information retrieval",
+  "optimization",
+  "python",
+  "redis",
+  "rest apis",
+  "statistics",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$200K – $400K",
+ "posted_at": "2026-12-18T07:30:58Z",
+ "first_seen": "2026-12-18T08:06:23Z",
+ "job_description": "Composio exposes 20,000+ tools across 2,000+ apps via MCP and direct APIs. You will own tool search: picking the right few tools for each user and task within latency and context budgets. Models write the queries and nobody clicks; feedback is whether the agent called a tool, whether it succeeded, and whether it searched again. Too few tools miss the action; too many waste tokens and hurt selection.\n\n\nWHAT YOU'LL DO\n\n - Own the TypeScript search pipeline end to end: embeddings, hybrid vector and keyword retrieval merged with reciprocal rank fusion, sampling, reranking, and pruning\n\n - Balance recall, latency, and token cost across search traces, the reranked-results cache, and regional deployments like our EU index and endpoints\n\n - Own live evaluation: audit model-labelled live search samples, catch when offline scores stop predicting re-query and call-success rates, and work with our separate evals team, which owns benchmarks\n\n - Solve cold-start ranking for new apps without usage history, and own adjacent quantitative optimization work\n\n\nMUST HAVE\n\n - Production ranking: You've owned a production search, ranking, ads, pricing, or trading system with implicit feedback, know where selection bias, variance, and proxy metrics fail, and inspect raw data before tuning models\n\n - Statistics: Depth in ranking, experimentation, or statistics on messy observational data, including diagnosing offline-to-online metric drift\n\n - Production code: You ship serving code and reason about caching, latency, and storage beneath the ranker. Our stack is TypeScript and Python; one is enough on day one\n\n - AI tools: You build daily with coding agents, catch silent logic and statistical bugs in their output, and verify what you merge\n\n - Teaching: Your design reviews and pairing strengthen earlier-career engineers' technical judgment\n\n\nNICE TO HAVE\n\n - Multi-stage retrieval: hybrid lexical/dense search, rank fusion, reranker calibration, or pruning\n\n - Calibrating model-generated labels against behavioral signals, or cold-start ranking over large catalogs\n\n - Production work with Postgres, Redis, or ClickHouse\n\n\nWHAT WE VALUE\n\n - Earn and protect user trust. People hand us their credentials and let agents act for them. We don't trade that away to ship faster, and when we get something wrong, we say so and fix the cause\n\n - Embrace change, evolve relentlessly. We replace what we built last year when there's a better way, as we did with our own Postgres queue\n\n - Good enough is never great enough. We read the query plan, the trace and the diff, and we fix what we find, even outside our own area\n\n - Mastery, with range. Everyone here is deep in something, and works across the stack anyway\n\n\nWORKING HERE\n\n - San Francisco, in person\n\n - The role includes some on-call, shared across engineering\n\n - Interviews: a call, then a day in SF: walk us through something you built (slides are fine), and work on a problem with AI tools. An answer within 48 hours\n\nTo apply: Tell us about an offline metric that improved while live outcomes didn't: how you diagnosed the gap, and what replaced it.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/composio/3b53bba3-0f24-400a-b095-89800c559976/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-18T08:07:44Z"
+ },
+ "output_resume": "builder/2026-12-17/resumes/composio--search-and-optimization-engineer--24bdedf1.docx",
+ "output_status": "builder/2026-12-17/status/composio--search-and-optimization-engineer--24bdedf1.json",
+ "output_answers": "builder/2026-12-17/answers/composio--search-and-optimization-engineer--24bdedf1.json",
+ "output_cover_letter": "builder/2026-12-17/cover_letters/composio--search-and-optimization-engineer--24bdedf1.docx",
+ "job_link": "https://jobs.ashbyhq.com/composio/3b53bba3-0f24-400a-b095-89800c559976",
+ "apply_link": "https://jobs.ashbyhq.com/composio/3b53bba3-0f24-400a-b095-89800c559976/application",
+ "company_size": "small",
+ "company_size_basis": "19 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (19 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}
