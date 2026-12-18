@@ -75,7 +75,7 @@
    },
    {
     "label": "Why do you want to join Hyperbolic?",
-    "required": true,
+    "required": false,
     "type": "LongText",
     "options": [],
     "kind": "custom"
@@ -104,7 +104,7 @@
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 4,
-  "fetched_at": "2026-12-11T14:34:12Z"
+  "fetched_at": "2026-12-18T18:31:38Z"
  },
  "output_resume": "builder/2026-12-09/resumes/hyperbolic--security-engineer--73bf5bda.docx",
  "output_status": "builder/2026-12-09/status/hyperbolic--security-engineer--73bf5bda.json",
@@ -117,7 +117,7 @@
  "cover_letter_needed": "no",
  "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "[ANSWER, required] Why do you want to join Hyperbolic?",
+  "[ANSWER, optional] Why do you want to join Hyperbolic?",
   "[ANSWER, required] This role is scheduled to work on-site at our San Francisco office on Mondays, Tuesdays, and Thursdays. Can you work this on-site schedule, with or without reasonable accommodation?",
   "[ANSWER, required] Are you legally authorized to work in the United States?",
   "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status (e.g., H-1B, TN visa, etc.)?",

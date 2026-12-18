@@ -100,7 +100,7 @@
     "kind": "profile"
    },
    {
-    "label": "To qualify for this position, you must be a citizen of the U.S, who is eligible to obtain and maintain a U.S. personnel security clearance. Do you meet this requirement?",
+    "label": "Eligibility to obtain and maintain a U.S. personnel security clearance.",
     "required": true,
     "type": "multi_value_single_select",
     "options": [
@@ -221,7 +221,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 7,
-  "fetched_at": "2026-12-11T14:34:07Z"
+  "fetched_at": "2026-12-18T18:31:35Z"
  },
  "output_resume": "builder/2026-12-03/resumes/leolabs-inc--embedded-software-engineer-pipeline--409021ba.docx",
  "output_status": "builder/2026-12-03/status/leolabs-inc--embedded-software-engineer-pipeline--409021ba.json",
@@ -235,7 +235,7 @@
  "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
  "application_questions": [
   "[ANSWER, optional] Cover Letter",
-  "[ANSWER, required] To qualify for this position, you must be a citizen of the U.S, who is eligible to obtain and maintain a U.S. personnel security clearance. Do you meet this requirement?  (options: Yes | No)",
+  "[ANSWER, required] Eligibility to obtain and maintain a U.S. personnel security clearance.  (options: Yes | No)",
   "[ANSWER, required] Do you have 7+ years of professional experience in embedded software or digital hardware development, including substantial hands-on FPGA development experience?  (options: Yes | No)",
   "[ANSWER, required] Do you have strong programming experience in C/C++ and practical experience using Python for scripting, testing, or engineering automation?  (options: Yes | No)",
   "[ANSWER, required] Do you have hands-on experience developing and verifying RTL designs using Verilog, SystemVerilog, or VHDL and FPGA development toolchains such as Vivado or Quartus?  (options: Yes | No)",

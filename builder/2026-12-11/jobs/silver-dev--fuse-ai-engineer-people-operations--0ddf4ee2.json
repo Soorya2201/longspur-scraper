@@ -52,6 +52,13 @@
     "kind": "profile"
    },
    {
+    "label": "Please briefly describe your experience in products with PMF only, and your contribution to them. Avoid personal or stealth projects. If you do not have this kind of experience, please specify.   ",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "LinkedIn URL",
     "required": true,
     "type": "String",
@@ -116,8 +123,8 @@
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 4,
-  "fetched_at": "2026-12-11T14:33:57Z"
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-18T18:31:59Z"
  },
  "output_resume": "builder/2026-12-11/resumes/silver-dev--fuse-ai-engineer-people-operations--0ddf4ee2.docx",
  "output_status": "builder/2026-12-11/status/silver-dev--fuse-ai-engineer-people-operations--0ddf4ee2.json",
@@ -130,6 +137,7 @@
  "cover_letter_needed": "no",
  "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
+  "[ANSWER, required] Please briefly describe your experience in products with PMF only, and your contribution to them. Avoid personal or stealth projects. If you do not have this kind of experience, please specify.",
   "[ANSWER, required] Do you have experience with live coding interviews? If not, are you willing to practice in preparation for them if required?",
   "[ANSWER, required] Why are you interested in this position?",
   "[ANSWER, required] Where did you hear about this job?  (options: Recruiter | Referral | Website | Linkedin | Indeed | X (formerly Twitter) | Job alerts email | Discord | Telegram | Reddit | None of the above)",

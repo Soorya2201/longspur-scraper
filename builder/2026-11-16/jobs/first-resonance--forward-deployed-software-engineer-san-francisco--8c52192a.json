@@ -58,19 +58,32 @@
     "kind": "profile"
    },
    {
-    "label": "Visa Support",
+    "label": "Work Authorization",
     "required": true,
     "type": "ValueSelect",
     "options": [
-     "Yes",
-     "No"
+     "Yes, I will require sponsorship now or in the future",
+     "No, I will not require sponsorship"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Export Controls: Are you a \"U.S. person\" as defined in the International Traffic in Arms Regulations (22 CFR 120.62)?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "U.S. citizen or national",
+     "Lawful permanent resident (Green Card holder)",
+     "Admitted to the U.S. as a refugee (8 U.S.C. 1157)",
+     "Granted asylum in the U.S. (8 U.S.C. 1158)",
+     "None of the above"
     ],
     "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 1,
-  "fetched_at": "2026-12-11T14:34:20Z"
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-18T18:31:49Z"
  },
  "output_resume": "builder/2026-11-16/resumes/first-resonance--forward-deployed-software-engineer-san-francisco--8c52192a.docx",
  "output_status": "builder/2026-11-16/status/first-resonance--forward-deployed-software-engineer-san-francisco--8c52192a.json",
@@ -83,7 +96,8 @@
  "cover_letter_needed": "no",
  "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
-  "[ANSWER, required] Visa Support  (options: Yes | No)",
+  "[ANSWER, required] Work Authorization  (options: Yes, I will require sponsorship now or in the future | No, I will not require sponsorship)",
+  "[ANSWER, required] Export Controls: Are you a \"U.S. person\" as defined in the International Traffic in Arms Regulations (22 CFR 120.62)?  (options: U.S. citizen or national | Lawful permanent resident (Green Card holder) | Admitted to the U.S. as a refugee (8 U.S.C. 1157) | Granted asylum in the U.S. (8 U.S.C. 1158) | None of the above)",
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
   "[PROFILE, required] Resume"

@@ -69,11 +69,25 @@
     "type": "File",
     "options": [],
     "kind": "profile"
+   },
+   {
+    "label": "Tell us about a wireless issue you debugged across radio, driver, or application layers. In a few sentences, name the chipset or tool, packet or log symptom, root cause, and change or measurement that confirmed the fix.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Optional: link to a driver patch, wireless analysis, test harness, or technical write-up you made.",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 0,
-  "fetched_at": "2026-12-11T14:35:59Z"
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-18T18:33:26Z"
  },
  "output_resume": "builder/older/resumes/specter--wireless-software-engineer--5797f2cb.docx",
  "output_status": "builder/older/status/specter--wireless-software-engineer--5797f2cb.json",
@@ -86,6 +100,8 @@
  "cover_letter_needed": "no",
  "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
+  "[ANSWER, required] Tell us about a wireless issue you debugged across radio, driver, or application layers. In a few sentences, name the chipset or tool, packet or log symptom, root cause, and change or measurement that confirmed the fix.",
+  "[ANSWER, optional] Optional: link to a driver patch, wireless analysis, test harness, or technical write-up you made.",
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
   "[PROFILE, optional] Linkedin",
