@@ -22,8 +22,9 @@ from . import pmap
 def fetch(company: dict, ctx) -> list:
     rows, seen = [], set()
     sep = "&" if "?" in company["list_url"] else "?"
+    offset = 0                    # some sites (apply.deloitte.com) ignore jobRecordsPerPage and serve 10 a page
     for page in range(int(company.get("pages", 6))):
-        url = f"{company['list_url']}{sep}jobRecordsPerPage=50&jobOffset={page * 50}"
+        url = f"{company['list_url']}{sep}jobRecordsPerPage=50&jobOffset={offset}"
         soup = BeautifulSoup(get_text(url, headers={"Accept": "text/html"}), "html.parser")
         found = 0
         for a in soup.select('a.link_result[href*="/JobDetail/"], h3 a[href*="/JobDetail/"]'):
@@ -34,9 +35,13 @@ def fetch(company: dict, ctx) -> list:
             found += 1
             art = a.find_parent("article") or a.find_parent("li") or a.parent
             place = art.select_one(".list-item-location") if art else None
+            if place is None and art:    # Deloitte: "Deloitte US | Deloitte Consulting LLP | Lake Mary, Florida, United States"
+                spans = art.select(".article__header__text__subtitle span")
+                place = spans[-1] if spans else None
             rows.append((href, a.get_text(" ", strip=True), [place.get_text(" ", strip=True)] if place else None))
         if not found:
             break
+        offset += found
     ctx.stats.setdefault(company["name"], {})["board_total"] = len(rows)
     cands = [r for r in rows if ctx.prefilter(r[1], r[2])]
 

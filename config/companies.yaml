@@ -1837,6 +1837,61 @@
   base: https://careers.bcg.com/global/en
   keywords: [forward deployed, AI engineer, AI scientist, data scientist, machine learning, software engineer, BCG X]
   priority: true
+# --- Big consulting firms (added 2026-12-18; none of their roles reached Longspur before) ---------------------
+- name: McKinsey
+  ats: firecrawl            # mckinsey.com drops plain HTTP clients; ~20 results a search page, so targeted US searches
+  list_urls:
+  - https://www.mckinsey.com/careers/search-jobs?query=data&countries=United%20States
+  - https://www.mckinsey.com/careers/search-jobs?query=software&countries=United%20States
+  - https://www.mckinsey.com/careers/search-jobs?query=AI&countries=United%20States
+  - https://www.mckinsey.com/careers/search-jobs?query=analyst&countries=United%20States
+  link_pattern: /careers/search-jobs/jobs/[a-z0-9-]+-\d+$
+  every_hours: 48
+  min_hours: 24
+  detail_budget: 6
+  priority: true
+- name: Bain
+  ats: firecrawl            # Cloudflare-fronted; the page shows ~10 roles and ignores keyword filters (partial coverage)
+  list_urls:
+  - https://www.bain.com/careers/find-a-role/
+  link_pattern: /careers/find-a-role/position/\?jobid=\d+
+  keep_query: true
+  every_hours: 72
+  min_hours: 24
+  detail_budget: 4
+  priority: true
+- name: KPMG
+  ats: firecrawl            # kpmguscareers.com renders the search client-side; job links carry ?jobId=
+  list_urls:
+  - https://www.kpmguscareers.com/job-search/?keyword=data
+  - https://www.kpmguscareers.com/job-search/?keyword=software
+  - https://www.kpmguscareers.com/job-search/?keyword=AI
+  link_pattern: /jobdetail/\?jobId=\d+
+  keep_query: true
+  every_hours: 48
+  min_hours: 24
+  detail_budget: 6
+  priority: true
+- name: Deloitte
+  ats: avature              # apply.deloitte.com (US); ?search= filters by keyword
+  list_url: https://apply.deloitte.com/en_US/careers/SearchJobs/?search=software
+  pages: 30                 # 10 a page here, ~500 results
+  priority: true
+- name: Deloitte (AI and data)
+  ats: avature
+  list_url: https://apply.deloitte.com/en_US/careers/SearchJobs/?search=AI%20data
+  pages: 20
+  priority: true
+- name: Deloitte (machine learning)
+  ats: avature
+  list_url: https://apply.deloitte.com/en_US/careers/SearchJobs/?search=machine%20learning
+  pages: 10
+  priority: true
+- name: EY
+  ats: successfactors       # careers.ey.com (global); only US rows are kept
+  base: https://careers.ey.com/ey
+  keywords: [software, developer, data, AI, machine learning]
+  priority: true
 
 # === 🌏 INTERNATIONAL NEW-GRAD EMPLOYERS (added 2026-11-04) ===========================================
 # Companies that both posted US new-grad roles in the last 2 years (SimplifyJobs) and filed 20+ certified H-1B LCAs

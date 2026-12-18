@@ -35,7 +35,7 @@ def parse_rows(html: str) -> list:
             continue
         locs = re.findall(r'<span class="jobLocation">\s*(.*?)\s*</span>', row, re.S)
         out.append((a.group(1), unescape(re.sub(r"<[^>]+>", "", a.group(2))).strip(),
-                    unescape(re.sub(r"\s+", " ", locs[-1])).strip() if locs else ""))
+                    unescape(re.sub(r"\s+", " ", re.sub(r"<small.*?</small>|<[^>]+>", "", locs[-1], flags=re.S))).strip() if locs else ""))
     return out
 
 
