@@ -19,6 +19,28 @@ from .jsonld import parse_jobposting
 
 FEED = "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json"
 _ashby_boards: dict = {}
+MIN_DESC = 300          # shorter than this is a title or a JS shell, not a job description: retried later
+MAX_TRIES = 4
+
+
+def _workable(u) -> str:
+    """apply.workable.com/<account>/j/<shortcode>: the page is rendered by JavaScript (its HTML holds only the
+    title), so read the public v2 job API instead."""
+    m = re.match(r"/([^/]+)/j/([A-Za-z0-9]+)", u.path)
+    if not m:
+        return ""
+    j = get_json(f"https://apply.workable.com/api/v2/accounts/{m.group(1)}/jobs/{m.group(2)}")
+    return "\n".join(html_to_text(j.get(k) or "") for k in ("description", "requirements", "benefits"))
+
+
+def _smartrecruiters(u, ident) -> str:
+    m = re.match(r"/([^/]+)/", u.path)
+    if not m:
+        return ""
+    j = get_json(f"https://api.smartrecruiters.com/v1/companies/{m.group(1)}/postings/{ident}")
+    secs = ((j.get("jobAd") or {}).get("sections") or {})
+    return "\n".join(html_to_text((secs.get(k) or {}).get("text") or "")
+                     for k in ("companyDescription", "jobDescription", "qualifications", "additionalInformation"))
 
 
 def resolve_description(url: str) -> str:
@@ -43,6 +65,10 @@ def resolve_description(url: str) -> str:
             _ashby_boards[org] = {j["id"]: j for j in get_json(f"https://api.ashbyhq.com/posting-api/job-board/{org}").get("jobs", [])}
         j = _ashby_boards[org].get(ident[1])
         return (j or {}).get("descriptionPlain", "")
+    if u.netloc == "apply.workable.com":
+        return _workable(u)
+    if ident and ident[0] == "smartrecruiters" and u.netloc.endswith("smartrecruiters.com"):
+        return _smartrecruiters(u, ident[1])
     if "myworkdayjobs.com" in u.netloc:
         tenant = u.netloc.split(".")[0]
         path = re.sub(r"^/(?:[a-z]{2}-[A-Z]{2}/)?", "/", u.path)
@@ -75,7 +101,11 @@ def fetch(company: dict, ctx) -> list:
         picked.append(l)
 
     budget = int(ctx.profile.get("limits", {}).get("simplify_description_budget", 150))
-    todo = sorted((l for l in picked if not (ctx.cache.get(f"simplify:{l['id']}") or {}).get("d")),
+    def needs(l):   # never fetched, or fetched but too short to score on (retried up to MAX_TRIES runs)
+        rec = ctx.cache.get(f"simplify:{l['id']}") or {}
+        return len((rec.get("d") or "").strip()) < MIN_DESC and rec.get("tries", 0) < MAX_TRIES
+
+    todo = sorted((l for l in picked if needs(l)),
                   key=lambda l: (not l["_wanted"], -(l.get("date_posted") or 0)))[:budget]   # CA/TX/remote, then newest
 
     def describe(l):
@@ -98,5 +128,5 @@ def fetch(company: dict, ctx) -> list:
             sponsorship=l.get("sponsorship", ""),
         ))
     ctx.stats.setdefault(company["name"], {})["descriptions_pending"] = sum(
-        1 for l in picked if not (ctx.cache.get(f"simplify:{l['id']}") or {}).get("d"))
+        1 for l in picked if needs(l))
     return jobs
