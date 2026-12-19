@@ -93,11 +93,11 @@ Hebbia,yes,ashby,https://jobs.ashbyhq.com/hebbia-ai,yes,6,
 HeyGen,yes,greenhouse,https://job-boards.greenhouse.io/heygen,yes,9,
 HPE,yes,workday,https://hpe.wd5.myworkdayjobs.com/Jobsathpe,yes,62,
 Hugging Face,yes,workable,,yes,1,
-IBM,yes,ibm,,yes,163,
+IBM,yes,ibm,,yes,167,
 Imbue,yes,greenhouse,https://job-boards.greenhouse.io/imbue,yes,1,
 Intel,yes,workday,https://intel.wd1.myworkdayjobs.com/External,yes,22,
 Johnson Controls,yes,workday,https://jci.wd5.myworkdayjobs.com/JCI,yes,3,
-JPMorgan Chase,yes,oracle,https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs,no,0,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+JPMorgan Chase,yes,oracle,https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs,no,0,HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://jpmc.fa.oraclecloud.com/hcmRestApi/resourc
 Kentik,yes,greenhouse,https://job-boards.greenhouse.io/kentik,yes,0,
 Keysight,yes,jibe,https://jobs.keysight.com/,no,0,"ConnectTimeout: HTTPSConnectionPool(host='jobs.keysight.com', port=443): Max retries exceeded with url: /api/jobs?page=1"
 Khan Academy,yes,greenhouse,https://job-boards.greenhouse.io/khanacademy,yes,0,
@@ -239,7 +239,7 @@ ACI Worldwide ,,oracle,/jobs,yes,0,
 Acxiom,,workday,https://acxiomllc.wd5.myworkdayjobs.com/AcxiomUSA,yes,0,
 Adient,,workday,https://adient.wd3.myworkdayjobs.com/External,yes,0,
 Adobe,,workday,https://adobe.wd5.myworkdayjobs.com/external_experienced,yes,15,
-ADT,,oracle,/jobs,yes,3,
+ADT,,oracle,/jobs,no,0,HTTPError: 503 Server Error: Service Unavailable for url: https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/
 AeroVironment,,workday,https://avav.wd1.myworkdayjobs.com/avav,yes,10,
 Affirm,,greenhouse,https://job-boards.greenhouse.io/affirm,yes,7,
 AG Technologies,,smartrecruiters,https://jobs.smartrecruiters.com/AGTechnologies1,yes,43,
@@ -290,7 +290,7 @@ Apptronik,,greenhouse,https://job-boards.greenhouse.io/apptronik,yes,4,
 Aptiv,,workday,https://aptiv.wd5.myworkdayjobs.com/aptiv_careers,yes,8,
 Arbor Energy,,greenhouse,https://job-boards.greenhouse.io/arborenergy,yes,0,
 Arc Institute,,greenhouse,https://job-boards.greenhouse.io/arcinstitute,yes,4,
-Arcadis,,oracle,https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs,yes,0,
+Arcadis,,oracle,https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs,no,0,HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://ebcs.fa.em2.oraclecloud.com/hcmRestApi/res
 Archer Aviation,,greenhouse,https://job-boards.greenhouse.io/archer56,yes,0,
 Arize,,greenhouse,https://job-boards.greenhouse.io/arizeai,yes,1,
 Arizona State University,,workday,https://asuep.wd5.myworkdayjobs.com/ASUEP,yes,0,
@@ -344,9 +344,9 @@ blend360,,smartrecruiters,https://jobs.smartrecruiters.com/Blend360,yes,0,
 Block,,greenhouse,https://job-boards.greenhouse.io/block,yes,14,
 Bloom Energy,,workday,https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers,yes,3,
 Bloomberg Industry Group,,workday,https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site,yes,0,
-Blue Cross Blue Shield of Michigan,,oracle,/jobs,yes,0,
+Blue Cross Blue Shield of Michigan,,oracle,/jobs,no,0,HTTPError: 503 Server Error: Service Unavailable for url: https://ejko.fa.us2.oraclecloud.com/hcmRestApi/resources/lates
 Blue Origin,,workday,https://blueorigin.wd5.myworkdayjobs.com/blueorigin,yes,15,
-Blue Shield of California,,oracle,https://ecge.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/jobs,yes,4,
+Blue Shield of California,,oracle,https://ecge.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/jobs,no,0,HTTPError: 503 Server Error: Service Unavailable for url: https://ecge.fa.us2.oraclecloud.com/hcmRestApi/resources/lates
 Blue Yonder,,workday,https://jda.wd5.myworkdayjobs.com/JDA_Careers,yes,0,
 BlueCross BlueShield of South Carolina,,workday,https://ourhrconnect.wd501.myworkdayjobs.com/SCBlues,yes,0,
 Board sweep,,sweep,,yes,4771,
@@ -493,7 +493,7 @@ Elsevier,,workday,https://relx.wd3.myworkdayjobs.com/ElsevierJobs,no,0,Deferred:
 Eluvio,,workable,,yes,1,
 Ema,,ashby,https://jobs.ashbyhq.com/ema,yes,5,
 Embry-Riddle Aeronautical University,,workday,https://embryriddle.wd1.myworkdayjobs.com/External,yes,1,
-Emerson Electric,,oracle,/jobs,yes,11,
+Emerson Electric,,oracle,/jobs,no,0,HTTPError: 503 Server Error: Service Unavailable for url: https://hdjq.fa.us2.oraclecloud.com/hcmRestApi/resources/lates
 Emory Healthcare,,icims,,no,0,HTTPError: 504 Server Error: Gateway Time-out for url: https://non-clinical-emory.icims.com/jobs/search?ss=1&in_iframe=1
 Emory University,,icims,,no,0,HTTPError: 504 Server Error: Gateway Time-out for url: https://staff-emory.icims.com/jobs/search?ss=1&in_iframe=1&pr=0
 Encova,,workday,https://encova.wd1.myworkdayjobs.com/Search,yes,0,
@@ -593,7 +593,7 @@ Hilcorp Energy,,workday,https://hec.wd5.myworkdayjobs.com/Hilcorp_Energy_Company
 Hitachi Energy,,workday,https://hitachi.wd1.myworkdayjobs.com/hitachi,yes,5,
 HNTB,,workday,https://hntb.wd5.myworkdayjobs.com/hntb_careers,yes,2,
 HNTB (university),,workday,https://hntb.wd5.myworkdayjobs.com/HNTB_University_Careers,yes,1,
-Hologic,,oracle,/jobs,yes,3,
+Hologic,,oracle,/jobs,no,0,HTTPError: 503 Server Error: Service Unavailable for url: https://ebwb.fa.us2.oraclecloud.com/hcmRestApi/resources/lates
 Homeward,,greenhouse,https://job-boards.greenhouse.io/homeward,yes,0,
 Honeywell,,oracle,/jobs,yes,0,
 Horizon media,,workday,https://horizonmedia.wd1.myworkdayjobs.com/CareerOpportunities,yes,0,
@@ -621,7 +621,7 @@ Intapp,,workday,https://intapp.wd1.myworkdayjobs.com/Intapp,yes,0,
 INTEGRIS Health,,oracle,/jobs,yes,0,
 Integrity,,workday,https://integritymarketing.wd1.myworkdayjobs.com/Integrity,yes,5,
 Intercontinental Exchange,,icims,,no,0,HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-ice.icims.com/jobs/search?ss=1&in_iframe=1&pr=0
-Intertek,,oracle,https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs,yes,0,
+Intertek,,oracle,https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs,no,0,HTTPError: 503 Server Error: Service Unavailable for url: https://hcog.fa.em2.oraclecloud.com/hcmRestApi/resources/lates
 Intuitive Machines (Lanteris Space),,workday,https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace,yes,9,
 Intuitive Surgical,,smartrecruiters,https://jobs.smartrecruiters.com/Intuitive,yes,14,
 Inversion Space,,greenhouse,https://job-boards.greenhouse.io/inversionspace,yes,2,
@@ -906,7 +906,7 @@ Signpost,,greenhouse,https://job-boards.greenhouse.io/signpost,yes,0,
 Silicon Laboratories,,workday,https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers,yes,1,
 Silicon Labs,,workday,https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers,yes,1,
 Simons Foundation,,workday,https://simonsfoundation.wd1.myworkdayjobs.com/simonsfoundationcareers,yes,0,
-Simplify New-Grad feed,,simplify,https://github.com/SimplifyJobs/New-Grad-Positions,yes,1081,
+Simplify New-Grad feed,,simplify,https://github.com/SimplifyJobs/New-Grad-Positions,yes,1080,
 SimVentions,,icims,,no,0,HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-simventions.icims.com/jobs/search?ss=1&in_iframe=
 Skechers,,workday,https://skechers.wd5.myworkdayjobs.com/One-career-site,yes,2,
 Skydio,,ashby,https://jobs.ashbyhq.com/skydio,yes,25,
@@ -972,7 +972,7 @@ Texas A&M International University,,workday,https://tamus.wd1.myworkdayjobs.com/
 Texas A&M Transportation Institute,,workday,https://tamus.wd1.myworkdayjobs.com/TTI_External,yes,3,
 Texas A&M University - Corpus Christi,,workday,https://tamus.wd1.myworkdayjobs.com/TAMUCC_External,yes,0,
 Texas Capital Bank,,workday,https://texascapitalbank.wd12.myworkdayjobs.com/Careers,yes,8,
-Texas Instruments,,oracle,https://careers.ti.com/en/sites/CX/jobs,yes,22,
+Texas Instruments,,oracle,https://careers.ti.com/en/sites/CX/jobs,no,0,HTTPError: 503 Server Error: Service Unavailable for url: https://edbz.fa.us2.oraclecloud.com/hcmRestApi/resources/lates
 The Aerospace Corporation,,workday,https://aero.wd5.myworkdayjobs.com/external,yes,45,
 The Bot Company,,ashby,https://jobs.ashbyhq.com/thebotcompany,yes,5,
 The Children's Mercy Hospital,,icims,,no,0,HTTPError: 504 Server Error: Gateway Time-out for url: https://jobs-childrensmercykc.icims.com/jobs/search?ss=1&in_ifram
@@ -1003,7 +1003,7 @@ TransUnion,,workday,https://transunion.wd5.myworkdayjobs.com/TransUnion,yes,0,
 Travelers,,workday,https://travelers.wd5.myworkdayjobs.com/External,yes,0,
 Trend Micro,,workday,https://trendmicro.wd3.myworkdayjobs.com/External,yes,0,
 Trimble,,workday,https://trimble.wd1.myworkdayjobs.com/TrimbleCareers,yes,5,
-TriNet,,oracle,/jobs,yes,1,
+TriNet,,oracle,/jobs,no,0,HTTPError: 503 Server Error: Service Unavailable for url: https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/
 TRM Labs,,ashby,https://jobs.ashbyhq.com/trm-labs,yes,0,
 True Anomaly,,greenhouse,https://job-boards.greenhouse.io/trueanomalyinc,yes,6,
 Truist Bank,,workday,https://truist.wd1.myworkdayjobs.com/Careers,yes,0,
@@ -1035,7 +1035,7 @@ University of St. Thomas,,icims,,no,0,HTTPError: 504 Server Error: Gateway Time-
 University of Texas at Austin,,workday,https://utaustin.wd1.myworkdayjobs.com/UTstaff,yes,9,
 University of Virginia,,workday,https://uva.wd1.myworkdayjobs.com/uvastudentjobs,yes,0,
 University of Wisconsin System,,workday,https://wisconsin.wd1.myworkdayjobs.com/UW_Comprehensives,yes,0,
-University of Wyoming,,oracle,/jobs,yes,0,
+University of Wyoming,,oracle,/jobs,no,0,HTTPError: 503 Server Error: Service Unavailable for url: https://eeik.fa.us2.oraclecloud.com/hcmRestApi/resources/lates
 Unstructured,,ashby,https://jobs.ashbyhq.com/unstructured,yes,2,
 Unum,,workday,https://unum.wd1.myworkdayjobs.com/external,yes,0,
 USAA,,workday,https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD,yes,1,
@@ -1044,7 +1044,7 @@ Utah State University,,icims,,no,0,HTTPError: 504 Server Error: Gateway Time-out
 Valkyrie,,rippling,https://ats.rippling.com/valkyrie/jobs,yes,0,
 Valmet,,workday,https://valmet.wd103.myworkdayjobs.com/external,yes,0,
 Vanasse Hangen Brustlin,,icims,,no,0,HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-vhb.icims.com/jobs/search?ss=1&in_iframe=1&pr=0
-Vanderbilt University,,oracle,/jobs,yes,0,
+Vanderbilt University,,oracle,/jobs,no,0,HTTPError: 503 Server Error: Service Unavailable for url: https://ecsr.fa.us2.oraclecloud.com/hcmRestApi/resources/lates
 Vanguard,,workday,https://vanguard.wd5.myworkdayjobs.com/contractors_restricted,yes,0,
 Vanta,,ashby,https://jobs.ashbyhq.com/vanta,yes,0,
 Varda Space Industries,,greenhouse,https://job-boards.greenhouse.io/vardaspace,yes,5,
@@ -1055,7 +1055,7 @@ Vercel,,greenhouse,https://job-boards.greenhouse.io/vercel,yes,22,
 Verizon,,workday,https://verizon.wd12.myworkdayjobs.com/verizon-careers,yes,6,
 Verkada,,greenhouse,https://job-boards.greenhouse.io/verkada,yes,17,
 Vertex,,workday,https://vertexinc.wd1.myworkdayjobs.com/VertexInc,yes,0,
-Vertiv,,oracle,/jobs,yes,1,
+Vertiv,,oracle,/jobs,no,0,HTTPError: 503 Server Error: Service Unavailable for url: https://egup.fa.us2.oraclecloud.com/hcmRestApi/resources/lates
 VF,,workday,https://vfc.wd5.myworkdayjobs.com/vfc_careers,yes,1,
 Viasat,,jibe,https://careers.viasat.com/,no,0,"ConnectTimeout: HTTPSConnectionPool(host='careers.viasat.com', port=443): Max retries exceeded with url: /api/jobs?page="
 Viget,,lever,https://jobs.lever.co/viget,yes,0,
@@ -1083,7 +1083,7 @@ Wheel,,ashby,https://jobs.ashbyhq.com/wheel,yes,0,
 Williams-Sonoma,,oracle,/jobs,yes,15,
 Winsupply,,smartrecruiters,https://jobs.smartrecruiters.com/Winsupply1,yes,0,
 WME,,workday,https://wmeimg.wd1.myworkdayjobs.com/WME,yes,0,
-Wood,,oracle,/jobs,yes,0,
+Wood,,oracle,/jobs,no,0,HTTPError: 503 Server Error: Service Unavailable for url: https://ehif.fa.em2.oraclecloud.com/hcmRestApi/resources/lates
 Wood Mackenzie,,workday,https://woodmac.wd3.myworkdayjobs.com/woodmaccareers,yes,1,
 Worcester Polytechnic Institute,,workday,https://wpi.wd5.myworkdayjobs.com/WPI_External_Career_Site,yes,0,
 Workday,,workday,https://workday.wd5.myworkdayjobs.com/Workday,yes,7,
