@@ -94,16 +94,23 @@
     "kind": "custom"
    },
    {
-    "label": "Tell us about something you built, at work, school, or on your own, where you went well past what anyone asked for or would have noticed. What did you own, and what did you work out from the fundamentals?",
+    "label": "Tell us about a production vision model whose behavior changed after launch. In a few sentences, name the task, metric or failure, how you traced it to data or distribution shift, and the evaluation or annotation change you made.",
     "required": true,
     "type": "LongText",
+    "options": [],
+    "kind": "eeo"
+   },
+   {
+    "label": "Optional: link to a model, evaluation write-up, or perception-data project you built.",
+    "required": false,
+    "type": "Url",
     "options": [],
     "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 4,
-  "fetched_at": "2026-12-12T00:55:06Z"
+  "fetched_at": "2026-12-19T01:43:44Z"
  },
  "output_resume": "builder/older/resumes/specter--software-engineer-applied-ai--a60acd43.docx",
  "output_status": "builder/older/status/specter--software-engineer-applied-ai--a60acd43.json",
@@ -119,10 +126,11 @@
   "[ANSWER, required] This role is on-site in San Francisco. Does that work for you?",
   "[ANSWER, required] Are you legally authorized to work in the United States?",
   "[ANSWER, required] Will you now or in the future need visa sponsorship to work in the US?",
-  "[ANSWER, required] Tell us about something you built, at work, school, or on your own, where you went well past what anyone asked for or would have noticed. What did you own, and what did you work out from the fundamentals?",
+  "[ANSWER, optional] Optional: link to a model, evaluation write-up, or perception-data project you built.",
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
   "[PROFILE, optional] Linkedin",
-  "[PROFILE, required] Resume"
+  "[PROFILE, required] Resume",
+  "[EEO - do not auto-answer, required] Tell us about a production vision model whose behavior changed after launch. In a few sentences, name the task, metric or failure, how you traced it to data or distribution shift, and the evaluation or annotation change you made."
  ]
 }

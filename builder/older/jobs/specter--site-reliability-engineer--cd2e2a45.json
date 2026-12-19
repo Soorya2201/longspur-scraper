@@ -68,11 +68,25 @@
     "type": "File",
     "options": [],
     "kind": "profile"
+   },
+   {
+    "label": "Tell us about a Linux device or remote-site incident you handled. What clues did you have, what did you try, what changed, and what permanent fix followed? A few sentences.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Optional: link to an operations tool, runbook, or systems write-up you made.",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 0,
-  "fetched_at": "2026-12-12T00:56:17Z"
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-19T01:44:28Z"
  },
  "output_resume": "builder/older/resumes/specter--site-reliability-engineer--cd2e2a45.docx",
  "output_status": "builder/older/status/specter--site-reliability-engineer--cd2e2a45.json",
@@ -85,6 +99,8 @@
  "cover_letter_needed": "no",
  "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
+  "[ANSWER, required] Tell us about a Linux device or remote-site incident you handled. What clues did you have, what did you try, what changed, and what permanent fix followed? A few sentences.",
+  "[ANSWER, optional] Optional: link to an operations tool, runbook, or systems write-up you made.",
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
   "[PROFILE, optional] Linkedin",

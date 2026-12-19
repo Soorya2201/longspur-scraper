@@ -1,0 +1,130 @@
+{
+ "job_id": "hedge-specialty--software-engineer-new-grad--ccfd7eac",
+ "date_folder": "2026-12-17",
+ "key": "ashby:de6b724a-38f4-42cb-aeef-6ebe9c03f5cc",
+ "company": "Hedge Specialty",
+ "title": "Software Engineer New Grad",
+ "url": "https://jobs.ashbyhq.com/hedge/de6b724a-38f4-42cb-aeef-6ebe9c03f5cc/application?embed=true",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 45,
+ "priority_company": false,
+ "locations": [
+  "SF"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-18T00:00:00Z",
+ "first_seen": "2026-12-19T01:42:31Z",
+ "job_description": "THE OPPORTUNITY\n\nHedge is hiring a new graduate to build software that helps insurance brokers get quotes for hard-to-place businesses. You’ll work alongside the founders and brokers in San Francisco, following real accounts from the first email through a carrier’s response.\n\nTake a common problem. A broker sends an application, then corrects a detail in a follow-up email. How should our AI agent spot the change, show where it came from, and make sure the right information reaches the carrier? You’ll build and test the software that makes decisions like these visible to the people responsible for each account.\n\n\nWHAT YOU’LL BUILD\n\n - Tools that turn emails, PDFs, and carrier responses into records brokers can check and update.\n\n - Background jobs and integrations that recover from interruptions without losing work or sending a request twice.\n\n - Tests that replay difficult submissions and measure how often our agents get the details right.\n\n\nWHAT WE LOOK FOR\n\nShow us something you built that someone else used. A class project, internship, open-source contribution, or side project counts. We want to hear what you personally built, how you tracked down a difficult bug, and what changed after you saw someone use it.\n\nYou should be comfortable reasoning about data, writing tests, and explaining engineering decisions in plain language. You can learn insurance here.\n\n\nHOW WE WORK\n\nThis is a full-time role. Our engineering team works seven days a week, six together in our San Francisco office. We use AI tools daily. You’re responsible for understanding, testing, and operating the code you ship.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/hedge/de6b724a-38f4-42cb-aeef-6ebe9c03f5cc/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why Hedge, and why is this the right role for you right now?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn profile URL (optional)",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "What is the strongest evidence that you would be exceptional in this role? Be specific and quantify the result.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "The posting states this role's location and working model. Are you willing and able to work under that model?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require employer sponsorship to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Anything else you would like to share with us",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-19T01:43:32Z"
+ },
+ "output_resume": "builder/2026-12-17/resumes/hedge-specialty--software-engineer-new-grad--ccfd7eac.docx",
+ "output_status": "builder/2026-12-17/status/hedge-specialty--software-engineer-new-grad--ccfd7eac.json",
+ "output_answers": "builder/2026-12-17/answers/hedge-specialty--software-engineer-new-grad--ccfd7eac.json",
+ "output_cover_letter": "builder/2026-12-17/cover_letters/hedge-specialty--software-engineer-new-grad--ccfd7eac.docx",
+ "job_link": "https://jobs.ashbyhq.com/hedge/de6b724a-38f4-42cb-aeef-6ebe9c03f5cc/application?embed=true",
+ "apply_link": "https://jobs.ashbyhq.com/hedge/de6b724a-38f4-42cb-aeef-6ebe9c03f5cc/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Why Hedge, and why is this the right role for you right now?",
+  "[ANSWER, required] What is the strongest evidence that you would be exceptional in this role? Be specific and quantify the result.",
+  "[ANSWER, required] The posting states this role's location and working model. Are you willing and able to work under that model?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you now or in the future require employer sponsorship to work in the United States?",
+  "[ANSWER, optional] Anything else you would like to share with us",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn profile URL (optional)"
+ ]
+}

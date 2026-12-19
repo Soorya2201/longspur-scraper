@@ -69,11 +69,25 @@
     "type": "File",
     "options": [],
     "kind": "profile"
+   },
+   {
+    "label": "Tell us about an interrupted or lossy-network device update you shipped or operated. What device state diverged, which signal exposed it, and what change helped recovery or prevented recurrence?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Optional: link to a public code sample, rollout tool, or fleet reliability writeup you made.",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 0,
-  "fetched_at": "2026-12-12T00:55:08Z"
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-19T01:43:46Z"
  },
  "output_resume": "builder/older/resumes/specter--software-engineer-fleet--7396d607.docx",
  "output_status": "builder/older/status/specter--software-engineer-fleet--7396d607.json",
@@ -86,6 +100,8 @@
  "cover_letter_needed": "no",
  "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
+  "[ANSWER, required] Tell us about an interrupted or lossy-network device update you shipped or operated. What device state diverged, which signal exposed it, and what change helped recovery or prevented recurrence?",
+  "[ANSWER, optional] Optional: link to a public code sample, rollout tool, or fleet reliability writeup you made.",
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
   "[PROFILE, optional] Linkedin",
