@@ -168,7 +168,7 @@
    },
    {
     "label": "If you do require employee sponsorship or assistance for work authorization, please list the type of support you may require.",
-    "required": true,
+    "required": false,
     "type": "textarea",
     "options": [],
     "kind": "custom"
@@ -234,7 +234,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 9,
-  "fetched_at": "2026-12-12T17:57:59Z"
+  "fetched_at": "2026-12-19T18:18:04Z"
  },
  "output_resume": "builder/older/resumes/pinterest--phd-data-science-internship-2027-usa--267db0c0.docx",
  "output_status": "builder/older/status/pinterest--phd-data-science-internship-2027-usa--267db0c0.json",
@@ -251,7 +251,7 @@
   "[ANSWER, required] What U.S State do you currently reside in?  (options: Alaska | Arizona | Arkansas | California | Colorado | Connecticut | Delaware | District of Columbia | Florida | Georgia | Hawaii | Idaho | Illinois | Indiana | Iowa | Kansas | Kentucky | Louisiana | Maine | Maryland | Massachusetts | Michigan | Minnesota | Mississippi | Missouri | Nebraska | Nevada | New Hampshire | New Jersey | New Mexico | New York | North Carolina | Ohio | Oklahoma | Oregon | Pennsylvania | Rhode Island | South Carolina | Tennessee | Texas | Utah | Vermont | Virginia | Washington | Wisconsin | N/A - I do not reside in the above states)",
   "[ANSWER, required] Are you legally authorized to work in the country in which you are applying for a position?  (options: Yes | No)",
   "[ANSWER, required] Will you now or in the future require employer sponsorship or other employer assistance to obtain, extend, or maintain authorization to work in the country in which you are applying for a position?  (options: Yes | No)",
-  "[ANSWER, required] If you do require employee sponsorship or assistance for work authorization, please list the type of support you may require.",
+  "[ANSWER, optional] If you do require employee sponsorship or assistance for work authorization, please list the type of support you may require.",
   "[ANSWER, required] This role applies only to students currently enrolled in a school or education program. Are you currently enrolled in a school or education program?  (options: Yes | No)",
   "[ANSWER, required] Are you currently pursuing a PhD Degree?  (options: Yes | No)",
   "[ANSWER, required] By June 2030, will you have your PhD Degree in Data Science or a related field at an accredited four year institution?  (options: Yes | No)",

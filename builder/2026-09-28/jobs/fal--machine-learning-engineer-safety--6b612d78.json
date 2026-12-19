@@ -114,11 +114,18 @@
     "type": "String",
     "options": [],
     "kind": "profile"
+   },
+   {
+    "label": "Do you have 5 or more years of relevant professional experience?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 5,
-  "fetched_at": "2026-12-12T17:58:05Z"
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-19T18:18:10Z"
  },
  "output_resume": "builder/2026-09-28/resumes/fal--machine-learning-engineer-safety--6b612d78.docx",
  "output_status": "builder/2026-09-28/status/fal--machine-learning-engineer-safety--6b612d78.json",
@@ -136,6 +143,7 @@
   "[ANSWER, required] Do you now or in the future require visa sponsorship to work in the United States?",
   "[ANSWER, required] We are based in downtown San Francisco and require in-person attendance five days per week. Are you able to meet this requirement?",
   "[ANSWER, required] Why are you interested in working at fal?",
+  "[ANSWER, required] Do you have 5 or more years of relevant professional experience?",
   "[PROFILE, optional] Preferred Name",
   "[PROFILE, required] Email Address",
   "[PROFILE, required] Current Location",
