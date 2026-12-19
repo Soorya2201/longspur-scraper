@@ -130,11 +130,21 @@
     "type": "LongText",
     "options": [],
     "kind": "custom"
+   },
+   {
+    "label": "Candidate Confidentiality Acknowledgment",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes, I agree",
+     "No, I don't agree (I recognize this will disqualify me from consideration)"
+    ],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 6,
-  "fetched_at": "2026-12-12T06:05:27Z"
+  "custom_question_count": 7,
+  "fetched_at": "2026-12-19T07:06:22Z"
  },
  "output_resume": "builder/2026-11-06/resumes/artificial-analysis--robotics-research-assistant--06844016.docx",
  "output_status": "builder/2026-11-06/status/artificial-analysis--robotics-research-assistant--06844016.json",
@@ -153,6 +163,7 @@
   "[ANSWER, required] What are your base salary expectations for this role? Please provide an annual amount or range and include the currency.",
   "[ANSWER, optional] Why are you excited about joining Artificial Analysis?",
   "[ANSWER, optional] In two sentences, describe your favorite AI paper or industry development from the past six months and explain why it stood out to you",
+  "[ANSWER, required] Candidate Confidentiality Acknowledgment  (options: Yes, I agree | No, I don't agree (I recognize this will disqualify me from consideration))",
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
   "[PROFILE, required] Location",
