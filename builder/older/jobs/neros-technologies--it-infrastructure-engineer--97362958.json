@@ -154,6 +154,26 @@
     "kind": "custom"
    },
    {
+    "label": "Are you a current or former government employee who has interacted with Neros, its employees, or contractors as part of your official duties?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you the immediate family member of a current or former government employee who has interacted with Neros, its employees, or contractors as part of their official duties?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
     "label": "Longitude",
     "required": true,
     "type": "location",
@@ -214,8 +234,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 7,
-  "fetched_at": "2026-12-12T22:37:30Z"
+  "custom_question_count": 9,
+  "fetched_at": "2026-12-19T22:38:49Z"
  },
  "output_resume": "builder/older/resumes/neros-technologies--it-infrastructure-engineer--97362958.docx",
  "output_status": "builder/older/status/neros-technologies--it-infrastructure-engineer--97362958.json",
@@ -235,6 +255,8 @@
   "[ANSWER, required] What are your base salary expectations? Please keep in mind Neros Technologies offers a total compensation package of a base annual salary and equity stock options",
   "[ANSWER, required] Any additional information you would like to share:",
   "[ANSWER, required] How did you hear about Neros?  (options: LinkedIn | Other Job Board | Search Engine | Social Media | Referral | News/Media Outlet | Recruiter Outreach | Event)",
+  "[ANSWER, required] Are you a current or former government employee who has interacted with Neros, its employees, or contractors as part of your official duties?  (options: Yes | No)",
+  "[ANSWER, required] Are you the immediate family member of a current or former government employee who has interacted with Neros, its employees, or contractors as part of their official duties?  (options: Yes | No)",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Email",
