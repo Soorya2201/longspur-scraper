@@ -64,7 +64,15 @@ def sort_key(j, profile):
     """Newest first (by whole days); within the same day: 🔥 FAANG+, then 🎯 priority, then match score, with
     🛑 roles (won't sponsor / US citizens only) after every role you can apply to."""
     blocked = (auth_flag(j) or ("",))[0] == "block"
-    return (age_days(j), blocked, not is_faang(j["company"], profile), not j.get("priority"), -j["score"], -posted_ts(j))
+    return (age_days(j), blocked, not is_faang(j["company"], profile), not j.get("priority"), -rank_score(j, profile), -posted_ts(j))
+
+
+def rank_score(j, profile) -> int:
+    """The score used for ordering and tiers. A ❓ job (no description, so its real match is unknown) ranks as
+    a top match so it is seen, not buried under a title-only score."""
+    if j.get("score_unknown"):
+        return int(profile.get("scoring", {}).get("top_threshold", 70))
+    return j["score"]
 
 
 def tier(score: int, profile: dict) -> str:
@@ -91,6 +99,9 @@ def _age(ts) -> str:
 
 
 def _score_badge(j, profile) -> str:
+    if j.get("score_unknown"):
+        return ('❓ <img src="https://img.shields.io/badge/match-unknown-lightgrey?style=flat-square" '
+                'alt="match unknown (no description)" height="16">')
     t = tier(j["score"], profile)
     if t in TIER_COLOR:
         dot = "🟢" if t == "top" else "🟡"
@@ -131,7 +142,7 @@ def auth_flag(j):
 def _row(j, profile, show_bucket=False) -> str:
     esc = html.escape
     title = esc(j["title"])
-    if tier(j["score"], profile) == "top":
+    if tier(rank_score(j, profile), profile) == "top":
         title = f"<b>{title}</b>"
     if show_bucket:
         title = f"<sub>{BUCKET_TAG.get(j['bucket'], '')}</sub><br>{title}"
@@ -280,8 +291,8 @@ def render(jobs: Dict[str, dict], profile: dict, meta: dict) -> str:
         rows.sort(key=lambda j: sort_key(j, profile))
 
     sc = profile.get("scoring", {})
-    picks = sorted([j for j in fresh if tier(j["score"], profile) != "ok"],
-                   key=lambda j: (-(j["score"] + (5 if j.get("priority") else 0)), age_days(j)))[: sc.get("priority_picks", 25)]
+    picks = sorted([j for j in fresh if tier(rank_score(j, profile), profile) != "ok"],
+                   key=lambda j: (-(rank_score(j, profile) + (5 if j.get("priority") else 0)), age_days(j)))[: sc.get("priority_picks", 25)]
     new24 = sum(1 for j in open_jobs if time.time() - j["first_seen"] < 86400)
     cap = profile.get("limits", {}).get("readme_rows_per_section", 400)
     updated = datetime.fromtimestamp(meta["data_changed_at"], tz=timezone.utc).strftime("%b %d, %Y %H:%M UTC")
@@ -330,9 +341,9 @@ def render(jobs: Dict[str, dict], profile: dict, meta: dict) -> str:
     for day in sorted(by_date, reverse=True):
         if day == today:  # newest first
             rows = sorted(by_date[day], key=lambda j: (-posted_ts(j), not is_faang(j["company"], profile),
-                                                        not j.get("priority"), -j["score"]))
+                                                        not j.get("priority"), -rank_score(j, profile)))
         else:  # best match first
-            rows = sorted(by_date[day], key=lambda j: (-j["score"], not is_faang(j["company"], profile),
+            rows = sorted(by_date[day], key=lambda j: (-rank_score(j, profile), not is_faang(j["company"], profile),
                                                         not j.get("priority"), -posted_ts(j)))
         label = "Today" if day == today else ("Yesterday" if day == today - timedelta(days=1) else day.strftime("%A"))
         out.append(f"### 📅 {label} · {day.strftime('%d-%m-%Y')} ({len(rows)})\n")

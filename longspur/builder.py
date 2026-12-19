@@ -180,7 +180,7 @@ def export(root: Path, db: dict, descriptions: dict, sort_key, applications=None
         old = _read(path)
         record = {
             "job_id": jid, "date_folder": day, "key": key, "company": j["company"], "title": j["title"],
-            "url": j["url"], "job_status": j["status"], "section": j["bucket"], "match_score": j["score"],
+            "url": j["url"], "job_status": j["status"], "section": j["bucket"], "match_score": j["score"], "score_unknown": bool(j.get("score_unknown")),
             "priority_company": bool(j.get("priority")), "locations": j.get("locations") or [],
             "location_tier": j.get("loc_tier"), "yoe_required_min": j.get("yoe_min"),
             "yoe_evidence": j.get("yoe_snippet") or "", "masters_mentioned": bool(j.get("masters")),

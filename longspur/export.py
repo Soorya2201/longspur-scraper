@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 JOB_COLS = ["key", "status", "bucket", "company", "title", "score", "priority", "faang", "loc_tier", "locations",
-            "yoe_min", "masters", "via_simplify", "posted", "first_seen", "closed", "url", "origin"]
+            "yoe_min", "masters", "via_simplify", "posted", "first_seen", "closed", "url", "origin", "score_unknown"]
 CO_COLS = ["company", "priority", "ats", "jobs_board", "last_scan_ok", "jobs_in_scope", "error"]
 
 
@@ -57,7 +57,7 @@ def write_all_jobs(path: Path, db: dict, is_faang) -> int:
             "yoe_min": "" if j.get("yoe_min") is None else j["yoe_min"], "masters": "yes" if j.get("masters") else "",
             "via_simplify": "yes" if j.get("via_simplify") else "", "posted": _date(j.get("posted_at")),
             "first_seen": _date(j.get("first_seen")), "closed": _date(j.get("closed_at")), "url": j["url"],
-            "origin": j.get("origin") or "",
+            "origin": j.get("origin") or "", "score_unknown": "yes" if j.get("score_unknown") else "",
         }
     for key, r in rows.items():  # jobs.json dropped it (closed > 30 days, or filtered): keep the row, mark it
         if key not in db and r["status"] == "open":

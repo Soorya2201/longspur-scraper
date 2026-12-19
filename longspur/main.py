@@ -343,8 +343,6 @@ def main(argv=None):
 
     for key, (job, origin, v, tier_loc) in kept.items():
         s = scorer.score(job.title, job.description, v.bucket, tier_loc, v.yoe_min)
-        if len((job.description or "").strip()) < 300 and "scored on title only (no description)" not in v.warnings:
-            v.warnings.append("scored on title only (no description)")   # the score undercounts; read the posting
         old = db.get(key, {})
         rec = {
             "company": job.company, "title": job.title, "url": job.url,
@@ -356,6 +354,8 @@ def main(argv=None):
             "via_simplify": job.via_simplify, "sponsorship": job.sponsorship, "salary": job.salary,
             "posted_at": job.posted_at, "first_seen": old.get("first_seen", now), "status": "open",
             "closed_at": None, "origin": origin,
+            # no description to score against: shown as ❓ and ranked with the top matches, never as a low score
+            "score_unknown": len((job.description or "").strip()) < 300,
             "priority": origin in priority_names or norm_company(job.company) in priority_norm,
         }
         if key not in db or old.get("status") != "open":

@@ -30,14 +30,18 @@ def _tier(score, profile):
     return "top" if score >= sc.get("top_threshold", 70) else ("good" if score >= sc.get("good_threshold", 55) else "ok")
 
 
+def _rank(j, profile):   # ❓ (score unknown, no description) ranks as a top match so it is never filtered out
+    return profile.get("scoring", {}).get("top_threshold", 70) if j.get("score_unknown") else j["score"]
+
+
 def _embed(j, profile):
-    t = _tier(j["score"], profile)
-    dot = {"top": "🟢", "good": "🟡", "ok": "⚪"}[t]
+    t = _tier(_rank(j, profile), profile)
+    dot = "❓" if j.get("score_unknown") else {"top": "🟢", "good": "🟡", "ok": "⚪"}[t]
     flags = " ".join(x for x in ["🎯" if j.get("priority") else "", "🎓" if j.get("masters") else "",
                                  "🔁" if j.get("via_simplify") else ""] if x)
     yoe = "not stated" if j.get("yoe_min") is None else f"{j['yoe_min']:g}"
     fields = [
-        {"name": "Match", "value": f"{dot} {j['score']}", "inline": True},
+        {"name": "Match", "value": f"{dot} unknown (no description)" if j.get("score_unknown") else f"{dot} {j['score']}", "inline": True},
         {"name": "Section", "value": BUCKET_LABEL.get(j["bucket"], j["bucket"]), "inline": True},
         {"name": "YOE", "value": yoe, "inline": True},
         {"name": "Location", "value": ("🌇 " if j.get("loc_tier") == "ca" and loc.is_la(j.get("locations")) else {"bay": "📍 ", "ca": "🌴 ", "tx": "🤠 ", "us_pay": "💵 ", "us_grad": "🗽 "}.get(j.get("loc_tier"), "🌐 ")) + ", ".join(j.get("locations", [])[:2])[:200] or "—",
@@ -79,9 +83,9 @@ def notify_discord(new_jobs, profile) -> int:
         return 0
     jobs = [j for j in new_jobs
             if j["bucket"] in cfg.get("buckets", ["masters", "grad", "no_yoe"])
-            and j["score"] >= cfg.get("min_score", 0)
+            and _rank(j, profile) >= cfg.get("min_score", 0)
             and (j.get("priority") or not cfg.get("priority_only", False))]
-    jobs.sort(key=lambda j: (BUCKET_ORDER.get(j["bucket"], 9), not j.get("priority"), -j["score"]))
+    jobs.sort(key=lambda j: (BUCKET_ORDER.get(j["bucket"], 9), not j.get("priority"), -_rank(j, profile)))
     cap = int(cfg.get("max_per_run", 40))
     sent = 0
     try:
@@ -97,7 +101,7 @@ def notify_discord(new_jobs, profile) -> int:
                 _post(url, payload)
                 sent += len(shown[i:i + 10])
         if pri_url:
-            hot = [j for j in jobs if j.get("priority") or _tier(j["score"], profile) == "top"][:cap]
+            hot = [j for j in jobs if j.get("priority") or _tier(_rank(j, profile), profile) == "top"][:cap]
             for i in range(0, len(hot), 10):
                 _post(pri_url, {"username": "Longspur 🎯", "embeds": [_embed(j, profile) for j in hot[i:i + 10]]})
     except Exception as exc:  # alerts must never break the scan or the README commit
