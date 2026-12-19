@@ -283,11 +283,21 @@
      "None"
     ],
     "kind": "custom"
+   },
+   {
+    "label": "Do you know any current or former employee or consultant of Point72 or any of its affiliates?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 13,
-  "fetched_at": "2026-12-12T14:13:19Z"
+  "custom_question_count": 14,
+  "fetched_at": "2026-12-19T14:15:10Z"
  },
  "output_resume": "builder/older/resumes/point72--macro-and-alternatives-trade-support-analyst--516efe7a.docx",
  "output_status": "builder/older/status/point72--macro-and-alternatives-trade-support-analyst--516efe7a.json",
@@ -313,6 +323,7 @@
   "[ANSWER, optional] Certifications  (options: ASA | FSA | CA | CAIA | CFA | CIA | CPA | Esq. | Other)",
   "[ANSWER, required] Privacy  (options: Yes | No)",
   "[ANSWER, required] In which language(s) are you fluent (spoken) other than English?  (options: Bengali | Cantonese | French | German | Hindustani | Italian | Japanese | Korean | Mandarin | Polish | Portuguese | Punjabi | Russian | Spanish | Other | None)",
+  "[ANSWER, required] Do you know any current or former employee or consultant of Point72 or any of its affiliates?  (options: Yes | No)",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Email",

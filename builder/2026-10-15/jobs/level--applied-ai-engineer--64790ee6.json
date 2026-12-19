@@ -55,6 +55,13 @@
     "kind": "profile"
    },
    {
+    "label": "Preferred Name",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
     "label": "Email",
     "required": true,
     "type": "Email",
@@ -117,7 +124,7 @@
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 4,
-  "fetched_at": "2026-12-12T14:13:07Z"
+  "fetched_at": "2026-12-19T14:14:50Z"
  },
  "output_resume": "builder/2026-10-15/resumes/level--applied-ai-engineer--64790ee6.docx",
  "output_status": "builder/2026-10-15/status/level--applied-ai-engineer--64790ee6.json",
@@ -135,6 +142,7 @@
   "[ANSWER, required] Are you legally authorized to work in the United States?",
   "[ANSWER, required] Will you now, or in the future, require visa sponsorships?",
   "[PROFILE, required] Name",
+  "[PROFILE, optional] Preferred Name",
   "[PROFILE, required] Email",
   "[PROFILE, optional] LinkedIn Profile",
   "[PROFILE, optional] Portfolio",
