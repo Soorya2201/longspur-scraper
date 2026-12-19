@@ -7,24 +7,39 @@
  "url": "https://broadviewfcu.wd1.myworkdayjobs.com/broadviewfcucareers/job/Albany-NY/AI-Context-Engineer_R4254-1",
  "job_status": "open",
  "section": "grad",
- "match_score": 36,
+ "match_score": 74,
+ "score_unknown": false,
  "priority_company": false,
  "locations": [
   "Albany, NY"
  ],
- "location_tier": "us_grad",
- "yoe_required_min": null,
- "yoe_evidence": "",
+ "location_tier": "us_pay",
+ "yoe_required_min": 0.0,
+ "yoe_evidence": "• 0–2 years of experience in software engineering, data engineering, or",
  "masters_mentioned": false,
- "resume_skills_matched": [],
- "jd_skills_missing_from_resume": [],
- "warnings": [
-  "scored on title only (no description)"
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "azure",
+  "ci/cd",
+  "databases",
+  "docker",
+  "embeddings",
+  "gcp",
+  "generative ai",
+  "git",
+  "langchain",
+  "llm"
  ],
+ "jd_skills_missing_from_resume": [
+  "graphql",
+  "llamaindex"
+ ],
+ "warnings": [],
  "salary": "",
  "posted_at": "2026-12-10T00:00:00Z",
  "first_seen": "2026-12-11T00:53:49Z",
- "job_description": "",
+ "job_description": "If you are ready to join a company that truly cares about its employees, our members, and our community then you have come to the right place!\n\nThis position requires on-site work at 4 Winner's Circle, Albany, NY. You must be local to Albany, NY in order to qualify for this position.\n\nSummary of Role\n\nBroadview FCU is hiring an AI Context Engineer to make our AI assistants and agents give accurate, grounded answers from enterprise data. You will build and maintain the context an AI model sees: retrieved documents, system prompts, tool definitions, memory, and the connectors that feed them.\n\nThis is an entry-level role on the AI Automation team. You will work alongside senior AI engineers, data owners, and security reviewers, and learn how production AI systems are built, measured, and governed in a regulated enterprise.\n\nKey responsibilities\n\n• Build and maintain retrieval pipelines (RAG) that pull the right enterprise documents, records, and policies into AI prompts.\n\n• Prepare source content for AI use: clean, chunk, tag with metadata, and embed documents from systems such as SharePoint, Confluence, Banking platforms.\n\n• Write, version, and test system prompts, prompt templates, and tool/function descriptions for assistants and agents.\n\n• Configure connectors and MCP (Model Context Protocol) servers that give AI agents controlled access to internal systems and APIs.\n\n• Enforce data access rules in context: make sure retrieved content respects user permissions, data classification, and PII handling policies.\n\n• Run evaluation sets to measure answer accuracy, groundedness, and retrieval quality; log regressions and help fix them.\n\n• Monitor token usage, latency, and cost of context; trim or restructure context to stay within budget.\n\n• Document context sources, prompt changes, and evaluation results so changes are traceable and auditable.\n\n• Partner with business teams to turn their questions and workflows into well-scoped AI use cases.\n\nRequired qualifications\n\n• Bachelor's degree in Computer Science, Information Systems, Data Science, or a related field, or equivalent practical experience.\n\n• 0–2 years of experience in software engineering, data engineering, or applied AI (internships, co-ops, and substantial personal projects count).\n\n• Working proficiency in Python, including calling REST APIs and handling JSON.\n\n• Hands-on experience using at least one large language model API (e.g., OpenAI, Anthropic, Google, or an open-weight model).\n\n• Basic understanding of how LLMs use context: prompts, context windows, tokens, embeddings, and retrieval.\n\n• Familiarity with SQL and with one cloud platform (OCI, AWS, Azure, or GCP).\n\n• Clear written communication; able to document what you built and why.\n\nPreferred qualifications\n\n• A project that built a RAG app, chatbot, or AI agent over real documents (link to a repo or demo).\n\n• Experience with a vector database or vector search feature.\n\n• Exposure to MCP servers, function calling, or agent frameworks.\n\n• Familiarity with LLM evaluation methods (golden datasets, LLM-as-judge, retrieval metrics such as recall@k).\n\n• Awareness of AI risk topics: prompt injection, data leakage, hallucination, and model governance.\n\n• Experience with AI and enterprise systems such as AWS Bedrock AgentCore, LangGraph, OnDefend, TrueFoundry.\n\n• Background in financial services or a similar regulated industry.\n\n• Relevant certifications, such as OCI Generative AI Professional or AWS AI Practitioner, or Azure AI Engineer Associate\n\nTools and technologies\n\nExperience with every item is not expected; this is the stack you will learn on the job.\n\n• LLM Platforms such as: Claude, GPT, Gemini, Llama via OCI Generative AI, Azure OpenAI, or Amazon Bedrock\n\n• Retrieval and search; for example, Vector stores (Oracle 23ai Vector Search, pgvector, Pinecone), hybrid keyword + vector search, rerankers)\n\n• Frameworks such as LangChain, LlamaIndex, or vendor agent SDKs\n\n• Agent connectivity- MCP servers, function/tool calling, REST and GraphQL APIs\n\n• Evaluation and observability: Ragas, promptfoo, LangSmith, or similar; logging and tracing\n\n• Engineering basics, such as Python, SQL, Git, CI/CD, and Docker\n\nWhat success looks like\n\n• First 30 days: Set up your environment, learn the AI platform and data governance rules, and ship one small prompt or retrieval fix under review.\n\n• By 60 days: Own the context pipeline for one assistant or use case, including its evaluation set and documentation.\n\n• By 90 days: Improve a measurable quality metric (e.g., answer accuracy or retrieval recall) for that use case and present the results to the team.\n\n• First year: Independently onboard new data sources and connectors, contribute reusable context patterns to the team's library, and support production AI services with minimal supervision.\n\nGrowth path and logistics\n\nThis role grows into Enterprise AI Context Engineer, then Senior AI Engineer or AI Solutions Architect.\n\nCompensation: $83,994 - $107,093 plus competitive benefits package\n\nBilingual individuals who are fluent in a second language in addition to English are highly encouraged to apply.\n\nAll qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, status as a protected veteran, or any other status protected by applicable law.\n\nBroadview FCU is committed to ensuring individuals with disabilities and/or those who have special needs participate in the workforce and are afforded equal opportunity to apply and compete for jobs. If you would like to contact us regarding the accessibility of our Website or need assistance completing the application process, please contact us at talentacquisition@broadviewfcu.com",
  "application": {
   "status": "unavailable",
   "source": "workday",
