@@ -68,11 +68,25 @@
     "type": "File",
     "options": [],
     "kind": "profile"
+   },
+   {
+    "label": "Tell us about a systems data path you built or shipped that failed under packet loss, backpressure, or resource pressure. In a few sentences, name the symptom, the trace or tool, the root cause, and the change you made.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "eeo"
+   },
+   {
+    "label": "Optional: link to a systems project, benchmark, or write-up you built.",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 0,
-  "fetched_at": "2026-12-12T02:55:04Z"
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-19T03:08:24Z"
  },
  "output_resume": "builder/older/resumes/specter--software-engineer-systems--5a63d38d.docx",
  "output_status": "builder/older/status/specter--software-engineer-systems--5a63d38d.json",
@@ -85,9 +99,11 @@
  "cover_letter_needed": "no",
  "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
+  "[ANSWER, optional] Optional: link to a systems project, benchmark, or write-up you built.",
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
   "[PROFILE, optional] Linkedin",
-  "[PROFILE, required] Resume"
+  "[PROFILE, required] Resume",
+  "[EEO - do not auto-answer, required] Tell us about a systems data path you built or shipped that failed under packet loss, backpressure, or resource pressure. In a few sentences, name the symptom, the trace or tool, the root cause, and the change you made."
  ]
 }

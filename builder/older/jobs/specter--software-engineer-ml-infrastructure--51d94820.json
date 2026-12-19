@@ -96,16 +96,23 @@
     "kind": "custom"
    },
    {
-    "label": "Tell us about something you built, at work, school, or on your own, where you went well past what anyone asked for or would have noticed. What did you own, and what did you work out from the fundamentals?",
+    "label": "Tell us about an inference system you operated under load that missed a latency, throughput, or cost target. In a few sentences, name the serving stack, metric, bottleneck, and change you made.",
     "required": true,
     "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Optional: link to an ML infrastructure project, benchmark, or technical write-up you built.",
+    "required": false,
+    "type": "Url",
     "options": [],
     "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 4,
-  "fetched_at": "2026-12-12T02:55:04Z"
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-19T03:08:24Z"
  },
  "output_resume": "builder/older/resumes/specter--software-engineer-ml-infrastructure--51d94820.docx",
  "output_status": "builder/older/status/specter--software-engineer-ml-infrastructure--51d94820.json",
@@ -121,7 +128,8 @@
   "[ANSWER, required] This role is on-site in San Francisco. Does that work for you?",
   "[ANSWER, required] Are you legally authorized to work in the United States?",
   "[ANSWER, required] Will you now or in the future need visa sponsorship to work in the US?",
-  "[ANSWER, required] Tell us about something you built, at work, school, or on your own, where you went well past what anyone asked for or would have noticed. What did you own, and what did you work out from the fundamentals?",
+  "[ANSWER, required] Tell us about an inference system you operated under load that missed a latency, throughput, or cost target. In a few sentences, name the serving stack, metric, bottleneck, and change you made.",
+  "[ANSWER, optional] Optional: link to an ML infrastructure project, benchmark, or technical write-up you built.",
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
   "[PROFILE, optional] Linkedin",

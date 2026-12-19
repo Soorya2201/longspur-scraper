@@ -67,11 +67,25 @@
     "type": "File",
     "options": [],
     "kind": "profile"
+   },
+   {
+    "label": "Tell us about an embedded bring-up or driver issue you personally debugged. What was the symptom, which signal or instrument helped isolate it, and what did you change?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Optional: link to a public code sample, driver, or embedded project you built.",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 0,
-  "fetched_at": "2026-12-12T02:54:52Z"
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-19T03:08:13Z"
  },
  "output_resume": "builder/older/resumes/specter--software-engineer-embedded-systems--41c66cd0.docx",
  "output_status": "builder/older/status/specter--software-engineer-embedded-systems--41c66cd0.json",
@@ -84,6 +98,8 @@
  "cover_letter_needed": "no",
  "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
+  "[ANSWER, required] Tell us about an embedded bring-up or driver issue you personally debugged. What was the symptom, which signal or instrument helped isolate it, and what did you change?",
+  "[ANSWER, optional] Optional: link to a public code sample, driver, or embedded project you built.",
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
   "[PROFILE, optional] Linkedin",
