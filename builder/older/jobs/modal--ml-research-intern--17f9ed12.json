@@ -57,16 +57,30 @@
     "kind": "profile"
    },
    {
-    "label": "Resume",
+    "label": "Phone number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume / CV",
     "required": true,
     "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn profile URL",
+    "required": true,
+    "type": "Url",
     "options": [],
     "kind": "profile"
    }
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 0,
-  "fetched_at": "2026-12-12T19:56:54Z"
+  "fetched_at": "2026-12-19T21:18:58Z"
  },
  "output_resume": "builder/older/resumes/modal--ml-research-intern--17f9ed12.docx",
  "output_status": "builder/older/status/modal--ml-research-intern--17f9ed12.json",
@@ -81,6 +95,8 @@
  "application_questions": [
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
-  "[PROFILE, required] Resume"
+  "[PROFILE, required] Phone number",
+  "[PROFILE, required] Resume / CV",
+  "[PROFILE, required] LinkedIn profile URL"
  ]
 }
