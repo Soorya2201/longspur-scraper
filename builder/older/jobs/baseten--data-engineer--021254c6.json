@@ -116,6 +116,27 @@
     "kind": "custom"
    },
    {
+    "label": "How many years of data engineering experience do you have?",
+    "required": true,
+    "type": "Number",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you designed data models or semantic layers used by analysts or the business?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you built and maintained production batch or streaming data pipelines, using tools like Apache Beam, Kafka or Airflow?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "Why do you want to work at Baseten?",
     "required": true,
     "type": "LongText",
@@ -124,8 +145,8 @@
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 5,
-  "fetched_at": "2026-12-13T02:06:58Z"
+  "custom_question_count": 8,
+  "fetched_at": "2026-12-20T02:25:01Z"
  },
  "output_resume": "builder/older/resumes/baseten--data-engineer--021254c6.docx",
  "output_status": "builder/older/status/baseten--data-engineer--021254c6.json",
@@ -142,6 +163,9 @@
   "[ANSWER, required] Will you now, or in the future, require employment-based visa sponsorship?",
   "[ANSWER, required] Do you have experience working with Grafana and Prometheus?",
   "[ANSWER, required] Do you have experience working with Kafka, Airflow, Dagster or similar tools?",
+  "[ANSWER, required] How many years of data engineering experience do you have?",
+  "[ANSWER, required] Have you designed data models or semantic layers used by analysts or the business?",
+  "[ANSWER, required] Have you built and maintained production batch or streaming data pipelines, using tools like Apache Beam, Kafka or Airflow?",
   "[ANSWER, required] Why do you want to work at Baseten?",
   "[PROFILE, required] Name",
   "[PROFILE, required] Phone Number",
