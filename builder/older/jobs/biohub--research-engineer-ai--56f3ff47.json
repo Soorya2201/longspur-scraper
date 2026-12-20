@@ -55,7 +55,7 @@
    },
    {
     "label": "Preferred First Name",
-    "required": false,
+    "required": true,
     "type": "input_text",
     "options": [],
     "kind": "profile"
@@ -193,7 +193,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 8,
-  "fetched_at": "2026-12-12T23:56:03Z"
+  "fetched_at": "2026-12-20T00:07:32Z"
  },
  "output_resume": "builder/older/resumes/biohub--research-engineer-ai--56f3ff47.docx",
  "output_status": "builder/older/status/biohub--research-engineer-ai--56f3ff47.json",
@@ -216,7 +216,7 @@
   "[ANSWER, required] Reasonable Accommodation, Data Privacy, Background Check and Artificial Intelligence Usage Notice.  (options: Yes, I have read and acknowledged the Reasonable Accommodation, Data Privacy, Background Check and Artificial Intelligence Usage Notices.)",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
-  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Preferred First Name",
   "[PROFILE, required] Email",
   "[PROFILE, required] Phone",
   "[PROFILE, required] Resume/CV",

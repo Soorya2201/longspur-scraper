@@ -67,11 +67,32 @@
      "Open to both"
     ],
     "kind": "custom"
+   },
+   {
+    "label": "Link to your LinkedIn",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Link to your GitHub",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which recent achievement are you most proud of, what did you do, and what was the outcome? This could be a any recent project you have built in or outside of your current work.",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 1,
-  "fetched_at": "2026-12-12T23:56:08Z"
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-20T00:07:37Z"
  },
  "output_resume": "builder/older/resumes/dimensional-sf-robotics-agents--forward-deployed-engineer-robotics-systems--39690ebf.docx",
  "output_status": "builder/older/status/dimensional-sf-robotics-agents--forward-deployed-engineer-robotics-systems--39690ebf.json",
@@ -85,6 +106,9 @@
  "cover_letter_reason": "small company (17 open roles on its careers board); form says cover letter is not asked",
  "application_questions": [
   "[ANSWER, required] Preferred Location  (options: San Francisco | Shenzhen | Open to both)",
+  "[ANSWER, required] Link to your LinkedIn",
+  "[ANSWER, required] Link to your GitHub",
+  "[ANSWER, required] Which recent achievement are you most proud of, what did you do, and what was the outcome? This could be a any recent project you have built in or outside of your current work.",
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
   "[PROFILE, required] Resume"

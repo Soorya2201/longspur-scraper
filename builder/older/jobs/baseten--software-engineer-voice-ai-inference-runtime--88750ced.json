@@ -108,10 +108,25 @@
     "kind": "custom"
    },
    {
-    "label": "Why Baseten?",
-    "required": false,
-    "type": "String",
+    "label": "Have you worked directly on model serving, inference runtimes, or performance optimization beyond integrating existing model APIs?",
+    "required": true,
+    "type": "Boolean",
     "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which of the following systems have you professionally developed or optimized in production?",
+    "required": false,
+    "type": "MultiValueSelect",
+    "options": [
+     "Real-time audio, speech, or video processing systems",
+     "Streaming inference or ML model serving infrastructure",
+     "Latency-sensitive distributed systems",
+     "Real-time communication systems (WebRTC, SIP, WebSockets)",
+     "Model runtimes or inference engines",
+     "GPU-accelerated computing systems",
+     "None of the above"
+    ],
     "kind": "custom"
    },
    {
@@ -123,8 +138,8 @@
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 4,
-  "fetched_at": "2026-12-12T23:55:59Z"
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-20T00:07:26Z"
  },
  "output_resume": "builder/older/resumes/baseten--software-engineer-voice-ai-inference-runtime--88750ced.docx",
  "output_status": "builder/older/status/baseten--software-engineer-voice-ai-inference-runtime--88750ced.json",
@@ -139,7 +154,8 @@
  "application_questions": [
   "[ANSWER, required] Do you currently have unrestricted work authorization in the United States?",
   "[ANSWER, required] Will you now, or in the future, require employment-based visa sponsorship?",
-  "[ANSWER, optional] Why Baseten?",
+  "[ANSWER, required] Have you worked directly on model serving, inference runtimes, or performance optimization beyond integrating existing model APIs?",
+  "[ANSWER, optional] Which of the following systems have you professionally developed or optimized in production?  (options: Real-time audio, speech, or video processing systems | Streaming inference or ML model serving infrastructure | Latency-sensitive distributed systems | Real-time communication systems (WebRTC, SIP, WebSockets) | Model runtimes or inference engines | GPU-accelerated computing systems | None of the above)",
   "[ANSWER, required] Why do you want to work at Baseten?",
   "[PROFILE, required] Name",
   "[PROFILE, required] Phone Number",
