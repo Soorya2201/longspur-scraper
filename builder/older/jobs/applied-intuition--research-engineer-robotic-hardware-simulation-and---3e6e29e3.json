@@ -66,6 +66,13 @@
     "kind": "profile"
    },
    {
+    "label": "Where do you currently reside?",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "Resume",
     "required": true,
     "type": "File",
@@ -193,8 +200,8 @@
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 9,
-  "fetched_at": "2026-12-13T03:55:31Z"
+  "custom_question_count": 10,
+  "fetched_at": "2026-12-20T04:06:08Z"
  },
  "output_resume": "builder/older/resumes/applied-intuition--research-engineer-robotic-hardware-simulation-and---3e6e29e3.docx",
  "output_status": "builder/older/status/applied-intuition--research-engineer-robotic-hardware-simulation-and---3e6e29e3.json",
@@ -207,6 +214,7 @@
  "cover_letter_needed": "yes",
  "cover_letter_reason": "large company (243 open roles on its careers board)",
  "application_questions": [
+  "[ANSWER, required] Where do you currently reside?",
   "[ANSWER, required] Education History",
   "[ANSWER, required] Are you open to being in-office 5 days a week in Sunnyvale?",
   "[ANSWER, required] How did you hear about us?  (options: AngelList | Applied Intuition Blog Post | Career Center | Career Fair | Conference | Current Customer | Current Employee | Facebook | Fireside Chat/Technical Talk | Glassdoor | Indeed | Instagram | LinkedIn | Private Event | Recruiter Outreach | Search Engine | Simply Hired | State Job Bank / Workforce Agency | Student Organization | Team Blind | Twitter | Youtube | Other)",

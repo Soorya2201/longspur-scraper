@@ -128,6 +128,16 @@
     "kind": "custom"
    },
    {
+    "label": "Do you know any current or former employee or consultant of Point72 or any of its affiliates?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
     "label": "Longitude",
     "required": true,
     "type": "location",
@@ -150,8 +160,8 @@
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 6,
-  "fetched_at": "2026-12-13T03:56:22Z"
+  "custom_question_count": 7,
+  "fetched_at": "2026-12-20T04:06:23Z"
  },
  "output_resume": "builder/older/resumes/point72--quantitative-researcher-intern--bca8f9a0.docx",
  "output_status": "builder/older/status/point72--quantitative-researcher-intern--bca8f9a0.json",
@@ -170,6 +180,7 @@
   "[ANSWER, required] Have you served in the military?  (options: Yes | No)",
   "[ANSWER, required] Privacy  (options: Yes | No)",
   "[ANSWER, optional] Notes to Hiring Manager:",
+  "[ANSWER, required] Do you know any current or former employee or consultant of Point72 or any of its affiliates?  (options: Yes | No)",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Email",

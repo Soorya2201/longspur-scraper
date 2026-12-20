@@ -321,6 +321,16 @@
     "kind": "custom"
    },
    {
+    "label": "Do you know any current or former employee or consultant of Point72 or any of its affiliates?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
     "label": "Longitude",
     "required": false,
     "type": "location",
@@ -343,8 +353,8 @@
    }
   ],
   "cover_letter": "required",
-  "custom_question_count": 14,
-  "fetched_at": "2026-12-13T03:56:17Z"
+  "custom_question_count": 15,
+  "fetched_at": "2026-12-20T04:06:17Z"
  },
  "output_resume": "builder/older/resumes/point72--data-scientist-proprietary-research--c2d4ea11.docx",
  "output_status": "builder/older/status/point72--data-scientist-proprietary-research--c2d4ea11.json",
@@ -371,6 +381,7 @@
   "[ANSWER, required] What is your preferred work location?  (options: Stamford, CT | New York | Palo Alto | San Francisco | London | Paris | Warsaw | Hong Kong | Singapore | Tokyo | Taiwan | Australia | Open to All | Stamford or New York | Florida | Washington DC | Seattle, Washington | Bengaluru, India)",
   "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status (e.g. H1B visa status)?  (options: Yes | No)",
   "[ANSWER, required] Years of Work Experience",
+  "[ANSWER, required] Do you know any current or former employee or consultant of Point72 or any of its affiliates?  (options: Yes | No)",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Email",

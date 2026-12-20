@@ -76,6 +76,7 @@
     "options": [
      "San Francisco / Bay area",
      "Boston metro area",
+     "Seattle metro area",
      "Other US location (open to relocation)",
      "Other US location (remote only)",
      "Outside the US (open to relocation)",
@@ -156,7 +157,7 @@
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 6,
-  "fetched_at": "2026-12-13T03:56:04Z"
+  "fetched_at": "2026-12-20T04:05:34Z"
  },
  "output_resume": "builder/older/resumes/liquid-ai--member-of-technical-staff-distributed-training--ca8a3881.docx",
  "output_status": "builder/older/status/liquid-ai--member-of-technical-staff-distributed-training--ca8a3881.json",
@@ -169,7 +170,7 @@
  "cover_letter_needed": "no",
  "cover_letter_reason": "small company (23 open roles on its careers board); form says cover letter is not asked",
  "application_questions": [
-  "[ANSWER, required] Where are you currently located?  (options: San Francisco / Bay area | Boston metro area | Other US location (open to relocation) | Other US location (remote only) | Outside the US (open to relocation) | Outside the US (remote only))",
+  "[ANSWER, required] Where are you currently located?  (options: San Francisco / Bay area | Boston metro area | Seattle metro area | Other US location (open to relocation) | Other US location (remote only) | Outside the US (open to relocation) | Outside the US (remote only))",
   "[ANSWER, required] Have you personally implemented and debugged large-model weight sharding at scale (FSDP, DeepSpeed ZeRO-3, or Megatron tensor/pipeline parallelism)?  (options: Yes, I implemented and owned it | I used it but did not implement it | No)",
   "[ANSWER, required] Which of the following have you personally built or owned in a production training stack?  (options: Checkpointing or checkpoint delivery | Fault-tolerant recovery | Parallelism strategy selection or tuning | Training framework or engine internals | Throughput or MFU optimization | None of these)",
   "[ANSWER, required] Largest training run you personally operated, in GPUs  (options: Under 8 | 8 to 64 | 64 to 512 | 512+)",

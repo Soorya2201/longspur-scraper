@@ -155,17 +155,6 @@
     "kind": "custom"
    },
    {
-    "label": "Which onsite location would you like to apply to?",
-    "required": true,
-    "type": "multi_value_single_select",
-    "options": [
-     "Austin",
-     "South San Francisco",
-     "No preference"
-    ],
-    "kind": "custom"
-   },
-   {
     "label": "VeteranStatus",
     "required": false,
     "type": "multi_value_single_select",
@@ -205,8 +194,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 10,
-  "fetched_at": "2026-12-13T03:56:09Z"
+  "custom_question_count": 9,
+  "fetched_at": "2026-12-20T04:06:08Z"
  },
  "output_resume": "builder/older/resumes/neuralink--embedded-software-engineer-implant-embedded-system--f92b3de5.docx",
  "output_status": "builder/older/status/neuralink--embedded-software-engineer-implant-embedded-system--f92b3de5.json",
@@ -228,7 +217,6 @@
   "[ANSWER, required] I am willing and able to work entirely on-site.  (options: Yes | No)",
   "[ANSWER, required] How did you hear about us?  (options: Neuralink Show & Tell | Campus Recruiting (please specify) | Company Website | Event / Conferences - Industry | Event - Recruiting | Friend or Family (non-employee) | LinkedIn | Monkey MindPong | News/Media | Referred by Neuralink employee (name below) | YouTube | Other (please specify))",
   "[ANSWER, optional] Please specify:",
-  "[ANSWER, required] Which onsite location would you like to apply to?  (options: Austin | South San Francisco | No preference)",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Email",
