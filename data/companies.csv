@@ -93,7 +93,7 @@ Hebbia,yes,ashby,https://jobs.ashbyhq.com/hebbia-ai,yes,6,
 HeyGen,yes,greenhouse,https://job-boards.greenhouse.io/heygen,yes,9,
 HPE,yes,workday,https://hpe.wd5.myworkdayjobs.com/Jobsathpe,yes,62,
 Hugging Face,yes,workable,,yes,1,
-IBM,yes,ibm,,yes,167,
+IBM,yes,ibm,,yes,165,
 Imbue,yes,greenhouse,https://job-boards.greenhouse.io/imbue,yes,1,
 Intel,yes,workday,https://intel.wd1.myworkdayjobs.com/External,yes,22,
 Johnson Controls,yes,workday,https://jci.wd5.myworkdayjobs.com/JCI,yes,3,
@@ -213,7 +213,7 @@ Uber,yes,oracle,https://jobs.uber.com/en/jobs/{id}//jobs,yes,3,
 Unity,yes,workday,https://unitytech.wd1.myworkdayjobs.com/Unity,yes,1,
 University of Southern California,yes,workday,https://usc.wd5.myworkdayjobs.com/ExternalUSCCareers,yes,7,
 Upscale AI,yes,lever,https://jobs.lever.co/upscale-ai,yes,0,
-USC CS newsletter,yes,usc,,no,0,HTTPError: 504 Server Error: Gateway Timeout for url: https://www.cs.usc.edu/newsletter-category/job-research-opportunit
+USC CS newsletter,yes,usc,,yes,2,
 USC ISI student positions,yes,usc,,yes,1,
 Vapi,yes,ashby,https://jobs.ashbyhq.com/vapi,yes,1,
 vCluster,yes,ashby,https://jobs.ashbyhq.com/vclusterlabs,yes,1,
@@ -321,7 +321,7 @@ Baker Hughes,,workday,https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes,yes,
 Bank of Montreal,,workday,https://bmo.wd3.myworkdayjobs.com/External,no,0,Deferred: refreshed by the Mac's daily Workday run (Workday refuses GitHub for this tenant)
 Banner Health,,workday,https://bannerhealth.wd108.myworkdayjobs.com/Careers,yes,0,
 Baptist Health,,workday,https://bhs.wd1.myworkdayjobs.com/careers,yes,0,
-Barclays,,workday,https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays,no,0,RateLimited: 429 from https://barclays.wd3.myworkdayjobs.com after 0 waits
+Barclays,,workday,https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays,no,0,Deferred: refreshed by the Mac's daily Workday run (Workday refuses GitHub for this tenant)
 Base Power,,ashby,https://jobs.ashbyhq.com/base-power,yes,26,
 Baseten,,ashby,https://jobs.ashbyhq.com/baseten,yes,41,
 Bazaarvoice,,lever,https://jobs.lever.co/bazaarvoice,yes,0,
@@ -746,7 +746,7 @@ Northern Trust,,workday,https://ntrs.wd1.myworkdayjobs.com/northerntrust,yes,0,
 Northrop Grumman,,workday,https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site,yes,46,
 Northwell Health,,oracle,/jobs,yes,0,
 Northwood Space,,ashby,https://jobs.ashbyhq.com/northwoodspace,yes,11,
-Novartis,,workday,https://novartis.wd3.myworkdayjobs.com/Novartis_Careers,no,0,RateLimited: 429 from https://novartis.wd3.myworkdayjobs.com after 0 waits
+Novartis,,workday,https://novartis.wd3.myworkdayjobs.com/Novartis_Careers,no,0,Deferred: refreshed by the Mac's daily Workday run (Workday refuses GitHub for this tenant)
 NRG Energy,,successfactors,,yes,0,
 Nucor,,successfactors,,yes,0,
 NV5 Global,,icims,,no,0,"ConnectionError: HTTPSConnectionPool(host='careers-nv5.icims.com', port=443): Max retries exceeded with url: /jobs/searc"
@@ -846,13 +846,13 @@ Render,,ashby,https://jobs.ashbyhq.com/render,yes,13,
 Renesas Electronics,,smartrecruiters,https://jobs.smartrecruiters.com/RenesasElectronics,yes,0,
 Republic Services,,workday,https://republic.wd5.myworkdayjobs.com/Republic,yes,1,
 Resideo,,oracle,/jobs,yes,0,
-Resmed,,workday,https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers,no,0,RateLimited: 429 from https://resmed.wd3.myworkdayjobs.com after 0 waits
+Resmed,,workday,https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers,no,0,Deferred: refreshed by the Mac's daily Workday run (Workday refuses GitHub for this tenant)
 Restaurant Technologies,,workday,https://restauranttechnologies.wd5.myworkdayjobs.com/RT,yes,0,
 Revel,,ashby,https://jobs.ashbyhq.com/revel,yes,8,
 Revionics,,workday,https://aptos.wd108.myworkdayjobs.com/Revionics,yes,0,
 RH,,oracle,/jobs,yes,2,
 RingCentral,,workday,https://ringcentral.wd1.myworkdayjobs.com/RingCentral_Careers,yes,2,
-Rio Tinto,,workday,https://riotinto.wd3.myworkdayjobs.com/riotinto_careers,no,0,RateLimited: 429 from https://riotinto.wd3.myworkdayjobs.com after 0 waits
+Rio Tinto,,workday,https://riotinto.wd3.myworkdayjobs.com/riotinto_careers,no,0,Deferred: refreshed by the Mac's daily Workday run (Workday refuses GitHub for this tenant)
 Riot Games,,greenhouse,https://job-boards.greenhouse.io/riotgames,yes,2,
 Ripple,,greenhouse,https://job-boards.greenhouse.io/ripple,yes,0,
 Rivian,,jibe,https://careers.rivian.com/,no,0,"ConnectTimeout: HTTPSConnectionPool(host='careers.rivian.com', port=443): Max retries exceeded with url: /api/jobs?page="
@@ -906,7 +906,7 @@ Signpost,,greenhouse,https://job-boards.greenhouse.io/signpost,yes,0,
 Silicon Laboratories,,workday,https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers,yes,1,
 Silicon Labs,,workday,https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers,yes,1,
 Simons Foundation,,workday,https://simonsfoundation.wd1.myworkdayjobs.com/simonsfoundationcareers,yes,0,
-Simplify New-Grad feed,,simplify,https://github.com/SimplifyJobs/New-Grad-Positions,yes,1080,
+Simplify New-Grad feed,,simplify,https://github.com/SimplifyJobs/New-Grad-Positions,yes,1079,
 SimVentions,,icims,,no,0,"ConnectionError: HTTPSConnectionPool(host='careers-simventions.icims.com', port=443): Max retries exceeded with url: /jo"
 Skechers,,workday,https://skechers.wd5.myworkdayjobs.com/One-career-site,yes,2,
 Skydio,,ashby,https://jobs.ashbyhq.com/skydio,yes,25,
