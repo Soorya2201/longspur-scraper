@@ -1,0 +1,65 @@
+{
+ "job_id": "amazon--system-development-engineer-i-central-infrastructu--bd33264e",
+ "date_folder": "2026-12-20",
+ "key": "amazon:10634707",
+ "company": "Amazon",
+ "title": "System Development Engineer I, Central Infrastructure Analytics Team (CIAT)",
+ "url": "https://www.amazon.jobs/en/jobs/10634707/system-development-engineer-i-central-infrastructure-analytics-team-ciat",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 77,
+ "score_unknown": false,
+ "priority_company": true,
+ "locations": [
+  "Seattle, Washington, USA"
+ ],
+ "location_tier": "us_pay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "- 1+ years of systems development experience",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "airflow",
+  "algorithms",
+  "aws",
+  "c++",
+  "ci/cd",
+  "debugging",
+  "generative ai",
+  "java",
+  "linux",
+  "object-oriented design",
+  "optimization"
+ ],
+ "jd_skills_missing_from_resume": [
+  "c#",
+  "go"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-21T00:00:00Z",
+ "first_seen": "2026-12-21T22:06:02Z",
+ "job_description": "CIAT is the unified source for Infrastructure Operations data and BI solutions across Amazon's global data center fleet. We build and run the analytics platform Central Ops leadership uses to manage rack install, decom, repair, logistics, capacity optimization and network operations. That platform spans a large-scale datalake, multiple Redshift clusters, hundreds of Airflow pipelines, hundreds of AWS accounts, dozens of production QuickSight dashboards and thousands of active users.\n\nWe also build the applications our customer teams work in, not just the dashboards they read. CIA Forms carries One Metrics, LOOP and DC Registry, all of which take user writes. Langley is the front door. TEMPO, LakeSQL, CIAuth and the Validation Engine run on the same stack. Production Control is the next build: they want a plan system of record with versioned plans, overrides and approvals written back by the people who own them, on a schedule, with a change log behind it.\n\nSo this job is about half platform infrastructure and half application building. One week you're writing CDK and fixing an IAM boundary. The next you're building an API, an approval workflow and the table it writes to.\n\nYou'll get defined technical problems and own the solution: design it, get it reviewed, test it, ship it, keep it running.\n\nExpect SQL every week. You'll be tracing data through pipelines and debugging why a dataset didn't land as often as you're writing application code. You'll also use GenAI tooling - coding agents, MCP servers, Bedrock-backed features - as a normal part of how work gets done here, not as an experiment.\n\nKey job responsibilities\n\n- Design, develop, and maintain tools and automation that improve system reliability, operational efficiency, and the overall developer experience for your team.\n\n- Troubleshoot and resolve system, software, and infrastructure issues across multiple technology stacks, performing root cause analysis and delivering lasting fixes.\n\n- Write logical, well-organized, and maintainable code while incorporating feedback from design and code reviews to continuously raise quality.\n\n- Monitor system performance and identify points of failure, then implement solutions that strengthen resiliency, security, and scalability using AWS services.\n\n- Collaborate with teammates and partner teams to improve documentation, runbooks, and operational processes, making systems more accessible and easier to operate.\n\nA day in the life\n\nYou might start your morning reviewing system health dashboards and responding to alerts before diving into a coding project — perhaps building an automation that eliminates a repetitive operational task. After a design review with your team, you could spend the afternoon debugging an integration issue, tracing it through logs and metrics until you pinpoint the root cause. Along the way, you will pair with experienced engineers who help you sharpen your skills and expand your understanding of how your systems fit into the broader architecture.\n\nAbout the team\n\nCIAT gathers, transforms and analyzes data for inventory, change-of-state, system health, safety, security, workload and resource efficiency across Amazon's data center fleet. Data Engineers build the pipelines. BIEs build the customer-facing dashboards and analytics.\n\nThe SysDE function owns two things. One is the platform infrastructure: the AWS accounts, services and tooling everything runs on. The other is the applications CIAT ships to its customer teams - CIA Forms, TEMPO, and the Validation Engine. Our L7's framing is that CIAT builds applications that enable managers to manage.\n\nWe operate as one team. Work gets assigned on priority and skill, not reporting line. The culture is ownership-driven, pragmatic about working solutions over architectural purity, and biased toward tooling that makes other people productive rather than just yourself.\nBasic Qualifications\n- Experience in automating, deploying, and supporting infrastructure\n\n- Experience (non-internship) in professional software development\n\n- 1+ years of systems development experience\n\n- Experience programming with at least one modern language such as Python, Ruby, Golang, Java, C++, C#, Rust\n\n- Experience with Linux/Unix\n\n- Experience with CI/CD pipelines build processes\nPreferred Qualifications\n- Knowledge of computer science fundamentals such as object-oriented design, operating systems, algorithms, data structures, and complexity analysis\n\n- Knowledge of best practices for software deployment\n\n- Experience with iterative, agile development methodologies (including scrum)\n\nAmazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.\n\nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.\n\nThe base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.\n\nUSA, VA, Herndon - 99,100.00 - 160,000.00 USD annually\n\nUSA, WA, Seattle - 99,100.00 - 160,000.00 USD annually",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://www.amazon.jobs/en/jobs/10634707/system-development-engineer-i-central-infrastructure-analytics-team-ciat",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/2026-12-20/resumes/amazon--system-development-engineer-i-central-infrastructu--bd33264e.docx",
+ "output_status": "builder/2026-12-20/status/amazon--system-development-engineer-i-central-infrastructu--bd33264e.json",
+ "output_answers": "builder/2026-12-20/answers/amazon--system-development-engineer-i-central-infrastructu--bd33264e.json",
+ "output_cover_letter": "builder/2026-12-20/cover_letters/amazon--system-development-engineer-i-central-infrastructu--bd33264e.docx",
+ "job_link": "https://www.amazon.jobs/en/jobs/10634707/system-development-engineer-i-central-infrastructure-analytics-team-ciat",
+ "apply_link": "https://www.amazon.jobs/en/jobs/10634707/system-development-engineer-i-central-infrastructure-analytics-team-ciat",
+ "company_size": "large",
+ "company_size_basis": "FAANG+",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (FAANG+)",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}

@@ -100,7 +100,7 @@
     "kind": "custom"
    },
    {
-    "label": "How would you contribute to the team?",
+    "label": "What was one failure you encountered when deploying an LLM application, and how did you diagnose and resolve it?",
     "required": true,
     "type": "input_text",
     "options": [],
@@ -108,6 +108,16 @@
    },
    {
     "label": "Are you willing and able to travel to customer sites approximately once every 4–8 weeks, as business needs require?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you personally deployed and supported an AI/ML or GenAI system in a live production environment?",
     "required": true,
     "type": "multi_value_single_select",
     "options": [
@@ -219,8 +229,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 8,
-  "fetched_at": "2026-12-14T21:56:59Z"
+  "custom_question_count": 9,
+  "fetched_at": "2026-12-21T22:07:11Z"
  },
  "output_resume": "builder/2026-12-14/resumes/databricks--ai-engineer-forward-deployed-engineering-ai-fde--8fe367c9.docx",
  "output_status": "builder/2026-12-14/status/databricks--ai-engineer-forward-deployed-engineering-ai-fde--8fe367c9.json",
@@ -229,14 +239,15 @@
  "job_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002",
  "apply_link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002",
  "company_size": "large",
- "company_size_basis": "733 open roles on its careers board",
+ "company_size_basis": "730 open roles on its careers board",
  "cover_letter_needed": "yes",
- "cover_letter_reason": "large company (733 open roles on its careers board)",
+ "cover_letter_reason": "large company (730 open roles on its careers board)",
  "application_questions": [
   "[ANSWER, optional] Cover Letter",
   "[ANSWER, required] Tell us about an AI project you’re proud of.",
-  "[ANSWER, required] How would you contribute to the team?",
+  "[ANSWER, required] What was one failure you encountered when deploying an LLM application, and how did you diagnose and resolve it?",
   "[ANSWER, required] Are you willing and able to travel to customer sites approximately once every 4–8 weeks, as business needs require?  (options: Yes | No)",
+  "[ANSWER, required] Have you personally deployed and supported an AI/ML or GenAI system in a live production environment?  (options: Yes | No)",
   "[ANSWER, required] Are you legally authorized to work in the country in which you are applying?  (options: Yes | No)",
   "[ANSWER, required] Do you now or will you in the future need sponsorship for employment visa status in the country in which you are applying?  (options: Yes | No)",
   "[ANSWER, required] Please confirm whether any of the below applies to you.  Select all that apply.\n\nNote: This information will only be used to ensure compliance with U.S. sanctions and export controls.  (options: Citizen or permanent resident of Cuba, Iran, North Korea, or Syria | Ordinarily a resident of Cuba, Iran, North Korea, Syria or the Crimea, Donetsk, Luhansk, Zaporizhzhia, or Kherson regions of Ukraine | Ordinarily a resident of Russia or Belarus and not willing to relocate for a Databricks role | None of the above)",

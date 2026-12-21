@@ -218,6 +218,13 @@
     "kind": "custom"
    },
    {
+    "label": "If located in the US, in what city and state do you reside?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "Longitude",
     "required": true,
     "type": "location",
@@ -278,8 +285,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 10,
-  "fetched_at": "2026-12-14T21:57:00Z"
+  "custom_question_count": 11,
+  "fetched_at": "2026-12-21T22:07:11Z"
  },
  "output_resume": "builder/2026-12-14/resumes/stripe--finance-strategy-analyst-crypto--063f7f24.docx",
  "output_status": "builder/2026-12-14/status/stripe--finance-strategy-analyst-crypto--063f7f24.json",
@@ -288,9 +295,9 @@
  "job_link": "https://stripe.com/jobs/search?gh_jid=8477964",
  "apply_link": "https://stripe.com/jobs/search?gh_jid=8477964",
  "company_size": "large",
- "company_size_basis": "732 open roles on its careers board",
+ "company_size_basis": "733 open roles on its careers board",
  "cover_letter_needed": "yes",
- "cover_letter_reason": "large company (732 open roles on its careers board)",
+ "cover_letter_reason": "large company (733 open roles on its careers board)",
  "application_questions": [
   "[ANSWER, optional] Cover Letter",
   "[ANSWER, required] Who is your current or previous employer?",
@@ -302,6 +309,7 @@
   "[ANSWER, required] If this role offers the option to work from a remote location, do you plan to work remotely?  (options: Yes, I intend to work remotely. | No, I intend to work from an office location.)",
   "[ANSWER, required] Have you ever been employed by Stripe or a Stripe affiliate?  (options: Yes | No)",
   "[ANSWER, required] Do you opt-in to receive WhatsApp messages from Stripe Recruiting?  (options: Yes | No)",
+  "[ANSWER, required] If located in the US, in what city and state do you reside?",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Email",
