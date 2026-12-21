@@ -1,18 +1,24 @@
 [
  {
-  "company": "Tutor Intelligence",
-  "title": "Electrical Engineer \u2013 Early Career - Robotics",
-  "url": "https://jobs.ashbyhq.com/tutor-intelligence/ce897be6-e6e5-417f-990f-1021f2e534e1/application?embed=true",
+  "company": "Tesla",
+  "title": "Software Engineer, Data Platform, Cell Engineering",
+  "url": "https://www.tesla.com/careers/search/job/software-engineer-data-platform-cell-engineering-284478",
   "locations": [
-   "Watertown, MA"
+   "Bay Area, CA"
   ],
-  "loc_tier": "us_grad",
-  "bucket": "grad",
-  "score": 54,
+  "loc_tier": "bay",
+  "bucket": "no_yoe",
+  "score": 80,
   "matched_skills": [
-   "embedded",
-   "full stack",
-   "robotics"
+   "data pipelines",
+   "databases",
+   "docker",
+   "pandas",
+   "python",
+   "rest apis",
+   "spark",
+   "system design",
+   "testing"
   ],
   "missing_skills": [],
   "yoe_min": null,
@@ -22,53 +28,59 @@
   "phd": false,
   "warnings": [],
   "auth": null,
-  "via_simplify": true,
-  "sponsorship": "Other",
+  "via_simplify": false,
+  "sponsorship": "",
   "salary": "",
-  "posted_at": 1797724800,
-  "first_seen": 1797818543.6929245,
+  "posted_at": null,
+  "first_seen": 1797825724.0323987,
   "status": "open",
   "closed_at": null,
-  "origin": "Simplify New-Grad feed",
-  "priority": false,
-  "key": "ashby:ce897be6-e6e5-417f-990f-1021f2e534e1"
+  "origin": "Tesla",
+  "priority": true,
+  "key": "firecrawl:https://www.tesla.com/careers/search/job/software-engineer-data-platform-cell-engineering-284478"
  },
  {
-  "company": "Mercor",
-  "title": "Member of Technical Staff, Enterprise Evals Platform",
-  "url": "https://jobs.ashbyhq.com/mercor/505df33d-4051-41b7-baa1-82723f3c1229",
+  "company": "True Talent Solutions Partners",
+  "title": "Product Engineer",
+  "url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/a8db1618-7133-4e55-985e-5547397f94f8",
   "locations": [
-   "New York City",
-   "New York, New York"
+   "San Francisco",
+   "San Francisco, California"
   ],
-  "loc_tier": "us_pay",
+  "loc_tier": "bay",
   "bucket": "no_yoe",
-  "score": 77,
+  "score": 80,
   "matched_skills": [
-   "agents",
-   "embedded",
-   "evaluation",
+   "backend",
+   "data pipelines",
+   "databases",
+   "embeddings",
+   "full stack",
    "llm",
-   "optimization",
-   "statistics"
+   "python",
+   "react"
   ],
   "missing_skills": [],
   "yoe_min": 1.0,
   "yoe_preferred": null,
-  "yoe_snippet": "- 1\u20135 years in industry level software engineering",
+  "yoe_snippet": "- 1 to 12 years of experience building and shipping full-stack products, including bo",
   "masters": false,
   "phd": false,
   "warnings": [],
-  "auth": null,
+  "auth": [
+   "mention",
+   "mentions sponsorship / citizenship",
+   "Equity and visa sponsorship details were not provided."
+  ],
   "via_simplify": false,
   "sponsorship": "",
-  "salary": "$220K \u2013 $525K \u2022 Offers Equity",
-  "posted_at": 1797812968.568,
-  "first_seen": 1797818543.6929245,
+  "salary": "$185K \u2013 $485K",
+  "posted_at": 1797822913.964,
+  "first_seen": 1797825724.0323987,
   "status": "open",
   "closed_at": null,
-  "origin": "Mercor",
-  "priority": true,
-  "key": "ashby:505df33d-4051-41b7-baa1-82723f3c1229"
+  "origin": "sweep:ashby:true-talent-solutions-partners",
+  "priority": false,
+  "key": "ashby:a8db1618-7133-4e55-985e-5547397f94f8"
  }
 ]
