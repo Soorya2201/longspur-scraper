@@ -1,0 +1,186 @@
+{
+ "job_id": "ashby--data-engineer--09e5c820",
+ "date_folder": "2026-12-21",
+ "key": "ashby:80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+ "company": "Ashby",
+ "title": "Data Engineer",
+ "url": "https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 77,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "Los Angeles",
+  "Austin",
+  "Remote - US",
+  "Remote - Canada",
+  "Seattle",
+  "New York",
+  "Vancouver"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "ci/cd",
+  "data pipelines",
+  "databases",
+  "frontend",
+  "git",
+  "python",
+  "rest apis",
+  "snowflake",
+  "sql"
+ ],
+ "jd_skills_missing_from_resume": [
+  "dbt"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "$180K – $240K • Offers Equity • Multiple Ranges",
+ "posted_at": "2026-12-21T23:58:26Z",
+ "first_seen": "2026-12-22T01:04:31Z",
+ "job_description": "ABOUT THIS ROLE\n\n👋 Hi, I’m Kevin https://www.linkedin.com/in/adamantine/. I manage the Data team and our analytics products at Ashby. I’m excited to share I’ll be hiring our second Data Engineer to join the Data team at Ashby, and I hope you have the patience to read a job posting that may be a little unconventional.\n\nIn this role you will help mature and scale Ashby's data platform, working alongside our current data engineer, our team of analysts and various business partners. Your work will include managing our Snowflake data warehouse, the associated data ingestion, and data modeling infrastructure in pursuit of making high-quality, reliable data and reporting accessible across the organization.\n\nYour work will touch on production data integration, improving how analysts test and deploy dbt models, and working with Product Engineering and Infra as our global product infrastructure evolves. You’ll have room to decide where more automation or stronger guardrails will help the team as we grow, as well as work closely with the Product team on data products offered by Ashby.\n\n\n\n\nREQUIREMENTS\n\n - Expertise in data modeling and data warehousing. Ideally, deep experience and familiarity with dbt, Snowflake and AWS or similar cloud providers\n\n - Proficiency with data orchestration and workflow management tooling (we use Prefect, but prior experience with that tool isn’t a hard requirement)\n\n - Familiarity with standard data integration services (e.g. Fivetran, Polytomic)\n\n - Expert proficiency in SQL, strong proficiency in Python\n\n - Experience with custom ETL and “reverse ETL” development using, e.g. REST APIs and webhooks\n\n - Experience modeling and working with product analytics events\n\n - Strong analytical thinking and familiarity with data visualization (i.e. visual communication of results) - relates to autonomy of role, but a data engineer at Ashby will do light forms of analysis and dashboard building as it pertains to our monitoring data/infra stack\n\n - Excellent written and verbal communication. Ashby has a writing-centric culture, but you will also be responsible for direct collaboration with various teammates\n\n - Interest in working directly with business partners, e.g. product or go-to-market teammates, to identify and plan related data efforts\n\n\nYOU COULD BE A GREAT FIT IF\n\n - You have working experience in B2B SaaS, specifically in scaling a lean data team through company growth\n\n - You have deep AWS experience and are familiar with infrastructure as code\n\n - You have working experience in complex global data infra contexts, i.e. familiar with multi-site and data residency considerations\n\n - You have enjoyed owning significant pieces of a data platform on a small team, without a dedicated platform group behind you\n\n - You're product-minded and analytically curious, eager to explore business and product data\n\n - You have an intuition for solving problems pragmatically and an eye for leverage\n\n - You enjoy collaboration and find reward in enabling other teammates to succeed\n\n - You have strong, experience-backed opinions about data products and data culture in a company setting\n\n\nPUT ANOTHER WAY, YOU SHOULDN’T APPLY IF:\n\n - You do not enjoy working directly with analysts or other business stakeholders. This will mean working closely and in earnest with teammates across the company as various data-related needs come up.\n\n - You want to design systems but not build them. This is a hands-on role, and you will build and maintain what you design.\n\n - You are mainly looking to build reporting models and dashboards. Our analysts own a majority of that work, and this role’s responsibilities extend beyond pure analytics engineering responsibilities.\n\n - You are looking for consumer-scale data infrastructure projects. We have a huge and interesting set of data to work with (check out our Talent Trends https://www.ashbyhq.com/talent-trends-report reports!), but we are a B2B SaaS company. Relative to B2C services, we might best be considered small but mighty :)\n\n - You are seeking an in-person work experience. Although there are hot spots of Ashby employees around the world, Ashby is a remote workplace. Rest assured, we do meet up in person for various events throughout the year!\n\n\n\n\nDATA CULTURE AT ASHBY\n\nAt Ashby, we draw a clear distinction between when to look to data for \"the answer\" and when to use data to aid principled thinking https://www.ashbyhq.com/blog/culture/ashbys-operating-principles for decision making. In general, a primary consideration is whether or not data is needed to help clarify points of uncertainty. When data is considered necessary, a secondary consideration is to what depth data will be required. Data questions lend themselves to ongoing \"what about...\" or \"what if...\" explorations, which can be important in some situations but are not always necessary.\n\nWith these dynamics in mind, we do not foster an environment where every decision we make should be backed by data, but we do foster an environment where teammates ask whether or not data will fit the task at hand well. This, in turn, allows us to operate a lean team focused on projects where data provides true leverage to our overall business and product goals.\n\nAs a related point, Ashby’s data culture at large is open and transparent. We make trusted data and reporting widely available across Ashby, with appropriate controls for sensitive information. We strive to ensure that all people can find the data they need, understand the related definitions and context, and trust that the results are reliable. As a data engineer, you’ll help make that possible by building reliable systems, driving standards, and giving analysts teammates alike the tools to publish work that others can use with confidence.\n\n\n\n\nOUR DATA PRACTICES ARE DIFFERENT\n\nThrough my work, I end up speaking with many data team members, from analysts, to data engineers to data managers. When I describe how data at Ashby operates, it is often met with surprise and admiration, which I say with complete humility. We never started with “data democratization” and “self serve” as a priority - our approach was, in a sense, nuanced in what specific aspects of democratization initiatives and self serve we did not like: a mess of content, ambiguous results, duplicative results, incorrect results, time wasted by team members attempting to understand unfamiliar tools, endless data requests and delays. These are familiar themes to anyone in the data world, and often part of the product pitch for many data products out there that attempt to resolve these challenges.\n\nAt Ashby, we took a risk on attempting to completely lock down self service, standardize the data request process, and to operate with strictly officialized data layers and content only. This will sound extreme, but it is true: nobody in the organization can create dashboards in our BI layer (Omni) outside the data team. It has been that way since Ashby’s data team was founded. All data development operates by request, and self-serve is enabled through operationalized dashboard and data content. This works for various reasons, all important, but one of them is that our culture is such that we do not ask for data miscellany on every topic.\n\nThe result here is that our data modeling is relatively clean and minimal, our BI layer is mostly immaculate by relative standards, we have a lot of dashboards but not that many, and 100% of content is officialized, reliable, and maintained as needed. We have zero “I don’t understand this tool” questions, and zero “oh you forgot to add the required filter to your custom ad hoc exploration that means your results are completely invalid” situations.\n\nThis is evolving with AI, and we want to pursue appropriate degrees of reliable, standardized AI-based self-service over time, so that is likely to come. However, in keeping with the above scene, we are not rushing to give AI access to everyone and every team across all data. We firmly believe we can go slow to go fast, and that is in keeping with Ashby’s long term vision and ongoing success to date.\n\n\n\n\nASHBY'S DATA STACK\n\nAs it will undoubtedly be a point of interest, a quick summary of our data stack is provided here. Our production database is Postgres, which we integrate into a Snowflake data warehouse via Polytomic. Most other business systems are integrated via Fivetran. We use Prefect for orchestration and dbt for data modeling. Frontend event tracking is done via Rudderstack. Data visualization and reporting varies, but the broader company is primarily served standardized analytics via Omni - data team members do notebook work in Hex. For version control we use Git/Github (and Github Actions for CI/CD).\n\n\n\n\nINTERVIEW PROCESS\n\nOur interview process is thorough, but we aim to be respectful of the total candidate time invested. We aim to ensure each person that joins the team is the right fit for Ashby and will provide ample information for you to determine if Ashby is the right fit for you. The expected process for this role is as follows:\n\n - Recruiter Screen - 30 min\n\n - Hiring Manager Screen - 30 min\n\n - Data Engineering Take Home\n\n - Final Round - about ~2.5 hours (can do multi-day)\n   \n   - Take Home Review & Analyst Partnership - 45min\n   \n   - Infra Partnership - 45min\n   \n   - Business Partnership - 30min\n   \n   - Meet a Founder - 30min\n\nNote: please do not reach out to the broader Ashby team requesting more information or time to connect. We will diligently review all applications in detail after the public posting period is over.\n\n\n\n\nBENEFITS\n\n - Competitive salary and equity.\n\n - 10-year exercise window for stock options. You shouldn’t feel pressure to purchase stock options if you leave Ashby - do it when you feel financially comfortable.\n\n - Unlimited PTO, and we will encourage you to take it.\n\n - A minimum of 12 weeks of fully paid parental leave, covered by Ashby. For folks outside the US, it may be longer to be in line with regional requirements.\n\n - Generous equipment, software, and office furniture budget. Get what you need to be happy and productive!\n\n - $100/month education budget with more expensive items (like conferences) covered with manager approval.\n\n - If you’re in the US, we offer top-tier health insurance for you and your dependents, with 100% of premiums covered by Ashby. In other countries, we provide high-quality supplemental health insurance for you and your dependents, also fully covered by us.\n\nAshby’s success hinges on hiring great people and creating an environment where we can be happy, feel challenged, and do our best work. We’re being deliberate about building that environment from the ground up. I hope that excites you enough to apply.\n\nIf you've made it this far and are excited about Ashby, please apply and follow us on LinkedIn https://www.linkedin.com/company/ashbyhq to stay up to date!\n\nAshby provides equal employment opportunities (EEO) to all employees and applicants for employment without regard to race, color, religion, sex, national origin, age, disability, genetics, sexual orientation, gender identity, or gender expression. We are committed to a diverse and inclusive workforce and welcome people from all backgrounds, experiences, perspectives, and abilities.\n\nAshby is committed to a fair and transparent hiring process. We confirm that this advertisement is for an active, existing vacancy within our organization. Please be advised that we may use artificial intelligence-driven tools to assist our recruitment team in screening, assessing, and selecting candidates for this position.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Which country do you intend to work from?",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status to work in this location?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "In your most recent data engineering role, how many people on your immediate team did data engineering as a primary part of their job, including you?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Just me",
+     "2-4 people",
+     "5 or more people",
+     "It varied or was hard to count"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "In that role, how did you typically work with the people responsible for production application infrastructure?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "We were on separate teams and worked together directly on changes that affected both the application and the data stack",
+     "We were on separate teams and usually worked through requests, handoffs, or escalations",
+     "My immediate team also owned production application infrastructure",
+     "My role involved little or no work with production application infrastructure",
+     "Other setup"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Which of these have you personally owned in production, including supporting it after launch?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Ingesting data from application databases, APIs, or product events",
+     "Running and recovering scheduled pipelines, including retries or backfills",
+     "Maintaining warehouse models or datasets that other teams rely on",
+     "Building testing and deployment workflows that analysts use to ship changes",
+     "Managing warehouse access, performance, or cost",
+     "Managing data infrastructure as code (e.g. Terraform)",
+     "My experience has mainly been building or contributing to these systems"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Of the areas you selected, which is your deepest area of expertise?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What was one of the most interesting datasets you’ve worked with in the last two years? Why?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about a production data pipeline, warehouse workflow, or platform practice you personally developed or significantly changed.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 8,
+  "fetched_at": "2026-12-22T01:05:34Z"
+ },
+ "output_resume": "builder/2026-12-21/resumes/ashby--data-engineer--09e5c820.docx",
+ "output_status": "builder/2026-12-21/status/ashby--data-engineer--09e5c820.json",
+ "output_answers": "builder/2026-12-21/answers/ashby--data-engineer--09e5c820.json",
+ "output_cover_letter": "builder/2026-12-21/cover_letters/ashby--data-engineer--09e5c820.docx",
+ "job_link": "https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670",
+ "apply_link": "https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Which country do you intend to work from?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status to work in this location?",
+  "[ANSWER, required] In your most recent data engineering role, how many people on your immediate team did data engineering as a primary part of their job, including you?  (options: Just me | 2-4 people | 5 or more people | It varied or was hard to count)",
+  "[ANSWER, required] In that role, how did you typically work with the people responsible for production application infrastructure?  (options: We were on separate teams and worked together directly on changes that affected both the application and the data stack | We were on separate teams and usually worked through requests, handoffs, or escalations | My immediate team also owned production application infrastructure | My role involved little or no work with production application infrastructure | Other setup)",
+  "[ANSWER, required] Which of these have you personally owned in production, including supporting it after launch?  (options: Ingesting data from application databases, APIs, or product events | Running and recovering scheduled pipelines, including retries or backfills | Maintaining warehouse models or datasets that other teams rely on | Building testing and deployment workflows that analysts use to ship changes | Managing warehouse access, performance, or cost | Managing data infrastructure as code (e.g. Terraform) | My experience has mainly been building or contributing to these systems)",
+  "[ANSWER, required] Of the areas you selected, which is your deepest area of expertise?",
+  "[ANSWER, required] What was one of the most interesting datasets you’ve worked with in the last two years? Why?",
+  "[ANSWER, required] Tell us about a production data pipeline, warehouse workflow, or platform practice you personally developed or significantly changed.",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] LinkedIn Profile"
+ ]
+}

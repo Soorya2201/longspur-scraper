@@ -1,0 +1,132 @@
+{
+ "job_id": "braintrust--software-engineer-managed-agents--69271876",
+ "date_folder": "2026-12-21",
+ "key": "ashby:0dd5a2cc-ad52-491a-a77a-777454ad12da",
+ "company": "Braintrust",
+ "title": "Software Engineer, Managed Agents",
+ "url": "https://jobs.ashbyhq.com/Braintrust/0dd5a2cc-ad52-491a-a77a-777454ad12da",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 80,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "New York City",
+  "Seattle"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "evaluation",
+  "rust",
+  "security",
+  "system design",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-12-22T00:34:55Z",
+ "first_seen": "2026-12-22T01:04:31Z",
+ "job_description": "ABOUT THE COMPANY\n\nBraintrust is the agent observability platform. We help AI teams see how their agents behave in production, surface the patterns that matter in their traces, and run evals to improve them. Teams at Notion, Stripe, Box, OpenAI, and Cloudflare use Braintrust to build and improve their agents.\n\n\nABOUT THE ROLE\n\nWe're looking for a software engineer to build the systems that power agents at Braintrust. Braintrust can use supporting traces and logs to explain what happened to your agent, build evals, test alternatives, and draft pull requests.\n\nYou'll work on the underlying runtime, sandbox infrastructure, MCP, and AI gateway primitives which power Loop, Patterns, and new agentic features in Braintrust.\n\n\n\n\nWHAT YOU'LL DO\n\nCore responsibilities:\n\n - Own the services and orchestration layer that powers agents at Braintrust, including the agent runtime, sandbox service, MCP server, and AI gateway\n\n - Ensure agent execution is secure by default, from isolated sandboxes and network policy to secrets that never enter a model's context\n\n - Make every investigation more reliable and less expensive to run as agents take on longer and more complex work\n\nBuild the systems that power agents at Braintrust, such as:\n\n - An agent runtime that hosts agents, enforces authentication and tool access, and manages persistent state in the cloud so sessions can be shared with collaborators, forked, and rewound\n\n - A durable sandboxing substrate that provides fast, isolated, and scalable environments for the Braintrust platform\n\n - An MCP server that exposes tools for agents to create datasets, run evals, create automations, and more in Braintrust\n\n - An AI gateway that defines a single low-latency and reliable interface to every major model provider for inference\n\n\nIDEAL CANDIDATE CREDENTIALS\n\n - Expert-level understanding of TypeScript, Rust, systems engineering, and sandboxing at scale\n\n - Experience building agents, or agent infrastructure such as sandboxes, MCP, AI gateways is a plus\n\n - Previous experience founding or working at startups is a plus\n\n\nBENEFITS INCLUDE\n\n - Medical, dental, and vision insurance\n\n - Daily lunch, snacks, and beverages\n\n - Commuter benefits \n\n - Flexible time off\n\n - Competitive salary and equity\n\n - Wifi & cellphone stipend \n\n\nEQUAL OPPORTUNITY\n\nBraintrust is an equal opportunity employer. All applicants will be considered for employment without attention to race, color, religion, sex, sexual orientation, gender identity, national origin, veteran or disability status.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Braintrust/0dd5a2cc-ad52-491a-a77a-777454ad12da/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Why Braintrust? (DO NOT use AI; 1-2 informal sentences is ideal)",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Additional Information",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-22T01:05:33Z"
+ },
+ "output_resume": "builder/2026-12-21/resumes/braintrust--software-engineer-managed-agents--69271876.docx",
+ "output_status": "builder/2026-12-21/status/braintrust--software-engineer-managed-agents--69271876.json",
+ "output_answers": "builder/2026-12-21/answers/braintrust--software-engineer-managed-agents--69271876.json",
+ "output_cover_letter": "builder/2026-12-21/cover_letters/braintrust--software-engineer-managed-agents--69271876.docx",
+ "job_link": "https://jobs.ashbyhq.com/Braintrust/0dd5a2cc-ad52-491a-a77a-777454ad12da",
+ "apply_link": "https://jobs.ashbyhq.com/Braintrust/0dd5a2cc-ad52-491a-a77a-777454ad12da/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status in the United States?",
+  "[ANSWER, required] Why Braintrust? (DO NOT use AI; 1-2 informal sentences is ideal)",
+  "[ANSWER, optional] Additional Information",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn URL"
+ ]
+}
