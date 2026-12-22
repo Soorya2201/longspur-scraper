@@ -161,7 +161,14 @@
    {
     "label": "What are your salary expectations for this position?",
     "required": true,
-    "type": "textarea",
+    "type": "text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "I attest that the information in this application is true, accurate, and complete to the best of my knowledge, and that omissions or misrepresentations may disqualify me from consideration. Applicant initials:",
+    "required": true,
+    "type": "text",
     "options": [],
     "kind": "custom"
    },
@@ -179,7 +186,7 @@
    },
    {
     "label": "Are you proficient in C++?",
-    "required": false,
+    "required": true,
     "type": "radio",
     "options": [
      "Yes",
@@ -189,7 +196,7 @@
    },
    {
     "label": "Are you proficient in Kotlin?",
-    "required": false,
+    "required": true,
     "type": "radio",
     "options": [
      "Yes",
@@ -199,8 +206,8 @@
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 11,
-  "fetched_at": "2026-12-15T02:55:01Z"
+  "custom_question_count": 12,
+  "fetched_at": "2026-12-22T03:17:07Z"
  },
  "output_resume": "builder/2026-12-14/resumes/txse--core-exchange-developer--40e1b515.docx",
  "output_status": "builder/2026-12-14/status/txse--core-exchange-developer--40e1b515.json",
@@ -221,9 +228,10 @@
   "[ANSWER, required] Do you hold any active certifications relevant to this position?",
   "[ANSWER, required] What is your highest level of education?  (options: High School Diploma or equivalent | Some College Credits | Certification or Technical Degree | Associate's Degree (2 year degree) | Bachelor's Degree (4 year degree) | Master's Degree or higher)",
   "[ANSWER, required] What are your salary expectations for this position?",
+  "[ANSWER, required] I attest that the information in this application is true, accurate, and complete to the best of my knowledge, and that omissions or misrepresentations may disqualify me from consideration. Applicant initials:",
   "[ANSWER, required] Are you willing to relocate to Dallas, TX?  (options: I already live in Dallas/Fort Worth Metroplex | I already have plans to relocate to Dallas/Fort Worth Metroplex | I am willing to relocate to Dallas/Fort Worth Metroplex | I'm not able to relocate to Dallas/Fort Worth Metroplex)",
-  "[ANSWER, optional] Are you proficient in C++?  (options: Yes | No)",
-  "[ANSWER, optional] Are you proficient in Kotlin?  (options: Yes | No)",
+  "[ANSWER, required] Are you proficient in C++?  (options: Yes | No)",
+  "[ANSWER, required] Are you proficient in Kotlin?  (options: Yes | No)",
   "[PROFILE, required] Resume/CV",
   "[PROFILE, required] Full name",
   "[PROFILE, required] Email",
