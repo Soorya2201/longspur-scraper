@@ -1,5 +1,5 @@
 {
- "data_changed_at": 1798135060.55667,
+ "data_changed_at": 1798142202.176347,
  "jobs": {
   "amazon:10406284": {
    "auth": null,
@@ -6818,6 +6818,51 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "amazon:10637561": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Amazon",
+   "first_seen": 1798142202.176347,
+   "loc_tier": "us_pay",
+   "locations": [
+    "Seattle, Washington, USA"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "aws",
+    "c++",
+    "ci/cd",
+    "databases",
+    "debugging",
+    "generative ai",
+    "java",
+    "machine learning",
+    "object-oriented design",
+    "python",
+    "rust",
+    "sql"
+   ],
+   "missing_skills": [
+    "c#"
+   ],
+   "origin": "Amazon",
+   "phd": false,
+   "posted_at": 1798070400.0,
+   "priority": true,
+   "salary": "",
+   "score": 77,
+   "score_unknown": false,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)",
+   "url": "https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "amazon:3152739": {
    "auth": null,
    "bucket": "no_yoe",
@@ -7368,7 +7413,7 @@
    "posted_at": 1797944587.0,
    "priority": true,
    "salary": "",
-   "score": 82,
+   "score": 83,
    "score_unknown": false,
    "sponsorship": "",
    "status": "open",
@@ -48426,7 +48471,8 @@
    "first_seen": 1791233512.506559,
    "loc_tier": "bay",
    "locations": [
-    "SF"
+    "San Francisco Bay Area",
+    "San Francisco, California"
    ],
    "masters": false,
    "matched_skills": [
@@ -48434,18 +48480,18 @@
     "llm"
    ],
    "missing_skills": [],
-   "origin": "Simplify New-Grad feed",
+   "origin": "sweep:ashby:embedding-vc",
    "phd": false,
-   "posted_at": 1787771476,
+   "posted_at": 1787708181.991,
    "priority": false,
    "salary": "",
    "score": 58,
    "score_unknown": false,
-   "sponsorship": "Other",
+   "sponsorship": "",
    "status": "open",
-   "title": "AI Engineer - Early Career",
-   "url": "https://jobs.ashbyhq.com/embedding-vc/5c8433ea-c7e6-4350-bbd5-2889e7fdb2b1/application?embed=true",
-   "via_simplify": true,
+   "title": "AI Engineer (Early Career)",
+   "url": "https://jobs.ashbyhq.com/embedding-vc/5c8433ea-c7e6-4350-bbd5-2889e7fdb2b1",
+   "via_simplify": false,
    "warnings": [],
    "yoe_min": null,
    "yoe_preferred": null,
@@ -80443,7 +80489,7 @@
    "posted_at": 1714081809.839,
    "priority": false,
    "salary": "$180K \u2013 $210K \u2022 Offers Equity",
-   "score": 72,
+   "score": 71,
    "score_unknown": false,
    "sponsorship": "",
    "status": "open",
@@ -83449,7 +83495,7 @@
    "posted_at": 1796083200,
    "priority": false,
    "salary": "",
-   "score": 83,
+   "score": 84,
    "score_unknown": false,
    "sponsorship": "Other",
    "status": "open",
@@ -136269,7 +136315,7 @@
    "posted_at": 1792530516.0,
    "priority": true,
    "salary": "",
-   "score": 90,
+   "score": 91,
    "score_unknown": false,
    "sponsorship": "Other",
    "status": "open",
@@ -139613,7 +139659,7 @@
   "greenhouse:7808667003": {
    "auth": null,
    "bucket": "no_yoe",
-   "closed_at": null,
+   "closed_at": 1798142202.176347,
    "company": "Affirm",
    "first_seen": 1798100025.5651374,
    "loc_tier": "remote_us",
@@ -139640,7 +139686,7 @@
    "score": 64,
    "score_unknown": false,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "Analyst",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/7808667003",
    "via_simplify": false,
@@ -147081,6 +147127,45 @@
    "yoe_min": 4.0,
    "yoe_preferred": null,
    "yoe_snippet": "\u2022 4+ years of full-stack development (modern JS or TS, backend, cloud)"
+  },
+  "greenhouse:8242979003": {
+   "auth": [
+    "mention",
+    "mentions sponsorship / citizenship",
+    "ITAR Requirements"
+   ],
+   "bucket": "no_yoe",
+   "closed_at": null,
+   "company": "Varda Space Industries",
+   "first_seen": 1798142202.176347,
+   "loc_tier": "ca",
+   "locations": [
+    "El Segundo, California, United States",
+    "El Segundo, California, United States"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "git",
+    "javascript",
+    "python"
+   ],
+   "missing_skills": [],
+   "origin": "Varda Space Industries",
+   "phd": false,
+   "posted_at": 1798136659.0,
+   "priority": false,
+   "salary": "",
+   "score": 50,
+   "score_unknown": false,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Space Mission Operations and Autonomy Engineer, Re-Entry Vehicles",
+   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8242979003?gh_jid=8242979003",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
   },
   "greenhouse:8243522": {
    "auth": null,
@@ -198542,7 +198627,7 @@
   "oracle:794983": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": 1798100025.5651374,
+   "closed_at": null,
    "company": "Albertsons",
    "first_seen": 1795870140.1541536,
    "loc_tier": "ca",
@@ -198560,9 +198645,9 @@
    "priority": false,
    "salary": "",
    "score": 29,
-   "score_unknown": null,
+   "score_unknown": false,
    "sponsorship": "",
-   "status": "closed",
+   "status": "open",
    "title": "Front End Entry Level",
    "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/794983",
    "via_simplify": false,
@@ -208498,7 +208583,7 @@
   "oracle:803483": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1798142202.176347,
    "company": "Albertsons",
    "first_seen": 1797270881.6705499,
    "loc_tier": "tx",
@@ -208518,7 +208603,7 @@
    "score": 29,
    "score_unknown": false,
    "sponsorship": "",
-   "status": "open",
+   "status": "closed",
    "title": "Front End Entry Level",
    "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/803483",
    "via_simplify": false,
@@ -211818,6 +211903,38 @@
    "status": "open",
    "title": "Front End Entry Level",
    "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806425",
+   "via_simplify": false,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
+  "oracle:806474": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Albertsons",
+   "first_seen": 1798142202.176347,
+   "loc_tier": "tx",
+   "locations": [
+    "Flower Mound, TX, United States"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "frontend"
+   ],
+   "missing_skills": [],
+   "origin": "Albertsons",
+   "phd": false,
+   "posted_at": 1798070400.0,
+   "priority": false,
+   "salary": "",
+   "score": 29,
+   "score_unknown": false,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Front End Entry Level",
+   "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/806474",
    "via_simplify": false,
    "warnings": [],
    "yoe_min": null,
@@ -241954,7 +242071,7 @@
    "posted_at": 1796169600,
    "priority": false,
    "salary": "",
-   "score": 79,
+   "score": 80,
    "score_unknown": false,
    "sponsorship": "Other",
    "status": "open",
@@ -243967,6 +244084,42 @@
    "yoe_min": 0.0,
    "yoe_preferred": null,
    "yoe_snippet": "- 0-2 years of experience in data engineering, software engineering, ML"
+  },
+  "workday:brixmor:JR100001": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Brixmor Property Group",
+   "first_seen": 1798142202.176347,
+   "loc_tier": "us_grad",
+   "locations": [
+    "Conshohocken, PA"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "agents",
+    "javascript",
+    "llm",
+    "python",
+    "rest apis"
+   ],
+   "missing_skills": [],
+   "origin": "Simplify New-Grad feed",
+   "phd": false,
+   "posted_at": 1795392000,
+   "priority": false,
+   "salary": "",
+   "score": 73,
+   "score_unknown": false,
+   "sponsorship": "Other",
+   "status": "open",
+   "title": "AI Automation Engineer",
+   "url": "https://brixmor.wd504.myworkdayjobs.com/External_Career/job/Conshohocken-PA/AI-Automation-Engineer_JR100001",
+   "via_simplify": true,
+   "warnings": [],
+   "yoe_min": 0.0,
+   "yoe_preferred": null,
+   "yoe_snippet": "\u2022 0-3 years' experience in automation, software development, or AI tools"
   },
   "workday:broadridge:JR1086388": {
    "auth": null,
@@ -266540,6 +266693,39 @@
    "yoe_preferred": null,
    "yoe_snippet": ""
   },
+  "workday:nmhs:JR101430": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "North Mississippi Health Services",
+   "first_seen": 1798142202.176347,
+   "loc_tier": "us_grad",
+   "locations": [
+    "Tupelo, MS"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "databases",
+    "optimization"
+   ],
+   "missing_skills": [],
+   "origin": "Simplify New-Grad feed",
+   "phd": false,
+   "posted_at": 1796688000,
+   "priority": false,
+   "salary": "",
+   "score": 54,
+   "score_unknown": false,
+   "sponsorship": "Other",
+   "status": "open",
+   "title": "Data Analyst",
+   "url": "https://nmhs.wd108.myworkdayjobs.com/NMHS/job/NMMC---Tupelo/ANALYST--DATA_JR101430-1",
+   "via_simplify": true,
+   "warnings": [],
+   "yoe_min": null,
+   "yoe_preferred": null,
+   "yoe_snippet": ""
+  },
   "workday:nordsonhcm:REQ54101": {
    "auth": null,
    "bucket": "grad",
@@ -271913,6 +272099,40 @@
    "yoe_min": null,
    "yoe_preferred": null,
    "yoe_snippet": ""
+  },
+  "workday:plmarketing:JR104830": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "PL Marketing",
+   "first_seen": 1798142202.176347,
+   "loc_tier": "us_grad",
+   "locations": [
+    "Newport, RI"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "backend",
+    "databases",
+    "frontend"
+   ],
+   "missing_skills": [],
+   "origin": "Simplify New-Grad feed",
+   "phd": false,
+   "posted_at": 1795564800,
+   "priority": false,
+   "salary": "",
+   "score": 72,
+   "score_unknown": false,
+   "sponsorship": "Other",
+   "status": "open",
+   "title": "Software Engineer",
+   "url": "https://plmarketing.wd12.myworkdayjobs.com/plm/job/Corporate-Office-Newport/Software-Engineer_JR104830",
+   "via_simplify": true,
+   "warnings": [],
+   "yoe_min": 0.0,
+   "yoe_preferred": null,
+   "yoe_snippet": "\u2022 0\u20132 years of professional software engineering experience, or equival"
   },
   "workday:ppg:JR2611628": {
    "auth": null,
