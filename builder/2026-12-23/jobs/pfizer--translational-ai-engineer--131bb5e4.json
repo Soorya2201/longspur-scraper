@@ -1,0 +1,64 @@
+{
+ "job_id": "pfizer--translational-ai-engineer--131bb5e4",
+ "date_folder": "2026-12-23",
+ "key": "workday:pfizer:4969890",
+ "company": "Pfizer",
+ "title": "Translational AI Engineer",
+ "url": "https://pfizer.wd1.myworkdayjobs.com/InternalJobs/job/United-States---Massachusetts---Cambridge/Translational-AI-Engineer_4969890",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "United States - Massachusetts - Cambridge"
+ ],
+ "location_tier": "us_pay",
+ "yoe_required_min": 0.0,
+ "yoe_evidence": "egree or MBA with 2+ years, or PhD with 0+ years of relevant software, data, or AI/ML engineering experience",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "azure",
+  "ci/cd",
+  "data pipelines",
+  "databases",
+  "debugging",
+  "docker",
+  "embedded",
+  "evaluation",
+  "fine-tuning",
+  "full stack"
+ ],
+ "jd_skills_missing_from_resume": [
+  "llamaindex"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-23T08:00:00Z",
+ "first_seen": "2026-12-24T09:54:22Z",
+ "job_description": "Role Summary\n\nThe technical engineering counterpart to AIDE’s applied workflow roles, embedded within the Research Unit to convert promising AI workflow concepts into durable, evaluated, and supportable systems that accelerate translational science. This position is focused less on discovering use cases and more on the gap that appears once a prototype needs to scale in a scientific setting. The role owns the engineering of assigned AI systems end to end: the model or\n\nagent, the data beneath it, the evaluation that proves it works, and the deployment that keeps it running. These systems span generative AI, agentic workflows, predictive models, foundation models, and retrieval-augmented systems. AIDE leadership sets group-wide strategy and standards; this role delivers systems that meet them and brings the evidence to improve them.\n\nThe ideal candidate is an exceptional hands-on engineer who moves fluidly between scientific intent, model behavior, and production-quality code. They can open an AI-assisted codebase they did not write, find what is broken, and rebuild the parts that matter. They build the data pipeline as readily as the model layer, and they design evaluations that expose scientific, clinical, and\n\ntechnical failure modes before users do. The distinguishing strength is engineering judgment: turning an ambiguous scientific need into a reliable system, tracing failures to their root cause, and saying plainly when a tool is not ready or a commercial product is the better answer. This is a role\n\nfor someone who turns promising AI workflows into systems that scientific and clinical partners can trust, reuse, and improve.\n\nRole Responsibilities\n\n• Design and build fit-for-purpose AI/ML systems for recurring scientific and clinical workflows, including hybrid RAG when grounding and domain context are required, and own assigned systems from prototype through supported use.\n\nTake AI-assisted prototypes built across AIDE and Systems Immunology, identify their technical and scientific failure modes, and rebuild the parts that need real engineeringbefore wider use.\n\n• Build and maintain the data pipelines, ETL, and database foundations underneath these systems, in partnership with Digital, so tools do not “rot” into one-off scripts.\n\n• Take assigned tools from alpha to beta: propose what “production-ready” means for each one, agree it with AIDE and scientific partners, and build the evaluation harness that proves it.\n\n• Test commercial AI/ML and GenAI tools hands-on against internal alternatives, covering capability, cost, security, and scientific fit, and give AIDE leadership a clear, evidence-based build-vs-buy recommendation.\n\n• Run evaluation loops that measure system quality against workflow-specific scientific or clinical benchmarks, using input from computational biologists, immunologists, biologists, and clinicians to drive model selection and iteration.\n\n• Turn what is learned into reusable components, benchmark sets, and documentation that other AIDE builders adopt.\n\n• Apply the same rigor to AI that any scientific or translational method would receive: fit-for-purpose evaluation, grounded outputs, documentation, guardrails, disclosure of model limitations, and human oversight.\n\n• Stay current on translational AI methods and infrastructure, test the promising ones against real AIDE problems, and present or publish results where they merit it.\n\n• Raise the standard of the work around you through code review, candid error analysis, and calling out your own failures before someone else must.\n\nBasic Qualifications\n\n• BA/BS with 4+ years, Master’s degree or MBA with 2+ years, or PhD with 0+ years of relevant software, data, or AI/ML engineering experience.\n\n• Has personally built at least one AI/ML system, beyond prompt-wrapping, that other people used, with depth in at least one modality such as generative AI, agentic workflows, predictive models, foundation models, hybrid RAG, or fine-tuned architectures.\n\n• Demonstrated ability to evaluate, debug, and harden AI-assisted (“vibe-coded”) codebases: read a prototype someone else wrote quickly with AI assistance, find its failure modes, and rebuild the parts that need real engineering.\n\n• Strong Python engineer fluent in modern AI/ML tools, including model APIs, prompt engineering, hybrid RAG, fine-tuning, predictive modeling, evaluation tooling, and frameworks such as PyTorch, HuggingFace, LangChain, or LlamaIndex.\n\n• Hands-on database and ETL experience (Postgres or equivalent): able to build the data layer underneath a system, not only call an API.\n\n• Hands-on experience deploying software in AWS, GCP, or Azure, using containers and CI/CD.\n\n• Sufficient immunology, biology, translational research, or clinical workflow literacy to understand the problems computational biologists, immunologists, biologists, and clinicians are trying to address.\n\n• Experience building evaluation and error analysis into a system, with a specific example of a failure it caught and what changed as a result.\n\n• Sound engineering judgment when requirements shift, including knowing when to slow down because speed is about to become a production liability.\n\nPreferred Qualifications\n\n• Has taken an internal tool from “someone vibe-coded this and it mostly works” to a hardened, evaluated system, and can tell that story with specifics, including what was broken.\n\n• Has built and shipped a fit-for-purpose AI/ML system over messy scientific or clinical data, such as an agentic workflow, predictive model, foundation model application, hybrid RAG system, or fine-tuned architecture.\n\n• Has compared a commercial AI/ML or GenAI tool with an internal build and can explain the tradeoffs behind the recommendation.\n\n• Full-stack range beyond the model layer: TypeScript and React, or equivalent, for internal dashboards and visual analytics that make evaluation results and system behavior legible to scientists and leadership.\n\n• Experience in immunology, inflammation, or an adjacent therapeutic area within pharma or biotech R&D, or with multi-omics data (RNA-seq, proteomics, GWAS, spatial transcriptomics, single-cell).\n\n• Familiarity with biological foundation models such as scGPT, Geneformer, ESM, or AlphaFold, or their application to real immunology research problems.\n\n• Open-source or publication record, ideally touching applied ML systems, evaluation methodology, or computational immunology.\n\nThe annual base salary for this position ranges from $106,000.00 to $176,600.00. In addition, this position is eligible for participation in Pfizer’s Global Performance Plan with a bonus target of 15.0% of the base salary and eligibility to participate in our share based long term incentive program. We offer comprehensive and generous benefits and programs to help our colleagues lead healthy lives and to support each of life’s moments. Benefits offered include a 401(k) plan with Pfizer Matching Contributions and an additional Pfizer Retirement Savings Contribution, paid vacation, holiday and personal days, paid caregiver/parental and medical leave, and health benefits to include medical, prescription drug, dental and vision coverage. Learn more at Pfizer Candidate Site – U.S. Benefits | (uscandidates.mypfizerbenefits.com). Pfizer compensation structures and benefit packages are aligned based on the location of hire. The United States salary range provided does not apply to Tampa, FL or any location outside of the United States.\n\nRelocation assistance may be available based on business needs and/or eligibility.\n\nSunshine Act\n\nPfizer reports payments and other transfers of value to health care providers as required by federal and state transparency laws and implementing regulations. These laws and regulations require Pfizer to provide government agencies with information such as a health care provider’s name, address and the type of payments or other value received, generally for public disclosure. Subject to further legal review and statutory or regulatory clarification, which Pfizer intends to pursue, reimbursement of recruiting expenses for licensed physicians may constitute a reportable transfer of value under the federal transparency law commonly known as the Sunshine Act. Therefore, if you are a licensed physician who incurs recruiting expenses as a result of interviewing with Pfizer that we pay or reimburse, your name, address and the amount of payments made currently will be reported to the government. If you have questions regarding this matter, please do not hesitate to contact your Talent Acquisition representative.\n\nEEO & Employment Eligibility\n\nPfizer is committed to equal opportunity in the terms and conditions of employment for all employees and job applicants without regard to race, color, religion, sex, sexual orientation, age, gender identity or gender expression, national origin, disability or veteran status. Pfizer also complies with all applicable national, state and local laws governing nondiscrimination in employment as well as work authorization and employment eligibility verification requirements of the Immigration and Nationality Act and IRCA. Pfizer is an E-Verify employer. This position requires permanent work authorization in the United States.\n\nPfizer endeavors to make www.pfizer.com/careers accessible to all users. If you would like to contact us regarding the accessibility of our website or need assistance completing the application process and/or interviewing, please email disabilityrecruitment@pfizer.com. This is to be used solely for accommodation requests with respect to the accessibility of our website, online application process and/or interviewing. Requests for any other reason will not be returned.\n\nTo learn more about acceptable and prohibited uses of AI during the recruitment process, please review our candidate AI-use guidelines available on Pfizer Careers.\n\nInformation & Business Tech",
+ "application": {
+  "status": "unavailable",
+  "source": "workday",
+  "apply_url": "https://pfizer.wd1.myworkdayjobs.com/InternalJobs/job/United-States---Massachusetts---Cambridge/Translational-AI-Engineer_4969890",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "Workday shows its questions only after sign-in"
+ },
+ "output_resume": "builder/2026-12-23/resumes/pfizer--translational-ai-engineer--131bb5e4.docx",
+ "output_status": "builder/2026-12-23/status/pfizer--translational-ai-engineer--131bb5e4.json",
+ "output_answers": "builder/2026-12-23/answers/pfizer--translational-ai-engineer--131bb5e4.json",
+ "output_cover_letter": "builder/2026-12-23/cover_letters/pfizer--translational-ai-engineer--131bb5e4.docx",
+ "job_link": "https://pfizer.wd1.myworkdayjobs.com/InternalJobs/job/United-States---Massachusetts---Cambridge/Translational-AI-Engineer_4969890",
+ "apply_link": "https://pfizer.wd1.myworkdayjobs.com/InternalJobs/job/United-States---Massachusetts---Cambridge/Translational-AI-Engineer_4969890",
+ "company_size": "large",
+ "company_size_basis": "enterprise hiring system (workday)",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (enterprise hiring system (workday))",
+ "application_questions": [
+  "Application form not available here (Workday shows its questions only after sign-in). Open apply_link to see the questions."
+ ]
+}
