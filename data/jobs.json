@@ -1,5 +1,5 @@
 {
- "data_changed_at": 1798116936.159814,
+ "data_changed_at": 1798122226.228983,
  "jobs": {
   "amazon:10406284": {
    "auth": null,
@@ -97405,11 +97405,10 @@
    "loc_tier": "tx",
    "locations": [
     "Austin",
-    "Paris",
     "New York",
     "Montreal",
     "Toronto",
-    "Paris, Ile-de-France"
+    "New York, New York"
    ],
    "masters": false,
    "matched_skills": [
@@ -147714,6 +147713,44 @@
    "yoe_preferred": null,
    "yoe_snippet": "\u2022 4+ years of full-stack development (TS and React or similar, backend, SQL)"
   },
+  "greenhouse:8242783003": {
+   "auth": null,
+   "bucket": "grad",
+   "closed_at": null,
+   "company": "Axon",
+   "first_seen": 1798122226.228983,
+   "loc_tier": "us_pay",
+   "locations": [
+    "New York-Office(27th St)"
+   ],
+   "masters": false,
+   "matched_skills": [
+    "agents",
+    "backend",
+    "full stack",
+    "javascript",
+    "typescript"
+   ],
+   "missing_skills": [],
+   "origin": "sweep:greenhouse:axon",
+   "phd": false,
+   "posted_at": 1798121151.0,
+   "priority": false,
+   "salary": "",
+   "score": 78,
+   "score_unknown": false,
+   "sponsorship": "",
+   "status": "open",
+   "title": "Full Stack Software Engineer I, Partner Portal & Admin",
+   "url": "https://job-boards.greenhouse.io/axon/jobs/8242783003",
+   "via_simplify": false,
+   "warnings": [
+    "asks 4+ yrs"
+   ],
+   "yoe_min": 4.0,
+   "yoe_preferred": null,
+   "yoe_snippet": "\u2022 4+ years of full-stack development (modern JS or TS, backend, cloud)"
+  },
   "greenhouse:8243522": {
    "auth": null,
    "bucket": "intern",
@@ -155902,11 +155939,11 @@
    "salary": "",
    "score": 65,
    "score_unknown": false,
-   "sponsorship": "Other",
+   "sponsorship": "",
    "status": "open",
    "title": "Quant Research - Quant Associate Programme - 2027",
    "url": "https://job-boards.greenhouse.io/mw-tech-grad/jobs/8636830002",
-   "via_simplify": true,
+   "via_simplify": false,
    "warnings": [],
    "yoe_min": null,
    "yoe_preferred": null,
@@ -267991,7 +268028,7 @@
   "workday:nike:R": {
    "auth": null,
    "bucket": "grad",
-   "closed_at": null,
+   "closed_at": 1798122226.228983,
    "company": "Nike",
    "first_seen": 1796288684.107715,
    "loc_tier": "us_grad",
@@ -268019,7 +268056,7 @@
    "score": 81,
    "score_unknown": false,
    "sponsorship": "Other",
-   "status": "open",
+   "status": "closed",
    "title": "Software Engineer 1",
    "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-99041",
    "via_simplify": true,
