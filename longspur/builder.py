@@ -32,6 +32,8 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
+from .text import readable_description
+
 SUMMARY_COLS = ["timestamp_utc", "job_id", "company", "title", "status", "resume_path", "match_score",
                 "jd_url", "model", "notes"]
 DATE_DIR = re.compile(r"^(\d{4}-\d{2}-\d{2}|older)$")
@@ -188,7 +190,9 @@ def export(root: Path, db: dict, descriptions: dict, sort_key, applications=None
             "jd_skills_missing_from_resume": j.get("missing_skills") or [],
             "warnings": j.get("warnings") or [], "salary": j.get("salary") or "",
             "posted_at": _iso(j.get("posted_at")), "first_seen": _iso(j.get("first_seen")),
-            "job_description": descriptions.get(key) or old.get("job_description") or "",
+            # only a readable posting: a page title like "Oracle" made the resume builder tailor from nothing
+            "job_description": next((d for d in (descriptions.get(key), old.get("job_description"))
+                                     if readable_description(d or "")), ""),
             "application": applications.get(key) or old.get("application")
             or {"status": "pending", "cover_letter": "unknown", "questions": [], "custom_question_count": 0,
                 "note": "application form not fetched yet"},

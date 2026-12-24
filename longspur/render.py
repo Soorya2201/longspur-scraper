@@ -317,7 +317,7 @@ def render(jobs: Dict[str, dict], profile: dict, meta: dict) -> str:
     else:
         out.append("> ⚠️ **No resume found yet.** Scores use the fallback skill list in `config/profile.yaml`. "
                    "Put your master CV in `resume/` (PDF, DOCX, MD or TXT) to get real match scores.\n")
-    out.append("**Legend:** 🔥 FAANG+ · 🎯 priority company · 🟢 top match · 🟡 good match · ⚪ other · 🆕 first seen in the last 24h · 🎓 Master's degree mentioned · "
+    out.append("**Legend:** 🔥 FAANG+ · 🎯 priority company · 🟢 top match · 🟡 good match · ⚪ other · ❓ match unknown: the posting couldn't be read, so it isn't scored low; it ranks with the top matches, open it and judge · 🆕 first seen in the last 24h · 🎓 Master's degree mentioned · "
                "📍 Bay Area · 🌇 Los Angeles area · 🌴 rest of California · 🤠 Texas · 🌐 remote (US) · 💵 elsewhere in the US, pays $100k+ · 🗽 elsewhere in the US, posting says new grad · 🔁 also on Simplify · 🔭 found by the board sweep (company not in your list) · ❗ mentions sponsorship or citizenship, check it (the sentence is under the title) · "
                "⚠️ check the posting\n")
     out.append("🎓 **USC roles** (research labs, CARC, ISI, CS newsletter): [jump to the USC section]"

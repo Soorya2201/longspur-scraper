@@ -31,6 +31,7 @@ from .builder import export as export_builder
 from .questions import collect as collect_applications
 from .render import is_blocked, is_faang, render, sort_key, tier
 from .resume import load_resume
+from .text import readable_description
 from .score import Scorer
 from . import skills as skill_ledger
 from .sources import Ctx, DescCache, registry
@@ -45,7 +46,7 @@ log = logging.getLogger("longspur")
 STABLE_FIELDS = ["company", "title", "url", "locations", "loc_tier", "bucket", "score", "matched_skills",
                  "missing_skills", "yoe_min", "yoe_preferred", "yoe_snippet", "masters", "phd", "warnings", "auth",
                  "via_simplify", "sponsorship", "salary", "posted_at", "first_seen", "status", "closed_at", "origin",
-                 "priority"]
+                 "priority", "score_unknown"]   # score_unknown was missing here, so every ❓ was stripped on save
 
 
 def load_yaml(name):
@@ -171,7 +172,8 @@ def merge(raw_by_entry):
                 if j.via_simplify:
                     base.via_simplify = True
                     base.sponsorship = base.sponsorship or j.sponsorship
-                if not base.description and j.description:
+                if j.description and not readable_description(base.description) and \
+                        (readable_description(j.description) or not base.description):
                     base.description = j.description
                 continue
             merged[k] = (j, j.origin or entry["name"])
@@ -308,6 +310,8 @@ def main(argv=None):
             job.via_simplify = job.via_simplify or fed.via_simplify
             job.listed_elsewhere = True
             job.sponsorship = job.sponsorship or fed.sponsorship
+            if not readable_description(job.description) and readable_description(fed.description):
+                job.description = fed.description
             job.description = job.description or fed.description
         kept[key] = (job, origin, v, us_loc)
 
@@ -324,7 +328,7 @@ def main(argv=None):
 
     resume_text, resume_name = load_resume(ROOT / "resume")
     scorer = Scorer(resume_text, profile["scoring"].get("fallback_skills", []), profile,
-                    corpus=[j.description for j, _, _, _ in kept.values()])
+                    corpus=[j.description for j, _, _, _ in kept.values() if readable_description(j.description)])
 
     # Merge into persistent state.
     jobs_path = DATA / "jobs.json"
@@ -342,7 +346,9 @@ def main(argv=None):
     new_keys = []
 
     for key, (job, origin, v, tier_loc) in kept.items():
-        s = scorer.score(job.title, job.description, v.bucket, tier_loc, v.yoe_min)
+        readable = readable_description(job.description)
+        # junk text ("Oracle", "BambooHR", menu bullets) would only add noise: score the title alone, flagged ❓
+        s = scorer.score(job.title, job.description if readable else "", v.bucket, tier_loc, v.yoe_min)
         old = db.get(key, {})
         rec = {
             "company": job.company, "title": job.title, "url": job.url,
@@ -354,8 +360,9 @@ def main(argv=None):
             "via_simplify": job.via_simplify, "sponsorship": job.sponsorship, "salary": job.salary,
             "posted_at": job.posted_at, "first_seen": old.get("first_seen", now), "status": "open",
             "closed_at": None, "origin": origin,
-            # no description to score against: shown as ❓ and ranked with the top matches, never as a low score
-            "score_unknown": len((job.description or "").strip()) < 300,
+            # no readable description to score against (nothing, a page title, a feed teaser, a browser shell):
+            # shown as ❓ and ranked with the top matches, never as a low title-only score
+            "score_unknown": not readable,
             "priority": origin in priority_names or norm_company(job.company) in priority_norm,
         }
         if key not in db or old.get("status") != "open":

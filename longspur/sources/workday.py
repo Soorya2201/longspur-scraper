@@ -37,9 +37,10 @@ import requests
 from .. import locations as loc
 from ..http import BROWSER_UA
 from ..models import Job
-from ..text import html_to_text
+from ..text import html_to_text, readable_description
 from . import pmap
 
+DETAIL_TRIES = 3     # empty Workday detail answers retried this many scans before the job stays ❓
 PAGE = 20
 log = logging.getLogger("longspur")
 
@@ -416,10 +417,13 @@ def _fetch_live(company: dict, ctx, market: list) -> list:
             limited.append(exc)
             raise
 
+    def _done(rec):   # a readable description, or given up after DETAIL_TRIES empty answers
+        return bool(rec) and "d" in rec and (readable_description(rec["d"]) or rec.get("tries", 1) >= DETAIL_TRIES)
+
     def _detail(p):
         key = f"workday:{tenant}:{p['externalPath']}"
         cached = ctx.cache.get(key)
-        if cached and "d" in cached:
+        if _done(cached):
             return p, cached
         info = get_json(f"{base}{p['externalPath']}", headers=headers).get("jobPostingInfo", {})
         rec = {
@@ -427,11 +431,15 @@ def _fetch_live(company: dict, ctx, market: list) -> list:
             "locs": [info.get("location", "")] + list(info.get("additionalLocations") or []),
             "url": info.get("externalUrl") or f"https://{host}/{site}{p['externalPath']}",
             "start": info.get("startDate"),
+            # an empty answer used to be cached for good, so the job never got a description (❓ forever)
+            "tries": (cached or {}).get("tries", 1 if cached else 0) + 1,
         }
+        if cached and readable_description(cached.get("d") or "") and not readable_description(rec["d"]):
+            rec["d"] = cached["d"]
         ctx.cache.put(key, **rec)
         return p, rec
 
-    fresh = [p for p in candidates if not (ctx.cache.get(f"workday:{tenant}:{p['externalPath']}") or {}).get("d")]
+    fresh = [p for p in candidates if not _done(ctx.cache.get(f"workday:{tenant}:{p['externalPath']}"))]
     cached = [p for p in candidates if p not in fresh]
     todo = cached + fresh[: ctx.detail_budget]
     jobs = []
