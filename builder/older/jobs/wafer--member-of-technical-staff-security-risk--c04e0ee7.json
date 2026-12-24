@@ -1,0 +1,80 @@
+{
+ "job_id": "wafer--member-of-technical-staff-security-risk--c04e0ee7",
+ "date_folder": "older",
+ "key": "ashby:5ca1e5e7-7cae-4038-8b50-ecfc36b9223a",
+ "company": "Wafer",
+ "title": "Member of Technical Staff, Security & Risk",
+ "url": "https://jobs.ashbyhq.com/wafer/5ca1e5e7-7cae-4038-8b50-ecfc36b9223a",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 80,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "debugging",
+  "gpu",
+  "networking",
+  "rest apis",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-05T11:00:32Z",
+ "first_seen": "2026-12-11T14:32:34Z",
+ "job_description": "At Wafer, we're building AI systems that automatically optimize inference workloads across silicon. Wafer serves trillions of tokens for mission-critical workloads at fast-growing AI startups, on multi-tenant infrastructure spread across hardware vendors and clouds.\n\nOur customers trust us with their models, their traffic and their data. We're hiring our first dedicated security engineer to own how Wafer protects its users end to end: security, privacy, compliance and risk. There is no security team or compliance department to hand things to: you'll build the function from scratch, decide what matters most and do the work yourself. We believe compliance should fall out of good security, not run as a separate checklist, and you'll get to build it that way from day one.\n\n\nWHAT YOU'LL DO\n\n - Own Wafer's security, privacy, compliance and risk roadmap: decide what we protect first and why.\n\n - Review application, API and infrastructure designs for authentication, authorization, tenant isolation and data-handling risks.\n\n - Build controls for identity, least-privilege access, secrets and service credentials.\n\n - Partner with infrastructure engineers on private networking, workload isolation and secure cloud configuration.\n\n - Find, prioritize and fix vulnerabilities, and make sure each fix addresses the root cause.\n\n - Build security logging, detection and incident response, with practical tools and automation.\n\n - Own our compliance program, including SOC 2 and customer security reviews, and automate the evidence so audits become an export of how we already work.\n\n - Own how we handle customer data and privacy: access, retention, deletion and subprocessors.\n\n - Work directly with customers' security teams so they can trust us with their production workloads.\n\n\nWHAT WE LOOK FOR\n\n - You'd clear the same bar as the rest of our technical staff: exceptionally smart, savvy and a first-principles thinker who can take an unfamiliar system and own it within a week.\n\n - You are genuinely obsessed with security and want to go deep on it, whether through your work, CTFs, research, bug bounties or your own projects.\n\n - You are a strong engineer. You write code, review designs and ship fixes yourself.\n\n - You have good judgment about risk. You can prioritize what matters and explain your reasoning to engineers and customers.\n\n - You want to own a whole function, including the unglamorous parts, and build it the right way.\n\n - Experience in application, cloud or infrastructure security helps, but how you think matters more than years on a resume.\n\n\nWHY WAFER\n\n - The problems are new: isolating tenants on shared GPUs, securing heterogeneous clusters across vendors, and protecting customer models and data at high throughput.\n\n - You'll define how security, compliance and risk work at Wafer, at a stage where getting the foundations right shapes everything built on top, with the chance to build the team around you as we grow.\n\n - Security directly affects which customers trust us with their production workloads.\n\n\nHOW WE EVALUATE\n\nWe score every candidate on seven values: Infinitely Resourceful, Exceptionalism, Unreasonable Standards, Company Over Self, High EQ, Learns Quickly and First Principles Thinker.\n\n\nBENEFITS\n\n - 401(k) retirement plan.\n\n - Fully covered medical, dental, and vision insurance.\n\n - Daily lunch and dinner, unlimited PTO, and parental leave.\n\n - $1K/month housing stipend (post-tax) if you live within walking distance (0.5 miles) from the office.\n\n - Covered Uber/Waymo from/to office.\n\n - Relocation allowance and benefits.\n\n - Visa sponsorship available.\n\n\nHOW WE WORK\n\nOn-site in San Francisco, five days a week. Small team with massive surface area and ownership. You operate with complete autonomy in how you solve problems.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/wafer/5ca1e5e7-7cae-4038-8b50-ecfc36b9223a/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-18T18:31:57Z"
+ },
+ "output_resume": "builder/older/resumes/wafer--member-of-technical-staff-security-risk--c04e0ee7.docx",
+ "output_status": "builder/older/status/wafer--member-of-technical-staff-security-risk--c04e0ee7.json",
+ "output_answers": "builder/older/answers/wafer--member-of-technical-staff-security-risk--c04e0ee7.json",
+ "output_cover_letter": "builder/older/cover_letters/wafer--member-of-technical-staff-security-risk--c04e0ee7.docx",
+ "job_link": "https://jobs.ashbyhq.com/wafer/5ca1e5e7-7cae-4038-8b50-ecfc36b9223a",
+ "apply_link": "https://jobs.ashbyhq.com/wafer/5ca1e5e7-7cae-4038-8b50-ecfc36b9223a/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

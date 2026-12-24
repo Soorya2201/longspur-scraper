@@ -93,6 +93,54 @@
     "kind": "profile"
    },
    {
+    "label": "Will you now or in the future require employer sponsorship to work in the country where this role is located?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your annual base salary expectations for this role?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please briefly describe your experience with securities lending, short selling, margin lending, trading or brokerage operations.",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How would you describe your proficiency with SQL, Excel/VBA, Python, Go and AI automation tools? Please share an example of a workflow or process you've automated, if applicable.",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you currently hold any FINRA licenses, including the Series 7 or 63? If not, would you be willing to obtain them within 90 days of employment?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your earliest potential start date, taking into consideration any notice period?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "Longitude",
     "required": true,
     "type": "location",
@@ -115,8 +163,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 1,
-  "fetched_at": "2026-12-16T14:57:19Z"
+  "custom_question_count": 7,
+  "fetched_at": "2026-12-24T08:15:02Z"
  },
  "output_resume": "builder/2026-12-16/resumes/alpaca--securities-finance-analyst--ef8a7803.docx",
  "output_status": "builder/2026-12-16/status/alpaca--securities-finance-analyst--ef8a7803.json",
@@ -130,6 +178,12 @@
  "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
  "application_questions": [
   "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Will you now or in the future require employer sponsorship to work in the country where this role is located?  (options: Yes | No)",
+  "[ANSWER, required] What are your annual base salary expectations for this role?",
+  "[ANSWER, required] Please briefly describe your experience with securities lending, short selling, margin lending, trading or brokerage operations.",
+  "[ANSWER, required] How would you describe your proficiency with SQL, Excel/VBA, Python, Go and AI automation tools? Please share an example of a workflow or process you've automated, if applicable.",
+  "[ANSWER, required] Do you currently hold any FINRA licenses, including the Series 7 or 63? If not, would you be willing to obtain them within 90 days of employment?  (options: Yes | No)",
+  "[ANSWER, required] What is your earliest potential start date, taking into consideration any notice period?",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, optional] Preferred First Name",

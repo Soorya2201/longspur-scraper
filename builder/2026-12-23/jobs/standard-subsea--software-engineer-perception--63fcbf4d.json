@@ -1,0 +1,120 @@
+{
+ "job_id": "standard-subsea--software-engineer-perception--63fcbf4d",
+ "date_folder": "2026-12-23",
+ "key": "ashby:4e8649ba-59ac-4e13-9553-16290ba4d431",
+ "company": "Standard Subsea",
+ "title": "Software Engineer, Perception",
+ "url": "https://jobs.ashbyhq.com/standardsubsea/4e8649ba-59ac-4e13-9553-16290ba4d431",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 76,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "El Segundo, CA",
+  "Los Angeles, California"
+ ],
+ "location_tier": "ca",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c++",
+  "computer vision",
+  "cuda",
+  "gpu",
+  "perception",
+  "python",
+  "pytorch"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$175K – $225K • Offers Equity",
+ "posted_at": "2026-12-23T19:21:06Z",
+ "first_seen": "2026-12-24T08:13:45Z",
+ "job_description": "About Standard Subsea\n\nStandard Subsea is building an autonomous construction company for the ocean. We’re developing a fleet of autonomous workboats to radically reduce the cost of offshore construction and make it economically viable to build entire industries at sea.\n\n\n\nThe Role\n\nYou will develop software that helps our autonomous workboats detect and track traffic and obstacles. The challenge is to keep a reliable track on a small boat or buoy as the vessel pitches, glare changes, and radar returns come and go. You will work with recorded voyages and onboard sensors to measure where a detector succeeds and where it fails.\n\n\n\nResponsibilities:\n\n - Calibrate radar, lidar, and cameras against the vessel frame and align their timestamps\n\n - Build datasets from sea trials and define labels for objects, visibility, and operating conditions\n\n - Train and evaluate detectors for small craft, navigation aids, debris, and fixed structures\n\n - Fuse detections into tracks with position, velocity, uncertainty, and time since last observation\n\n - Deploy C++ inference and tracking code within the onboard compute and latency budgets\n\n - Measure missed detections, false alarms, and track continuity across routes and sea conditions\n\n\n\nQualifications:\n\n - Experience deploying computer vision or multi-sensor tracking software on real hardware\n\n - Strong C++ and Python skills and experience profiling time-sensitive processing pipelines\n\n - Working knowledge of camera geometry, coordinate transforms, and state estimation\n\n - Experience using labeled data to compare models and investigate specific failure cases\n\n - Ability to distinguish sensor, calibration, timing, and model errors in recorded data\n\n\n\nBonus Points:\n\n - Experience with maritime radar, lidar point clouds, or imagery collected over water\n\n - Training and evaluating detection models in PyTorch\n\n - Experience optimizing onboard inference with CUDA or comparable GPU tools\n\n - Experience tracking objects through occlusion or intermittent sensor coverage",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/standardsubsea/4e8649ba-59ac-4e13-9553-16290ba4d431/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you able to work on-site in El Segundo, CA, or are you willing to relocate?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your current U.S. work authorization status?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "U.S. Citizen",
+     "Green Card / Permanent Resident",
+     "Work Visa",
+     "Other",
+     "None"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What’s something you’ve built that you’re most proud of?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-24T08:14:54Z"
+ },
+ "output_resume": "builder/2026-12-23/resumes/standard-subsea--software-engineer-perception--63fcbf4d.docx",
+ "output_status": "builder/2026-12-23/status/standard-subsea--software-engineer-perception--63fcbf4d.json",
+ "output_answers": "builder/2026-12-23/answers/standard-subsea--software-engineer-perception--63fcbf4d.json",
+ "output_cover_letter": "builder/2026-12-23/cover_letters/standard-subsea--software-engineer-perception--63fcbf4d.docx",
+ "job_link": "https://jobs.ashbyhq.com/standardsubsea/4e8649ba-59ac-4e13-9553-16290ba4d431",
+ "apply_link": "https://jobs.ashbyhq.com/standardsubsea/4e8649ba-59ac-4e13-9553-16290ba4d431/application",
+ "company_size": "small",
+ "company_size_basis": "33 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (33 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you able to work on-site in El Segundo, CA, or are you willing to relocate?",
+  "[ANSWER, required] What is your current U.S. work authorization status?  (options: U.S. Citizen | Green Card / Permanent Resident | Work Visa | Other | None)",
+  "[ANSWER, required] What’s something you’ve built that you’re most proud of?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

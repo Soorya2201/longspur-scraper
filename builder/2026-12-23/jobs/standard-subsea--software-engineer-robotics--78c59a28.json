@@ -1,0 +1,117 @@
+{
+ "job_id": "standard-subsea--software-engineer-robotics--78c59a28",
+ "date_folder": "2026-12-23",
+ "key": "ashby:6327e679-043f-4ab3-808d-d7e478fbeed3",
+ "company": "Standard Subsea",
+ "title": "Software Engineer, Robotics",
+ "url": "https://jobs.ashbyhq.com/standardsubsea/6327e679-043f-4ab3-808d-d7e478fbeed3",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 75,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "El Segundo, CA",
+  "Los Angeles, California"
+ ],
+ "location_tier": "ca",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c++",
+  "distributed systems",
+  "python",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$180K – $230K • Offers Equity",
+ "posted_at": "2026-12-23T19:19:23Z",
+ "first_seen": "2026-12-24T08:13:45Z",
+ "job_description": "About Standard Subsea\n\nStandard Subsea is building an autonomous construction company for the ocean. We’re developing a fleet of autonomous workboats to radically reduce the cost of offshore construction and make it economically viable to build entire industries at sea.\n\n\n\nThe Role\n\nYou will develop the software that lets our next remotely operated vehicle (ROV) navigate underwater, return to its docking station, and use a manipulator. For the Block 2 demonstration, you will bring those capabilities together in the water. You will work through problems such as a drifting position estimate, a moving dock, or a tool that pushes the vehicle off station.\n\n\n\nResponsibilities:\n\n - Fuse velocity, inertial, depth, and acoustic measurements into an underwater position estimate\n\n - Develop C++ control software for station keeping, approach, alignment, and docking\n\n - Plan arm motions that respect joint limits, vehicle geometry, and the tool’s working range\n\n - Define when the ROV should pause, retry an approach, or return control to the operator\n\n - Use Python and recorded mission data to compare planned trajectories with actual motion\n\n - Run tank and open-water trials with the mechanical, electrical, and test teams\n\n\n\nQualifications:\n\n - Experience deploying robotics software on physical systems with closed-loop motion control\n\n - Strong C++ and Python skills and experience diagnosing timing issues in a distributed system\n\n - Working knowledge of coordinate transforms, state estimation, kinematics, and motion planning\n\n - Experience taking a robotic behavior from simulation through repeatable physical tests\n\n - Ability to isolate failures across sensing, controls, and mechanics\n\n\n\nBonus Points:\n\n - Experience with ROS 2 and its messaging, timing, and recording tools\n\n - Underwater navigation using Doppler velocity logs, acoustic positioning, or imaging sonar\n\n - Control of a manipulator on a moving base or during contact with a surface\n\n - Experience with autonomous docking, precision alignment, or recovery maneuvers",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/standardsubsea/6327e679-043f-4ab3-808d-d7e478fbeed3/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you able to work on-site in El Segundo, CA, or are you willing to relocate?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your current U.S. work authorization status?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "U.S. Citizen",
+     "Green Card / Permanent Resident",
+     "Work Visa",
+     "Other",
+     "None"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What’s something you’ve built that you’re most proud of?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-24T08:14:57Z"
+ },
+ "output_resume": "builder/2026-12-23/resumes/standard-subsea--software-engineer-robotics--78c59a28.docx",
+ "output_status": "builder/2026-12-23/status/standard-subsea--software-engineer-robotics--78c59a28.json",
+ "output_answers": "builder/2026-12-23/answers/standard-subsea--software-engineer-robotics--78c59a28.json",
+ "output_cover_letter": "builder/2026-12-23/cover_letters/standard-subsea--software-engineer-robotics--78c59a28.docx",
+ "job_link": "https://jobs.ashbyhq.com/standardsubsea/6327e679-043f-4ab3-808d-d7e478fbeed3",
+ "apply_link": "https://jobs.ashbyhq.com/standardsubsea/6327e679-043f-4ab3-808d-d7e478fbeed3/application",
+ "company_size": "small",
+ "company_size_basis": "33 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (33 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you able to work on-site in El Segundo, CA, or are you willing to relocate?",
+  "[ANSWER, required] What is your current U.S. work authorization status?  (options: U.S. Citizen | Green Card / Permanent Resident | Work Visa | Other | None)",
+  "[ANSWER, required] What’s something you’ve built that you’re most proud of?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

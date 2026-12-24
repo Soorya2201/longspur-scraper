@@ -1,0 +1,145 @@
+{
+ "job_id": "avartha--member-of-technical-staff-post-training--e6f82eab",
+ "date_folder": "2026-12-23",
+ "key": "ashby:c39454f6-0e6b-4ebd-afce-c0fbfabece9a",
+ "company": "Avartha",
+ "title": "Member of Technical Staff, Post-Training",
+ "url": "https://jobs.ashbyhq.com/avartha/c39454f6-0e6b-4ebd-afce-c0fbfabece9a",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "SF Bay Area",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "fine-tuning",
+  "gpu",
+  "llm",
+  "optimization",
+  "reinforcement learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-23T08:16:36Z",
+ "first_seen": "2026-12-24T08:13:45Z",
+ "job_description": "ABOUT AVARTHA\n\nWe’re building the infrastructure for real-time AI, from GPU kernels to the agent harness. We spun out of the Systems for AI Lab at Georgia Tech and recently raised $7M in an inception round led by Air Street Capital https://avartha.ai/blog/avartha-raises-7m/.\n\n \n\n\nABOUT THE ROLE\n\nTwo companies that start with the same models today should have very different ones a year from now. We’re looking for someone to help customers improve speech and language models with their own data.\n\nYou’ll design and run post-training experiments and work with our engineers to build the training and evaluation infrastructure.\n\n \n\n\nWHAT YOU'LL DO\n\n - Build pipelines that turn customer-shared calls and outcomes into training examples and evaluations.\n\n - Fine-tune LLMs, speech-to-text and text-to-speech models.\n\n - Isolate where model errors actually happen across the voice pipeline (for instance, when a caller switches languages mid-sentence or uses a local nickname for a product, separating whether speech recognition misheard the name or the reasoning model picked the wrong catalog item) and fine-tune speech and language models independently.\n\n - Run and compare supervised fine-tuning, preference optimization, and reinforcement learning approaches to make post-training reliable and efficient across customers and use cases.\n\n \n\n\nWHAT WE’RE LOOKING FOR\n\nWe’d love to hear from researchers and engineers who have trained and deployed speech or language models and enjoy figuring out why a model behaves the way it does and how to improve it.\n\n\n\nAvartha is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, color, disability, gender identity or expression, marital status, national origin, protected veteran status, race, religion, pregnancy, sexual orientation, or any other characteristic protected by applicable law. Avartha provides reasonable accommodations for qualified individuals with disabilities during the job application process. If you need an accommodation, please let our team know.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/avartha/c39454f6-0e6b-4ebd-afce-c0fbfabece9a/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now, or in the future, require sponsorship for employment visa status in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work in person from our office in the SF Bay Area?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Experience",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Google Scholar Link",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Personal website",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub (optional)",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-24T08:14:55Z"
+ },
+ "output_resume": "builder/2026-12-23/resumes/avartha--member-of-technical-staff-post-training--e6f82eab.docx",
+ "output_status": "builder/2026-12-23/status/avartha--member-of-technical-staff-post-training--e6f82eab.json",
+ "output_answers": "builder/2026-12-23/answers/avartha--member-of-technical-staff-post-training--e6f82eab.json",
+ "output_cover_letter": "builder/2026-12-23/cover_letters/avartha--member-of-technical-staff-post-training--e6f82eab.docx",
+ "job_link": "https://jobs.ashbyhq.com/avartha/c39454f6-0e6b-4ebd-afce-c0fbfabece9a",
+ "apply_link": "https://jobs.ashbyhq.com/avartha/c39454f6-0e6b-4ebd-afce-c0fbfabece9a/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Will you now, or in the future, require sponsorship for employment visa status in the United States?",
+  "[ANSWER, required] Are you able to work in person from our office in the SF Bay Area?",
+  "[ANSWER, required] Experience",
+  "[ANSWER, required] Google Scholar Link",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Personal website",
+  "[PROFILE, optional] GitHub (optional)"
+ ]
+}

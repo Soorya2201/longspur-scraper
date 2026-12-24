@@ -1,0 +1,117 @@
+{
+ "job_id": "standard-subsea--software-engineer-simulation--b5a2af8d",
+ "date_folder": "2026-12-23",
+ "key": "ashby:1110f84d-e7d8-4e84-95ee-112f375ad122",
+ "company": "Standard Subsea",
+ "title": "Software Engineer, Simulation",
+ "url": "https://jobs.ashbyhq.com/standardsubsea/1110f84d-e7d8-4e84-95ee-112f375ad122",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 75,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "El Segundo, CA",
+  "Los Angeles, California"
+ ],
+ "location_tier": "ca",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c++",
+  "ci/cd",
+  "python",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$145K – $190K • Offers Equity",
+ "posted_at": "2026-12-23T19:20:44Z",
+ "first_seen": "2026-12-24T08:13:45Z",
+ "job_description": "About Standard Subsea\n\nStandard Subsea is building an autonomous construction company for the ocean. We’re developing a fleet of autonomous workboats to radically reduce the cost of offshore construction and make it economically viable to build entire industries at sea.\n\n\n\nThe Role\n\nYou will simulate sea trials for our autonomous workboats. When a boat behaves unexpectedly, you will recreate the conditions that caused it and turn that case into a repeatable software test. Your work will help the team check changes to navigation, station keeping, and fault handling before the next launch.\n\n\n\nResponsibilities:\n\n - Model how thrust, drag, wind, waves, and current affect vessel motion\n\n - Build sensor models that reproduce timing, noise, dropouts, and measurement bias\n\n - Connect production autonomy software to the simulator through the same interfaces used at sea\n\n - Create repeatable tests for route changes, traffic encounters, and equipment failures\n\n - Compare simulated tracks, heading changes, and power use with sea trial data\n\n - Automate scenario runs and report changes in performance when developers submit new code\n\n\n\nQualifications:\n\n - Experience developing physical simulations or test environments for robotics or vehicles\n\n - Proficiency in C++ and Python and experience working with a physics engine\n\n - Working knowledge of rigid-body dynamics, numerical integration, and feedback control\n\n - Experience fitting model parameters to measurements and checking predictions on separate data\n\n - Ability to diagnose differences between simulated behavior and recorded hardware behavior\n\n\n\nBonus Points:\n\n - Marine hydrodynamics or experience modeling propulsion and environmental loads\n\n - Software-in-the-loop or hardware-in-the-loop testing\n\n - Experience generating synthetic camera, lidar, or radar data\n\n - Experience running large sets of deterministic tests in continuous integration",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/standardsubsea/1110f84d-e7d8-4e84-95ee-112f375ad122/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you able to work on-site in El Segundo, CA, or are you willing to relocate?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your current U.S. work authorization status?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "U.S. Citizen",
+     "Green Card / Permanent Resident",
+     "Work Visa",
+     "Other",
+     "None"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What’s something you’ve built that you’re most proud of?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-24T08:14:57Z"
+ },
+ "output_resume": "builder/2026-12-23/resumes/standard-subsea--software-engineer-simulation--b5a2af8d.docx",
+ "output_status": "builder/2026-12-23/status/standard-subsea--software-engineer-simulation--b5a2af8d.json",
+ "output_answers": "builder/2026-12-23/answers/standard-subsea--software-engineer-simulation--b5a2af8d.json",
+ "output_cover_letter": "builder/2026-12-23/cover_letters/standard-subsea--software-engineer-simulation--b5a2af8d.docx",
+ "job_link": "https://jobs.ashbyhq.com/standardsubsea/1110f84d-e7d8-4e84-95ee-112f375ad122",
+ "apply_link": "https://jobs.ashbyhq.com/standardsubsea/1110f84d-e7d8-4e84-95ee-112f375ad122/application",
+ "company_size": "small",
+ "company_size_basis": "33 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (33 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you able to work on-site in El Segundo, CA, or are you willing to relocate?",
+  "[ANSWER, required] What is your current U.S. work authorization status?  (options: U.S. Citizen | Green Card / Permanent Resident | Work Visa | Other | None)",
+  "[ANSWER, required] What’s something you’ve built that you’re most proud of?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

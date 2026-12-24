@@ -194,10 +194,8 @@
    {
     "label": "Please indicate the job code number in the job posting here.",
     "required": true,
-    "type": "multi_value_single_select",
-    "options": [
-     "10035097"
-    ],
+    "type": "input_text",
+    "options": [],
     "kind": "custom"
    },
    {
@@ -224,7 +222,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 12,
-  "fetched_at": "2026-12-16T23:57:00Z"
+  "fetched_at": "2026-12-24T08:15:10Z"
  },
  "output_resume": "builder/2026-12-14/resumes/robinhood--software-engineer--492a4ebf.docx",
  "output_status": "builder/2026-12-14/status/robinhood--software-engineer--492a4ebf.json",
@@ -233,9 +231,9 @@
  "job_link": "https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132",
  "apply_link": "https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132",
  "company_size": "large",
- "company_size_basis": "216 open roles on its careers board",
+ "company_size_basis": "218 open roles on its careers board",
  "cover_letter_needed": "yes",
- "cover_letter_reason": "large company (216 open roles on its careers board)",
+ "cover_letter_reason": "large company (218 open roles on its careers board)",
  "application_questions": [
   "[ANSWER, optional] Cover Letter",
   "[ANSWER, optional] How did you hear about this job?",
@@ -248,7 +246,7 @@
   "[ANSWER, optional] If you answered \"Yes\" to the above question, please provide additional information here:",
   "[ANSWER, required] Robinhood adheres to applicable laws and regulations in relation to government officials given inherent bribery and/or corruption risk. A government official is any person that performs a public function on any level or acts in any official capacity on behalf of a government or government owned entity. \na)  Do you currently hold or have you held, within the last 5 years, a position as a government official?\nb)  Have you been referred or recommended for this position by a government official?\nc)  Are you related to or have a close personal relationship with a government official?  (options: Yes | No)",
   "[ANSWER, optional] If you answered \"Yes\" to the above question, please provide additional information here:",
-  "[ANSWER, required] Please indicate the job code number in the job posting here.  (options: 10035097)",
+  "[ANSWER, required] Please indicate the job code number in the job posting here.",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Email",

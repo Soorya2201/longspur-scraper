@@ -1,0 +1,133 @@
+{
+ "job_id": "philo-labs--member-of-technical-staff-intern--0397f45b",
+ "date_folder": "2026-12-08",
+ "key": "ashby:1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8",
+ "company": "Philo Labs",
+ "title": "Member of Technical Staff, Intern",
+ "url": "https://jobs.ashbyhq.com/philolabs/1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 83,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "agents",
+  "deep learning",
+  "diffusion",
+  "evaluation",
+  "machine learning",
+  "reinforcement learning",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-08T09:28:13Z",
+ "first_seen": "2026-12-24T08:13:45Z",
+ "job_description": "We are an applied research lab based in San Francisco, building the verification infrastructure to scale omnimodal intelligence. Our founders come from frontier AI labs where they built multimodal systems, video world models, and large-scale evaluation infrastructure.\n\nWe are hiring interns across two tracks. The first is a general track spanning video understanding, generation, and gaming. The second is a robotics track. Internships run 2 to 6+ months, and we prefer working in person in San Francisco over the summer.\n\n\nTRACK 1: GENERAL TRACK\n\nThe general track: agentic work spanning video understanding, generation, and gaming (see our AgenticVBench and Nitrogen).\n\n\nWHAT YOU’LL DO\n\n - Design tasks and reward signals for agentic world modeling, iterating them out of successive training runs.\n\n - Verification-focused: discover programmatic checks together with rubrics.\n\n - Push the frontier of rubric-based RL, with rubrics-generator and grader-model co-evolution.\n\n - Push the generator, verifier, and agent stack forward together.\n\n\nWHAT WE’RE LOOKING FOR\n\n - Enrolled in a CS, ML, or related program (BS, MS, or PhD), with a solid deep learning foundation.\n\n - Familiar with large-model post-training, with hands-on experience in VLM or multimodal agentic RL.\n\n - Strong engineering ability, and fluent with coding agents for fast day-to-day iteration.\n\n - Run-driven: you read loss curves and eval breakdowns, and let the results drive the next decision.\n\n\nBONUS\n\n - Publications at ICLR, NeurIPS, ICML, CVPR, COLM, or similar venues.\n\n - Experience with video or image generation, agents, or RLHF / DPO.\n\n - A film or game background, with taste for what good creative output looks like.\n\n - Core contributor to a well-known open-source project.\n\n - Available for six months or more.\n\n\nTRACK 2: ROBOTICS TRACK\n\nThe same agentic world modeling work, pointed at robotics: connecting the capabilities of video generation and world models to robotics deployment.\n\n\nWHAT YOU’LL DO\n\n - Design tasks and reward signals for agentic world modeling, iterating them out of successive training runs.\n\n - Build the reward model for physical and spatial consistency: its architecture, training data, and training recipe.\n\n - Co-evolve failure modes and rewards: mine failure modes from training runs and fold them into the next reward iteration.\n\n\nWHAT WE’RE LOOKING FOR\n\n - Enrolled in a CS, ML, robotics, or related program, with a solid deep learning foundation.\n\n - Familiar with VLM and/or diffusion model post-training, with exposure to embodied or spatial reasoning or world models (see spatial-intelligence work like ESI-Bench).\n\n - Strong engineering ability, and fluent with coding agents.\n\n - Run-driven, and genuinely excited about recursive self-improvement (RSI).\n\n\nBONUS\n\n - Publications on robotics, embodied AI, or video generation at top venues.\n\n - Experience with sim, physics engines, world models, or robot deployment.\n\n - Awards at IOI, ACM-ICPC, NOI, or similar competitions.\n\n - Available for six months or more.\n\n\nWHAT WE PROVIDE\n\n - Frontier collaboration. Work closely with our frontier-lab research partners on the most advanced omnimodal intelligence.\n\n - An open technical culture. We encourage independent exploration of the frontier, not experiments in a sandbox.\n\n - Real support. Competitive internship compensation and a path to full-time, onsite in San Francisco.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/philolabs/1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Links to relevant work (papers, open source, projects)",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Where are you based, and are you willing to relocate to SF?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you need visa sponsorship? If yes, which type?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Earliest start date",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Which track are you applying for?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "General",
+     "Robotics"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Anything you'd like to tell us? (optional)",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-24T08:15:18Z"
+ },
+ "output_resume": "builder/2026-12-08/resumes/philo-labs--member-of-technical-staff-intern--0397f45b.docx",
+ "output_status": "builder/2026-12-08/status/philo-labs--member-of-technical-staff-intern--0397f45b.json",
+ "output_answers": "builder/2026-12-08/answers/philo-labs--member-of-technical-staff-intern--0397f45b.json",
+ "output_cover_letter": "builder/2026-12-08/cover_letters/philo-labs--member-of-technical-staff-intern--0397f45b.docx",
+ "job_link": "https://jobs.ashbyhq.com/philolabs/1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8",
+ "apply_link": "https://jobs.ashbyhq.com/philolabs/1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Links to relevant work (papers, open source, projects)",
+  "[ANSWER, required] Where are you based, and are you willing to relocate to SF?",
+  "[ANSWER, required] Do you need visa sponsorship? If yes, which type?",
+  "[ANSWER, optional] Earliest start date",
+  "[ANSWER, required] Which track are you applying for?  (options: General | Robotics)",
+  "[ANSWER, optional] Anything you'd like to tell us? (optional)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

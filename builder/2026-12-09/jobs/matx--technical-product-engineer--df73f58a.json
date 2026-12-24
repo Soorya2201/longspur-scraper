@@ -127,18 +127,11 @@
     "type": "LongText",
     "options": [],
     "kind": "custom"
-   },
-   {
-    "label": "Export Control Q1 - Are you one of the following?",
-    "required": true,
-    "type": "Boolean",
-    "options": [],
-    "kind": "custom"
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 9,
-  "fetched_at": "2026-12-16T21:56:27Z"
+  "custom_question_count": 8,
+  "fetched_at": "2026-12-24T08:15:13Z"
  },
  "output_resume": "builder/2026-12-09/resumes/matx--technical-product-engineer--df73f58a.docx",
  "output_status": "builder/2026-12-09/status/matx--technical-product-engineer--df73f58a.json",
@@ -159,7 +152,6 @@
   "[ANSWER, required] Are you currently authorized to work in the US?",
   "[ANSWER, required] Will you now or in the future require MatX to sponsor an immigration case in order to employ you (for example, H-1B or other employment-based immigration case)?",
   "[ANSWER, optional] Can you share about a project that you feel is relevant or that you're particularly proud of, and include a link to the repository/Github if available?",
-  "[ANSWER, required] Export Control Q1 - Are you one of the following?",
   "[PROFILE, optional] Preferred Name",
   "[PROFILE, required] Email",
   "[PROFILE, required] Resume",

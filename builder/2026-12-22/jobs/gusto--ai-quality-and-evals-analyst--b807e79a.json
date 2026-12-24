@@ -1,0 +1,221 @@
+{
+ "job_id": "gusto--ai-quality-and-evals-analyst--b807e79a",
+ "date_folder": "2026-12-22",
+ "key": "greenhouse:8244953",
+ "company": "Gusto",
+ "title": "AI Quality and Evals Analyst",
+ "url": "https://job-boards.greenhouse.io/gusto/jobs/8244953",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 70,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid; Toronto, ON - Hybrid",
+  "San Francisco, CA - Hybrid"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "data pipelines",
+  "debugging",
+  "embedded",
+  "evaluation"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-22T18:32:42Z",
+ "first_seen": "2026-12-24T08:13:45Z",
+ "job_description": "About Gusto\n\nAt Gusto, we're on a mission to grow the small business economy. We handle the hard stuff — payroll, health insurance, 401(k)s, and HR — so owners can focus on their craft and their customers. With teams in Denver, San Francisco, and New York, we support more than 500,000 small businesses nationwide and are building a workplace that reflects the people we serve.\n\nAll full-time employees receive competitive base pay, benefits, and equity (RSUs) — because everyone who helps build Gusto should share in its success. Offer amounts are determined by role, level, and location. Learn more about our Total Rewards philosophy.\n\nAI is a fundamental part of how work gets done at Gusto. We expect all team members to actively engage with AI tools relevant to their role and grow their fluency as the technology evolves. AI experience requirements vary by role and will be assessed during the interview process.\n\nAbout the Role:\n\nIn this role, you’ll be that human standard. You’ll read real conversations closely to find exactly what went wrong and why, whether an agent gave a wrong answer or took a wrong action. You’ll help build the human-verified answer key that automated checks are tested against, and you’ll surface failure patterns with clear evidence. You’ll work alongside product, engineering, and customer-facing teams, giving them well-supported findings so they can decide what to build and fix. We hire for judgment and comfort with ambiguity, and we teach the technical skills.\n\nAbout the Team:\n\nGusto’s AI agents answer questions and take actions on behalf of our customers and our own teams, on matters of pay, tax, and benefits, where a mistake costs a small business real money and trust. The Human Evaluation team is the human standard those agents are held to. We make it knowable whether our agents are getting it right, and we turn expert human judgment into the measurement and training data that product and engineering use to improve them. As Gusto automates more of its service, this work grows rather than disappears. Every new agent and every automated check needs a human standard to answer to.\n\nHere’s what you’ll do day-to-day:\n\nShape the agent from the start\n\n• Bring Gusto's service principles into the agent spec from day one: accuracy, honesty about limits, warm handoffs, and respect for the customer's time. Combine them with what the agent team cares most about, and write the result into expected behavior, voice and tone, persona differences, escalation rules, and guardrails\n\n• Turn how experts actually do the work (sales playbooks, care decision trees, compliance rules) into spec language, and build checks for it in stages as the agent gains capability\n\n• Define the ideal experience for your agent's key intents, whether that's resolving a payroll problem or running a strong discovery conversation, and use it to show the gap between today's behavior and great, including gaps the team hasn't named yet\n\nFind what's going wrong and why\n\n• Go deep on real conversations and traces, and on the anomalies Human Evaluation Analysts flag\n\n• Connect what you see to how the agent is built: say whether a failure comes from the prompt, a tool, a knowledge source, or a missing capability, and work it through with Eng\n\n• As agents take actions on a customer's behalf, define what a correct, permitted action looks like and how to grade it\n\nOwn the point of view\n\n• Form your own view of what a great experience looks like for this agent and bring it to the team. Their priorities shape where you focus; they don't replace your standard\n\n• Rank failure modes by customer impact, compliance risk, and frequency, recommend what to fix first, and put your name on the readout\n\n• Give PMs evidence they can trace back to the conversation, and tell Eng how we'll know a fix worked\n\n• Set what your agent's evaluation can and can't claim: decide coverage and sampling, and move the team from discovery findings to scored trend lines before quality decisions depend on them\n\nBuild the evals data pipeline\n\n• Make human review compound. Treat human review, annotated datasets, judge calibration, and training signal as one instrumented loop, so expert judgment improves the system instead of disappearing into a report\n\n• Partner with the AI Service Quality lead and other Embedded Evaluators on gold sets, labeled datasets, agreement thresholds, and a regular calibration cadence\n\n• Pilot better ways to see what's happening in the logs, such as topic and pattern detection, clustering, and smarter sampling. Set baselines and success criteria up front, keep a random sample alongside any automated triage, and turn what works into repeatable practice\n\n• Build the scorers for your agent yourself: write the judge prompt, rules, and pass/fail conditions, with one criterion per scorer\n\n• Calibrate each scorer against human-labeled samples, tune it until it agrees with human graders at the threshold you set, and recalibrate when the agent's capabilities change\n\n• Build and maintain the gold sets and labeled datasets your scorers are tested against\n\n• Ship scorers into production with Eng and MLAI, and monitor their results so the team can trust them\n\nPartner closely with Engineering\n\n• Work side by side with the engineers building your agent: pair on failures, walk through traces together, and agree on what a fix should change\n\n• Write tickets Eng can act on without a follow-up meeting: where the failure comes from, which intents it affects, and how the scorer will show it's fixed\n\n• Make changes yourself where you have access, such as prompt adjustments or evaluator updates, and bring in an engineer when a change touches agent behavior you're not yet comfortable with\n\n• After each fix, confirm the scorer moves from failing to passing, then run the loop again\n\nRun your own pipeline\n\n• Own your intake: track requests from PMs and Eng, set weekly priorities by customer impact and due dates, and keep stakeholders aligned on what's coming\n\n• Say no or renegotiate early when capacity is short, instead of absorbing the overflow\n\n• Maintain a productive bias for action, identify when additional subject matter expertise is required to achieve intended outcome and maintain integrity of signal (e.g. Legal, Compliance, Privacy, etc.)\n\n• Stay connected to core Labs through shared calibration and the failure taxonomy\n\nHand off and roll forward\n\n• Turn what you learn into rubrics Analysts apply and scores that run online, so the agent can move to steady-state monitoring, and set the rules for how AI assists graders (it can search and summarize; the grade stays human)\n\n• Roll off when online scores carry monitoring, no new failure modes are appearing, and the agent is not in active development. Roll back in for regressions or major launches\n\nHere’s what we're looking for:\n\n• Domain depth: 3+ years in a Gusto CX, Sales, Account Partner, or Onboarding role, or equivalent payroll, tax, or benefits work. You know what's correct and safe for the customer, drawing on compliance awareness, and explain why in a way others can check\n\n• Point of view: you hold a well-reasoned view of what an excellent customer experience looks like, drawn from Gusto's service principles, your domain expertise, and the customer's perspective. You bring it to the agent team instead of waiting to be told what good looks like, and adapt it to their goals without giving it up\n\n• A high bar: you know what the agent can do today and can picture what it should do. When a better experience is possible, you say so, even if no one asked. You defend a grade with evidence when a partner pushes back, and change it when the evidence changes\n\n• Detail: you read every line and catch what others skim past\n\n• Problem finding in ambiguity: you find problems before anyone hands them to you, take \"something's off with this agent\" and return with a defined, measured problem, and are comfortable working where no rubric or spec exists yet\n\n• Build literacy (ramped in your first 90 days): you understand how an agent is put together (prompt, tools, knowledge sources, orchestration) well enough to place a failure, and you can explain it back to an engineer in your own words\n\n• Scorer building and calibration (ramped in your first 90 days): you build judges from scratch, test them against human labels, and troubleshoot them until they hold. You understand agreement thresholds, fail rates, and inter-rater agreement\n\n• Engineering partnership: you're comfortable working with engineers every day. You learn their tools and systems, ask questions until you understand, and explain technical details back in your own words. You don't need to write production code. You shape the roadmap with evidence; you don't run sprint planning or own the agent team's roadmap\n\n• Ownership: your name follows your work. You've managed competing requests from several stakeholders, prioritize by impact, tell people early when something will slip, and welcome feedback on close calls\n\nOur cash compensation amount for this role is $91,800 to $108,000 for Toronto, $95,200 to $119,000 for Denver & most major metro locations and $119,000 to $140,000 for San Francisco & New York. Final offer amounts are determined by multiple factors including candidate location, experience and expertise and may vary from the amounts listed above.\n\nAt Gusto, we don't use titles the traditional way, as a signal of rank or hierarchy. Instead, our titles describe two things at once — your craft (what you do, e.g. Engineering, Design) and your scope of ownership (what you're accountable for) — which is why you'll see something like \"Head of X\" instead of a rank word like \"Director\" that tells you neither. Because of this, the title on this posting may look different from what you'd expect based on the scope and seniority of the role, and from how similar roles are typically titled elsewhere. If you have questions about how this role compares to your current title or level, your recruiter can help translate.\n\nGusto has physical office spaces in Denver, San Francisco, and New York City. Employees who are based in those locations will be expected to work from the office on designated days approximately 2-3 days per week (or more depending on role). The same office expectations apply to all Symmetry roles, Gusto's subsidiary, whose physical office is in Scottsdale.\n\nNote: The San Francisco office expectations encompass both the San Francisco and San Jose metro areas.\n\nWhen approved to work from a location other than a Gusto office, a secure, reliable, and consistent internet connection is required. This includes non-office days for hybrid employees.\n\nReliable, consistent presence: We expect regular and predictable attendance, whether you're working in-office, hybrid, or fully remote, so that you stay closely connected to your team, customers, and stakeholders in real time and ensure colleagues and customers receive the timely support and responsiveness they deserve.\n\nOur customers come from all walks of life and so do we. We hire great people from a wide variety of backgrounds, not just because it's the right thing to do, but because it makes our company stronger. If you share our values and our enthusiasm for small businesses, you will find a home at Gusto.\n\nGusto is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Gusto considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Gusto is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. We want to see our candidates perform to the best of their ability. If you require a medical or religious accommodation at any time throughout your candidate journey, please fill out this form and a member of our team will get in touch with you.\n\nGusto takes security and protection of your personal information very seriously. Please review our Fraudulent Activity Disclaimer.\n\nPersonal information collected and processed as part of your Gusto application will be subject to Gusto's Applicant Privacy Notice.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8244953",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you currently reside in one of the following locations?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes - Denver, CO",
+     "Yes - San Francisco, CA",
+     "Yes - New York, NY",
+     "Yes - Scottsdale, AZ",
+     "Yes - Atlanta, GA",
+     "Yes - Toronto, ON",
+     "No - None of the above"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Zip Code / Postal Code (Non-U.S. based candidates, please enter \"00000\")",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you hear about this opportunity? (select all that apply)",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "LinkedIn",
+     "Glassdoor",
+     "Indeed",
+     "Facebook",
+     "Built In Colorado",
+     "News Article",
+     "Conference or Meetup",
+     "Company Blog",
+     "Company Employee",
+     "Company Website",
+     "Billboard/Outdoor Ads"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the country where you are applying?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship for employment?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you ever, or are you currently working at Gusto or Symmetry in any capacity (ie: employee or contingent worker)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 7,
+  "fetched_at": "2026-12-24T08:14:56Z"
+ },
+ "output_resume": "builder/2026-12-22/resumes/gusto--ai-quality-and-evals-analyst--b807e79a.docx",
+ "output_status": "builder/2026-12-22/status/gusto--ai-quality-and-evals-analyst--b807e79a.json",
+ "output_answers": "builder/2026-12-22/answers/gusto--ai-quality-and-evals-analyst--b807e79a.json",
+ "output_cover_letter": "builder/2026-12-22/cover_letters/gusto--ai-quality-and-evals-analyst--b807e79a.docx",
+ "job_link": "https://job-boards.greenhouse.io/gusto/jobs/8244953",
+ "apply_link": "https://job-boards.greenhouse.io/gusto/jobs/8244953",
+ "company_size": "mid",
+ "company_size_basis": "87 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (87 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Do you currently reside in one of the following locations?  (options: Yes - Denver, CO | Yes - San Francisco, CA | Yes - New York, NY | Yes - Scottsdale, AZ | Yes - Atlanta, GA | Yes - Toronto, ON | No - None of the above)",
+  "[ANSWER, required] Zip Code / Postal Code (Non-U.S. based candidates, please enter \"00000\")",
+  "[ANSWER, required] How did you hear about this opportunity? (select all that apply)  (options: LinkedIn | Glassdoor | Indeed | Facebook | Built In Colorado | News Article | Conference or Meetup | Company Blog | Company Employee | Company Website | Billboard/Outdoor Ads)",
+  "[ANSWER, required] Are you legally authorized to work in the country where you are applying?  (options: Yes | No)",
+  "[ANSWER, required] Will you now or in the future require visa sponsorship for employment?  (options: Yes | No)",
+  "[ANSWER, required] Have you ever, or are you currently working at Gusto or Symmetry in any capacity (ie: employee or contingent worker)?  (options: Yes | No)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
+ ]
+}

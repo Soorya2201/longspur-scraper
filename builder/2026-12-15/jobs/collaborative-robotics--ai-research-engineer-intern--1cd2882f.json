@@ -7,14 +7,14 @@
  "url": "https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27",
  "job_status": "open",
  "section": "intern",
- "match_score": 81,
+ "match_score": 77,
  "score_unknown": false,
  "priority_company": false,
  "locations": [
-  "Santa Clara",
-  "Santa Clara, California"
+  "Seattle",
+  "Seattle, Washington"
  ],
- "location_tier": "bay",
+ "location_tier": "us_pay",
  "yoe_required_min": null,
  "yoe_evidence": "",
  "masters_mentioned": true,
@@ -120,14 +120,7 @@
     "kind": "custom"
    },
    {
-    "label": "Are you pursuing an undergraduate degree in one of the related fields listed in the Minimum Qualifications section above?",
-    "required": true,
-    "type": "Boolean",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "Are you currently enrolled in a graduate program (e.g., Master’s, PhD, or other post-baccalaureate program)?",
+    "label": "Are you currently enrolled in a graduate program (e.g., Master’s, PhD, or other post-baccalaureate program) or entering your final year of an undergraduate program?",
     "required": true,
     "type": "Boolean",
     "options": [],
@@ -177,8 +170,8 @@
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 11,
-  "fetched_at": "2026-12-16T01:57:14Z"
+  "custom_question_count": 10,
+  "fetched_at": "2026-12-24T08:15:04Z"
  },
  "output_resume": "builder/2026-12-15/resumes/collaborative-robotics--ai-research-engineer-intern--1cd2882f.docx",
  "output_status": "builder/2026-12-15/status/collaborative-robotics--ai-research-engineer-intern--1cd2882f.json",
@@ -187,15 +180,14 @@
  "job_link": "https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27",
  "apply_link": "https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application",
  "company_size": "small",
- "company_size_basis": "21 open roles on its careers board",
+ "company_size_basis": "23 open roles on its careers board",
  "cover_letter_needed": "no",
- "cover_letter_reason": "small company (21 open roles on its careers board); form says cover letter is not asked",
+ "cover_letter_reason": "small company (23 open roles on its careers board); form says cover letter is not asked",
  "application_questions": [
   "[ANSWER, optional] Pronouns  (options: She/Her | He/HIm | They/Them | Prefer not to say | Other)",
   "[ANSWER, required] Are you currently eligible to work in the United States?",
   "[ANSWER, required] Do you now or in the future require visa sponsorship to continue working in the United States?",
-  "[ANSWER, required] Are you pursuing an undergraduate degree in one of the related fields listed in the Minimum Qualifications section above?",
-  "[ANSWER, required] Are you currently enrolled in a graduate program (e.g., Master’s, PhD, or other post-baccalaureate program)?",
+  "[ANSWER, required] Are you currently enrolled in a graduate program (e.g., Master’s, PhD, or other post-baccalaureate program) or entering your final year of an undergraduate program?",
   "[ANSWER, required] Are you able to work a full-time, 3-month (12-week) internship during the Summer of 2027?",
   "[ANSWER, required] Are you willing and able to work fully onsite in Seattle, WA?",
   "[ANSWER, required] Are you proficient with Python coding?",

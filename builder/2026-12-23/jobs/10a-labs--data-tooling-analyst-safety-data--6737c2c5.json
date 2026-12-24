@@ -1,0 +1,184 @@
+{
+ "job_id": "10a-labs--data-tooling-analyst-safety-data--6737c2c5",
+ "date_folder": "2026-12-23",
+ "key": "greenhouse:4567147009",
+ "company": "10a Labs",
+ "title": "Data & Tooling Analyst – Safety Data",
+ "url": "https://job-boards.greenhouse.io/10alabs/jobs/4567147009",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 70,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Washington DC,  New York, San Francisco"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "airflow",
+  "data pipelines",
+  "databases",
+  "debugging",
+  "git",
+  "python",
+  "rest apis",
+  "sql",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-23T16:47:02Z",
+ "first_seen": "2026-12-24T08:13:45Z",
+ "job_description": "About 10a Labs: 10a Labs is the safety and threat-intelligence layer trusted by frontier AI labs, AI unicorns, Fortune 10 companies, and leading global technology platforms. Our adversarial red teaming, model evaluations, and intelligence collection enable engineering, safety, and security teams to stay ahead of evolving threats and deploy AI systems safely.\n\nLocation & Travel Expectations\n\nWe are primarily seeking candidates based in the Washington, DC, New York City, San Francisco Bay Area, and Denver metropolitan areas. Candidates hired in these locations will be expected to work from a 10a Labs office at least two days per week.\n\nAll new hires will participate in in-person onboarding in Washington, DC, New York City, or San Francisco during their first week. Occasional travel may also be required for interviews, in-person meetings, and other business needs.\n\nAbout the Team\n\nWe are seeking a contractor to support the data and tools used by an AI safety and investigations team. This team relies on accurate, accessible, and reliable data to support investigations, research, and safety initiatives.\n\nYou will maintain data-sharing processes, turn recurring analytical needs into reusable tools and AI workflows, and support the databases and applications behind them. This is a hands-on technical role for someone with strong SQL and Python skills who enjoys making data useful and keeping tools reliable.\n\nYou will work closely with analysts, researchers, and engineers to improve existing workflows and build practical solutions that others can reuse.\n\nAbout the Role\n\nAs a Data & Tooling Analyst, you will own the tools and quality checks that transform investigator reports into reliable research data. You will help ensure teams have clear visibility into which cases are ready to share, which are incomplete or missing, and why.\n\nThis role combines hands-on data analysis, workflow automation, and internal tooling. You will be responsible for maintaining reliable data processes, identifying discrepancies, and building scalable solutions that improve the quality and accessibility of investigative data.\n\nWhat You'll Do\n\n• Maintain investigator tooling. Own lead submission tools, scheduled imports, and dashboards. Automate recurring manual checks and processes using SQL and Python.\n\n• Ensure data quality. Validate case eligibility, identifiers, product attribution, timestamps, and review labels against source records. Support investigators with onboarding and testing new data sources.\n\n• Monitor and resolve data discrepancies. Identify unexpected changes in case volume, investigate missing or duplicate records, and verify corrections. Escalate underlying system failures to engineering partners.\n\n• Own intake and export readiness reporting. Track qualifying cases and distinct conversations by source and product. Identify and explain discrepancies between submitted, reviewed, and export-ready cases.\n\n• Improve existing workflows. Partner with analysts, researchers, and engineers to identify recurring manual processes and turn them into reliable, reusable tools and workflows.\n\n• Support data infrastructure. Help maintain the databases, applications, and recurring data processes that support the team's investigative and research needs.\n\nWhat We're Looking For\n\n• Strong SQL and Python skills, including the ability to query, join, enrich, and transform complex datasets from multiple sources.\n\n• Experience with system design for data pipelines and internal applications, including understanding how components connect, handle increasing workloads, and balance performance, reliability, and cost.\n\n• Experience building and maintaining data workflows, applications, or tools used by other people.\n\n• Ability to deploy, schedule, monitor, and troubleshoot recurring jobs and automated processes.\n\n• Understanding of database relationships and schemas, APIs, and structured data formats such as JSON.\n\n• Experience using Git and familiarity with code reviews, testing, and deployment within a shared repository.\n\n• Strong documentation and problem-solving skills, with the ability to investigate issues independently and communicate effectively when additional support is needed.\n\n• Enjoy working closely with analysts and cross-functional partners to turn recurring needs into reliable, practical tools.\n\nNice to Have\n\n• Experience with Airflow or similar workflow orchestration and job-monitoring tools.\n\n• Familiarity with cloud data warehouses, data lakes, or content databases.\n\n• Experience handling sensitive data and following established data access and security requirements.\n\nEmployment & Compensation\n\n• Employment Type: Fixed-term, full-time contract position with 10a Labs supporting a client engagement.\n\n• Schedule: Full-time, 40 hours per week.\n\n• Work Environment: Remote.\n\n• Compensation: [Compensation range to be determined].",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/10alabs/jobs/4567147009",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require employer sponsorship for work authorization (e.g., H-1B or other employment-based sponsorship) to work in the U.S.?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "I understand that 10a Labs uses AI tools to assist with reviewing application materials and interview information, and uses fraud-detection and identity-verification tools during the hiring process. Human reviewers assess candidates and make hiring decisions; decisions are not made solely through automated processing.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "I consent to interviews being recorded and processed using AI tools."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Working Location",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-24T08:14:54Z"
+ },
+ "output_resume": "builder/2026-12-23/resumes/10a-labs--data-tooling-analyst-safety-data--6737c2c5.docx",
+ "output_status": "builder/2026-12-23/status/10a-labs--data-tooling-analyst-safety-data--6737c2c5.json",
+ "output_answers": "builder/2026-12-23/answers/10a-labs--data-tooling-analyst-safety-data--6737c2c5.json",
+ "output_cover_letter": "builder/2026-12-23/cover_letters/10a-labs--data-tooling-analyst-safety-data--6737c2c5.docx",
+ "job_link": "https://job-boards.greenhouse.io/10alabs/jobs/4567147009",
+ "apply_link": "https://job-boards.greenhouse.io/10alabs/jobs/4567147009",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Will you now or in the future require employer sponsorship for work authorization (e.g., H-1B or other employment-based sponsorship) to work in the U.S.?  (options: Yes | No)",
+  "[ANSWER, required] I understand that 10a Labs uses AI tools to assist with reviewing application materials and interview information, and uses fraud-detection and identity-verification tools during the hiring process. Human reviewers assess candidates and make hiring decisions; decisions are not made solely through automated processing.  (options: I consent to interviews being recorded and processed using AI tools.)",
+  "[ANSWER, required] Working Location",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
+ ]
+}
