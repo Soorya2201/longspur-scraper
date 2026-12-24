@@ -22,6 +22,11 @@ def session() -> requests.Session:
         s = requests.Session()
         retry = Retry(
             total=6,                 # 429s: waits ~1.5, 3, 6, 12, 24, 48 s (or Retry-After) before giving up
+            # a host that can't be reached (DNS gone, connect timeout) is retried once, not six times: with the
+            # 429 backoff each dead iCIMS host took ~93 s, and 42 of them pushed every scan past its 30-minute
+            # limit from 2026-12-22, so no scan finished and nothing was saved
+            connect=1,
+            read=2,
             backoff_factor=1.5,
             status_forcelist=(429, 500, 502, 503, 504),
             allowed_methods=None,
@@ -65,12 +70,44 @@ def _host_sem(url: str):
         return _host_sems[host]
 
 
+# Hosts that could not be reached at all this run (no DNS answer, or the connection timed out after its retry):
+# later requests to them fail at once instead of each waiting out its own timeouts.
+_dead_hosts: dict = {}
+
+
+class HostUnreachable(requests.ConnectionError):
+    pass
+
+
+def _host(url: str) -> str:
+    return url.split("//", 1)[-1].split("/", 1)[0].split("?", 1)[0].lower()
+
+
+def _unreachable(exc: Exception) -> bool:
+    text = repr(exc)
+    return isinstance(exc, (requests.ConnectTimeout, requests.ConnectionError)) and not isinstance(exc, requests.ReadTimeout) \
+        and ("NameResolution" in text or "Failed to resolve" in text or "ConnectTimeout" in text
+             or "Name or service not known" in text or "nodename nor servname" in text)
+
+
+def _send(method: str, url: str, **kw):
+    host = _host(url)
+    if host in _dead_hosts:
+        raise HostUnreachable(f"{host} unreachable earlier this run: {_dead_hosts[host]}")
+    try:
+        return session().request(method, url, timeout=kw.pop("timeout", TIMEOUT), **kw)
+    except requests.RequestException as exc:
+        if _unreachable(exc):
+            _dead_hosts[host] = type(exc).__name__
+        raise
+
+
 def _request(method: str, url: str, **kw):
     sem = _host_sem(url)
     if sem is None:
-        return session().request(method, url, timeout=kw.pop("timeout", TIMEOUT), **kw)
+        return _send(method, url, **kw)
     with sem:
-        return session().request(method, url, timeout=kw.pop("timeout", TIMEOUT), **kw)
+        return _send(method, url, **kw)
 
 
 def get_json(url: str, **kw):
