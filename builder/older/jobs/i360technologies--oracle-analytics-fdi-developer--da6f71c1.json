@@ -65,7 +65,7 @@
    },
    {
     "label": "Phone",
-    "required": false,
+    "required": true,
     "type": "input_text",
     "options": [],
     "kind": "profile"
@@ -161,7 +161,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 3,
-  "fetched_at": "2026-12-18T13:17:59Z"
+  "fetched_at": "2026-12-25T15:04:57Z"
  },
  "output_resume": "builder/older/resumes/i360technologies--oracle-analytics-fdi-developer--da6f71c1.docx",
  "output_status": "builder/older/status/i360technologies--oracle-analytics-fdi-developer--da6f71c1.json",
@@ -181,7 +181,7 @@
   "[PROFILE, required] Last Name",
   "[PROFILE, optional] Preferred First Name",
   "[PROFILE, required] Email",
-  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Phone",
   "[PROFILE, optional] Resume/CV",
   "[PROFILE, optional] LinkedIn Profile",
   "[PROFILE, optional] Website",
