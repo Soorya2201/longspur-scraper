@@ -79,6 +79,34 @@
     "kind": "custom"
    },
    {
+    "label": "Which areas do you have expertise in?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Inference engines and serving systems",
+     "GPU kernels and performance engineering",
+     "Distributed systems and scheduling",
+     "Cluster and GPU fleet infrastructure",
+     "Speech recognition and synthesis (ASR, TTS)",
+     "Real-time networking (WebRTC, telephony)",
+     "Agents and tool use",
+     "Post-training and evaluation",
+     "Frontend and product engineering",
+     "Multimodal learning",
+     "Platform reliability and disaster recovery",
+     "Infrastructure security",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you selected Other, what areas do you have expertise in?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "Experience",
     "required": true,
     "type": "LongText",
@@ -86,16 +114,16 @@
     "kind": "custom"
    },
    {
-    "label": "LinkedIn URL",
-    "required": true,
-    "type": "String",
+    "label": "GitHub (optional)",
+    "required": false,
+    "type": "Url",
     "options": [],
     "kind": "profile"
    },
    {
-    "label": "GitHub (optional)",
-    "required": false,
-    "type": "Url",
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
     "options": [],
     "kind": "profile"
    },
@@ -112,36 +140,11 @@
     "type": "String",
     "options": [],
     "kind": "custom"
-   },
-   {
-    "label": "Which areas do you have expertise in?",
-    "required": true,
-    "type": "MultiValueSelect",
-    "options": [
-     "Inference engines and serving systems",
-     "GPU kernels and performance engineering",
-     "Distributed systems and scheduling",
-     "Cluster and GPU fleet infrastructure",
-     "Speech recognition and synthesis (ASR, TTS)",
-     "Real-time networking (WebRTC, telephony)",
-     "Agents and tool use",
-     "Post-training and evaluation",
-     "Frontend and product engineering",
-     "Other"
-    ],
-    "kind": "custom"
-   },
-   {
-    "label": "If you selected Other, what areas do you have expertise in?",
-    "required": false,
-    "type": "String",
-    "options": [],
-    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 6,
-  "fetched_at": "2026-12-18T18:32:17Z"
+  "fetched_at": "2026-12-25T19:58:24Z"
  },
  "output_resume": "builder/older/resumes/avartha--member-of-technical-staff--e8d1e7e1.docx",
  "output_status": "builder/older/status/avartha--member-of-technical-staff--e8d1e7e1.json",
@@ -156,16 +159,16 @@
  "application_questions": [
   "[ANSWER, required] Will you now, or in the future, require sponsorship for employment visa status in the United States?",
   "[ANSWER, required] Are you able to work in person from our office in the SF Bay Area?",
+  "[ANSWER, required] Which areas do you have expertise in?  (options: Inference engines and serving systems | GPU kernels and performance engineering | Distributed systems and scheduling | Cluster and GPU fleet infrastructure | Speech recognition and synthesis (ASR, TTS) | Real-time networking (WebRTC, telephony) | Agents and tool use | Post-training and evaluation | Frontend and product engineering | Multimodal learning | Platform reliability and disaster recovery | Infrastructure security | Other)",
+  "[ANSWER, optional] If you selected Other, what areas do you have expertise in?",
   "[ANSWER, required] Experience",
   "[ANSWER, optional] Other links (Google Scholar, publications, etc.)",
-  "[ANSWER, required] Which areas do you have expertise in?  (options: Inference engines and serving systems | GPU kernels and performance engineering | Distributed systems and scheduling | Cluster and GPU fleet infrastructure | Speech recognition and synthesis (ASR, TTS) | Real-time networking (WebRTC, telephony) | Agents and tool use | Post-training and evaluation | Frontend and product engineering | Other)",
-  "[ANSWER, optional] If you selected Other, what areas do you have expertise in?",
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
   "[PROFILE, required] Resume",
   "[PROFILE, required] Location",
-  "[PROFILE, required] LinkedIn URL",
   "[PROFILE, optional] GitHub (optional)",
+  "[PROFILE, required] LinkedIn URL",
   "[PROFILE, optional] Personal website (optional)"
  ]
 }
