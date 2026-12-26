@@ -1,0 +1,244 @@
+{
+ "job_id": "sitime-corporation--data-engineer-10057--d99c3821",
+ "date_folder": "older",
+ "key": "greenhouse:4509850009",
+ "company": "SiTime Corporation",
+ "title": "Data Engineer | 10057",
+ "url": "https://job-boards.greenhouse.io/sitimecorporation/jobs/4509850009",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "California, Santa Clara"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "airflow",
+  "ci/cd",
+  "data pipelines",
+  "debugging",
+  "optimization",
+  "python",
+  "rest apis",
+  "snowflake",
+  "sql",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-19T17:27:32Z",
+ "first_seen": "2026-12-26T10:24:15Z",
+ "job_description": "Job Summary\n\nThe Data Engineer will design, build, and maintain the data pipelines, models, and platform components that power SiTime’s enterprise analytics and reporting environment. This role will work primarily with Snowflake, Fivetran, Airflow, APIs, Python, SQL, Microsoft Fabric, and Power BI, supporting SiTime’s strategy of creating a single governed data platform with reusable, high-quality enterprise data products. The engineer will help expand integrations across systems such as Oracle, Salesforce, Jira, and many others, while working with our partners acorss the company to improve automation, data quality, observability, performance, and scalability.\n\nWe value diverse experiences, perspectives, and career paths, and welcome candidates who are excited to contribute to our mission.\n\nResponsibilities:\n\n• Design, develop, and maintain reliable data pipelines and integrations using Snowflake, SQL, Python, Fivetran, Airflow, APIs, and other enterprise integration patterns, bringing data from systems including Oracle, Salesforce, Jira, marketing platforms, and approved file-based sources into SiTime’s governed data platform.\n\n• Build and maintain scalable Snowflake data models and reusable enterprise data products, including ingestion, staging, transformation, data quality, historical tracking, and curated reporting layers that support Power BI semantic models, applications, AI use cases, and controlled data consumption.\n\n• Partner with business intelligence developers, analysts, application teams, and business stakeholders to deliver new data capabilities across Finance, Sales, HR, Engineering, Digital Marketing, and other business domains, while continuously improving orchestration, deployment, monitoring, security, performance, and data governance.\n\nIt is not necessary to meet all job requirements to be a qualified candidate for the position.\n\nQualifications & Requirements:\n\n• Bachelor’s degree in Computer Science, Data Engineering, Information Systems, Engineering, or a related technical field, or equivalent practical experience, with hands-on experience building production data pipelines and analytical data models using SQL and Python. Experience with cloud data platforms such as Snowflake and orchestration or integration technologies such as Airflow, Fivetran, REST APIs, or comparable tools is strongly preferred.\n\n• Strong understanding of modern data engineering practices, including ELT/ETL architecture, dimensional and analytical data modeling, data quality, orchestration, incremental processing, performance optimization, security, source control, CI/CD, monitoring, and troubleshooting. Experience supporting downstream analytics through Microsoft Fabric, Power BI semantic models, or comparable BI platforms is a plus.\n\n• English proficiency is required, including the ability to effectively communicate, collaborate, and perform job responsibilities in a professional business environment.\n\nDesired Characteristics & Attributes:\n\n• A practical engineering mindset with strong ownership and problem-solving skills. Comfortable working across unfamiliar source systems, tracing data issues from source through transformation and consumption, and balancing short-term delivery requirements with scalable long-term architecture.\n\n• Curious and collaborative, with an interest in automation, AI-assisted development, and continuously improving how data engineering is delivered. Able to work effectively with both technical and business teams and motivated by building reusable solutions rather than one-off pipelines or report-specific data processing.\n\nCompensation:\n\nAt SiTime, we believe great work deserves great rewards. We offer a comprehensive and highly competitive compensation package designed to attract top talent.\n\nIn addition to base salary, this role is eligible for a quarterly bonus tied to the achievement of innovation goals—reflecting our commitment to recognizing meaningful impact. We also offer equity grants, providing a meaningful opportunity to share in the company’s future growth and success.\n\nBenefits offered: 401k plan, health and wellness that includes medical, dental, vision, life, parental leave, legal services, and time off plans.\n\nSiTime is an Equal Opportunity Employer. We treat each person fairly and we do not tolerate discrimination or harassment against anyone on the basis of any protected characteristics, including race, color, religion, national or ethnic origin, sex, sexual orientation, gender identity or expression, age, disability, pregnancy, political affiliation, protected veteran status, protected genetic information, or marital status or other characteristics protected by law. SiTime participates in the E-Verify program.\n\nLearn More about SiTime: Review the Get to Know SiTime section of our career page to explore our culture, values, and what makes us unique.\n\n• Innovation on Top – Philosophies of Innovation with Rajesh Vashist\n\n• Fabrication Knowledge – An Interview with Rajesh Vashist\n\n• SiTime Corporation – YouTube",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/sitimecorporation/jobs/4509850009",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you at least 18 years of age?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the country you are apply to?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require any employment sponsorship?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to work in the location for which the role is posted?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to perform the essential duties of this role, with or without reasonable workplace adjustments or accommodations?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you able to travel internationally and/or domestically?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your target compensation expectations for this opportunity?",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about this role?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have 5 years of experience in SQL ?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have 3+ years experience with Snowflake?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 11,
+  "fetched_at": "2026-12-26T10:25:03Z"
+ },
+ "output_resume": "builder/older/resumes/sitime-corporation--data-engineer-10057--d99c3821.docx",
+ "output_status": "builder/older/status/sitime-corporation--data-engineer-10057--d99c3821.json",
+ "output_answers": "builder/older/answers/sitime-corporation--data-engineer-10057--d99c3821.json",
+ "output_cover_letter": "builder/older/cover_letters/sitime-corporation--data-engineer-10057--d99c3821.docx",
+ "job_link": "https://job-boards.greenhouse.io/sitimecorporation/jobs/4509850009",
+ "apply_link": "https://job-boards.greenhouse.io/sitimecorporation/jobs/4509850009",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Are you at least 18 years of age?  (options: Yes | No)",
+  "[ANSWER, required] Are you legally authorized to work in the country you are apply to?  (options: Yes | No)",
+  "[ANSWER, required] Will you now or in the future require any employment sponsorship?  (options: Yes | No)",
+  "[ANSWER, required] Are you able to work in the location for which the role is posted?  (options: Yes | No)",
+  "[ANSWER, required] Are you able to perform the essential duties of this role, with or without reasonable workplace adjustments or accommodations?  (options: Yes | No)",
+  "[ANSWER, required] Are you able to travel internationally and/or domestically?  (options: Yes | No)",
+  "[ANSWER, optional] What are your target compensation expectations for this opportunity?",
+  "[ANSWER, required] How did you hear about this role?",
+  "[ANSWER, required] Do you have 5 years of experience in SQL ?  (options: Yes | No)",
+  "[ANSWER, required] Do you have 3+ years experience with Snowflake?  (options: Yes | No)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
+ ]
+}

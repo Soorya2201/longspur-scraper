@@ -117,7 +117,7 @@
     "kind": "custom"
    },
    {
-    "label": "What's something you  excel at that you can teach us?",
+    "label": "Your View: What do you believe are the most pressing lanes of research to do in AI Alignment? Pick the one or two problems you think matter most right now, and tell us why you'd work on them rather than something else.",
     "required": true,
     "type": "LongText",
     "options": [],
@@ -128,15 +128,13 @@
     "required": true,
     "type": "MultiValueSelect",
     "options": [
-     "Pre-Training ",
      "Post-Training ",
      "Reinforcement Learning ",
-     "Recursive Self-Improvement ",
      "Evaluations ",
-     "Agent Building ",
-     "ML Infrastructure ",
+     "Safety & Alignment",
+     "Mechanistic Interpretability",
      "Inference ",
-     "Kernels / Low-level / CUDA",
+     "ML Infrastructure",
      "Other"
     ],
     "kind": "custom"
@@ -157,7 +155,7 @@
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 8,
-  "fetched_at": "2026-12-19T07:06:11Z"
+  "fetched_at": "2026-12-26T10:25:13Z"
  },
  "output_resume": "builder/2026-11-10/resumes/preference-model--member-of-technical-staff-research-engineer-post-t--d5819eb7.docx",
  "output_status": "builder/2026-11-10/status/preference-model--member-of-technical-staff-research-engineer-post-t--d5819eb7.json",
@@ -175,8 +173,8 @@
   "[ANSWER, required] Are you currently legally authorized to work in the country/city for which this job is posted?",
   "[ANSWER, required] Will you now, or in the future, require visa sponsorship to work in the country/city for which this job is posted?",
   "[ANSWER, required] Why are you interested in Preference Model and what we do?",
-  "[ANSWER, required] What's something you  excel at that you can teach us?",
-  "[ANSWER, required] Which areas do you have expertise in?  (options: Pre-Training  | Post-Training  | Reinforcement Learning  | Recursive Self-Improvement  | Evaluations  | Agent Building  | ML Infrastructure  | Inference  | Kernels / Low-level / CUDA | Other)",
+  "[ANSWER, required] Your View: What do you believe are the most pressing lanes of research to do in AI Alignment? Pick the one or two problems you think matter most right now, and tell us why you'd work on them rather than something else.",
+  "[ANSWER, required] Which areas do you have expertise in?  (options: Post-Training  | Reinforcement Learning  | Evaluations  | Safety & Alignment | Mechanistic Interpretability | Inference  | ML Infrastructure | Other)",
   "[ANSWER, required] How did you hear about us?  (options: LinkedIn | Github | a16z | Other (other job board or platform) | Referral)",
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",

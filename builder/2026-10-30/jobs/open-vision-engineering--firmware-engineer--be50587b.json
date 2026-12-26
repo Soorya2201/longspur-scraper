@@ -70,17 +70,10 @@
    },
    {
     "label": "LinkedIn profile",
-    "required": false,
+    "required": true,
     "type": "String",
     "options": [],
     "kind": "profile"
-   },
-   {
-    "label": "X (Twitter) profile",
-    "required": false,
-    "type": "Url",
-    "options": [],
-    "kind": "custom"
    },
    {
     "label": "What interests you at Pocket?",
@@ -88,11 +81,18 @@
     "type": "LongText",
     "options": [],
     "kind": "custom"
+   },
+   {
+    "label": "What are your gross annual base salary expectations in USD?",
+    "required": true,
+    "type": "Number",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 3,
-  "fetched_at": "2026-12-19T07:06:34Z"
+  "fetched_at": "2026-12-26T10:25:31Z"
  },
  "output_resume": "builder/2026-10-30/resumes/open-vision-engineering--firmware-engineer--be50587b.docx",
  "output_status": "builder/2026-10-30/status/open-vision-engineering--firmware-engineer--be50587b.json",
@@ -106,11 +106,11 @@
  "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
  "application_questions": [
   "[ANSWER, required] Are you authorized to work in the U.S.?  (options: Yes | No)",
-  "[ANSWER, optional] X (Twitter) profile",
   "[ANSWER, optional] What interests you at Pocket?",
+  "[ANSWER, required] What are your gross annual base salary expectations in USD?",
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
   "[PROFILE, required] Resume",
-  "[PROFILE, optional] LinkedIn profile"
+  "[PROFILE, required] LinkedIn profile"
  ]
 }
