@@ -100,6 +100,26 @@
     "kind": "custom"
    },
    {
+    "label": "When would you be available to start?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "As soon as possible",
+     "In 1 month",
+     "In 2 months",
+     "In 3 to 4 months",
+     "More than 4 months from now"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How many months can you commit to this role full-time?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
     "label": "Please upload the project proposal.",
     "required": true,
     "type": "File",
@@ -108,8 +128,8 @@
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 4,
-  "fetched_at": "2026-12-19T12:18:47Z"
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-26T12:56:46Z"
  },
  "output_resume": "builder/older/resumes/odyssey--ai-resident--0b86146e.docx",
  "output_status": "builder/older/status/odyssey--ai-resident--0b86146e.json",
@@ -125,6 +145,8 @@
   "[ANSWER, required] Your  current location",
   "[ANSWER, required] Which office location are you applying for?  (options: Palo Alto, CA | London, United Kingdom | Zurich, Switzerland)",
   "[ANSWER, required] This position has an expectation of a minimum 3 days per week in the office. Are you able to accommodate the in-office requirements associated with this role and location?",
+  "[ANSWER, required] When would you be available to start?  (options: As soon as possible | In 1 month | In 2 months | In 3 to 4 months | More than 4 months from now)",
+  "[ANSWER, required] How many months can you commit to this role full-time?",
   "[ANSWER, required] Please upload the project proposal.",
   "[PROFILE, required] Resume",
   "[PROFILE, required] Name",
