@@ -67,7 +67,7 @@
    },
    {
     "label": "Phone",
-    "required": false,
+    "required": true,
     "type": "input_text",
     "options": [],
     "kind": "profile"
@@ -201,7 +201,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 12,
-  "fetched_at": "2026-12-19T14:15:16Z"
+  "fetched_at": "2026-12-26T16:42:17Z"
  },
  "output_resume": "builder/2026-10-06/resumes/neuralink--software-engineer-medical-imaging--37b43903.docx",
  "output_status": "builder/2026-10-06/status/neuralink--software-engineer-medical-imaging--37b43903.json",
@@ -230,7 +230,7 @@
   "[PROFILE, required] Last Name",
   "[PROFILE, optional] Preferred First Name",
   "[PROFILE, required] Email",
-  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Phone",
   "[PROFILE, optional] Resume/CV",
   "[PROFILE, optional] LinkedIn Profile"
  ]

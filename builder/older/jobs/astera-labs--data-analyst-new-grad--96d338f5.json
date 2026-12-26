@@ -103,11 +103,32 @@
      "No"
     ],
     "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
    }
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 3,
-  "fetched_at": "2026-12-19T14:15:17Z"
+  "fetched_at": "2026-12-26T16:42:18Z"
  },
  "output_resume": "builder/older/resumes/astera-labs--data-analyst-new-grad--96d338f5.docx",
  "output_status": "builder/older/status/astera-labs--data-analyst-new-grad--96d338f5.json",
@@ -128,6 +149,9 @@
   "[PROFILE, optional] Preferred First Name",
   "[PROFILE, required] Email",
   "[PROFILE, required] Phone",
-  "[PROFILE, optional] Resume/CV"
+  "[PROFILE, optional] Resume/CV",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
  ]
 }

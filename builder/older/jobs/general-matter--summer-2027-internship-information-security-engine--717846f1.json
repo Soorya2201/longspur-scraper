@@ -93,42 +93,6 @@
     "kind": "custom"
    },
    {
-    "label": "LinkedIn Profile",
-    "required": false,
-    "type": "input_text",
-    "options": [],
-    "kind": "profile"
-   },
-   {
-    "label": "Active Security Clearance(s)",
-    "required": true,
-    "type": "multi_value_multi_select",
-    "options": [
-     "Top Secret SCI with Polygraph",
-     "Top Secret SCI/SAP",
-     "Top Secret",
-     "DOE Level Q",
-     "Secret",
-     "Expired Clearance",
-     "Never held a clearance",
-     "Do not wish to disclose"
-    ],
-    "kind": "custom"
-   },
-   {
-    "label": "Are you legally authorized to work in the United States?",
-    "required": true,
-    "type": "multi_value_single_select",
-    "options": [
-     "I am authorized to work in the United States for any employer",
-     "I am authorized to work in the United States for my present employer only",
-     "I require sponsorship to work in the United States",
-     "I am not authorized to work in the United States",
-     "My status to work in the United States in unknown"
-    ],
-    "kind": "custom"
-   },
-   {
     "label": "Do you have, or are you currently pursuing, a college degree?",
     "required": true,
     "type": "multi_value_single_select",
@@ -194,10 +158,34 @@
     "kind": "custom"
    },
    {
-    "label": "Tell us about your proudest accomplishment",
-    "required": true,
-    "type": "textarea",
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
     "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "I am authorized to work in the United States for any employer",
+     "I am authorized to work in the United States for my present employer only",
+     "I require sponsorship to work in the United States",
+     "I am not authorized to work in the United States",
+     "My status to work in the United States in unknown"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "This job requires access to export-controlled information, a condition of which, absent certain exceptions, is US person status. Please confirm whether you are a (1) US Citizen, (2) Lawful Permanent Resident, or (3) Qualifying Asylee.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "US Citizen",
+     "Lawful Permanent Resident",
+     "Qualifying Asylee"
+    ],
     "kind": "custom"
    },
    {
@@ -231,14 +219,26 @@
     "kind": "custom"
    },
    {
-    "label": "This job requires access to export-controlled information, a condition of which, absent certain exceptions, is US person status. Please confirm whether you are a (1) US Citizen, (2) Lawful Permanent Resident, or (3) Qualifying Asylee.",
+    "label": "Active Security Clearance(s)",
     "required": true,
-    "type": "multi_value_single_select",
+    "type": "multi_value_multi_select",
     "options": [
-     "US Citizen",
-     "Lawful Permanent Resident",
-     "Qualifying Asylee"
+     "Top Secret SCI with Polygraph",
+     "Top Secret SCI/SAP",
+     "Top Secret",
+     "DOE Level Q",
+     "Secret",
+     "Expired Clearance",
+     "Never held a clearance",
+     "Do not wish to disclose"
     ],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about your proudest accomplishment",
+    "required": true,
+    "type": "textarea",
+    "options": [],
     "kind": "custom"
    },
    {
@@ -303,7 +303,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 15,
-  "fetched_at": "2026-12-19T14:14:45Z"
+  "fetched_at": "2026-12-26T16:42:01Z"
  },
  "output_resume": "builder/older/resumes/general-matter--summer-2027-internship-information-security-engine--717846f1.docx",
  "output_status": "builder/older/status/general-matter--summer-2027-internship-information-security-engine--717846f1.json",
@@ -317,8 +317,6 @@
  "cover_letter_reason": "mid company (149 open roles on its careers board)",
  "application_questions": [
   "[ANSWER, optional] Cover Letter",
-  "[ANSWER, required] Active Security Clearance(s)  (options: Top Secret SCI with Polygraph | Top Secret SCI/SAP | Top Secret | DOE Level Q | Secret | Expired Clearance | Never held a clearance | Do not wish to disclose)",
-  "[ANSWER, required] Are you legally authorized to work in the United States?  (options: I am authorized to work in the United States for any employer | I am authorized to work in the United States for my present employer only | I require sponsorship to work in the United States | I am not authorized to work in the United States | My status to work in the United States in unknown)",
   "[ANSWER, required] Do you have, or are you currently pursuing, a college degree?  (options: Yes | No)",
   "[ANSWER, required] What year do you intend to complete your degree?  (options: 2026 | 2027 | 2028 | 2029 | 2030)",
   "[ANSWER, required] GPA",
@@ -326,11 +324,13 @@
   "[ANSWER, required] When are you available for a 12 week internship? Check all that apply  (options: Fall 2026 | Spring 2027 | Summer 2027)",
   "[ANSWER, required] Confirm that you will be able to commute to and from our HQ in the South Bay Area of Los Angeles through your full internship duration.  (options: Yes | No)",
   "[ANSWER, optional] Please use this space if you would like to clarify any answers above",
-  "[ANSWER, required] Tell us about your proudest accomplishment",
+  "[ANSWER, required] Are you legally authorized to work in the United States?  (options: I am authorized to work in the United States for any employer | I am authorized to work in the United States for my present employer only | I require sponsorship to work in the United States | I am not authorized to work in the United States | My status to work in the United States in unknown)",
+  "[ANSWER, required] This job requires access to export-controlled information, a condition of which, absent certain exceptions, is US person status. Please confirm whether you are a (1) US Citizen, (2) Lawful Permanent Resident, or (3) Qualifying Asylee.  (options: US Citizen | Lawful Permanent Resident | Qualifying Asylee)",
   "[ANSWER, required] Citizenship Status  (options: Yes, I am currently a US Citizen | No, I am not a US Citizen)",
   "[ANSWER, required] Clearance Eligibility  (options: Yes | No)",
   "[ANSWER, required] This job requires a US Q security clearance—a minimum requirement of which is to be a US Citizen. Can you confirm that you are currently a US Citizen?  (options: Yes, I am currently a US Citizen | No, I am not a US Citizen)",
-  "[ANSWER, required] This job requires access to export-controlled information, a condition of which, absent certain exceptions, is US person status. Please confirm whether you are a (1) US Citizen, (2) Lawful Permanent Resident, or (3) Qualifying Asylee.  (options: US Citizen | Lawful Permanent Resident | Qualifying Asylee)",
+  "[ANSWER, required] Active Security Clearance(s)  (options: Top Secret SCI with Polygraph | Top Secret SCI/SAP | Top Secret | DOE Level Q | Secret | Expired Clearance | Never held a clearance | Do not wish to disclose)",
+  "[ANSWER, required] Tell us about your proudest accomplishment",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, optional] Preferred First Name",

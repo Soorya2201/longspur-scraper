@@ -105,11 +105,32 @@
      "No"
     ],
     "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
    }
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 3,
-  "fetched_at": "2026-12-19T14:15:17Z"
+  "fetched_at": "2026-12-26T16:42:18Z"
  },
  "output_resume": "builder/2026-10-05/resumes/astera-labs--applied-ai-new-grad-non-silicon--a0a86cf9.docx",
  "output_status": "builder/2026-10-05/status/astera-labs--applied-ai-new-grad-non-silicon--a0a86cf9.json",
@@ -130,6 +151,9 @@
   "[PROFILE, optional] Preferred First Name",
   "[PROFILE, required] Email",
   "[PROFILE, required] Phone",
-  "[PROFILE, optional] Resume/CV"
+  "[PROFILE, optional] Resume/CV",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
  ]
 }
