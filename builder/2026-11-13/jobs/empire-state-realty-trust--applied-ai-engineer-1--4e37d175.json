@@ -155,7 +155,17 @@
     "kind": "custom"
    },
    {
-    "label": "Are you related to anyone who works for Empire State Realty Trust? If yes, please provide information.",
+    "label": "Are you related to anyone who works for Empire State Realty Trust?",
+    "required": true,
+    "type": "radio",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Please provide the name of the employee you are related to.",
     "required": true,
     "type": "textarea",
     "options": [],
@@ -209,8 +219,8 @@
    }
   ],
   "cover_letter": "not_asked",
-  "custom_question_count": 11,
-  "fetched_at": "2026-12-19T05:06:57Z"
+  "custom_question_count": 12,
+  "fetched_at": "2026-12-26T05:57:03Z"
  },
  "output_resume": "builder/2026-11-13/resumes/empire-state-realty-trust--applied-ai-engineer-1--4e37d175.docx",
  "output_status": "builder/2026-11-13/status/empire-state-realty-trust--applied-ai-engineer-1--4e37d175.json",
@@ -228,7 +238,8 @@
   "[ANSWER, required] Are you at least 18 years old? (If not, you may be required to provide authorization to work.)  (options: Yes | No)",
   "[ANSWER, required] Are you authorized to work in the United States?  (options: Yes | No)",
   "[ANSWER, required] Will you now, or in the future, require sponsorship for employment visa status (e.g., H-1B visa status)?  (options: Yes | No)",
-  "[ANSWER, required] Are you related to anyone who works for Empire State Realty Trust? If yes, please provide information.",
+  "[ANSWER, required] Are you related to anyone who works for Empire State Realty Trust?  (options: Yes | No)",
+  "[ANSWER, required] Please provide the name of the employee you are related to.",
   "[ANSWER, required] Have you ever worked for Empire State Realty Trust or any Malkin affiliated entity?  (options: Yes | No)",
   "[ANSWER, required] Have you ever been terminated from employment or asked to resign by an employer? If yes, please provide company names and details.",
   "[ANSWER, required] How did you hear about the position?  (options: ESRT Employee | LinkedIn | Indeed | ESRT Career Site | Networking Event | Other | Career Fair)",
