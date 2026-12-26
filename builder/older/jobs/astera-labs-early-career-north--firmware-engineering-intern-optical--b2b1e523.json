@@ -99,11 +99,32 @@
      "No"
     ],
     "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
    }
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 3,
-  "fetched_at": "2026-12-19T18:18:08Z"
+  "fetched_at": "2026-12-26T21:07:41Z"
  },
  "output_resume": "builder/older/resumes/astera-labs-early-career-north--firmware-engineering-intern-optical--b2b1e523.docx",
  "output_status": "builder/older/status/astera-labs-early-career-north--firmware-engineering-intern-optical--b2b1e523.json",
@@ -124,6 +145,9 @@
   "[PROFILE, optional] Preferred First Name",
   "[PROFILE, required] Email",
   "[PROFILE, required] Phone",
-  "[PROFILE, optional] Resume/CV"
+  "[PROFILE, optional] Resume/CV",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
  ]
 }

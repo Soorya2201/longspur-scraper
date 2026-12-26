@@ -107,11 +107,32 @@
      "No"
     ],
     "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
    }
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 3,
-  "fetched_at": "2026-12-19T18:19:07Z"
+  "fetched_at": "2026-12-26T21:08:15Z"
  },
  "output_resume": "builder/older/resumes/astera-labs-early-career-north--applied-ai-engineer-intern-silicon-engineering--95935d37.docx",
  "output_status": "builder/older/status/astera-labs-early-career-north--applied-ai-engineer-intern-silicon-engineering--95935d37.json",
@@ -132,6 +153,9 @@
   "[PROFILE, optional] Preferred First Name",
   "[PROFILE, required] Email",
   "[PROFILE, required] Phone",
-  "[PROFILE, optional] Resume/CV"
+  "[PROFILE, optional] Resume/CV",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
  ]
 }

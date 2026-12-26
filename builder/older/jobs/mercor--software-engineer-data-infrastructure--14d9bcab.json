@@ -73,20 +73,6 @@
     "kind": "profile"
    },
    {
-    "label": "Are you legally authorized to work in the United States?",
-    "required": true,
-    "type": "Boolean",
-    "options": [],
-    "kind": "custom"
-   },
-   {
-    "label": "Will you require work sponsorship now and/or in the future?",
-    "required": true,
-    "type": "Boolean",
-    "options": [],
-    "kind": "custom"
-   },
-   {
     "label": "Mercor follows an on-site work culture. Are you willing to work in the office Monday-Friday?",
     "required": true,
     "type": "Boolean",
@@ -116,11 +102,25 @@
      "New York City - 1 World Trade"
     ],
     "kind": "custom"
+   },
+   {
+    "label": "Will you require work sponsorship now and/or in the future?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
    }
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 7,
-  "fetched_at": "2026-12-19T18:18:30Z"
+  "fetched_at": "2026-12-26T21:08:12Z"
  },
  "output_resume": "builder/older/resumes/mercor--software-engineer-data-infrastructure--14d9bcab.docx",
  "output_status": "builder/older/status/mercor--software-engineer-data-infrastructure--14d9bcab.json",
@@ -134,12 +134,12 @@
  "cover_letter_reason": "mid company (97 open roles on its careers board)",
  "application_questions": [
   "[ANSWER, required] Where are you currently located?",
-  "[ANSWER, required] Are you legally authorized to work in the United States?",
-  "[ANSWER, required] Will you require work sponsorship now and/or in the future?",
   "[ANSWER, required] Mercor follows an on-site work culture. Are you willing to work in the office Monday-Friday?",
   "[ANSWER, required] What is your earliest potential start date?",
   "[ANSWER, required] Are you located in  San Francisco or NYC, and/or willing to relocate?",
   "[ANSWER, required] Which office are you applying to? (Select both if appropriate)  (options: San Francisco HQ - 181 Fremont Street | New York City - 1 World Trade)",
+  "[ANSWER, required] Will you require work sponsorship now and/or in the future?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
   "[PROFILE, required] Name",
   "[PROFILE, required] Email",
   "[PROFILE, required] Resume",
