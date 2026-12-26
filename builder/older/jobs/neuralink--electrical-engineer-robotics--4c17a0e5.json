@@ -70,7 +70,7 @@
    },
    {
     "label": "Phone",
-    "required": false,
+    "required": true,
     "type": "input_text",
     "options": [],
     "kind": "profile"
@@ -216,7 +216,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 10,
-  "fetched_at": "2026-12-19T21:19:01Z"
+  "fetched_at": "2026-12-26T23:05:23Z"
  },
  "output_resume": "builder/older/resumes/neuralink--electrical-engineer-robotics--4c17a0e5.docx",
  "output_status": "builder/older/status/neuralink--electrical-engineer-robotics--4c17a0e5.json",
@@ -243,7 +243,7 @@
   "[PROFILE, required] Last Name",
   "[PROFILE, optional] Preferred First Name",
   "[PROFILE, required] Email",
-  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Phone",
   "[PROFILE, optional] Resume/CV",
   "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
   "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
