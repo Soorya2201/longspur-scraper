@@ -64,7 +64,7 @@
    },
    {
     "label": "Phone",
-    "required": false,
+    "required": true,
     "type": "input_text",
     "options": [],
     "kind": "profile"
@@ -287,7 +287,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 17,
-  "fetched_at": "2026-12-20T04:06:15Z"
+  "fetched_at": "2026-12-27T07:34:27Z"
  },
  "output_resume": "builder/older/resumes/neuralink--software-engineer-intern-robotics--f62e29aa.docx",
  "output_status": "builder/older/status/neuralink--software-engineer-intern-robotics--f62e29aa.json",
@@ -320,7 +320,7 @@
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
   "[PROFILE, required] Email",
-  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Phone",
   "[PROFILE, required] Resume/CV",
   "[PROFILE, optional] LinkedIn Profile",
   "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
