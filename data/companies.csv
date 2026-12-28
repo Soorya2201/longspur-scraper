@@ -9,7 +9,7 @@ Amazon,yes,amazon,https://www.amazon.jobs/en/search,yes,1058,
 Ambarella,yes,workday,https://ambarella.wd108.myworkdayjobs.com/Ambarella,yes,0,
 AMD,yes,jibe,https://careers.amd.com/,no,0,"ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?page=1&l"
 Andela,yes,ashby,https://jobs.ashbyhq.com/andela,yes,0,
-Anthropic,yes,greenhouse,https://job-boards.greenhouse.io/anthropic,yes,98,
+Anthropic,yes,greenhouse,https://job-boards.greenhouse.io/anthropic,yes,97,
 Apple,yes,apple,https://jobs.apple.com/en-us/search,yes,814,
 Applied Intuition,yes,ashby,https://jobs.ashbyhq.com/applied,yes,54,
 AppLovin,yes,greenhouse,https://job-boards.greenhouse.io/applovin,yes,7,
@@ -93,11 +93,11 @@ Hebbia,yes,ashby,https://jobs.ashbyhq.com/hebbia-ai,yes,6,
 HeyGen,yes,greenhouse,https://job-boards.greenhouse.io/heygen,yes,10,
 HPE,yes,workday,https://hpe.wd5.myworkdayjobs.com/Jobsathpe,yes,58,
 Hugging Face,yes,workable,,yes,1,
-IBM,yes,ibm,,yes,165,
+IBM,yes,ibm,,yes,154,
 Imbue,yes,greenhouse,https://job-boards.greenhouse.io/imbue,yes,1,
 Intel,yes,workday,https://intel.wd1.myworkdayjobs.com/External,yes,19,
 Johnson Controls,yes,workday,https://jci.wd5.myworkdayjobs.com/JCI,yes,4,
-JPMorgan Chase,yes,oracle,https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs,no,0,JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+JPMorgan Chase,yes,oracle,https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs,yes,34,
 Kentik,yes,greenhouse,https://job-boards.greenhouse.io/kentik,yes,0,
 Keysight,yes,jibe,https://jobs.keysight.com/,no,0,HTTPError: 403 Client Error: Forbidden for url: https://www.keysight.com/us/en/other/err/careers-downtime.html
 Khan Academy,yes,greenhouse,https://job-boards.greenhouse.io/khanacademy,yes,0,
@@ -163,7 +163,7 @@ Pure Storage (Everpure),yes,greenhouse,https://job-boards.greenhouse.io/purestor
 PwC,yes,workday,https://pwc.wd3.myworkdayjobs.com/US_Experienced_Careers,no,0,Deferred: refreshed by the Mac's daily Workday run (Workday refuses GitHub for this tenant)
 PwC (entry level),yes,workday,https://pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers,yes,1,
 Quadric,yes,ashby,https://jobs.ashbyhq.com/quadric,yes,4,
-Qualcomm,yes,pcsx,https://careers.qualcomm.com/,yes,87,
+Qualcomm,yes,pcsx,https://careers.qualcomm.com/,no,0,HTTPError: 429 Client Error: TOO MANY REQUESTS for url: https://careers.qualcomm.com/api/pcsx/search?domain=qualcomm.com
 Quizlet,yes,ashby,https://jobs.ashbyhq.com/quizlet-inc,yes,0,
 Ramp,yes,ashby,https://jobs.ashbyhq.com/ramp,yes,15,
 Red Hat,yes,workday,https://redhat.wd5.myworkdayjobs.com/jobs,yes,0,
