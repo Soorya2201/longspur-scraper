@@ -1,0 +1,155 @@
+{
+ "job_id": "gc-ai--member-of-technical-staff-agent-design--8cc4b85c",
+ "date_folder": "2026-12-15",
+ "key": "ashby:329e8968-ad7b-426a-9649-12cf5f454eb1",
+ "company": "GC AI",
+ "title": "Member of Technical Staff, Agent Design",
+ "url": "https://jobs.ashbyhq.com/gc-ai/329e8968-ad7b-426a-9649-12cf5f454eb1",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Mateo, California",
+  "Remote - United States",
+  "Remote - Canada"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "debugging",
+  "evaluation",
+  "javascript",
+  "llm",
+  "machine learning",
+  "node.js",
+  "react",
+  "rest apis",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$147K – $476K • Offers Equity • Multiple Ranges",
+ "posted_at": "2026-12-15T20:34:41Z",
+ "first_seen": "2026-12-28T22:45:48Z",
+ "job_description": "GC AI https://gc.ai/ is the legal intelligence platform built for in-house legal teams and companies. Your decisions shape the product, your impact is immediate, and you own your work from day one.\n\nMore than 2,100 companies https://gc.ai/customers run their legal work on GC AI, including 300+ public companies, 75+ unicorns, and teams at Nestlé, Hitachi Digital, Lockheed Martin, Miro, Bass Pro Shops, Riot Games, SKIMS, Liquid Death, Vercel, TIME, and Post Holdings. The platform holds an 80 NPS, more than double the B2B SaaS industry average, reinforcing GC AI as the leading legal AI platform for companies of all sizes.\n\nGC AI has doubled ARR in six months. We won #1 Highest Customer Satisfaction https://gc.ai/blog/gc-ai-saas-award-winner-2026 at the 2026 SaaS Awards. Our investors include Scale Venture Partners, Northzone, Sound Ventures, and Guillermo Rauch, CEO of Vercel.\n\nYou’ll define how things get built, not follow someone else’s playbook. Six principles guide how the team works:\n\n - 📈 1% Better Every Day: small, compounding improvements across everything you ship.\n\n - ❤️‍🔥 Customer Obsession: start with the customer and work backward.\n\n - 🚀 Ship Today: bias toward action and iteration over perfection.\n\n - 🧗 Find a Way: resourcefulness and ambition over constraint.\n\n - 🤝 Care: be direct, like an honest friend, even when it’s uncomfortable.\n\n - 🎯 Own It: full accountability, proactive communication, and attention to detail.\n\n\nABOUT THE ROLE\n\nOur product is an agent that in-house lawyers trust with real work: drafting, reviewing, and redlining contracts, researching legal questions, and running legal workflows inside our web application and other surfaces like Microsoft Word and Outlook.\n\nWe're hiring an engineer to design and build the agent experience and the harness that makes it best-in-class. You'll own work from spec to production, and you'll work directly with our CTO, our R&D attorneys, and the rest of the Applied AI team.\n\n\nWHY THIS ROLE MATTERS\n\nLegal output has to be exactly right. A redline with one wrong tracked change, a citation that doesn't say what the agent claims, or a missed clause on page 40 costs a lawyer's trust.\n\nA lawyer might ask GC AI to use last year's agreement as a starting point. The exclusivity clause in that agreement was a one-time concession. You'll work with our R&D attorneys to decide when the agent should ask about a term like that and when it can draft around it.\n\n\nWHAT YOU'LL DO\n\n - Design how the agent plans its work, what it should do on its own, and how a lawyer can review or redirect it along the way.\n\n - Prototype different ways to handle the same legal task. Watch lawyers use them and pay attention to where they have to repeat themselves or take over.\n\n - Build the agent loop. Decide what belongs in the prompt, what needs a tool or skill, and what to enforce in code.\n\n - Own context engineering: what agents know and can access, progressive disclosure, handoffs, and resolving conflicting instructions and intent across many large documents.\n\n - Build the tools agents use for legal work product, and how they fit together: grounded legal research and answers, files from connectors, and project instructions and chats.\n\n - Harness code execution for legal tasks: scripts for document analysis and drafting verification, with agents passing work through files and handoffs.\n\n - Read agent traces and review the output with our R&D attorneys. Turn the cases where the agent misunderstood the lawyer into evals.\n\n - Test new models with the ML engineers on the Applied AI team. Revisit which parts of the harness we can simplify or remove as models improve.\n\n - Ship end to end, from agent internals to new features lawyers use, such as regulatory monitoring, autonomous contract management, global case law research, and redlining in Word.\n\n\nREQUIRED EXPERIENCE\n\n - Strong software engineering fundamentals and a record of shipping production systems end to end.\n\n - Hands-on experience building with LLM APIs: tool calling, structured outputs, and agent loops.\n\n - You can walk us through a product decision you made about how an agent should behave. You can explain what changed after people used it.\n\n - You use evals to drive quality, and you can debug a non-deterministic system from its traces.\n\n - Our stack is TypeScript, React, and Node.js. TypeScript is preferred, but we care about fundamentals.\n\n - You take work from no spec to production without waiting for direction.\n\n - You push AI agents to their limits in your own work, and your AI coding setup is at the state of the art.\n\n - You move fast, produce high-quality work, and write clearly.\n\n\nNICE TO HAVE\n\n - You've built agent harnesses, orchestration layers, coding agents, or agent frameworks.\n\n - Experience with sandboxes and code execution infrastructure.\n\n - Open-source contributions in the agent or LLM tooling ecosystem.\n\n - Experience in legal or another high-stakes domain.\n\n \n\n\nTHE MINDSET\n\n - Problem Solver: You come alive tackling complex challenges without obvious solutions.\n\n - Ownership-Driven: You take initiative without needing direction and focus on outcomes.\n\n - Continuous Learner: Your curiosity drives you to constantly level up your engineering skills.\n\n - Startup DNA: You thrive in fast-paced environments where responsibilities evolve.\n\n \n\n\nTRAVEL EXPECTATION\n\nGC AI is distributed, and engineering is our most distributed team. We hire engineers across the US and Canada. Wherever you're based, expect up to 10% travel for coworking sessions and team off-sites across our hub cities.\n\nBecause we work across time zones, we prioritize engineers who communicate clearly in writing and operate well asynchronously. Strong written communication is a core part of how we build.\n\n\n\n\nA NOTE ON PACE\n\nWe’re building something new in a once-in-a-generation shift in technology and the legal industry, so we move at a relentless pace. We expect urgency, ownership, and good judgment even when things aren’t perfectly clear. If you need structure and consensus to do your best work, this isn’t the right place for you. If you thrive in ambiguity and growth, work with intensity, and want real responsibility, keep reading. We’re excited to meet you.\n\n\n\n\nHOW WE WORK TOGETHER\n\nGC AI is a distributed company with team members across North America, and soon Europe. We believe that because our business is AI, human connection matters more, not less. We invest in bringing people together through our hub model: regular coworking sessions, customer dinners, team and company offsites. If you’re in a location without an office, expect up to 10% travel (and more for customer-facing roles).\n\nTeam members in the San Francisco Bay Area and Provo, UT (within 50 miles of the office) work together on Tuesdays, Wednesdays, and Thursdays. As we grow, we plan to establish permanent offices in more hub cities https://gc-ai.notion.site/faq-careers-at-gc-ai, and we will look to our team members to help build that in-person culture. We currently hire across the United States and Canada.\n\n\n\n\nPERKS & BENEFITS\n\nWe proudly offer the following benefits for our full-time employees:\n\n🏥 Medical, Dental & Vision — Comprehensive coverage for you and your family\n❤️ Life & Disability Insurance — Added protection when you need it most\n💰 Retirement Plan — Plan and save for your future\n👶 Parental Leave — Time to focus on what matters most\n📚 Continuous Development — Up to $3,000/year for job-related learning & development\n🍽️ In-Office Meals — DoorDash credits for breakfast, lunch & dinner\n🌴 Paid Time Off — 15 PTO days + 5 sick days, with opportunities to accrue more\n🎉 Company Holidays — 15 company holidays + 3 additional “Me Days”\n💻 Home Office Setup — $500 for new hires to build out their workspace\n📱 Cell Phone Reimbursement — $50/month toward your phone bill\n🚚 Relocation Support — Assistance to help make your move easier\n\n \n\n\n\nEQUAL OPPORTUNITY EMPLOYMENT\n\nGC AI is an equal opportunity employer that supports workplace diversity and does not discriminate on the basis of race, color, religion, gender identity/expression, national origin, age, military service eligibility, veteran status, sexual orientation, marital status, physical or mental disability, or any other protected class. GC AI is committed to working with and providing reasonable accommodation to applicants with physical and mental disabilities. #LI-GCAI\n\n\n\n\n \n\n\nFRAUD NOTICE TO GC AI APPLICANTS\n\nTo protect yourself against phishing and recruitment fraud, please note that GC AI only accepts job applications through our official careers page at https://gc.ai/careers https://gc.ai/careers and through sponsored jobs on LinkedIn. All legitimate communication from our team regarding job opportunities will come from a GC AI team member with a @gc.ai http://gc.ai or @getgc.ai http://getgc.ai email address.\n\n \n\nGC AI will never:\n\n - Refer you to external websites to apply\n\n - Conduct interviews over email, chat platforms, or messaging apps\n\n - Ask you to provide payment or purchase equipment\n\n - Request personal or financial information such as your mailing address, social security number, credit card numbers, or banking information during the application process\n\nExamples of fraudulent email addresses:\n\n - info.gcai.careers.com@gmail.com\n\n - info.gc.aicareers.online.com@gmail.com\n\n - Any email address ending in @gmail.com http://gmail.com, @yahoo.com http://yahoo.com, or other free email services\n\nIf you are contacted by someone claiming to be from GC AI via an unofficial channel or from a suspicious email address, please do not share any information. Mark the communication as \"phishing\" or \"spam\" and do not respond.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/gc-ai/329e8968-ad7b-426a-9649-12cf5f454eb1/application",
+  "questions": [
+   {
+    "label": "By continuing, you acknowledge the following: GC AI will collect and use the personal data you provide to us as an applicant for recruitment-related reasons. For a full description of how this information will be used, shared, and protected, and an explanation of the rights that you have in relation to this information, please see the GC AI Privacy Policy. In addition, you understand that your personal information will be transferred to GC AI non-EEA entities as necessary for the purposes of considering your application for a role.",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Continue"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Full Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you able to travel to working sessions and offsites in other hub cities for up to one week per quarter (~10%)?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States or Canada?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require GC AI to commence or sponsor an immigration or work permit case in order to employ you in the country you plan to live and work in (for example, an H-1B or other employment-based work permit sponsorship)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What's the most interesting problem you'd want to work on here at GC AI, and why does it pull you in?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-28T22:46:40Z"
+ },
+ "output_resume": "builder/2026-12-15/resumes/gc-ai--member-of-technical-staff-agent-design--8cc4b85c.docx",
+ "output_status": "builder/2026-12-15/status/gc-ai--member-of-technical-staff-agent-design--8cc4b85c.json",
+ "output_answers": "builder/2026-12-15/answers/gc-ai--member-of-technical-staff-agent-design--8cc4b85c.json",
+ "output_cover_letter": "builder/2026-12-15/cover_letters/gc-ai--member-of-technical-staff-agent-design--8cc4b85c.docx",
+ "job_link": "https://jobs.ashbyhq.com/gc-ai/329e8968-ad7b-426a-9649-12cf5f454eb1",
+ "apply_link": "https://jobs.ashbyhq.com/gc-ai/329e8968-ad7b-426a-9649-12cf5f454eb1/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] By continuing, you acknowledge the following: GC AI will collect and use the personal data you provide to us as an applicant for recruitment-related reasons. For a full description of how this information will be used, shared, and protected, and an explanation of the rights that you have in relation to this information, please see the GC AI Privacy Policy. In addition, you understand that your personal information will be transferred to GC AI non-EEA entities as necessary for the purposes of considering your application for a role.  (options: Continue)",
+  "[ANSWER, required] Are you able to travel to working sessions and offsites in other hub cities for up to one week per quarter (~10%)?  (options: Yes | No)",
+  "[ANSWER, required] Are you legally authorized to work in the United States or Canada?",
+  "[ANSWER, required] Will you now or in the future require GC AI to commence or sponsor an immigration or work permit case in order to employ you in the country you plan to live and work in (for example, an H-1B or other employment-based work permit sponsorship)?",
+  "[ANSWER, required] What's the most interesting problem you'd want to work on here at GC AI, and why does it pull you in?",
+  "[PROFILE, required] Full Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location"
+ ]
+}

@@ -36,11 +36,18 @@
   "apply_url": "https://jobs.ashbyhq.com/ramp/8fda0ec7-e19f-4407-94b8-e1d2cfabdff1/application",
   "questions": [
    {
-    "label": "Legal Name",
+    "label": "Full Legal Name",
     "required": true,
     "type": "String",
     "options": [],
     "kind": "custom"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
    },
    {
     "label": "Email",
@@ -80,7 +87,7 @@
   ],
   "cover_letter": "not_asked",
   "custom_question_count": 2,
-  "fetched_at": "2026-12-21T22:07:11Z"
+  "fetched_at": "2026-12-28T22:46:45Z"
  },
  "output_resume": "builder/2026-12-14/resumes/ramp--software-engineer-backend-billing--291d3bf0.docx",
  "output_status": "builder/2026-12-14/status/ramp--software-engineer-backend-billing--291d3bf0.json",
@@ -93,8 +100,9 @@
  "cover_letter_needed": "yes",
  "cover_letter_reason": "mid company (178 open roles on its careers board)",
  "application_questions": [
-  "[ANSWER, required] Legal Name",
+  "[ANSWER, required] Full Legal Name",
   "[ANSWER, required] Where do you plan on working from (for payroll tax purposes)?",
+  "[PROFILE, required] Preferred First Name",
   "[PROFILE, required] Email",
   "[PROFILE, required] Phone",
   "[PROFILE, required] Resume",
