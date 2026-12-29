@@ -77,7 +77,7 @@
    },
    {
     "label": "LinkedIn Profile",
-    "required": false,
+    "required": true,
     "type": "String",
     "options": [],
     "kind": "profile"
@@ -92,7 +92,7 @@
   ],
   "cover_letter": "optional",
   "custom_question_count": 1,
-  "fetched_at": "2026-12-22T01:05:33Z"
+  "fetched_at": "2026-12-29T03:57:27Z"
  },
  "output_resume": "builder/2026-12-21/resumes/black-forest-labs--member-of-technical-staff-research-efficiency--cb793f32.docx",
  "output_status": "builder/2026-12-21/status/black-forest-labs--member-of-technical-staff-research-efficiency--cb793f32.json",
@@ -110,7 +110,7 @@
   "[PROFILE, required] Email",
   "[PROFILE, required] Resume",
   "[PROFILE, optional] Phone",
-  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, required] LinkedIn Profile",
   "[PROFILE, optional] Website"
  ]
 }

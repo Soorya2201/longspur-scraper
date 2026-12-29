@@ -287,7 +287,7 @@
     "kind": "custom"
    },
    {
-    "label": "Are you a CodeCrew student?",
+    "label": "Are you a CodeCrew Student or Alum?",
     "required": true,
     "type": "multi_value_single_select",
     "options": [
@@ -336,13 +336,6 @@
     "kind": "custom"
    },
    {
-    "label": "What is your University ID number?",
-    "required": true,
-    "type": "input_text",
-    "options": [],
-    "kind": "custom"
-   },
-   {
     "label": "How did you hear about this job posting?",
     "required": true,
     "type": "multi_value_single_select",
@@ -360,8 +353,8 @@
    }
   ],
   "cover_letter": "optional",
-  "custom_question_count": 28,
-  "fetched_at": "2026-12-22T01:05:32Z"
+  "custom_question_count": 27,
+  "fetched_at": "2026-12-29T03:57:26Z"
  },
  "output_resume": "builder/2026-12-21/resumes/umrf-ventures-website--associate-ai-solutions-developer--fc3a2ee0.docx",
  "output_status": "builder/2026-12-21/status/umrf-ventures-website--associate-ai-solutions-developer--fc3a2ee0.json",
@@ -394,13 +387,12 @@
   "[ANSWER, required] Do you have reliable transportation to South Campus?  (options: Yes | No)",
   "[ANSWER, required] Were you referred to this position?  (options: Yes | No)",
   "[ANSWER, optional] If yes, please provide the first and last name of the person who referred you.",
-  "[ANSWER, required] Are you a CodeCrew student?  (options: Yes | No)",
+  "[ANSWER, required] Are you a CodeCrew Student or Alum?  (options: Yes | No)",
   "[ANSWER, required] Describe any work, internship, volunteer, coursework, bootcamp, or personal project experience that helped you build technical problem-solving skills, such as developing, automating, or troubleshooting something, and explain what you learned from it.",
   "[ANSWER, required] What interests you about the Associate AI Solutions Developer position and working with AI and technology at UMRF Ventures?",
   "[ANSWER, required] What strengths or skills do you believe would help you succeed in a role that requires accuracy, organization, and handling sensitive information?",
   "[ANSWER, required] Which best describes your preferred work style?  (options: Working independently | Working as part of a team | A mix of both)",
   "[ANSWER, required] In one sentence, what are you hoping to gain from working with our organization?",
-  "[ANSWER, required] What is your University ID number?",
   "[ANSWER, required] How did you hear about this job posting?  (options: Company website | University job board | Career Fair / Campus Event | Social Media | Referral from current employee | Email notification | University Advisor | University Professor)",
   "[PROFILE, required] First Name",
   "[PROFILE, required] Last Name",
