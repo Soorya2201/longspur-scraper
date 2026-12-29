@@ -1,0 +1,62 @@
+{
+ "job_id": "tesla--software-engineer-si-infrastructure--51fb0b12",
+ "date_folder": "2026-12-29",
+ "key": "firecrawl:https://www.tesla.com/careers/search/job/software-engineer-si-infrastructure-252825",
+ "company": "Tesla",
+ "title": "Software Engineer, SI Infrastructure",
+ "url": "https://www.tesla.com/careers/search/job/software-engineer-si-infrastructure-252825",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "score_unknown": false,
+ "priority_company": true,
+ "locations": [
+  "Bay Area, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "bash",
+  "cuda",
+  "debugging",
+  "distributed training",
+  "docker",
+  "gpu",
+  "kubernetes",
+  "linux",
+  "machine learning",
+  "mlops",
+  "networking",
+  "node.js"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": null,
+ "first_seen": "2026-12-29T09:55:18Z",
+ "job_description": "# Build your Career at Tesla\n\n![Tesla Careers Hero](https://digitalassets.tesla.com/inside-tesla/image/upload/v1742235844/careers-search-hero-high_brwmo4.avif)\n\n[Go to search](https://www.tesla.com/careers/search/)\n\n# Software Engineer, SI Infrastructure\n\n| Job Category | Engineering & Information Technology |\n| Location | Palo Alto, California |\n| Req. ID | 252825 |\n| Job Type | Full-time |\n\n**What to Expect**\n\nTesla’s Super Intelligence Infrastructure team builds the software that turns GPUs and custom silicon into reliable, efficient training capacity for Autopilot, Optimus, Robotaxi, and Dojo. We own the systems layer between bare metal and researchers: cluster lifecycle, fleet automation, observability, scheduling interfaces, and the control-plane software that keeps multi-node training jobs healthy at scale.\n\nIn this role, you'll work as a software engineer in a high-performance environment, shipping production services and tooling that operate thousands of accelerated machines, not only configuring them by hand. You'll design, build, and operate software that provisions, monitors, heals, and optimizes our SI training fleets. You treat the cluster as a product: APIs, automation pipelines, reliability signals, and abstractions that make supercomputing capacity safe and fast for ML users. You’ll focus on distributed-systems and systems-software problems (hosts, accelerators, fabric, storage, schedulers), then encode fixes into software so the same failure class doesn’t require a hero page again. Scope and level scale with impact, from owning major automation surfaces to leading design across fleet-wide platforms.\n\n**What You’ll Do**\n\n- Keep the training fleet up; Drive reliability and efficiency of GPU clusters so research and production training progress is not gated on infrastructure toil or silent degradation\n- Ship automation as product; Replace manual ops with reliable, testable software, APIs, job pipelines, operators/controllers, and libraries other engineers and on-call can depend on\n- Own observability and remediation paths; Build metrics, logging, alerting, and automated remediation (e.g. Prometheus/Grafana-based stacks) that detect bad nodes, sick GPUs, fabric/storage faults, and scheduler failures and fence or repair safely at scale\n- Raise training reliability through software; Model failure domains, reduce blast radius of HW/SW faults on long-running multi-node jobs, and improve effective capacity (less idle accelerators, fewer silent stragglers)\n- Develop performance-oriented systems tooling; Build and extend tools that measure and improve throughput/stability across OS, network, storage, and runtime layers for real distributed training workloads\n- Integrate with scheduling and workload platforms; Engineer against and improve HPC/SI scheduling and orchestration surfaces (e.g. Slurm/LSF and related platforms; containers/K8s where used) so capacity is allocatable, debuggable, and efficient\n- Partner across the stack working with ML infrastructure users, networking, data center, and hardware/vendor partners to bring up capacity and expose clean software interfaces, not ad-hoc runbooks alone\n- Participate in a 24×7 rotation for critical training infra; invest in SLIs/SLOs, runbooks-as-code, and permanent fixes that drive pages down over time\n\n**What You’ll Bring**\n\n- Strong software engineering instincts applied to infrastructure: you write maintainable automation and services, not only operate tickets\n- Proficiency in Python and/or Bash (additional languages a plus); comfort building tools others will run in production\n- Deep Linux experience in production (boot/image or config management, networking stack, performance debugging, package/driver realities on real hardware)\n- GPU cluster operations or SI training infrastructure (NVIDIA stack, driver/CUDA ecosystem familiarity, multi-node job behavior)\n- HPC schedulers and workload managers (Slurm, LSF, or similar); exposure to Kubernetes for ML/infra workloads a plus\n- High-performance networking: RDMA, RoCEv2, InfiniBand, congestion behavior, and host-side tuning for collective-heavy training\n- Parallel / high-performance storage (Lustre, GPFS/Spectrum Scale, BeeGFS, or cloud/parallel equivalents) and its failure modes under training I/O\n- Experience with configuration management / IaC-style automation at fleet scale (e.g. Ansible, or equivalent)\n- Willingness to participate in a 24×7 on-call rotation for critical SI training infrastructure (cadence shared during hiring; escalation and automation are first-class goals of the role)\n- Degree in CS, EE, or related field, or equivalent practical experience\n\n**Compensation and Benefits**\n\nBenefits\n\nAlong with competitive pay, as a full-time Tesla employee, you are eligible for the following benefits at day 1 of hire:\n\n- Medical plans > plan options with $0 payroll deduction\n- Family-building, fertility, adoption and surrogacy benefits\n- Dental (including orthodontic coverage) and vision plans, both have options with a $0 paycheck contribution\n- Company Paid (Health Savings Accounts) HSA Contribution when enrolled in the High-Deductible medical plan with HSA\n- Healthcare and Dependent Care Flexible Spending Accounts (FSA)\n- 401(k) with employer match, Employee Stock Purchase Plans, and other financial benefits\n- Company paid Basic Life, AD&D\n- Short-term and long-term disability insurance (90 day waiting period)\n- Employee Assistance Program\n- Sick and Vacation time (Flex time for salary positions, Accrued hours for Hourly positions), and Paid Holidays\n- Back-up childcare and parenting support resources\n- Voluntary benefits to include: critical illness, hospital indemnity, accident insurance, theft & legal services, and pet insurance\n- Weight Loss and Tobacco Cessation Programs\n- Tesla Babies program\n- Commuter benefits\n- Employee discounts and perks program\n- Earned Wage Access: Real-time pay access paid daily, subject to eligibility and schedule (applicable for below Sr. Managers levels)\n\nExpected Compensation\n\n$140,000 - $252,000/annual salary + cash and stock awards + benefits\n\nPay offered may vary depending on multiple individualized factors, including market location, job-related knowledge, skills, and experience. The total compensation package for this position may also include other elements dependent on the position offered. Details of participation in these benefit plans will be provided if an employee receives an offer of employment.\n\nTesla is an Equal Opportunity employer. All qualified applicants will receive consideration for employment without regard to any factor, including veteran status and disability status, protected by applicable federal, state or local laws.\n\nTesla is also committed to working with and providing reasonable accommodations to individuals with disabilities. Please let your recruiter know if you need an accommodation at any point during the interview process.\n\nFor quick access to screen reading technology compatible with this site [click here to download a free compatible screen reader](https://chrome.google.com/webstore/detail/chromevox/kgejglhpjiefppelpmljglcjbhoiplfn) (free step by step [tutorial can be found here](http://www.chromevox.com/tutorial)). Please contact [ADA@tesla.com](mailto:ADA@tesla.com) for ADA related questions or to request ADA accommodations.\n\nPrivacy is a top priority for Tesla. We build it into our products and view it as an essential part of our business. To understand more about the data we collect and process as part of your application, please view our [Tesla Talent Privacy Notice](https://digitalassets.tesla.com/tesla-contents/image/upload/Tesla-Talent-Privacy-Notice-%28Global%29).",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://www.tesla.com/careers/search/job/software-engineer-si-infrastructure-252825",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/2026-12-29/resumes/tesla--software-engineer-si-infrastructure--51fb0b12.docx",
+ "output_status": "builder/2026-12-29/status/tesla--software-engineer-si-infrastructure--51fb0b12.json",
+ "output_answers": "builder/2026-12-29/answers/tesla--software-engineer-si-infrastructure--51fb0b12.json",
+ "output_cover_letter": "builder/2026-12-29/cover_letters/tesla--software-engineer-si-infrastructure--51fb0b12.docx",
+ "job_link": "https://www.tesla.com/careers/search/job/software-engineer-si-infrastructure-252825",
+ "apply_link": "https://www.tesla.com/careers/search/job/software-engineer-si-infrastructure-252825",
+ "company_size": "large",
+ "company_size_basis": "enterprise hiring system (firecrawl)",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "large company (enterprise hiring system (firecrawl))",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}
