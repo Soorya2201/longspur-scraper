@@ -1,0 +1,167 @@
+{
+ "job_id": "sf-tensor--member-of-technical-staff-ai-driven-compilation--6eeb6674",
+ "date_folder": "older",
+ "key": "ashby:06b23a61-454e-4d68-8006-aa25c226965e",
+ "company": "SF Tensor",
+ "title": "Member of Technical Staff, AI-Driven Compilation",
+ "url": "https://jobs.ashbyhq.com/sf-tensor/06b23a61-454e-4d68-8006-aa25c226965e",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 84,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "compilers",
+  "embeddings",
+  "evaluation",
+  "git",
+  "gpu",
+  "jax",
+  "llm",
+  "machine learning",
+  "optimization",
+  "pytorch"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$275K – $315K • Offers Equity",
+ "posted_at": "2026-08-29T20:37:53Z",
+ "first_seen": "2026-12-29T11:07:05Z",
+ "job_description": "AT SF TENSOR, WE'RE BUILDING THE FUTURE OF HIGH-PERFORMANCE COMPUTE\n\nWe firmly believe that the future of AI depends on the unglamorous: rethinking and rebuilding the stack, all the way down. From the hardware underneath it to the compiler targeting it and the cloud running it. Right now those three things fight each other and that friction shows up as a tax on every researcher trying to build something ambitious. We're here to axe that tax and make compute faster, cheaper and more available. When we succeed, compute will be portable enough that \"which cloud, which chip\" stop being something you worry about.\n\nTo achieve this, we are building our Kernel Optimizer, which takes code and finds its fastest possible form for whatever vendor and cluster topology you point it at, automatically, as well as the Model Foundry which manages the runs, makes research easier and moves workloads across clouds and chips as prices and availability ship, instead of leaving you locked into whatever vendor you signed with first.\n\nWe're backed by Susa Ventures, Y Combinator, along with some great funds and angels including Max Mullen and Paul Graham, as well as founders and executives at Neuralink, Notion and AMD. We're looking for researchers, engineers and organizations who agree with the basic premise: you don't get the next leap in AI without a leap in compute first.\n\n\n\n\nABOUT THE ROLE\n\nWe build the fastest GPU compiler in the world. Most compilers have to preserve correctness at every transform, constraining how far they can search, while we prove correctness at the end instead, allowing us to search a far wider space, with agents, with RL, with anything that works and still guarantee the result. It's why we hold #1 on NVIDIA's own kernel benchmark across hundreds of production kernels.\n\nWe're hiring a Member of Technical Staff for AI-Driven Compilation to own the search itself. Proving correctness at the end is what makes the search legal and your job is to make it good.\n\nYou'll be building the agentic and RL systems that decide which programs are worth trying (instruction selection, scheduling, barriers and stall counts, tiling, fusion, phase ordering) over a space that is enormous precisely because nothing in it has to be conservative.\n\nThe reward signal here is unusually clean for RL: measure wall-clock on real silicon gated by a formal proof. No proxy metrics, no reward hacking that survives contact with the verifier. The system already does things worth seeing. Given only a naive attention spec, the search found FlashAttention v4-level performance on a B300 in about 25 minutes, but it also generalizes. The same loop runs on AMD, TPU and Trainium as well as targets we'd never seen before, such as Apple Silicon.\n\nYou'll have access to better tooling than anywhere else because we own the stack all the way down to the ISA, allowing us to create kernels that others can't even express. For example, our custom LLVM backend emits cubins directly, without ptxas, letting us work on instruction selection, scheduling, register allocation and stall counts. Our team understands the hardware better than anyone else, to this extent we've built a bit-exact software model of Blackwell's tcgen05 https://github.com/sf-tensor/tcgen05.\n\nThe kernels you create will ship immediately on runs such as pre-training AlphaFold v3 at 3.4× the throughput, post-training robotics models on Trainium or running our custom RL rollout engine on TPU at multi-100B parameter scale.\n\n\n\n\nWHAT YOU'LL DO\n\n - You'll design and implement RL systems that search over a massive program space: instruction selection, schedules, tile sizes, fusion strategies and phase ordering\n\n - You'll build agentic compilation loops that use LLMs to reason about IR, propose transformations and learn from measured results\n\n - You'll design the search and credit-assignment machinery around an exact reward built from measured latency on real hardware and a formal correctness proof\n\n - You'll create representations and embeddings of compiler IR that hold up under learned optimization\n\n - You'll build the training infrastructure for compiler optimization agents, including rollout throughput and distributed evaluation on real silicon\n\n - You'll push transfer and cold-start performance so that the search works on unfamiliar targets and new ISAs from the first trial\n\n - You'll close the loop with production workloads so that the compiler keeps improving from what customers actually run\n\n - You'll work directly with our compiler and kernel engineers to land learned components in the shipping pipeline\n\n - You'll run rigorous experiments, dig into the results, iterate on them and publish or open-source some of them\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\n - Someone with a strong background in reinforcement learning with hands-on experience training agents\n\n - Someone with experience building LLM agents, tool use and other agentic systems\n\n - Someone with familiarity in GPU programming concepts and a willingness to get down to the ISA\n\n - Someone proficient in PyTorch or JAX\n\n - Someone with the ability to design and run experiments that produce trustworthy results\n\n\n\n\nNICE TO HAVE\n\n - Someone with experience in ML compiler stacks (XLA, TVM, Triton, MLIR) or LLVM backends\n\n - Someone with a background in program synthesis, superoptimization, combinatorial search, formal methods, SMT solvers or verified compilation\n\n - Someone familiar with RLHF, reward modeling or preference learning\n\n - Someone with research contributions in RL or learned optimization\n\n - Someone familiar with GPU performance optimization, profiling and microbenchmarking\n\n\n\n\nWHY JOIN US\n\nCompiler optimization is the rare place where a learned system gets an enormous action space and a ground-truth reward at the same time. What usually blocks this work is everything around it (a background that can't execute what the search finds or no way to trust the result). You get both here: direct cubin emission below ptxas and a prover that tells you whether the program is correct. In this role, you'll have the tools and researches to let your most ambitious research ideas run wild and if they find valid kernels, ship them into production in days rather than becoming a paper and then nothing.\n\nWe're a small team operating at frontier scale. We pre-trained foundation models on 4,000 AMD GPUs as a team of three, designed and brought up GB300 NVL72 clusters and designed a TOP500 supercomputer.\n\nWe believe that hard problems get solved in person and most of our work happens at our office in San Francisco. We offer relocation assistance and, where possible, we'd like you here as often as possible.\n\nThe base salary range for this full-time position is $275,000-$315,000, plus meaningful equity and benefits.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/sf-tensor/06b23a61-454e-4d68-8006-aa25c226965e/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Google Scholar",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Twitter/X",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Describe the most exceptional thing you've ever built? What difficulties did you face?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Describe the most challenging thing you've ever done. What difficulties did you face?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your career goals?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What else would you like us to know about you?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now, or in the future, require sponsorship for employment visa status to legally work in the US?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-29T11:08:38Z"
+ },
+ "output_resume": "builder/older/resumes/sf-tensor--member-of-technical-staff-ai-driven-compilation--6eeb6674.docx",
+ "output_status": "builder/older/status/sf-tensor--member-of-technical-staff-ai-driven-compilation--6eeb6674.json",
+ "output_answers": "builder/older/answers/sf-tensor--member-of-technical-staff-ai-driven-compilation--6eeb6674.json",
+ "output_cover_letter": "builder/older/cover_letters/sf-tensor--member-of-technical-staff-ai-driven-compilation--6eeb6674.docx",
+ "job_link": "https://jobs.ashbyhq.com/sf-tensor/06b23a61-454e-4d68-8006-aa25c226965e",
+ "apply_link": "https://jobs.ashbyhq.com/sf-tensor/06b23a61-454e-4d68-8006-aa25c226965e/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Google Scholar",
+  "[ANSWER, required] Describe the most exceptional thing you've ever built? What difficulties did you face?",
+  "[ANSWER, required] Describe the most challenging thing you've ever done. What difficulties did you face?",
+  "[ANSWER, required] What are your career goals?",
+  "[ANSWER, optional] What else would you like us to know about you?",
+  "[ANSWER, required] Will you now, or in the future, require sponsorship for employment visa status to legally work in the US?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone Number",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] GitHub",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Twitter/X"
+ ]
+}

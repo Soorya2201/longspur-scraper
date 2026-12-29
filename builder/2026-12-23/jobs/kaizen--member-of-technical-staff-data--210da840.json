@@ -1,0 +1,86 @@
+{
+ "job_id": "kaizen--member-of-technical-staff-data--210da840",
+ "date_folder": "2026-12-23",
+ "key": "ashby:f50618a3-24e3-421f-ba7c-0b300fa4d826",
+ "company": "Kaizen",
+ "title": "Member of Technical Staff, Data",
+ "url": "https://jobs.ashbyhq.com/kaizen/f50618a3-24e3-421f-ba7c-0b300fa4d826",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 68,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "data pipelines",
+  "statistics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$180K – $300K",
+ "posted_at": "2026-12-23T14:39:37Z",
+ "first_seen": "2026-12-29T11:07:05Z",
+ "job_description": "Kaizen builds the World Engine, a simulation platform for training and evaluating AI agents. It lets researchers study how agents interact and how their decisions play out over time.\n\nYou’ll build the systems that bring real data and interaction traces into the World Engine. You’ll decide which properties a simulation needs to preserve and develop methods to generate realistic data for conditions the original traces rarely capture.\n\n\n\n\nWHAT YOU’LL WORK ON\n\n - Design ingestion and processing pipelines that connect records and events across sources.\n\n - Reconstruct simulation state from incomplete traces and track which information was observed, inferred, or generated.\n\n - Generate synthetic datasets and test how well they preserve distributions and dependencies.\n\n - Work with researchers to measure how data quality and diversity affect model behavior.\n\n\nWHAT WE’RE LOOKING FOR\n\n - You have a strong background in data engineering, applied statistics, generative modeling, or a related area.\n\n - You can build reliable data pipelines and trace errors back through multiple transformations.\n\n - You can design quality checks that reveal bias, missing coverage, or inconsistencies in a dataset.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/kaizen/f50618a3-24e3-421f-ba7c-0b300fa4d826/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How did you determine which properties of a dataset mattered most for its intended use?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-29T11:08:32Z"
+ },
+ "output_resume": "builder/2026-12-23/resumes/kaizen--member-of-technical-staff-data--210da840.docx",
+ "output_status": "builder/2026-12-23/status/kaizen--member-of-technical-staff-data--210da840.json",
+ "output_answers": "builder/2026-12-23/answers/kaizen--member-of-technical-staff-data--210da840.json",
+ "output_cover_letter": "builder/2026-12-23/cover_letters/kaizen--member-of-technical-staff-data--210da840.docx",
+ "job_link": "https://jobs.ashbyhq.com/kaizen/f50618a3-24e3-421f-ba7c-0b300fa4d826",
+ "apply_link": "https://jobs.ashbyhq.com/kaizen/f50618a3-24e3-421f-ba7c-0b300fa4d826/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] How did you determine which properties of a dataset mattered most for its intended use?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Resume"
+ ]
+}

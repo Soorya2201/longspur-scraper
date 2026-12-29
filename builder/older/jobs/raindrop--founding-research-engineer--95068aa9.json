@@ -1,0 +1,185 @@
+{
+ "job_id": "raindrop--founding-research-engineer--95068aa9",
+ "date_folder": "older",
+ "key": "ashby:3d2512f7-bfbf-47c6-8765-cad90cd52e1d",
+ "company": "Raindrop",
+ "title": "Founding Research Engineer",
+ "url": "https://jobs.ashbyhq.com/Raindrop/3d2512f7-bfbf-47c6-8765-cad90cd52e1d",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 80,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "debugging",
+  "evaluation",
+  "testing"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-10-28T00:10:35Z",
+ "first_seen": "2026-12-29T11:07:05Z",
+ "job_description": "ABOUT RAINDROP\n\nRaindrop http://raindrop.ai/ is the monitoring platform for AI agents. Engineering teams at Fortune 100s and the fastest-growing AI companies (Vercel, Speak, Clay) use it to catch silent failures in production. When an agent misbehaves, Raindrop alerts the team, links to the trace, and surfaces the root cause so they can fix it fast. With Raindrop 2.0 (Self-Healing Agents) https://www.raindrop.ai/blog/introducing-raindrop-2/, the loop closes itself: your coding agent fixes it, and the fix becomes an eval to prevent regressions.\n\n\n\n\nWHY IT MATTERS\n\nAI agents fail constantly in ways both hilarious and terrifying. Regular software throws exceptions. But AI agents fail silently, leaving engineers with almost no visibility into how their agents are actually performing.\n\n\n\nThe current status quo is sifting through millions of logs and trying to debug flaky evals that just aren't matching real world results. Evals are like unit tests, they confirm your model got specific test cases right. But in the real world agents call thousands of tools, run for hours, and encounter millions of unpredictable actions.\n\n\n\nThat’s where Raindrop comes in. It learns the unique shape of each AI agent’s issues. Starting from presets like Laziness, Forgetting, or Task Failure, to automatically tuning itself to each agent and discovering unknown unknowns.\n\n\n\nWith one click of a button, AI engineers start tracking issues or topics across 100% of their production data. They can see frequency over time, how many users are affected, relevant properties and more.\n\n\n\nIn order to process hundreds of millions of events, we gradually train small, custom models, private to each company, that learn to uniquely understand how their product is used.\n\n\n\nAs part of the early team, you’ll play a fundamental role in shaping the company - from making strategy and product decisions, to helping scale the team, to shaping the future of AI agents.\n\n\n\n\nOUR INVESTORS\n\nWe've raised $50M total https://www.raindrop.ai/blog/series-a/, led by CRV, with backing from Lightspeed, Figma Ventures, Vercel Ventures, and the founders of Replit (Amjad Masad, Michele Catasta), Cognition (Walden Yan), Framer (Koen Bok, Jorn van Dijk), Speak (Andrew Hsu), and Notion (Akshay Kothari).\n\n\n\n\nABOUT THE ROLE:\n\nWe’re looking for a founding Research Engineer to study how AI agents behave in production. You’ll join an early team, set the research agenda, and publish what we learn.\n\n\n\n\nYOUR FOCUS:\n\n - Agent behavior: Discover how agents fail and respond to different conditions in the real world, and what that means for monitoring and safety.\n\n - Simulations: Advance how we simulate agents and the situations they face before they reach users.\n\n - Detection: Develop new methods for finding issues no one has defined yet.\n\n - Open questions: High-upside bets on questions about agents we haven’t thought to ask yet.\n\n\n\n\nYOUR RESPONSIBILITIES:\n\n - Set Raindrop’s research agenda and run the experiments behind it.\n\n - Design evaluations and metrics for problems where the ground truth is unclear.\n\n - Publish findings as papers, blog posts, and talks.\n\n - Prototype new methods, and bring the ones that work into the product when it makes sense.\n\n - Help define what research looks like at Raindrop as the team and product grows.\n\n\n\n\nIDEAL CANDIDATE:\n\n - You make complex ideas clear through strong written and communication skills.\n\n - Care about sharing your research through publications, open-source work, or public write-ups.\n\n - Deep expertise in an area such as interpretability, evals, AI safety, anomaly detection, or representation learning.\n\n - Good judgment about which experiments are worth running and when a result is real.\n\n - You ship experiments and build prototypes \n\n - Use and build AI agents and tools",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Raindrop/3d2512f7-bfbf-47c6-8765-cad90cd52e1d/application",
+  "questions": [
+   {
+    "label": "First & Last Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Pronouns",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you have a college degree?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What institution(s) did you graduate from?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What was your major/minor?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently enrolled in full-time education program?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require Raindrop to commence or sponsor an immigration case in order to employ you (for example H1-B or other employment based immigration) in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If you do require immigration support, please specify the type of support you will need.",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you worked at a startup or quant firm?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you open to working 5 days a week onsite in San Francisco (North Beach)?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why are you excited about Raindrop/our opportunities?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 11,
+  "fetched_at": "2026-12-29T11:08:37Z"
+ },
+ "output_resume": "builder/older/resumes/raindrop--founding-research-engineer--95068aa9.docx",
+ "output_status": "builder/older/status/raindrop--founding-research-engineer--95068aa9.json",
+ "output_answers": "builder/older/answers/raindrop--founding-research-engineer--95068aa9.json",
+ "output_cover_letter": "builder/older/cover_letters/raindrop--founding-research-engineer--95068aa9.docx",
+ "job_link": "https://jobs.ashbyhq.com/Raindrop/3d2512f7-bfbf-47c6-8765-cad90cd52e1d",
+ "apply_link": "https://jobs.ashbyhq.com/Raindrop/3d2512f7-bfbf-47c6-8765-cad90cd52e1d/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] First & Last Name",
+  "[ANSWER, optional] Pronouns",
+  "[ANSWER, required] Do you have a college degree?",
+  "[ANSWER, optional] What institution(s) did you graduate from?",
+  "[ANSWER, optional] What was your major/minor?",
+  "[ANSWER, required] Are you currently enrolled in full-time education program?",
+  "[ANSWER, required] Will you now or in the future require Raindrop to commence or sponsor an immigration case in order to employ you (for example H1-B or other employment based immigration) in the United States?",
+  "[ANSWER, optional] If you do require immigration support, please specify the type of support you will need.",
+  "[ANSWER, optional] Have you worked at a startup or quant firm?",
+  "[ANSWER, required] Are you open to working 5 days a week onsite in San Francisco (North Beach)?",
+  "[ANSWER, optional] Why are you excited about Raindrop/our opportunities?",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] LinkedIn",
+  "[PROFILE, required] Resume"
+ ]
+}

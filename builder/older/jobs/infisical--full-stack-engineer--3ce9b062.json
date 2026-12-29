@@ -1,0 +1,213 @@
+{
+ "job_id": "infisical--full-stack-engineer--3ce9b062",
+ "date_folder": "older",
+ "key": "ashby:a7c8a660-ae2a-467c-91dd-db34cfce29e7",
+ "company": "Infisical",
+ "title": "Full Stack Engineer",
+ "url": "https://jobs.ashbyhq.com/infisical/a7c8a660-ae2a-467c-91dd-db34cfce29e7",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 78,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, California",
+  "United States",
+  "United Kingdom",
+  "Brazil",
+  "Canada"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "databases",
+  "full stack",
+  "hugging face",
+  "javascript",
+  "node.js",
+  "react",
+  "rest apis",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-11-06T23:44:52Z",
+ "first_seen": "2026-12-29T11:07:05Z",
+ "job_description": "Infisical is the open source security infrastructure platform that engineers use for secrets management, certificates, and privileged access management. We help developers and organizations securely manage billions of secrets every month including application configuration, database credentials, certificates, and more.\n\n\n\nWe’ve raised ~$60M from Y Combinator, Google, and Elad Gil, and our customers include Hugging Face, OpenRouter, LG, and NVIDIA.\n\n\n\nJoin us on a mission to make security easier for all developers — starting with secrets management. We’re looking to hire exceptional talent to join us in building the open source security infrastructure stack for the AI era.\n\n\n\nAbout the role \n\nWe’re looking for an exceptional Full Stack Engineer to help us build, optimize, and expand the foundation of the platform.\n\n \n\nWe’ve kept our hiring standards exceptionally high since we expect engineers to tackle a broad range of challenges on a day-to-day basis. Examples of past engineering initiatives include developing strategies for secret rotation and dynamic secrets, a gateway to provide secure access to private resources, protocols like EST https://infisical.com/docs/documentation/platform/pki/est and KMIP https://infisical.com/docs/documentation/platform/kms/kmip#kmip-integration, integrations for syncing secrets across cloud providers, and entire new product lines such as Infisical PKI and Infisical PAM.\n\n \n\nYou’ll be working closely with our CTO and the rest of the engineering team to:\n\n - Develop and maintain features whilst communicating directly with enterprise customers.\n\n - Expand our newer Infisical PKI https://infisical.com/docs/documentation/platform/pki/overview, Infisical PAM https://infisical.com/docs/documentation/platform/ssh, and Infisical KMS https://infisical.com/docs/documentation/platform/kms/overview product lines.\n\n - Experiment with novel approaches for applying AI to secrets management and more broadly security infrastructure.\n\n \n\nRequirements\n\n - Deep technical mastery of the JavaScript ecosystem, particularly React.js, Node.js, and TypeScript.\n\n - Exceptional attention to detail and eager to learn.\n\n - A bias toward action—able to make decisions with incomplete information, iterate quickly, and take calculated risks.\n\n - Based in the Americas (US or Canada), Brazil, India, UK, or EU. Must work US hours.\n\n \n\nNice to have \n\n - Expertise in Go.\n\n - Has some understanding of devops/developer tools.\n\n - Previous founder or startup experience.\n\n - Previous experience building in open source or developer tools in either a professional or personal setting.\n\n - Excellent written and oral communication skills to interact with customers directly.\n\n \n\nTeam, values & benefits\n\nOur team brings experience from companies like Databricks, AWS, Red Hat, and more. We operate primarily as a remote team, but maintain a strong presence in San Francisco, where we have an office. We also get together in person throughout the year for off-sites, conferences, and team gatherings.\n\n \n\nAt Infisical, we offer competitive compensation, including both salary and equity options. Additional benefits, such as a lunch stipend and a work setup budget, are available with more details to be found on our careers page https://infisical.com/careers.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/infisical/a7c8a660-ae2a-467c-91dd-db34cfce29e7/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub/GitLab (or equivalent) URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "How many years of professional software engineering experience do you have?",
+    "required": true,
+    "type": "Number",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you live and work in the Americas?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How would you describe your primary expertise as an engineer?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Backend Engineer",
+     "Frontend Engineer",
+     "Full Stack Engineer",
+     "DevOps / Infrastructure Engineer",
+     "Security Engineer",
+     "Site Reliability Engineer (SRE)",
+     "Machine Learning / AI Engineer",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Select all the programming languages, frameworks, and technologies that you are proficient in.",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "JavaScript",
+     "TypeScript",
+     "Go",
+     "Python",
+     "Rust",
+     "C++",
+     "Java",
+     "Ruby",
+     "React",
+     "Next.js",
+     "Vue.js",
+     "Angular",
+     "PostgreSQL",
+     "MySQL",
+     "MongoDB",
+     "Redis",
+     "Kubernetes",
+     "Docker",
+     "Terraform",
+     "AWS",
+     "GCP",
+     "Azure"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Which of the following factors are most important to you? (Select 3)",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Working on challenging technical problems",
+     "Fast-paced, high-growth startup environment",
+     "Opportunities for ownership and autonomy",
+     "Work-life balance",
+     "Strong engineering culture and mentorship",
+     "Competitive compensation and benefits",
+     "Building a product that developers love"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you discover Infisical?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "GitHub",
+     "Social platforms (Hacker News, Reddit, X, etc.)",
+     "Through a company or teammate",
+     "Job post or careers page",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Please add up to three bullets showing exceptional ability",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Record a quick 1-2 minute Loom video telling us why you’re excited about Infisical and what makes you a great fit. Totally optional, but we’d love to put a face to the application.",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 8,
+  "fetched_at": "2026-12-29T11:08:33Z"
+ },
+ "output_resume": "builder/older/resumes/infisical--full-stack-engineer--3ce9b062.docx",
+ "output_status": "builder/older/status/infisical--full-stack-engineer--3ce9b062.json",
+ "output_answers": "builder/older/answers/infisical--full-stack-engineer--3ce9b062.json",
+ "output_cover_letter": "builder/older/cover_letters/infisical--full-stack-engineer--3ce9b062.docx",
+ "job_link": "https://jobs.ashbyhq.com/infisical/a7c8a660-ae2a-467c-91dd-db34cfce29e7",
+ "apply_link": "https://jobs.ashbyhq.com/infisical/a7c8a660-ae2a-467c-91dd-db34cfce29e7/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] How many years of professional software engineering experience do you have?",
+  "[ANSWER, required] Do you live and work in the Americas?",
+  "[ANSWER, required] How would you describe your primary expertise as an engineer?  (options: Backend Engineer | Frontend Engineer | Full Stack Engineer | DevOps / Infrastructure Engineer | Security Engineer | Site Reliability Engineer (SRE) | Machine Learning / AI Engineer | Other)",
+  "[ANSWER, required] Select all the programming languages, frameworks, and technologies that you are proficient in.  (options: JavaScript | TypeScript | Go | Python | Rust | C++ | Java | Ruby | React | Next.js | Vue.js | Angular | PostgreSQL | MySQL | MongoDB | Redis | Kubernetes | Docker | Terraform | AWS | GCP | Azure)",
+  "[ANSWER, required] Which of the following factors are most important to you? (Select 3)  (options: Working on challenging technical problems | Fast-paced, high-growth startup environment | Opportunities for ownership and autonomy | Work-life balance | Strong engineering culture and mentorship | Competitive compensation and benefits | Building a product that developers love)",
+  "[ANSWER, required] How did you discover Infisical?  (options: GitHub | Social platforms (Hacker News, Reddit, X, etc.) | Through a company or teammate | Job post or careers page | Other)",
+  "[ANSWER, required] Please add up to three bullets showing exceptional ability",
+  "[ANSWER, optional] Record a quick 1-2 minute Loom video telling us why you’re excited about Infisical and what makes you a great fit. Totally optional, but we’d love to put a face to the application.",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Resume",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] GitHub/GitLab (or equivalent) URL"
+ ]
+}

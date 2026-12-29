@@ -1,0 +1,167 @@
+{
+ "job_id": "sf-tensor--member-of-technical-staff-post-training-applied-re--0c01b239",
+ "date_folder": "older",
+ "key": "ashby:9232c990-4435-45f9-8002-721f52aab5be",
+ "company": "SF Tensor",
+ "title": "Member of Technical Staff, Post-Training & Applied Research",
+ "url": "https://jobs.ashbyhq.com/sf-tensor/9232c990-4435-45f9-8002-721f52aab5be",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 85,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "compilers",
+  "data pipelines",
+  "debugging",
+  "distributed training",
+  "evaluation",
+  "gpu",
+  "inference optimization",
+  "jax",
+  "optimization",
+  "pytorch",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$275K – $315K • Offers Equity",
+ "posted_at": "2026-08-29T20:38:58Z",
+ "first_seen": "2026-12-29T11:07:05Z",
+ "job_description": "AT SF TENSOR, WE'RE BUILDING THE FUTURE OF HIGH-PERFORMANCE COMPUTE\n\nWe firmly believe that the future of AI depends on the unglamorous: rethinking and rebuilding the stack, all the way down. From the hardware underneath it to the compiler targeting it and the cloud running it. Right now those three things fight each other and that friction shows up as a tax on every researcher trying to build something ambitious. We're here to axe that tax and make compute faster, cheaper and more available. When we succeed, compute will be portable enough that \"which cloud, which chip\" stop being something you worry about.\n\nTo achieve this, we are building our Kernel Optimizer, which takes code and finds its fastest possible form for whatever vendor and cluster topology you point it at, automatically, as well as the Model Foundry which manages the runs, makes research easier and moves workloads across clouds and chips as prices and availability ship, instead of leaving you locked into whatever vendor you signed with first.\n\nWe're backed by Susa Ventures, Y Combinator, along with some great funds and angels including Max Mullen and Paul Graham, as well as founders and executives at Neuralink, Notion and AMD. We're looking for researchers, engineers and organizations who agree with the basic premise: you don't get the next leap in AI without a leap in compute first.\n\n\n\n\nABOUT THE ROLE\n\nWe build the fastest GPU compiler in the world. Most compilers have to preserve correctness at every transform, constraining how far they can search, while we prove correctness at the end instead, allowing us to search a far wider space, with agents, with RL, with anything that works and still guarantee the result. It's why we hold #1 on NVIDIA's own kernel benchmark across hundreds of production kernels.\n\nSpeed at the kernel layer is only worth what we do with it though and our enterprise offering promises we'll turn a customer's dataset into a specialist model in days. To do that we run SFT, RL, DPO, design evals and distillation down to smaller and edge-deployable models. We're hiring a Member of Technical Staff to own the modeling side of that end to end.\n\nThe infrastructure you'll be working on top of is unusually strong, which is the only reason we're able to train models so fast. Every experiment goes through Model Foundry, which let's you run experiments on the best hardware, look at overviews or dive deep into any detail all in a versioned and reproducible manner, making it trivial to reuse and modify recipes. Underneath that is the most powerful engine you could ask for, which has been used to post-train multi-100B language parameter models on TPU, post-train robotics models on Trainium and pre-train AlphaFold v3 on AMD.\n\n\n\n\nWHAT YOU'LL DO\n\n - You'll own the post-training pipeline end-to-end: data curation, SFT, preference optimization, RL, evals, distillation and finally deployment\n\n - You'll design reward functions and RL looks along customer domain experts, who know the task inside-out but not our training stack\n\n - You'll build an eval harness trustworthy enough to make a ship/no-ship call within a short window, especially where the target is subjective taste rather than a scored benchmark\n\n - You'll structure and generate datasets, including synthetic data pipelines, from whatever the customer actually has\n\n - You'll distill specialist models down into smaller models\n\n - You'll drive the time-to-model, which means finding what's actually on the critical path and removing it, run after run\n\n - You'll embed with customers as a forward-deployed researcher, then hand the pipeline over cleanly when their team is ready to take over\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\n - Someone who's shipped post-trained models into production and can talk honestly about the tradeoffs\n\n - Someone with hands-on depth across SFT and RL (DPO, GRPO, PPO or similar)\n\n - Someone who can judge evaluation honestly: what to measure, what a result means and when a number is lying to you\n\n - Someone who's comfortable owning data: curation, filtering, labeling workflows and synthetic generation\n\n - Someone proficient in PyTorch or JAX\n\n - Someone willing to sit with customers' domain experts to turn their intuition into a reward function\n\n\n\n\nNICE TO HAVE\n\n - Someone who's worked on RL infrastructure at scale: rollout engines, distributed training or throughput debugging\n\n - Someone with experience in distillation, quantization and speculative decoding\n\n - Someone who's post-trained for agents and tool use\n\n - Someone who's been forward-deployed or has customer-facing engineering experience\n\n\n\n\nWHY JOIN US\n\nMost post-training people spend most of their time fighting infrastructure that they don't control and your ideas are never the bottleneck, the ability to execute them is. We invest heavily into integrating AI tooling into our infrastructure and model foundry to speed up the research process and get you from idea → result as fast as possible. Beyond that, the people who wrote the rollout engine, the inference engine and the kernels under both are the same people you eat lunch with, so if your run is slow, a fix is a conversation and not a ticket.\n\nWe're a small team operating at frontier scale. We pre-trained foundation models on 4,000 AMD GPUs as a team of three, designed and brought up GB300 NVL72 clusters and designed a TOP500 supercomputer.\n\nWe believe that hard problems get solved in person and most of our work happens at our office in San Francisco. We offer relocation assistance and, where possible, we'd like you here as often as possible.\n\nThe base salary range for this full-time position is $275,000-$315,000, plus meaningful equity and benefits.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/sf-tensor/9232c990-4435-45f9-8002-721f52aab5be/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Google Scholar",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Twitter/X",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Describe the most exceptional thing you've ever built? What difficulties did you face?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Describe the most challenging thing you've ever done. What difficulties did you face?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your career goals?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What else would you like us to know about you?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now, or in the future, require sponsorship for employment visa status to legally work in the US?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-29T11:08:46Z"
+ },
+ "output_resume": "builder/older/resumes/sf-tensor--member-of-technical-staff-post-training-applied-re--0c01b239.docx",
+ "output_status": "builder/older/status/sf-tensor--member-of-technical-staff-post-training-applied-re--0c01b239.json",
+ "output_answers": "builder/older/answers/sf-tensor--member-of-technical-staff-post-training-applied-re--0c01b239.json",
+ "output_cover_letter": "builder/older/cover_letters/sf-tensor--member-of-technical-staff-post-training-applied-re--0c01b239.docx",
+ "job_link": "https://jobs.ashbyhq.com/sf-tensor/9232c990-4435-45f9-8002-721f52aab5be",
+ "apply_link": "https://jobs.ashbyhq.com/sf-tensor/9232c990-4435-45f9-8002-721f52aab5be/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Google Scholar",
+  "[ANSWER, required] Describe the most exceptional thing you've ever built? What difficulties did you face?",
+  "[ANSWER, required] Describe the most challenging thing you've ever done. What difficulties did you face?",
+  "[ANSWER, required] What are your career goals?",
+  "[ANSWER, optional] What else would you like us to know about you?",
+  "[ANSWER, required] Will you now, or in the future, require sponsorship for employment visa status to legally work in the US?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone Number",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] GitHub",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Twitter/X"
+ ]
+}

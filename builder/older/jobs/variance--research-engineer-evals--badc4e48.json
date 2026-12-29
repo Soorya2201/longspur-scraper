@@ -1,0 +1,112 @@
+{
+ "job_id": "variance--research-engineer-evals--badc4e48",
+ "date_folder": "older",
+ "key": "ashby:66dfd37e-6df5-4f89-8454-b3005bd6e1aa",
+ "company": "Variance",
+ "title": "Research Engineer, Evals",
+ "url": "https://jobs.ashbyhq.com/variance/66dfd37e-6df5-4f89-8454-b3005bd6e1aa",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "agents",
+  "evaluation",
+  "llm",
+  "machine learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$180K – $300K • Offers Equity",
+ "posted_at": "2026-03-31T00:42:45Z",
+ "first_seen": "2026-12-29T11:07:05Z",
+ "job_description": "ROLE\n\nAt Variance, we are teaching machines to make the hardest judgment calls at scale. That means building AI agents for the high-stakes gray area of risk investigations, fraud, and identity reviews.\n\nWe’re a small, talent-dense team in San Francisco working on a problem at the edge of what AI systems can reliably do: making good decisions in messy, adversarial, real-world environments. We focus on building, high-consequence systems problems where the edge cases matter most.\n\nWe’re looking for a Research Engineer to help define how we measure and improve model quality. You’ll build the benchmarks, datasets, tooling, and evaluation loops that tell us whether our systems are actually getting better on the tasks that matter. This role sits at the center of research, product, and engineering. It is about creating rigorous, domain-specific evaluations that reflect real customer workflows, expose meaningful failure modes, and drive the next generation of model and agent improvements.\n\n\n\n\nYOU’RE A FIT IF YOU:\n\n - Care deeply about craftsmanship and have strong opinions about model quality, measurement, and experimental rigor\n\n - Want to work on core model and agent behavior, not just surface-level product metrics\n\n - Are excited by the challenge of defining what “good” looks like in messy, high-stakes environments\n\n - Think in tight loops: hypothesis, benchmark design, evaluation, failure analysis, iteration\n\n - Have strong engineering fundamentals and like building robust systems around ambiguous research problems\n\n - Thrive in environments where success criteria are initially underspecified and need to be sharpened through work\n\n - Are willing to do the work in the trenches: reviewing outputs, grading edge cases, curating datasets, and refining tasks until the evaluation actually measures what matters\n\n - Care deeply about building systems that protect people from fraud, scams, and abuse\n\n\nWHAT YOU’LL DO\n\n - Build proprietary benchmarks and datasets to evaluate models and model systems on fraud, identity, and risk workflows\n\n - Design and run offline and online evals that measure model performance on real customer tasks, not just abstract benchmarks\n\n - Define quality metrics for judgment systems, including precision, calibration, consistency, abstention, and failure handling\n\n - Study where models and agents break, and turn those failures into better evals, better datasets, and better training loops\n\n - Build reusable evaluation tools and quality building blocks that can be used across different product surfaces and workflows\n\n - Partner closely with research, engineering, product, and design to improve system quality through rigorous experimentation\n\n - Help create a strong culture of scientific experimentation, clear measurement, and continuous iteration\n\n - Push the boundary of how AI systems are evaluated in regulated, adversarial, and high-consequence environments\n\n\nWHAT SUCCESS LOOKS LIKE\n\n - We have a clear, trusted view of how our systems perform across the workflows that matter most\n\n - Our evals predict real-world quality better than generic benchmarks\n\n - We identify meaningful failure modes earlier and improve system behavior faster\n\n - We develop differentiated datasets, benchmarks, and quality loops that compound over time\n\n - Research and engineering teams use your work to make better decisions about what to train, ship, and improve next\n\n - Variance becomes known for rigorous, domain-specific evaluation of judgment systems\n\n\nPREFERRED BACKGROUND\n\n - Experience training, evaluating, or improving modern ML systems\n\n - Strong programming skills and comfort working in research-heavy codebases\n\n - Experience building benchmarks, datasets, evaluation pipelines, or quality systems\n\n - Familiarity with LLMs, agent systems, retrieval, post-training, or adjacent areas\n\n - Ability to design clean experiments and draw reliable conclusions from noisy results\n\n - Strong engineering judgment and a bias toward building\n\n - Interest in fraud, risk, trust and safety, compliance, or other regulated and adversarial domains\n\n\nOUR CULTURE\n\nWe believe in ownership, urgency, and craft. We enjoy spirited debate, wild ideas, and building things we’re proud of. We’re fully in-person in San Francisco.\n\n\nWHAT WE OFFER\n\n - Competitive salary and meaningful equity\n\n - Platinum-level medical, dental, and vision insurance\n\n - Unlimited PTO, sick leave, and parental leave\n\n - Up to $100 per month in reimbursement for personal health and wellness expenses\n\n - 401(k) plan\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/variance/66dfd37e-6df5-4f89-8454-b3005bd6e1aa/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn or GitHub URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "In a few words, let us know why you'd love to work at Variance",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Current Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Need relocation?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-29T11:08:45Z"
+ },
+ "output_resume": "builder/older/resumes/variance--research-engineer-evals--badc4e48.docx",
+ "output_status": "builder/older/status/variance--research-engineer-evals--badc4e48.json",
+ "output_answers": "builder/older/answers/variance--research-engineer-evals--badc4e48.json",
+ "output_cover_letter": "builder/older/cover_letters/variance--research-engineer-evals--badc4e48.docx",
+ "job_link": "https://jobs.ashbyhq.com/variance/66dfd37e-6df5-4f89-8454-b3005bd6e1aa",
+ "apply_link": "https://jobs.ashbyhq.com/variance/66dfd37e-6df5-4f89-8454-b3005bd6e1aa/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] In a few words, let us know why you'd love to work at Variance",
+  "[ANSWER, required] Need relocation?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn or GitHub URL",
+  "[PROFILE, required] Current Location"
+ ]
+}

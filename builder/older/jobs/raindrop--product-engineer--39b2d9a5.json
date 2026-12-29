@@ -1,0 +1,120 @@
+{
+ "job_id": "raindrop--product-engineer--39b2d9a5",
+ "date_folder": "older",
+ "key": "ashby:0340f0ad-9d4e-45de-9d8f-d362a789ac10",
+ "company": "Raindrop",
+ "title": "Product Engineer",
+ "url": "https://jobs.ashbyhq.com/Raindrop/0340f0ad-9d4e-45de-9d8f-d362a789ac10",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "debugging",
+  "evaluation",
+  "llm",
+  "testing"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-13T20:32:43Z",
+ "first_seen": "2026-12-29T11:07:05Z",
+ "job_description": "ABOUT RAINDROP\n\nRaindrop http://raindrop.ai/ is the monitoring platform for AI agents. Engineering teams at Fortune 100s and the fastest-growing AI companies (Vercel, Speak, Clay) use it to catch silent failures in production. When an agent misbehaves, Raindrop alerts the team, links to the trace, and surfaces the root cause so they can fix it fast. With Raindrop 2.0 (Self-Healing Agents) https://www.raindrop.ai/blog/introducing-raindrop-2/, the loop closes itself: your coding agent fixes it, and the fix becomes an eval to prevent regressions.\n\n\n\n\nWHY IT MATTERS\n\nAI agents fail constantly in ways both hilarious and terrifying. Regular software throws exceptions. But AI agents fail silently, leaving engineers with almost no visibility into how their agents are actually performing.\n\n\n\nThe current status quo is sifting through millions of logs and trying to debug flaky evals that just aren't matching real world results. Evals are like unit tests, they confirm your model got specific test cases right. But in the real world agents call thousands of tools, run for hours, and encounter millions of unpredictable actions.\n\n\n\nThat’s where Raindrop comes in. It learns the unique shape of each AI agent’s issues. Starting from presets like Laziness, Forgetting, or Task Failure, to automatically tuning itself to each agent and discovering unknown unknowns.\n\n\n\nWith one click of a button, AI engineers start tracking issues or topics across 100% of their production data. They can see frequency over time, how many users are affected, relevant properties and more.\n\n\n\nIn order to process hundreds of millions of events, we gradually train small, custom models, private to each company, that learn to uniquely understand how their product is used.\n\n\n\nAs part of the early team, you’ll play a fundamental role in shaping the company - from making strategy and product decisions, to helping scale the team, to shaping the future of AI agents.\n\n\n\n\nOUR INVESTORS\n\nWe've raised $50M total https://www.raindrop.ai/blog/series-a/, led by CRV, with backing from Lightspeed, Figma Ventures, Vercel Ventures, and the founders of Replit (Amjad Masad, Michele Catasta), Cognition (Walden Yan), Framer (Koen Bok, Jorn van Dijk), Speak (Andrew Hsu), and Notion (Akshay Kothari).\n\n\n\n\nYOUR FOCUS\n\n - Own the core product: Create a cohesive experience for both AI engineers and agents to find, triage, and fix issues\n\n - Simulations: Build novel tools that help prevent agent failures in the first place\n\n - Improve anomaly detection systems: Improve production monitoring systems that find agent failures in real-time\n\n\nYOUR RESPONSIBILTIES\n\n - Take ambiguous problems from start to finish. You make product decisions without waiting to be told.\n\n - Own the whole system, from the interface to the data underneath. Ship what customers need.\n\n - Form a point of view, get the team behind it, and change course when you're wrong.\n\n - Work directly with customers to understand how they debug their agents and what they need.\n\n - Explain your thinking clearly, in writing and out loud, and say so when you're unsure.\n\n\nIDEAL CANDIATE\n\n - You make problems disappear. Hand you something ambiguous and you come back with it solved.\n\n - Conviction: you have opinions, you can make the case to build them and rally the team around you.\n\n - Strong product sense: you can work out the actual problem at hand, then solve it.\n\n - You've thought about this problem before, and maybe tried building observability or eval tools yourself.\n\n - You follow how LLMs and agents are evolving. You use and build AI agents and tools\n\n - Must be in person in San Francisco (or willing to move)",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Raindrop/0340f0ad-9d4e-45de-9d8f-d362a789ac10/application",
+  "questions": [
+   {
+    "label": "Full Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require VISA sponsorship to work in the US?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why are you excited about Raindrop?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-29T11:08:41Z"
+ },
+ "output_resume": "builder/older/resumes/raindrop--product-engineer--39b2d9a5.docx",
+ "output_status": "builder/older/status/raindrop--product-engineer--39b2d9a5.json",
+ "output_answers": "builder/older/answers/raindrop--product-engineer--39b2d9a5.json",
+ "output_cover_letter": "builder/older/cover_letters/raindrop--product-engineer--39b2d9a5.docx",
+ "job_link": "https://jobs.ashbyhq.com/Raindrop/0340f0ad-9d4e-45de-9d8f-d362a789ac10",
+ "apply_link": "https://jobs.ashbyhq.com/Raindrop/0340f0ad-9d4e-45de-9d8f-d362a789ac10/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Will you now or in the future require VISA sponsorship to work in the US?",
+  "[ANSWER, optional] Why are you excited about Raindrop?",
+  "[PROFILE, required] Full Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Linkedin"
+ ]
+}

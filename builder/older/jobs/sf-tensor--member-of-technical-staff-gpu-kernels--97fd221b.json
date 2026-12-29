@@ -1,0 +1,167 @@
+{
+ "job_id": "sf-tensor--member-of-technical-staff-gpu-kernels--97fd221b",
+ "date_folder": "older",
+ "key": "ashby:2238bd4b-3fa6-44b7-bdac-e1e04ae2fc78",
+ "company": "SF Tensor",
+ "title": "Member of Technical Staff, GPU Kernels",
+ "url": "https://jobs.ashbyhq.com/sf-tensor/2238bd4b-3fa6-44b7-bdac-e1e04ae2fc78",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "c++",
+  "compilers",
+  "cuda",
+  "debugging",
+  "evaluation",
+  "git",
+  "gpu",
+  "machine learning",
+  "optimization",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$285K – $315K • Offers Equity",
+ "posted_at": "2026-08-29T20:35:50Z",
+ "first_seen": "2026-12-29T11:07:05Z",
+ "job_description": "AT SF TENSOR, WE'RE BUILDING THE FUTURE OF HIGH-PERFORMANCE COMPUTE\n\nWe firmly believe that the future of AI depends on the unglamorous: rethinking and rebuilding the stack, all the way down. From the hardware underneath it to the compiler targeting it and the cloud running it. Right now those three things fight each other and that friction shows up as a tax on every researcher trying to build something ambitious. We're here to axe that tax and make compute faster, cheaper and more available. When we succeed, compute will be portable enough that \"which cloud, which chip\" stop being something you worry about.\n\nTo achieve this, we are building our Kernel Optimizer, which takes code and finds its fastest possible form for whatever vendor and cluster topology you point it at, automatically, as well as the Model Foundry which manages the runs, makes research easier and moves workloads across clouds and chips as prices and availability ship, instead of leaving you locked into whatever vendor you signed with first.\n\nWe're backed by Susa Ventures, Y Combinator, along with some great funds and angels including Max Mullen and Paul Graham, as well as founders and executives at Neuralink, Notion and AMD. We're looking for researchers, engineers and organizations who agree with the basic premise: you don't get the next leap in AI without a leap in compute first.\n\n\n\n\nABOUT THE ROLE\n\nWe build the fastest GPU compiler in the world. Most compilers have to preserve correctness at every transform, constraining how far they can search, while we prove correctness at the end instead, allowing us to search a far wider space, with agents, with RL, with anything that works and still guarantee the result. It's why we hold #1 on NVIDIA's own kernel benchmark across hundreds of production kernels.\n\nWe're hiring a Member of Technical Staff for GPU Kernel Engineering to establish and push the envelope on what the hardware can actually do before any search ever runs. To this extent, you'll write and hand-optimize kernels that execute during pre-training, post-training and inference, across NVIDIA, AMD, TPU and Trainium. You'll then take those learnings and convert them into structures the compiler can search: instruction sequences, scheduling strategies, cost signals, to ensure that the ceiling you worked for by hand can become the floor for the search finding kernels everywhere else.\n\nYou'll have access to better tooling than anywhere else because we own the stack all the way down to the ISA, allowing us to create kernels that others can't even express. For example, our custom LLVM backend emits cubins directly, without a PTX handoff or ptxas doing our scheduling, letting us write kernels that have no expression in CUDA at all. Our team understands the hardware better than anyone else, to this extent we've built a bit-exact software model of Blackwell's tcgen05 https://github.com/sf-tensor/tcgen05.\n\nYou'll be writing kernels that ship immediately on runs such as pre-training AlphaFold v3 at 3.4× the throughput, post-training robotics models on Trainium or running our custom RL rollout engine on TPU at multi-100B parameter scale.\n\n\n\n\nWHAT YOU'LL DO\n\n - You'll write and hand-optimize kernels for real workloads to find the ceiling before the search goes looking for it\n\n - You'll profile at the microarchitectural level: SM and CU utilization, warp stalls, memory bank conflicts, register pressure, instruction throughput, occupancy tradeoffs\n\n - You'll debug down to the clock behavior, thermal throttling and driver paths where the docs are often missing or just wrong\n\n - You'll turn hard-won knowledge into a machine-searchable structure the compiler can explore on it's own\n\n - You'll work below PTX at the ISA-level, reasoning about SASS and cubins to emit schedules PTX has no way to express\n\n - You'll build the performance models, microbenchmarks and tooling that lets us predict kernel behavior\n\n - You'll work alongside the formal correctness team, so that aggressive, unintuitive kernels ship with a formal proof attached\n\nExpect roughly two-thirds of your time on kernels and one-third on turning what you learned into the compiler search space.\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\n - Someone with a track record of hand-writing kernels that match or beat vendor libraries\n\n - Someone comfortable reading PTX, SASS, GCN/CDNA ISA or equivalent machine-level assembly\n\n - Someone fluent with low-level profiling tools: Nsight Compute, Nsight Systems, rocprof, omniperf or their equivalent\n\n - Someone with solid systems programming skills in C++ and CUDA or ROCm/HIP with a working understanding of how high-level ML operations map onto the hardware, including where the framework layers get in the way\n\n\n\n\nNICE TO HAVE\n\n - Someone who's worked on compiler backends (MLIR, LLVM, codegen, instruction selection, scheduling)\n\n - Someone who's done research in the areas of superoptimization, program synthesis, formal verification or search-based compilation\n\n - Someone who's worked with silicon beyond NVIDIA (AMD MI-series, TPU, Trainium) or mobile edge GPUs (Metal, Mali, Aderno)\n\n - Someone who's worked on distributed AI training at depth\n\n - Someone with experience in high-speed interconnects (NVLink, NVSwitch, InfiniBand, RoCE)\n\n - Someone with an HPC background: large-scale scientific computing, MPI, supercomputing\n\n - Someone who's worked in driver development or has a background in EE, computer architecture or hardware design\n\n\n\n\nWHY JOIN US\n\nThis role is for someone who wants to know why things are fast or slow on the actual silicon and is tired of watching that knowledge die undocumented in their own head the moment they move on to the next thing. The compiler takes what you found and runs the same search across every workload we touch, on every vendor's hardware, meaning every optimization compounds across thousands of kernels going forward.\n\nWe're a small team operating at frontier scale. We pre-trained foundation models on 4,000 AMD GPUs as a team of three, designed and brought up GB300 NVL72 clusters and designed a TOP500 supercomputer.\n\nWe believe that hard problems get solved in person and most of our work happens at our office in San Francisco. We offer relocation assistance and, where possible, we'd like you here as often as possible.\n\nThe base salary range for this full-time position is $285,000-$315,000, plus meaningful equity and benefits.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/sf-tensor/2238bd4b-3fa6-44b7-bdac-e1e04ae2fc78/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Google Scholar",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Twitter/X",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Describe the most exceptional thing you've ever built? What difficulties did you face?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Describe the most challenging thing you've ever done. What difficulties did you face?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your career goals?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What else would you like us to know about you?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now, or in the future, require sponsorship for employment visa status to legally work in the US?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-29T11:08:39Z"
+ },
+ "output_resume": "builder/older/resumes/sf-tensor--member-of-technical-staff-gpu-kernels--97fd221b.docx",
+ "output_status": "builder/older/status/sf-tensor--member-of-technical-staff-gpu-kernels--97fd221b.json",
+ "output_answers": "builder/older/answers/sf-tensor--member-of-technical-staff-gpu-kernels--97fd221b.json",
+ "output_cover_letter": "builder/older/cover_letters/sf-tensor--member-of-technical-staff-gpu-kernels--97fd221b.docx",
+ "job_link": "https://jobs.ashbyhq.com/sf-tensor/2238bd4b-3fa6-44b7-bdac-e1e04ae2fc78",
+ "apply_link": "https://jobs.ashbyhq.com/sf-tensor/2238bd4b-3fa6-44b7-bdac-e1e04ae2fc78/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Google Scholar",
+  "[ANSWER, required] Describe the most exceptional thing you've ever built? What difficulties did you face?",
+  "[ANSWER, required] Describe the most challenging thing you've ever done. What difficulties did you face?",
+  "[ANSWER, required] What are your career goals?",
+  "[ANSWER, optional] What else would you like us to know about you?",
+  "[ANSWER, required] Will you now, or in the future, require sponsorship for employment visa status to legally work in the US?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone Number",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] GitHub",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Twitter/X"
+ ]
+}

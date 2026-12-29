@@ -1,0 +1,167 @@
+{
+ "job_id": "sf-tensor--member-of-technical-staff-sandbox-infrastructure--2a561012",
+ "date_folder": "older",
+ "key": "ashby:7768fa39-742a-41dc-b329-edf75cdcd168",
+ "company": "SF Tensor",
+ "title": "Member of Technical Staff, Sandbox Infrastructure",
+ "url": "https://jobs.ashbyhq.com/sf-tensor/7768fa39-742a-41dc-b329-edf75cdcd168",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "c",
+  "c++",
+  "compilers",
+  "distributed systems",
+  "docker",
+  "evaluation",
+  "gpu",
+  "linux",
+  "node.js",
+  "rust",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$275K – $315K • Offers Equity",
+ "posted_at": "2026-08-29T20:33:24Z",
+ "first_seen": "2026-12-29T11:07:05Z",
+ "job_description": "AT SF TENSOR, WE'RE BUILDING THE FUTURE OF HIGH-PERFORMANCE COMPUTE\n\nWe firmly believe that the future of AI depends on the unglamorous: rethinking and rebuilding the stack, all the way down. From the hardware underneath it to the compiler targeting it and the cloud running it. Right now those three things fight each other and that friction shows up as a tax on every researcher trying to build something ambitious. We're here to axe that tax and make compute faster, cheaper and more available. When we succeed, compute will be portable enough that \"which cloud, which chip\" stop being something you worry about.\n\nTo achieve this, we are building our Kernel Optimizer, which takes code and finds its fastest possible form for whatever vendor and cluster topology you point it at, automatically, as well as the Model Foundry which manages the runs, makes research easier and moves workloads across clouds and chips as prices and availability ship, instead of leaving you locked into whatever vendor you signed with first.\n\nWe're backed by Susa Ventures, Y Combinator, along with some great funds and angels including Max Mullen and Paul Graham, as well as founders and executives at Neuralink, Notion and AMD. We're looking for researchers, engineers and organizations who agree with the basic premise: you don't get the next leap in AI without a leap in compute first.\n\n\n\n\nABOUT THE ROLE\n\nWe build the fastest GPU compiler in the world. Most compilers have to preserve correctness at every transform, constraining how far they can search, while we prove correctness at the end instead, allowing us to search a far wider space, with agents, with RL, with anything that works and still guarantee the result. It's why we hold #1 on NVIDIA's own kernel benchmark across hundreds of production kernels.\n\nFor our search to work, we need to run an enormous amount of untrusted, freshly generated kernels on real silicon, quickly and safely, which is why we're hiring a Member of Technical Staff for Sandbox Infrastructure to build the layer that makes it possible: a serverless GPU container service across NVIDIA, AMD, TPU and Trainium, at a scale and fidelity nobody sells off the shelf. It needs to run three things: (1) our compiler measures every candidate program inside it, so a noisy or unfair sandbox directly corrupts the reward signal the search learns from, (2) our own post-training runs inside it (e.g., when we RL a model on AMD kernel engineering, every rollout is in a sandbox) and (3) customer workloads that require isolation, such as their RL rollouts, run on it too.\n\nWe already do this on NVIDIA and AMD, including having rolled AMD GPU support in gVisor from scratch https://x.com/BenKoska/status/2086211029713965099. The work now is depth and breadth, adding support for more vendors, higher fidelity instrumentation, faster cold starts and more features. A lot of our sandboxes need to run on spot pools without losing works, they can span multiple GPUs and sometimes multiple nodes, they need to survive failure and preemption as well as live-migration (which our stack does while keeping sockets intact so that instances can relocate mid-flight while still streaming data in or out without a hiccup).\n\n\n\n\nWHAT YOU'LL DO\n\n - You'll extend our sandboxing stack to new vendors and accelerators\n\n - You'll build and maintain GPU virtualization below the runtime, including gVisor work at the driver and ioctl level\n\n - You'll make sandboxes first-class citizens on spot capacity, which means preemption-aware scheduling, checkpointing and rescheduling\n\n - You'll support multi-GPU and multi-node sandboxes, including the interconnect (NVLink, NVSwitch) and RDMA paths (InfiniBand, RoCE) paths those require\n\n - You'll own live migration end-to-end, including our socket-preserving migration\n\n - You'll guarantee measurement and profiling fidelity as well as their isolation\n\n - You'll work directly with the compiler, post-training and kernel teams to ensure their throughput is not capped by sandboxes\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\n - Someone with strong low-level systems engineering background: Linux kernel internals, containers, namespaces, cgroups, syscall interception or hypervisors\n\n - Someone with experience in GPU systems engineering: drivers, runtimes or scheduling on accelerator fleets\n\n - Someone comfortable with distributed systems failure modes: preemption, partial failure, checkpoint/restore and dealing with states you can't afford to loose\n\n - Someone proficient in Go, C/C++ or Rust\n\n - Someone with a strong bias toward building the thing yourself when no vendor supports what you need\n\n\n\n\nNICE TO HAVE\n\n - Someone who's worked directly with gVisor, Firecracker, Kata, QEMU/KVM or similar\n\n - Someone who's worked directly on CRIU, -live migration or connection-preserving failover work\n\n - Someone familiar with NCCL/RCCL, RDMA, InfiniBand or vendor interconnects\n\n - Someone who's run large fleets on spot or other preemptible capacity\n\n - Someone familiar with bare-metal provisioning, hypervisors or fleet management at scale\n\n - Someone with a security background in isolation boundaries and untrusted code execution\n\n\n\n\nWHY JOIN US\n\nMost \"serverless GPU\" products stop at running a container on a GPU. Our's runs arbitrary code across four vendors, on spot capacity, across multiple nodes with migration that keeps live sockets open and timings clean enough to use as an RL reward. It's a hard systems problem and it's directly load-bearing, because the faster and more reliable the sandboxes, the more programs our compiler can search and the faster our models train the same week.\n\nWe're a small team operating at frontier scale. We pre-trained foundation models on 4,000 AMD GPUs as a team of three, designed and brought up GB300 NVL72 clusters and designed a TOP500 supercomputer.\n\nWe believe that hard problems get solved in person and most of our work happens at our office in San Francisco. We offer relocation assistance and, where possible, we'd like you here as often as possible.\n\nThe base salary range for this full-time position is $275,000-$315,000, plus meaningful equity and benefits.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/sf-tensor/7768fa39-742a-41dc-b329-edf75cdcd168/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Google Scholar",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Twitter/X",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Describe the most exceptional thing you've ever built? What difficulties did you face?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Describe the most challenging thing you've ever done. What difficulties did you face?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your career goals?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What else would you like us to know about you?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now, or in the future, require sponsorship for employment visa status to legally work in the US?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-29T11:08:40Z"
+ },
+ "output_resume": "builder/older/resumes/sf-tensor--member-of-technical-staff-sandbox-infrastructure--2a561012.docx",
+ "output_status": "builder/older/status/sf-tensor--member-of-technical-staff-sandbox-infrastructure--2a561012.json",
+ "output_answers": "builder/older/answers/sf-tensor--member-of-technical-staff-sandbox-infrastructure--2a561012.json",
+ "output_cover_letter": "builder/older/cover_letters/sf-tensor--member-of-technical-staff-sandbox-infrastructure--2a561012.docx",
+ "job_link": "https://jobs.ashbyhq.com/sf-tensor/7768fa39-742a-41dc-b329-edf75cdcd168",
+ "apply_link": "https://jobs.ashbyhq.com/sf-tensor/7768fa39-742a-41dc-b329-edf75cdcd168/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Google Scholar",
+  "[ANSWER, required] Describe the most exceptional thing you've ever built? What difficulties did you face?",
+  "[ANSWER, required] Describe the most challenging thing you've ever done. What difficulties did you face?",
+  "[ANSWER, required] What are your career goals?",
+  "[ANSWER, optional] What else would you like us to know about you?",
+  "[ANSWER, required] Will you now, or in the future, require sponsorship for employment visa status to legally work in the US?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone Number",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] GitHub",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Twitter/X"
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "job_id": "luminal--cloud-inference-engineer--235f843f",
+ "date_folder": "older",
+ "key": "ashby:418158ce-9570-43fa-8877-2583c291b3fa",
+ "company": "Luminal",
+ "title": "Cloud Inference Engineer",
+ "url": "https://jobs.ashbyhq.com/luminal/418158ce-9570-43fa-8877-2583c291b3fa",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 74,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "compilers",
+  "cuda",
+  "gpu",
+  "inference optimization",
+  "llm",
+  "optimization",
+  "vllm"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [],
+ "salary": "$150K – $250K • 0.15% – 0.75%",
+ "posted_at": "2026-11-07T02:22:40Z",
+ "first_seen": "2026-12-29T11:07:05Z",
+ "job_description": "QUALIFICATIONS\n\n - CUDA + GPU inference optimization\n\n - vLLM, SGLang, or TensorRT-LLM experience\n\n - KV caching, paged attention, batching, token streaming, etc.\n\n - Distributed compute (with GPUs is a super plus)\n\n - No degree required\n\n\nCOMPANY\n\nLuminal (YC S25) builds an AI compiler and serving stack that makes models 10x faster and production ready with one line.\n\n\nROLE\n\nFounding, on site in downtown SF. Ship low latency, high throughput model serving on Luminal Cloud.\n\nDay to day responsibilities:\n\n - Deploy and tune models with optimizations like KV caching, paged attention, sequence packing, etc.\n\n - Conducting model performance reviews\n\n - Improve scheduler, batcher, autoscaling; profile latency, cost, utilization\n\n - Sometimes write kernels and, yes, occasional tasteful shitposting\n\n\nLOCATION AND COMPENSATION\n\nSan Francisco, CA, US · Full-time · On-site. Annual base salary: $150,000–$250,000 USD. Equity: 0.15%–0.75%. Visa: US citizen/visa only.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/luminal/418158ce-9570-43fa-8877-2583c291b3fa/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-29T11:08:34Z"
+ },
+ "output_resume": "builder/older/resumes/luminal--cloud-inference-engineer--235f843f.docx",
+ "output_status": "builder/older/status/luminal--cloud-inference-engineer--235f843f.json",
+ "output_answers": "builder/older/answers/luminal--cloud-inference-engineer--235f843f.json",
+ "output_cover_letter": "builder/older/cover_letters/luminal--cloud-inference-engineer--235f843f.docx",
+ "job_link": "https://jobs.ashbyhq.com/luminal/418158ce-9570-43fa-8877-2583c291b3fa",
+ "apply_link": "https://jobs.ashbyhq.com/luminal/418158ce-9570-43fa-8877-2583c291b3fa/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

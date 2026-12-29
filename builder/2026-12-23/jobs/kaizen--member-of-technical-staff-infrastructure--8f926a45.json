@@ -1,0 +1,87 @@
+{
+ "job_id": "kaizen--member-of-technical-staff-infrastructure--8f926a45",
+ "date_folder": "2026-12-23",
+ "key": "ashby:caf49ac1-00ba-4f71-9c20-d633d7036681",
+ "company": "Kaizen",
+ "title": "Member of Technical Staff, Infrastructure",
+ "url": "https://jobs.ashbyhq.com/kaizen/caf49ac1-00ba-4f71-9c20-d633d7036681",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 80,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "databases",
+  "distributed systems",
+  "rest apis"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$180K – $300K",
+ "posted_at": "2026-12-23T14:39:13Z",
+ "first_seen": "2026-12-29T11:07:05Z",
+ "job_description": "Kaizen builds the World Engine, a simulation platform for training and evaluating AI agents. It lets researchers study how agents interact and how their decisions play out over time.\n\nYou’ll design the World Engine’s runtime and the abstractions researchers use to build simulations. You’ll decide how to represent increasingly complex interactions while keeping experiments fast and reproducible.\n\n\n\n\nWHAT YOU’LL WORK ON\n\n - Extend the engine’s model of time, shared state, and interactions between agents.\n\n - Design how the runtime orders concurrent events and propagates changes across a simulation.\n\n - Scale execution across machines and reduce the time and compute required per run.\n\n - Give researchers APIs and tools to build environments, inspect their state, and reproduce failures.\n\n\nWHAT WE’RE LOOKING FOR\n\n - You have a strong systems background, whether in simulation, distributed systems, databases, or another field.\n\n - You can define the guarantees a concurrent system needs to provide and test whether it meets them.\n\n - You can trace a performance problem across layers of a system and measure the effect of a design change.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/kaizen/caf49ac1-00ba-4f71-9c20-d633d7036681/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "What design decision had the biggest effect on a system you built, and how did you weigh the tradeoffs?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-29T11:08:33Z"
+ },
+ "output_resume": "builder/2026-12-23/resumes/kaizen--member-of-technical-staff-infrastructure--8f926a45.docx",
+ "output_status": "builder/2026-12-23/status/kaizen--member-of-technical-staff-infrastructure--8f926a45.json",
+ "output_answers": "builder/2026-12-23/answers/kaizen--member-of-technical-staff-infrastructure--8f926a45.json",
+ "output_cover_letter": "builder/2026-12-23/cover_letters/kaizen--member-of-technical-staff-infrastructure--8f926a45.docx",
+ "job_link": "https://jobs.ashbyhq.com/kaizen/caf49ac1-00ba-4f71-9c20-d633d7036681",
+ "apply_link": "https://jobs.ashbyhq.com/kaizen/caf49ac1-00ba-4f71-9c20-d633d7036681/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] What design decision had the biggest effect on a system you built, and how did you weigh the tradeoffs?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Resume"
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "job_id": "spellbrush--hpc-ml-infrastructure-engineer--744ffca8",
+ "date_folder": "older",
+ "key": "ashby:449fdcb3-fb20-4e4c-87d6-f9007ebd404b",
+ "company": "Spellbrush",
+ "title": "HPC/ML Infrastructure Engineer",
+ "url": "https://jobs.ashbyhq.com/spellbrush/449fdcb3-fb20-4e4c-87d6-f9007ebd404b",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco or Tokyo",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "gpu",
+  "kubernetes",
+  "linux",
+  "machine learning",
+  "mlops",
+  "rest apis"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-06-15T04:23:09Z",
+ "first_seen": "2026-12-29T11:07:05Z",
+ "job_description": "[https://app.ashbyhq.com/api/images/user-content/89c1442c-bd9c-46be-a910-20b49b5d9ffc/7832bc0a-28e2-4339-a413-1e13b747c3b5/hpc-admin-wide.png]\n\nWe’re looking for an experienced HPC infrastructure engineer to lead bringup, administration, and operations on is probably the largest anime AI training cluster in the world. You’ll serve as the bridge between our researchers and the bare GPU machines, helping to make sure that SLURM jobs are running, parallel filesystems are serving, network is transmitting, and that the anime models are training.\n\n\nYOU MAY BE A GOOD FIT IF:\n\n\nYOU LOVE ANIME AND THE ANIME AESTHETIC.\n\nThis probably one of the only jobs in the world where you will get to combine your love of anime and large-scale GPU systems.\n\n\nYOU’RE FAMILIAR WITH THE MODERN HPC SOFTWARE LANDSCAPE\n\nOnce upon a time, our team could install SLURM on a few bare metal nodes and get away with it. Now the landscape has become unbelievable complex, with SLURM deploys through Slinky on K8s, provisioning through warewulf/MAAS/ansible, filesystems through WEKA/VAST/Ceph, VPN and access through tailscale, and monitoring via the Grafana/Prometheus stack. We’re looking for someone with relevant experience up and down the stack (and maybe a papercut or two to show for it!)\n\n\nAS WELL AS THE TRADITIONAL SYSADMIN LANDSCAPE\n\nBringing up and managing cluster still requires good old linux sysadmin skills, including wrangling ldap, triaging dmesg, and setting sticky bits on directories for misbehaving users and tools.\n\n\nYOU'RE NOT AFRAID OF PHYSICAL COMPUTERS\n\nWe’re building out edge datacenters and our CEO is still personally racking, stacking, and provisioning HGX-based nodes in our living room. Also his VLAN design sucks and he’s bad at fiber routing. Please send help.\n\n\nAND YOU'RE COMFORTABLE WORKING ON SMALL, FAST-PACED TEAMS.\n\nWe currently have a very tiny research team, and you’ll be directly helping some of the AI researchers in the world train the best anime image model in the world.\n\nWe also believe in the unmatched speed of in-person teams, and prefer on-site collaboration in either our primary research office in Tokyo (downtown Akihabara), or San Francisco (dogpatch!). Bay area is strongly preferred as we have physical hardware in the Bay Area. Visa sponsorships are available.\n\n[https://app.ashbyhq.com/api/images/user-content/89c1442c-bd9c-46be-a910-20b49b5d9ffc/eb80a82c-dff5-4bd2-8709-d45c6b95209f/325f925b-96b5-4b57-a4a6-e47bc4902ad3.png]\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/spellbrush/449fdcb3-fb20-4e4c-87d6-f9007ebd404b/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": false,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Name of best waifu or husbando?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Which office would you prefer working from / relocating to?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "San Francisco, California",
+     "Akihabara, Tokyo",
+     "Neither"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Anything you'd like to let us know?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-29T11:08:46Z"
+ },
+ "output_resume": "builder/older/resumes/spellbrush--hpc-ml-infrastructure-engineer--744ffca8.docx",
+ "output_status": "builder/older/status/spellbrush--hpc-ml-infrastructure-engineer--744ffca8.json",
+ "output_answers": "builder/older/answers/spellbrush--hpc-ml-infrastructure-engineer--744ffca8.json",
+ "output_cover_letter": "builder/older/cover_letters/spellbrush--hpc-ml-infrastructure-engineer--744ffca8.docx",
+ "job_link": "https://jobs.ashbyhq.com/spellbrush/449fdcb3-fb20-4e4c-87d6-f9007ebd404b",
+ "apply_link": "https://jobs.ashbyhq.com/spellbrush/449fdcb3-fb20-4e4c-87d6-f9007ebd404b/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Which office would you prefer working from / relocating to?  (options: San Francisco, California | Akihabara, Tokyo | Neither)",
+  "[ANSWER, optional] Anything you'd like to let us know?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Location",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Name of best waifu or husbando?"
+ ]
+}

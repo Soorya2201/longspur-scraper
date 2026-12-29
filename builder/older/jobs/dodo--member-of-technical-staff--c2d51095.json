@@ -1,0 +1,141 @@
+{
+ "job_id": "dodo--member-of-technical-staff--c2d51095",
+ "date_folder": "older",
+ "key": "ashby:8884461c-3794-4fdb-9442-0e63141173f4",
+ "company": "Dodo",
+ "title": "Member of Technical Staff",
+ "url": "https://jobs.ashbyhq.com/dodo/8884461c-3794-4fdb-9442-0e63141173f4",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 53,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "llm"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-13T03:18:30Z",
+ "first_seen": "2026-12-29T11:07:05Z",
+ "job_description": "Build the AI operating system for healthcare. Work across voice, agents, integrations, data, and product to build systems used by millions of patients and thousands of practices.\n\n\n\n\nWHAT YOU'LL DO\n\nYou'll own large parts of Dodo's product and infrastructure, from the real-time systems powering our AI agents to the products healthcare teams use every day.\n\n - Design and ship core product features end-to-end, from idea to production\n\n - Build and improve the real-time voice and agent infrastructure behind millions of patient interactions\n\n - Make our AI agents faster, more reliable, and capable of handling increasingly complex workflows\n\n - Build integrations with the systems that run healthcare, from scheduling and practice management software to telephony and payments\n\n - Turn messy real-world workflows into simple, reliable product experiences\n\n - Work directly with customers to understand hard problems and ship solutions quickly\n\n - Own large surfaces of the product and codebase with significant autonomy\n\n - Work closely with the founders on product direction, architecture, and technical strategy\n\n  \n\n\nWHO YOU ARE\n\nYou're a product-minded engineer who loves building, moves fast, and cares deeply about the details.\n\n - Strong software engineering fundamentals and comfortable working across the stack\n\n - Exceptional at turning ambiguous problems into simple, working products\n\n - High ownership: you take things from vague idea to production and keep making them better\n\n - Product-minded: you care as much about what we should build and how it feels to use as how it's implemented\n\n - Comfortable learning whatever part of the stack is necessary to solve the problem\n\n - Experience with real-time systems, LLMs, voice, or telephony is a plus, but not required\n\n - Excited to work in person in San Francisco with a small team of exceptional engineers",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/dodo/8884461c-3794-4fdb-9442-0e63141173f4/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you able to work on-site in San Francisco?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Something exceptional you've done",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why Dodo?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are you obsessed with?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Github / Portfolio",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Link to something you built that you're proud of — what was hard about it?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-29T11:08:44Z"
+ },
+ "output_resume": "builder/older/resumes/dodo--member-of-technical-staff--c2d51095.docx",
+ "output_status": "builder/older/status/dodo--member-of-technical-staff--c2d51095.json",
+ "output_answers": "builder/older/answers/dodo--member-of-technical-staff--c2d51095.json",
+ "output_cover_letter": "builder/older/cover_letters/dodo--member-of-technical-staff--c2d51095.docx",
+ "job_link": "https://jobs.ashbyhq.com/dodo/8884461c-3794-4fdb-9442-0e63141173f4",
+ "apply_link": "https://jobs.ashbyhq.com/dodo/8884461c-3794-4fdb-9442-0e63141173f4/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you able to work on-site in San Francisco?",
+  "[ANSWER, required] Something exceptional you've done",
+  "[ANSWER, required] Why Dodo?",
+  "[ANSWER, optional] What are you obsessed with?",
+  "[ANSWER, required] Link to something you built that you're proud of — what was hard about it?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] LinkedIn",
+  "[PROFILE, optional] Resume",
+  "[PROFILE, optional] Github / Portfolio"
+ ]
+}

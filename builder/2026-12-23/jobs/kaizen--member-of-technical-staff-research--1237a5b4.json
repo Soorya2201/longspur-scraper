@@ -1,0 +1,85 @@
+{
+ "job_id": "kaizen--member-of-technical-staff-research--1237a5b4",
+ "date_folder": "2026-12-23",
+ "key": "ashby:f3ddbb36-b783-4de5-82a3-098e9c2fa37c",
+ "company": "Kaizen",
+ "title": "Member of Technical Staff, Research",
+ "url": "https://jobs.ashbyhq.com/kaizen/f3ddbb36-b783-4de5-82a3-098e9c2fa37c",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 54,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "machine learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$250K – $400K",
+ "posted_at": "2026-12-23T14:39:25Z",
+ "first_seen": "2026-12-29T11:07:05Z",
+ "job_description": "Kaizen builds the World Engine, a simulation platform for training and evaluating AI agents. It lets researchers study how agents interact and how their decisions play out over time.\n\nYou’ll work with researchers at AI labs to study how training data and post-training methods shape model capabilities. You’ll build the infrastructure to test those ideas and use the results to guide what data Kaizen collects and generates next.\n\n\n\n\nWHAT YOU’LL WORK ON\n\n - Develop methods for training models on trajectories and feedback from interactive environments.\n\n - Build systems for running reproducible experiments and comparing model checkpoints at scale.\n\n - Design controlled studies that isolate the effects of training objectives, data composition, and compute.\n\n - Analyze failures with lab researchers and test whether improvements generalize to held-out tasks.\n\n\nWHAT WE’RE LOOKING FOR\n\n - You’ve done substantial work in empirical machine learning, model training, or research infrastructure.\n\n - You can implement a research idea and diagnose unexpected behavior in a training run.\n\n - You can identify competing explanations for a result and design an experiment that distinguishes them.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/kaizen/f3ddbb36-b783-4de5-82a3-098e9c2fa37c/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Describe a result that changed your understanding of a model or training method. What convinced you?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-29T11:08:33Z"
+ },
+ "output_resume": "builder/2026-12-23/resumes/kaizen--member-of-technical-staff-research--1237a5b4.docx",
+ "output_status": "builder/2026-12-23/status/kaizen--member-of-technical-staff-research--1237a5b4.json",
+ "output_answers": "builder/2026-12-23/answers/kaizen--member-of-technical-staff-research--1237a5b4.json",
+ "output_cover_letter": "builder/2026-12-23/cover_letters/kaizen--member-of-technical-staff-research--1237a5b4.docx",
+ "job_link": "https://jobs.ashbyhq.com/kaizen/f3ddbb36-b783-4de5-82a3-098e9c2fa37c",
+ "apply_link": "https://jobs.ashbyhq.com/kaizen/f3ddbb36-b783-4de5-82a3-098e9c2fa37c/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Describe a result that changed your understanding of a model or training method. What convinced you?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Resume"
+ ]
+}

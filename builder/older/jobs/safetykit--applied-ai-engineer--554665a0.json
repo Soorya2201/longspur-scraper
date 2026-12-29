@@ -1,0 +1,124 @@
+{
+ "job_id": "safetykit--applied-ai-engineer--554665a0",
+ "date_folder": "older",
+ "key": "ashby:c619ef1d-7096-4bcc-9641-4ee49268c50b",
+ "company": "SafetyKit",
+ "title": "Applied AI Engineer",
+ "url": "https://jobs.ashbyhq.com/safetykit/c619ef1d-7096-4bcc-9641-4ee49268c50b",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 40,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2025-04-08T02:27:53Z",
+ "first_seen": "2026-12-29T11:07:05Z",
+ "job_description": "We’re inventing the future of B2B SaaS with AI agents. We’re betting on language models and we’re betting on scale. You’ll test new models the day they come out and understand their characteristics better than their developers do. \n\nYou’ll manage our model alpha program with OpenAI, and work directly with their research and product teams to discover unknown capabilities in new models.\n\nYou’ll work directly with customers every day and have unusual influence over operations and policy-making at the world’s biggest companies.\n\n\n\nResponsibilities\n\n - Turn language models into useful, functional, and beautiful products.\n\n - Scope and implement entirely novel applications of AI agents (adversarial webcrawling, weapons identification, red-teaming, ingredient extraction, etc.)\n\n - Architect and implement workflows that power SafetyKit's risk AI agents\n\n - Design and conduct rigorous experiments to evaluate models' relative strengths, weaknesses, and optimal use cases\n\n - Use codegen models to move 10x faster than you did two years ago\n\nAbout you\n\n - You love language models.\n\n - You have the patience to be rigorous.\n\n - You act like an owner in everything you do.\n\n - People tell you you pick things up unusually quickly.\n\n - You love the weird little details of life in our customer’s companies. \n\n - You care about your work and you care about moving fast. A lot.\n\n - You know more than you need to know. You have an insatiable curiosity.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/safetykit/c619ef1d-7096-4bcc-9641-4ee49268c50b/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you currently legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you excited about working in-office in San Francisco, 5 days a week?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Were you referred to SafetyKit by a team member?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If so, which team member referred you?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-29T11:08:48Z"
+ },
+ "output_resume": "builder/older/resumes/safetykit--applied-ai-engineer--554665a0.docx",
+ "output_status": "builder/older/status/safetykit--applied-ai-engineer--554665a0.json",
+ "output_answers": "builder/older/answers/safetykit--applied-ai-engineer--554665a0.json",
+ "output_cover_letter": "builder/older/cover_letters/safetykit--applied-ai-engineer--554665a0.docx",
+ "job_link": "https://jobs.ashbyhq.com/safetykit/c619ef1d-7096-4bcc-9641-4ee49268c50b",
+ "apply_link": "https://jobs.ashbyhq.com/safetykit/c619ef1d-7096-4bcc-9641-4ee49268c50b/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you currently legally authorized to work in the United States?",
+  "[ANSWER, required] Will you now or in the future require sponsorship to work in the United States?",
+  "[ANSWER, optional] Are you excited about working in-office in San Francisco, 5 days a week?",
+  "[ANSWER, required] Were you referred to SafetyKit by a team member?",
+  "[ANSWER, optional] If so, which team member referred you?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location"
+ ]
+}

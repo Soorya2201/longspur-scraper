@@ -1,0 +1,167 @@
+{
+ "job_id": "sf-tensor--member-of-technical-staff-product-engineering--213ddd47",
+ "date_folder": "older",
+ "key": "ashby:217d8c39-cd29-4c84-8491-f559197a25da",
+ "company": "SF Tensor",
+ "title": "Member of Technical Staff, Product Engineering",
+ "url": "https://jobs.ashbyhq.com/sf-tensor/217d8c39-cd29-4c84-8491-f559197a25da",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "backend",
+  "compilers",
+  "debugging",
+  "docker",
+  "evaluation",
+  "gpu",
+  "kubernetes",
+  "machine learning",
+  "next.js",
+  "rest apis"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$225K – $275K • Offers Equity",
+ "posted_at": "2026-08-29T20:36:45Z",
+ "first_seen": "2026-12-29T11:07:05Z",
+ "job_description": "AT SF TENSOR, WE'RE BUILDING THE FUTURE OF HIGH-PERFORMANCE COMPUTE\n\nWe firmly believe that the future of AI depends on the unglamorous: rethinking and rebuilding the stack, all the way down. From the hardware underneath it to the compiler targeting it and the cloud running it. Right now those three things fight each other and that friction shows up as a tax on every researcher trying to build something ambitious. We're here to axe that tax and make compute faster, cheaper and more available. When we succeed, compute will be portable enough that \"which cloud, which chip\" stop being something you worry about.\n\nTo achieve this, we are building our Kernel Optimizer, which takes code and finds its fastest possible form for whatever vendor and cluster topology you point it at, automatically, as well as the Model Foundry which manages the runs, makes research easier and moves workloads across clouds and chips as prices and availability ship, instead of leaving you locked into whatever vendor you signed with first.\n\nWe're backed by Susa Ventures, Y Combinator, along with some great funds and angels including Max Mullen and Paul Graham, as well as founders and executives at Neuralink, Notion and AMD. We're looking for researchers, engineers and organizations who agree with the basic premise: you don't get the next leap in AI without a leap in compute first.\n\n\n\n\nABOUT THE ROLE\n\nWe build the fastest GPU compiler in the world. Most compilers have to preserve correctness at every transform, constraining how far they can search, while we prove correctness at the end instead, allowing us to search a far wider space, with agents, with RL, with anything that works and still guarantee the result. It's why we hold #1 on NVIDIA's own kernel benchmark across hundreds of production kernels.\n\nSpeed at the kernel layer is only worth what we do with it though, so we're hiring a Member of Technical Staff for Product Engineering to own the surface that the engine reaches the world through.\n\nThat surface is Model Foundry and it takes a researcher from idea to a running experiment in one commit or one message. When a researcher needs to see the perplexity curve from last night's run or to try an experiment with a new annealing rate, Foundry writes the config, queues the job on whatever silicon makes sense that week, then stream the logs back and versions the whole thing so it can be reproduced six months later. You'll own it end to end from the interfaces researchers live in all day to the services behind them, making sure the software doesn't just work, but the experience feels right and is enjoyable even when using it 16 hours a day for months on end.\n\nThe users are close and the loop is short. Foundry is used by both our customers, our internal research team as well as our forward-deployed researchers to train models every hour of the day, so your users either sit next to you or a Slack message away. The data you're processing is not gentle: you'll be processing telemetry from thousands of GPUs across NVIDIA, AMD, TPU and Trainium from runs that last for weeks to months parsing logs and charts that don't stop and making sure all of the data is accessible to user as well as their agents.\n\n\n\n\nWHAT YOU'LL DO\n\n - You'll take full ownership of product areas in Model Foundry: scoping, designing, building and iterating on them\n\n - You'll build clean, fast and polished web interfaces with NextJS that feel almost native\n\n - You'll design the surfaces where researchers live: run dashboards, live log streaming, experiment comparison, eval results, cluster and storage views\n\n - You'll build the conversational and commit-driven entry points into Foundry, where a Slack message or commit become a training run\n\n - You'll obsess over the small things, from loading states to smooth animations and the edge cases that turn a good product into an exceptional one\n\n - You'll work directly with our forward-deployed researcher and our own training team. They're your users, they sit next to you and their feedback loop is measured in minutes\n\n - You'll make smart product tradeoffs with little hand-holding, which means knowing when to ship fast and when to spend extra time polishing\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\n - Someone with proven experience shipping complete products, ideally something you can show us\n\n - Someone with real taste and a sharp eye for design and motion, which means you notice when an animation eases awkwardly, when padding feels inconsistent or something just feels cheap\n\n - Someone with solid backend chips, which means you can build APIs and troubleshoot production issues\n\n - Someone with enough infrastructure comfort to handle AWS, containers and Kubernetes (you don't need to be a DevOps wizard but shouldn't be scared of a Dockerfile either)\n\n\n\n\nNICE TO HAVE\n\n - Someone with experience working with Bun or an eagerness to dive in\n\n - Someone with a background in developer tools, infrastructure products or building for technical users\n\n - Someone with any exposure to ML training workflows or tools like Weights & Biases, Ray or Slurm\n\n - Someone comfortable using Figma to mock up things yourself when needed\n\n\n\n\nWHY JOIN US\n\nMost infrastructure companies treat their interface as an afterthought and their users can tell. The engineering and engine behind our product is as good as it gets and the product on top deserves to be just as good. You'll be defining what researchers at frontier labs feel when they train a model and are staring at logs and curves for hours on end with the goal of making the research experience as enjoyable as possible and let the infrastructure get out of the way and fade into the background.\n\nWe're a small team operating at frontier scale. We pre-trained foundation models on 4,000 AMD GPUs as a team of three, designed and brought up GB300 NVL72 clusters and designed a TOP500 supercomputer.\n\nWe believe that hard problems get solved in person and most of our work happens at our office in San Francisco. We offer relocation assistance and, where possible, we'd like you here as often as possible.\n\nThe base salary range for this full-time position is $225,000-$275,000, plus meaningful equity and benefits.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/sf-tensor/217d8c39-cd29-4c84-8491-f559197a25da/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": false,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Google Scholar",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Twitter/X",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Describe the most exceptional thing you've ever built? What difficulties did you face?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Describe the most challenging thing you've ever done. What difficulties did you face?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your career goals?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What else would you like us to know about you?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now, or in the future, require sponsorship for employment visa status to legally work in the US?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-29T11:08:38Z"
+ },
+ "output_resume": "builder/older/resumes/sf-tensor--member-of-technical-staff-product-engineering--213ddd47.docx",
+ "output_status": "builder/older/status/sf-tensor--member-of-technical-staff-product-engineering--213ddd47.json",
+ "output_answers": "builder/older/answers/sf-tensor--member-of-technical-staff-product-engineering--213ddd47.json",
+ "output_cover_letter": "builder/older/cover_letters/sf-tensor--member-of-technical-staff-product-engineering--213ddd47.docx",
+ "job_link": "https://jobs.ashbyhq.com/sf-tensor/217d8c39-cd29-4c84-8491-f559197a25da",
+ "apply_link": "https://jobs.ashbyhq.com/sf-tensor/217d8c39-cd29-4c84-8491-f559197a25da/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Google Scholar",
+  "[ANSWER, required] Describe the most exceptional thing you've ever built? What difficulties did you face?",
+  "[ANSWER, required] Describe the most challenging thing you've ever done. What difficulties did you face?",
+  "[ANSWER, required] What are your career goals?",
+  "[ANSWER, optional] What else would you like us to know about you?",
+  "[ANSWER, required] Will you now, or in the future, require sponsorship for employment visa status to legally work in the US?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone Number",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] GitHub",
+  "[PROFILE, optional] LinkedIn",
+  "[PROFILE, optional] Twitter/X"
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "job_id": "kaizen--member-of-technical-staff--8ac6a281",
+ "date_folder": "2026-12-23",
+ "key": "ashby:236f0a3e-bc43-408c-82ea-05a09990abda",
+ "company": "Kaizen",
+ "title": "Member of Technical Staff",
+ "url": "https://jobs.ashbyhq.com/kaizen/236f0a3e-bc43-408c-82ea-05a09990abda",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 43,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$180K – $300K",
+ "posted_at": "2026-12-23T14:38:37Z",
+ "first_seen": "2026-12-29T11:07:05Z",
+ "job_description": "Kaizen builds the World Engine, a simulation platform for training and evaluating AI agents. It lets researchers study how agents interact and how their decisions play out over time.\n\nYou’ll work across the World Engine and the systems researchers use to train and evaluate agents. You’ll take an open technical question, build a prototype to test your ideas, and turn the most promising approach into software the team can use and extend.\n\n\n\n\nWHAT YOU’LL WORK ON\n\n - Design interfaces that connect simulations, training pipelines, and evaluations.\n\n - Build tools to run experiments, inspect agent behavior, and compare results across model versions.\n\n - Trace unexpected results through the model, the data, and the environment to isolate the cause.\n\n - Turn research prototypes into reliable systems and measure how their performance changes at scale.\n\n\nWHAT WE’RE LOOKING FOR\n\n - You’ve built substantial software and can explain the tradeoffs behind its design.\n\n - You have depth in at least one technical area and can work across unfamiliar parts of a system.\n\n - You can design an experiment to test an assumption and use the result to guide an engineering decision.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/kaizen/236f0a3e-bc43-408c-82ea-05a09990abda/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Tell us about a technical problem that took you outside your area of expertise. What did you build, and how did you know it worked?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-29T11:08:42Z"
+ },
+ "output_resume": "builder/2026-12-23/resumes/kaizen--member-of-technical-staff--8ac6a281.docx",
+ "output_status": "builder/2026-12-23/status/kaizen--member-of-technical-staff--8ac6a281.json",
+ "output_answers": "builder/2026-12-23/answers/kaizen--member-of-technical-staff--8ac6a281.json",
+ "output_cover_letter": "builder/2026-12-23/cover_letters/kaizen--member-of-technical-staff--8ac6a281.docx",
+ "job_link": "https://jobs.ashbyhq.com/kaizen/236f0a3e-bc43-408c-82ea-05a09990abda",
+ "apply_link": "https://jobs.ashbyhq.com/kaizen/236f0a3e-bc43-408c-82ea-05a09990abda/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Tell us about a technical problem that took you outside your area of expertise. What did you build, and how did you know it worked?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Resume"
+ ]
+}

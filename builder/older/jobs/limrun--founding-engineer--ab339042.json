@@ -1,0 +1,177 @@
+{
+ "job_id": "limrun--founding-engineer--ab339042",
+ "date_folder": "older",
+ "key": "greenhouse:4406098009",
+ "company": "Limrun",
+ "title": "Founding Engineer",
+ "url": "https://limrun.com/careers?gh_jid=4406098009",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 74,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "debugging",
+  "kubernetes",
+  "linux",
+  "networking",
+  "rest apis",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [
+  "go"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-09-15T15:49:57Z",
+ "first_seen": "2026-12-29T11:07:05Z",
+ "job_description": "Help us expand what AI agents can build. Limrun runs development tools and applications as cloud services that agents can use from wherever they run. We're hiring an engineer to build and scale that platform.\n\nThe role\n\nYou'll help decide what to build and own projects from design through ongoing maintenance. You'll also join the on-call rotation, investigate production incidents, and fix their causes.\n\nWhat you'll do\n\n• Build and launch new tools, features, and cloud services, including the Go services, APIs, and Kubernetes controllers behind them.\n\n• Reduce startup times, improve scheduling, and make better use of compute as demand grows.\n\n• Build and maintain the tenant isolation, access controls, and networking that protect customer workloads and data.\n\n• Automate host provisioning, upgrades, and recovery from failures.\n\n• Work with customers to understand their workflows and turn problems they encounter into better APIs, tooling, and product features.\n\nWhat we're looking for\n\n• You've built, operated, and scaled production cloud infrastructure, with responsibility for deployment, observability, and reliability.\n\n• You've written and maintained Go services in production and can reason about concurrent code.\n\n• You understand Kubernetes architecture and controller patterns well enough to build on them and debug their behavior.\n\n• You can investigate failures across application code, networking, and operating systems.\n\n• You've shipped production software or infrastructure using AI-assisted development.\n\nWe care about your work and the responsibility you've taken for it more than titles or years of experience.\n\nNice to have, not required\n\n• Experience with sandboxing, virtual machines, or managing Linux and macOS hosts.\n\n• Hands-on work with DNS, routing, proxies, tunnels, or private networking.\n\n• Experience building APIs, SDKs, CLIs, CI systems, or remote build tools.\n\n• Experience using or building AI agents for platform maintenance and production operations.\n\n• Familiarity with mobile development workflows using simulators and emulators.\n\nWhy Limrun\n\nAs an early engineer, you'll work directly with the founder to decide what Limrun builds next. Each new service can open up more development workflows to agents. You'll help establish how the engineering team works, with room to take on broader responsibilities as the company grows.\n\nWe're a small team using AI to tackle big infrastructure problems. Limrun gives you room to explore how far AI can take your engineering work, test ideas, and see the results in systems that developers and agents depend on.\n\nWhat we offer\n\n• An in-person role in San Francisco with flexible working hours.\n\n• A San Francisco office in South Park, with relocation support.\n\n• Regular team offsites.\n\n• Company-covered work travel across Europe and the US.\n\nApply\n\nSend us your resume or profile and a short note about an engineering project you're proud of. This could be:\n\n• A system or service you took from design to production.\n\n• A scaling, performance, or reliability problem you solved.\n\n• An operational improvement that reduced failures, manual work, or recovery time.\n\nTell us what you personally owned, the decisions you made, and what improved. If AI contributed, tell us how you used it and checked the results. Links to code, projects, or technical writing are welcome where you can share them.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://limrun.com/careers?gh_jid=4406098009",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Send us your resume or profile and a short note about an engineering project you're proud of.",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-29T11:08:37Z"
+ },
+ "output_resume": "builder/older/resumes/limrun--founding-engineer--ab339042.docx",
+ "output_status": "builder/older/status/limrun--founding-engineer--ab339042.json",
+ "output_answers": "builder/older/answers/limrun--founding-engineer--ab339042.json",
+ "output_cover_letter": "builder/older/cover_letters/limrun--founding-engineer--ab339042.docx",
+ "job_link": "https://limrun.com/careers?gh_jid=4406098009",
+ "apply_link": "https://limrun.com/careers?gh_jid=4406098009",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Send us your resume or profile and a short note about an engineering project you're proud of.",
+  "[ANSWER, required] Are you legally authorized to work in the United States?  (options: Yes | No)",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)?  (options: Yes | No)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Website",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
+ ]
+}

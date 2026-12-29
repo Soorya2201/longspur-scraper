@@ -1,0 +1,179 @@
+{
+ "job_id": "salient--cloud-infrastructure-engineer--f9d48978",
+ "date_folder": "older",
+ "key": "ashby:f88db9d8-cadb-453d-9ee4-76576c379eb0",
+ "company": "Salient",
+ "title": "Cloud Infrastructure Engineer",
+ "url": "https://jobs.ashbyhq.com/salient/f88db9d8-cadb-453d-9ee4-76576c379eb0",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 75,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "SF Headquarters",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "gcp",
+  "gpu",
+  "llm",
+  "rest apis"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [],
+ "salary": "$200K – $300K • Offers Equity",
+ "posted_at": "2026-09-26T19:18:07Z",
+ "first_seen": "2026-12-29T11:07:05Z",
+ "job_description": "ABOUT US\n\nSalient builds AI agents for regulated financial services. Our agents automate loan servicing, compliance, collections, recovery, insurance claims, and disputes for banks, captives, and specialty lenders.\n\nWe are:\n\n - Backed by a16z and Y Combinator, with $75M raised in Series A funding\n\n - Mid eight figure ARR achieved in under two years\n\n - Already serving more than 20% of the auto lending industry\n\n - Processing millions of real customer calls and transactions every day\n\n - Fully deployed in production with major financial institutions\n\n - Actively expanding into new financial services segments\n\n - Building together in person in San Francisco\n\nWe are deeply integrated with our customers, own the full technology stack, and move quickly to bring modern AI into regulated industries where precision, reliability, and performance matter.\n\n \n\n\nABOUT THE ROLE\n\nWe're hiring a Cloud Infrastructure Engineer to own Salient's cloud footprint across AWS, GCP, and Render. You will make our infrastructure consistent across providers, stay ahead of capacity as call volume and customers grow, make every dollar of cloud spend attributable, and execute on cost-cutting opportunities.\n\n \n\nYou will work directly with engineering, product, and company leadership. You will own outcomes, not tickets: reliability, consistency, capacity, and cost of the platform that runs every borrower conversation Salient handles.\n\n\n\n\n\n\n\nWHAT YOU'LL OWN\n\n• Day-to-day operation of Salient's infrastructure across AWS, GCP, and Render, to one consistent standard.\n\n• Infrastructure as code: bringing resources under Terraform (or equivalent), reusable modules, consistent environments, and drift detection.\n\n• Capacity management: forecasting demand, autoscaling, quotas, and headroom for real-time voice and AI workloads.\n\n• Cost attribution and monitoring: tagging, allocation by product and customer, unit-cost metrics, dashboards, budgets, and anomaly alerts.\n\n• Cost reduction: identifying, prioritizing, and shipping savings through rightsizing, commitments, cleanup, consolidation, and provider moves where justified.\n\n• Reliability and observability of the platform, including incident response and post-mortem follow-through.\n\n• Secure, auditable infrastructure that supports SOC 2 and customer security requirements.\n\n\n\n\nWHAT YOU'LL BRING\n\n• You've operated production infrastructure on AWS and/or GCP at meaningful scale, and you're comfortable across providers.\n\n• You manage infrastructure as code and have brought messy, hand-built environments under control.\n\n• You've delivered measurable cloud cost savings and can explain pricing models, commitments, and data transfer costs.\n\n• You've planned capacity for spiky or latency-sensitive workloads and tuned autoscaling in production.\n\n• You build monitoring and alerting that catch problems early, and you lead incidents calmly.\n\n• You design for least privilege, auditability, and safe change management by default.\n\n• You favor simple, consistent systems over sophisticated ones and know what not to build.\n\n• You write clearly and can explain cost and reliability tradeoffs to engineers, finance, and leadership.\n\n\n\n\nNICE TO HAVE\n\n• Experience with real-time voice, telephony, WebRTC, or streaming systems.\n\n• Experience running GPU or LLM inference workloads, or managing spend on hosted AI APIs.\n\n• FinOps practice experience (e.g., cost allocation programs, FinOps certification) or experience in a regulated industry such as financial services.\n\n\n\nAt Salient, we’re building at the edge of AI: fast, focused, and with real ownership. Sprints and major launches move quickly, and we look for people who are energized by that pace. This isn’t a 9-to-5. Our core hours are 8am to 6pm PT, and days often run later, especially around launches.\n\n\n\nHow We Work\n\n - San Francisco roles: We collaborate in person at our SF office four days a week.\n\n - Remote roles: Remote staff must be based in the U.S. and require strong daily overlap with our San Francisco team, including our 8am PT standup. Each posting notes whether the role is remote.\n\n\n\nBenefits\nFor full-time staff, we pay 100% of premiums for you and your dependents on platinum-tier medical, dental, and vision. Employees also receive stock options, a 401(k) with company match, flexible time off, pre-tax savings for medical expenses (FSA), and in-office employees enjoy catered lunches.\n\n\n\nBy applying, you acknowledge that your personal information will be processed in accordance with our Privacy Policy https://www.trysalient.com/legal/privacy-policy.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/salient/f88db9d8-cadb-453d-9ee4-76576c379eb0/application",
+  "questions": [
+   {
+    "label": "Preferred Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Legal Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Please confirm you are able to be in-person in San Francisco, CA with a start time of 8:00 AM",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I am able to be in-person in San Francisco",
+     "I am not able to be in-person in San Francisco",
+     "I need some flexibility"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the country where this role is based?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you require visa sponsorship to work at Salient?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "No",
+     "Yes, now",
+     "Not now, but I will in the future"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Where are you currently based?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you based in the San Francisco Bay Area, or open to relocating?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I'm based in the Bay Area",
+     "I'm open to relocating",
+     "I'm not able to relocate"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Our team typically works around 60 hours a week, especially during launches and busy periods. Are you comfortable with that time commitment?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Yes, I am comfortable with this time commitment",
+     "I have some constraints but would like to discuss",
+     "No, this time commitment would not work for me"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Anything else we should know about your candidacy?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 8,
+  "fetched_at": "2026-12-29T11:08:37Z"
+ },
+ "output_resume": "builder/older/resumes/salient--cloud-infrastructure-engineer--f9d48978.docx",
+ "output_status": "builder/older/status/salient--cloud-infrastructure-engineer--f9d48978.json",
+ "output_answers": "builder/older/answers/salient--cloud-infrastructure-engineer--f9d48978.json",
+ "output_cover_letter": "builder/older/cover_letters/salient--cloud-infrastructure-engineer--f9d48978.docx",
+ "job_link": "https://jobs.ashbyhq.com/salient/f88db9d8-cadb-453d-9ee4-76576c379eb0",
+ "apply_link": "https://jobs.ashbyhq.com/salient/f88db9d8-cadb-453d-9ee4-76576c379eb0/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Legal Name",
+  "[ANSWER, required] Please confirm you are able to be in-person in San Francisco, CA with a start time of 8:00 AM  (options: I am able to be in-person in San Francisco | I am not able to be in-person in San Francisco | I need some flexibility)",
+  "[ANSWER, required] Are you legally authorized to work in the country where this role is based?",
+  "[ANSWER, required] Do you require visa sponsorship to work at Salient?  (options: No | Yes, now | Not now, but I will in the future)",
+  "[ANSWER, required] Where are you currently based?",
+  "[ANSWER, required] Are you based in the San Francisco Bay Area, or open to relocating?  (options: I'm based in the Bay Area | I'm open to relocating | I'm not able to relocate)",
+  "[ANSWER, required] Our team typically works around 60 hours a week, especially during launches and busy periods. Are you comfortable with that time commitment?  (options: Yes, I am comfortable with this time commitment | I have some constraints but would like to discuss | No, this time commitment would not work for me)",
+  "[ANSWER, optional] Anything else we should know about your candidacy?",
+  "[PROFILE, required] Preferred Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, optional] GitHub URL"
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "job_id": "kaizen--member-of-technical-staff-rl-environments--a1a1b38b",
+ "date_folder": "2026-12-23",
+ "key": "ashby:c3268964-e9f0-4c24-be2e-fc29c25a5d03",
+ "company": "Kaizen",
+ "title": "Member of Technical Staff, RL Environments",
+ "url": "https://jobs.ashbyhq.com/kaizen/c3268964-e9f0-4c24-be2e-fc29c25a5d03",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 55,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "reinforcement learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$180K – $300K",
+ "posted_at": "2026-12-23T14:39:33Z",
+ "first_seen": "2026-12-29T11:07:05Z",
+ "job_description": "Kaizen builds the World Engine, a simulation platform for training and evaluating AI agents. It lets researchers study how agents interact and how their decisions play out over time.\n\nYou’ll develop new ways to test and train agent capabilities in reinforcement learning environments. You’ll decide what an agent can observe and do, how to measure its performance, and what feedback will help it learn.\n\n\n\n\nWHAT YOU’LL WORK ON\n\n - Turn research questions into interactive environments and families of tasks with controlled variations in difficulty.\n\n - Develop evaluators that recognize different valid strategies and measure progress over long sequences of actions.\n\n - Design reward functions and study how the timing and precision of feedback affect learning.\n\n - Analyze agent trajectories to find gaps in task coverage, unreliable scores, and ways to exploit a reward.\n\n\nWHAT WE’RE LOOKING FOR\n\n - You’ve built software for evaluation, reinforcement learning, simulation, or a related field.\n\n - You can translate an imprecise definition of success into a testable specification.\n\n - You can tell when a higher score reflects a genuine improvement and when the evaluation itself needs to change.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/kaizen/c3268964-e9f0-4c24-be2e-fc29c25a5d03/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "What’s a capability you’d like to measure in an agent? How would you validate the measurement?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-29T11:08:32Z"
+ },
+ "output_resume": "builder/2026-12-23/resumes/kaizen--member-of-technical-staff-rl-environments--a1a1b38b.docx",
+ "output_status": "builder/2026-12-23/status/kaizen--member-of-technical-staff-rl-environments--a1a1b38b.json",
+ "output_answers": "builder/2026-12-23/answers/kaizen--member-of-technical-staff-rl-environments--a1a1b38b.json",
+ "output_cover_letter": "builder/2026-12-23/cover_letters/kaizen--member-of-technical-staff-rl-environments--a1a1b38b.docx",
+ "job_link": "https://jobs.ashbyhq.com/kaizen/c3268964-e9f0-4c24-be2e-fc29c25a5d03",
+ "apply_link": "https://jobs.ashbyhq.com/kaizen/c3268964-e9f0-4c24-be2e-fc29c25a5d03/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] What’s a capability you’d like to measure in an agent? How would you validate the measurement?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Resume"
+ ]
+}
