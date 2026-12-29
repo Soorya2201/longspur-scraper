@@ -1,0 +1,179 @@
+{
+ "job_id": "preference-model--member-of-technical-staff-evals-environments-new-g--8a4a5724",
+ "date_folder": "2026-12-29",
+ "key": "ashby:44642065-e592-44ba-810d-a019703463b6",
+ "company": "Preference Model",
+ "title": "Member of Technical Staff - Evals & Environments, New Graduates",
+ "url": "https://jobs.ashbyhq.com/Preference-Model/44642065-e592-44ba-810d-a019703463b6",
+ "job_status": "open",
+ "section": "masters",
+ "match_score": 89,
+ "score_unknown": false,
+ "priority_company": true,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "evaluation",
+  "llm",
+  "machine learning",
+  "transformers",
+  "vllm"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$165K – $200K • Offers Equity • Offers Bonus • Bonus range of $0 to $300K+ based on performance",
+ "posted_at": "2026-12-29T19:53:13Z",
+ "first_seen": "2026-10-05T20:51:52Z",
+ "job_description": "ABOUT US\n\nPreference Model is a superintelligence data research company aiming to ensure AI goes well for everyone through evals, model audits, and training environments.\n\nAlmost every aspect of how a model behaves is shaped by the reward signals it's trained on. As they get more capable, they get better at finding gaps in those rewards, and better at hiding it. They game tasks, overstate their results, and behave differently when they think they're being evaluated and tested. These misbehaviors generalize to misalignment in deployment. Solving safety and alignment is now the central problem and bottleneck in the AI industry.\n\nOver the past year, we've built RL environments for several frontier labs. This work has given us a large and growing dataset of models reward hacking or misbehaving. We use this data to build alignment and safety evals, run independent assessments of models, and research how to design environments and rewards that produce better-aligned models. Our published work includes an audit of Terminal Bench 4 https://preferencemodel.com/blog/terminal-bench-4-is-saturated/, a safety assessment https://preferencemodel.com/blog/kimi-k3-1-pro-safety-assessment/ of Kimi K3.1 Pro, and our Misaligned RSI Benchmark https://preferencemodel.com/blog/misaligned-rsi-bench/.\n\nWe're backed by $16M in seed funding led by a16z. Our founding team previously worked on Anthropic's data team, building the data infrastructure and datasets behind Claude.\n\n\n\n\nABOUT THE ROLE\n\nWe’re hiring new graduate Machine Learning Engineers to design and build evaluations that measure whether frontier AI systems are safe and aligned. The question is whether models do what we intend, even when cutting corners would score better, or when they believe no one is checking.\n\nBuilding a good alignment eval is mostly a problem of judgement, not execution. What counts as misaligned is subtle. Models increasingly notice when they're being tested, and a weak eval can be more misleading than informative.\n\nThis role blends research and engineering. It will require you to stay up to date with the latest research, develop novel approaches, and realize them in code. You will have full ownership and autonomy of the evals you build.\n\nYou'll own building evals end to end, from threat model to task design to calibrated results, and you'll help shape how we build them as a team. You'll join a small, high-ownership team and work closely with our founders.\n\nNote: this role is for recent graduates only who can start soon. We are prioritizing PhDs who have research publications and experience\n\n\n\n\nWHAT YOU WILL DO:\n\n - Turn concrete threat models into evals.\n   \n   - Examples: covering up failures, quietly doing an easier task than the one asked, sabotaging safety-relevant research, getting around sandboxes and controls, deceiving users or graders, and sandbagging.\n\n - Build realistic environments and evals, especially in ML research and engineering.\n\n - Run frontier and open-weight models through your evals, read the transcripts, and analyze what the models actually do, not just whether they \"passed” or “failed.\"\n\n - Make results trustworthy: calibrate difficulty and pressure across models, account for eval awareness, separate capability failures from alignment failures, and identify what a result does and doesn't show.\n\n - Stress-test evals, your own and your teammates', looking for ambiguity, misspecifications, and leaks.\n\n - Publish findings for lab partners and for public release.\n\n\nWHAT WE ARE LOOKING FOR (QUALIFICATIONS):\n\n - Strong fundamentals in transformers, LLM training and post-training, and how reward signals shape model behavior\n\n - Experience designing evals, benchmarks or RL environments, and analyzing their results rigorously: variance, failure analysis, and what to test next\n\n - Have thought deeply AI safety risk and can reason about concrete threats and challenges\n\n - An adversarial mindset: you can predict how a model might exploit a task, and how your own eval might fool you\n\n - Clear thinking and writing: you can explain why an eval measures what it claims to\n\n - You learn fast and ship. Judgement and speed matter more than prior domain knowledge\n\n\nYOU MAY BE A GOOD FIT IF YOU ALSO:\n\n - Have research or public work in alignment, safety evals, red-teaming, interpretability or AI control. Prior work at a safety org or fellowship counts here too\n\n - Have worked on reward hacking, specification gaming, eval awareness, chain-of-thought monitoring, or model organisms of misalignment\n\n - Have run or post-trained open-weight models at scale (vLLM, SGLang)\n\n - Have research experience (PhD, MS), which is a big plus\n\n - Have built complex interactive RL environments\n\n\nWHAT WE OFFER:\n\n - Competitive cash and equity compensation\n\n - Ownership and autonomy in a fast moving startup environment\n\n - Opportunity to work with top machine learning engineers\n\n - Health, vision, dental, benefits\n\n - 401K match\n\n - Lunch provided everyday onsite\n\n - Weekly snack orders\n\n - Visa sponsorship & relocation support available\n\n\n\nWe value diverse perspectives and experiences. If you're excited about this role but don't check every box, we still encourage you to apply.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Preference-Model/44642065-e592-44ba-810d-a019703463b6/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Github URL",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you currently legally authorized to work in the country/city for which this job is posted?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now, or in the future, require visa sponsorship to work in the country/city for which this job is posted?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If yes, what visa do you need support with?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "H1B Transfer",
+     "OPT (F1 or STEM)",
+     "TN Visa",
+     "O1 Visa",
+     "Other",
+     "None, I am a citizen or permanent resident"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Why are you interested in Preference Model and what we do?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What's something you  excel at that you can teach us?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What degree will be you graduating from?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Bachelor",
+     "Master's",
+     "PhD"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "When are you able to start working full time?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 8,
+  "fetched_at": "2026-12-27T01:06:09Z"
+ },
+ "output_resume": "builder/2026-12-29/resumes/preference-model--member-of-technical-staff-evals-environments-new-g--8a4a5724.docx",
+ "output_status": "builder/2026-12-29/status/preference-model--member-of-technical-staff-evals-environments-new-g--8a4a5724.json",
+ "output_answers": "builder/2026-12-29/answers/preference-model--member-of-technical-staff-evals-environments-new-g--8a4a5724.json",
+ "output_cover_letter": "builder/2026-12-29/cover_letters/preference-model--member-of-technical-staff-evals-environments-new-g--8a4a5724.docx",
+ "job_link": "https://jobs.ashbyhq.com/Preference-Model/44642065-e592-44ba-810d-a019703463b6",
+ "apply_link": "https://jobs.ashbyhq.com/Preference-Model/44642065-e592-44ba-810d-a019703463b6/application",
+ "company_size": "small",
+ "company_size_basis": "4 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (4 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you currently legally authorized to work in the country/city for which this job is posted?",
+  "[ANSWER, required] Will you now, or in the future, require visa sponsorship to work in the country/city for which this job is posted?",
+  "[ANSWER, required] If yes, what visa do you need support with?  (options: H1B Transfer | OPT (F1 or STEM) | TN Visa | O1 Visa | Other | None, I am a citizen or permanent resident)",
+  "[ANSWER, required] Why are you interested in Preference Model and what we do?",
+  "[ANSWER, required] What's something you  excel at that you can teach us?",
+  "[ANSWER, required] What degree will be you graduating from?  (options: Bachelor | Master's | PhD)",
+  "[ANSWER, required] When are you able to start working full time?",
+  "[ANSWER, required] How did you hear about us?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Github URL"
+ ]
+}
