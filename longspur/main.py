@@ -142,7 +142,7 @@ def merge(raw_by_entry):
     """Dedupe across sources. Direct crawls win over the feeds, and Simplify (which links the real ATS posting)
     wins over the 🔭 board sweep, which wins over speedrun; Simplify still marks them 🔁."""
     merged, fuzzy, alias = {}, {}, {}
-    rank = {"simplify": 1, "sweep": 1.5, "speedrun": 2}
+    rank = {"simplify": 1, "sweep": 1.5, "yc": 1.8, "speedrun": 2}
     ordered = sorted(raw_by_entry, key=lambda pair: rank.get(pair[0]["ats"], 0))
     for entry, jobs in ordered:
         for j in jobs:
@@ -222,7 +222,7 @@ def main(argv=None):
                                          lambda c: is_faang(c["name"], profile) or bool(c.get("priority"))))
 
     # 🎯 priority companies are submitted first so they get workers (and detail budget) before the rest.
-    companies.sort(key=lambda c: (c["ats"] != "sweep", not c.get("priority", False)))  # sweep is the longest: start it first
+    companies.sort(key=lambda c: (c["ats"] not in ("sweep", "yc"), not c.get("priority", False)))  # the longest two: start them first
     priority_names = {c["name"] for c in companies if c.get("priority")}
     priority_norm = {norm_company(n) for n in priority_names | interest_names()} - {""}
 
@@ -275,7 +275,7 @@ def main(argv=None):
     # it is for new grads, join the README.
     # They arrive in the nationwide pool (Greenhouse / Lever / Ashby and the Ashby board sweep).
     pool = [(j, j.company) for j in ctx.market] + list(ctx.sweep.get("us_pay", []))
-    feed_origins = {c["name"] for c in companies if c["ats"] in ("simplify", "speedrun")}
+    feed_origins = {c["name"] for c in companies if c["ats"] in ("simplify", "speedrun", "yc")}
     # a feed's copy is filed under its own key: find it by the posting's alias too (Oracle's careers.oracle.com
     # link vs the oraclecloud.com link Simplify uses)
     kept_alias = {alias_key(j.url): k for k, (j, o, _v, _t) in kept.items() if o in feed_origins and alias_key(j.url)}

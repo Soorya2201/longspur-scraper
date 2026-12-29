@@ -23,6 +23,14 @@
   min_hours: 6
   detail_budget: 10
   queries: [new grad, early career, entry level]
+- name: Y Combinator startups
+  ats: yc
+  # US / remote YC companies marked "hiring" that have no Ashby / Greenhouse board of their own (the 🔭 sweep reads
+  # those every scan). ycombinator.com allows ~60 requests every few minutes, so each scan reads a slice; a company
+  # is re-read every 2-3 days. `first: [slug]` reads those before the others.
+  every_hours: 44
+  requests_per_scan: 50
+  gap_seconds: 2.5
 - name: Simplify New-Grad feed
   ats: simplify
 

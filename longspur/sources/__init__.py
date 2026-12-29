@@ -114,7 +114,7 @@ def pmap(fn, items, workers: int = 6) -> list:
 def registry():
     from . import (amazon, apple, ashby, atlassian, avature, bamboohr, eightfold, firecrawl, gem, google, greenhouse,
                    ibm, icims, jibe, jobvite, jsonld, lever, microsoft, oracle, phenom, rippling, simplify, smartrecruiters, speedrun,
-                   successfactors, sweep, taleo, teamtailor, tiktok, usc, workable, workday)
+                   successfactors, sweep, taleo, teamtailor, tiktok, usc, workable, workday, yc)
     return {
         "greenhouse": greenhouse.fetch,
         "lever": lever.fetch,
@@ -149,6 +149,7 @@ def registry():
         "tiktok": tiktok.fetch,
         "simplify": simplify.fetch,
         "sweep": sweep.fetch,
+        "yc": yc.fetch,                   # YC startups hiring now (ycombinator.com job pages)
     }
 
 

@@ -9,6 +9,7 @@ against the board API, and keeps the result in data/boards/registry.json:
   2. Our own data: every Greenhouse / Ashby URL we have ever stored.
   3. Common Crawl's URL index (best effort; its API is often overloaded, then it's skipped).
   4. Web search through Firecrawl (only when FIRECRAWL_API_KEY is set; a few queries a week).
+  5. Y Combinator: every US / remote YC company marked as hiring, tried under its YC name on both systems.
 
 Boards already in config/companies.yaml are skipped (they are crawled directly). A board that
 returns 404 on two weekly checks in a row is dropped. The scan refreshes the registry when it is
@@ -143,6 +144,22 @@ def from_search(queries, limit: int = 50) -> dict:
     return found
 
 
+def from_yc(now: float | None = None) -> dict:
+    """YC startups often name their board after their YC slug (halluminate -> jobs.ashbyhq.com/halluminate).
+    Most have no board, and ~2,600 checks at once trip both APIs' limits (2026-12-29), so each weekly refresh tries
+    a quarter of the names, plus every company that joined YC's directory in the last 60 days."""
+    now = now or time.time()
+    week = int(now // (7 * 86400)) % 4
+    from .sources import yc
+    try:
+        rows = [c for c in json.loads(get_text(yc.HIRING, timeout=60)) if yc.eligible(c)]
+    except Exception as exc:
+        log.info("discover: YC list failed: %s", exc)
+        return {}
+    rows = [c for c in rows if int(c.get("id") or 0) % 4 == week or now - (c.get("launched_at") or 0) < 60 * 86400]
+    return {(ats, c["slug"].lower()): c["name"] for c in rows for ats in SLUG_RE}
+
+
 def board_info(ats: str, slug: str):
     """(exists, company name, job count). Raises on network errors so a flaky check isn't a 404."""
     s = session()
@@ -190,6 +207,7 @@ def refresh(profile: dict, companies: list, force: bool = False) -> dict:
         "own data": from_own_data(),
         "common crawl": from_common_crawl() if cfg.get("common_crawl", True) else {},
         "search": from_search(cfg.get("search_queries") or [], int(cfg.get("search_limit", 50))),
+        "yc": from_yc(),
     }
     for label, got in sources.items():
         for key, name in got.items():

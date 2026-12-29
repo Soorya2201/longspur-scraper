@@ -197,7 +197,7 @@ ATS_NAME = {"workday": "Workday", "greenhouse": "Greenhouse", "ashby": "Ashby", 
             "teamtailor": "Teamtailor", "gem": "Gem", "firecrawl": "Company site (Firecrawl)", "google": "Google (own site)",
             "apple": "Apple (own site)", "amazon": "Amazon (own site)", "microsoft": "Microsoft (own site)",
             "tiktok": "TikTok (own site)", "ibm": "IBM (own site)", "pcsx": "Eightfold PCS (Qualcomm, Lam)", "atlassian": "Atlassian (own site)"}
-FEEDS = {"simplify", "speedrun", "sweep"}
+FEEDS = {"simplify", "speedrun", "sweep", "yc"}
 
 
 def _is_usc(company: str) -> bool:
@@ -229,7 +229,8 @@ def stats_section(profile: dict, meta: dict) -> str:
            f"({', '.join(f'{v} {k.title()}' for k, v in sorted(sweep_ats.items()))}); {st.get('sweep_ok', 0)} responded, "
            f"{st.get('sweep_kept', 0)} roles kept that no other source had.\n",
            "- 🔁 **SimplifyJobs New-Grad feed:** catches new-grad roles at companies we don't crawl.\n",
-           "- **a16z speedrun talent network:** startup roles, refreshed daily.\n\n",
+           "- **a16z speedrun talent network:** startup roles, refreshed daily.\n",
+           "- **Y Combinator startups:** US / remote YC companies marked as hiring; those with their own Ashby / Greenhouse board are in the sweep, the rest are read on YC every 2-3 days.\n\n",
            "| How we read it | Companies | Responded | Roles in scope (last scan) |\n|---|---:|---:|---:|\n"]
     for ats, (n, ok, cnt) in sorted(by_ats.items(), key=lambda x: -x[1][0]):
         out.append(f"| {ATS_NAME.get(ats, ats)} | {n} | {ok} | {cnt} |\n")
