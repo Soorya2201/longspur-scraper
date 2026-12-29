@@ -1,0 +1,63 @@
+{
+ "job_id": "kelai--ai-researcher--1cbfbbd8",
+ "date_folder": "older",
+ "key": "yc:123434",
+ "company": "KelAI",
+ "title": "AI Researcher",
+ "url": "https://www.ycombinator.com/companies/kelai/jobs/UWoEtxG-ai-researcher",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 74,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Remote (CA, US; FR; GB; BG; HU)",
+  "New York, NY, US"
+ ],
+ "location_tier": "ca",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "data pipelines",
+  "debugging",
+  "distributed training",
+  "evaluation",
+  "fine-tuning",
+  "git",
+  "inference optimization",
+  "optimization",
+  "python",
+  "pytorch",
+  "reinforcement learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$150K - $350K",
+ "posted_at": "2026-11-29T14:48:48Z",
+ "first_seen": "2026-12-29T14:56:42Z",
+ "job_description": "About KelAI\n\nKelAI is an AI quantitative finance lab advancing how machines understand markets.\n\nToday’s models can explain finance and write research code, but they still struggle to form, test, and revise reliable views of markets. We are building agentic quantitative-research systems, expert-graded evaluations, and reinforcement-learning environments to close that gap.\n\nKelAI was founded by Jeremie Cohen, formerly a quantitative portfolio manager at WorldQuant and lead data scientist at Millennium. He started KelAI to address a problem he experienced directly: models can discuss markets, but they cannot yet conduct rigorous, point-in-time research that survives execution, backtesting, and out-of-sample scrutiny.\n\nKelAI is backed by Y Combinator, Frst, Robinhood Ventures, and leading operators across AI and finance.\n\nThe role\n\nWe are looking for an AI Researcher with direct experience post-training open-weight models.\n\nYou will own the research and engineering required to improve models on complex, multi-step quantitative-research tasks. This includes training-data design, supervised fine-tuning, preference optimization, reinforcement learning, verifier development, evaluation, and rigorous error analysis.\n\nWe already have deep quantitative-research expertise. You do not need to arrive as a finance specialist. We need someone who deeply understands how to change model behavior through training.\n\nWhat you’ll work on\n\n* Post-train open-weight models using SFT, DPO or related preference-learning methods, reinforcement learning, and verifier-based rewards.\n* Build training datasets from research trajectories, expert demonstrations, executable tasks, critiques, rejection paths, and structured feedback.\n* Train agents to generate hypotheses, express them mathematically, write and execute code, evaluate results, and revise unsuccessful approaches.\n* Design reward functions and verifiers for point-in-time correctness, statistical validity, reproducibility, code execution, and research quality.\n* Develop evaluations that distinguish genuine capability improvements from benchmark overfitting.\n* Run ablations and detailed error analyses to determine which data, objectives, and training methods drive progress.\n* Improve distributed training, inference, data-generation, and experiment-management infrastructure.\n* Work closely with our quantitative researchers to translate institutional research workflows into effective training environments.\n\nYour first 90 days\n\nWithin 30 days: You will understand KelAI’s research harness and establish baseline performance for selected open-weight models. You will build and benchmark a verifier for a mean-reversion research task, covering temporal leakage, execution correctness, statistical validity, and reproducibility.\n\nWithin 60 days: You will complete an initial post-training run, evaluate it against the baseline, and identify the highest-leverage failures across data, reasoning, tool use, and reward design.\n\nWithin 90 days: You will be running reinforcement-learning experiments to improve agentic hypothesis generation and research execution, with a clear account of what improved, what failed, and the next research agenda.\n\nWhat we’re looking for\n\n* Direct experience post-training open-weight language models—not only prompting models or building applications on closed APIs.\n* Strong knowledge of SFT, preference optimization, reinforcement learning, reward modeling, distillation, and synthetic-data generation.\n* Experience designing datasets and feedback signals that produce measurable changes in model behavior.\n* Fluency with Python, PyTorch, and modern open-source model tooling.\n* Experience running and debugging substantial training experiments.\n* Strong experimental judgment across evaluation design, ablations, and failure analysis.\n* The ability to move between research ideas and reliable implementation.\n* Comfort owning ambiguous problems inside a small, fast-moving team.\n\nEspecially relevant experience\n\n* RL with verifiable rewards or process-level feedback.\n* Post-training reasoning, coding, mathematical, or tool-using models.\n* Agentic systems operating over long, multi-step trajectories.\n* Distributed model training and inference.\n* Data curation, synthetic-data pipelines, or rejection sampling at scale.\n* Evaluation harnesses, execution sandboxes, or model-based graders.\n* Time-series modeling, backtesting, or point-in-time datasets.\n* Published research, meaningful open-source contributions, or strong independent experiments.\n\nPrior finance experience is welcome but not required. We care much more about evidence that you have trained models, diagnosed why they failed, and made them meaningfully better.\n\nWhy KelAI\n\n* Apply frontier post-training methods to research problems with measurable outcomes.\n* Work with quantitative experts who can provide high-quality demonstrations, feedback, and evaluation.\n* Build from executable research trajectories rather than static financial text alone.\n* Own KelAI’s post-training research agenda from an early stage.\n* Run fast experiments with substantial technical autonomy.\n* Help define how open models learn to conduct rigorous quantitative research.\n\nHow to apply\n\nApply through Bookface with your résumé or LinkedIn profile and links to relevant work.\n\nIn a short note, describe a post-training experiment you personally owned: the model, method, scale, evaluation, what failed, and what you learned. Papers, GitHub repositories, technical writing, and experiment reports are especially helpful.",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://www.ycombinator.com/companies/kelai/jobs/UWoEtxG-ai-researcher",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/older/resumes/kelai--ai-researcher--1cbfbbd8.docx",
+ "output_status": "builder/older/status/kelai--ai-researcher--1cbfbbd8.json",
+ "output_answers": "builder/older/answers/kelai--ai-researcher--1cbfbbd8.json",
+ "output_cover_letter": "builder/older/cover_letters/kelai--ai-researcher--1cbfbbd8.docx",
+ "job_link": "https://www.ycombinator.com/companies/kelai/jobs/UWoEtxG-ai-researcher",
+ "apply_link": "https://www.ycombinator.com/companies/kelai/jobs/UWoEtxG-ai-researcher",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}
