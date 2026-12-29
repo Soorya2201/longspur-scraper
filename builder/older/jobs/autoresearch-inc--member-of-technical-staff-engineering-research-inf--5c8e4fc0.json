@@ -1,0 +1,58 @@
+{
+ "job_id": "autoresearch-inc--member-of-technical-staff-engineering-research-inf--5c8e4fc0",
+ "date_folder": "older",
+ "key": "yc:126050",
+ "company": "Autoresearch, Inc.",
+ "title": "Member of Technical Staff, Engineering (Research Infrastructure)",
+ "url": "https://www.ycombinator.com/companies/autoresearch-inc/jobs/Wa5sf79-member-of-technical-staff-engineering-research-infrastructure",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 83,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA, US",
+  "Remote (US)"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "c",
+  "c++",
+  "compilers",
+  "debugging",
+  "machine learning",
+  "rust"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$220K - $315K",
+ "posted_at": "2026-11-29T12:47:32Z",
+ "first_seen": "2026-12-29T12:55:25Z",
+ "job_description": "San Francisco (in person preferred) · Full-time · $220K–$315K + equity\n\nAbout Autoresearch\n\nWe verify software with machine-checked proofs, and agents write most of them. Every result has to record exactly what produced it and replay on a clean machine. Underneath all of this is our own theorem prover, built on a computer algebra system, and its build is one of the hardest parts of the stack. Our previous research infrastructure ran more than 4,000 ML experiments in two days.\n\nWhat you'll do\n\n* Own builds and toolchains for the prover and CAS: hermetic toolchains, incremental builds, and caches that never serve a stale artifact.\n* Make any proof replay from pinned inputs on a fresh worker, with the exact binaries and toolchains it originally used.\n* Measure where time goes, and make worker failures cost a retry instead of lost work.\n* Decide what to fix next, ship it, and show researchers got results faster.\n\nYou'll work directly with Karan Brar, cofounder.\n\nWhat we're looking for\n\n* You've debugged build systems from the inside. You understand cache invalidation, nondeterministic builds, linkers and ABIs, and compiler bootstrapping well enough to be useful in your first week.\n* You've built and operated a system other people relied on, and you can explain exactly what it does when it dies mid-write.\n* You write strong Rust, Go, or C/C++.\n* You're highly agentic. You find problems, take ownership, and close them without being asked, and you use coding agents to run several workstreams at once.\n\nNice to have\n\n* Deep experience with Nix, Bazel, Buck, or another content-addressed build system\n* Lean's Lake, mathlib-scale builds, or another proof assistant's toolchain\n* Computer algebra systems and their native dependencies, such as GMP and FLINT\n* Firecracker, gVisor, or similar sandboxing\n* IMO, IOI, IPhO, or similar olympiad experience\n\nHow to apply\n\nApply through this posting with a system you built and what you personally owned. Tell us about the worst build or reproducibility bug you've tracked down. We consider exceptional remote candidates.",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://www.ycombinator.com/companies/autoresearch-inc/jobs/Wa5sf79-member-of-technical-staff-engineering-research-infrastructure",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/older/resumes/autoresearch-inc--member-of-technical-staff-engineering-research-inf--5c8e4fc0.docx",
+ "output_status": "builder/older/status/autoresearch-inc--member-of-technical-staff-engineering-research-inf--5c8e4fc0.json",
+ "output_answers": "builder/older/answers/autoresearch-inc--member-of-technical-staff-engineering-research-inf--5c8e4fc0.json",
+ "output_cover_letter": "builder/older/cover_letters/autoresearch-inc--member-of-technical-staff-engineering-research-inf--5c8e4fc0.docx",
+ "job_link": "https://www.ycombinator.com/companies/autoresearch-inc/jobs/Wa5sf79-member-of-technical-staff-engineering-research-infrastructure",
+ "apply_link": "https://www.ycombinator.com/companies/autoresearch-inc/jobs/Wa5sf79-member-of-technical-staff-engineering-research-infrastructure",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}

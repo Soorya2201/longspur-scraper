@@ -1,0 +1,54 @@
+{
+ "job_id": "autoresearch-inc--member-of-technical-staff-research-formal-methods--bfec21ef",
+ "date_folder": "older",
+ "key": "yc:126049",
+ "company": "Autoresearch, Inc.",
+ "title": "Member of Technical Staff, Research (Formal Methods)",
+ "url": "https://www.ycombinator.com/companies/autoresearch-inc/jobs/b5iOxL0-member-of-technical-staff-research-formal-methods",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 70,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA, US",
+  "Remote (US)"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "compilers",
+  "statistics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$220K - $315K",
+ "posted_at": "2026-11-29T12:47:32Z",
+ "first_seen": "2026-12-29T12:55:25Z",
+ "job_description": "San Francisco (in person preferred) · Full-time · $220K–$315K + equity\n\nAbout Autoresearch\n\nWe prove properties of real-world software, starting from the machine code. Working at that level means the compiler and linker don't have to be trusted. Agents draft specifications and proofs, Lean checks them, and we test every specification against the real implementation. Silmaril, our open-source Lean stack, has already proved correctness properties of real programs from their executable bytes.\n\nWhat you'll do\n\n* Pick a boundary in a real system, decide what's worth proving there, and land a machine-checked result about the compiled code.\n* Write down every assumption your proof depends on, so later proofs can reuse it.\n* Test your models against what the software actually does. When the implementation or the proof disagrees with your spec, fix the spec.\n* Find ways for agents to handle larger proofs. That might mean decomposing obligations differently, automating a class of lemma that keeps coming up, or lifting a guarantee from a low-level model to an interface other code depends on.\n\nYou'll work closely with Jad Ghalayini, cofounder and Chief Science Officer.\n\nWhat we're looking for\n\n* You've taken formal methods or programming languages work from an open question to a checked result. That could be a mechanized proof, a verified compiler pass, a semantics, or a proof tool.\n* You've used Lean, Rocq, Isabelle, or HOL seriously, and you know where each one hurts.\n* You can explain what a specification assumes, and why it's the right thing to prove.\n\nNice to have\n\n* A PhD in computer science, mathematics, statistics, or physics\n* IMO, IOI, IPhO, or similar olympiad experience\n* Experience with machine-code semantics, binary analysis, decompilation, or symbolic execution\n* Compiler internals, especially translation validation\n* Memory models and concurrency\n\nHow to apply\n\nApply through this posting with one piece of work you're proud of. Include a paragraph on the assumption that nearly broke it. We consider exceptional remote candidates, and we're open to paid academic collaborations.",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://www.ycombinator.com/companies/autoresearch-inc/jobs/b5iOxL0-member-of-technical-staff-research-formal-methods",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/older/resumes/autoresearch-inc--member-of-technical-staff-research-formal-methods--bfec21ef.docx",
+ "output_status": "builder/older/status/autoresearch-inc--member-of-technical-staff-research-formal-methods--bfec21ef.json",
+ "output_answers": "builder/older/answers/autoresearch-inc--member-of-technical-staff-research-formal-methods--bfec21ef.json",
+ "output_cover_letter": "builder/older/cover_letters/autoresearch-inc--member-of-technical-staff-research-formal-methods--bfec21ef.docx",
+ "job_link": "https://www.ycombinator.com/companies/autoresearch-inc/jobs/b5iOxL0-member-of-technical-staff-research-formal-methods",
+ "apply_link": "https://www.ycombinator.com/companies/autoresearch-inc/jobs/b5iOxL0-member-of-technical-staff-research-formal-methods",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}
