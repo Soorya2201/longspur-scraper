@@ -1,0 +1,60 @@
+{
+ "job_id": "weave-robotics--robotics-software-engineer-simulation--76d64253",
+ "date_folder": "2026-12-10",
+ "key": "yc:129344",
+ "company": "Weave Robotics",
+ "title": "Robotics Software Engineer, Simulation",
+ "url": "https://www.ycombinator.com/companies/weave-robotics/jobs/JcrmsFB-robotics-software-engineer-simulation",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 78,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 3.0,
+ "yoe_evidence": "- 3+ years building simulation or robotics software, with deep hands-on experien",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c++",
+  "gpu",
+  "perception",
+  "python",
+  "reinforcement learning",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [
+  "slam"
+ ],
+ "warnings": [
+  "asks 3+ yrs"
+ ],
+ "salary": "",
+ "posted_at": "2026-12-10T17:46:21Z",
+ "first_seen": "2026-12-30T17:58:19Z",
+ "job_description": "Join Us, and Ship Robots\n\nWeave was founded to build the robots we’d want to have in our own home. We believe the next generation of robotics will transform everyday life by enabling people to do more and to reclaim time to spend on what’s important.\n\nWe also believe robots are in a sense like any other product: to matter, they have to ship. Our robots are already operating in real homes and businesses, giving us the opportunity to rapidly improve from real-world experience. With a growing team, strong customer demand, and capital for expansion, we’re entering an exciting stage of growth—and we’re looking for people with exceptional talent and standards to help bring home robotics to millions of households.\n\nThe Role\n\nSimulation is essential at nearly every level of our stack: validating kinematics, iterating on controls research, stress testing new mechanisms, trying new manipulation strategies, and proving out the robustness of our planning and SLAM stack. How fast all of those loops run, and how honestly simulation predicts hardware, is decided by the software this role owns.\n\nYou'll build our simulation platform as a core product with customers across the company: the environments, the models, and the fidelity work that makes \"it works in sim\" mean something.\n\nResponsibilities\n\n- Own the sim stack. Isaac Lab, MuJoCo, or equivalent: environments, assets, robot models, and the tooling around them, kept current with every hardware revision that ships.\n\n- Model what matters. Actuator models (torque limits, friction, thermal behavior) and contact parameters identified against dyno and robot data with the motor control and controls teams; you know which fidelity buys transfer and which buys nothing.\n\n- Make training fast. GPU-parallel environment throughput, profiling, and the determinism and seeding discipline that make experiments reproducible.\n\n- Serve sim-to-real. System-identification pipelines, domain randomization tooling, and honest side-by-side measurement of where simulation and hardware disagree.\n\n- Catch regressions before hardware does. Scenario and regression suites that run controllers and policies in sim on every change.\n\n- Keep assets true. The pipeline from CAD and robot description to sim-ready assets, so simulation tracks the robot we actually build.\n\nWhat You'll Bring\n\n- 3+ years building simulation or robotics software, with deep hands-on experience in at least one modern robotics simulator (Isaac Lab/Isaac Sim, MuJoCo, Drake, or similar).\n\n- Physics literacy: knowledge of contact solvers, fabrics solvers, integrators, and friction models, including the specific limits of each.\n\n- Strong Python and C++ and the engineering habits to make a research-facing platform reliable.\n\n- Performance skill: you've profiled and scaled GPU-parallel workloads and treat environment throughput as a feature.\n\n- Respect for the real robot. You've compared sim to hardware honestly and changed the sim.\n\nNice to Have\n\n- RL training experience: you've been the customer of a sim stack and remember what hurt.\n\n- Rendering or synthetic-data experience for perception training.\n\n- USD or asset-pipeline experience at scale.",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://www.ycombinator.com/companies/weave-robotics/jobs/JcrmsFB-robotics-software-engineer-simulation",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/2026-12-10/resumes/weave-robotics--robotics-software-engineer-simulation--76d64253.docx",
+ "output_status": "builder/2026-12-10/status/weave-robotics--robotics-software-engineer-simulation--76d64253.json",
+ "output_answers": "builder/2026-12-10/answers/weave-robotics--robotics-software-engineer-simulation--76d64253.json",
+ "output_cover_letter": "builder/2026-12-10/cover_letters/weave-robotics--robotics-software-engineer-simulation--76d64253.docx",
+ "job_link": "https://www.ycombinator.com/companies/weave-robotics/jobs/JcrmsFB-robotics-software-engineer-simulation",
+ "apply_link": "https://www.ycombinator.com/companies/weave-robotics/jobs/JcrmsFB-robotics-software-engineer-simulation",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "job_id": "weave-robotics--ml-research-engineer-data--6a58c128",
+ "date_folder": "2026-12-10",
+ "key": "yc:129375",
+ "company": "Weave Robotics",
+ "title": "ML Research Engineer, Data",
+ "url": "https://www.ycombinator.com/companies/weave-robotics/jobs/r2Shpjk-ml-research-engineer-data",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 87,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "airflow",
+  "aws",
+  "c++",
+  "debugging",
+  "embeddings",
+  "evaluation",
+  "fine-tuning",
+  "machine learning",
+  "python",
+  "robotics",
+  "spark",
+  "statistics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-10T17:46:21Z",
+ "first_seen": "2026-12-30T17:58:19Z",
+ "job_description": "Join Us, and Ship Robots\n\nWeave was founded to build the robots we’d want to have in our own home. We believe the next generation of robotics will transform everyday life by enabling people to do more and to reclaim time to spend on what’s important.\n\nWe also believe robots are in a sense like any other product: to matter, they have to ship. Our robots are already operating in real homes and businesses, giving us the opportunity to rapidly improve from real-world experience. With a growing team, strong customer demand, and capital for expansion, we’re entering an exciting stage of growth—and we’re looking for people with exceptional talent and standards to help bring home robotics to millions of households.\n\nThe Role\n\nMost robot learning research is graded on evals that don't survive contact with the field. Ours is graded by robots doing useful work in real homes and businesses, every day. Our fleet generates robot data at terabyte scale that’s ingested by training runs every week. Our models are only as good as what we feed them, and you’ll architect and build the pipeline that drives their behavior.\n\nYou'll turn raw fleet data (video, proprioception, actions, sensor streams) into the datasets our models train on, and follow that data into the training loop: sampling ratios, data mixes, and curricula are decisions you'll shape with the research team. The job is equal parts data engineering and data understanding: build the platform that processes millions of episodes and feeds them to training, and know the data well enough to say what correlates with good and bad model behavior.\n\nResponsibilities\n\n- Know the data: characterize coverage, redundancy, and drift: spectral analysis on time-series, distributional statistics, clustering over embeddings.\n\n- Find the needles: dig bad data out of terabytes of episodes: bad trajectories, bad annotations, dropped frames, desynced streams, then automate the catch so it never gets through again.\n\n- Build the data lifecycle: curation, preprocessing, annotation, augmentation, versioning, and the training-ingest formats and loaders that serve it at full throughput.\n\n- Use models as instruments: embedding search to mine scenarios, model loss and disagreement as quality signals, VLM-assisted filtering and labeling.\n\n- Improve models through data: partner with researchers on model failures, then build the datasets, processing steps and samplers that target specific capabilities and failure modes, and own the sampling and mixture decisions that go into each run.\n\n- Build the eval datasets and benchmarks that measure performance across tasks, environments, embodiments, and model versions.\n\nWhat You'll Bring\n\n- Data engineering at scale: pipelines over terabytes, object stores (S3, GCS), distributed storage, and indexing.\n\n- Training ingest: high-throughput formats and dataloaders.\n\n- Working ML experience: you can launch a fine-tune, read a loss curve, and design an ablation to test a data hypothesis.\n\n- Analytical range: signal processing and statistics on real sensor data, and unsupervised structure-finding (PCA, UMAP, clustering) when the labels don't exist yet.\n\n- Data debugging: you can trace a problem from sensor drift through a corrupted episode to a pipeline failure.\n\n- Strong Python and software engineering fundamentals. C++ is a plus.\n\nNice to Have\n\n- Batch processing at scale: Ray, Spark, or Dask over terabytes, with cost and throughput judgment.\n\n- Workflow orchestration in production: Airflow, Kubeflow, or similar, with retries and monitoring.\n\n- Robotics data pitfalls: timestamps, clock domains, and sensor modality quirks.\n\n- Robot learning exposure: you’ve trained policies (VLAs, world models, RL) and can tell a data problem from a model problem.",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://www.ycombinator.com/companies/weave-robotics/jobs/r2Shpjk-ml-research-engineer-data",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/2026-12-10/resumes/weave-robotics--ml-research-engineer-data--6a58c128.docx",
+ "output_status": "builder/2026-12-10/status/weave-robotics--ml-research-engineer-data--6a58c128.json",
+ "output_answers": "builder/2026-12-10/answers/weave-robotics--ml-research-engineer-data--6a58c128.json",
+ "output_cover_letter": "builder/2026-12-10/cover_letters/weave-robotics--ml-research-engineer-data--6a58c128.docx",
+ "job_link": "https://www.ycombinator.com/companies/weave-robotics/jobs/r2Shpjk-ml-research-engineer-data",
+ "apply_link": "https://www.ycombinator.com/companies/weave-robotics/jobs/r2Shpjk-ml-research-engineer-data",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}

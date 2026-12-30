@@ -1,0 +1,63 @@
+{
+ "job_id": "weave-robotics--3d-perception-slam-engineer--f68f4869",
+ "date_folder": "2026-12-10",
+ "key": "yc:129376",
+ "company": "Weave Robotics",
+ "title": "3D Perception & SLAM Engineer",
+ "url": "https://www.ycombinator.com/companies/weave-robotics/jobs/8M3ktpN-3d-perception-slam-engineer",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 69,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 3.0,
+ "yoe_evidence": "- Strong vSLAM expertise: 3+ years’ experience building vision-based SLAM and sensor calibration for rea",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "algorithms",
+  "c++",
+  "debugging",
+  "embedded",
+  "optimization",
+  "perception",
+  "python",
+  "robotics",
+  "transformers"
+ ],
+ "jd_skills_missing_from_resume": [
+  "slam"
+ ],
+ "warnings": [
+  "asks 3+ yrs"
+ ],
+ "salary": "",
+ "posted_at": "2026-12-10T17:46:21Z",
+ "first_seen": "2026-12-30T17:58:19Z",
+ "job_description": "Join Us, and Ship Robots\n\nWeave was founded to build the robots we’d want to have in our own home. We believe the next generation of robotics will transform everyday life by enabling people to do more and to reclaim time to spend on what’s important.\n\nWe also believe robots are in a sense like any other product: to matter, they have to ship. Our robots are already operating in real homes and businesses, giving us the opportunity to rapidly improve from real-world experience. With a growing team, strong customer demand, and capital for expansion, we’re entering an exciting stage of growth—and we’re looking for people with exceptional talent and standards to help bring home robotics to millions of households.\n\nThe Role\n\nAs Weave’s robots operate in real customer homes, they need to constantly understand where they are and how the world around them is changing. Unlike robots operating in mapped warehouses or other controlled environments, they must localize reliably through changing lighting, moving people and objects, visually sparse spaces, and environments that evolve from day to day.\n\nAs a 3D Perception & SLAM Engineer at Weave, you’ll build the localization, mapping, and navigation systems that make this possible. You’ll work across state estimation, sensor fusion, calibration, and perception infrastructure to turn cameras, IMUs, odometry, and other onboard sensing into an accurate, real-time understanding of the robot and its environment. This role straddles application and research: you’ll be pushing the boundaries of established techniques and investigating how to apply new, end-to-end learned methods in our stack.\n\nResponsibilities\n\n- Build production-grade vSLAM: Build and optimize Weave’s indoor vSLAM and localization system by fusing cameras, IMUs, wheel odometry, and other onboard sensors to deliver robust, real-time robot localization.\n\n- Develop sensor infrastructure: Build software infrastructure for sensor calibration, synchronization, and data fusion to ensure accurate, low-latency perception across the robot platform.\n\n- Own the localization stack: Architect localization and mapping from core estimation algorithms through sensor integration, enabling reliable operation in dynamic indoor environments.\n\n- Advance the state of the art: Explore and evaluate new approaches to localization and mapping, combining proven geometric methods with learned techniques and bringing promising research into production on real robots.\n\n- Optimize for the real world: Improve the robustness, computational efficiency, and power consumption of perception systems designed to operate continuously in customers’ homes.\n\n- Debug on real robots: Diagnose localization failures using logs, recorded sensor data, simulation, and deployed hardware, turning difficult real-world edge cases into systematic improvements.\n\nWhat You'll Bring\n\n- Strong vSLAM expertise: 3+ years’ experience building vision-based SLAM and sensor calibration for real-world robotic applications.\n\n- State estimation fundamentals: Deep understanding of state estimation, sensor fusion, probabilistic estimation, and techniques such as Kalman filtering, factor graphs, bundle adjustment, or nonlinear optimization.\n\n- Multi-sensor systems experience: Strong experience with multi-sensor calibration, time synchronization, and integrating cameras, IMUs, odometry and/or LiDAR into robust perception pipelines operating within strict realtime constraints.\n\n- Excellent software engineering skills: Experience writing production-quality software in C++ or Python. Experience with ROS, embedded systems, or high-performance inference frameworks is a plus.\n\nNice to Have\n\n- Experience building localization systems robust to dynamic scenes, changing environments, sensor degradation, or long-duration operation.\n\n- Experience building SLAM systems for mobile manipulators.\n\n- Experience evaluating or integrating learned components for visual odometry, feature extraction and matching, depth, or place recognition.\n\n- Experience with learned or end-to-end approaches to visual odometry, localization, mapping, depth estimation, feature extraction/matching, or sensor fusion.\n\n- Experience with state of the art 3D reconstruction.\n\n- Familiarity with visual geometry transformers, gaussian splatting, VLAs.\n\n- Contributions to OSS SLAM systems or published work in the area.",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://www.ycombinator.com/companies/weave-robotics/jobs/8M3ktpN-3d-perception-slam-engineer",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/2026-12-10/resumes/weave-robotics--3d-perception-slam-engineer--f68f4869.docx",
+ "output_status": "builder/2026-12-10/status/weave-robotics--3d-perception-slam-engineer--f68f4869.json",
+ "output_answers": "builder/2026-12-10/answers/weave-robotics--3d-perception-slam-engineer--f68f4869.json",
+ "output_cover_letter": "builder/2026-12-10/cover_letters/weave-robotics--3d-perception-slam-engineer--f68f4869.docx",
+ "job_link": "https://www.ycombinator.com/companies/weave-robotics/jobs/8M3ktpN-3d-perception-slam-engineer",
+ "apply_link": "https://www.ycombinator.com/companies/weave-robotics/jobs/8M3ktpN-3d-perception-slam-engineer",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}

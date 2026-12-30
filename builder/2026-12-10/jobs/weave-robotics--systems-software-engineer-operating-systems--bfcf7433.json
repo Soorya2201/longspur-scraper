@@ -1,0 +1,64 @@
+{
+ "job_id": "weave-robotics--systems-software-engineer-operating-systems--bfcf7433",
+ "date_folder": "2026-12-10",
+ "key": "yc:129357",
+ "company": "Weave Robotics",
+ "title": "Systems Software Engineer, Operating Systems",
+ "url": "https://www.ycombinator.com/companies/weave-robotics/jobs/62Km2VF-systems-software-engineer-operating-systems",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 81,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 3.0,
+ "yoe_evidence": "- Deep Linux internals: 3+ years working at the OS level. Schedulers, memory, filesystems, and the ker",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c++",
+  "debugging",
+  "embedded",
+  "gpu",
+  "linux",
+  "networking",
+  "optimization",
+  "robotics",
+  "rust",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [
+  "slam"
+ ],
+ "warnings": [
+  "asks 3+ yrs"
+ ],
+ "salary": "",
+ "posted_at": "2026-12-10T17:46:21Z",
+ "first_seen": "2026-12-30T17:58:19Z",
+ "job_description": "Join Us, and Ship Robots\n\nWeave was founded to build the robots we’d want to have in our own home. We believe the next generation of robotics will transform everyday life by enabling people to do more and to reclaim time to spend on what’s important.\n\nWe also believe robots are in a sense like any other product: to matter, they have to ship. Our robots are already operating in real homes and businesses, giving us the opportunity to rapidly improve from real-world experience. With a growing team, strong customer demand, and capital for expansion, we’re entering an exciting stage of growth—and we’re looking for people with exceptional talent and standards to help bring home robotics to millions of households.\n\nThe Role\n\nOur robots run real-time control, GPU inference, SLAM, camera pipelines, teleoperation, and networking on a compute platform we design ourselves: custom carrier boards, MCUs, and the sensor architecture around them. As a Systems Software Engineer focused on the OS, you'll own the OS layer and the IPC layer that connects it all: the kernel and its real-time behavior, scheduling, memory management, user-space drivers, time synchronization, and the shared-memory transport that moves data between processes with minimal copies and bounded latency. You'll also own how the system operates unattended: boot, OTA updates with rollback, service supervision, crash capture, and health monitoring.\n\nYour software is the layer every other team builds on, and it ships on every robot. When new hardware arrives, you'll bring it up alongside electrical, controls, and robotics engineers.\n\nResponsibilities\n\n- System architecture: Design and implement the core systems that every robotics application depends on, including on-device and remote networking, IPC, scheduling, synchronization, and resource management.\n\n- Understand and optimize system performance: Profile, optimize, and understand the tradeoffs between CPU utilization, latency, throughput, memory usage, and scheduling behavior across the robotics software stack.\n\n- Design for reliability: Build diagnostics, health monitoring, and fault-handling systems that improve robot robustness and serviceability.\n\n- Debug across the stack: Investigate issues spanning hardware, firmware, and robotics software.\n\nWhat You'll Bring\n\n- Deep Linux internals: 3+ years working at the OS level. Schedulers, memory, filesystems, and the kernel/userspace boundary.\n\n- Modern C++: Strong proficiency developing production-quality C++ software for embedded or real-time systems.\n\n- Systems programming: Strong understanding of Linux systems programming, including threading, synchronization, memory management, IPC, scheduling, and performance optimization, along with experience with the embedded Linux stack, including U-Boot, device trees, kernel configuration, DMA, and Buildroot or Yocto.\n\n- Hardware/software debugging: Comfortable reading schematics, probing hardware with oscilloscopes and logic analyzers, and debugging issues that span electrical, firmware, and software boundaries. Experience using tools like gdb, strace, ltrace and others to understand system behavior.\n\nNice to Have\n\n- Experience with Embedded Linux platform work: U-Boot, device trees, kernel config, DMA and the like.\n\n- Experience with secure boot, firmware update systems, or OTA infrastructure.\n\n- Experience with microcontrollers, device drivers, peripherals, board support packages, and custom hardware bring-up.\n\n- Experience with Rust is a plus.",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://www.ycombinator.com/companies/weave-robotics/jobs/62Km2VF-systems-software-engineer-operating-systems",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/2026-12-10/resumes/weave-robotics--systems-software-engineer-operating-systems--bfcf7433.docx",
+ "output_status": "builder/2026-12-10/status/weave-robotics--systems-software-engineer-operating-systems--bfcf7433.json",
+ "output_answers": "builder/2026-12-10/answers/weave-robotics--systems-software-engineer-operating-systems--bfcf7433.json",
+ "output_cover_letter": "builder/2026-12-10/cover_letters/weave-robotics--systems-software-engineer-operating-systems--bfcf7433.docx",
+ "job_link": "https://www.ycombinator.com/companies/weave-robotics/jobs/62Km2VF-systems-software-engineer-operating-systems",
+ "apply_link": "https://www.ycombinator.com/companies/weave-robotics/jobs/62Km2VF-systems-software-engineer-operating-systems",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}

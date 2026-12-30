@@ -1,0 +1,64 @@
+{
+ "job_id": "weave-robotics--ml-research-engineer-training--6a7fee25",
+ "date_folder": "2026-12-10",
+ "key": "yc:129370",
+ "company": "Weave Robotics",
+ "title": "ML Research Engineer, Training",
+ "url": "https://www.ycombinator.com/companies/weave-robotics/jobs/qg4J4qA-ml-research-engineer-training",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 89,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "cuda",
+  "data pipelines",
+  "debugging",
+  "distributed training",
+  "evaluation",
+  "fine-tuning",
+  "gcp",
+  "gpu",
+  "inference optimization",
+  "jax",
+  "kubernetes"
+ ],
+ "jd_skills_missing_from_resume": [
+  "tensorrt"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-10T17:46:21Z",
+ "first_seen": "2026-12-30T17:58:19Z",
+ "job_description": "Join Us, and Ship Robots\n\nWeave was founded to build the robots we’d want to have in our own home. We believe the next generation of robotics will transform everyday life by enabling people to do more and to reclaim time to spend on what’s important.\n\nWe also believe robots are in a sense like any other product: to matter, they have to ship. Our robots are already operating in real homes and businesses, giving us the opportunity to rapidly improve from real-world experience. With a growing team, strong customer demand, and capital for expansion, we’re entering an exciting stage of growth—and we’re looking for people with exceptional talent and standards to help bring home robotics to millions of households.\n\nThe Role\n\nMost robot learning research is graded on evals that don't survive contact with the field. Ours is graded by robots doing useful work in real homes and businesses, every day. We're one of the first companies with a deployed fleet generating real-world robot data at terabyte scale. The pipeline and training stack you build are what turns that data into capability.\n\nModel quality is set as much by training as by architecture: what data gets in, how it's sampled, whether the run is stable, or whether a silent bug ate the gradient three days ago. You'll own that layer from raw fleet uploads to the batch that hits the GPU. When the stack is right, ideas become models in training in days, and deployed in weeks.\n\nResponsibilities\n\n- Build training stack end to end: distributed training, data loading, checkpointing, run orchestration, experiment tracking.\n\n- Large-scale data handling: Develop high-throughput data ingestion, transformation, and storage systems capable of processing terabytes of multimodal robot data, including video, proprioception, and sensor streams.\n\n- Optimize research productivity: Grow the codebase that makes experiments reproducible, scalable, and easy to launch, monitor, retry/recover, and debug.\n\n- Sampling and curation: Drive sampling and curation decisions that show up in model behavior.\n\n- Make runs fast and honest: profile and fix throughput bottlenecks, chase down loss spikes and silent data bugs, keep results reproducible enough to trust: from data loading to GPU kernels.\n\n- From research to production: Turn research prototypes into infrastructure the whole team trains on.\n\nWhat You'll Bring\n\n- ML system expertise: Deep PyTorch or JAX experience, including multi-node distributed training (FSDP, DDP, or equivalent) on real workloads.\n\n- Performance engineering: Experience profiling and optimizing GPU utilization, data pipelines, I/O bottlenecks, memory usage, and distributed training performance, including CUDA-level profiling tools (e.g. Nsight Systems) and NCCL tuning.\n\n- Training run judgement: You can read a loss curve, tell instability from a data bug and know when to kill a run.\n\nNice to Have\n\n- Robot learning exposure: you’ve trained policies (VLAs, world models, RL) and can tell a data problem from a model problem.\n\n- Cluster and cloud infrastructure experience: Kubernetes, SLURM, GCP/AWS.\n\n- Large-scale post-training experience: SFT, reward modeling, RL fine-tuning.\n\n- On-robot inference optimization experience: TensorRT, quantization, distillation.\n\n- CUDA or Triton kernel work.\n\n- Experience with video-heavy datasets: transcoding, chunking, and the storage/compute tradeoffs of training on video at scale.",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://www.ycombinator.com/companies/weave-robotics/jobs/qg4J4qA-ml-research-engineer-training",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/2026-12-10/resumes/weave-robotics--ml-research-engineer-training--6a7fee25.docx",
+ "output_status": "builder/2026-12-10/status/weave-robotics--ml-research-engineer-training--6a7fee25.json",
+ "output_answers": "builder/2026-12-10/answers/weave-robotics--ml-research-engineer-training--6a7fee25.json",
+ "output_cover_letter": "builder/2026-12-10/cover_letters/weave-robotics--ml-research-engineer-training--6a7fee25.docx",
+ "job_link": "https://www.ycombinator.com/companies/weave-robotics/jobs/qg4J4qA-ml-research-engineer-training",
+ "apply_link": "https://www.ycombinator.com/companies/weave-robotics/jobs/qg4J4qA-ml-research-engineer-training",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}

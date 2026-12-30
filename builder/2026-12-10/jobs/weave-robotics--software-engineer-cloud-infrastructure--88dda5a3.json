@@ -1,0 +1,66 @@
+{
+ "job_id": "weave-robotics--software-engineer-cloud-infrastructure--88dda5a3",
+ "date_folder": "2026-12-10",
+ "key": "yc:129345",
+ "company": "Weave Robotics",
+ "title": "Software Engineer, Cloud Infrastructure",
+ "url": "https://www.ycombinator.com/companies/weave-robotics/jobs/brezs1H-software-engineer-cloud-infrastructure",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 84,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 3.0,
+ "yoe_evidence": "- 3+ years building backend or media infrastructure in production, with real own",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "backend",
+  "databases",
+  "debugging",
+  "distributed systems",
+  "docker",
+  "gpu",
+  "inference optimization",
+  "kubernetes",
+  "machine learning",
+  "networking",
+  "rest apis",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [
+  "asks 3+ yrs"
+ ],
+ "salary": "",
+ "posted_at": "2026-12-10T17:46:21Z",
+ "first_seen": "2026-12-30T17:58:19Z",
+ "job_description": "Join Us, and Ship Robots\n\nWeave was founded to build the robots we’d want to have in our own home. We believe the next generation of robotics will transform everyday life by enabling people to do more and to reclaim time to spend on what’s important.\n\nWe also believe robots are in a sense like any other product: to matter, they have to ship. Our robots are already operating in real homes and businesses, giving us the opportunity to rapidly improve from real-world experience. With a growing team, strong customer demand, and capital for expansion, we’re entering an exciting stage of growth—and we’re looking for people with exceptional talent and standards to help bring home robotics to millions of households.\n\nThe Role\n\nCloud inference, teleoperation, and the companion app all run on infrastructure you'll own. As a Cloud Infrastructure Engineer, you'll build the networking stack that connects robots to GPUs, teleoperators, and customers’ companion apps. You’ll design and implement protocols that keep those connections working on imperfect home networks, and the backend that manages a growing fleet across many customers.\n\nThe core problems are real-time: routing a robot to available GPU capacity with latency low enough for closed-loop inference, keeping teleoperation streams stable through jitter and packet loss, and degrading gracefully when the network does. What you build directly sets how responsive every robot in the fleet feels day to day.\n\nResponsibilities\n\n- Build our distributed infra: Design backend services that coordinate robots, cloud compute, teleoperators, and customer applications across unreliable networks and partial failures. Build for fault tolerance, idempotency, consistency, scalability, and graceful degradation as the fleet grows.\n\n- Serve cloud inference: Build low-latency serving infrastructure for models robots call mid-task, including connection management, GPU scheduling and utilization, autoscaling, load balancing, and graceful degradation when connectivity or compute capacity is constrained.\n\n- Build the product backend: Develop APIs and services for fleet, customer, and robot state, backed by well-designed data models and production databases. Own schema evolution, migrations, performance, backup, and recovery as these systems scale.\n\n- Secure robot-to-cloud communication: Build authentication, authorization, device identity, credential provisioning and rotation, and secure communication between robots and cloud services, partnering with Security from architecture through deployment.\n\n- Build the real-time transport stack: Own low-latency media and control transport end-to-end: connection lifecycle, NAT traversal on real home networks, encrypted transport, congestion control, jitter handling, and the latency budget teleoperation depends on.\n\n- Fleet telemetry. Ingestion, storage, and query of logs and metrics from every robot in the field, serving engineering, fleet operations, and ML data needs.\n\n- Own production reliability: Define SLOs and build monitoring, alerting, deployment, and incident-response systems that keep critical fleet services available and make failures diagnosable.\n\nWhat You'll Bring\n\n- 3+ years building backend or media infrastructure in production, with real ownership of systems under load.\n\n- Real-time networking depth. You've built or operated low-latency streaming systems over UDP, debugged NAT traversal failures across home routers, reasoned about congestion control, and read protocol source when documentation ran out; you didn't just call an SDK.\n\n- Cloud infrastructure knowledge: Experience operating production cloud infrastructure using infrastructure-as-code and containerization tools such as Terraform/OpenTofu, Ansible, Docker, and Kubernetes, with hands-on experience deploying, monitoring, and debugging services in production.\n\n- Networking fluency: Deep understanding of UDP/TCP, NAT traversal, STUN/TURN/ICE, congestion control, packet loss, jitter, and the realities of consumer Wi-Fi and home networking.\n\n- Cloud & device security: Familiarity with TLS/mTLS, PKI, certificates, KMS/HSMs, secrets management, device identity, and credential provisioning and rotation for connected devices or distributed systems.\n\n- Production data experience: schema design, migrations, and operational care for databases customers depend on.\n\nNice to Have\n\n- Media pipeline knowledge: codecs, rate control, jitter buffers, and where quality goes to die.\n\n- Contributions to aiortc, Pion, LiveKit, or similar RTC projects.\n\n- Inference serving or robotics/IoT fleet infrastructure experience.\n\n- Experience with GPU infrastructure, model serving, inference scheduling, or other high-performance compute workloads.",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://www.ycombinator.com/companies/weave-robotics/jobs/brezs1H-software-engineer-cloud-infrastructure",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/2026-12-10/resumes/weave-robotics--software-engineer-cloud-infrastructure--88dda5a3.docx",
+ "output_status": "builder/2026-12-10/status/weave-robotics--software-engineer-cloud-infrastructure--88dda5a3.json",
+ "output_answers": "builder/2026-12-10/answers/weave-robotics--software-engineer-cloud-infrastructure--88dda5a3.json",
+ "output_cover_letter": "builder/2026-12-10/cover_letters/weave-robotics--software-engineer-cloud-infrastructure--88dda5a3.docx",
+ "job_link": "https://www.ycombinator.com/companies/weave-robotics/jobs/brezs1H-software-engineer-cloud-infrastructure",
+ "apply_link": "https://www.ycombinator.com/companies/weave-robotics/jobs/brezs1H-software-engineer-cloud-infrastructure",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}
