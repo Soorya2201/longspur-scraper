@@ -1,0 +1,132 @@
+{
+ "job_id": "sieve--member-of-technical-staff-internal-platform--d64aa3ae",
+ "date_folder": "2026-12-30",
+ "key": "ashby:e7073694-b2de-4dd1-bcc7-e78ba942d638",
+ "company": "Sieve",
+ "title": "Member of Technical Staff, Internal Platform",
+ "url": "https://jobs.ashbyhq.com/sieve/e7073694-b2de-4dd1-bcc7-e78ba942d638",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 69,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "databases",
+  "kubernetes",
+  "machine learning",
+  "python",
+  "rest apis",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [
+  "swift",
+  "terraform"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-30T21:10:27Z",
+ "first_seen": "2026-12-30T21:58:08Z",
+ "job_description": "ABOUT US\n\nSieve is a multimodal data lab building training datasets and evaluation environments for frontier AI across audiovisual modeling, robotics, and multimodal interaction. We combine exabyte-scale data infrastructure, global data collection operations, and multimodal research to help machines learn how the world looks, sounds, moves, and responds.\n\nWe're a team of about 45 people working with leading AI labs. Our investors include Matrix Partners https://matrix.vc/, Swift Ventures https://swift.vc/, Y Combinator https://www.ycombinator.com/, and AI Grant https://aigrant.com/.\n\n\n\n\nWHY NOW\n\nWe process petabytes of multimodal data and run millions of jobs a day. As we expand into new countries and add more video and ML processing stages, even a routine change can get complicated. How does an engineer know a new model improves video quality? If it fails in production, how quickly can they roll it back?\n\nOur Internal Platform team builds the systems that let engineers and researchers answer those questions and act on them independently.\n\n\n\n\nABOUT THE ROLE\n\nYou'll build shared infrastructure, APIs, and developer tools for Sieve's engineering, research, and operations teams. You'll work directly with the people who use your software, see where they get stuck, and follow your changes through rollout to find out what improved.\n\nYou'll own projects from design through rollout. That might mean tracing a slow query back to a schema decision or designing how teams across Sieve deploy their pipelines. You'll have room to propose changes and work with teammates to test your ideas in production.\n\n\n\n\nEXAMPLES OF PROBLEMS YOU'LL SOLVE\n\n - Multi-cloud infrastructure. Make launching video processing in a new country a configuration change. Keep sensitive footage in-country while giving engineers the same deployment workflow across cloud providers.\n\n - ClickHouse performance. Make interactive queries fast across 190+ billion rows and 100+ TB of raw data. Trace slow queries, redesign schemas, and eliminate unnecessary full-table scans.\n\n - Video and ML evaluations. Build regression tests for 180+ independent processing stages. Figure out how to distinguish a real drop in quality from normal variation when a model gives different results on every run.\n\n - Pipeline releases. Give engineers one API to deploy immutable pipeline versions and roll back quickly across workloads running millions of jobs a day.\n\n\n\n\nWHAT YOU'LL DO\n\n - Turn recurring manual work into tools and services other teams can use independently.\n\n - Build observability into the systems you ship so engineers can diagnose failures and understand performance and cost.\n\n - Investigate production issues and fix the underlying causes.\n\n - Work with users to test designs, migrate existing workflows, and measure whether the changes made their work easier.\n\n\n\n\nWHAT WE'RE LOOKING FOR\n\nWe're interested in a system you've built or improved, whether at work, in open source, or on your own. What was the hardest technical decision you made, and how did you know it worked?\n\n - You write clear, well-tested software in Python, Go, or a similar language.\n\n - You understand API design, databases, and how services communicate.\n\n - You can explain how you tracked down a difficult bug and verified the fix.\n\n - You enjoy learning unfamiliar systems and explaining technical tradeoffs to teammates.\n\n - You take responsibility for seeing work through, including occasional late nights and weekends when needed.\n\n - You work in person at our San Francisco headquarters.\n\n\n\n\nBONUS\n\n - Experience building tools that other engineers use regularly.\n\n - Hands-on work with Kubernetes, Terraform, GitOps, or multiple cloud providers.\n\n - Experience with analytical databases, distributed compute, or ML evaluation systems.\n\n - Experience as an early engineer at a fast-growing startup.\n\n\n\n\nBENEFITS\n\n - 401(k) and full health insurance\n\n - Breakfast, lunch, dinner, and your choice of snacks\n\n - Uber rides home covered",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/sieve/e7073694-b2de-4dd1-bcc7-e78ba942d638/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where are you currently based?",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to relocate to San Francisco? If you already live here, please click yes.",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you require sponsorship to work in the United States now or in the future?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If so, please describe your current visa status.",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Share something cool you've built",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-30T21:59:40Z"
+ },
+ "output_resume": "builder/2026-12-30/resumes/sieve--member-of-technical-staff-internal-platform--d64aa3ae.docx",
+ "output_status": "builder/2026-12-30/status/sieve--member-of-technical-staff-internal-platform--d64aa3ae.json",
+ "output_answers": "builder/2026-12-30/answers/sieve--member-of-technical-staff-internal-platform--d64aa3ae.json",
+ "output_cover_letter": "builder/2026-12-30/cover_letters/sieve--member-of-technical-staff-internal-platform--d64aa3ae.docx",
+ "job_link": "https://jobs.ashbyhq.com/sieve/e7073694-b2de-4dd1-bcc7-e78ba942d638",
+ "apply_link": "https://jobs.ashbyhq.com/sieve/e7073694-b2de-4dd1-bcc7-e78ba942d638/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Where are you currently based?",
+  "[ANSWER, required] Are you willing to relocate to San Francisco? If you already live here, please click yes.",
+  "[ANSWER, required] Will you require sponsorship to work in the United States now or in the future?",
+  "[ANSWER, optional] If so, please describe your current visa status.",
+  "[ANSWER, optional] Share something cool you've built",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Resume"
+ ]
+}
