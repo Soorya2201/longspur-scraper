@@ -6,6 +6,10 @@ keeps its own board as `origin` ("sweep:greenhouse:stripe") so closing works per
 
 Cheap by design: Greenhouse's job list without descriptions, then one detail request only for
 titles/locations that pass the filters (cached across scans). Ashby returns everything in one call.
+
+Lever, Workable, Rippling and BambooHR boards (added 2026-12-30) are read in lanes: one board at a time per system, with
+a pause, each board every few hours. A board that isn't due keeps its roles; only a board that was read can close them.
+
 Roles outside CA/TX are not collected, except 💵 US roles on Ashby boards (they come with descriptions, so
 main.py can keep those whose posted pay reaches $100k).
 """
@@ -13,12 +17,14 @@ from __future__ import annotations
 
 import logging
 import threading
+import time
 from concurrent.futures import ThreadPoolExecutor
 
 from .. import discover, locations as loc
 from ..http import session
 from ..models import Job
 from ..text import html_to_text
+from . import bamboohr, lever, rippling, workable
 from .ashby import fetch as ashby_fetch
 from .greenhouse import _ts
 
@@ -80,8 +86,48 @@ def _ashby(board: dict, ctx) -> list:
     return jobs
 
 
+# system -> (crawler, seconds between boards). api.lever.co asks for 1 s between requests; Workable answers 429 fast.
+LANES = {"lever": (lever.fetch, 1.0), "workable": (workable.fetch, 1.0),
+         "rippling": (rippling.fetch, 0.5), "bamboohr": (bamboohr.fetch, 0.3)}
+
+
+def _lane(ats: str, boards: list, ctx) -> list:
+    """[(origin, jobs)] for the boards of one system that are due, longest-unread first, until time runs out."""
+    cfg = ctx.profile.get("sweep", {}) or {}
+    every, deadline = float(cfg.get("lane_every_hours", 5)) * 3600, time.time() + 60 * float(cfg.get("lane_max_minutes", 6))
+    crawl, gap = LANES[ats]
+    last = {b["slug"]: (ctx.cache.get(f"sweep:lane:{ats}:{b['slug']}") or {}).get("at", 0) for b in boards}
+    out, refused = [], 0
+    for b in sorted((b for b in boards if time.time() - last[b["slug"]] >= every), key=lambda b: last[b["slug"]]):
+        if time.time() > deadline or refused >= 3:
+            break
+        origin, q = f"sweep:{ats}:{b['slug']}", _Quiet(ctx)
+        try:
+            jobs = crawl({"name": b["name"], "id": b["slug"]}, q)
+        except Exception as exc:
+            log.debug("sweep %s failed: %s", origin, exc)
+            if getattr(getattr(exc, "response", None), "status_code", None) == 429:
+                refused += 1                    # not marked as read: first in line next scan
+                time.sleep(gap)
+                continue
+            jobs = None
+        else:
+            refused = 0
+        ctx.cache.put(f"sweep:lane:{ats}:{b['slug']}", at=time.time())
+        if jobs is not None and q.market and loc.us_pool_on(ctx.profile):
+            with _US_PAY_LOCK:
+                ctx.sweep.setdefault("us_pay", []).extend((j, origin) for j in q.market)
+        for job in jobs or []:
+            job.origin = origin
+        out.append((origin, jobs))
+        time.sleep(gap)
+    return out
+
+
 def fetch(entry: dict, ctx) -> list:
-    boards = list(discover.load().get("boards", {}).values())
+    every_board = list(discover.load().get("boards", {}).values())
+    boards = [b for b in every_board if b["ats"] not in LANES]
+    lanes = {a: [b for b in every_board if b["ats"] == a] for a in LANES}
     workers = int(ctx.profile.get("sweep", {}).get("workers", 16))
 
     def one(board):
@@ -95,12 +141,16 @@ def fetch(entry: dict, ctx) -> list:
             job.origin = origin
         return origin, got
 
-    with ThreadPoolExecutor(workers) as ex:
+    with ThreadPoolExecutor(len(LANES)) as lane_ex, ThreadPoolExecutor(workers) as ex:
+        running = [lane_ex.submit(_lane, a, bs, ctx) for a, bs in lanes.items() if bs]
         results = list(ex.map(one, boards))
+        for f in running:
+            results += f.result()
     ok = {o for o, got in results if got is not None}
-    ctx.sweep = {"boards": len(boards), "ok": ok, "all": {o for o, _ in results},
+    ctx.sweep = {"boards": len(every_board), "ok": ok, "all": {f"sweep:{b['ats']}:{b['slug']}" for b in every_board},
+                 "waiting": len(every_board) - len(results),
                  "us_pay": ctx.sweep.get("us_pay", []),
                  "greenhouse": sum(1 for b in boards if b["ats"] == "greenhouse"),
                  "ashby": sum(1 for b in boards if b["ats"] == "ashby")}
-    ctx.stats.setdefault(entry["name"], {})["board_total"] = len(boards)
+    ctx.stats.setdefault(entry["name"], {})["board_total"] = len(every_board)
     return [job for _o, got in results if got for job in got]

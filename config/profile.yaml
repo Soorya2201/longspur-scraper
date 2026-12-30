@@ -217,6 +217,9 @@ sweep:
   enabled: true
   refresh_days: 7        # how often the board list is rebuilt (data/boards/registry.json)
   workers: 16
+  # Lever / Workable / Rippling / BambooHR: one board at a time per system; each board is re-read this often
+  lane_every_hours: 5
+  lane_max_minutes: 6
   common_crawl: true     # best effort; skipped when its index API is down
   # Web searches that find new boards (Firecrawl, ~10 credits each, once per refresh).
   # Empty the list to turn searching off.

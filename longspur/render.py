@@ -225,8 +225,8 @@ def stats_section(profile: dict, meta: dict) -> str:
            f"**{len(src)} companies** are crawled directly on their own careers site every 2 hours "
            f"(**{sum(1 for s in src if s.get('ok'))}** responded on the last scan, "
            f"{sum(1 for s in src if s.get('priority'))} of them 🎯 priority). On top of that:\n\n",
-           f"- 🔭 **Board sweep:** {st.get('sweep_boards', 0)} more Greenhouse / Ashby boards of companies not in the list "
-           f"({', '.join(f'{v} {k.title()}' for k, v in sorted(sweep_ats.items()))}); {st.get('sweep_ok', 0)} responded, "
+           f"- 🔭 **Board sweep:** {st.get('sweep_boards', 0)} more job boards of companies not in the list "
+           f"({', '.join(f'{v} {k.title()}' for k, v in sorted(sweep_ats.items()))}); {st.get('sweep_ok', 0)} answered this scan, {st.get('sweep_waiting', 0)} were read in the last few hours, "
            f"{st.get('sweep_kept', 0)} roles kept that no other source had.\n",
            "- 🔁 **SimplifyJobs New-Grad feed:** catches new-grad roles at companies we don't crawl.\n",
            "- **a16z speedrun talent network:** startup roles, refreshed daily.\n",

@@ -54,6 +54,9 @@ HOST_LIMITS = {
     "jobs.ashbyhq.com": 6,
     "api.lever.co": 6,
     "api.smartrecruiters.com": 4,
+    "apply.workable.com": 2,
+    "api.rippling.com": 3,
+    "ats.rippling.com": 4,
 }
 _host_sems: dict = {}
 _host_lock = threading.Lock()

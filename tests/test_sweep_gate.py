@@ -7,8 +7,9 @@ def test_california_sweep_roles_need_only_an_engineering_title():
     title = "Software Engineer – Frontend / Backend / Fullstack"
     assert sweep_gate(title, v, "bay") == (True, "")           # Padlet, San Francisco
     assert sweep_gate(title, v, "ca") == (True, "")            # Los Angeles, San Diego, ...
-    assert sweep_gate(title, v, "tx") == (False, "sweep: no entry-level signal")
-    assert sweep_gate(title, v, "remote_us") == (False, "sweep: no entry-level signal")
+    assert sweep_gate(title, v, "tx") == (True, "")            # no years asked: kept in Texas / US-remote too (2026-12-30)
+    assert sweep_gate(title, v, "remote_us") == (True, "")
+    assert sweep_gate("Data Analyst", v, "tx") == (False, "sweep: no entry-level signal")
     assert sweep_gate(title, v) == (False, "sweep: no entry-level signal")
 
 

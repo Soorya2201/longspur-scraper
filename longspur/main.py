@@ -410,6 +410,7 @@ def main(argv=None):
         "stats": {
             "in_scope": len(merged), "kept": len(kept), "drops": dict(sorted(drops.items(), key=lambda x: -x[1])),
             "sweep_ok": len(ctx.sweep.get("ok", ())), "sweep_boards": ctx.sweep.get("boards", 0),
+            "sweep_waiting": ctx.sweep.get("waiting", 0),
             "sweep_ats": dict(Counter(b["ats"] for b in discover.load().get("boards", {}).values())),
             "sweep_kept": sum(1 for _j, o, _v, _t in kept.values() if o.startswith("sweep:")),
         },

@@ -105,10 +105,17 @@ def pmap(fn, items, workers: int = 6) -> list:
             return fn(x)
         except Exception as exc:
             log.debug("detail fetch failed: %s", exc)
+            errors.append(exc)
             return None
 
+    items, errors = list(items), []
     with ThreadPoolExecutor(workers) as ex:
-        return [r for r in ex.map(safe, items) if r is not None]
+        got = [r for r in ex.map(safe, items) if r is not None]
+    # each failure is a role lost this scan: say so (Rippling's 403s went unnoticed for lack of this)
+    if errors and len(errors) >= max(1, len(items) // 4):
+        log.warning("DETAILS LOST: %d of %d job pages failed in %s: %s", len(errors), len(items),
+                    getattr(fn, "__module__", "?").rsplit(".", 1)[-1], str(errors[0])[:160])
+    return got
 
 
 def registry():

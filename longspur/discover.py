@@ -1,6 +1,6 @@
 """Board discovery for the 🔭 board sweep.
 
-Greenhouse and Ashby have no "list every company" API, so the sweep needs a list of board names
+Job-board systems have no "list every company" API, so the sweep needs a list of board names
 (slugs) to crawl. This module collects slugs from places that link to job boards, checks each one
 against the board API, and keeps the result in data/boards/registry.json:
 
@@ -26,9 +26,10 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+import requests
 import yaml
 
-from .http import get_text, post_json, session
+from .http import get_json, get_text, post_json, session
 
 log = logging.getLogger("longspur")
 
@@ -38,15 +39,21 @@ REGISTRY = ROOT / "data" / "boards" / "registry.json"
 SLUG_RE = {
     "greenhouse": re.compile(r"(?:job-boards|boards)(?:\.eu)?\.greenhouse\.io/(?:embed/job_board\?for=)?([A-Za-z0-9_-]+)"),
     "ashby": re.compile(r"jobs\.ashbyhq\.com/([A-Za-z0-9._%-]+)"),
+    "lever": re.compile(r"jobs\.lever\.co/([A-Za-z0-9._-]+)"),
+    "workable": re.compile(r"apply\.workable\.com/([A-Za-z0-9_-]+)"),
+    "rippling": re.compile(r"ats\.rippling\.com/(?:[a-z]{2}-[A-Z]{2}/)?([A-Za-z0-9_-]+)"),
+    "bamboohr": re.compile(r"https?://([a-z0-9-]+)\.bamboohr\.com"),
 }
-NOT_A_BOARD = {"embed", "jobs", "api", "job_app", "v1", "b", "meeting", "careers", "includes"}
+YC_SYSTEMS = ("greenhouse", "ashby")     # where from_yc() tries a company's YC name
+NOT_A_BOARD = {"embed", "jobs", "api", "job_app", "v1", "b", "meeting", "careers", "includes", "robots.txt", "www", "app", "j", "apply"}
 DEFAULT_FEEDS = [
     "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json",
     "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/.github/scripts/listings.json",
     "https://raw.githubusercontent.com/vanshb03/New-Grad-2026/dev/.github/scripts/listings.json",
     "https://raw.githubusercontent.com/speedyapply/2026-SWE-College-Jobs/main/README.md",
 ]
-CC_HOSTS = {"ashby": ["jobs.ashbyhq.com"], "greenhouse": ["job-boards.greenhouse.io", "boards.greenhouse.io"]}
+CC_HOSTS = {"ashby": ["jobs.ashbyhq.com"], "greenhouse": ["job-boards.greenhouse.io", "boards.greenhouse.io"],
+            "workable": ["apply.workable.com"], "rippling": ["ats.rippling.com"]}
 
 
 def load() -> dict:
@@ -66,8 +73,9 @@ def _slugs(text: str, names=None) -> dict:
     out = {}
     for ats, rx in SLUG_RE.items():
         for m in rx.finditer(text):
-            slug = m.group(1).lower().strip(".")
-            if slug and slug not in NOT_A_BOARD:
+            slug = m.group(1).strip(".")
+            slug = slug if ats == "lever" else slug.lower()      # Lever's names are case-sensitive
+            if slug and slug.lower() not in NOT_A_BOARD:
                 out.setdefault((ats, slug), "")
     return out
 
@@ -109,7 +117,6 @@ def from_own_data() -> dict:
 def from_common_crawl(max_pages: int = 20) -> dict:
     """Best effort: the index API is often overloaded (504s), so one plain attempt, no retries,
     and the first failure ends the whole step."""
-    import requests
     found = {}
     try:
         index = requests.get("https://index.commoncrawl.org/collinfo.json", timeout=30).json()[0]["cdx-api"]
@@ -157,7 +164,13 @@ def from_yc(now: float | None = None) -> dict:
         log.info("discover: YC list failed: %s", exc)
         return {}
     rows = [c for c in rows if int(c.get("id") or 0) % 4 == week or now - (c.get("launched_at") or 0) < 60 * 86400]
-    return {(ats, c["slug"].lower()): c["name"] for c in rows for ats in SLUG_RE}
+    return {(ats, c["slug"].lower()): c["name"] for c in rows for ats in YC_SYSTEMS}
+
+
+LANE_URLS = {"lever": "https://api.lever.co/v0/postings/{}?mode=json&limit=100",
+             "workable": "https://apply.workable.com/api/v1/widget/accounts/{}",
+             "rippling": "https://api.rippling.com/platform/api/ats/v1/board/{}/jobs",
+             "bamboohr": "https://{}.bamboohr.com/careers/list"}
 
 
 def board_info(ats: str, slug: str):
@@ -171,6 +184,15 @@ def board_info(ats: str, slug: str):
         name = r.json().get("name") or ""
         jobs = s.get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs", timeout=25).json().get("jobs", [])
         return True, name, len(jobs)
+    if ats in LANE_URLS:
+        try:
+            data = get_json(LANE_URLS[ats].format(slug), timeout=25)
+        except requests.HTTPError as exc:
+            if exc.response is not None and exc.response.status_code == 404:
+                return False, "", 0
+            raise
+        rows = data if isinstance(data, list) else data.get("jobs") or data.get("result") or []
+        return True, (data.get("name") or "") if isinstance(data, dict) else "", len(rows)
     r = s.get(f"https://api.ashbyhq.com/posting-api/job-board/{slug}", timeout=25)
     if r.status_code == 404:
         return False, "", 0
@@ -216,7 +238,7 @@ def refresh(profile: dict, companies: list, force: bool = False) -> dict:
             entry["via"].append(label)
     boards = reg["boards"]
     # Check every candidate plus every known board (that's how dead boards get pruned).
-    todo = sorted({k for k in found if k not in configured} |
+    todo = sorted({k for k in found if (k[0], k[1].lower()) not in configured} |
                   {tuple(b.split(":", 1)) for b in boards if tuple(b.split(":", 1)) not in configured})
 
     def check(key):
@@ -225,8 +247,24 @@ def refresh(profile: dict, companies: list, force: bool = False) -> dict:
         except Exception:
             return key, None
 
-    with ThreadPoolExecutor(16) as ex:
-        results = list(ex.map(check, todo))
+    # The lane systems ask for a slow client: only names we don't know yet, one at a time per system, up to 5 minutes
+    # (the rest wait for the next refresh; the sweep itself reads the known boards all week).
+    lane = {a: [k for k in todo if k[0] == a and f"{a}:{k[1]}" not in boards] for a in LANE_URLS}
+
+    def check_lane(keys):
+        out, end = [], time.time() + 300
+        for k in keys:
+            if time.time() > end:
+                break
+            out.append(check(k))
+            time.sleep(1)
+        return out
+
+    with ThreadPoolExecutor(len(lane)) as lane_ex, ThreadPoolExecutor(16) as ex:
+        running = [lane_ex.submit(check_lane, keys) for keys in lane.values()]
+        results = list(ex.map(check, [k for k in todo if k[0] not in LANE_URLS]))
+        for f in running:
+            results += f.result()
     added = dropped = 0
     now = time.time()
     for (ats, slug), info in results:

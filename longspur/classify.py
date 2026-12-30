@@ -81,6 +81,13 @@ MASTERS_RE = re.compile(
     r"\bms/ph\.?d|\bms or ph\.?d|\bgraduate degree|advanced degree|\bmsc\b|\bm\.sc\b|\bmscs\b)",
     re.I,
 )
+PREFERRED_ASIDE = re.compile(r"\([^)]*\d[^)]*\b(?:preferred|a plus|ideal\w*|desir\w*)[^)]*\)", re.I)
+GRADS_WELCOME = re.compile(r"\b(new|recent|fresh) (college |university )?grad(uate)?s? (are |is )?(also )?(very )?"
+                           r"(welcome|encouraged|considered|ok(ay)?\b)|\bopen to (new|recent) grad|\bor an early[- ]career", re.I)
+MASTERS_INSTEAD = re.compile(
+    r"\b(bachelor\S*|b\.?s\.?|b\.?a\.?|undergraduate|degree)\b[^.;\n]{0,80}?\d\+?\s*(years?|yrs?)"
+    r"(?:(?!bachelor|undergrad|\bdegree\b|\bb\.?s\b)[^;\n]){0,80}?"
+    r"\bor (an? )?(master'?s|m\.?s\.?\b|advanced degree|graduate degree)(?![^;\n]*\d)", re.I)
 PHD_RE = re.compile(r"\bph\.?\s?d\b|\bdoctora(l|te)\b", re.I)
 SENIOR_LANGUAGE = re.compile(
     r"(extensive experience|significant (industry |professional )?experience|deep (experience|expertise)|"
@@ -96,6 +103,10 @@ SENIOR_HIRE = re.compile(
     r"\b((seeking|hiring|looking for|searching for) an?|as (an? )?)\s*(senior|staff|principal|lead)\b"
     r"(?! (or|engineers|leaders|leadership|staff|team|members)\b)", re.I)
 MTS = re.compile(r"\bmember of (the )?technical staff\b", re.I)
+
+
+# "3+ years preferred" is a wish, not a requirement: kept with a ⚠️ note. Above this the role is really a senior one.
+MAX_PREFERRED_YOE = 5
 
 
 @dataclass
@@ -253,11 +264,17 @@ def extract_yoe(text: str):
             lo = _to_num(m.group(1))
             if lo > 15:  # "for more than 25 years" is company history, not a requirement
                 continue
-            clause = _clause(s, m.start(), m.end())
+            # "5+ years (10+ preferred)": the preference in the brackets is about the other number, 5 is required
+            tail = PREFERRED_ASIDE.sub(" ", s[m.end():])
+            clause = _clause(s[:m.end()] + tail, m.start(), m.end())
             is_pref = section == "preferred" or bool(PREFERRED_INLINE.search(clause)) or \
                 bool(IDEALLY_BEFORE.search(clause[:max(0, clause.find(m.group(0)))]))
             snippet = s[max(0, m.start() - 50): m.end() + 70].strip()
             (preferred if is_pref else line_req).append((lo, snippet))
+        # "BS and 2+ years, or a Master's degree": the Master's alone is enough, so the line asks for no years
+        # and so does "a related field (new graduates welcome), or 2+ years of applied research"
+        if line_req and (MASTERS_INSTEAD.search(s) or GRADS_WELCOME.search(s)):
+            line_req = []
         if line_req:
             required.append(min(line_req, key=lambda x: x[0]))
     # Every required line has to be met, so the bar is the highest one ("1+ yr Python" and "5+ yrs
@@ -349,7 +366,7 @@ def _classify(job, gate: TitleGate) -> Verdict:
 
     if len(desc) < 250:
         return Verdict(False, reason="no description to verify YOE", family=fams)
-    if (yoe_min is None or yoe_min <= 1) and yoe_pref is not None and yoe_pref >= 3:
+    if (yoe_min is None or yoe_min <= 1) and yoe_pref is not None and yoe_pref > MAX_PREFERRED_YOE:
         return Verdict(False, reason=f"prefers {yoe_pref:g}+ yrs", family=fams, yoe_min=yoe_min,
                        yoe_preferred=yoe_pref, yoe_snippet=snippet)
     if yoe_min is None or yoe_min <= 1:
@@ -402,6 +419,9 @@ def sweep_gate(title: str, v: Verdict, tier: Optional[str] = None):
     if not STRONG_ROLE_NOUN.search(title or "") and NOT_ENGINEERING_ROLE.search(title or ""):
         return False, "sweep: not an engineering title"
     if tier in ("bay", "ca"):
+        return True, ""
+    # Texas and US-remote: a real engineering / science title whose description asks for no 2+ years
+    if tier in ("tx", "remote_us") and v.bucket == "no_yoe" and STRONG_ROLE_NOUN.search(title or ""):
         return True, ""
     if v.bucket in ("grad", "masters", "intern"):
         return True, ""

@@ -98,9 +98,9 @@ def write(path, companies, source_meta, merged, kept, drops, profile, sweep=None
     out.append(f"| Extra roles our crawlers found that Simplify doesn't list | **{direct_only}** |")
     if sweep.get("boards"):
         swept_kept = sum(1 for (_j, o, _v, _t) in kept.values() if o.startswith("sweep:"))
-        out.append(f"| 🔭 Board sweep (Greenhouse / Ashby boards not in companies.yaml) | "
+        out.append(f"| 🔭 Board sweep (boards not in companies.yaml) | "
                    f"**{len(sweep.get('ok', ()))} / {sweep['boards']}** boards responded "
-                   f"({sweep.get('greenhouse', 0)} Greenhouse, {sweep.get('ashby', 0)} Ashby) · "
+                   f"({sweep.get('greenhouse', 0)} Greenhouse, {sweep.get('ashby', 0)} Ashby; {sweep.get('waiting', 0)} others not due yet) · "
                    f"**{swept_kept}** roles kept that no other source has |")
     out.append(f"| Companies seen only through feeds | **{len(missing)}** ({sum(len(v) for v in missing.values())} roles) |")
     out.append(f"| Roles kept this scan | {len(kept)} of {len(merged)} in-scope postings · "
