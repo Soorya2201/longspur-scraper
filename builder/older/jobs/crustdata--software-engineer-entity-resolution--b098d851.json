@@ -1,0 +1,57 @@
+{
+ "job_id": "crustdata--software-engineer-entity-resolution--b098d851",
+ "date_folder": "older",
+ "key": "yc:123469",
+ "company": "Crustdata",
+ "title": "Software Engineer, Entity Resolution",
+ "url": "https://www.ycombinator.com/companies/crustdata/jobs/mI4YUK9-software-engineer-entity-resolution",
+ "job_status": "open",
+ "section": "masters",
+ "match_score": 87,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA, US"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "agents",
+  "embeddings",
+  "evaluation",
+  "llm",
+  "machine learning",
+  "python",
+  "spark"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$150K - $300K",
+ "posted_at": "2026-11-30T15:48:22Z",
+ "first_seen": "2026-12-30T15:56:32Z",
+ "job_description": "Crustdata builds web scale person and company search for AI agents. We cover 1B+ people, we're profitable, and we got to $13M ARR in under 1.5 years. We're backed by SV Angel, YC and General Catalyst.\n\nThe entity resolution team turns what we index into one canonical, evidence-backed record for each person and company, linking records across social networks, job boards, web directories such as school and institution pages, and proof-of-work platforms. AI agents query that data directly.\n\nPeople and companies have no shared id across these sources. You'll work on the methods that decide which records get compared, which ones match, and how matches become entities, and you'll ship them to production.\n\nWhat you'll do\n\n- Candidate generation: blocking and similarity search (LSH, sketching, learned embeddings) that finds the likely matches for each record among billions, with the recall you give up measured.\n- Matching: models that decide whether two records are the same person or company, with calibrated confidence, when names, employers, schools, handles and dates disagree.\n- Clustering: turn pairwise scores into one record per person and company, and handle merges and splits as new data arrives.\n- Truth discovery: decide which source to trust for each field, using reliability, recency and corroboration, with provenance on each value.\n- Evals: labeled sets and metrics for matching and merging when ground truth is incomplete, and lineage that shows which source or stage caused an error.\n\nWhat we're looking for\n\n- A PhD or research master's in CS, ML, data management or a related field, finished or finishing in 2026, with a thesis or first-author papers on topics like similarity search and hashing, entity resolution or record linkage, information extraction, knowledge graphs, data integration or large-scale ML.\n- Strong Python and comfort with a systems language. Code of your own that others can read, like a paper's released repo or an open-source project.\n- You want your methods running in production on a billion records.\n- You care about correctness and measure it.\n\nBonus\n\n- LSH, MinHash, sketching or approximate nearest neighbor search at scale.\n- Weak supervision, active learning or LLM-based labeling for matching.\n- Spark, Ray or another distributed data framework.\n- Time at a startup or on a small team.\n\nExample projects\n\n- Generate candidate pairs across 1B+ person records with a recall you can measure and defend.\n- Link one person's profiles across a social network, a job board, a school directory and a proof-of-work platform when no field matches exactly.\n- Build the eval set that estimates our person-matching error rate without labeling everything.\n- Resolve each company to one record across domains, name variants, subsidiaries and acquisitions.",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://www.ycombinator.com/companies/crustdata/jobs/mI4YUK9-software-engineer-entity-resolution",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/older/resumes/crustdata--software-engineer-entity-resolution--b098d851.docx",
+ "output_status": "builder/older/status/crustdata--software-engineer-entity-resolution--b098d851.json",
+ "output_answers": "builder/older/answers/crustdata--software-engineer-entity-resolution--b098d851.json",
+ "output_cover_letter": "builder/older/cover_letters/crustdata--software-engineer-entity-resolution--b098d851.docx",
+ "job_link": "https://www.ycombinator.com/companies/crustdata/jobs/mI4YUK9-software-engineer-entity-resolution",
+ "apply_link": "https://www.ycombinator.com/companies/crustdata/jobs/mI4YUK9-software-engineer-entity-resolution",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}
