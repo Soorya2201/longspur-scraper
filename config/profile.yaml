@@ -47,10 +47,10 @@ roles:
     scientific: '\b(hpc|high[- ]performance computing|scientific (software|computing|programmer|developer)|research software|computational (scientist|engineer)|seismic imaging|imaging (analyst|scientist|geophysicist)|geophysical data)\b'
 
   # Titles that match a family but are not engineering roles you want.
-  exclude: '\b(sales|business development|seo|search strategy|account (executive|manager)|solutions? (engineer|consultant|architect)|customer (engineer|success)|support engineer|technical support|recruit\w*|sourcer|marketing|counsel|attorney|paralegal|legal|accountant|payroll|technician|mechanic|nurse|physician|clinical|pharmac\w*|warehouse|(?<!kernel )(?<!device )(?<!gpu )(?<!graphics )driver(?!s? (software|engineer|developer|development))|facilities|construction|civil|mechanical|manufacturing|supply chain|procurement|buyer|test operator|assembler|hvac|electrician|program manager|project manager|product manager|product designer|designer|copywriter|writer|editor|executive assistant|administrative|receptionist|teacher|tutor|annotator|labeler|operator|grants?|hr|human resources|rater|trainer \(|ai trainer|data annotator|cook|chef|barista|speech[- ](therap\w*|patholog\w*|language)|process engineer|fabrication|metrology|it systems|help ?desk|referrals?|expression of interest|eoi|talent (pool|community|network)|general application|future opportunit\w*)\b'
+  exclude: '\b(sales|business development|seo|search strategy|account (executive|manager)|solutions? (engineer|consultant|architect)|customer (engineer|success)|support engineer|technical support|recruit\w*|sourcer|marketing|counsel|attorney|paralegal|legal|accountant|payroll|technician|mechanic|nurse|physician|clinical|pharmac\w*|warehouse|(?<!kernel )(?<!device )(?<!gpu )(?<!graphics )driver(?!s? (software|engineer|developer|development))|facilities|construction|civil|mechanical|manufacturing|supply chain|procurement|buyer|test operator|assembler|hvac|electrician|program manager|project manager|product manager|product designer|designer|copywriter|writer|editor|executive assistant|administrative|receptionist|teacher|tutor|annotator|labeler|operator|grants?|hr|human resources|rater|trainer \(|ai trainer|data annotator|cook|chef|barista|speech[- ](therap\w*|patholog\w*|language)|process engineer|fabrication|metrology|it systems|help ?desk|referrals?|expression of interest|eoi|talent (pool|community|network)|general application|future opportunit\w*|training (and|&) place?m\w*|behaviou?r analyst|bcba|mobile associate|store[- ]in[- ]store|front[- ]end (entry[- ]level|clerk|cashier|checker|bagger|courtesy|helper|supervisor|service|team member))\b'
 
   # Seniority / non-full-time titles that are always dropped.
-  seniority_exclude: '\b(senior|intermediate|mid[- ]level|sr\.?|staff|principal|lead|leader|manager|director|head|vp|vice president|chief|architect|distinguished|fellow|expert|specialist ii|(ii|iii|iv|v)|(engineer|scientist|developer|swe|sde)\s*[2-5]|l[4-9]|level [2-9]|e[4-9]|ic[3-6])\b'
+  seniority_exclude: '\b((?<!\bmts/)(?<!\bmts / )(smts|lmts|pmts)|svp|mgr|senior|intermediate|mid[- ]level|sr\.?|staff|principal|lead|leader|manager|director|head|vp|vice president|chief|architect|distinguished|fellow|expert|specialist ii|(ii|iii|iv|v)|(engineer|scientist|developer|swe|sde)\s*[2-5]|l[4-9]|level [2-9]|e[4-9]|ic[3-6])\b'
   intern_exclude: '\b(intern|interns|internships?|co-?op|apprentice\w*|summer 20\d\d|fall 20\d\d|spring 20\d\d|winter 20\d\d|student researcher|working student|werkstudent|part[- ]time|contract(or)?|temporary|seasonal)\b'
   # 💼 Internships (added 2026-11-24): kept, in their own README section, because an internship after the May 2027
   # graduation can convert to a full-time offer. Dropped only when the posting says the intern must go back to
@@ -114,6 +114,18 @@ scoring:
     - developer
     - llm
     - inference
+  # Score caps for titles outside your field. The job stays listed (new-grad roles are never dropped for this), but
+  # it can't rank as a match just because the posting mentions Python, SQL or databases. First matching rule wins;
+  # `unless` lists title words that lift the cap.
+  caps:
+    - name: business / finance role
+      max: 35
+      titles: '\b(investment|investor|equity capital|capital markets|private (equity|credit|bank)|securities|securitized|derivatives?|valuations?|treasury|tax|fp&a|finance|financial|accounting|accounts (payable|receivable)|commissions?|kyc|underwrit\w*|credit(?! risk)|hedging|trading|trade|import/export|customs|compliance|sanctions|fraud|surveillance|deal desk|logistics|inventory|sourcing|supply|merchandis\w*|category|compensation|people operations|community relations|sem|paid (search|media)|strategist|creatives|enforcement|search engine evaluator|adjunct|reimbursement|structural analyst|propulsion analyst|formulation)\b'
+      unless: '\b(engineer\w*|developer|scientist|software|programmer|swe|sde|sre|machine learning|quant\w*|data|analytics|business intelligence|bi|systems|technology|security|cybersecurity|grc)\b'
+    - name: other engineering / lab discipline
+      max: 45
+      titles: '\b(electrical (\w+ )?engineer\w*|electrical platform|structural engineer\w*|chemical engineer\w*|materials engineer\w*|signal integrity|organic chemistry|analytical chemistry|medicinal chemistry|chemistry|chemical biology|structural biology|microbiology|molecular biology|experimental biology|cryo-em)\b'
+      unless: '\b(software|firmware|embedded|fpga|machine learning|ml|computational|data)\b'
   # Used only until a resume is dropped into resume/. Then skills are read from the resume.
   fallback_skills: [python, pytorch, machine learning, deep learning, llm, transformers, nlp, computer vision, sql, docker, kubernetes, aws, c++, distributed systems, data pipelines, git, linux, rest apis, react, typescript]
   # 🟢 = top `top_percent`% of open roles by match score, 🟡 = up to `good_percent`%.

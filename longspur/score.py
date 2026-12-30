@@ -3,7 +3,8 @@
 score = 50% skill coverage  (skills the posting asks for that the resume has)
       + 30% text similarity (TF-IDF cosine between resume and posting)
       + 20% title affinity  (title matches one of profile.scoring.target_titles)
-      + small bonuses for Master's-friendly, new-grad, Bay Area and explicit 0-YOE postings.
+      + small bonuses for Master's-friendly, new-grad, Bay Area and explicit 0-YOE postings,
+then capped for titles outside the field (profile.scoring.caps: finance, lab science, electrical ...).
 """
 from __future__ import annotations
 
@@ -75,6 +76,20 @@ def _tokens(text: str) -> List[str]:
     return [t.strip(".") for t in _TOKEN.findall((text or "").lower()) if t not in STOP and len(t) > 2]
 
 
+class TitleCaps:
+    """profile.scoring.caps: the highest score a title outside the field can get, however many skills it mentions."""
+
+    def __init__(self, profile: dict):
+        self.rules = [(int(c["max"]), re.compile(c["titles"], re.I), re.compile(c["unless"], re.I) if c.get("unless") else None)
+                      for c in (profile.get("scoring") or {}).get("caps") or []]
+
+    def limit(self, title: str) -> int:
+        for cap, titles, unless in self.rules:
+            if titles.search(title or "") and not (unless and unless.search(title or "")):
+                return cap
+        return 99
+
+
 class Scorer:
     def __init__(self, resume_text: str, fallback_skills: Iterable[str], profile: dict, corpus: Iterable[str]):
         sc = profile.get("scoring", {})
@@ -85,6 +100,7 @@ class Scorer:
         else:
             self.skills = {s.lower() for s in fallback_skills}
             base_text = " ".join(fallback_skills) + " " + " ".join(sc.get("target_titles", []))
+        self.caps = TitleCaps(profile)
         self.targets = [t.lower() for t in sc.get("target_titles", [])]
         docs = [_tokens(t) for t in corpus] + [_tokens(base_text)]
         df = Counter()
@@ -118,5 +134,5 @@ class Scorer:
         bonus = {"masters": 8, "grad": 5, "no_yoe": 0}.get(bucket, 0)
         bonus += 4 if loc_tier == "bay" else 0
         bonus += 3 if yoe_min == 0 else 0
-        total = max(0, min(99, round(raw + bonus)))
+        total = max(0, min(self.caps.limit(title), round(raw + bonus)))
         return {"score": total, "matched_skills": matched[:12], "missing_skills": missing[:8]}

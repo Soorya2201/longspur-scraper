@@ -362,7 +362,8 @@ def main(argv=None):
             "closed_at": None, "origin": origin,
             # no readable description to score against (nothing, a page title, a feed teaser, a browser shell):
             # shown as ❓ and ranked with the top matches, never as a low title-only score
-            "score_unknown": not readable,
+            # (a title outside the field is not lifted to the top this way)
+            "score_unknown": not readable and scorer.caps.limit(job.title) == 99,
             "priority": origin in priority_names or norm_company(job.company) in priority_norm,
         }
         if key not in db or old.get("status") != "open":
@@ -393,6 +394,11 @@ def main(argv=None):
         if rec.get("status") == "closed" and now - (rec.get("closed_at") or now) > 30 * 86400:
             del db[key]
 
+    # records whose source didn't answer this scan keep their old score: apply the title caps to them too
+    for rec in db.values():
+        cap = scorer.caps.limit(rec["title"])
+        if cap < 99:
+            rec["score"], rec["score_unknown"] = min(rec.get("score") or 0, cap), False
     db = {k: {f: db[k].get(f) for f in STABLE_FIELDS} for k in sorted(db)}
     calibrate_tiers(db, profile)
     changed = json.dumps(db, sort_keys=True) != prev_snapshot
