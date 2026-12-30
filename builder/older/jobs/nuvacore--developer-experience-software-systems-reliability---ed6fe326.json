@@ -1,0 +1,138 @@
+{
+ "job_id": "nuvacore--developer-experience-software-systems-reliability---ed6fe326",
+ "date_folder": "older",
+ "key": "lever:b1818ef4-8559-4d8c-b90c-050a4ded30f5",
+ "company": "NUVACORE",
+ "title": "Developer Experience Software / Systems Reliability Engineer",
+ "url": "https://jobs.lever.co/nuvacore/b1818ef4-8559-4d8c-b90c-050a4ded30f5",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Santa Clara, CA",
+  "Austin, TX"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "airflow",
+  "aws",
+  "azure",
+  "ci/cd",
+  "debugging",
+  "frontend",
+  "gcp",
+  "kubernetes",
+  "linux",
+  "python",
+  "rust"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$140,000–$300,000",
+ "posted_at": "2026-10-08T15:38:02Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "At NUVACORE we're designing a new general-purpose CPU core for the sustained, intensive demands of AI infrastructure and agentic computing, not the workloads of the past. We are seeking a Software or Systems Reliability Engineer with a strong background in developer tools/experience to build and own the front-end tool flows that our design and verification teams rely on to develop and verify the CPU. You will work closely with hardware design and verification engineers to keep build and test workflows (simulation, emulation, synthesis, lint, CDC, and formal verification) fast, reliable, scalable, and delightful.\nTHE ROLE\nBuild System Architecture: Design and own the build system that turns a large, hierarchical RTL and verification codebase into reproducible, incremental, cacheable builds. We use Buck2; you'll own the rule set, the dependency model, and the remote-execution and caching strategy as the design grows.\nContinuous Integration: Design the pipelines that gate design changes, with a particular focus on build and test selection, so each change runs the smallest set of long-running tests that can catch its regressions.\nJob Scheduling & Orchestration: Model and schedule heterogeneous, long-running, resource-constrained jobs (hours-long, memory-heavy, license-gated) across the compute farm, and build the orchestration layer that sequences multi-stage workflows and surfaces their results.\nDistributed Storage & Data Management: Decide how build artifacts, test outputs, and design data are stored, cached, versioned, and expired across distributed storage, including content-addressed caches, retention policies, and data locality on the farm.\nReliability & Observability: Instrument the flows with metrics, logs, and traces; define and track SLOs for turnaround time, flakiness, and failure attribution; drive root-cause fixes rather than reruns.\nFlow Integration: Wrap vendor tools as hermetic build actions with explicit inputs and outputs. Partner with design and verification engineers to understand their workflows.\nREQUIREMENTS — MUST HAVE\nBS in Computer Science, Computer Engineering, Electrical Engineering, or equivalent practical experience.\nExperience designing and implementing complex build systems with hierarchical dependencies: dependency graphs, incrementality, hermeticity, and caching.\nHands-on experience with Bazel and/or Buck, specifically writing rules and macros.\nExperience designing continuous integration systems, especially dependency-aware build and test selection.\nExperience with job scheduling for long-running, resource-constrained workloads (Slurm, LSF, Kubernetes, or similar).\nExperience with distributed storage systems and the tradeoffs they impose on consistency, locality, caching, and retention.\nStrong software engineering in Python, Rust, Go, and/or shell: tested, reviewed, maintainable code, with infrastructure treated as software.\nSolid understanding of Linux operation system administration.\nREQUIREMENTS — NICE TO HAVE\nExperience in a semiconductor or hardware design environment, building or supporting front-end EDA flows (RTL simulation, emulation, lint/CDC, synthesis, or formal).\nHands-on experience with EDA verification tools such as Synopsys VCS, Cadence Xcelium, and/or Jasper formal verification tools.\nHands-on experience with EDA emulation platforms (Synopsys Zebu, Cadence Palladium)\nWorking knowledge of RTL design and verification flows, enough to debug flow issues alongside design and verification engineers.\nExperience with remote execution and remote caching (Buck2 RE, Bazel RBE, BuildBarn, BuildBuddy, NativeLink, or similar).\nExperience with workflow orchestration engines (Nextflow, Snakemake, Airflow, Temporal, or similar).\nExposure to cloud compute for large engineering workloads (AWS, Azure, or GCP).\nFamiliarity with EDA tool licensing models and how they constrain scheduling (FlexLM/FlexNet).\nThe next great CPU won't build itself. We’re assembling a world-class team across every layer of CPU development, from architecture and design to verification, physical implementation, software, infrastructure, and product delivery. Every discipline matters, and every person has the opportunity to help shape the technology from the ground up.\n",
+ "application": {
+  "status": "ok",
+  "source": "lever",
+  "apply_url": "https://jobs.lever.co/nuvacore/b1818ef4-8559-4d8c-b90c-050a4ded30f5/apply",
+  "questions": [
+   {
+    "label": "Which location are you applying for?",
+    "required": false,
+    "type": "select",
+    "options": [
+     "Austin, TX",
+     "Santa Clara, CA"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "file",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Full name",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current location",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current company",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Additional information (cover letter or anything else)",
+    "required": false,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-30T10:00:29Z"
+ },
+ "output_resume": "builder/older/resumes/nuvacore--developer-experience-software-systems-reliability---ed6fe326.docx",
+ "output_status": "builder/older/status/nuvacore--developer-experience-software-systems-reliability---ed6fe326.json",
+ "output_answers": "builder/older/answers/nuvacore--developer-experience-software-systems-reliability---ed6fe326.json",
+ "output_cover_letter": "builder/older/cover_letters/nuvacore--developer-experience-software-systems-reliability---ed6fe326.docx",
+ "job_link": "https://jobs.lever.co/nuvacore/b1818ef4-8559-4d8c-b90c-050a4ded30f5",
+ "apply_link": "https://jobs.lever.co/nuvacore/b1818ef4-8559-4d8c-b90c-050a4ded30f5/apply",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Which location are you applying for?  (options: Austin, TX | Santa Clara, CA)",
+  "[ANSWER, optional] Additional information (cover letter or anything else)",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] Full name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Current location",
+  "[PROFILE, required] Current company",
+  "[PROFILE, required] LinkedIn URL"
+ ]
+}

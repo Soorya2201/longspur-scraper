@@ -1,0 +1,64 @@
+{
+ "job_id": "cyngyn--c-platform-integration-engineer--c25ef25c",
+ "date_folder": "older",
+ "key": "rippling:ddbaf1c6-63c4-486b-8030-75fd3eb4b755",
+ "company": "Cyngyn",
+ "title": "C++ Platform Integration Engineer",
+ "url": "https://ats.rippling.com/cyngn/jobs/ddbaf1c6-63c4-486b-8030-75fd3eb4b755",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 81,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Mountain View, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "c++",
+  "ci/cd",
+  "data pipelines",
+  "debugging",
+  "docker",
+  "embedded",
+  "git",
+  "linux",
+  "networking",
+  "optimization",
+  "python"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-06-24T21:19:16Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "About the role\n\n• This is a high-impact, technical leadership role for a C++ Engineer who thrives at the intersection of complex software architecture and physical reality. You will join our Platform and Vehicle Infrastructure (VI) teams to architect, build, and deploy the core systems that command our autonomous tuggers. As a subject matter expert, you will bridge multiple domains—Firmware, Autonomy, and Cloud—to ensure cohesive system design and seamless integration. We value engineers who take full ownership of their systems, drive architectural decisions, and provide technical guidance across the organization. If you are passionate about high-performance software engineering and seeing your architectural vision power real-world robotics, this is the environment for you.\n\n• The physical vehicle is our primary development environment. A significant portion of this role involves hands-on integration in the vehicle bay—debugging on bare metal and working directly with hardware and sensors. This role is for the engineer who views physical interaction with the machine as the most rewarding part of the software development lifecycle.\n\nWhat you'll do\n\nWrite Modern, Maintainable, C++ Software\n\n• Develop and scale production C++ code within ROS 2 nodes and diagnostic tooling, focusing on modularity and high performance\n\n• Write code that other people can maintain: clear interfaces, real tests, useful logging, and honest documentation\n\n• Debug in earnest - gdb, sanitizers, profilers, core dumps, and log/bag analysis - including the failures that only appear on the vehicle\n\n• Own the full lifecycle of a feature from architectural discussion to deployment on hardware, supported by structured mentorship\n\nTest and integrate on real hardware\n\n• Bring up new features on real vehicles: deploy, configure, run, observe, and report what actually happened\n\n• Own the hands-on integration loop — connect to the vehicle, run the scenario, capture bags and logs, reproduce the problem, and narrow it to a root cause\n\n• Work directly with the hardware: sensors, compute, CAN traffic, firmware versions, cabling, and the physical vehicle itself\n\n• Build and improve the test tooling, scripts, and automation that make this loop faster and repeatable for everyone\n\n• Help validate release candidates on hardware alongside VI and QA, and help chase down regressions that only show up in the real world\n\nWork across teams\n\n• Partner with the Firmware team when the problem is below your layer, the Autonomy team when it's above, and the Cloud team when it crosses the vehicle boundary — and help all three by producing clean, well-characterized reproductions instead of \"it doesn't work\"\n\n• Support the Platform and VI teams on whatever the vehicle needs that week; this is a role where being useful matters more than owning a fiefdom\n\n• Communicate clearly and often with teammates in the office and remote colleagues in other time zones\n\nUse AI well\n\n• Use AI coding tools (Claude Code and similar) as a core part of your daily workflow to move faster than you could alone\n\n• Apply real human judgment on top of it: review every line, understand what you're merging, verify behavior on hardware, and reject output that's plausible but wrong\n\n• Hold AI-assisted work to the same standard as hand-written work: maintainable, tested, and explainable by you in code review\n\nQualifications\n\n• Strong modern C++ (C++17 or newer): design and write high quality, maintainable C++ software\n\n• Willing and eager to work hands-on with real hardware — physical vehicles, raw sensor data, bare-metal debugging, connectors and cabling, CAN traffic\n\n• Comfortable in Linux as a development environment: command line, CMake, toolchains, and debugging tools\n\n• Effective and disciplined use of AI development tools, with rigorous human review — you can explain anything you merge\n\n• Strong desire to learn and grow in both software craft and hands-on robotics; seeks feedback and acts on it\n\n• Reliable teammate: takes direction well, finishes what you pick up, raises concerns early\n\n• Strong communicator, comfortable working closely with people both in-office and remote\n\n• Based in or willing to relocate to the Mountain View, CA area; this role is on-site with regular hands-on vehicle work\n\nBonus Qualifications\n\n• Expert in Modern C++ software engineering. Able to architect efficient, well designed solutions. Implement solutions cleanly with modern, maintainable C++ following all the best practices.\n\n• ROS or ROS 2\n\n• Python for tooling, test automation, and data analysis\n\n• Robotics, autonomous vehicle, drone, or other real-time embedded systems work\n\n• CAN bus, firmware, microcontrollers, oscilloscopes, or electrical troubleshooting\n\n• Sensors — LiDAR, cameras, radar, IMUs, encoders — and sensor data analysis\n\n• Linux systems depth: systemd, containers, networking, kernel/driver behavior\n\n• Performance profiling and optimization of real-time or high-bandwidth data pipelines\n\n• CI/CD (Jenkins, GitHub Actions) and writing tests that run unattended\n\n• AWS\n\n• Simulation environments for testing autonomous systems\n\nBenefits & Perks\n\n• Health benefits (Medical, Dental, Vision) through Aetna, Kaiser Permanente, and Guardian, with multiple plan tiers to choose from\n\n• Ancillary benefits including accident, critical illness, and hospital indemnity plans (Voya)\n\n• Company-paid basic life insurance, plus voluntary (supplemental) life for you and your dependents\n\n• Short-term and long-term disability insurance plans\n\n• HSA and FSA (Health & Dependent Daycare)\n\n• Employee Assistance Program\n\n• 1:1 Health Concierge\n\n• Company 401(k)\n\n• Commuter Benefits\n\n• Flexible PTO policy\n\n• Paid Parental Leave\n\n• Daily lunches for in-office employees and fully-stocked kitchen with snacks and beverages\n\nEqual Opportunity Employer\n\nCyngn is an Equal Opportunity Employer. We are committed to providing equal employment opportunities to all employees and applicants without regard to race, color, religion, sex (including pregnancy, childbirth, and related medical conditions), sexual orientation, gender identity or expression, national origin, ancestry, age, physical or mental disability, genetic information, marital status, familial status, military or veteran status, citizenship status, or any other characteristic protected by applicable federal, state, or local law. This policy applies to all aspects of employment, including recruitment, hiring, compensation, benefits, training, promotion, discipline, and termination.\n\nIf you require accommodation during the application or interview process due to a disability, please let us know and we will work with you to provide reasonable accommodation\n\nThe pay range for this role is:\n\n185,000 - 231,000 USD per year (HQ - Terra Bella)\nAbout Cyngn, Inc.\n\nBased in Mountain View, CA, Cyngn is a publicly-traded autonomous technology company. We deploy self-driving industrial vehicles -specifically autonomous tuggers - to factories, warehouses, and other facilities throughout North America. To build this emergent technology, we are looking for innovative, motivated, and experienced leaders to join us and move this field forward. If you like to build, tinker, and create with a team of trusted and passionate colleagues, then Cyngn is the place for you.",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://ats.rippling.com/cyngn/jobs/ddbaf1c6-63c4-486b-8030-75fd3eb4b755",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/older/resumes/cyngyn--c-platform-integration-engineer--c25ef25c.docx",
+ "output_status": "builder/older/status/cyngyn--c-platform-integration-engineer--c25ef25c.json",
+ "output_answers": "builder/older/answers/cyngyn--c-platform-integration-engineer--c25ef25c.json",
+ "output_cover_letter": "builder/older/cover_letters/cyngyn--c-platform-integration-engineer--c25ef25c.docx",
+ "job_link": "https://ats.rippling.com/cyngn/jobs/ddbaf1c6-63c4-486b-8030-75fd3eb4b755",
+ "apply_link": "https://ats.rippling.com/cyngn/jobs/ddbaf1c6-63c4-486b-8030-75fd3eb4b755",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}

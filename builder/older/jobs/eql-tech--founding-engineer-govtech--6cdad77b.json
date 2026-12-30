@@ -1,0 +1,53 @@
+{
+ "job_id": "eql-tech--founding-engineer-govtech--6cdad77b",
+ "date_folder": "older",
+ "key": "workable:6E5C49FD48",
+ "company": "EQL Tech",
+ "title": "Founding Engineer - GovTech",
+ "url": "https://apply.workable.com/j/6E5C49FD48",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 67,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, California, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "computer vision",
+  "databases",
+  "rest apis"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-07-14T00:00:00Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "Founding Engineer - GovTech\n\nLocation: San Francisco, CA (In-Office)\n\nPartnership: EQL Tech has been exclusively retained by a high-growth technology startup to appoint a Founding Engineer to build, from close to zero, the infrastructure behind a brand-new category of public-sector fintech.\n\nAbout the Company & The Mission\n\nEQL Tech is proud to represent a highly ambitious, well-funded startup that has raised $16M from top-tier VCs and angels. The company is building the financial rails to help families access new State education funds (known as ESAs or School Choice Funds).\n\nThe $900B US Public Education budget is being opened up for parents to take control of their portion, which averages $7.5k per kid per year. Ambitious homeschool parents are already using these funds to piece together their dream education experience. Helping them access these funds is Step 1 in the journey to build the next-gen education system. The company treats this as their life's work and has already rejected an acquisition offer because they care about this being done right.\n\nThe Team\n\nYou will be joining an in-person company, working together in the office.\n\n• The Founders: The founders are engineers who have run their own alternative school together. One previously worked as a Quant at Goldman Sachs, and the other built the computer vision system for the largest smart warehousing company globally, serving 1M customers/day at age 19.\n\n• The Core Team: You will work alongside top talent, including a founding engineer who did AI research at MILA and at Elon Musk's SpaceX school, a Head of Risk from Mercury, Stripe, and Circle, a Payments Engineer from Microsoft and Goldman Sachs, and the former Deputy Director at Arizona's ESA department — who will be one of your closest collaborators when it comes to what state agencies actually need from this system.\n\nThe Role: Founding Engineer, GovTech\n\nThere is no existing playbook for moving billions of dollars of state-administered education funds through a consumer card product — you will be one of the people who writes it. As Founding Engineer, you will own every dollar that moves through the company's stack, from card issuing to disbursements, reconciliation, and regulatory reporting, and you will make the architecture calls yourself rather than inherit someone else's system. This is a founding seat working directly alongside the co-founders, not a slot on an existing infra team.\n\nAs Founding Engineer, you will:\n\n• Payment Systems Architecture: Design and own a multi-service monorepo spanning an event-driven pipeline, a payments API (onboarding, credit, cards), balance healthchecks, and regulatory reporting jobs, from the ground up. Make the architecture-level decisions on how to securely and reliably handle billions of dollars in state-funded educational payments, including card issuing infrastructure, processor integrations, and fraud and credit risk controls.\n\n• Design a money movement flow: ledgered internal state, transaction lifecycle management, idempotency, retries, and deterministic replay so we can reason about every flow.\n\n• Build high-trust, reliable reconciliation: daily/continuous reconciliation between internal ledger, card network events, banking events, and vendor/provider reports — and the tooling to investigate mismatches fast.\n\n• Minimize operational risk: build guardrails that prevent bad states (double-spend, duplicate webhook processing, inconsistent balances, orphaned settlements) as the system scales from hundreds to hundreds of thousands of users.\n\n• Ledger Integrity Reconciliation: Be responsible for keeping independent ledgers aligned at all times despite asynchronous event processing. You will build the automated healthcheck and reconciliation systems that catch discrepancies the moment they appear, because none exist yet.\n\nRequirements\n\nYour Profile\n\n• Builds From Zero: You'd rather design the first version of a system than optimize someone else's. You're comfortable making the call when there's no precedent to point to.\n\n• Obsessive About Correctness: You know that a missing cent compounds into a crisis. Retries don't erase history, idempotency is deliberate, and validation belongs where truth lives — the database.\n\n• Assumes the Real World is Unreliable: Banks go down, queues back up, vendors change APIs without warning. You build systems that stay predictable anyway.\n\n• Craves Ownership: You want to be the single person everyone trusts when money is moving. You're not looking to contribute to a system — you want to have engineered it.\n\n• Able to work in-person with the team in San Francisco, CA (visa support available)\n\n• Experience with Lithic, Column, LoanPro, Stripe Issuing, or comparable card and banking infrastructure is a strong plus\n\nBenefits\n\nCommitment, Compensation & Benefits\n\nThis will be a big commitment, and we're aiming high. It needs to be something you are energised about taking on, or this isn't the team for you.\n\n• Competitive Salary: $125,000 – $175,000 per year, commensurate with experience.\n\n• Generous Founding Equity: We compensate you well with equity.\n\n• Top-Tier Backing: We've raised $16M from top-tier VCs and angels.\n\n• Relocation Support: You are willing to relocate to San Francisco, CA, or Phoenix, AZ, and travel to visit customers. We're an in-person company and are in the office together.\n\n• Comprehensive Visa Sponsorship: If you do not have a visa, we can support you.\n\n• Unmatched Impact: The rare opportunity to directly shape how the $900B US Public Education budget is being opened up for parents to take control of their portion (avg. $7.5k/kid/year).",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://apply.workable.com/j/6E5C49FD48",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/older/resumes/eql-tech--founding-engineer-govtech--6cdad77b.docx",
+ "output_status": "builder/older/status/eql-tech--founding-engineer-govtech--6cdad77b.json",
+ "output_answers": "builder/older/answers/eql-tech--founding-engineer-govtech--6cdad77b.json",
+ "output_cover_letter": "builder/older/cover_letters/eql-tech--founding-engineer-govtech--6cdad77b.docx",
+ "job_link": "https://apply.workable.com/j/6E5C49FD48",
+ "apply_link": "https://apply.workable.com/j/6E5C49FD48",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}

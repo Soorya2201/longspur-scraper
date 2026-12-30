@@ -1,0 +1,146 @@
+{
+ "job_id": "silver-dev--sharecare-ai-engineer--05ee3c55",
+ "date_folder": "older",
+ "key": "ashby:e14a139d-1103-433d-aa20-8a95fab63fe6",
+ "company": "Silver.dev",
+ "title": "ShareCare - AI Engineer",
+ "url": "https://jobs.ashbyhq.com/Silver/e14a139d-1103-433d-aa20-8a95fab63fe6",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 50,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Remote"
+ ],
+ "location_tier": "remote_us",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$70K – $110K",
+ "posted_at": "2026-06-08T18:48:56Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "SHARECARE https://www.sharecare.com\n\nSharecare is the leading digital health company that helps people – no matter where they are in their health journey – unify and manage all their health in one place. Our comprehensive and data-driven virtual health platform is designed to help people, providers, employers, health plans, government organizations, and communities optimize individual and population-wide well-being by driving positive behavior change. Driven by our philosophy that we are all together better, at Sharecare, we are committed to supporting each individual through the lens of their personal health and making high-quality care more accessible and affordable for everyone. To learn more, visit www.sharecare.com http://www.sharecare.com.\n\n\n\nAbout the role\n\nAs the AI Engineer, you will play a critical role across vision, strategy, operations, and execution for defining and driving the transformation of Sharecare into the era of agentic engineering.\n\n \n\nWe are looking for engineers who can take a big problem domain we hand to them, disappear into it, and they come back with it working, documented, and theirs. We don’t need to check their work or meddle, because checking isn’t unnecessary. The people who have struggled here waited for scoped tickets to tell them what to do, but that’s what we have agents for.\n\n\n\nRequirements\n\n - Demonstrate you can ship daily at high volume with a fleet of AI agents. In the interview we'll ask to see your actual setup and what you let it do unsupervised. \"I use Copilot sometimes\" is not this.\n\n - You've owned architecture across multiple companies or many codebases: staff-plus IC, chief-architect, or platform-consulting background. You've seen a dozen ways teams ship and you have opinions with scars behind them.\n\n - When handed an ambiguous, ugly, load-bearing problem, your instinct is to take it whole: read everything, decide, build, write the doc, tell us what you decided. Not to schedule a meeting about scope.\n\n - Prior experience working in healthcare and/or clinical research, on health data products including electronic health records, claims, wearables, etc. and/or remote patient monitoring technologies is a plus. \n\n - You communicate proactively in writing. For example: a Sunday text that says \"took care of it, here's the PR and what I changed.\"\n\n - 6+ years and multiple systems owned end to end.\n\n\n\nResponsibilities\n\n - The Factory spine. Develop and improve our existing factory to maximize and align in the era of agentic engineering. Increase our throughput by 50% while maintaining a lean team. Your job is to evolve our factory platform: Merge gates, migration safety, canary and rollback on a system where a bad deploy can touch patient care.\n\n - The application work spine. The layer that lets AI agents and humans act on patient care with auditability and fail-closed checks. You’ll own the guardrails that ensure agents can safely provide broader components of care.\n\n - The data and metrics. Warehouse, analytics platform, and the pipelines that tell us what happened.\n\n - Architecture syncs with me. You'll have the standing I give someone who has seen more systems than I have: disagree with me, make the call in your domain, unpack it for the team when asked.\n\n \n\nSharecare, Inc. and its subsidiaries are Equal Opportunity Employers and E-Verify users. Qualified applicants will receive consideration for employment without regard to race, color, sex, national origin, sexual orientation, gender identity, religion, age, equal pay, disability, genetic information, protected veteran status, or other status protected under applicable law.\n\n\n\nSelection Process\n\n - Recruiter Screen\n\n - System Design Interview\n\n - Client Screening Interview\n\n - Client Technical Interview\n   \n   \n   \n    \n   \n   \n   ",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Silver/e14a139d-1103-433d-aa20-8a95fab63fe6/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you Physically located in Argentina or Uruguay?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have experience with live coding interviews? If not, are you willing to practice in preparation for them if required?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why are you interested in this position?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Where did you hear about this job?",
+    "required": true,
+    "type": "MultiValueSelect",
+    "options": [
+     "Recruiter",
+     "Referral",
+     "Website",
+     "Linkedin",
+     "Indeed",
+     "X (formerly Twitter)",
+     "Job alerts email",
+     "Discord",
+     "Telegram",
+     "Reddit",
+     "None of the above"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Communications",
+    "required": false,
+    "type": "MultiValueSelect",
+    "options": [
+     "I opt out of receiving email job alerts and any other communication not related to this specific job."
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you built multi-agent AI systems? If yes, briefly describe one project, your role, the architecture/frameworks used, and whether it reached production.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-30T10:00:41Z"
+ },
+ "output_resume": "builder/older/resumes/silver-dev--sharecare-ai-engineer--05ee3c55.docx",
+ "output_status": "builder/older/status/silver-dev--sharecare-ai-engineer--05ee3c55.json",
+ "output_answers": "builder/older/answers/silver-dev--sharecare-ai-engineer--05ee3c55.json",
+ "output_cover_letter": "builder/older/cover_letters/silver-dev--sharecare-ai-engineer--05ee3c55.docx",
+ "job_link": "https://jobs.ashbyhq.com/Silver/e14a139d-1103-433d-aa20-8a95fab63fe6",
+ "apply_link": "https://jobs.ashbyhq.com/Silver/e14a139d-1103-433d-aa20-8a95fab63fe6/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you Physically located in Argentina or Uruguay?",
+  "[ANSWER, required] Do you have experience with live coding interviews? If not, are you willing to practice in preparation for them if required?",
+  "[ANSWER, required] Why are you interested in this position?",
+  "[ANSWER, required] Where did you hear about this job?  (options: Recruiter | Referral | Website | Linkedin | Indeed | X (formerly Twitter) | Job alerts email | Discord | Telegram | Reddit | None of the above)",
+  "[ANSWER, optional] Communications  (options: I opt out of receiving email job alerts and any other communication not related to this specific job.)",
+  "[ANSWER, required] Have you built multi-agent AI systems? If yes, briefly describe one project, your role, the architecture/frameworks used, and whether it reached production.",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Resume"
+ ]
+}

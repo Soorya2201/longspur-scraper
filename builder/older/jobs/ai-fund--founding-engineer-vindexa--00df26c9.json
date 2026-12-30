@@ -1,0 +1,63 @@
+{
+ "job_id": "ai-fund--founding-engineer-vindexa--00df26c9",
+ "date_folder": "older",
+ "key": "lever:4dd6fa0b-2996-4d2d-9bcc-fe9e3afbc378",
+ "company": "AI Fund",
+ "title": "Founding Engineer-Vindexa",
+ "url": "https://jobs.lever.co/AIFund/4dd6fa0b-2996-4d2d-9bcc-fe9e3afbc378",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Santa Monica, CA"
+ ],
+ "location_tier": "ca",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "databases",
+  "frontend",
+  "full stack",
+  "git",
+  "llm",
+  "machine learning",
+  "node.js",
+  "react",
+  "rest apis",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-03-24T22:33:39Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "Vindexa is an AI-powered compliance platform purpose-built for the clean energy industry. We automate the verification of Prevailing Wage and Apprenticeship (PWA) requirements under the Inflation Reduction Act -- the compliance obligations that determine whether renewable energy developers keep or lose their IRA tax credits.\nThe stakes are real. A single construction project can carry $50M+ in tax credit exposure. Developers, EPC contractors, and their tax equity partners need certainty that compliance holds up to IRS scrutiny in real time, not months after the fact.\nWe built the alternative: an AI system that ingests certified payroll data, validates it against DOL wage determinations and apprenticeship program requirements, surfaces violations in real time, and generates the audit trail needed for tax credit certification.\nVindexa is backed by AI Fund (Andrew Ng) and AES Clean Energy, one of the largest renewable energy developers in the world, as our anchor design partner and early customer. The product is built, the first customer relationship is deep, and the pipeline is building. Now we need the engineering foundation to match the ambition.\nThe Role\nYou will be Vindexa's first engineering hire and the technical backbone of the company. This is not a role where you execute someone else's tickets. You will make architectural decisions, set engineering standards, own the codebase, and build the AI-powered workflows that make our compliance engine genuinely better than anything else in the market.\nYou will work directly alongside our CEO, who is technical and actively involved in product and engineering, and operate with significant autonomy. We move fast using AI coding tools and agents as force multipliers, not crutches. The expectation is that you are already building this way and can push the pace further.\nAs we scale, this role grows with it. You are not just the first engineer -- you are the future engineering leader.\n \n \n\nWhat You Will Do\nOwn the Product Engineering\n\n• Architect, build, and ship full-stack features across our React/TypeScript frontend and Supabase/PostgreSQL backend.\n\n• Write production-quality code while moving at startup speed, using AI coding tools to dramatically compress the time between idea and shipped feature.\n\n• Make and defend architectural decisions: data modeling, API design, security, performance, scalability.\n\n• Maintain code quality, testing standards, and documentation without being told to.\n\nBuild AI Agents and Automation Workflows\n\n• Design and implement AI agents and multi-step automation pipelines that power our compliance engine: document ingestion, payroll validation, issue detection, remediation workflows.\n\n• Work with LLMs (currently Google Gemini and Claude) to build intelligent extraction, classification, and validation systems.\n\n• Build robust, observable, production-grade AI workflows with proper error handling, retry logic, audit trails, and human-in-the-loop checkpoints.\n\n• Stay current on the evolving AI engineering landscape and bring in the right tools as they mature.\n\nBe the Engineering Standard\n\n• Establish patterns and practices that will scale as we grow the team.\n\n• Own security rigorously: data handling (PII, SSNs, payroll data), authentication, authorization, and audit logging are core to our value proposition.\n\n• Instrument the system: logging, monitoring, error tracking, performance.\n\n• Eventually recruit, mentor, and lead additional engineers as the team grows.\nWhat We Are Looking For\nNon-Negotiables\n\n• Genuinely AI-native engineer: you live in Cursor, Windsurf, Claude Code, or equivalent. AI tooling is how you build, not a novelty.\n\n• Strong full-stack capability: React/TypeScript on the frontend, Node/TypeScript or equivalent on the backend, comfortable in SQL and relational data modeling.\n\n• Experience building AI agents and automation workflows in production -- not toy demos, but systems with real users and real consequences.\n\n• Architectural judgment: you know when to move fast and when to slow down, when to abstract and when to hardcode, when to build and when to buy.\n\n• Security-minded by default. Our customers share payroll data, SSNs, and financial records.\n\n• Independent operator who needs direction on priorities, not on how to execute.\n\nStrong Signals\n\n• Experience with Supabase, PostgreSQL, and serverless/edge function architectures (Deno a plus).\n\n• Demonstrated history of shipping meaningful software at startup pace.\n\n• Experience with document processing pipelines: parsing PDFs, Excel, Word documents; working with structured and unstructured data.\n\n• Comfort working in a domain you do not initially know deeply. Compliance and regulatory logic is learnable; the engineering fundamentals are not.\n\n• Excitement about the clean energy transition.\n\nWhat This Is Not\n\n• A role for someone who needs heavy direction or structured processes to be productive.\n\n• A purely frontend or purely backend position. You own the whole stack.\n\n• A role where you hand off AI work to a separate ML team. You build and own it.\n\n• A large-company engineering environment. We move fast, context switches happen, and the best solution is the one we can ship.\nThe Current Stack and Compensation\nThe Current Stack\n\nFrontend: React 18, TypeScript, Vite, Tailwind CSS, shadcn/ui, React Query, React Hook Form\n\nBackend: Supabase (PostgreSQL, Auth, Storage, Edge Functions), Deno runtime, TypeScript\n\nAI / Agents: Google Gemini (extraction, classification, chat), Claude API, custom Edge Function agents\n\nTooling: Cursor / AI coding agents, Vercel (frontend deploy), Resend (email), Linear (PM), GitHub\n\nTesting: Vitest, React Testing Library, pgTAP (database)\n\nThe stack matters less than the mindset. If you have strong opinions about different approaches, bring them.\n\nYou are joining a pre-seed company with real customers, real revenue on the horizon, and meaningful equity upside. Standard 4-year vesting with a 1-year cliff. We will work with you on comparable acceleration protections.\n\nWhy This Role, Why Now\n\n• Engineering hire #1 at a company with a real product, a named anchor customer (AES Clean Energy), and a clear path to revenue.\n\n• The problem is genuinely important: IRA tax credits fund the energy transition, and we are the infrastructure that makes sure those credits hold.\n\n• Broad, interesting technical surface area: AI agents, document processing, compliance logic, real-time validation, audit trails, contractor-facing portal, developer-facing analytics layer.\n\n• Real ownership over the codebase, architectural decisions, and the engineering culture you help create.\n\n• The CEO is technical and will be a genuine engineering partner.\n\n• Santa Monica office. We are building a team in LA.\n \n \n",
+ "application": {
+  "status": "error",
+  "source": "lever",
+  "apply_url": "https://jobs.lever.co/AIFund/4dd6fa0b-2996-4d2d-9bcc-fe9e3afbc378",
+  "cover_letter": "unknown",
+  "questions": [],
+  "note": "HTTPError: 404 Client Error: Not Found for url: https://jobs.lever.co/AIFund/4dd6fa0b-2996-4d2d-9bcc-fe9e3afbc378/apply",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-30T10:00:43Z"
+ },
+ "output_resume": "builder/older/resumes/ai-fund--founding-engineer-vindexa--00df26c9.docx",
+ "output_status": "builder/older/status/ai-fund--founding-engineer-vindexa--00df26c9.json",
+ "output_answers": "builder/older/answers/ai-fund--founding-engineer-vindexa--00df26c9.json",
+ "output_cover_letter": "builder/older/cover_letters/ai-fund--founding-engineer-vindexa--00df26c9.docx",
+ "job_link": "https://jobs.lever.co/AIFund/4dd6fa0b-2996-4d2d-9bcc-fe9e3afbc378",
+ "apply_link": "https://jobs.lever.co/AIFund/4dd6fa0b-2996-4d2d-9bcc-fe9e3afbc378",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not available here (HTTPError: 404 Client Error: Not Found for url: https://jobs.lever.co/AIFund/4dd6fa0b-2996-4d2d-9bcc-fe9e3afbc378/apply). Open apply_link to see the questions."
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "job_id": "ai-fund--ai-engineer--529e434f",
+ "date_folder": "older",
+ "key": "lever:66fcdfdb-3bed-4ada-9537-6cc5e3908927",
+ "company": "AI Fund",
+ "title": "AI Engineer",
+ "url": "https://jobs.lever.co/AIFund/66fcdfdb-3bed-4ada-9537-6cc5e3908927",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Mountain View, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "evaluation",
+  "llm",
+  "node.js",
+  "python",
+  "recommender systems",
+  "rest apis",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-12T22:44:55Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "About LearnVector\nFor most of history, great teaching has been scarce. A brilliant teacher who knows you well, adapts to how you learn, and patiently stays with you until you get there — almost no one has had that. AI changes what's possible. LearnVector, founded by Andrew Ng, is building a trustworthy AI guide for learning, with a mission to accelerate human development. We're a small, fast-moving team working on-site in Mountain View, California and backed by a $100 million investment from Coursera.\nAbout the role\nThe AI Engineer will build the agentic systems at the core of the product: systems that understand each learner, plan a path with them toward skills worth having, and work with them step by step until they get there.\nThis is not a wrap-an-API role. The hard problems are the ones frontier models don't solve on their own: maintaining an accurate picture of a learner over weeks and months, deciding what to teach next and when to hold back, keeping long-running conversations useful rather than merely pleasant, and verifying that generated teaching is correct before a learner ever sees it. You'll own systems end to end — design, implementation, evaluation, and iteration against real learner data.\nWhat you will do\n- Design and build the agentic core: multi-step tutoring loops, tool use, memory, and planning over long-horizon learner relationships\n- Build the learner model — the evolving, evidence-backed representation of what each learner knows, wants, and responds to — and the systems that read and write it\n- Build evaluation harnesses for conversational quality and teaching quality, and use them to drive iteration; define what \"this session taught something\" means operationally and measure it\n- Design guardrails and verification layers so generated content and tutor claims meet a bar a trusted brand requires\n- Work daily with the founding team, including Andrew, on the hardest product questions: what should an AI tutor do, and how do we know it's working?\nWhat you bring\n - AI-native: you default to AI-assisted coding and building agentic automations in everything you do, you have an appetite for and record of experimenting with the newest AI engineering practices \n- Experience as a software engineer, with substantial hands-on work building with LLM APIs (Claude, OpenAI, or similar): agentic workflows, tool use, structured output, long-context and memory patterns\n- Experience shipping and operating LLM systems in production, including evaluating them - you have opinions about evals because you've built them\n- Strong Python and/or TypeScript/Node engineering skills; comfort owning services end to end\n- Ability to turn a fuzzy product question (\"is the tutor actually helping?\") into a measurable system, and ship without heavy oversight\nNice to haves\n- Experience with conversational AI products, tutoring systems, or long-running assistant relationships\n- Background in recommendation, personalization, or user-modeling systems\n- Familiarity with the education or learning-science landscape\n- Experience with voice interfaces or real-time interaction\nWhat success looks like\nIn your first 30 days, you will have shipped a measurable improvement to the core tutoring loop and stood up an evaluation that tells us whether it worked. \nIn your first 6 months, the agentic core — learner model, planning, verification — will be a durable system the whole product builds on, with quality metrics the team trusts and a cadence of improvement driven by real learner data.\n\nEqual opportunityLearnVector is committed to a workplace of mutual respect and equal opportunity. We hire based on qualifications, merit, and business needs, and do not discriminate on the basis of any characteristic protected by applicable law.\nAccommodationsIf you need a reasonable accommodation at any point in the application or interview process, we'll work with you. Requests are kept confidential and separate from hiring decisions.\n",
+ "application": {
+  "status": "error",
+  "source": "lever",
+  "apply_url": "https://jobs.lever.co/AIFund/66fcdfdb-3bed-4ada-9537-6cc5e3908927",
+  "cover_letter": "unknown",
+  "questions": [],
+  "note": "HTTPError: 404 Client Error: Not Found for url: https://jobs.lever.co/AIFund/66fcdfdb-3bed-4ada-9537-6cc5e3908927/apply",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-30T10:00:43Z"
+ },
+ "output_resume": "builder/older/resumes/ai-fund--ai-engineer--529e434f.docx",
+ "output_status": "builder/older/status/ai-fund--ai-engineer--529e434f.json",
+ "output_answers": "builder/older/answers/ai-fund--ai-engineer--529e434f.json",
+ "output_cover_letter": "builder/older/cover_letters/ai-fund--ai-engineer--529e434f.docx",
+ "job_link": "https://jobs.lever.co/AIFund/66fcdfdb-3bed-4ada-9537-6cc5e3908927",
+ "apply_link": "https://jobs.lever.co/AIFund/66fcdfdb-3bed-4ada-9537-6cc5e3908927",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not available here (HTTPError: 404 Client Error: Not Found for url: https://jobs.lever.co/AIFund/66fcdfdb-3bed-4ada-9537-6cc5e3908927/apply). Open apply_link to see the questions."
+ ]
+}

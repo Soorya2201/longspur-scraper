@@ -1,0 +1,160 @@
+{
+ "job_id": "mecka--robotics-engineer-teleoperation--314e3406",
+ "date_folder": "older",
+ "key": "ashby:56efc767-c6b0-479c-91b8-cccc124a762f",
+ "company": "Mecka",
+ "title": "Robotics Engineer, Teleoperation",
+ "url": "https://jobs.ashbyhq.com/mecka.ai/56efc767-c6b0-479c-91b8-cccc124a762f",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 67,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "- 3-4 years writing production level software that runs real robot hardware (arms",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c++",
+  "debugging",
+  "linux",
+  "networking",
+  "python",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "prefers 3+ yrs"
+ ],
+ "salary": "CA$160K – CA$205K • Offers Equity • Multiple Ranges",
+ "posted_at": "2026-11-10T20:20:42Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "ABOUT MECKA AI\n\nMecka AI is building the data infrastructure layer for robotics and embodied AI.\nWe design and operate global systems for data capture, data labeling, and hardware-enabled workflows used by leading AI labs and robotics companies to train and validate humanoid and embodied AI systems.\nWe work closely with frontier robotics teams to bridge real-world data, simulation, learning-based systems, and deployed hardware.\n\nThe role\n\nYou'll take arms we buy off the shelf and make them safely, precisely controllable by an operator thousands of kilometers away. Many of these arms ship with no teleop stack and no teleop input device, so you'll choose and integrate the operator hardware, write the mapping from human motion to robot motion, and own everything that runs on the robot. You'll also be the person who makes sure every frame of data we record is correctly timestamped and synchronized.\n\nWhat you'll do\n\n - Integrate new commercial arms and grippers: vendor SDKs, drivers, calibration, and a common control interface.\n\n - Evaluate and integrate operator input devices (leader arms, VR controllers, 6-DoF mice, haptics).\n\n - Write and tune inverse kinematics and Cartesian/joint controllers for high DOF robotic arms for teleoperation and manipulation.\n\n - Design for latency you can't remove: local safety limits, workspace and collision constraints, graceful handling of dropped or late packets, and safe stop when the link degrades.\n\n - Prototype shared-autonomy features (assisted grasping, motion smoothing, task-level primitives) that make long-distance teleop faster and less tiring.\n\n - Own sensor integration: cameras, depth, wrist cams, joint state, force/torque. Get time synchronization right across all of them.\n\n - Work with a Teleop Platform Engineer on the end-to-end latency budget and on what we record, at what rate, in what format.\n\n - Go to robot sites when needed to bring up hardware and debug in person.\n\nWhat we're looking for\n\n - 3-4 years writing production level software that runs real robot hardware (arms strongly preferred), in industry or a serious research lab.\n\n - Strong in C++ and/or Python; comfortable with Linux, real-time considerations, and debugging at the hardware boundary.\n\n - Solid grasp of manipulator kinematics: forward/inverse kinematics, Jacobians, singularities, joint limits, and at least one way of doing Cartesian control well.\n\n - Experience with a robotics middleware stack (e.g., ROS 2) or a good reason you chose not to use one.\n\n - You've integrated a robot from a vendor SDK, not just in simulation.\n\n - Comfortable owning safety-relevant code and being careful about it.\n\nNice to have\n\n - Built a teleoperation system before, especially over unreliable or long-distance networks.\n\n - Experience with impedance/admittance control, force feedback, or haptics.\n\n - Familiarity with robot learning data: demonstration collection, imitation learning, episode formats.\n\n - Experience with motion planning libraries, simulation, or calibration tooling.\n\n - Some networking or systems performance experience: you can read a packet capture and profile a control loop.\n\n - Experience with VR/XR\n\n\n\nIf you don't check every box above but believe you can do the job, we encourage you to apply — we're looking for capability and trajectory, not a perfect checklist match.\n\nWe strive to create an inclusive work environment for all; we welcome applicants from all backgrounds and are committed to providing equal opportunities. Should you require any accommodations during the recruitment process, we will partner with you to meet your needs.\n\nWe may use AI-assisted tools to help evaluate applications against the requirements of this role. These tools support our recruiting team in identifying qualified candidates but do not replace human judgment or limit which applications may be reviewed or considered.\n\n",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/mecka.ai/56efc767-c6b0-479c-91b8-cccc124a762f/application",
+  "questions": [
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Linkedin ",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you authorized to work in the country you currently reside in?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now or in the future require sponsorship to work in the country you reside in?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to relocate for this role?",
+    "required": false,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are your compensation expectations within the posted range for this role?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When are you available to start a new role?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Immediate",
+     "1 weeks' notice",
+     "2 weeks' notice",
+     "More than 2 weeks notice"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you regularly use AI tools as a core part of your day-to-day work to automate repetitive tasks, accelerate execution, improve the quality of your work, and increase your overall productivity?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-30T10:00:21Z"
+ },
+ "output_resume": "builder/older/resumes/mecka--robotics-engineer-teleoperation--314e3406.docx",
+ "output_status": "builder/older/status/mecka--robotics-engineer-teleoperation--314e3406.json",
+ "output_answers": "builder/older/answers/mecka--robotics-engineer-teleoperation--314e3406.json",
+ "output_cover_letter": "builder/older/cover_letters/mecka--robotics-engineer-teleoperation--314e3406.docx",
+ "job_link": "https://jobs.ashbyhq.com/mecka.ai/56efc767-c6b0-479c-91b8-cccc124a762f",
+ "apply_link": "https://jobs.ashbyhq.com/mecka.ai/56efc767-c6b0-479c-91b8-cccc124a762f/application",
+ "company_size": "small",
+ "company_size_basis": "44 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (44 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you authorized to work in the country you currently reside in?",
+  "[ANSWER, required] Do you now or in the future require sponsorship to work in the country you reside in?",
+  "[ANSWER, optional] Are you willing to relocate for this role?",
+  "[ANSWER, required] Are your compensation expectations within the posted range for this role?",
+  "[ANSWER, required] When are you available to start a new role?  (options: Immediate | 1 weeks' notice | 2 weeks' notice | More than 2 weeks notice)",
+  "[ANSWER, required] Do you regularly use AI tools as a core part of your day-to-day work to automate repetitive tasks, accelerate execution, improve the quality of your work, and increase your overall productivity?",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone number",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Linkedin"
+ ]
+}

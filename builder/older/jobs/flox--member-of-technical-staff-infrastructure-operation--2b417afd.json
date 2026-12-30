@@ -1,0 +1,114 @@
+{
+ "job_id": "flox--member-of-technical-staff-infrastructure-operation--2b417afd",
+ "date_folder": "older",
+ "key": "ashby:b74cb64c-2fee-4edb-a6ed-fb9aee044ee3",
+ "company": "Flox",
+ "title": "Member of Technical Staff, Infrastructure & Operations",
+ "url": "https://jobs.ashbyhq.com/flox/b74cb64c-2fee-4edb-a6ed-fb9aee044ee3",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 73,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Remote"
+ ],
+ "location_tier": "remote_us",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "bash",
+  "ci/cd",
+  "databases",
+  "debugging",
+  "git",
+  "kubernetes",
+  "linux",
+  "networking",
+  "python",
+  "rust"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "$160K – $210K",
+ "posted_at": "2026-11-17T18:15:26Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "Member of Technical Staff, Infrastructure & Operations\n\nReports to: VP of Engineering\n\n \n\n\nABOUT FLOX\n\nFlox builds developer tools that help teams manage software environments securely and reproducibly. Powered by Nix, our platform brings together command-line tools, cloud services, and build infrastructure for engineers who care about how software gets made. We’re also working on Secure Packages and an AI Release Engineer Agent to help keep enterprises secure.\n\n \n\n\nTHE ROLE\n\nYou will build and operate the infrastructure behind Flox’s SaaS platform, builders, and development workflows. You will work across cloud infrastructure, CI/CD, monitoring, and production operations, making these systems reliable, secure, and easier to maintain.\n\nWe’re looking for an experienced, hands-on infrastructure engineer who can diagnose difficult problems, automate recurring work, and make sound decisions about production systems. We welcome senior individual contributors and technical leads who share ownership with the team and stay close to the technical work. This role includes on-call.\n\n \n\n\nCORE RESPONSIBILITIES\n\n - Own the reliability and operation of Flox’s customer-facing SaaS and critical internal infrastructure, working with engineering to define and meet service-level objectives and customer commitments.\n\n - Provision, maintain, and improve production infrastructure using Terraform, AWS, and Nix-based tooling.\n\n - Operate and improve our builders and build farm, including reliability, capacity, build performance, caching, and storage.\n\n - Maintain and improve CI/CD and release pipelines with deployment checks, staged rollouts, and reliable rollback procedures so engineers can build, test, and deploy changes safely.\n\n - Define and measure service-level objectives for critical services,with measurement windows agreed with engineering.\n\n - Establish monitoring and actionable alerting that reflect service health and customer impact across our hosts, build infrastructure, and cloud services.\n\n - Participate in on-call, investigate incidents, restore service, and work with the team on blameless reviews and corrective actions that prevent repeat failures.\n\n - Maintain and regularly test backups, restoration procedures, and disaster recovery plans for critical services and data.\n\n - Automate operational work and build reusable tooling that helps the engineering team manage infrastructure safely.\n\n - Maintain secure access, networking, secrets, and infrastructure configuration in partnership with the team.\n\n - Improve capacity planning and infrastructure efficiency, balancing reliability, performance, and cost.\n\n - Write useful runbooks and documentation, and work with other engineers to make services easier to operate and troubleshoot.\n\n \n\n\nWHAT WE’RE LOOKING FOR\n\n - Substantial hands-on experience operating customer-facing production services, with a track record of improving reliability and resolving difficult incidents.\n\n - Strong AWS and Terraform experience, including provisioning, maintaining, and troubleshooting cloud infrastructure.\n\n - Strong Linux systems knowledge and practical troubleshooting skills across networking, DNS, storage, processes, and performance.\n\n - Experience building and operating CI/CD pipelines and supporting software delivery.\n\n - Experience with monitoring, alerting, and production incident response.\n\n - Strong Nix experience, particularly operating build infrastructure, remote builders, binary caches, or reproducible build systems.\n\n - Ability to write maintainable automation and tooling using languages such as Python, Rust, or shell scripts.\n\n - Sound judgment about operational risk, safe changes, and when to investigate further or involve another engineer.\n\n - Clear communication, useful documentation, and a collaborative approach to shared ownership.\n\n \n\nNICE TO HAVE\n\n - Experience managing a production NixOS fleet.\n\n - Kubernetes experience.\n\n - Experience with PostgreSQL\n\n - Experience with Tailscale, Cloudflare, or similar networking and edge infrastructure.\n\n - Experience operating Linux and macOS builders, bare-metal infrastructure, or distributed build systems such as Hydra.\n\n - Familiarity with GitHub Actions, self-hosted runners, Prometheus, Grafana, or Sentry.\n\n - Experience improving software supply-chain security and protecting build and release infrastructure.\n\n - Technical leadership experience: planning infrastructure work, guiding decisions, and helping a team deliver operational improvements.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/flox/b74cb64c-2fee-4edb-a6ed-fb9aee044ee3/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-30T10:00:20Z"
+ },
+ "output_resume": "builder/older/resumes/flox--member-of-technical-staff-infrastructure-operation--2b417afd.docx",
+ "output_status": "builder/older/status/flox--member-of-technical-staff-infrastructure-operation--2b417afd.json",
+ "output_answers": "builder/older/answers/flox--member-of-technical-staff-infrastructure-operation--2b417afd.json",
+ "output_cover_letter": "builder/older/cover_letters/flox--member-of-technical-staff-infrastructure-operation--2b417afd.docx",
+ "job_link": "https://jobs.ashbyhq.com/flox/b74cb64c-2fee-4edb-a6ed-fb9aee044ee3",
+ "apply_link": "https://jobs.ashbyhq.com/flox/b74cb64c-2fee-4edb-a6ed-fb9aee044ee3/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn Profile"
+ ]
+}

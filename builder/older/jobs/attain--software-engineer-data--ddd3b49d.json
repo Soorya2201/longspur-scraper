@@ -1,0 +1,181 @@
+{
+ "job_id": "attain--software-engineer-data--ddd3b49d",
+ "date_folder": "older",
+ "key": "greenhouse:6266933004",
+ "company": "Attain",
+ "title": "Software Engineer, Data",
+ "url": "https://job-boards.greenhouse.io/attain/jobs/6266933004",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 75,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Chicago, IL; Redwood City, CA"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "• 3+ years of experience in backend systems or data engineering roles",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "airflow",
+  "aws",
+  "azure",
+  "backend",
+  "data pipelines",
+  "databases",
+  "gcp",
+  "python",
+  "snowflake"
+ ],
+ "jd_skills_missing_from_resume": [
+  "dbt"
+ ],
+ "warnings": [
+  "prefers 3+ yrs"
+ ],
+ "salary": "",
+ "posted_at": "2026-11-19T23:16:23Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "About Attain\n\nBuilt for consumers and companies, alike. In a world driven by data, we believe consumers and businesses can coexist. Our founders had a vision to empower consumers to leverage their greatest asset—their data—in exchange for modern financial services. Built with this vision in mind, our platform allows consumers to access savings tools, earned wages and rewards without cost or hidden fees. In exchange, they give permission to use their real-time data for research, insights and targeted advertising.\n\nAt Attain, your contribution will help us build a more equitable and efficient data sharing ecosystem—whether helping consumers access modern financial services or businesses leverage data to achieve better outcomes. You’ll have the opportunity to work directly with hands-on leaders and mission-driven individuals everyday.\n\nThis role is on the following hybrid schedule (Mondays in office, and choice of two days between Tues-Th) in our RWC office. Fridays are remote!\n\nYou’ll be a great fit for the role if you\n\n• Enjoy building reliable data systems that power high-impact decisions and products\n\n• Care deeply about data quality, semantics, and business logic – not just pipelines\n\n• Proactively identify when data is misleading, incomplete, or broken\n\n• Communicate clearly across technical and non-technical audiences\n\n• Embrace feedback and thrive in a collaborative, fast-paced environment\n\nWhat your day to day will look like\n\nBuild and Scale Our Data Infrastructure\n\n• Design and maintain data pipelines and orchestration layers using modern tools (e.g.,DBT & Argo Workflows)\n\n• Own data workflows across cloud warehouses (BigQuery, Snowflake) and transactional stores\n\n• Develop monitoring, alerting, and testing for data health and anomalies\n\nEnsure Data Integrity and Meaning\n\n• Partner with product, analytics, and engineering teams to validate business logic and definitions\n\n• Define and maintain a clear, documented source of truth for key datasets\n\n• Own the semantic correctness of our data — not just its arrival\n\nCollaborate and Contribute Across the Stack\n\n• Write thoughtful, quality code that is readable, testable and easily maintainable\n\n• Participate in architecture reviews, agile ceremonies, and cross-functional planning\n\n• Help improve our data modeling, cataloging, and governance practices\n\nPreferred Qualifications\n\n• 3+ years of experience in backend systems or data engineering roles\n\n• Proficiency in Python and familiarity with data orchestration tools (e.g., Airflow, GCP Workflows) are preferred\n\n• Experience working with relational databases and large-scale cloud data warehouses\n\n• Exposure to cloud infrastructure (GCP, AWS, or Azure)\n\n• Experience in AdTech, MarTech, or high-volume data environments is a plus\n\n• Experience proactively working with modern AI-enhanced development tools (e.g., Claude, OpenCode, OMP, etc.) and a curiosity for emerging AI workflows\n\nWe’re excited to hear from you.\n\nAt Attain, we are passionate about finding people to continuously help us grow our organization. We encourage you to apply, even if your experience doesn’t match every detail of the job description. If we don’t see something that immediately fits, we will keep your resume on file for future opportunities.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/attain/jobs/6266933004",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require the company to commence (\"sponsor\") an immigration case in order to employ you (for example, H-1B or other employment-based immigration case)? This is sometimes called \"sponsorship\" for an employment-based visa status.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your compensation expectations?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "This position will ideally require someone to work in one of our offices on a hybrid schedule; Redwood City, CA or Chicago, IL. Please share where you're hoping to be based out of!",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-30T10:00:19Z"
+ },
+ "output_resume": "builder/older/resumes/attain--software-engineer-data--ddd3b49d.docx",
+ "output_status": "builder/older/status/attain--software-engineer-data--ddd3b49d.json",
+ "output_answers": "builder/older/answers/attain--software-engineer-data--ddd3b49d.json",
+ "output_cover_letter": "builder/older/cover_letters/attain--software-engineer-data--ddd3b49d.docx",
+ "job_link": "https://job-boards.greenhouse.io/attain/jobs/6266933004",
+ "apply_link": "https://job-boards.greenhouse.io/attain/jobs/6266933004",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] Are you legally authorized to work in the United States?  (options: Yes | No)",
+  "[ANSWER, required] Will you now or in the future require the company to commence (\"sponsor\") an immigration case in order to employ you (for example, H-1B or other employment-based immigration case)? This is sometimes called \"sponsorship\" for an employment-based visa status.  (options: Yes | No)",
+  "[ANSWER, required] What are your compensation expectations?",
+  "[ANSWER, required] This position will ideally require someone to work in one of our offices on a hybrid schedule; Redwood City, CA or Chicago, IL. Please share where you're hoping to be based out of!",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
+ ]
+}

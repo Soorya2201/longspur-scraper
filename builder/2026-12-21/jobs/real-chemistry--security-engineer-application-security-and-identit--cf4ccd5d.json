@@ -1,0 +1,295 @@
+{
+ "job_id": "real-chemistry--security-engineer-application-security-and-identit--cf4ccd5d",
+ "date_folder": "2026-12-21",
+ "key": "greenhouse:5507823008",
+ "company": "Real Chemistry",
+ "title": "Security Engineer, Application Security and Identity",
+ "url": "https://job-boards.greenhouse.io/realchemistry/jobs/5507823008",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 77,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Boston - Massachusetts; Carmel - Indiana; Chicago - Illinois; Lambertville - New Jersey; Remote - USA"
+ ],
+ "location_tier": "remote_us",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "ci/cd",
+  "docker",
+  "git",
+  "llm",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-12-21T15:36:50Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "At Real Chemistry, making the world a healthier place isn’t just an aspiration—it’s our everyday reality. Our drive to transform healthcare is informed by our blend of deep scientific expertise, human-centered creativity, and AI-driven insights, fostering a unique environment where innovation thrives and our people are impact-obsessed. As a global agency, we provide a full suite of services across healthcare communications and marketing to our clients, including top players in the pharmaceutical and biotech industries.\n\nOur #LifeatRealChem culture is rooted in our people—we believe we are best together and are committed to excellence for both our clients and colleagues. Whether you're a seasoned professional or just starting your career, if you share our passion for healthcare and connection, we invite you to explore our opportunities.\n\nDiscover your purpose. Embrace innovation. Experience #LifeatRealChem.\n\nRole Summary\n\nOwns application security across multiple environments, each with increasing control and compliance requirements. Acts as reviewer for the least complex environments and co-reviewer for higher complexity and controlled environments. Defines and enforces security controls across AWS hosted workloads and GitHub based development pipelines while maintaining independent review authority.\n\nApplications originate as AI-assisted prototypes and require structured security validation before enterprise production deployment.\n\nThis is a hybrid role, based in any of our US offices—including New York City, Boston, Chicago, Carmel, or San Francisco—or remotely within the US, depending on team and business needs.\n\nKey Responsibilities\n\n• Conduct security reviews of Internally developed applications including:\n\n• Data flow validation\n\n• Security control design and implementation\n\n• Secrets handling\n\n• AI/LLM Data Loss Prevention (DLP)\n\n• Co-lead production readiness reviews for strictly governed environments:\n\n• Threat modeling\n\n• Hardening validation\n\n• Compliance mapping (SOC 2and contractual and regulatory requirements)\n\n• Define and enforce identity architecture:\n\n• Corporate identity: Entra ID\n\n• Workload identity: AWS IAM and GitHub OIDC\n\n• Define and manage GitHub native security controls:\n\n• GitHub Advanced Security (CodeQL / SAST)\n\n• Dependabot (dependency scanning)\n\n• Secret scanning\n\n• Branch protection and environment controls\n\n• Establish standards for security tooling:\n\n• SAST (CodeQL, Semgrep)\n\n• SCA (Dependabot, Snyk)\n\n• Container scanning (Trivy, ECR scanning)\n\n• Infrastructure as Code (IaC) policy (OPA, Sentinel, tfsec)\n\n• Define AWS security standards:\n\n• IAM design and least-privilege access\n\n• Logging and audit requirements\n\n• Secrets management and rotation\n\n• Scope and coordinate third-party penetration testing\n\n• Maintain audit logging maturity per environment requirements:\n\n• Baseline logging\n\n• User-level activity tracking\n\n• Tamper-evident audit trails with SIEM integration\n\n• Perform initial triage and risk classification within time requirements for critical issues identified in intake (data exposure, credentials, regulatory risk).\n\n• Partner with DevOps Engineering to ensure security policies are implemented in pipelines and infrastructure\n\nAI Security & Usage Governance\n\n• Define approved AI providers and usage boundaries\n\n• Establish prompt data classification and handling policies\n\n• Enforce human-in-the-loop requirements where appropriate\n\n• Define cost/spend guardrails for AI services\n\nRequired Qualifications\n\n• 5+ years (or 3–5+ in high-growth environments) in cloud security, 2 of which should befocused application security\n\n• Hands-on security experience with:\n\n• AWS IAM\n\n• SAML / OIDC federation\n\n• GitHub security tooling\n\n• Experience with threat modeling and coordinating penetration testing\n\n• Familiarity with SOC 2, GDPR, and HIPAA-adjacent controls\n\n• In-depth understanding of the risk lifecycle\n\nPreferred Qualifications\n\n• Experience securing GitHub-based CI/CD pipelines\n\n• Experience in AWS native environments\n\n• Exposure to regulated industries (GxP, 21 CFR Part 11)\n\n• Security certifications (CISSP, CCSP, OSCP, GIAC, etc.)\n\n• Associates degree or higher\n\n• Experience bringing low-code or AI-generated applications under enterprise security controls\n\nPay Range: $110,000-135,000\n\nThis is the pay range the Company believes it will pay for this position at the time of this posting. Consistent with applicable law, compensation will be determined based on job-related, non-discriminatory factors including but not limited to work experience, skills, certifications, and geographical location. The Company reserves the right to modify this pay range at any time\n\nReal Chemistry is proud to be Great Place to Work® certified; check out what our people shared about our culture and workplace on our Great Places to Work Profile here.\n\nWe believe we can do our best when feeling our best, which is why we’ve put together a benefits program designed to give you the support you and your family need at every stage of life. Real Chemistry offers a comprehensive benefit program and perks, tailored to your region. Globally, this includes offices in our key markets with free snacks to keep you running all day long, generous holiday and paid time off, options for private medical, dental, and vison plans, and support in saving for the future. Other perks include mental wellness coaching and support and access to more than 13,000 online classes with LinkedIn Learning. Learn more about our great benefits and perks and search specific offerings in your region at: www.realchemistrybenefits.com.\n\nAt Real Chemistry, we believe we're at our best when we're connected. Our Real Hybrid and Regional Teams (Real HART) approach is designed to foster collaboration, learning, innovation, and meaningful relationships while providing flexibility where appropriate. Because our workforce spans multiple countries, regions, and client needs, work arrangements may vary by role and location. Some positions offer hybrid or remote flexibility, while others require regular in-office presence. For example, certain teams and regions, including some of our UK operations, have office-based requirements. Your recruiter will discuss the specific expectations for the role you're pursuing during the interview process and keep you informed throughout the hiring journey. For employees located within a one-hour commute of a Real Chemistry office, we require in-person attendance two days per week, either from a Real Chemistry office or when working onsite with clients. Employees in regions without a nearby office may work remotely and come together throughout the year for collaboration, culture-building, learning, and team connection opportunities. While these guidelines reflect our current workplace model, we understand that everyone’s circumstances are unique. If you require additional flexibility, we welcome an open conversation with your recruiter and our HR team to discuss your needs and determine what may be possible.\n\nReal Chemistry is an Equal Opportunity employer. We continually strive to build and sustain an inclusive and equitable work environment where our employees feel empowered to leverage all they bring from their personal lived experience and professional expertise, to make our team the best in the industry. We encourage motivated and qualified applicants to apply without regard to race, color, religion, sex (including pregnancy), sexual orientation, gender identity/expression, ethnic or national origin, age, physical or mental disability, genetic information, marital information, or any other characteristic protected by federal, state, or local employment discrimination laws where Real Chemistry operates. Should you require accommodations throughout the interview process please let your recruiter know.\n\n*Notice: Real Chemistry and its affiliates' names are being misused by scammers through messaging services, fake websites, and apps. Do not share personal or financial information or make payments to any unverified sources claiming to be connected to Real Chemistry. We are working to stop these unauthorized activities and protect our community. Read more here.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/realchemistry/jobs/5507823008",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your city of residence?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your state of residence?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your country of residence?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "A Real Chemistry recruiter reached out to me",
+     "I saw a job posting on LinkedIn",
+     "I saw an ad for Real Chemistry on LinkedIn",
+     "I applied directly through Real Chemistry's website",
+     "I saw a job posting on Glassdoor",
+     "I saw a job posting on Indeed",
+     "I am a Current Employee",
+     "I am a Former Employee or Contractor",
+     "I saw Real Chemistry's Social Media"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you were referred by a current employee or client, please include their name here:",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you previously been employed by Real Chemistry?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "When is your earliest availability to start this new position?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the U.S.?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship for employment at Real Chemistry? (e.g., H-1B, O-1, TN, etc))",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you require sponsorship, please specify the type of visa you would need.",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you willing to undergo a background check, in accordance with local laws/regulations? * (Please note that selecting \"No\" will prevent you from being considered for the role.)",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you bound by a continuing confidentiality or patent agreement or any agreements that contain a restrictive covenant including a non-compete, non-solicitation or non-disclosure?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are your salary expectations aligned with the posted range for this role?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Please link your LinkedIn profile:",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 15,
+  "fetched_at": "2026-12-30T10:00:14Z"
+ },
+ "output_resume": "builder/2026-12-21/resumes/real-chemistry--security-engineer-application-security-and-identit--cf4ccd5d.docx",
+ "output_status": "builder/2026-12-21/status/real-chemistry--security-engineer-application-security-and-identit--cf4ccd5d.json",
+ "output_answers": "builder/2026-12-21/answers/real-chemistry--security-engineer-application-security-and-identit--cf4ccd5d.json",
+ "output_cover_letter": "builder/2026-12-21/cover_letters/real-chemistry--security-engineer-application-security-and-identit--cf4ccd5d.docx",
+ "job_link": "https://job-boards.greenhouse.io/realchemistry/jobs/5507823008",
+ "apply_link": "https://job-boards.greenhouse.io/realchemistry/jobs/5507823008",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] What is your city of residence?",
+  "[ANSWER, required] What is your state of residence?",
+  "[ANSWER, required] What is your country of residence?",
+  "[ANSWER, required] How did you hear about us?  (options: A Real Chemistry recruiter reached out to me | I saw a job posting on LinkedIn | I saw an ad for Real Chemistry on LinkedIn | I applied directly through Real Chemistry's website | I saw a job posting on Glassdoor | I saw a job posting on Indeed | I am a Current Employee | I am a Former Employee or Contractor | I saw Real Chemistry's Social Media)",
+  "[ANSWER, optional] If you were referred by a current employee or client, please include their name here:",
+  "[ANSWER, required] Have you previously been employed by Real Chemistry?  (options: Yes | No)",
+  "[ANSWER, required] When is your earliest availability to start this new position?",
+  "[ANSWER, required] Are you legally authorized to work in the U.S.?  (options: Yes | No)",
+  "[ANSWER, required] Will you now or in the future require visa sponsorship for employment at Real Chemistry? (e.g., H-1B, O-1, TN, etc))  (options: Yes | No)",
+  "[ANSWER, optional] If you require sponsorship, please specify the type of visa you would need.",
+  "[ANSWER, required] Are you willing to undergo a background check, in accordance with local laws/regulations? * (Please note that selecting \"No\" will prevent you from being considered for the role.)  (options: Yes | No)",
+  "[ANSWER, required] Are you bound by a continuing confidentiality or patent agreement or any agreements that contain a restrictive covenant including a non-compete, non-solicitation or non-disclosure?  (options: Yes | No)",
+  "[ANSWER, required] Are your salary expectations aligned with the posted range for this role?  (options: Yes | No)",
+  "[ANSWER, required] Please link your LinkedIn profile:",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "job_id": "avride--software-engineer-ml-platform--c8b00391",
+ "date_folder": "older",
+ "key": "greenhouse:4205615009",
+ "company": "Avride",
+ "title": "Software Engineer – ML Platform",
+ "url": "https://job-boards.greenhouse.io/avride/jobs/4205615009",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 78,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Austin, Texas"
+ ],
+ "location_tier": "tx",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c++",
+  "data pipelines",
+  "debugging",
+  "distributed training",
+  "gpu",
+  "kubernetes",
+  "linux",
+  "machine learning",
+  "mlops",
+  "networking",
+  "python",
+  "rest apis"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-04-01T18:02:35Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "About the team\n\nThe ML Platform team at Avride builds the infrastructure that powers large-scale ML training and data processing for autonomous driving. We sit between Cloud Platform and ML engineers, turning low-level compute, storage, and networking primitives into an ML platform that teams actually use — scalable orchestration, distributed compute, and production-grade tooling for the full model lifecycle.\n\nAbout the role\n\nAs an ML Platform Engineer at Avride, you'll own critical pieces of the ML stack: workflow orchestration, distributed execution, resource governance, performance.You will shape how ML teams across the company run experiments and train models at scale. You will build the abstractions and services that make training workloads reliable, cost-efficient, and fast, helping ML teams run at scale on Kubernetes with strong reliability and excellent developer experience.\n\nWhat you will do\n\n• Build and scale our ML compute platform on Kubernetes, using Argo Workflows for training, evaluation, and data processing orchestration\n\n• Design and implement core platform capabilities, including a Ray-based internal SDK for distributed execution, and multi-tenant resource governance — scheduling, priorities, quotas, and policy enforcement across GPU, CPU, memory, and IO\n\n• Improve end-to-end training throughput and platform efficiency by optimizing data access patterns, caching, and removing bottlenecks in storage, network, and resource contention\n\n• Work directly with ML teams to debug complex workload issues, drive root-cause analysis, and turn recurring problems into platform-level fixes\n\n• Evaluate, integrate and extend open-source tooling (Argo Workflows, Ray, Kubernetes ecosystem) to meet evolving platform needs\n\nWhat you will need\n\n• Strong proficiency in Python or Go; C++ is a plus\n\n• Track record of designing and building scalable, maintainable systems and services\n\n• Experience operating production services end-to-end: APIs, reliability practices, observability\n\n• Deep knowledge of Kubernetes: how scheduling, resource management, controllers, and pod lifecycle actually behave under pressure\n\n• Solid Linux and systems debugging skills: performance investigation, networking, storage/IO\n\n• Ability to troubleshoot complex production issues across logs, metrics, and traces and drive them to resolution\n\nNice to have\n\n• Experience with Argo Workflows, Ray, MLflow, or comparable distributed ML tooling\n\n• Hands-on experience building or operating large-scale ML training systems: GPU scheduling, distributed training, training data pipelines\n\n• Track record of optimizing resource usage and performance in distributed environments\n\n#LI-MS1\n\nCandidates are required to be authorized to work in the U.S. The employer is not offering relocation, sponsorship, and remote work options are not available.\n\nAvride is an equal opportunity employer and committed to providing reasonable accommodations to qualified applicants and employees with disabilities to ensure they have equal access to employment opportunities. Avride complies with the Americans with Disabilities Act (ADA), if you need a reasonable accommodation to assist with the application or hiring process, or to perform the essential functions of a job, please email jobs@avride.ai.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4205615009",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "I am authorized to work in the United States and do not require current or future visa sponsorship.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "This is not a remote role. Are you able to work on site at our facility in North Austin, Monday-Friday?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "In which city do you currently reside?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "In which state or province do you currently reside?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Alabama",
+     "Alaska",
+     "Arizona",
+     "Arkansas",
+     "California",
+     "Colorado",
+     "Connecticut",
+     "Delaware",
+     "Florida",
+     "Georgia",
+     "Hawaii",
+     "Idaho",
+     "Illinois",
+     "Indiana",
+     "Iowa",
+     "Kansas",
+     "Kentucky[B]",
+     "Louisiana",
+     "Maine",
+     "Maryland",
+     "Massachusetts[B]",
+     "Michigan",
+     "Minnesota",
+     "Mississippi",
+     "Missouri",
+     "Montana",
+     "Nebraska",
+     "Nevada",
+     "New Hampshire",
+     "New Jersey",
+     "New Mexico",
+     "New York",
+     "North Carolina",
+     "North Dakota",
+     "Ohio",
+     "Oklahoma",
+     "Oregon",
+     "Pennsylvania[B]",
+     "Rhode Island",
+     "South Carolina",
+     "South Dakota",
+     "Tennessee",
+     "Texas",
+     "Utah",
+     "Vermont",
+     "Virginia",
+     "Washington",
+     "Washington D.C.",
+     "West Virginia",
+     "Wisconsin",
+     "Wyoming",
+     "American Samoa",
+     "Guam",
+     "Northern Mariana Islands",
+     "Puerto Rico",
+     "U.S. Virgin Islands"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How soon are you available to start?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your salary expectations?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Avride complies with the Americans with Disabilities Act (ADA). Can you perform the essential functions of the position for which you are applying, with or without reasonable accommodation?",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you require an accommodation to participate in the application process or to perform the essential duties of the job, please describe the accommodation requested below. (Note: You are not required to disclose specific medical diagnoses).",
+    "required": false,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 9,
+  "fetched_at": "2026-12-30T10:00:43Z"
+ },
+ "output_resume": "builder/older/resumes/avride--software-engineer-ml-platform--c8b00391.docx",
+ "output_status": "builder/older/status/avride--software-engineer-ml-platform--c8b00391.json",
+ "output_answers": "builder/older/answers/avride--software-engineer-ml-platform--c8b00391.json",
+ "output_cover_letter": "builder/older/cover_letters/avride--software-engineer-ml-platform--c8b00391.docx",
+ "job_link": "https://job-boards.greenhouse.io/avride/jobs/4205615009",
+ "apply_link": "https://job-boards.greenhouse.io/avride/jobs/4205615009",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] I am authorized to work in the United States and do not require current or future visa sponsorship.  (options: Yes | No)",
+  "[ANSWER, required] This is not a remote role. Are you able to work on site at our facility in North Austin, Monday-Friday?",
+  "[ANSWER, required] In which city do you currently reside?",
+  "[ANSWER, required] In which state or province do you currently reside?  (options: Alabama | Alaska | Arizona | Arkansas | California | Colorado | Connecticut | Delaware | Florida | Georgia | Hawaii | Idaho | Illinois | Indiana | Iowa | Kansas | Kentucky[B] | Louisiana | Maine | Maryland | Massachusetts[B] | Michigan | Minnesota | Mississippi | Missouri | Montana | Nebraska | Nevada | New Hampshire | New Jersey | New Mexico | New York | North Carolina | North Dakota | Ohio | Oklahoma | Oregon | Pennsylvania[B] | Rhode Island | South Carolina | South Dakota | Tennessee | Texas | Utah | Vermont | Virginia | Washington | Washington D.C. | West Virginia | Wisconsin | Wyoming | American Samoa | Guam | Northern Mariana Islands | Puerto Rico | U.S. Virgin Islands)",
+  "[ANSWER, required] How soon are you available to start?",
+  "[ANSWER, required] What are your salary expectations?",
+  "[ANSWER, optional] Avride complies with the Americans with Disabilities Act (ADA). Can you perform the essential functions of the position for which you are applying, with or without reasonable accommodation?  (options: Yes | No)",
+  "[ANSWER, optional] If you require an accommodation to participate in the application process or to perform the essential duties of the job, please describe the accommodation requested below. (Note: You are not required to disclose specific medical diagnoses).",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] LinkedIn Profile"
+ ]
+}

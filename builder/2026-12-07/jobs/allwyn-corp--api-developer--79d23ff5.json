@@ -1,0 +1,118 @@
+{
+ "job_id": "allwyn-corp--api-developer--79d23ff5",
+ "date_folder": "2026-12-07",
+ "key": "ashby:8aa7904c-e508-43b1-bac2-d6db9b440462",
+ "company": "Allwyn Corp",
+ "title": "API Developer",
+ "url": "https://jobs.ashbyhq.com/allwyn-corp/8aa7904c-e508-43b1-bac2-d6db9b440462",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 74,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Allwyn US- Remote"
+ ],
+ "location_tier": "remote_us",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "ci/cd",
+  "databases",
+  "java",
+  "python",
+  "rest apis",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-07T20:04:13Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": " - Design, build, and optimize scalable API solutions within client cloud ecosystem.\n\n - Develop secure, high performance RESTful and event driven services using AWS technologies such as Lambda, API Gateway, DynamoDB, and IAM.\n\n - Strong proficiency in modern programming languages (e.g., Java, or Python,)\n\n - Experience with CI/CD pipelines, and a deep understanding of cloud architecture best\n   \n   practices.\n\n - REST Webservices development on Java\n\n - REST Webservices (Hosting, consuming and security)\n\n - Web services security (JWT, SSL / TLS, OAuth2.0 or OIDC).\n   \n   \n\nRequired Skills:\n\n· Java 17, Java 25\n\n· Spring Framework\n\n· Java\n\n· AWS\n\n· NoSQL Database\n\n· Copilot\n\n· Python\n\n\n\nTravel Requirements:\n\n Quarterly Travel for PI meetings.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/allwyn-corp/8aa7904c-e508-43b1-bac2-d6db9b440462/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "ID/Work Permit",
+    "required": false,
+    "type": "File",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Work Authorization",
+    "required": false,
+    "type": "ValueSelect",
+    "options": [
+     "US Citizen",
+     "Green Card",
+     "H1B",
+     "F1",
+     "OPT",
+     "TN",
+     "Canadian Citizen",
+     "Indian Citizen",
+     "Green Card - EAD",
+     "H4 EAD",
+     "CPT",
+     "L2"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Location",
+    "required": false,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-30T10:00:18Z"
+ },
+ "output_resume": "builder/2026-12-07/resumes/allwyn-corp--api-developer--79d23ff5.docx",
+ "output_status": "builder/2026-12-07/status/allwyn-corp--api-developer--79d23ff5.json",
+ "output_answers": "builder/2026-12-07/answers/allwyn-corp--api-developer--79d23ff5.json",
+ "output_cover_letter": "builder/2026-12-07/cover_letters/allwyn-corp--api-developer--79d23ff5.docx",
+ "job_link": "https://jobs.ashbyhq.com/allwyn-corp/8aa7904c-e508-43b1-bac2-d6db9b440462",
+ "apply_link": "https://jobs.ashbyhq.com/allwyn-corp/8aa7904c-e508-43b1-bac2-d6db9b440462/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] ID/Work Permit",
+  "[ANSWER, optional] Work Authorization  (options: US Citizen | Green Card | H1B | F1 | OPT | TN | Canadian Citizen | Indian Citizen | Green Card - EAD | H4 EAD | CPT | L2)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, optional] Location"
+ ]
+}

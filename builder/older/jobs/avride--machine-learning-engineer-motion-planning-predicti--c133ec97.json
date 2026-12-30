@@ -1,0 +1,208 @@
+{
+ "job_id": "avride--machine-learning-engineer-motion-planning-predicti--c133ec97",
+ "date_folder": "older",
+ "key": "greenhouse:4013016009",
+ "company": "Avride",
+ "title": "Machine Learning Engineer – Motion Planning & Prediction",
+ "url": "https://job-boards.greenhouse.io/avride/jobs/4013016009",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 76,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Austin, Texas"
+ ],
+ "location_tier": "tx",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "agents",
+  "c++",
+  "data pipelines",
+  "debugging",
+  "deep learning",
+  "embedded",
+  "evaluation",
+  "jax",
+  "machine learning",
+  "nlp",
+  "perception",
+  "python"
+ ],
+ "jd_skills_missing_from_resume": [
+  "slam"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2025-08-20T19:27:30Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "About the team\n\nWe build the software that decides how our autonomous vehicles move through the world. Our systems predict the behavior of pedestrians, cyclists, and other vehicles, then plan trajectories that are safe, comfortable, and legible to the people around them. We work at the intersection of machine learning, large-scale data infrastructure, and real-time vehicle control, collaborating across engineering, analytics, and product teams to deliver safe and intelligent driving capabilities.\n\nBefore you apply: This role requires hands-on experience building systems that predict how other agents will move and deciding how a vehicle or robot should act in response — deployed on real hardware, not only in simulation or research. If your machine learning experience is primarily in NLP, recommendations, tabular data, or academic research without deployed systems, this specific role likely isn't the right fit, though we encourage you to look at our other openings.\n\nAbout the role\n\nWe are looking for a creative & driven Machine Learning Engineer to join our autonomous vehicle team. You will be at the center of our efforts to build intelligent systems that can understand, predict, and safely navigate a complex and dynamic world. You will design and train the models that anticipate what other road users will do next, and turn those predictions into driving decisions. This means working with petabytes of real driving data, building evaluation frameworks that actually correlate with on-road safety, and shipping models that run under hard latency budgets on embedded hardware.\n\nIn this production engineering role, you will spend meaningful time on failure analysis, long-tail scenarios, and the gap between offline metrics and on-road behavior. If you are passionate about applying cutting-edge ML to solve high-stakes robotics challenges, we want to hear from you.\n\nWhat You’ll Do\n\n• Design, train, and deploy models for behavioral prediction and motion planning that run on vehicles in real traffic\n\n• Model multi-agent interaction and temporal dynamics — how a merge, an unprotected left, or an occluded pedestrian actually unfolds\n\n• Own the metrics: build evaluation frameworks that correlate with real on-road safety and performance, not just offline loss\n\n• Diagnose long-tail failures from real driving logs and close the loop back into training data and model design\n\n• Optimize trained models for real-time inference under strict latency, memory, and compute constraints on embedded hardware\n\n• Build and maintain data pipelines that process, clean, and label large-scale vehicle sensor and simulation datasets\n\nWhat You’ll Need\n\nDomain experience (required):\n\n• Hands-on experience with at least one of: behavioral or trajectory prediction, motion planning, decision-making under uncertainty, or closely adjacent autonomy work (navigation, SLAM, control, or perception-for-planning) for autonomous vehicles, mobile robots, drones, or comparable physical systems\n\n• Experience deploying machine learning to real hardware operating in the physical world, under real-time or resource constraints. Simulation-only or offline-only experience does not meet this bar.\n\nEngineering (required):\n\n• Strong Python and production experience with a modern deep learning framework (PyTorch, TensorFlow, or JAX)\n\n• Proficiency in C++ (or Rust) for performance-critical inference and integration code\n\n• Demonstrated ownership of a system from prototype through deployment, including debugging it after it shipped\n\nHow We Evaluate\n\nWe weight what you have actually built and shipped far more heavily than credentials. We regularly hire people without advanced degrees and without prior autonomous-vehicle experience. What we look for is specific, verifiable engineering work systems you built, constraints you worked under, and failures you diagnosed and fixed\n\n#LI-MS1\n\nCandidates are required to be authorized to work in the U.S. The employer is not offering relocation, sponsorship, and remote work options are not available.\n\nAvride is an equal opportunity employer and committed to providing reasonable accommodations to qualified applicants and employees with disabilities to ensure they have equal access to employment opportunities. Avride complies with the Americans with Disabilities Act (ADA), if you need a reasonable accommodation to assist with the application or hiring process, or to perform the essential functions of a job, please email jobs@avride.ai.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4013016009",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "I am authorized to work in the United States and do not require current or future visa sponsorship.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "I am available to work onsite at our Austin headquarters?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Which of the following have you worked on hands-on, in a system that ran on real hardware?",
+    "required": true,
+    "type": "multi_value_multi_select",
+    "options": [
+     "Behavioral or trajectory prediction",
+     "Motion planning or decision-making",
+     "Navigation, SLAM, or mapping",
+     "Control",
+     "Perception feeding into planning",
+     "None of the above"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Describe one machine learning system you shipped that ran on physical hardware. What was the latency or compute constraint, and what did you have to give up to meet it?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about a failure mode in a deployed model that you did not anticipate. How did you find it, and what did you change?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Avride complies with the Americans with Disabilities Act (ADA). Can you perform the essential functions of the position for which you are applying, with or without reasonable accommodation?",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you require an accommodation to participate in the application process or to perform the essential duties of the job, please describe the accommodation requested below. (Note: You are not required to disclose specific medical diagnoses).",
+    "required": false,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about this position? (Please provide specific details.) For example: Indeed, LinkedIn, ZipRecruiter, Facebook group (name of group), employee referral (name of employee), recruiter outreach or other (please describe fully).",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 9,
+  "fetched_at": "2026-12-30T10:00:47Z"
+ },
+ "output_resume": "builder/older/resumes/avride--machine-learning-engineer-motion-planning-predicti--c133ec97.docx",
+ "output_status": "builder/older/status/avride--machine-learning-engineer-motion-planning-predicti--c133ec97.json",
+ "output_answers": "builder/older/answers/avride--machine-learning-engineer-motion-planning-predicti--c133ec97.json",
+ "output_cover_letter": "builder/older/cover_letters/avride--machine-learning-engineer-motion-planning-predicti--c133ec97.docx",
+ "job_link": "https://job-boards.greenhouse.io/avride/jobs/4013016009",
+ "apply_link": "https://job-boards.greenhouse.io/avride/jobs/4013016009",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] I am authorized to work in the United States and do not require current or future visa sponsorship.  (options: Yes | No)",
+  "[ANSWER, required] I am available to work onsite at our Austin headquarters?  (options: Yes | No)",
+  "[ANSWER, required] Which of the following have you worked on hands-on, in a system that ran on real hardware?  (options: Behavioral or trajectory prediction | Motion planning or decision-making | Navigation, SLAM, or mapping | Control | Perception feeding into planning | None of the above)",
+  "[ANSWER, required] Describe one machine learning system you shipped that ran on physical hardware. What was the latency or compute constraint, and what did you have to give up to meet it?",
+  "[ANSWER, required] Tell us about a failure mode in a deployed model that you did not anticipate. How did you find it, and what did you change?",
+  "[ANSWER, optional] Avride complies with the Americans with Disabilities Act (ADA). Can you perform the essential functions of the position for which you are applying, with or without reasonable accommodation?  (options: Yes | No)",
+  "[ANSWER, optional] If you require an accommodation to participate in the application process or to perform the essential duties of the job, please describe the accommodation requested below. (Note: You are not required to disclose specific medical diagnoses).",
+  "[ANSWER, required] How did you hear about this position? (Please provide specific details.) For example: Indeed, LinkedIn, ZipRecruiter, Facebook group (name of group), employee referral (name of employee), recruiter outreach or other (please describe fully).",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] LinkedIn Profile"
+ ]
+}

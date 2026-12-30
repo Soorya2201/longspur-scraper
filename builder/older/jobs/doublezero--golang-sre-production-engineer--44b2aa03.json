@@ -1,0 +1,110 @@
+{
+ "job_id": "doublezero--golang-sre-production-engineer--44b2aa03",
+ "date_folder": "older",
+ "key": "ashby:181cc24f-b20a-4632-84b0-fd2f84cafcc9",
+ "company": "DoubleZero",
+ "title": "Golang SRE / Production Engineer",
+ "url": "https://jobs.ashbyhq.com/DoubleZero/181cc24f-b20a-4632-84b0-fd2f84cafcc9",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 38,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Remote"
+ ],
+ "location_tier": "remote_us",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "distributed systems",
+  "networking"
+ ],
+ "jd_skills_missing_from_resume": [
+  "go"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2025-11-26T17:27:39Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "We’re looking for an SRE who thinks like a systems architect and builds reliability through automation. You should have lived inside large production environments and be allergic to manual processes.\n\n\n\n\nWHAT YOU’LL DO\n\n - Design and build automation-first reliability systems in Go\n\n - Treat infrastructure as pipelines: provisioning, observability, deployment, failover\n\n - Build internal tooling, control planes, and reliability infrastructure\n\n - Own production readiness, alerting, and operational maturity\n\n - Work across protocol, networking, and hardware boundaries\n   \n   \n\n\nWHAT WE’RE LOOKING FOR\n\n - Big tech SRE / Production Engineering background or similar\n\n - Strong Golang engineering skills in production environments\n\n - Systems thinker: you design for scale, reliability, and operational simplicity\n\n - Experience building internal platforms rather than just operating existing ones\n\n - Comfort with distributed systems, networking, and low-level system behavior\n\n\n\n\nABOUT DOUBLEZERO\n\nDoubleZero is a protocol that enables a global fiber network for high-performance data distribution. Powered by independent fiber contributors and coordinated onchain, DoubleZero delivers low-latency networking and real-time data infrastructure for blockchains, prediction markets and other distributed systems where milliseconds matter. Learn more at: www.doublezero.xyz http://www.doublezero.xyz or @DoubleZero on X.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/DoubleZero/181cc24f-b20a-4632-84b0-fd2f84cafcc9/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Twitter Handle",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Anything else you'd like to add?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-30T10:00:47Z"
+ },
+ "output_resume": "builder/older/resumes/doublezero--golang-sre-production-engineer--44b2aa03.docx",
+ "output_status": "builder/older/status/doublezero--golang-sre-production-engineer--44b2aa03.json",
+ "output_answers": "builder/older/answers/doublezero--golang-sre-production-engineer--44b2aa03.json",
+ "output_cover_letter": "builder/older/cover_letters/doublezero--golang-sre-production-engineer--44b2aa03.docx",
+ "job_link": "https://jobs.ashbyhq.com/DoubleZero/181cc24f-b20a-4632-84b0-fd2f84cafcc9",
+ "apply_link": "https://jobs.ashbyhq.com/DoubleZero/181cc24f-b20a-4632-84b0-fd2f84cafcc9/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Anything else you'd like to add?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, optional] Twitter Handle",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Resume"
+ ]
+}

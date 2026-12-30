@@ -1,0 +1,62 @@
+{
+ "job_id": "sixtyfour--member-of-technical-staff--b3343542",
+ "date_folder": "older",
+ "key": "yc:119640",
+ "company": "Sixtyfour",
+ "title": "Member of Technical Staff",
+ "url": "https://www.ycombinator.com/companies/sixtyfour/jobs/jJq0PD2-member-of-technical-staff",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 87,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA, US"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "databases",
+  "distributed systems",
+  "evaluation",
+  "javascript",
+  "llm",
+  "networking",
+  "next.js",
+  "python",
+  "rag",
+  "react"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$150K - $300K",
+ "posted_at": "2026-10-31T09:50:15Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "About Sixtyfour\n\nSixtyfour builds research infrastructure for decisions that can’t afford to be wrong. Our AI agents investigate people and companies across public records, web pages, archives, and other sources, returning structured findings with supporting evidence and a graph of the connections between them.\n\\\nWe help teams investigate fraud, research the people behind accounts, and understand who they’re doing business with. Start with an email, a username, or a company domain. Sixtyfour follows the evidence, connects records across sources, and gives teams findings they can inspect and use in their workflows.\n\\\nThe hard problems are in making that research reliable at scale. Do two profiles belong to the same person? What happens when sources disagree? Does a shared identifier reveal a meaningful connection? How do you investigate millions of records while keeping latency and cost under control? These are the problems we’re building for.\n\nHow we work\n\nWe design before we build. On most projects, the bulk of the time goes into understanding the problem, sketching the system, and arguing through failure modes and tradeoffs at a whiteboard. Once the design holds up, the code goes quickly, and customers usually see it within weeks.\n\nWe keep a high bar, and everything we ship has to hold up at production scale. If the whiteboard is your favorite part of engineering, you'll like it here.\n\nWhat you'll work on\n\n* OSINT agents at the core of the product: how they plan an investigation, which sources they check, how they settle conflicting evidence, and when they decide they're done.\n* New data sources and tools for the enrichment engine.\n* Evals that tell us whether a prompt, model, or agent change made results better or just different.\n* Batching, caching, retries, and orchestration for jobs that enrich millions of records at a time.\n* Features end to end, from design doc to production.\n\nWho we're looking for\n\nYou should have:\n\n* Strong fundamentals. You understand concurrency, networking, databases, and APIs below the level of whatever library you're calling.\n* Design judgment. Given a vague problem, you can break it apart, find where it will fail, and defend the design you pick.\n* A habit of thinking about scale. You consider data volume, latency, concurrency, and cost before anyone asks, and you can point to systems where you had to.\n* Something real you've shipped (a product, an open-source project, research, a hackathon build) that you can walk through decision by decision.\n* Solid code in Python or TypeScript, and the ability to pick up the other quickly. Backend and AI work is Python; the product is TypeScript and React.\n* Real interest in LLMs and agents, and opinions about how to build with them.\n* The ability to work full-time, in person, in San Francisco.\n\nNice to have:\n\n* OSINT experience: deep online investigations, identity resolution, username tracing, entity mapping. This one counts for a lot.\n* Something you've built on LLMs or agents, like a research tool, a RAG app, a scraper, or an agent loop.\n* Distributed systems, queues, workflow engines, or high-throughput pipelines.\n* React or Next.js, especially data-heavy interfaces.\n* Production experience with Postgres, Redis, search, and observability.\n* A nose for answers that look right and aren't.\n\nWe don't care much about pedigree. If you took a non-traditional path or haven't used our stack, apply anyway; we'll teach you the tools. How you think about problems is the one thing we won't bend on.\n\nWhat you get\n\n* Ownership of features that go to production and paying customers, with your name on them.\n* Close review of your designs and code from engineers who build research agents, evals, and large-scale systems every day. Expect real pushback; it's how people get good here.\n* Room to scope your own work, make the call, and watch it land.\n* A generous budget for frontier models and dev tools. Use the best ones.\n* Competitive salary and meaningful equity.\n* Full Health, dental, and vision insurance\n* Lunch in the office and team offsites.\n\nThe details\n\n* Full-time, in person in San Francisco.\n* Level: new grad through senior.\n\nHow to apply\n\nSend us something you built and be ready to go deep on it: the design you chose, the alternatives you threw out, and what breaks first at 100x the load. We're a small team, so every hire changes what the company can do.",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://www.ycombinator.com/companies/sixtyfour/jobs/jJq0PD2-member-of-technical-staff",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/older/resumes/sixtyfour--member-of-technical-staff--b3343542.docx",
+ "output_status": "builder/older/status/sixtyfour--member-of-technical-staff--b3343542.json",
+ "output_answers": "builder/older/answers/sixtyfour--member-of-technical-staff--b3343542.json",
+ "output_cover_letter": "builder/older/cover_letters/sixtyfour--member-of-technical-staff--b3343542.docx",
+ "job_link": "https://www.ycombinator.com/companies/sixtyfour/jobs/jJq0PD2-member-of-technical-staff",
+ "apply_link": "https://www.ycombinator.com/companies/sixtyfour/jobs/jJq0PD2-member-of-technical-staff",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}

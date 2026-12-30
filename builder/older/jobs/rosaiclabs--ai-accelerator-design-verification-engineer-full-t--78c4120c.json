@@ -1,0 +1,166 @@
+{
+ "job_id": "rosaiclabs--ai-accelerator-design-verification-engineer-full-t--78c4120c",
+ "date_folder": "older",
+ "key": "lever:2d6be587-79ac-413e-be7f-ef54efac96e3",
+ "company": "RosaicLabs",
+ "title": "AI Accelerator Design Verification Engineer - Full Time",
+ "url": "https://jobs.lever.co/rosaiclabs/2d6be587-79ac-413e-be7f-ef54efac96e3",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 69,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Santa Clara, CA",
+  "remote-california",
+  "Austin, TX",
+  "remote-colorado",
+  "remote-india"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "agents",
+  "c",
+  "c++",
+  "debugging",
+  "machine learning",
+  "onnx",
+  "python",
+  "pytorch",
+  "rust",
+  "tensorflow"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$125,000–$250,000",
+ "posted_at": "2026-10-05T23:58:51Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "Join our hardware team as AI Accelerator Design verification engineer verifying the state of the art AI chip, with hands-on ownership of verification environments from test plan through coverage closure and  SI bring-up.\n \n\nWhat you'll do\n• Develop verification plans for AI accelerator blocks: tensor processing, fabric / network-on-chip, and SoC flows\n\n• Write and debug SystemVerilog/UVM testbenches, checkers, stimulus, scoreboards, and reference models for your assigned block or subsystem\n\n• Build emulation-friendly testbenches: synthesizable, transactor-based environments that run the same tests in simulation and on emulators or FPGA prototypes\n\n• Use agentic AI tools across the verification workflow: generating test plans from specifications, writing and reviewing testbench code, triaging regression failures, root-causing bugs, and analyzing coverage. Review and validate everything the agents produce.\n\n• Verify numerical correctness of compute datapaths (FP*) against bit-accurate golden models\n\n• Run real ML kernels and random programs on the RTL, co-simulated against an ISA/architectural reference model\n\n• Define, implement, and close functional and code coverage goals, analyzing holes and driving them to closure\n\n• Debug failures across RTL, testbench, and reference models, and work with RTL designers to root-cause and resolve bugs\n\n• Apply formal verification, assertions (SVA), and emulation where appropriate to improve verification quality and efficiency\n\n• Run and maintain regressions across simulation, emulation, and FPGA platforms, and track bug trends and verification progress metrics\n\n• Partner with RTL design, performance modeling, CAD/methodology, and software teams to align on verification strategy, improve tools and flows, and drive shared quality, schedule, and tape-out goals\n\n• Participate in microarchitecture, RTL, and verification reviews, and write technical documentation\nWhat we're looking for\n• Bachelor's or Master's degree in Electrical Engineering, Computer Engineering, Computer Science or a related field.\n\n• Strong foundation in AI accelerator and computer architecture and digital design, with solid understanding of following:\n\n• Tensor cores and SIMT / SIMD / vector processing\n\n• Floating-point / computer arithmetic, including reduced-precision formats\n\n• On-chip memories, scratchpads, and DMA engines\n\n• Cache hierarchy, memory systems, and HBM/DRAM interfaces\n\n• Network-on-chip and on-chip interconnects\n\n• Dataflow, scheduling, and synchronization across many compute cores\n\n• Working knowledge of modern AI accelerator flows and ISAs, including familiarity with ISA simulators or reference models\n\n• Proficiency in System Verilog, C/C++, assembly\n\n• Familiarity with emulation-friendly verification (synthesizable testbenches, transactors) is a plus\n\n• Hands-on experience using agentic AI tools across the engineering workflow: delegating multi-step tasks to agents, writing clear instructions and context, and checking their results critically\n\n• Scripting experience for automation, test generation, regression management, or data analysis, such as Python, Tcl, or Rust\n\n• Exposure to ML frameworks or workloads (PyTorch, TensorFlow, or ONNX) is a plus",
+ "application": {
+  "status": "ok",
+  "source": "lever",
+  "apply_url": "https://jobs.lever.co/rosaiclabs/2d6be587-79ac-413e-be7f-ef54efac96e3/apply",
+  "questions": [
+   {
+    "label": "Which location are you applying for?",
+    "required": false,
+    "type": "select",
+    "options": [
+     "Santa Clara, CA",
+     "Austin, TX",
+     "remote-colorado",
+     "remote-india",
+     "remote-california"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Resume/CV",
+    "required": false,
+    "type": "file",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Full name",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current location",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current company",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Twitter URL",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "GitHub URL",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Portfolio URL",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Other website",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 2,
+  "fetched_at": "2026-12-30T10:00:31Z"
+ },
+ "output_resume": "builder/older/resumes/rosaiclabs--ai-accelerator-design-verification-engineer-full-t--78c4120c.docx",
+ "output_status": "builder/older/status/rosaiclabs--ai-accelerator-design-verification-engineer-full-t--78c4120c.json",
+ "output_answers": "builder/older/answers/rosaiclabs--ai-accelerator-design-verification-engineer-full-t--78c4120c.json",
+ "output_cover_letter": "builder/older/cover_letters/rosaiclabs--ai-accelerator-design-verification-engineer-full-t--78c4120c.docx",
+ "job_link": "https://jobs.lever.co/rosaiclabs/2d6be587-79ac-413e-be7f-ef54efac96e3",
+ "apply_link": "https://jobs.lever.co/rosaiclabs/2d6be587-79ac-413e-be7f-ef54efac96e3/apply",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Which location are you applying for?  (options: Santa Clara, CA | Austin, TX | remote-colorado | remote-india | remote-california)",
+  "[ANSWER, optional] Other website",
+  "[PROFILE, optional] Resume/CV",
+  "[PROFILE, required] Full name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, required] Current location",
+  "[PROFILE, optional] Current company",
+  "[PROFILE, optional] LinkedIn URL",
+  "[PROFILE, optional] Twitter URL",
+  "[PROFILE, optional] GitHub URL",
+  "[PROFILE, optional] Portfolio URL"
+ ]
+}

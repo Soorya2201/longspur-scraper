@@ -1,0 +1,121 @@
+{
+ "job_id": "standard-subsea--embedded-software-engineer--c83fbe34",
+ "date_folder": "2026-12-23",
+ "key": "ashby:7a139895-4776-4160-8137-bd6d99899473",
+ "company": "Standard Subsea",
+ "title": "Embedded Software Engineer",
+ "url": "https://jobs.ashbyhq.com/standardsubsea/7a139895-4776-4160-8137-bd6d99899473",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 74,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "El Segundo, CA",
+  "Los Angeles, California"
+ ],
+ "location_tier": "ca",
+ "yoe_required_min": null,
+ "yoe_evidence": "- 3–5 years in embedded software preferred, with more weight given to what you’ve",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c",
+  "c++",
+  "debugging",
+  "embedded",
+  "networking",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "prefers 3+ yrs"
+ ],
+ "salary": "$145K – $180K • Offers Equity",
+ "posted_at": "2026-12-23T19:17:57Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "About Standard Subsea\n\nStandard Subsea is building an autonomous construction company for the ocean. We’re developing a fleet of autonomous workboats to radically reduce the cost of offshore construction and make it economically viable to build entire industries at sea.\n\n\n\nThe Role\n\nYou will develop firmware for our autonomous workboat. You will help decide what runs on each controller and how the vessel responds when a sensor stops reporting or a command arrives late. You will work with our electrical engineer from first power-up through sea trials.\n\n\n\nResponsibilities:\n\n - Develop C and C++ firmware for STM32 microcontrollers running Zephyr\n\n - Write device drivers, implement control loops, and set task priorities to meet timing requirements\n\n - Bring up new boards with our electrical engineer and isolate hardware and firmware faults\n\n - Define how controllers exchange commands, telemetry, and fault reports over CAN and Ethernet\n\n - Reproduce issues from sea trials on the bench, write regression tests, and verify fixes on the boat\n\n - Review designs and code with other engineers and guide them through debugging\n\n\n\nQualifications:\n\n - Experience shipping C or C++ firmware on microcontrollers\n\n - Hands-on experience bringing up new hardware and debugging embedded systems\n\n - Ability to explain a firmware design decision, the tradeoffs involved, and how it worked in the field\n\n - Experience helping another engineer improve a design or resolve a technical issue\n\n - 3–5 years in embedded software preferred, with more weight given to what you’ve shipped\n\n\n\nBonus Points:\n\n - Experience developing real-time control systems using Zephyr or another RTOS\n\n - Experience with TCP/IP or UDP on embedded systems\n\n - Familiarity with publish/subscribe messaging or Google Protocol Buffers (Protobuf)\n\n - Experience with ROS or ROS 2\n\n - Familiarity with control systems",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/standardsubsea/7a139895-4776-4160-8137-bd6d99899473/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you able to work on-site in El Segundo, CA, or are you willing to relocate?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is your current U.S. work authorization status?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "U.S. Citizen",
+     "Green Card / Permanent Resident",
+     "Work Visa",
+     "Other",
+     "None"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What’s something you’ve built that you’re most proud of?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-30T10:00:16Z"
+ },
+ "output_resume": "builder/2026-12-23/resumes/standard-subsea--embedded-software-engineer--c83fbe34.docx",
+ "output_status": "builder/2026-12-23/status/standard-subsea--embedded-software-engineer--c83fbe34.json",
+ "output_answers": "builder/2026-12-23/answers/standard-subsea--embedded-software-engineer--c83fbe34.json",
+ "output_cover_letter": "builder/2026-12-23/cover_letters/standard-subsea--embedded-software-engineer--c83fbe34.docx",
+ "job_link": "https://jobs.ashbyhq.com/standardsubsea/7a139895-4776-4160-8137-bd6d99899473",
+ "apply_link": "https://jobs.ashbyhq.com/standardsubsea/7a139895-4776-4160-8137-bd6d99899473/application",
+ "company_size": "small",
+ "company_size_basis": "31 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (31 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you able to work on-site in El Segundo, CA, or are you willing to relocate?",
+  "[ANSWER, required] What is your current U.S. work authorization status?  (options: U.S. Citizen | Green Card / Permanent Resident | Work Visa | Other | None)",
+  "[ANSWER, required] What’s something you’ve built that you’re most proud of?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

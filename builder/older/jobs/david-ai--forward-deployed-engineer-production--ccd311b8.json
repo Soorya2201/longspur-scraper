@@ -1,0 +1,138 @@
+{
+ "job_id": "david-ai--forward-deployed-engineer-production--ccd311b8",
+ "date_folder": "older",
+ "key": "ashby:04943bcf-5496-4eb5-a515-d8c2e13cc539",
+ "company": "David AI",
+ "title": "Forward Deployed Engineer, Production",
+ "url": "https://jobs.ashbyhq.com/david-ai/04943bcf-5496-4eb5-a515-d8c2e13cc539",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 82,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco",
+  "San Francisco, California"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "- At least 3 years of relevant engineering or product experience (product engineering, M",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "agents",
+  "evaluation",
+  "fine-tuning",
+  "machine learning"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "prefers 3+ yrs"
+ ],
+ "salary": "$165K – $225K • Offers Equity",
+ "posted_at": "2026-11-10T00:23:56Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "ABOUT DAVID AI\n\nAt David AI, our vision is to bring impactful AI into billions of lives through voice. Our mission is to help the world's leading AI companies build better voice models and agents. We're building the data and evaluation infrastructure behind those models.\n\nFounded in 2024, we're a fast-growing Series B company backed by NVIDIA, Meritech, First Round, YC, and others, with ~70 people across San Francisco and New York City.\n\n\n\n\nABOUT OUR ENGINEERING TEAM\n\nAt David AI, our engineers build the pipelines, platforms, and models that transform raw audio into high-signal data for leading AI labs and enterprises. We're a tight-knit team of product engineers, infrastructure specialists, and machine learning experts focused on building the world's first audio data research company.\n\nWe move fast, own our work end-to-end, and ship to production daily. Our team designs real-time pipelines handling terabytes of speech data and deploys cutting-edge generative audio models.\n\n\n\n\nABOUT THIS ROLE\n\nWe generate audio data for the world’s leading speech and audio labs. Data only matters if it makes a customer’s model measurably better, and finding out whether it does is your job. As a Forward Deployed Engineer, Production, you’ll own the loop between a customer’s model, our research team, and our data production. In a typical week you’ll run an ablation on Monday, see a signal on Tuesday, change how we collect data on Wednesday, and ship a recommendation that makes it to the customer by Friday. You’ll be shipping something on the order of days, not weeks.\n\nThis role is for someone who is equally comfortable in a codebase, translating customer requirements into how we produce data, and in the details of how we ship product features to yield data that improves our customers’ models. You’ll care about why a model regressed, and also about which recording setup, product experience, or automated QA step caused it.\n\n\n\n\nIN THIS ROLE, YOU WILL\n\n - Run the daily experiment loop. Turn customer questions into fast, rigorous experiments, get results in days, and iterate until the answer is clear enough to act on.\n\n - Design ablations and benchmarks that change decisions. Work with our research engineers to isolate what drives model behavior. Then translate the results into concrete changes in what we collect, how we collect it, and how we filter and weigh it.\n\n - Develop operational intuition for data quality. Get close to how our data is produced, including recording conditions, contributor pools, annotation, and QA, so you can trace model outcomes back to operational causes and fix them at the source.\n\n - Build the tooling that makes speed possible. Ship the eval harnesses, pipelines, and analysis tools that make the next experiment faster than the last, across every customer.\n\n - Close the loop with the model improvement lifecycle. Make sure what you learn changes what we produce, so our data keeps improving the models that depend on it.\n\n - Shape how we work. Help define our experimentation practices, engineering culture, and roadmap as the team grows.\n\n\n\n\nYOUR BACKGROUND LOOKS LIKE\n\n - AI-native coding experience with a track record of fast, impact-driven experiments and product features across the stack.\n\n - Strong problem-solving skills and the ability to work independently or as part of a collaborative team.\n\n - Ability to translate open-ended research questions into concrete experiments and clear recommendations.\n\n - Excellent communication skills, with the ability to explain technical findings to both researchers and non-technical stakeholders.\n\n - Desire to thrive in a fast-paced, dynamic environment and adapt quickly as the audio AI field evolves.\n\n - Excited to join our team in-person in San Francisco.\n\n\n\n\nBONUS POINTS IF YOU HAVE\n\n - At least 3 years of relevant engineering or product experience (product engineering, ML engineering, or applied research)\n\n - Degree in computer science, electrical engineering, or a related technical field, or equivalent practical experience.\n\n - Experience working with audio or speech models, or with audio/signal data more broadly.\n\n - Familiarity with machine learning research workflows — training, fine-tuning, evaluation, and metrics.\n\n - Experience working directly with technical or enterprise customers.\n\n\n\n\nBENEFITS\n\n - Unlimited PTO.\n\n - Top-notch health, dental, and vision coverage with 100% coverage for most plans.\n\n - FSA & HSA access.\n\n - 401k access.\n\n - Meals 2x daily through DoorDash + snacks and beverages available at the office.\n\n - Unlimited company-sponsored Barry's classes.\n   \n   \n\n\nVISAS\n\nWe sponsor international candidates across several visa types, including H-1B transfers, H-1B1, O-1, E-3, and TN. We also hire candidates on STEM OPT. If you’re on STEM OPT, we’ll want to confirm you have a path to one of the visas listed above before your OPT ends. While we can’t guarantee any individual outcome, we’ve successfully sponsored teammates from all over the world.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/david-ai/04943bcf-5496-4eb5-a515-d8c2e13cc539/application",
+  "questions": [
+   {
+    "label": "Legal Full Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Preferred Full Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current Company",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Do you currently live in the Bay Area, or are you willing to relocate?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you require visa sponsorship now or in the future?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-30T10:00:25Z"
+ },
+ "output_resume": "builder/older/resumes/david-ai--forward-deployed-engineer-production--ccd311b8.docx",
+ "output_status": "builder/older/status/david-ai--forward-deployed-engineer-production--ccd311b8.json",
+ "output_answers": "builder/older/answers/david-ai--forward-deployed-engineer-production--ccd311b8.json",
+ "output_cover_letter": "builder/older/cover_letters/david-ai--forward-deployed-engineer-production--ccd311b8.docx",
+ "job_link": "https://jobs.ashbyhq.com/david-ai/04943bcf-5496-4eb5-a515-d8c2e13cc539",
+ "apply_link": "https://jobs.ashbyhq.com/david-ai/04943bcf-5496-4eb5-a515-d8c2e13cc539/application",
+ "company_size": "small",
+ "company_size_basis": "23 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (23 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Legal Full Name",
+  "[ANSWER, required] Preferred Full Name",
+  "[ANSWER, required] Do you currently live in the Bay Area, or are you willing to relocate?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you require visa sponsorship now or in the future?",
+  "[ANSWER, optional] How did you hear about us?",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn Profile URL",
+  "[PROFILE, required] Current Company"
+ ]
+}

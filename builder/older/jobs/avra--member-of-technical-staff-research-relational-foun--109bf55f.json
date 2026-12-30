@@ -1,0 +1,126 @@
+{
+ "job_id": "avra--member-of-technical-staff-research-relational-foun--109bf55f",
+ "date_folder": "older",
+ "key": "ashby:0ccb2c8e-438d-4e97-bee0-c1ae390a02ac",
+ "company": "Avra",
+ "title": "Member of Technical Staff, Research — Relational Foundation Models",
+ "url": "https://jobs.ashbyhq.com/avra/0ccb2c8e-438d-4e97-bee0-c1ae390a02ac",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 78,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Remote"
+ ],
+ "location_tier": "remote_us",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "c++",
+  "cuda",
+  "databases",
+  "debugging",
+  "evaluation",
+  "fine-tuning",
+  "gpu",
+  "pytorch",
+  "recommender systems",
+  "rust",
+  "time series"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-04-20T15:25:45Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "ABOUT AVRA\n\nAvra is a frontier AI lab building relational foundation models from the ground up (no third-party wrappers).\n\nWe model how businesses and individuals are connected and interact over time. Put simply: we bring connections into the math.\n\nLeading enterprises in LatAm use Avra's models to power key decisions in credit, growth, and fraud. Our customers include the largest banks and marketplaces in Latin America, such as Mercado Libre, Telefonica, Banco Inter and Getnet.\n\nAvra was founded in 2024 by Viviane Meister and Bruno Alano (ex-OpenAI). Our investors include NXTP, Clocktower Ventures, as well as the Sequoia and a16z scouts. We are accelerated by NVIDIA, AWS, and Google.\n\nWe are a team of builders. Join us.\n\n\nRESEARCH AT AVRA\n\nFoundation models learned to read text, images, and code. The data that runs the economy hasn't had its moment yet. It's structured: customers, accounts, transactions, and claims, stored in relational databases, connected as graphs, and moving through time. Every credit approval, fraud block, and retention offer is a prediction over that data. Today each one is still a bespoke model, rebuilt by hand for every task, schema, and company.\n\nWe're building foundation models for structured data, such as relational databases, graphs, and time series. Take a relational database: one pretrained model should read any company's database, understand its schema from the names of its tables and columns, and adapt to a new prediction task without a feature-engineering project or a model trained from scratch.\n\nAvra exists to build those models and the platform that turns their predictions into decisions running in production, in our cloud or inside an enterprise's own infrastructure. \n\n\n\n\nABOUT THE TEAM\n\nWe are a small group of researchers, engineers, and company builders, with our home in São Paulo and a team spread across San Francisco, Latin America, and Europe. We hire at all levels. The scope you take on comes from what you've shown, not from a title.\n\nOur researchers have published widely at venues like NeurIPS and ICLR. You can find our work on our research page https://avra.ai/research.\n\n\n\n\nYOUR MISSION\n\nHelp build a foundation model that understands any company's relational data and predicts well enough to run its decisions, better than the hand-built models companies rely on today.\n\n\n\n\nWHAT YOU'LL WORK ON\n\n - Adapting to new tasks. How a pretrained model learns a task it has never seen, from examples in its context or through other mechanisms, what information it needs (which rows, how much history, which neighbors), and why it fails when it fails.\n\n - Pretraining from scratch. Architectures, objectives, and scaling for transformers over multi-table, temporal data.\n\n - Pretraining data. Which corpora, real and synthetic, teach a model to generalize across schemas, domains, and languages.\n\n - Time and leakage. Predictions that only see what was knowable at decision time. That's the difference between a benchmark number and a model a bank can trust.\n\n - Evaluation. Relational and tabular benchmark suites, strong baselines (gradient boosting, tabular foundation models, task-specific relational models), and protocols that keep comparisons honest.\n\n - Post-training. Fine-tuning and other ways to specialize the pretrained model to a customer's data and task, and knowing when each one is worth it.\n\n\nWHAT WE HOPE YOU'LL BRING\n\n - Excellent fundamentals and implementation skills: you train models in PyTorch yourself, including multi-GPU runs you've debugged\n\n - Research taste: you can read a paper, find the idea that matters, and design the cheapest experiment that could prove it wrong\n\n - Methodological rigor: temporal splits, ablations, multiple seeds, strong baselines, and honest error analysis\n\n - Experience with structured data, such as tabular or relational learning, recommender systems, time series, or any domain where gradient boosting is hard to beat\n\n - Clear written English\n\n\nBONUS POINTS IF YOU HAVE\n\n - Worked on tabular or relational foundation models, in-context learning, or meta-learning\n\n - Pretrained transformers at scale, or studied their scaling behavior\n\n - Written Rust, C++, CUDA, or Triton, or made a data loader or sampler substantially faster\n\n - Shipped a model to production and lived with how it behaved afterwards\n\n - A record of strong research, whether in papers or in open-source work\n\nWe welcome academic researchers and researchers with unconventional backgrounds. A degree is not a requirement.\n\n\n\n\nHOW WE INTERVIEW\n\n 1. Intro call (30 min). You, what you want to work on, and what we're building.\n\n 2. Deep dive (60 min). A project you're proud of, taken as deep as you want to go.\n\n 3. Research talk (60 min). You present past work to the team and take questions.\n\n 4. Founders (45 min).\n\n 5. References.\n\n\nLOGISTICS\n\n - Location: Remote. We hire in most countries through Deel. The team works across San Francisco, Brazil, Uruguay, and Europe, and we get together in person regularly, in São Paulo and elsewhere.\n\n - Compensation: Competitive salary and equity, depending on background and level.\n\n - Compute: GPUs for pretraining-scale experiments, plus a research budget.\n\n - Benefits: Flexible time off, health coverage, extended parental leave, and travel to the conferences where you publish.\n\nWe're actively hiring for this role, and the research team reads every application. If we don't move forward this time, please wait six months before you apply again.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/avra/0ccb2c8e-438d-4e97-bee0-c1ae390a02ac/application",
+  "questions": [
+   {
+    "label": "Full name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume / CV",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Tell us about the hardest research or engineering problem you've worked on. What did you try, what failed, and how did you know the result was real?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Where are you based?",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Links: GitHub, Google Scholar, personal site",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Anything else we should see? Papers, code, or writing",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-30T10:00:43Z"
+ },
+ "output_resume": "builder/older/resumes/avra--member-of-technical-staff-research-relational-foun--109bf55f.docx",
+ "output_status": "builder/older/status/avra--member-of-technical-staff-research-relational-foun--109bf55f.json",
+ "output_answers": "builder/older/answers/avra--member-of-technical-staff-research-relational-foun--109bf55f.json",
+ "output_cover_letter": "builder/older/cover_letters/avra--member-of-technical-staff-research-relational-foun--109bf55f.docx",
+ "job_link": "https://jobs.ashbyhq.com/avra/0ccb2c8e-438d-4e97-bee0-c1ae390a02ac",
+ "apply_link": "https://jobs.ashbyhq.com/avra/0ccb2c8e-438d-4e97-bee0-c1ae390a02ac/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Tell us about the hardest research or engineering problem you've worked on. What did you try, what failed, and how did you know the result was real?",
+  "[ANSWER, required] Where are you based?",
+  "[ANSWER, required] Links: GitHub, Google Scholar, personal site",
+  "[ANSWER, optional] Anything else we should see? Papers, code, or writing",
+  "[PROFILE, required] Full name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume / CV",
+  "[PROFILE, optional] LinkedIn URL"
+ ]
+}

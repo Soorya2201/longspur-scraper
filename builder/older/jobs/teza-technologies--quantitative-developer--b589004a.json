@@ -1,0 +1,106 @@
+{
+ "job_id": "teza-technologies--quantitative-developer--b589004a",
+ "date_folder": "older",
+ "key": "ashby:508534c6-ec5e-4b50-9d84-84d812102853",
+ "company": "Teza Technologies",
+ "title": "Quantitative Developer",
+ "url": "https://jobs.ashbyhq.com/teza-technologies/508534c6-ec5e-4b50-9d84-84d812102853",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 79,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Austin",
+  "Austin, Texas",
+  "Yerevan"
+ ],
+ "location_tier": "tx",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "airflow",
+  "algorithms",
+  "aws",
+  "ci/cd",
+  "data pipelines",
+  "databases",
+  "git",
+  "java",
+  "linux",
+  "optimization",
+  "python",
+  "sql"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-11-24T17:33:05Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "About the role\n\nTeza has built a new intent generation platform and strategy building framework for mid-frequency trading, written in-house from scratch. It is the layer that turns research into production strategies: the framework defines how a strategy is expressed, the platform computes target positions and generates trading intents.\n\n\n\nOne strategy already trades on the platform in production at seconds-scale frequency. Next, all of our existing strategies move onto it, and completely new strategies get built directly on top of it. This role is central to that effort.\n\n\n\nYour job is to implement strategies on the platform, build the data pipelines that feed them, and implement the execution algorithms that trade them. The role covers the whole path from raw data to orders in the market, and you own the full lifecycle: the engineer who implements a strategy also understands, and often builds, its upstream data and downstream execution.\n\n\n\nThe data our strategies trade on, by the numbers:\n\n - 3 PB of historical market data, growing by 1.5 TB compressed every day\n\n - 1 PB of raw historical vendor data, growing by ~150 GB every day\n\n - 120 TB of processed, query-ready data in historical storage\n\n - Thousands of scheduled jobs: run by cron today, actively migrating to Apache Airflow\n\n - Alternative data delivered directly into the real-time feeds of live trading strategies\n\nThe firm is looking for outstanding technical skills, strong attention to detail, and a desire to own strategies end to end, from the data they read to the orders they send.\n\n\n\nLocation\n\nAustin, TX / Yerevan, Armenia (in-office requirement)\n\n\n\nKey Responsibilities\n\n - Implement strategies on the new framework: migrate the existing ones, validating behavioral parity for each one, and build completely new ones.\n\n - Work directly with Portfolio Managers and Quantitative Researchers: turn their research into production strategies, and serve as the authority on how those strategies compute and trade.\n\n - Implement execution algorithms that turn a strategy's intents into orders, and measure their execution quality.\n\n - Design and onboard new data sources into our warehouse, and build the pipelines that deliver them to research and to live strategies.\n\n - Build automated systems for data cleansing, anomaly detection, monitoring, and alerting, ensuring bad data never reaches a strategy.\n\n - Shape the framework through the strategies you build on it: identify bottlenecks and friction points, and spearhead the necessary enhancements.\n\n - Support your strategies, pipelines, and execution algorithms in production, where they trade real capital.\n\n\n\nWhat we're building right now\n\n - Migration of all existing strategies onto the new platform, alongside completely new strategies built natively on it.\n\n - Execution algorithms for the strategies running on the platform.\n\n - Core framework capabilities underpinning the strategies you implement: parallel compute, data locality, and caching of intermediate results across strategies, backtests, and live runs.\n\n - A bitemporal data store, designed and written in-house from scratch. Every dataset answers both \"what did we know then?\" and \"what do we know now?\", which is what lets researchers trust a backtest.\n\n - A Python 3.14 migration of a large, long-lived codebase.\n\n - Adoption of the latest Apache Airflow: writing DAGs for the thousands of jobs moving off cron.\n\n - Pipelines for market data and alternative data: everything from exchange feeds to weather.\n\n - Real-time delivery: alternative data flows straight into strategies' live feeds. Your work is part of the live trading path.\n\n - CI/CD for all of it, in GitHub Actions.\n\n\n\nOur Stack\n\nPython and Java · Apache Airflow · Slurm · NATS · PostgreSQL · MongoDB · S3 · NFS · GitHub Actions\n\n\n\nBasic Requirements\n\n - Strong software engineering in Python on Unix/Linux, with a track record of shipping production code that others depend on.\n\n - Experience implementing quantitative models or trading strategies in code, and making numerical, data-intensive code correct and fast.\n\n - Experience building and running data pipelines: ingestion, cleaning, scheduling, and monitoring.\n\n - Strong SQL, including query optimization and performance tuning, and a solid grasp of data modeling.\n\n - Comfort working with large time-series datasets, and the rigor to prevent look-ahead bias.\n\n - Solid computer science fundamentals: data structures and algorithms.\n\n\n\nNice to have\n\n - Experience at a systematic trading firm, implementing strategies inside a backtesting or strategy framework.\n\n - Experience implementing execution algorithms, and familiarity with market microstructure, order types, and transaction cost analysis.\n\n - Java (part of our platform is written in it).\n\n - Apache Airflow or similar workflow orchestration tools.\n\n - Experience with Slurm or another HPC scheduler.\n\n - Experience with on-premises data infrastructure.\n\n\n\nBenefits\n\n - Health, vision and dental insurance\n\n - Flexible sick time policy",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/teza-technologies/508534c6-ec5e-4b50-9d84-84d812102853/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": false,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 0,
+  "fetched_at": "2026-12-30T10:00:20Z"
+ },
+ "output_resume": "builder/older/resumes/teza-technologies--quantitative-developer--b589004a.docx",
+ "output_status": "builder/older/status/teza-technologies--quantitative-developer--b589004a.json",
+ "output_answers": "builder/older/answers/teza-technologies--quantitative-developer--b589004a.json",
+ "output_cover_letter": "builder/older/cover_letters/teza-technologies--quantitative-developer--b589004a.docx",
+ "job_link": "https://jobs.ashbyhq.com/teza-technologies/508534c6-ec5e-4b50-9d84-84d812102853",
+ "apply_link": "https://jobs.ashbyhq.com/teza-technologies/508534c6-ec5e-4b50-9d84-84d812102853/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, optional] LinkedIn Profile",
+  "[PROFILE, required] Resume"
+ ]
+}

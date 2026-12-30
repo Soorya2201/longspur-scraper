@@ -1,0 +1,136 @@
+{
+ "job_id": "resurgent-industries--embedded-firmware-and-controls-engineer--fc569c88",
+ "date_folder": "older",
+ "key": "ashby:7e012d56-20a1-4415-a0ab-f8e491ab75d9",
+ "company": "Resurgent Industries",
+ "title": "Embedded Firmware and Controls Engineer",
+ "url": "https://jobs.ashbyhq.com/resurgent-industries/7e012d56-20a1-4415-a0ab-f8e491ab75d9",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 53,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Austin",
+  "Austin, Texas"
+ ],
+ "location_tier": "tx",
+ "yoe_required_min": null,
+ "yoe_evidence": "- 4+ years of embedded firmware or controls engineering experience in a hands-on",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "debugging",
+  "embedded"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "prefers 4+ yrs"
+ ],
+ "salary": "",
+ "posted_at": "2026-04-13T21:21:35Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "ABOUT US\n\nWe are a venture-backed manufacturing startup building the most advanced automated production facilities in the United States. We are on a mission to make American manufacturing economically viable — through intelligent machinery, automation, and a relentless focus on execution.\n\nWe are early, we are moving fast, and we are looking for exceptional people who want to build something that matters.\n\n\n\n\nROLE SUMMARY\n\nWe're looking for an Embedded Firmware and Controls Engineer to join a small, fast-moving team building large-scale industrial manufacturing equipment. This role owns the low-level firmware and motion control layer of the machine — writing embedded code, developing control loops, and integrating software with hardware across a mixed PLC and custom electronics environment.\n\n\n\n\nRESPONSIBILITIES\n\n - Develop and maintain embedded firmware using modern languages and toolchains for custom electronics integrated into industrial manufacturing equipment\n\n - Design and implement motion control systems, including servo tuning, trajectory planning, and closed-loop control\n\n - Write PLC control logic in Structured Text and integrate with machine electrical and mechanical systems\n\n - Work within or alongside real-time operating environments, ensuring deterministic, reliable control at the machine level\n\n - Troubleshoot control and firmware issues across hardware, software, and system boundaries — from logic analysis to live machine debug on the shop floor\n\n - Generate and maintain firmware documentation, version control practices, and controls architecture documentation\n\n - Work directly alongside build technicians, electrical engineers, and mechanical engineers — including remote teammates — to bring up and commission complete machine systems\n\n - Contribute to controls engineering standards and documentation practices as the function scales\n\n\nPREFERRED EXPERIENCE\n\n - 4+ years of embedded firmware or controls engineering experience in a hands-on, build-oriented environment\n\n - Proficiency in modern embedded programming languages and toolchains appropriate for real-time, resource-constrained systems\n\n - Experience with motion control systems — servo drives, encoder feedback, closed-loop tuning\n\n - Familiarity with RTOS concepts and deterministic control architectures\n\n - Experience writing PLC control logic in Structured Text or equivalent IEC 61131-3 languages\n\n - Strong troubleshooting skills across firmware, controls, and hardware — comfortable diagnosing issues from the logic level down to the component level\n\n - Comfortable generating professional controls documentation — architecture diagrams, I/O lists, state machine definitions\n\n - Effective communicator and collaborator in a distributed team environment — comfortable with async communication and remote-first workflows\n\n - Flexible with schedule and hours; thrives in a startup environment where priorities shift and urgency is real\n\n\nNICE TO HAVE\n\n - Experience with Beckhoff TwinCAT PLC platform\n\n - Experience at an early-stage hard tech or deep tech startup\n\n - Prior experience on a small team where you wore multiple hats\n\n - Exposure to high-speed or high-power industrial machinery\n\n - Any prior team lead or mentorship experience\n\n\nADDITIONAL\n\n - Willingness to travel as needed for vendor visits, factory acceptance testing, and on-site equipment commissioning\n\n - Comfort with a startup pace — this role demands flexibility, self-direction, and a bias toward getting things done over waiting for perfect conditions",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/resurgent-industries/7e012d56-20a1-4415-a0ab-f8e491ab75d9/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you currently based in, or are willing to relocate to Austin, TX?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you now or in the future require visa sponsorship to work in the country where this position is located?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How many years of professional embedded firmware or controls engineering experience do you have?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Less than 1 year",
+     "1–2 years",
+     "3-5 years",
+     "6–8 years",
+     "8+ years"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How would you describe your role in firmware or controls development in your most recent role?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I defined the software architecture and owned the firmware stack end-to-end — from bring-up through production",
+     "I contributed to architecture on a team effort and owned meaningful portions of the codebase or control logic",
+     "I worked from an architecture defined by senior engineers — my ownership was implementation of specific modules or features",
+     "I was primarily responsible for testing, validation, or debugging firmware written by others",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Describe your hands-on involvement with the physical hardware in which your firmware or control algortihms ran?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I was at the bench during bring-up, regularly used a scope and logic analyzer, and debugged issues at the hardware/firmware boundary myself",
+     "I worked closely with hardware but typically handed off low-level debug to an EE or technician",
+     "My development was primarily in simulation or emulation — I had limited exposure to real hardware bring-up",
+     "My firmware ran on established platforms — I did not work on custom or novel hardware"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 5,
+  "fetched_at": "2026-12-30T10:00:43Z"
+ },
+ "output_resume": "builder/older/resumes/resurgent-industries--embedded-firmware-and-controls-engineer--fc569c88.docx",
+ "output_status": "builder/older/status/resurgent-industries--embedded-firmware-and-controls-engineer--fc569c88.json",
+ "output_answers": "builder/older/answers/resurgent-industries--embedded-firmware-and-controls-engineer--fc569c88.json",
+ "output_cover_letter": "builder/older/cover_letters/resurgent-industries--embedded-firmware-and-controls-engineer--fc569c88.docx",
+ "job_link": "https://jobs.ashbyhq.com/resurgent-industries/7e012d56-20a1-4415-a0ab-f8e491ab75d9",
+ "apply_link": "https://jobs.ashbyhq.com/resurgent-industries/7e012d56-20a1-4415-a0ab-f8e491ab75d9/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you currently based in, or are willing to relocate to Austin, TX?",
+  "[ANSWER, required] Do you now or in the future require visa sponsorship to work in the country where this position is located?",
+  "[ANSWER, required] How many years of professional embedded firmware or controls engineering experience do you have?  (options: Less than 1 year | 1–2 years | 3-5 years | 6–8 years | 8+ years)",
+  "[ANSWER, required] How would you describe your role in firmware or controls development in your most recent role?  (options: I defined the software architecture and owned the firmware stack end-to-end — from bring-up through production | I contributed to architecture on a team effort and owned meaningful portions of the codebase or control logic | I worked from an architecture defined by senior engineers — my ownership was implementation of specific modules or features | I was primarily responsible for testing, validation, or debugging firmware written by others | Other)",
+  "[ANSWER, required] Describe your hands-on involvement with the physical hardware in which your firmware or control algortihms ran?  (options: I was at the bench during bring-up, regularly used a scope and logic analyzer, and debugged issues at the hardware/firmware boundary myself | I worked closely with hardware but typically handed off low-level debug to an EE or technician | My development was primarily in simulation or emulation — I had limited exposure to real hardware bring-up | My firmware ran on established platforms — I did not work on custom or novel hardware)",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume"
+ ]
+}

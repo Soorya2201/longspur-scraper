@@ -1,0 +1,263 @@
+{
+ "job_id": "avride--embedded-tools-engineer--22b730b6",
+ "date_folder": "older",
+ "key": "greenhouse:4200614009",
+ "company": "Avride",
+ "title": "Embedded Tools Engineer",
+ "url": "https://job-boards.greenhouse.io/avride/jobs/4200614009",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 63,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Austin, Texas"
+ ],
+ "location_tier": "tx",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "bash",
+  "c++",
+  "ci/cd",
+  "debugging",
+  "docker",
+  "embedded",
+  "git",
+  "kubernetes",
+  "linux",
+  "python",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": "2026-03-25T22:02:25Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "About the team\n\nThe Embedded Tools Team develops and supports infrastructure for embedded software development. Our responsibilities include developing and supporting continuous integration/continuous delivery (CI/CD) pipelines for in-house electronic hardware devices, developing software for firmware deployment, and participating in the design and development of a specialized acceptance test system used at our manufacturing site. We are a pragmatic team that prioritizes sound engineering and collaboration.\n\nAbout the role\n\nAs an Embedded Tools Engineer, you will be involved in every stage of developing our embedded software. You will help develop the software that ensures the quality, safety, and stability of our autonomous vehicles and robots. You will also participate in designing the software-hardware architecture and determining how these systems will work together. This hands-on position allows you to apply your technical skills and creativity to solve problems and contribute directly to our products. If you enjoy working with the core systems of cutting-edge technology, this job is for you!\n\nWhat you'll do\n\n• Design, develop, and maintain continuous integration and continuous deployment (CI/CD) pipelines and hardware-in-the-loop (HIL) systems for our embedded software, which is developed specifically for in-house built electronic hardware. This will streamline the software build, test, deployment, and usage processes.\n\n• Create tools for testing, diagnostics, and management of embedded systems.\n\n• Work with hardware and other software teams to ensure everything works well together.\n\n• Monitor infrastructure performance and implement improvements to enhance stability and efficiency.\n\n• Provide support to development teams by answering questions and resolving issues related to the embedded firmwares CI/CD process, builds and development flow.\n\nWhat you'll need\n\n• CI/CD & Automation: Practical experience designing and maintaining workflows in GitHub Actions.\n\n• Python (High Proficiency): Most of the tooling, diagnostic servers, and firmware update logic are written in Python. should have deep experience with both Asyncio and Hardware Interaction including proven experience using pyserial , python-can , and smbus2.\n\n• Modern Build Systems: Hands-on experience with Bazel and Nix for reproducible builds and package management.\n\n• C++ & Systems Programming: Ability to read, interpret, and debug C++ firmware code.\n\n• Scripting: Proficiency in Bash for low-level system configuration and hardware initialization scripts.\n\n• Technical Literacy: Ability to interpret complex technical documentation and electrical schematics to understand hardware and plan software architecture.\n\n• Interface Protocols: Deep understanding of standard communication interfaces, specifically CAN, UART, Ethernet, and I2C.\n\n• Ownership: A highly responsible, organized, and methodical approach to problem-solving.\n\nNice to have\n\n• Experience with Unix-like environments, command-line tools, and automation.\n\n• Knowledge of isolation and virtualization techniques, particularly Linux containers and Docker.\n\n• Experience in building and scaling CI/CD automation and infrastructure management.\n\n• Knowledge of Linux distribution management, particularly Ubuntu and NixOS (the latter is a significant plus).\n\n• Experience with various software build systems (Bazel , CMake).\n\n• Familiarity with DevOps practices, including CI/CD processes on GitHub, AWS, and Kubernetes for cloud infrastructure.\n\n• Skills with soldering equipment.\n\n• Experience in the automotive industry (CAN, DBC, ISO TP, UDS, DoIP).\n\nCandidates are required to be authorized to work in the U.S. The employer is not offering relocation, sponsorship, and remote work options are not available.\n\nAvride is an equal opportunity employer and committed to providing reasonable accommodations to qualified applicants and employees with disabilities to ensure they have equal access to employment opportunities. Avride complies with the Americans with Disabilities Act (ADA), if you need a reasonable accommodation to assist with the application or hiring process, or to perform the essential functions of a job, please email jobs@avride.ai.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/avride/jobs/4200614009",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Preferred First Name",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "This is not a remote role. Are you able to work on site at our facility in North Austin, Monday-Friday?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "In which city do you currently reside?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "In which state or province do you currently reside?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Alabama",
+     "Alaska",
+     "Arizona",
+     "Arkansas",
+     "California",
+     "Colorado",
+     "Connecticut",
+     "Delaware",
+     "Florida",
+     "Georgia",
+     "Hawaii",
+     "Idaho",
+     "Illinois",
+     "Indiana",
+     "Iowa",
+     "Kansas",
+     "Kentucky[B]",
+     "Louisiana",
+     "Maine",
+     "Maryland",
+     "Massachusetts[B]",
+     "Michigan",
+     "Minnesota",
+     "Mississippi",
+     "Missouri",
+     "Montana",
+     "Nebraska",
+     "Nevada",
+     "New Hampshire",
+     "New Jersey",
+     "New Mexico",
+     "New York",
+     "North Carolina",
+     "North Dakota",
+     "Ohio",
+     "Oklahoma",
+     "Oregon",
+     "Pennsylvania[B]",
+     "Rhode Island",
+     "South Carolina",
+     "South Dakota",
+     "Tennessee",
+     "Texas",
+     "Utah",
+     "Vermont",
+     "Virginia",
+     "Washington",
+     "Washington D.C.",
+     "West Virginia",
+     "Wisconsin",
+     "Wyoming",
+     "American Samoa",
+     "Guam",
+     "Northern Mariana Islands",
+     "Puerto Rico",
+     "U.S. Virgin Islands"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "How soon are you available to start?",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your salary expectations?",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "I am authorized to work in the United States and do not require current or future visa sponsorship.",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Avride complies with the Americans with Disabilities Act (ADA). Can you perform the essential functions of the position for which you are applying, with or without reasonable accommodation?",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you require an accommodation to participate in the application process or to perform the essential duties of the job, please describe the accommodation requested below. (Note: You are not required to disclose specific medical diagnoses).",
+    "required": false,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about this position? (Please provide specific details.) For example: Indeed, LinkedIn, ZipRecruiter, Facebook group (name of group), employee referral (name of employee), recruiter outreach or other (please describe fully).",
+    "required": true,
+    "type": "textarea",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 10,
+  "fetched_at": "2026-12-30T10:00:43Z"
+ },
+ "output_resume": "builder/older/resumes/avride--embedded-tools-engineer--22b730b6.docx",
+ "output_status": "builder/older/status/avride--embedded-tools-engineer--22b730b6.json",
+ "output_answers": "builder/older/answers/avride--embedded-tools-engineer--22b730b6.json",
+ "output_cover_letter": "builder/older/cover_letters/avride--embedded-tools-engineer--22b730b6.docx",
+ "job_link": "https://job-boards.greenhouse.io/avride/jobs/4200614009",
+ "apply_link": "https://job-boards.greenhouse.io/avride/jobs/4200614009",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] This is not a remote role. Are you able to work on site at our facility in North Austin, Monday-Friday?",
+  "[ANSWER, required] In which city do you currently reside?",
+  "[ANSWER, required] In which state or province do you currently reside?  (options: Alabama | Alaska | Arizona | Arkansas | California | Colorado | Connecticut | Delaware | Florida | Georgia | Hawaii | Idaho | Illinois | Indiana | Iowa | Kansas | Kentucky[B] | Louisiana | Maine | Maryland | Massachusetts[B] | Michigan | Minnesota | Mississippi | Missouri | Montana | Nebraska | Nevada | New Hampshire | New Jersey | New Mexico | New York | North Carolina | North Dakota | Ohio | Oklahoma | Oregon | Pennsylvania[B] | Rhode Island | South Carolina | South Dakota | Tennessee | Texas | Utah | Vermont | Virginia | Washington | Washington D.C. | West Virginia | Wisconsin | Wyoming | American Samoa | Guam | Northern Mariana Islands | Puerto Rico | U.S. Virgin Islands)",
+  "[ANSWER, required] How soon are you available to start?",
+  "[ANSWER, required] What are your salary expectations?",
+  "[ANSWER, required] I am authorized to work in the United States and do not require current or future visa sponsorship.  (options: Yes | No)",
+  "[ANSWER, optional] Avride complies with the Americans with Disabilities Act (ADA). Can you perform the essential functions of the position for which you are applying, with or without reasonable accommodation?  (options: Yes | No)",
+  "[ANSWER, optional] If you require an accommodation to participate in the application process or to perform the essential duties of the job, please describe the accommodation requested below. (Note: You are not required to disclose specific medical diagnoses).",
+  "[ANSWER, required] How did you hear about this position? (Please provide specific details.) For example: Indeed, LinkedIn, ZipRecruiter, Facebook group (name of group), employee referral (name of employee), recruiter outreach or other (please describe fully).",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, optional] Preferred First Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] LinkedIn Profile"
+ ]
+}

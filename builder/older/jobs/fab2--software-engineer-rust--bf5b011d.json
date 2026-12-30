@@ -1,0 +1,182 @@
+{
+ "job_id": "fab2--software-engineer-rust--bf5b011d",
+ "date_folder": "older",
+ "key": "ashby:870f5f72-7488-41a9-82f3-8054aa4a4525",
+ "company": "Fab2",
+ "title": "Software Engineer, Rust",
+ "url": "https://jobs.ashbyhq.com/Fab2/870f5f72-7488-41a9-82f3-8054aa4a4525",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 70,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Austin",
+  "Austin, Texas"
+ ],
+ "location_tier": "tx",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "computer vision",
+  "embedded",
+  "linux",
+  "optimization",
+  "python",
+  "rest apis",
+  "rust",
+  "systems programming"
+ ],
+ "jd_skills_missing_from_resume": [
+  "grpc"
+ ],
+ "warnings": [],
+ "salary": "$105K – $170K",
+ "posted_at": "2026-05-29T03:00:02Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "About fab2\n\nThe fab2 team can build anything. We design all the hardware and software needed to make chips and we make the fabs, tools, and components ourselves.\n\nWe're looking for exceptional, hands-on people who can iterate to the limits of what's possible.\n\n \n\nfab2 was founded by Sam Zeloof https://www.youtube.com/@SamZeloof and Jim Keller https://en.wikipedia.org/wiki/Jim_Keller_(engineer). Sam is best known for making chips in his garage, and Jim has been a leader in the semiconductor industry for the past 40 years.\n\n\n\nAbout the Team\n\nThe Tool Software team builds the software that runs fab2's semiconductor fabrication tools. We work across the stack, from microcontroller firmware and real-time control to Linux applications for calibration, diagnostics, simulation, build/release infrastructure, and over-the-air deployment.\n\n\n\nOur software sits close to the hardware and directly affects tool performance, uptime, process repeatability, and fab throughput. We partner closely with electrical, mechanical, process, and fab teams to bring new equipment online and scale it into production.\n\n\n\nAbout the Role\n\nYou will build production Rust software for semiconductor fabrication equipment: the systems that help turn precise software instructions into real physical processes.\n\n\n\nYour work will integrate with microcontroller-based systems to sequence and control fabrication processes. You will also build the software capabilities behind a modern, software-defined fab, including calibration, diagnostics, telemetry, and tool operation.\n\n\n\nThis is a hands-on systems role for someone who wants their Rust code running close to the hardware, controlling complex equipment, and directly shaping how chips get made.\n\n\n\nResponsibilities \n\n - Design and implement real-time Linux applications for equipment control and process automation\n\n - Design and implement finite state machines for tool operation\n\n - Develop data acquisition, telemetry, and metrology software, including computer vision and image processing\n\n - Implement gRPC services and Protocol Buffer APIs\n\n - Build graphical interfaces for operations, diagnostics, and data visualization\n\n - Own major features end-to-end alongside hardware and process engineering partners\n\n\n\nRequired Experience\n\n - BS in Computer Science, Computer Engineering, or equivalent practical experience\n\n - Strong proficiency in Rust for systems-level Linux applications\n\n - Hands-on Python experience in data analysis, computer vision, diagnostics, or scientific computing\n\n - Track record shipping Linux application software such as daemons, services, IPC, and real-time or near-real-time systems\n\n - Solid operating systems fundamentals, including memory management, performance, and concurrency\n\n - Familiarity with gRPC and protobuf, or comparable RPC and serialization frameworks\n\n - Experience working across different projects, technical domains, and engineering disciplines\n\n\n\nNice-to-have\n\n - Background in semiconductors, industrial automation, manufacturing, or other hardware-intensive domains\n\n - Familiarity with embedded Linux (Yocto or Buildroot)\n\n - Experience with application performance profiling and optimization across CPU, memory, and latency\n\n - Interest in applied math, linear algebra, numerical methods, or scientific computing\n\n - Familiarity with failure mode and effects analysis (FMEA), or similar reliability-focused design practices\n\n - Familiarity with microcontroller firmware\n   \n   \n\nWorking at fab2\n\nWe’re an early-stage hardware startup with solid funding, world-class advisors, and labs/offices in Austin, TX, Lockhart, TX, and San Francisco, CA.\n\n\n\nCompensation: fab2 is committed to fair and equitable compensation practices. The annual salary range for this role is $105,000 – $170,000. Compensation is determined based on your qualifications and experience. Our total compensation package also includes generous equity in fab2.\n\n\n\nBenefits: fab2 offers the following benefits, subject to applicable eligibility requirements: \n\n - Medical, Dental, and Vision insurance\n\n - Generous Paid Time Off inclusive of Holidays and Sick Time\n\n - Visa Sponsorship\n\n - Life and Disability Insurance\n\n - Paid Parental Leave\n\n - 401(k) retirement plan\n\n - Weekly Learning & Development opportunities\n\n - Commuter Benefits including Parking and Late Night Uber rides from the office\n\n - Lunches daily, Dinners 3x per week, Stocked Office Kitchen with Snacks and Spindrifts\n\n\n\nWe are an equal-opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.\n\n\n\nExport Control Analysis: This position involves access to technology that is subject to U.S. export controls. Any job offer made will be contingent upon the applicant’s capacity to serve in compliance with U.S. export controls.\n\n\n\nfab2, formerly known as Atomic Semi",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Fab2/870f5f72-7488-41a9-82f3-8054aa4a4525/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Portfolio - File upload",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Portfolio - website link",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Tell us a bit about yourself and why you'd like to join fab2",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What’s something you’ve built, led, or improved that you’re most proud of?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Ideal start date in office",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you, now or in the future, require employer sponsorship to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about us?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "Referral",
+     "Word of mouth",
+     "Sam's Youtube",
+     "X",
+     "LinkedIn",
+     "Indeed or other search engine",
+     "Google Search",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "I am one of the following: (a) a citizen of the United States; (b) a lawful permanent resident of the United States; or (c) a person admitted into the United States as an asylee or refugee:",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "If no, is your home country listed below?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 8,
+  "fetched_at": "2026-12-30T10:00:41Z"
+ },
+ "output_resume": "builder/older/resumes/fab2--software-engineer-rust--bf5b011d.docx",
+ "output_status": "builder/older/status/fab2--software-engineer-rust--bf5b011d.json",
+ "output_answers": "builder/older/answers/fab2--software-engineer-rust--bf5b011d.json",
+ "output_cover_letter": "builder/older/cover_letters/fab2--software-engineer-rust--bf5b011d.docx",
+ "job_link": "https://jobs.ashbyhq.com/Fab2/870f5f72-7488-41a9-82f3-8054aa4a4525",
+ "apply_link": "https://jobs.ashbyhq.com/Fab2/870f5f72-7488-41a9-82f3-8054aa4a4525/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Tell us a bit about yourself and why you'd like to join fab2",
+  "[ANSWER, required] What’s something you’ve built, led, or improved that you’re most proud of?",
+  "[ANSWER, required] Ideal start date in office",
+  "[ANSWER, required] Are you currently authorized to work in the United States?",
+  "[ANSWER, required] Will you, now or in the future, require employer sponsorship to work in the United States?",
+  "[ANSWER, required] How did you hear about us?  (options: Referral | Word of mouth | Sam's Youtube | X | LinkedIn | Indeed or other search engine | Google Search | Other)",
+  "[ANSWER, required] I am one of the following: (a) a citizen of the United States; (b) a lawful permanent resident of the United States; or (c) a person admitted into the United States as an asylee or refugee:",
+  "[ANSWER, required] If no, is your home country listed below?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Portfolio - File upload",
+  "[PROFILE, required] Portfolio - website link"
+ ]
+}

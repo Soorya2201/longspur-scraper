@@ -1,0 +1,156 @@
+{
+ "job_id": "boson-ai--software-engineer-platform-application--54f786bf",
+ "date_folder": "older",
+ "key": "lever:2b520a0f-556a-4dc2-a5a7-d8845a921335",
+ "company": "Boson Ai",
+ "title": "Software Engineer - Platform & Application",
+ "url": "https://jobs.lever.co/bosonai/2b520a0f-556a-4dc2-a5a7-d8845a921335",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 89,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Santa Clara HQ"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 0.0,
+ "yoe_evidence": "• 0–2 years of professional software engineering experience (internship",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "airflow",
+  "aws",
+  "backend",
+  "c++",
+  "ci/cd",
+  "data pipelines",
+  "distributed systems",
+  "docker",
+  "full stack",
+  "gcp",
+  "inference optimization"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "$150,000–$270,000",
+ "posted_at": "2026-07-22T21:46:58Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "About Boson AI: At Boson AI, we are not just building AI solutions; we are pioneering the future of enterprise AI. Driven by a passion for cutting-edge AI research, particularly in the transformative areas of large language models and agentic systems, our mission is to tackle the most complex real-world problems for businesses and unlock significant value. We are a dynamic and collaborative team of researchers and engineers who thrive on pushing the boundaries of what's possible, dedicated to delivering high-quality, reliable products that seamlessly integrate into the fabric of enterprise workflows and set new industry standards.\nAbout the Role: Help build and operate the core platform behind Boson's model APIs and agentic products. You'll work alongside senior engineers on the infrastructure that every Boson agent runs on — API serving, state management, data pipelines, context retrieval, and execution runtime — shipping real features while growing into deeper ownership over time. This is a role for someone early in their career who wants to learn distributed systems by building them, with strong mentorship and meaningful production responsibility from day one.\n\nResponsibilities\n• Contribute to the core platform infrastructure: the API serving layer, state management, policy enforcement, and execution runtime for agentic workflows — starting with well-scoped components and taking on broader ownership as you grow.\n\n• Help build and maintain distributed services that back our model API products, including request routing, rate limiting, and multi-tenant isolation, under the guidance of senior engineers.\n\n• Build and maintain pieces of our data pipelines (ETL/ELT) for API logs, usage analytics, and billing, with a focus on data correctness and freshness.\n\n• Develop and improve internal SDKs and libraries — writing clean, well-tested code with clear contracts that product teams can rely on.\n\n• Support our context and memory systems for conversational workloads: retrieval, caching, and integration with vector stores and retrieval pipelines.\n\n• Add observability across the platform — structured logging, tracing, and metrics — and help investigate and resolve reliability issues.\n\n• Collaborate with ML and product teams to integrate model serving, voice runtime, and tooling infrastructure, learning how the full stack fits together.\nQualifications\n• 0–2 years of professional software engineering experience (internships, co-ops, and strong personal or open-source projects count), or a recent CS degree with equivalent hands-on work.\n\n• Solid programming fundamentals and a genuine interest in backend and distributed systems — you understand concepts like concurrency and fault tolerance and are eager to apply them in production.\n\n• Some exposure to building backend services, APIs, or data processing — through work, coursework, or projects.\n\n• Proficiency in at least one language such as Python, Go, Java, Rust, or C++, and a willingness to pick up new ones.\n\n• Familiarity with the basics of cloud infrastructure (AWS/GCP), containers (Docker/K8s), version control, and CI/CD — or clear enthusiasm to learn them quickly.\n\n• Curiosity, strong communication, and a collaborative mindset — you ask good questions, welcome feedback, and want to grow.\nBonus points\n• Coursework, projects, or internship experience touching LLM serving, retrieval, or agentic systems.\n\n• Exposure to data pipeline tools (Kafka/Kinesis, Spark/Flink, Airflow) or agent frameworks.\n\n• Experience with real-time media (audio/video streaming) or any latency-sensitive system.\n\n• A track record of shipping something end-to-end — a side project, a hackathon build, or an open-source contribution you're proud of.",
+ "application": {
+  "status": "ok",
+  "source": "lever",
+  "apply_url": "https://jobs.lever.co/bosonai/2b520a0f-556a-4dc2-a5a7-d8845a921335/apply",
+  "questions": [
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "file",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Full name",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Pronouns",
+    "required": false,
+    "type": "checkbox",
+    "options": [
+     "He/him",
+     "She/her",
+     "They/them",
+     "Xe/xem",
+     "Ze/hir",
+     "Ey/em",
+     "Hir/hir",
+     "Fae/faer",
+     "Hu/hu",
+     "Use name only",
+     "Custom"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current location",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Current company",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Where can we learn more about you? (LinkedIn, portfolio)  URL",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Where can we find samples of your code? URL",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Where can we find your publications, papers, or research? URL",
+    "required": false,
+    "type": "text",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-30T10:00:37Z"
+ },
+ "output_resume": "builder/older/resumes/boson-ai--software-engineer-platform-application--54f786bf.docx",
+ "output_status": "builder/older/status/boson-ai--software-engineer-platform-application--54f786bf.json",
+ "output_answers": "builder/older/answers/boson-ai--software-engineer-platform-application--54f786bf.json",
+ "output_cover_letter": "builder/older/cover_letters/boson-ai--software-engineer-platform-application--54f786bf.docx",
+ "job_link": "https://jobs.lever.co/bosonai/2b520a0f-556a-4dc2-a5a7-d8845a921335",
+ "apply_link": "https://jobs.lever.co/bosonai/2b520a0f-556a-4dc2-a5a7-d8845a921335/apply",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, optional] Pronouns  (options: He/him | She/her | They/them | Xe/xem | Ze/hir | Ey/em | Hir/hir | Fae/faer | Hu/hu | Use name only | Custom)",
+  "[ANSWER, optional] Where can we learn more about you? (LinkedIn, portfolio)  URL",
+  "[ANSWER, optional] Where can we find samples of your code? URL",
+  "[ANSWER, optional] Where can we find your publications, papers, or research? URL",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] Full name",
+  "[PROFILE, required] Email",
+  "[PROFILE, optional] Phone",
+  "[PROFILE, optional] Current location",
+  "[PROFILE, optional] Current company"
+ ]
+}

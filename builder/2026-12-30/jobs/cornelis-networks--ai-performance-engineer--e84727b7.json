@@ -1,0 +1,64 @@
+{
+ "job_id": "cornelis-networks--ai-performance-engineer--e84727b7",
+ "date_folder": "2026-12-30",
+ "key": "bamboohr:285",
+ "company": "Cornelis Networks",
+ "title": "AI Performance Engineer",
+ "url": "https://cornelisnetworks.bamboohr.com/careers/285",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 83,
+ "score_unknown": false,
+ "priority_company": true,
+ "locations": [
+  "San Jose, California, United States"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "c++",
+  "compilers",
+  "databases",
+  "distributed training",
+  "embedded",
+  "evaluation",
+  "gpu",
+  "inference optimization",
+  "linux",
+  "machine learning",
+  "mixture of experts",
+  "networking"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "senior-leaning wording"
+ ],
+ "salary": "",
+ "posted_at": null,
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "Cornelis Networks delivers the world’s highest performance scale-out networking solutions for AI and HPC datacenters. Our differentiated architecture integrates hardware, software, and system technologies to maximize the efficiency of GPU, CPU, and accelerator-based clusters at any scale. We’re committed to innovation, performance, and scalability—helping customers push the boundaries of what’s possible.\n\nWe are a fast-growing, forward-thinking team of architects, engineers, and business professionals with a proven track record of building successful products and companies. As a global organization, our team spans multiple U.S. states and six countries, and we continue to expand with exceptional talent in onsite, hybrid, and fully remote roles.\n\nWe’re seeking an AI Performance Engineer. Join us to optimize training and multi-node inference across next-gen networking silicon and systems—adapters, switches, and the software stack that ties it all together. You’ll partner with architecture, firmware, software, and lighthouse customers to turn lab results into field-proven wins.\n\nKey Responsibilities\n\n• Measure & optimize end-to-end performance for distributed AI workloads (training + multi-node inference) across CPU & GPU clusters and diverse fabrics (Omni-Path, Ethernet, InfiniBand).\n\n• Benchmark, characterize, and tune open-source & industry workloads and benchmarks (e.g., Llama, Qwen) on current and future compute, storage, and network hardware, including frameworks such as Megatron-LM, TorchTitan, Composer, vLLM, llama.cpp, etc.\n\n• Design and optimize distributed serving topologies (sharded/replicated, tensor/pipe parallel, MoE expert placement), continuous/adaptive batching, KV-cache sharding/offload (CPU/NVMe) & prefix caching.\n\n• Optimize training & inferencing: Validate\n\nRDMA/GPUDirect RDMA, congestion control, and collective/point-to-point tradeoffs during inference.\n\n• Build crisp proof points that compare Cornelis Omni-Path to competing interconnects; translate data into narratives for sales/marketing and existing customers.\n\n• Instrument and visualize performance (Nsight Systems, VTune, perf, app timers) plus database visualization (Prometheus/Grafana).\n\n• Evangelize best practices through briefs, READMEs, blogs, articles, and peer-reviewed publications\n\nMinimum Qualification\n\n• BS in CS/EE/CE/Math or related (MS preferred) and 2-3+ years running AI/ML at cluster scale.\n\n• Proven ability to set up, run, and analyze AI benchmarks; deep intuition for message passing, collectives, scaling efficiency, and bottleneck hunting for both training and inference.\n\n• Hands-on with distributed training beyond single-GPU (DP/TP/PP, ZeRO, FSDP, sharded optimizers) and distributed inference architectures (replicated vs sharded, tensor/KV parallel, MoE).\n\n• Practical experience across AI stacks & comms:\n\nPyTorch, DeepSpeed, Megatron-LM, RCCL/NCCL, vLLM, llama.cpp\n\n• Comfortable with compilers\n\n(GCC/LLVM/Intel/OneAPI) and MPI\n\nstacks; Python + shell power user.\n\n• Familiarity with network architectures (Omni-Path/OPA, InfiniBand, Ethernet/RDMA/RoCE) and Linux\n\nsystems at the performance-tuning level, including NIC offloads, CQ moderation, pacing, ECN.\n\n• Excellent written and verbal communication—turn measurements into\n\ncustomer persuasion.\n\nPreferred Qualifications\n\n• Cluster scheduler experience (e.g. SLURM, PBS).\n\n• Hands-on profiling & tracing of GPU/comm paths (Nsight Systems, Nsight Compute, ROCm tools/rocprof/roctracer, VTune, perf, etc.).\n\n• Background in HPC performance engineering or storage (BeeGFS, Lustre, NVMe-oF).\n\nLocation\n\nRemote: This role fully supports remote work for employees residing within the United States.\n\nCornelis is a company that is strongly led by our core values and believes in the responsibility of our people, which is why we fully support remote employees. When safe, we encourage travel for partner and client meetings, conferences, and company in-person collaboration and meetings. Expect travel to be less than 10%.\n\nCornelis Networks is an equal opportunity employer, and all qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity or expression, pregnancy, age, national origin, disability status, genetic information, protected veteran status, or any other characteristic protected by law.",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://cornelisnetworks.bamboohr.com/careers/285",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/2026-12-30/resumes/cornelis-networks--ai-performance-engineer--e84727b7.docx",
+ "output_status": "builder/2026-12-30/status/cornelis-networks--ai-performance-engineer--e84727b7.json",
+ "output_answers": "builder/2026-12-30/answers/cornelis-networks--ai-performance-engineer--e84727b7.json",
+ "output_cover_letter": "builder/2026-12-30/cover_letters/cornelis-networks--ai-performance-engineer--e84727b7.docx",
+ "job_link": "https://cornelisnetworks.bamboohr.com/careers/285",
+ "apply_link": "https://cornelisnetworks.bamboohr.com/careers/285",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}

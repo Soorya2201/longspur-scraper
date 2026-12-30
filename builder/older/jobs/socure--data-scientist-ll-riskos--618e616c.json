@@ -1,0 +1,214 @@
+{
+ "job_id": "socure--data-scientist-ll-riskos--618e616c",
+ "date_folder": "older",
+ "key": "ashby:5337e747-bc84-4c2d-8f5e-042cf64bc80e",
+ "company": "Socure",
+ "title": "Data Scientist ll - RiskOS",
+ "url": "https://jobs.ashbyhq.com/socure/5337e747-bc84-4c2d-8f5e-042cf64bc80e",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 86,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Hub - San Francisco",
+  "New York - Remote",
+  "Hub - New York",
+  "Hub - Seattle",
+  "Albany, New York"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "- 3–6 years of hands-on experience in data science, machine learning, or applied",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "a/b testing",
+  "agents",
+  "airflow",
+  "data pipelines",
+  "embedded",
+  "embeddings",
+  "evaluation",
+  "generative ai",
+  "llm",
+  "machine learning",
+  "nlp",
+  "pandas"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "prefers 3+ yrs"
+ ],
+ "salary": "$140K – $170K • Offers Equity • Offers Bonus",
+ "posted_at": "2026-09-17T22:13:29Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "WHY SOCURE?\n\nTrust isn’t a feature—it’s infrastructure. Socure is building the trust infrastructure for the agentic economy, helping businesses, public sector teams, and AI agents transact safely in real time.  Our work shapes how the digital economy verifies identities, stops AI-driven fraud, and approves more good users.\n\nWe hire people who want high ownership and real impact. You’ll move fast, think critically, and solve complex problems with precision alongside a collaborative team that holds a high bar for itself. If you want predictability or narrow scope, this won’t be your place. If you want to help build the trust layer for humans and AI agents alike—keep reading.\n\n\n\nJob Summary:\n\nSocure is the leading provider of digital identity verification and fraud prevention solutions, leveraging AI and machine learning to power the most accurate decisions. Our mission is to eliminate identity fraud and ensure online trust across industries.\n\n\n\nRiskOS is Socure’s AI-powered orchestration and decisioning platform, providing a centralized control plane for identity, fraud, and risk workflows across the customer lifecycle.\n\nWorkforce Verification is a key RiskOS vertical focused on stopping workforce identity fraud—fake applicants, deepfake interviews, identity rental, and ghost employees—before they reach recruiters, systems, or sensitive data.\n\n\n\nAs a Data Scientist for Workforce Verification on the RiskOS team, you will own the end-to-end data science lifecycle for a critical new product area focused on workforce identity and hiring fraud. You will explore and analyze rich, multi-source data (identity, device, behavioral, resume and application signals) to uncover fraud patterns in the hiring funnel, then translate those insights into rules, conditions, and machine learning models deployed within RiskOS workflows.\n\n\n\nThis role sits at the intersection of fraud analytics, natural language processing, and Generative AI. You will help design and evaluate GenAI-powered components such as resume verification agents and explanation tools that operate on unstructured, text-heavy data like resumes, job descriptions, and interview artifacts.\n\n\n\nThe role is hands-on but not a “solo act”: you will be embedded in the RiskOS Data Science team, with guidance from senior data scientists and close partnership with product, engineering, and Workforce GTM. It is ideal for a data scientist with strong fraud or risk experience who wants broader end-to-end ownership, enjoys working with unstructured text, and is comfortable rolling up their sleeves on data engineering and productionization when needed.\n\n\n\nJob Responsibilities:\n\n\n\n - Own the full data science lifecycle for Workforce Verification use cases on RiskOS—from data exploration and hypothesis generation through model development, evaluation, deployment, and monitoring.\n\n - Explore and analyze workforce-related data sources (applications, resumes, device and behavioral telemetry, background checks, ATS/HRIS integrations) to identify patterns of workforce fraud such as fake resumes, identity rental, deepfake interviews, and injection attacks.\n\n - Design, implement, and iterate on rules, conditions, and heuristic logic in RiskOS workflows to detect high-risk workforce events (e.g., repeated identities across multiple resumes, suspicious device patterns, anomalous hiring flows).\n\n - Develop and evaluate machine learning models for workforce risk and identity assessment (e.g., scoring applicants for fraud risk, clustering related identities, anomaly detection over hiring funnels), leveraging Socure’s broader identity and device signals where appropriate.\n\n - Collaborate with the RiskOS and Workforce product teams on GenAI-powered features such as the Resume Verification Agent and explanation agents—help define inputs/outputs, build evaluation datasets, and design quantitative and qualitative evaluation frameworks for LLM-based components.\n\n - Partner closely with engineering to productionize models, rulesets, and GenAI components within RiskOS: define interfaces, support integration and testing, and contribute to monitoring, alerting, and feedback loops.\n\n - Work with product, Workforce GTM, and solution consulting to translate model and rule performance into clear, customer-facing narratives (e.g., impact on blocking fake applicants, reducing deepfake interviews, or preventing identity rental in hiring).\n\n - Incorporate feedback and outcome data from customers to continuously improve Workforce Verification logic and models; support experimentation and offline “test harness” design to safely evaluate new workflows and templates.\n\n - Operate with a product mindset and strong ownership: document assumptions, decisions, and evaluation results; communicate trade-offs clearly; and proactively surface risks, limitations, and opportunities.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nJob Requirements:\n\n\n\n - Bachelor’s or Master’s degree in Computer Science, Statistics, Mathematics, Engineering, or a related quantitative field, or equivalent practical experience.\n\n - 3–6 years of hands-on experience in data science, machine learning, or applied analytics, with meaningful work on fraud, risk, trust & safety, or workforce/hiring analytics preferred.\n\n - Experience owning end-to-end analytics and/or model development projects: problem framing, data wrangling, feature engineering, model training, evaluation, and deployment support.\n\n - Strong proficiency in Python and SQL, including experience with common data science and ML libraries (e.g., pandas, scikit-learn, XGBoost, PySpark, or similar).\n\n - Comfort working with large, messy, and heterogeneous datasets (JSON workflows, logs, event streams, third-party enrichments) and building reusable abstractions or utilities to make them usable for yourself and others.\n\n - Exposure to Natural Language Processing and/or unstructured text analytics—such as resume or document parsing, entity extraction, similarity search, or basic embedding-based methods—ideally applied in real-world products.\n\n - Some hands-on experience working with Generative AI or LLM-based products (e.g., using commercial LLM APIs, prompt design, RAG-style retrieval, or evaluation of LLM outputs), with an interest in deepening this skill set.\n\n - Strong analytical and problem-solving skills, including comfort reasoning about ambiguous signals and adversarial behavior in fraud or workforce contexts.\n\n - Ability and willingness to take on light data engineering and production-oriented tasks when needed (e.g., building ETL transforms, contributing to Airflow/Spark jobs, or instrumenting basic monitoring) in partnership with engineering.\n\n - Clear, concise communication skills and the ability to explain complex analyses, models, and GenAI behavior to non-technical stakeholders (product, GTM, customers).\n\n - A bias toward ownership, learning, and collaboration—comfortable working in a fast-paced, evolving environment, receiving guidance from senior data scientists while steadily increasing your own scope and autonomy.\n\n\n\n - Nice to have:\n   \n   - Direct experience with workforce, HR tech, ATS/HRIS data, or hiring funnel analytics.\n   \n   - Prior work on identity verification, device intelligence, or orchestration/rules engines (e.g., RiskOS or similar systems).\n   \n   - Familiarity with evaluation and monitoring of GenAI systems (e.g., offline benchmarks, human-in-the-loop review, safety/hallucination checks).\n\n\n\n\n\n\nSocure is an equal opportunity employer that values diversity in all its forms within our company. We do not discriminate based on race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.\nIf you need an accommodation during any stage of the application or hiring process—including interview or onboarding support—please reach out to your Socure recruiting partner directly.\n\n\n\n\nFollow Us!\n\nYouTube https://www.youtube.com/c/Socure  |  LinkedIn https://www.linkedin.com/company/socure/ |  X (Twitter) https://x.com/socureme  |  Facebook https://www.facebook.com/socure/",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/socure/5337e747-bc84-4c2d-8f5e-042cf64bc80e/application",
+  "questions": [
+   {
+    "label": "Legal Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you eligible to work in the United States indefinitely without any visa sponsorship?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "What is your home zip code?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your compensation expectations?",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you previously held a position at Socure?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you located within 45 miles of a Socure Talent Hub?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why are you interested in this job at Socure?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How many years of hands-on experience do you have in data science, machine learning, or applied analytics?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Briefly describe the most relevant project -  ideally involving fraud, risk, trust & safety, or workforce/hiring analytics",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you currently reside in any of the following states: DE, HI, IA, KY, MS, NE, NM, SD, VT, WV, WY?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Our team currently operates in a select number of states. If you live outside of these areas, would you be open to relocating to an eligible location at your own expense?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you live within 45 miles of one of Socure's Product & Data AI talent hubs in the US?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you consent to Socure processing your data to verify your identity under Socure's Recruiting Privacy Policy?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "I consent"
+    ],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 13,
+  "fetched_at": "2026-12-30T10:00:33Z"
+ },
+ "output_resume": "builder/older/resumes/socure--data-scientist-ll-riskos--618e616c.docx",
+ "output_status": "builder/older/status/socure--data-scientist-ll-riskos--618e616c.json",
+ "output_answers": "builder/older/answers/socure--data-scientist-ll-riskos--618e616c.json",
+ "output_cover_letter": "builder/older/cover_letters/socure--data-scientist-ll-riskos--618e616c.docx",
+ "job_link": "https://jobs.ashbyhq.com/socure/5337e747-bc84-4c2d-8f5e-042cf64bc80e",
+ "apply_link": "https://jobs.ashbyhq.com/socure/5337e747-bc84-4c2d-8f5e-042cf64bc80e/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Legal Name",
+  "[ANSWER, required] Are you eligible to work in the United States indefinitely without any visa sponsorship?",
+  "[ANSWER, required] What is your home zip code?",
+  "[ANSWER, optional] What are your compensation expectations?",
+  "[ANSWER, required] Have you previously held a position at Socure?",
+  "[ANSWER, required] Are you located within 45 miles of a Socure Talent Hub?",
+  "[ANSWER, required] Why are you interested in this job at Socure?",
+  "[ANSWER, required] How many years of hands-on experience do you have in data science, machine learning, or applied analytics?",
+  "[ANSWER, required] Briefly describe the most relevant project -  ideally involving fraud, risk, trust & safety, or workforce/hiring analytics",
+  "[ANSWER, required] Do you currently reside in any of the following states: DE, HI, IA, KY, MS, NE, NM, SD, VT, WV, WY?",
+  "[ANSWER, required] Our team currently operates in a select number of states. If you live outside of these areas, would you be open to relocating to an eligible location at your own expense?",
+  "[ANSWER, required] Do you live within 45 miles of one of Socure's Product & Data AI talent hubs in the US?",
+  "[ANSWER, required] Do you consent to Socure processing your data to verify your identity under Socure's Recruiting Privacy Policy?  (options: I consent)",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Location"
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "job_id": "beyondtrust--site-reliability-engineer--ff6211bd",
+ "date_folder": "older",
+ "key": "greenhouse:8256040",
+ "company": "BeyondTrust",
+ "title": "Site Reliability Engineer",
+ "url": "https://job-boards.greenhouse.io/beyondtrust/jobs/8256040",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 58,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Remote United States"
+ ],
+ "location_tier": "remote_us",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "ci/cd",
+  "data pipelines",
+  "kubernetes",
+  "rest apis",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-10-05T14:15:02Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio.\n\nOur culture of flexibility, trust, and continual learning means you will be recognized for your growth, and for the impact you make on our success. You will be surrounded by people who challenge, support, and inspire you to be the best version of yourself.\n\nThe Role\n\nBeyondTrust is building a new cross-product Site Reliability Engineering team that stands up and runs the AWS GovCloud environments bringing additional BeyondTrust products into our FedRAMP authorization. The team owns the reliability, change control, and continuous-compliance machinery for those environments so that product feature teams can stay focused on product delivery.\n\nThis is an engineering team that owns operations, not an operations team. Its product is automation; operations is the input. Every manual procedure performed twice is a candidate for elimination, and the team’s success is measured by the operational work it has made unnecessary, not the tickets it has closed. Hands-on operational work is capped at roughly half of team capacity; the rest goes to engineering the work away.\n\nOur workloads are not purely cloud-native. The estates include appliance-model and single-tenant VM fleets at scale alongside shared services, so fleet upgrade orchestration, golden images, and staged rollouts are core work, not edge cases.\n\nWhat You’ll Do\n\n• Build and operate AWS GovCloud environments: multi-account structure, guardrails, logging and security tooling, IaC-native provisioning (Terraform)\n\n• Build and run release and update machinery for cloud fleets: mandatory security updates, staged and jittered rollout windows, coordinated installs, and verification that a patch actually landed everywhere it was scoped to\n\n• Build the continuous-compliance evidence pipeline: collection, normalization, and reporting of FedRAMP 20x Key Security Indicators, where evidence is machine-readable, re-verified every few days, and reported monthly\n\n• Instrument production: telemetry, SLOs, dashboards, and alerting that the team and product engineering actually own and act on\n\n• Consolidate CI/CD: shared pipelines for build, signing, artifact management, quality gates, and security scanning instead of per-team reinvention\n\n• Participate in on-call for the GovCloud estate, with the explicit expectation that recurring incident causes get engineered away\n\nWhat You’ll Bring\n\n• Build and operate AWS GovCloud environments: multi-account structure, guardrails, logging and security tooling, IaC-native provisioning (Terraform)\n\n• Build and run release and update machinery for cloud fleets: mandatory security updates, staged and jittered rollout windows, coordinated installs, and verification that a patch actually landed everywhere it was scoped to\n\n• Build the continuous-compliance evidence pipeline: collection, normalization, and reporting of FedRAMP 20x Key Security Indicators, where evidence is machine-readable, re-verified every few days, and reported monthly\n\n• Instrument production: telemetry, SLOs, dashboards, and alerting that the team and product engineering actually own and act on\n\n• Consolidate CI/CD: shared pipelines for build, signing, artifact management, quality gates, and security scanning instead of per-team reinvention\n\n• Built or operated inside a FedRAMP Moderate or High boundary (or IL4/IL5, StateRAMP equivalent): continuous monitoring, POA&M lifecycle, patch SLAs, 3PAO engagement\n\n• AWS GovCloud specifically; multi-account landing zones; FIPS endpoints and crypto modes\n\n• VM fleet or appliance-model operations at scale, not only Kubernetes\n\n• Telemetry and data pipeline ownership (OTEL, Grafana-class stacks)\n\n• Compliance-as-code and evidence automation (OSCAL, machine-readable ConMon, AWS Config rules or OPA at scale)\n\n• Test and verification engineering: building the harnesses that prove a fleet is in the state the paperwork says it isParticipate in on-call for the GovCloud estate, with the explicit expectation that recurring incident causes get engineered away\n\nWorking Details\n\n• Location: US-based, remote. This role works inside a FedRAMP boundary; standard US-person requirements for federal environments apply.\n\n• Reports to the SRE Manager, within the VP of Application Engineering’s organization.\n\nBetter Together\n\nDiversity. Inclusion. They’re more than just words for us. They are the guiding values of how we build our teams, cultivate leaders, and create a culture where people feel connected.\n\nWe take care of our employees so they can take care of our customers. Customers who come from all walks of life just like us. We hire incredible people from diverse backgrounds because when we are different together, we are stronger together.\n\nAbout Us\n\nBeyondTrust is the global identity security leader protecting Paths to Privilege™. Our identity-centric approach goes beyond securing privileges and access, empowering organizations with the most effective solution to manage the entire identity attack surface and neutralize threats, whether from external attacks or insiders.\n\nBeyondTrust is leading the charge in transforming identity security to prevent breaches and limit the blast radius of attacks, while creating a superior customer experience and operational efficiencies. We are trusted by 20,000 customers, including 75 of the Fortune 100, and our global ecosystem of partners.\n\nLearn more at www.beyondtrust.com.\n\n#LI-BS1",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/beyondtrust/jobs/8256040",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "How did you hear about this position?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "I was Referred",
+     "BeyondTrust Website",
+     "Recruiter",
+     "LinkedIn Posting",
+     "Job Fair or Networking Event",
+     "Other"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "If you were referred to BeyondTrust please enter their name below",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please confirm the basis of your right to work in the country of employment:",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "I have the right to work in the country of employment on a permanent basis",
+     "I have or will obtain a work permit not requiring sponsorship/immigration support from BeyondTrust",
+     "I will require sponsorship or other immigration support to obtain the right to work in the country of employment"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you a U.S. citizen currently living and authorized to work in the United States? (Due to the FedRAMP work in this role, these are required/we will not be able to hire someone without this requirement being met)",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Have you worked hands-on inside a FedRAMP (Moderate or High), IL4/IL5, StateRAMP, or similar regulated environment?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Do you have hands-on experience building and operating multi-account AWS environments using Terraform (AWS GovCloud experience is a plus)?",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your base salary requirements? This position comes with a bonus, full comprehensive benefits, including a match on the retirement savings and more.",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please review and acknowledge BeyondTrust's",
+    "required": true,
+    "type": "multi_value_single_select",
+    "options": [
+     "Acknowledge/Confirm"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Longitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Latitude",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "location",
+    "options": [],
+    "kind": "profile"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 9,
+  "fetched_at": "2026-12-30T10:00:30Z"
+ },
+ "output_resume": "builder/older/resumes/beyondtrust--site-reliability-engineer--ff6211bd.docx",
+ "output_status": "builder/older/status/beyondtrust--site-reliability-engineer--ff6211bd.json",
+ "output_answers": "builder/older/answers/beyondtrust--site-reliability-engineer--ff6211bd.json",
+ "output_cover_letter": "builder/older/cover_letters/beyondtrust--site-reliability-engineer--ff6211bd.docx",
+ "job_link": "https://job-boards.greenhouse.io/beyondtrust/jobs/8256040",
+ "apply_link": "https://job-boards.greenhouse.io/beyondtrust/jobs/8256040",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[ANSWER, required] How did you hear about this position?  (options: I was Referred | BeyondTrust Website | Recruiter | LinkedIn Posting | Job Fair or Networking Event | Other)",
+  "[ANSWER, optional] If you were referred to BeyondTrust please enter their name below",
+  "[ANSWER, required] Please confirm the basis of your right to work in the country of employment:  (options: I have the right to work in the country of employment on a permanent basis | I have or will obtain a work permit not requiring sponsorship/immigration support from BeyondTrust | I will require sponsorship or other immigration support to obtain the right to work in the country of employment)",
+  "[ANSWER, required] Are you a U.S. citizen currently living and authorized to work in the United States? (Due to the FedRAMP work in this role, these are required/we will not be able to hire someone without this requirement being met)  (options: Yes | No)",
+  "[ANSWER, required] Have you worked hands-on inside a FedRAMP (Moderate or High), IL4/IL5, StateRAMP, or similar regulated environment?  (options: Yes | No)",
+  "[ANSWER, required] Do you have hands-on experience building and operating multi-account AWS environments using Terraform (AWS GovCloud experience is a plus)?  (options: Yes | No)",
+  "[ANSWER, required] What are your base salary requirements? This position comes with a bonus, full comprehensive benefits, including a match on the retirement savings and more.",
+  "[ANSWER, required] Please review and acknowledge BeyondTrust's  (options: Acknowledge/Confirm)",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] Longitude",
+  "[PROFILE, required] Latitude",
+  "[PROFILE, required] Location"
+ ]
+}

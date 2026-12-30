@@ -1,0 +1,126 @@
+{
+ "job_id": "vultr--network-devops-engineer-rdma-fabric-automation-mul--12a2d7bc",
+ "date_folder": "older",
+ "key": "ashby:5006eced-ad0a-4e27-b314-4a6eb9733b14",
+ "company": "Vultr",
+ "title": "Network DevOps Engineer, RDMA Fabric Automation - Multiple Openings",
+ "url": "https://jobs.ashbyhq.com/Vultr/5006eced-ad0a-4e27-b314-4a6eb9733b14",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 71,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Remote - United States"
+ ],
+ "location_tier": "remote_us",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "ci/cd",
+  "debugging",
+  "git",
+  "gpu",
+  "kafka",
+  "linux",
+  "networking",
+  "python",
+  "rust",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [
+  "go"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-08-06T20:29:06Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "WHO WE ARE\n\nVultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the world’s largest privately-held cloud infrastructure company.\n\nVultr Cares\n\n - 100% company-paid insurance premiums for employee medical, dental and vision plans. \n\n - 401(k) plan that matches 100% up to 4%, with immediate vesting\n\n - Professional Development Reimbursement of $2,500 each year\n\n - 11 Holidays + Paid Time Off Accrual + Rollover Plan \n\n - Commitment matters to Vultr! Increased PTO at 3 year and 10 year anniversary + 1 month paid sabbatical every 5 years + Anniversary Bonus each year\n\n - $500 stipend for remote office setup in first year + $400 each following year\n\n - Internet reimbursement up to $75 per month\n\n - Gym membership reimbursement up to $50 per month\n\n - Company paid Wellable subscription\n\n \n\nJoin Vultr\n\nVultr is seeking a highly skilled and experienced NetDevOps Engineer to help us evolve, automate and operate our RoCE-based Ethernet fabrics. This is a highly visible role in a high-growth technology company where you’l bel working at the intersection of network engineering, operations, automation, and observability. Building and operating the tooling and telemetry pipelines that keep the network fabrics fast, deterministic, and reliable at global scale. This is your opportunity to join our fast growing team that moves quickly, thinks programmatically and treats networks as software systems\n\n \n\nKey Responsibilities\n\n - Automate deployment and operations of large-scale RDMA (RoCEv2) Ethernet fabrics across Vultr data centers.\n\n - Build Ansible and Python-based frameworks to provision, validate, and remediate underlay and overlay networks.\n\n - Integrate network automation with Vultr’s source-of-truth systems (NetBox, OpsMill) for intent-driven configuration and validation.\n\n - Develop telemetry ingestion and correlation pipelines (gNMI, Prometheus, Kafka, custom collectors) for real-time network health and performance metrics.\n\n - Collaborate with platform, orchestration, and product engineering teams to optimize RDMA performance, PFC/ECN behavior, and path symmetry across fabrics.\n\n - Implement CI/CD workflows for network configuration changes — validation, pre-checks, and rollbacks.\n\n - Investigate complex network behaviors across layers — flow hashing, congestion domains, ECMP, and overlay interactions.\n\n - Contribute to the design of next-generation GPU and AI interconnect fabrics, ensuring seamless integration into Vultr’s global network architecture.\n\n \n\nQualifications\n\n - Solid understanding of modern data center networking: EVPN-VXLAN, BGP, MLAG, QoS, and traffic engineering.\n\n - Deep familiarity with RoCEv2, RDMA transport tuning, ECN/PFC, and lossless Ethernet design.\n\n - Strong experience with automation frameworks like Ansible, and languages like Python, Golang, Rust, or PHP\n\n - Comfort working with telemetry and monitoring stacks — Prometheus, Grafana, Loki, ELK, or similar.\n\n - Previous experience integrating with NetBox, Nautobot, OpsMill or similar for topology and configuration source-of-truth.\n\n - Familiarity with CI/CD systems (GitHub Actions, Jenkins, ArgoCD) for continuous delivery of network automation.\n\n - Strong Linux networking background, including namespaces, netlink, and system-level debugging.\n\n \n\nCompensation\n\n$90,000 - $130,000\n\nFinal compensation will vary depending on years of experience, background/skill set, location, and applicable laws.\n\n \n\n\nINCLUSION & PRIVACY\n\nWe are an equal opportunity employer and are committed to creating an inclusive environment for all employees. We welcome applications from individuals of all backgrounds and experiences, and we prohibit discrimination based on race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other protected status under applicable laws. Vultr will consider qualified applicants with arrest or conviction records in accordance with applicable laws and will not conduct a background check until after an offer of employment has been extended and accepted.\n\nWe also take your privacy seriously. We handle personal information responsibly and follow applicable laws, including U.S. privacy rules and India’s Digital Personal Data Protection Act, 2023. Your data is used only for legitimate business purposes and is protected with proper security measures.\n\nWhere allowed by law, applicants may request details about the data we collect, access or delete their information, withdraw consent for its use, and opt out of nonessential communications. For more details, please see our Privacy Policy https://www.vultr.com/legal/privacy/.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Vultr/5006eced-ad0a-4e27-b314-4a6eb9733b14/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Which U.S. State are you located in?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you legally authorized to work in the United States? ",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require sponsorship for employment visa status?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What are your compensation expectations?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 4,
+  "fetched_at": "2026-12-30T10:00:40Z"
+ },
+ "output_resume": "builder/older/resumes/vultr--network-devops-engineer-rdma-fabric-automation-mul--12a2d7bc.docx",
+ "output_status": "builder/older/status/vultr--network-devops-engineer-rdma-fabric-automation-mul--12a2d7bc.json",
+ "output_answers": "builder/older/answers/vultr--network-devops-engineer-rdma-fabric-automation-mul--12a2d7bc.json",
+ "output_cover_letter": "builder/older/cover_letters/vultr--network-devops-engineer-rdma-fabric-automation-mul--12a2d7bc.docx",
+ "job_link": "https://jobs.ashbyhq.com/Vultr/5006eced-ad0a-4e27-b314-4a6eb9733b14",
+ "apply_link": "https://jobs.ashbyhq.com/Vultr/5006eced-ad0a-4e27-b314-4a6eb9733b14/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Which U.S. State are you located in?",
+  "[ANSWER, required] Are you legally authorized to work in the United States?",
+  "[ANSWER, required] Will you now or in the future require sponsorship for employment visa status?",
+  "[ANSWER, required] What are your compensation expectations?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Resume"
+ ]
+}

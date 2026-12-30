@@ -1,0 +1,145 @@
+{
+ "job_id": "terrafirma--product-security-engineer--efabfe3e",
+ "date_folder": "2026-12-05",
+ "key": "ashby:f612389f-c66f-4b1b-b211-628b5b7499d6",
+ "company": "TerraFirma",
+ "title": "Product Security Engineer",
+ "url": "https://jobs.ashbyhq.com/TerraFirma-Inc/f612389f-c66f-4b1b-b211-628b5b7499d6",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 76,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Robot Ranch (Austin, TX)",
+  "Austin, Texas"
+ ],
+ "location_tier": "tx",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "debugging",
+  "embedded",
+  "linux",
+  "networking",
+  "robotics",
+  "security"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-05T23:23:39Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "Founded by former SpaceX engineers, TerraFirma is an Austin-based robotic construction company with crews on three continents. Our AI software turns site drawings into 3D models and simulates earthwork before crews break ground. We retrofit excavators, bulldozers, loaders, rollers, and other heavy machinery so one operator can supervise several machines remotely. Our goal is to make critical infrastructure faster, cheaper, and safer to build on Earth and eventually on the Moon and Mars. In December 2026, we announced a $290 million Series B led by Felicis at a $2.9 billion valuation, following earlier rounds led by Kleiner Perkins and Bain Capital Ventures.\n\nJob Overview\n\nOur robot pilots at Mission Control operate autonomous excavators, bulldozers, and other vehicles on live jobsites. You’ll own the security of that ecosystem, from the operator’s console through our cloud services to the computers onboard the machines. Working with our embedded software and Mission Control teams, you’ll write production code and test it on heavy equipment at Robot Ranch and jobsites across Texas and around the world.\n\nResponsibilities\n\n - Secure networking between connected machines and cloud services, designing encrypted connectivity, access controls, and segmentation that hold up under tight latency and bandwidth limits\n\n - Build and run signing and release infrastructure, including code and image signing, key protection, certificates, and PKI, and own the access policies around them\n\n - Build identity and access management for machines, people, and services, with auditability, fast credential revocation, and detection of vulnerabilities and misuse\n\n - Own secure boot and the software update chain, making sure every build, deployment, and device update is cryptographically verified before it runs and recovers safely when interrupted\n\n - Serve as the security owner on code and design reviews for security-critical systems\n\n - Lead threat modeling for new features and own vulnerability response, from tracking advisories to deploying patches across the fleet and leading incident response\n\nBasic Qualifications\n\n - Experience shipping security-critical code for production systems or developing embedded software for networked devices, ideally both\n\n - Ability to write, review, and debug production code in a systems language that runs on bare-metal, RTOS, or Linux devices\n\n - Strong working knowledge of network protocols, applied cryptography, Linux systems, authentication, authorization, and key management\n\n - B.S. in Computer Science, Computer Engineering, Electrical Engineering, or equivalent practical experience\n\nPreferred Skills & Experience\n\n - Experience securing robotics, vehicles, industrial controls, or other connected hardware deployed in the field\n\n - Hands-on work with secure boot, hardware roots of trust, device certificates, or signed over-the-air updates\n\n - Experience running PKI or signing infrastructure, or securing build and release pipelines\n\n - Experience investigating security incidents or rolling out fixes across a fleet of connected devices\n\nAdditional Requirements\n\n - Must be willing to work on site in Austin, TX\n\n - Available for occasional extended hours or weekends to support critical deployments or respond to incidents\n\n - Comfortable working in a fast-paced startup environment\n\nCompensation & Benefits\n\nBase salary and level depend on relevant experience and education. Total compensation includes equity in TerraFirma. Relocation assistance is available when applicable.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/TerraFirma-Inc/f612389f-c66f-4b1b-b211-628b5b7499d6/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Tell us a bit about yourself and why you'd like to join TerraFirma",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Tell us about a project or piece of work relevant to this role. What was your contribution?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "When could you start?",
+    "required": true,
+    "type": "Date",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Can you work from the location listed for this role, relocating if needed?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Are you currently authorized to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you, at any point, require employer sponsorship to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "If you were referred by someone, please put their full name here. ",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 7,
+  "fetched_at": "2026-12-30T10:00:17Z"
+ },
+ "output_resume": "builder/2026-12-05/resumes/terrafirma--product-security-engineer--efabfe3e.docx",
+ "output_status": "builder/2026-12-05/status/terrafirma--product-security-engineer--efabfe3e.json",
+ "output_answers": "builder/2026-12-05/answers/terrafirma--product-security-engineer--efabfe3e.json",
+ "output_cover_letter": "builder/2026-12-05/cover_letters/terrafirma--product-security-engineer--efabfe3e.docx",
+ "job_link": "https://jobs.ashbyhq.com/TerraFirma-Inc/f612389f-c66f-4b1b-b211-628b5b7499d6",
+ "apply_link": "https://jobs.ashbyhq.com/TerraFirma-Inc/f612389f-c66f-4b1b-b211-628b5b7499d6/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Tell us a bit about yourself and why you'd like to join TerraFirma",
+  "[ANSWER, required] Tell us about a project or piece of work relevant to this role. What was your contribution?",
+  "[ANSWER, required] When could you start?",
+  "[ANSWER, required] Can you work from the location listed for this role, relocating if needed?",
+  "[ANSWER, required] Are you currently authorized to work in the United States?",
+  "[ANSWER, required] Will you, at any point, require employer sponsorship to work in the United States?",
+  "[ANSWER, optional] If you were referred by someone, please put their full name here.",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location"
+ ]
+}

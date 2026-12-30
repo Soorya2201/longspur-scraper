@@ -1,0 +1,136 @@
+{
+ "job_id": "profound--member-of-technical-staff-infrastructure--878c458c",
+ "date_folder": "older",
+ "key": "ashby:ef3e3a00-c4cb-4332-811d-d3d024c6660d",
+ "company": "Profound",
+ "title": "Member of Technical Staff, Infrastructure",
+ "url": "https://jobs.ashbyhq.com/Profound/ef3e3a00-c4cb-4332-811d-d3d024c6660d",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 76,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, California",
+  "New York, New York",
+  "New York, New York"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "- 4+ years of experience with cloud platforms, with AWS preferred",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "aws",
+  "ci/cd",
+  "databases",
+  "docker",
+  "kubernetes",
+  "networking",
+  "optimization",
+  "python",
+  "rust",
+  "security",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [
+  "senior-leaning wording",
+  "prefers 4+ yrs"
+ ],
+ "salary": "$140K – $300K • Offers Equity",
+ "posted_at": "2025-10-28T20:27:45Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "Profound is the fastest-growing AI marketing platform, used by 20% of the Fortune 500 including Comcast, Estée Lauder, and Walmart, and innovators like Ramp, MongoDB, and Figma. It is where marketing teams do the work: research, briefs, content, campaigns, reporting, all in one place, alongside agents that carry the load with them.  \n\nBuilt on 2B+ real user prompts and growing, Profound’s data shows you what people ask AI and what the models say back. Profound's AI Marketer joins that data with deep context about our customers to find the opportunities worth acting on, and then puts agents to work: automating reporting, drafting content, auditing pages for readability, running competitive research. It measures what works and gets better every day.\n\nAs an Infrastructure Engineer, you will build and scale the systems that power our rapid growth. You will ensure our infrastructure is highly available, cost-effective, and able to handle explosive traffic and compute demands. You will work closely with engineers across product, research, and operations to design scalable architectures, streamline deployments, and improve observability.\n\n\n\n\nWHAT YOU’LL DO\n\n - Design and maintain core infrastructure across cloud environments\n\n - Build infrastructure-as-code workflows to automate deployments and scaling\n\n - Improve monitoring, logging, and alerting systems to maintain reliability\n\n - Manage CI/CD pipelines to ensure seamless deployments\n\n - Support disaster recovery planning and ensure high availability of systems\n\n - Partner with product and research teams to design architectures that scale with workload demands\n\n - Identify and fix performance bottlenecks in compute, storage, and networking\n\n - Implement security best practices and compliance frameworks across infrastructure\n\n\n\n\nWHO YOU ARE\n\n - 4+ years of experience with cloud platforms, with AWS preferred\n\n - Proficiency with infrastructure-as-code tools such as Terraform\n\n - Deep experience with containers and orchestration, including Docker and Kubernetes\n\n - Solid understanding of distributed architectures\n\n - Programming proficiency in Python and Rust, or willingness to learn Rust quickly\n\n - Proven ability to ship reliable infrastructure in production environments\n\n - Growth mindset and eagerness to thrive in a hyper-growth, high-ownership environment\n\n - Experience with high-throughput, low-latency systems\n\n - Database scaling and optimization experience\n\n - Observability and monitoring expertise\n\n - Network architecture and performance tuning experience\n\n - Security and compliance experience\n\n\n\n\nLOCATION\n\nThis is an on-site role based in our NYC or SF office, designed for builders who thrive on speed, iteration, and meaningful impact. We are happy to support visa sponsorship for qualified international candidates.\n\nFor this role, the expected base salary range is $175,000 to $260,000 (NYC and SF). Comp may vary by location. Profound’s total compensation package is designed to be competitive and includes base salary, equity, and a full range of benefits and perks. Final compensation will depend on factors such as your skills, experience, qualifications, and location, and will be determined during the interview process. Our recruiting team will share more details about the full compensation package and benefits as you move through hiring.\n\nNote: All official communication from Profound will come from a @tryprofound.com email address. If you're contacted by anyone using a different domain, please disregard and report it as spam.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Profound/ef3e3a00-c4cb-4332-811d-d3d024c6660d/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone Number",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn URL",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Which of our primary locations are you interested in?",
+    "required": true,
+    "type": "ValueSelect",
+    "options": [
+     "New York, NY",
+     "San Francisco, CA"
+    ],
+    "kind": "custom"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship to work in the United States?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Why do you want to work at Profound?",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 3,
+  "fetched_at": "2026-12-30T10:00:46Z"
+ },
+ "output_resume": "builder/older/resumes/profound--member-of-technical-staff-infrastructure--878c458c.docx",
+ "output_status": "builder/older/status/profound--member-of-technical-staff-infrastructure--878c458c.json",
+ "output_answers": "builder/older/answers/profound--member-of-technical-staff-infrastructure--878c458c.json",
+ "output_cover_letter": "builder/older/cover_letters/profound--member-of-technical-staff-infrastructure--878c458c.docx",
+ "job_link": "https://jobs.ashbyhq.com/Profound/ef3e3a00-c4cb-4332-811d-d3d024c6660d",
+ "apply_link": "https://jobs.ashbyhq.com/Profound/ef3e3a00-c4cb-4332-811d-d3d024c6660d/application",
+ "company_size": "mid",
+ "company_size_basis": "123 open roles on its careers board",
+ "cover_letter_needed": "yes",
+ "cover_letter_reason": "mid company (123 open roles on its careers board)",
+ "application_questions": [
+  "[ANSWER, required] Which of our primary locations are you interested in?  (options: New York, NY | San Francisco, CA)",
+  "[ANSWER, required] Will you now or in the future require visa sponsorship to work in the United States?",
+  "[ANSWER, required] Why do you want to work at Profound?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone Number",
+  "[PROFILE, required] LinkedIn URL",
+  "[PROFILE, required] Resume"
+ ]
+}

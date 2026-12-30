@@ -1,0 +1,162 @@
+{
+ "job_id": "deepgram--ml-ops-infrastructure-engineer-frontier-research--0048656e",
+ "date_folder": "older",
+ "key": "ashby:9a030b32-d671-43e0-a221-4653bb73ba29",
+ "company": "Deepgram",
+ "title": "ML Ops/Infrastructure Engineer, Frontier Research",
+ "url": "https://jobs.ashbyhq.com/Deepgram/9a030b32-d671-43e0-a221-4653bb73ba29",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 86,
+ "score_unknown": false,
+ "priority_company": true,
+ "locations": [
+  "San Francisco, CA",
+  "USA - Remote",
+  "Ann Arbor, Michigan"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 0.0,
+ "yoe_evidence": "pers have used Deepgram to process more than 200,000 years of audio. Every day, more of the world’s conversations with AI run on",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "agents",
+  "data pipelines",
+  "distributed training",
+  "docker",
+  "embedded",
+  "gpu",
+  "kubernetes",
+  "llm",
+  "machine learning",
+  "node.js",
+  "rest apis",
+  "system design"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "prefers 5+ yrs"
+ ],
+ "salary": "$197K – $338K • Offers Equity • Offers Bonus • Multiple Ranges",
+ "posted_at": "2026-08-23T17:43:54Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "COMPANY OVERVIEW\n\nDeepgram is bringing the world’s most natural interface, voice, to the technology we use every day. Our speech models and real-time infrastructure power AI systems that keep up with the way people actually speak. More than 5,000 organizations run conversational voice AI on Deepgram in production, including Twilio, Cloudflare, Sierra, Decagon, Vapi, Cresta, Granola, and Jack in the Box.\n\n\n\nThe Deepgram Voice Agent Platform brings together speech-to-text, text-to-speech and speech-to-speech, with voice-native foundation models available through cloud APIs or self-hosted and on-premises deployments. Built for accuracy, low latency and cost efficiency, Deepgram makes high-quality voice experiences practical to build and run at scale. More than 650,000 developers have used Deepgram to process more than 200,000 years of audio. Every day, more of the world’s conversations with AI run on our models.\n\n\n\n\nOPERATING PRINCIPLES\n\nDeepgram is a research company that productizes as fast as possible. Four Operating Principles shape how we think, decide, and work together:\n\n 1. Compress before you communicate. You think it through first, then lead with the bottom line.\n\n 2. Resist entropy. You question what already exists before adding more process or tools.\n\n 3. Solve the category. You fix recurring problems at the source, not one case at a time.\n\n 4. Work at the frontier. You go after problems no one has solved yet.\n\nWe look for people who already work this way, and these principles shape how we grow and evaluate our team.\n\n\n\n\nAI-FIRST BY DEFAULT\n\nWe build AI that millions of people talk to, and we run the company the same way. AI is how we centralize work here, and is core to how we operate.\n\nThat means more than using the tools. We expect you to:\n\n - Build, not just use. Design your own workflows and agents, and use AI to remove whole categories of work instead of doing the same work faster.\n\n - Own the output. AI can speed up the work. It doesn’t make anyone less accountable for it. You understand, verify, and stand behind everything you share, including what an agent produces for you.\n\n - Spend the time you get back at the frontier. The capacity AI creates goes toward problems no one has solved yet.\n\n - Keep pace. Models and tools change every month, and so will your work. You adopt what’s new quickly and drop what no longer earns its place.\n\nWe judge AI by what it helps you deliver and whether you stand behind the result, not by how often you use it. In interviews, expect to walk us through a workflow you built and where you drew the line between AI and your own judgment.\n\n\n\n\nTEAM OVERVIEW\n\nDeepgram Research builds the speech-to-text and text-to-speech foundation models behind our platform. Today's scaling approaches won't deliver universal voice AI on their own. Audio is scarce, diverse, and high-dimensional, so we need new approaches. As the Research team's software engineer, you'll build the systems that make those experiments possible: training infrastructure, data pipelines, and evaluation tooling. You'll be an individual contributor working side by side with research scientists, data and infrastructure engineers, and product. Most of this work starts from a blank page, so you'll spend less time waiting on tickets and more time writing the spec.\n\n\n\n\nKEY GOALS\n\n - Shorten the STT/TTS model development cycle, from data prep through training and evaluation, by architecting horizontally scalable training systems\n\n - Build high-throughput pipelines that ingest, version, and preprocess large, diverse sets of unstructured audio and text\n\n - Own research infrastructure end to end, including distributed training, job orchestration, experiment tracking, and storage, in partnership with the Infrastructure team\n\n - Ship automated evaluation tooling so researchers can validate or kill ideas quickly\n\n - Turn promising research proofs-of-concept into production-grade systems that ship in Deepgram's STT and TTS models\n\n - Build internal tools and dashboards that give non-technical stakeholders visibility into, and control over, ML workflows\n\n - Set technical direction for research infrastructure by writing the design docs that define what gets built next\n\n\n\n\nMINIMUM SKILLS, KNOWLEDGE & CAPABILITIES\n\n - Builds the first version of a system from a blank page with little direction, and writes the design or spec others build from\n\n - Hands-on with large-scale distributed training, including multi-node GPU training and high-throughput data pipelines\n\n - Fluent with container orchestration and ML lifecycle tooling such as Kubernetes, Docker, Prefect, and MLflow, or their equivalents\n\n - Engineers data systems for large volumes of unstructured data, covering storage, versioning, and preprocessing at scale\n\n - Has taken a research prototype from notebook to a system other people rely on\n\n - Partners closely with researchers through shifting timelines and failed experiments, and can find the one experiment that settles a question\n\n - Operates AI-native: uses and builds AI tools to amplify your own output, and can quickly build useful internal UIs with them\n\n - Explains ML systems clearly to researchers and non-technical stakeholders alike\n\n\n\n\nPREFERRED QUALIFICATIONS (NICE-TO-HAVE, NOT REQUIRED)\n\n - Hands-on training or evaluating speech/audio models (ASR, STT, TTS), or LLM experience with a clear path to audio\n\n - Has worked embedded with a research team where priorities shift with experimental results\n\n - Contributions to open-source speech or ML tooling (e.g., ESPnet, NeMo, SpeechBrain, WhisperX)\n\n - Typically ~5–12 years building software or ML systems, or equivalent demonstrated experience; advanced degree or equivalent industry experience.\n\n\n\nWe know the confidence gap and imposter syndrome can get in the way of meeting great candidates — so please don't hesitate to apply. We'd love to hear from you.\n\n\n\nNotice: We're aware of individuals impersonating Deepgram recruiters. All legitimate Deepgram recruiting communication comes from an @deepgram.com http://deepgram.com email address. If you've received a message claiming to be Deepgram, please forward it to careers@deepgram.com.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/Deepgram/9a030b32-d671-43e0-a221-4653bb73ba29/application",
+  "questions": [
+   {
+    "label": "Full Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "Phone",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Will you now or in the future require visa sponsorship (H1B, etc.) to work in the U.S.?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": " Do you have strong experience with the machine learning research pipeline, particularly in STT or related speech domains?",
+    "required": true,
+    "type": "Boolean",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "Please explain in 1-3 sentences your familiarity with ML lifecycle tools like MLFlow.",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What excites you about Deepgram?",
+    "required": false,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "What is the most impressive thing you’ve personally built or automated with AI? Describe exactly what you did, how it worked, and the measurable outcome",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Other",
+    "required": false,
+    "type": "String",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 6,
+  "fetched_at": "2026-12-30T10:00:37Z"
+ },
+ "output_resume": "builder/older/resumes/deepgram--ml-ops-infrastructure-engineer-frontier-research--0048656e.docx",
+ "output_status": "builder/older/status/deepgram--ml-ops-infrastructure-engineer-frontier-research--0048656e.json",
+ "output_answers": "builder/older/answers/deepgram--ml-ops-infrastructure-engineer-frontier-research--0048656e.json",
+ "output_cover_letter": "builder/older/cover_letters/deepgram--ml-ops-infrastructure-engineer-frontier-research--0048656e.docx",
+ "job_link": "https://jobs.ashbyhq.com/Deepgram/9a030b32-d671-43e0-a221-4653bb73ba29",
+ "apply_link": "https://jobs.ashbyhq.com/Deepgram/9a030b32-d671-43e0-a221-4653bb73ba29/application",
+ "company_size": "small",
+ "company_size_basis": "37 open roles on its careers board",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "small company (37 open roles on its careers board); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Will you now or in the future require visa sponsorship (H1B, etc.) to work in the U.S.?",
+  "[ANSWER, required] Do you have strong experience with the machine learning research pipeline, particularly in STT or related speech domains?",
+  "[ANSWER, required] Please explain in 1-3 sentences your familiarity with ML lifecycle tools like MLFlow.",
+  "[ANSWER, optional] What excites you about Deepgram?",
+  "[ANSWER, required] What is the most impressive thing you’ve personally built or automated with AI? Describe exactly what you did, how it worked, and the measurable outcome",
+  "[ANSWER, optional] Other",
+  "[PROFILE, required] Full Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] Location",
+  "[PROFILE, optional] LinkedIn"
+ ]
+}

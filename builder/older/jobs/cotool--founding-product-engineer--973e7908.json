@@ -1,0 +1,62 @@
+{
+ "job_id": "cotool--founding-product-engineer--973e7908",
+ "date_folder": "older",
+ "key": "yc:116142",
+ "company": "Cotool",
+ "title": "Founding Product Engineer",
+ "url": "https://www.ycombinator.com/companies/cotool/jobs/s3Bwr2M-founding-product-engineer",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 87,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA, US"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "databases",
+  "debugging",
+  "evaluation",
+  "javascript",
+  "node.js",
+  "python",
+  "react",
+  "redis",
+  "rest apis",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$150K - $300K",
+ "posted_at": "2026-10-01T09:50:32Z",
+ "first_seen": "2026-12-30T09:59:14Z",
+ "job_description": "Build agents that defend companies\n\nWe're building AI agents and the infrastructure around them to help security teams detect threats, investigate alerts, and respond. Our agents work across live security tools and data, write and tune Python detections, and bring humans in when judgment or approval matters. Teams at Ramp, EliseAI, and ClickHouse use Cotool.\n\nWe're looking for a generalist software engineer who wants to build the systems that turn improving models into more capable agents and ship the product around them.\n\nWhat you'll build\n\n- Agent harnesses. Improve the execution loop: tool selection, state management, retries, failure recovery, and the controls that let agents take useful actions safely.\n- Context layers and memory. Get the right evidence, environment context, and prior knowledge into the right turn. Work on retrieval, context assembly, and compaction so long investigations stay coherent without blowing up latency or token cost.\n- Evals and feedback loops. Turn real failures into reproducible cases, inspect traces, and measure whether a change actually makes the agent better.\n- Tools and data infrastructure. Give agents useful interfaces to security systems and fast access to data through ClickHouse, APIs, and integrations.\n- The product around the agent. Build interfaces for investigating findings, editing detections, inspecting evidence, and approving actions. Own features across the UI, backend, and runtime.\n\nA project might start with an agent losing a critical fact halfway through an investigation. You'd follow the trace, change how context is assembled or compacted, build an eval that catches the failure, and ship the fix. Another might start with a customer workflow and end with a new tool, execution path, and interface.\n\nWho will enjoy this\n\nYou build things because you want them to exist. You've pushed coding agents or your own agent projects far enough to develop opinions about where they break. You're excited to test those opinions against production behavior.\n\nYou have strong software fundamentals, move comfortably across unfamiliar parts of a codebase, and care about the details between a compelling demo and a system someone can depend on. You use AI tools aggressively and can explain, debug, and take responsibility for the code you ship.\n\nShow us something you've built: a product, an open-source contribution, an agent experiment, or a technically ambitious side project. We're interested in your decisions, what failed, and what you learned.\n\nThe stack and team\n\nTypeScript, React, Node.js/Express, Python, PostgreSQL, ClickHouse, and Redis. We use AI SDK for model integration and Braintrust for tracing and observability.\n\nWe're a small team in San Francisco backed by Andreessen Horowitz, WndrCo, Y Combinator, and Homebrew. You'll work closely with the founders, own substantial pieces of the product, and see your work used by security teams. We offer competitive salary and equity, healthcare, dental and vision coverage, and an unlimited token budget.\n\nIf you keep thinking about what agents could do with a better harness, better context, and better tools, we'd like to build with you.",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://www.ycombinator.com/companies/cotool/jobs/s3Bwr2M-founding-product-engineer",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/older/resumes/cotool--founding-product-engineer--973e7908.docx",
+ "output_status": "builder/older/status/cotool--founding-product-engineer--973e7908.json",
+ "output_answers": "builder/older/answers/cotool--founding-product-engineer--973e7908.json",
+ "output_cover_letter": "builder/older/cover_letters/cotool--founding-product-engineer--973e7908.docx",
+ "job_link": "https://www.ycombinator.com/companies/cotool/jobs/s3Bwr2M-founding-product-engineer",
+ "apply_link": "https://www.ycombinator.com/companies/cotool/jobs/s3Bwr2M-founding-product-engineer",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}
