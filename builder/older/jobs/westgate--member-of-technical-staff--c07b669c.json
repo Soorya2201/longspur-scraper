@@ -1,0 +1,53 @@
+{
+ "job_id": "westgate--member-of-technical-staff--c07b669c",
+ "date_folder": "older",
+ "key": "yc:117626",
+ "company": "Westgate",
+ "title": "Member of Technical Staff",
+ "url": "https://www.ycombinator.com/companies/westgate/jobs/lirUJLI-member-of-technical-staff",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 71,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA, US"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "agents",
+  "evaluation",
+  "llm"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$80K - $180K",
+ "posted_at": "2026-10-31T17:47:18Z",
+ "first_seen": "2026-12-30T19:56:02Z",
+ "job_description": "If you want to build B2B SaaS, click the back arrow in the top left.\n\nWestgate Supply is an AI-native industrial distributor. Our agents sell the pipes, valves, and fittings that go into American data centers, fabs and power plants.\n\nWe’re rebuilding the industrial distribution industry from the ground up, and we’re looking for a software engineer who gets things done and doesn’t take “I’ll get back to you” for an answer. If you’re willing to work harder than you ever have before, want to work in person, and thrive in an always-on environment, this is a ground-floor opportunity to help build what we believe will be a $100B+ company.\n\nWe’re backed by tier 1 investors, and don’t care about titles or traditional career paths. We care about results, ownership, and hunger.\n\nThink high-frequency trading, but for physical goods. Every RFQ that hits our inbox is a market signal. The company that reads it, sources it, prices it, and quotes it fastest wins. We’re building the agent infrastructure that does this at machine speed, across thousands of vendors and parts, with humans only where they add real value.\n\nThe Role\n\nThis is a Founding Software Engineer role for Westgate Supply. You’ll build the core agent infrastructure that runs our business: RFQ in, vendor sourcing, pricing, quote out, order, fulfillment. Today a lot of that is humans on the phone. Your job is to turn it into a machine that scales to $100B.\n\nYou’ll ship fast, own what you ship, and work side by side with ops and sales, who are your users and your harshest critics. You’ll be in person in San Francisco, building from scratch.\n\nWhat You’ll Do\n\n* Design and build the agent systems that parse RFQs, source parts, collect vendor quotes, and price and send quotes, with no human in the loop wherever possible.\n* Build the orchestration layer: agents that call, email, and chase vendors, track state across thousands of concurrent orders, and escalate only when needed.\n* Own latency and reliability. Quote speed is our moat, so every second counts.\n* Build the data backbone: vendor catalogs, price history, lead times, part specs, certs, and order records, all clean, structured, and trustworthy.\n* Build evals and guardrails so agents catch the wrong thread pitch, material grade, or quantity before anything ships. One wrong digit on a part number is a wrong shipment.\n* Integrate with ERPs, email, phone, and vendor systems, whatever it takes to close the loop.\n* Instrument everything. Measure margin, win rate, and cycle time, then use that data to make the agents better every week.\n\nWhat We’re Looking For\n\n* Strong engineer who has shipped production systems end to end and owns outcomes, not tickets.\n* Experience building with LLMs and agents: tool use, orchestration, evals, and failure handling in the real world.\n* Systems thinking. You care about latency, concurrency, state, and reliability, and you think in terms of throughput.\n* Obsessively detail-oriented. Messy real-world data doesn’t scare you, you want to clean it.\n* Fast. You ship in days, not quarters, and you’re comfortable making calls with incomplete information.\n* Calm under pressure when something breaks and a customer’s job is on the line.\n* Self-motivated and accountable. You don’t need hand-holding.\n* Excited by building something new rather than being managed at a big company.\n\nNo prior industrial or distribution experience required. We’ll teach you the industry. You’ll learn it fastest by sitting next to the people doing the work.\n\nWhy You Should Join\n\n* Ground Floor Ownership: You’re defining the core architecture of the company, not maintaining someone else’s.\n* Immediate Impact: What you build directly decides our margins, our speed, and whether customers reorder.\n* Fast Growth: There’s no fixed ladder. Perform and you can take on as much as you can handle.\n* Short Cycle: An RFQ becomes a quote the same day and a delivered order within weeks. You see your results fast, in production, with real customers.",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://www.ycombinator.com/companies/westgate/jobs/lirUJLI-member-of-technical-staff",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/older/resumes/westgate--member-of-technical-staff--c07b669c.docx",
+ "output_status": "builder/older/status/westgate--member-of-technical-staff--c07b669c.json",
+ "output_answers": "builder/older/answers/westgate--member-of-technical-staff--c07b669c.json",
+ "output_cover_letter": "builder/older/cover_letters/westgate--member-of-technical-staff--c07b669c.docx",
+ "job_link": "https://www.ycombinator.com/companies/westgate/jobs/lirUJLI-member-of-technical-staff",
+ "apply_link": "https://www.ycombinator.com/companies/westgate/jobs/lirUJLI-member-of-technical-staff",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}
