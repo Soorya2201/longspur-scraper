@@ -1,0 +1,113 @@
+{
+ "job_id": "adaption--infrastructure-engineer--e43d8207",
+ "date_folder": "2026-12-29",
+ "key": "ashby:eb63a580-031e-42e1-b22c-9bb409e66e5b",
+ "company": "adaption",
+ "title": "Infrastructure Engineer",
+ "url": "https://jobs.ashbyhq.com/adaption/eb63a580-031e-42e1-b22c-9bb409e66e5b",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 77,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Bay Area",
+  "San Francisco",
+  "Fremont, Palo-Alto, Berkley, Sunnyvale, Mountain View, San Jose, Oakland, Redwood City, California",
+  "Ireland"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "ci/cd",
+  "debugging",
+  "git",
+  "gpu",
+  "kubernetes",
+  "linux",
+  "llm",
+  "networking",
+  "node.js",
+  "vllm"
+ ],
+ "jd_skills_missing_from_resume": [
+  "terraform"
+ ],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-30T01:40:19Z",
+ "first_seen": "2026-12-29T03:56:01Z",
+ "job_description": "ABOUT US\n\nMost AI is frozen in place - it doesn’t adapt to the world. We think that’s backwards. Our mandate is to build efficient intelligence that evolves in real-time. We bring together exceptional people with the drive and creativity to push the boundaries of continual adaptation. We’re looking for builders and creative thinkers ready to shape the next era of intelligence.\n\nOur team is small, talent-dense, and moving quickly, with a culture rooted in accountability, initiative and shared success. We look for people who care deeply, ship fast, and are eager to make a dent in the world. We operate with low egos, high velocity, and extreme ownership to build technology that expands access and benefits the many, not the few.\n\n\n\nHOW WE WORK\n\n - Impact Over Activity: We are building a generational company. We value people who execute on ideas rather than comment from the sidelines. We believe our competitive edge lies in caring about excellence across the entire lifecycle - from research to product. No task is beneath anyone: no one is too senior to test the build, clean the data, or unblock a teammate.\n\n - Vulnerable, Low-Ego Collaboration: We believe exceptional work comes from people who challenge, support and push one another to think bigger. Rapid iteration requires stepping into discomfort. We encourage bold, half-baked, and unorthodox ideas. When we disagree, we share feedback directly, never through side channels.\n\n - Celebrate Decisively: Extraordinary effort should be deeply memorable. We celebrate milestones generously and publicly - via spot bonuses, team dinners, spontaneous gifts, and company-wide recognition - to fuel each other for the next sprint.\n\n\n\n\nTHE ROLE\n\nOur vision is AI systems that are flexible, adaptable, and accessible to everyone. We believe efficiency is what makes this possible. It’s how we expand access and ensure innovation benefits the many, not the few.\n\nAs an Infrastructure Engineer, you’ll help run the platform our team uses to train, adapt, and serve models. That covers Kubernetes clusters and GPU capacity across several cloud providers, the scheduling layer that shares that capacity between jobs, the services that put models into production, and the automation and monitoring around all of it.\n\nYou’ll work alongside our founding infrastructure engineer, and closely with researchers and inference engineers. Inference engineers focus on how fast and cheaply models run. You’ll focus on the platform underneath: whether it is available, reproducible, and straightforward to operate. This is a hands-on role. You’ll write the Terraform, ship the change, and debug it when it breaks.\n\n\n\n\nWHAT YOU'LL DO \n\n - Run our Kubernetes clusters. Provision, upgrade, and maintain clusters and GPU node pools across cloud and GPU providers, and handle the differences between them in networking, storage, drivers, and quotas.\n\n - Keep GPU capacity shared and in use. Operate Ray, KubeRay, and Kueue so training and inference workloads get the capacity they need. Set queues, quotas, and priorities, and work out why a job is stuck, evicted, or running on the wrong hardware.\n\n - Manage infrastructure as code. Define environments in Terraform and deliver changes through Argo CD and GitHub Actions, so every change can be reviewed, repeated, and rolled back.\n\n - Track what compute costs. Show where compute  spend goes, find idle or oversized capacity, and help the team weigh cost against speed and reliability.\n\n \n\n\nSKILLS YOU'LL BRING\n\nWe look beyond traditional markers of experience. What matters most to us is what you’ve built and the impact you’ve had. We value demonstrable output, curiosity and alignment with our core values:\n\n - Experience managing GPU servers or clusters is strongly preferred. If you haven't, you'll need deep Kubernetes and Linux experience and a track record of learning new systems quickly.\n\n - You’ve run Kubernetes in production, including cluster upgrades, node maintenance, and debugging scheduling, networking, and storage problems.\n\n - You can troubleshoot Linux and networking from first principles: processes, memory, disk, DNS, routing, load balancing, and TLS.\n\n - You’ve set up or maintained automated delivery, using tools such as Argo CD or/and GitHub Actions.\n\n - You’ve been responsible for a production system’s reliability, including its monitoring, its alerts, and responding when it failed.\n\n - You can take a loosely defined problem, agree priorities with the people affected, and see it through.\n\nNice to have\n\n - Experience with Ray, KubeRay, Kueue, or another batch or distributed-compute scheduler.\n\n - Experience deploying LLM serving systems such as vLLM or SGLang.\n\nThis is a hybrid position, with in person collaboration in our San Francisco office required. \n\nAbove all, we're looking for great teammates who make work feel lighter and aren't afraid to go out on a limb with bold ideas. You don't need to be perfect, but you do need to be adaptable. We encourage you to apply, even if you don't check every box. \n\n\n\n\nWHAT WE OFFER\n\n - Innovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible.\n\n - Growth paths: A dynamic environment with opportunities to take on new challenges, expand your responsibilities, and make an impact beyond your immediate role.\n\n - Adaption Passport: An annual travel allowance to explore somewhere new, experience different cultures and keep expanding your horizons. It can be used to travel to any country you haven’t previously been to.\n\n - Lunch on Us: A weekly allowance for takeout or grocery delivery, wherever you are in the world. Whether it's stocking your fridge or having dinner delivered, it’s one less thing to think about.\n\n - Comprehensive Benefits: High-quality medical coverage and benefits designed to support your health and well-being.\n\n - Team offsites and visits to SF HQ: We're a global team, but believe there's real value in spending time together in person. We regularly bring teammates together at our SF HQ and for team offsites in locations around the world, including London, Mexico City, and New York.",
+ "application": {
+  "status": "ok",
+  "source": "ashby",
+  "apply_url": "https://jobs.ashbyhq.com/adaption/eb63a580-031e-42e1-b22c-9bb409e66e5b/application",
+  "questions": [
+   {
+    "label": "Name",
+    "required": true,
+    "type": "String",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "Email",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Location",
+    "required": true,
+    "type": "Location",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume",
+    "required": true,
+    "type": "File",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "LinkedIn ",
+    "required": true,
+    "type": "Url",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Are you based in the bay area and available for a hybrid position?",
+    "required": true,
+    "type": "LongText",
+    "options": [],
+    "kind": "custom"
+   }
+  ],
+  "cover_letter": "not_asked",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-29T03:57:27Z"
+ },
+ "output_resume": "builder/2026-12-29/resumes/adaption--infrastructure-engineer--e43d8207.docx",
+ "output_status": "builder/2026-12-29/status/adaption--infrastructure-engineer--e43d8207.json",
+ "output_answers": "builder/2026-12-29/answers/adaption--infrastructure-engineer--e43d8207.json",
+ "output_cover_letter": "builder/2026-12-29/cover_letters/adaption--infrastructure-engineer--e43d8207.docx",
+ "job_link": "https://jobs.ashbyhq.com/adaption/eb63a580-031e-42e1-b22c-9bb409e66e5b",
+ "apply_link": "https://jobs.ashbyhq.com/adaption/eb63a580-031e-42e1-b22c-9bb409e66e5b/application",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is not asked",
+ "application_questions": [
+  "[ANSWER, required] Are you based in the bay area and available for a hybrid position?",
+  "[PROFILE, required] Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Location",
+  "[PROFILE, required] Resume",
+  "[PROFILE, required] LinkedIn"
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "job_id": "glydways--autonomy-software-engineering-intern--b9f0c9cb",
+ "date_folder": "2026-12-29",
+ "key": "greenhouse:5340331007",
+ "company": "Glydways",
+ "title": "Autonomy Software Engineering Intern",
+ "url": "https://job-boards.greenhouse.io/glydways/jobs/5340331007",
+ "job_status": "open",
+ "section": "intern",
+ "match_score": 75,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Remote"
+ ],
+ "location_tier": "remote_us",
+ "yoe_required_min": null,
+ "yoe_evidence": "",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "algorithms",
+  "c++",
+  "debugging",
+  "distributed systems",
+  "python",
+  "robotics"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "",
+ "posted_at": "2026-12-29T23:32:14Z",
+ "first_seen": "2026-12-30T02:03:56Z",
+ "job_description": "Who we are:\n\nGlydways is reimagining what public transit can be. We believe that mobility is the gateway to opportunity—connecting people to housing, education, employment, commerce, and care. By making transportation more accessible, affordable, and sustainable, we empower communities to thrive and unlock economic and social prosperity.\n\nOur mission is to revolutionize transit with a solution that delivers high capacity, exceptional user experiences, unmatched affordability, and minimal environmental impact.\n\nThe Glydways system is a groundbreaking network of carbon-neutral, interconnected transit pathways powered by standardized autonomous vehicles on dedicated roadways. Operating 24/7 with on-demand access, it offers personalized and efficient mobility—without the burden of heavy upfront infrastructure costs or ongoing taxpayer subsidies.\n\nWith Glydways, we’re building more than a transportation system; we’re creating a future where everyone, everywhere, has the freedom to move.\n\nAbout the Role:\n\nOur Autonomy team builds the software that coordinates a fleet of vehicles and guides each one along its route. When a rider requests a trip, our software helps decide which vehicle to send, how it should get there, and how it should move safely alongside other vehicles.\n\nAs an intern, you’ll work with an engineer on a focused project and see how your code affects the wider system. You’ll learn how we use maps, simulations, and data from vehicle tests to evaluate changes before they reach riders.\n\nWhat You'll Do:\n\nYou’ll take a project from an initial question through implementation and testing. Depending on your interests and the team’s needs, you might:\n\n• Compare ways to position available vehicles across stations and measure how each approach affects rider wait times.\n\n• Build a tool that highlights missing connections in a map before they cause routing problems.\n\n• Create simulation scenarios to evaluate how vehicles plan and control their motion through a merge.\n\n• Test how Dispatch, our fleet coordination service, handles delayed messages or restarts, and improve the logs engineers use to investigate unexpected behavior.\n\nAlong the way, you’ll write and review code with teammates, add automated tests, and share what you learned in a short write-up or demo.\n\nWhat You'll Bring:\n\n• A foundation in computer science, robotics, engineering, or a related field through coursework or hands-on projects.\n\n• Experience writing and debugging programs in C++ or Python, and a willingness to learn the other language as needed.\n\n• Familiarity with data structures and algorithms, and an ability to break a problem into smaller, testable pieces.\n\n• Curiosity about how software behaves in the physical world and a willingness to ask questions, explain your approach, and use feedback.\n\nExperience with robotics, graph algorithms, geometry, simulation, data visualization, or distributed systems is welcome but optional. Class assignments, student teams, research, and personal projects all count. No prior industry or autonomous vehicle experience is required.\n\nGlydways provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.",
+ "application": {
+  "status": "ok",
+  "source": "greenhouse",
+  "apply_url": "https://job-boards.greenhouse.io/glydways/jobs/5340331007",
+  "questions": [
+   {
+    "label": "First Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Last Name",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Email",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Phone",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Resume/CV",
+    "required": true,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Cover Letter",
+    "required": false,
+    "type": "input_file/textarea",
+    "options": [],
+    "kind": "custom"
+   },
+   {
+    "label": "LinkedIn Profile",
+    "required": true,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "Website",
+    "required": false,
+    "type": "input_text",
+    "options": [],
+    "kind": "profile"
+   },
+   {
+    "label": "VeteranStatus",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "I don't wish to answer",
+     "I identify as one or more of the classifications of a protected veteran",
+     "I am not a protected veteran"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Race",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Two or More Races",
+     "Native Hawaiian or Other Pacific Islander",
+     "White",
+     "Hispanic or Latino",
+     "Black or African American",
+     "Asian",
+     "American Indian or Alaskan Native"
+    ],
+    "kind": "eeo"
+   },
+   {
+    "label": "Gender",
+    "required": false,
+    "type": "multi_value_single_select",
+    "options": [
+     "Decline To Self Identify",
+     "Female",
+     "Male"
+    ],
+    "kind": "eeo"
+   }
+  ],
+  "cover_letter": "optional",
+  "custom_question_count": 1,
+  "fetched_at": "2026-12-30T02:05:05Z"
+ },
+ "output_resume": "builder/2026-12-29/resumes/glydways--autonomy-software-engineering-intern--b9f0c9cb.docx",
+ "output_status": "builder/2026-12-29/status/glydways--autonomy-software-engineering-intern--b9f0c9cb.json",
+ "output_answers": "builder/2026-12-29/answers/glydways--autonomy-software-engineering-intern--b9f0c9cb.json",
+ "output_cover_letter": "builder/2026-12-29/cover_letters/glydways--autonomy-software-engineering-intern--b9f0c9cb.docx",
+ "job_link": "https://job-boards.greenhouse.io/glydways/jobs/5340331007",
+ "apply_link": "https://job-boards.greenhouse.io/glydways/jobs/5340331007",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is optional",
+ "application_questions": [
+  "[ANSWER, optional] Cover Letter",
+  "[PROFILE, required] First Name",
+  "[PROFILE, required] Last Name",
+  "[PROFILE, required] Email",
+  "[PROFILE, required] Phone",
+  "[PROFILE, required] Resume/CV",
+  "[PROFILE, required] LinkedIn Profile",
+  "[PROFILE, optional] Website",
+  "[EEO - do not auto-answer, optional] VeteranStatus  (options: I don't wish to answer | I identify as one or more of the classifications of a protected veteran | I am not a protected veteran)",
+  "[EEO - do not auto-answer, optional] Race  (options: Decline To Self Identify | Two or More Races | Native Hawaiian or Other Pacific Islander | White | Hispanic or Latino | Black or African American | Asian | American Indian or Alaskan Native)",
+  "[EEO - do not auto-answer, optional] Gender  (options: Decline To Self Identify | Female | Male)"
+ ]
+}
