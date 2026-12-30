@@ -1,0 +1,64 @@
+{
+ "job_id": "reditus-space--full-stack-software-engineer-mission-operations--5ce7c42e",
+ "date_folder": "2026-12-14",
+ "key": "yc:130533",
+ "company": "Reditus Space",
+ "title": "Full Stack Software Engineer, Mission Operations",
+ "url": "https://www.ycombinator.com/companies/reditus-space/jobs/O0uWNCN-full-stack-software-engineer-mission-operations",
+ "job_status": "open",
+ "section": "grad",
+ "match_score": 83,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "Atlanta, GA, US"
+ ],
+ "location_tier": "us_pay",
+ "yoe_required_min": 3.0,
+ "yoe_evidence": "* 3+ years building and shipping production full-stack applications.",
+ "masters_mentioned": false,
+ "resume_skills_matched": [
+  "aws",
+  "backend",
+  "ci/cd",
+  "data pipelines",
+  "databases",
+  "debugging",
+  "docker",
+  "fastapi",
+  "flask",
+  "full stack",
+  "javascript",
+  "networking"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [
+  "asks 3+ yrs"
+ ],
+ "salary": "$80K - $130K",
+ "posted_at": "2026-12-14T11:49:02Z",
+ "first_seen": "2026-12-30T11:56:44Z",
+ "job_description": "About the Role\n\nYou'll own the software that our team uses to test, command, and fly the spacecraft. This includes the ground data system that sends commands and receives telemetry, the tools that plan contacts and show where the vehicle is, and the pipelines that process and store downlinked data.\n\nThis is not a generic full-stack role. We're looking for an engineer who can understand the varied needs of the team across the spacecraft lifecycle, can architect complex systems to meet those needs, and can then build clean, tested, well-documented software around them.\n\nWhat You'll Do\n\n* Build the ground data system. Develop backend services and APIs for commanding, telemetry and event ingestion, file uplink and downlink, command sequencing, and scripted procedures.\n* Design operator-grade interfaces. Build React interfaces for telemetry displays, commanding consoles, contact scheduling, and 3D orbit visualization. Make vehicle state clear at a glance during live operations.\n* Own the cloud environment. Design, deploy, and operate the AWS infrastructure that runs our mission operations software.\n* Deploy and support internal applications. Stand up and maintain the other internal tools the company runs on, with sound authentication, monitoring, backups, and upgrade paths.\n* Build tools for test and analysis. Write the automation, scripting interfaces, and data pipelines that drive software-in-the-loop and hardware-in-the-loop testing, mission rehearsals, and post-contact analysis.\n* Make it observable and recoverable. Instrument services with logging, metrics, and alerting. Design for lost links, restarts, and partial data, and make rollouts and rollbacks safe.\n* Turn operational concepts into software. Work with flight software, GNC, and operations engineers to implement the tools that operators need.\n* Support live operations. Join the on-call rotation during test campaigns and on-orbit operations, and own the operational health of what you ship.\n\nRequired Qualifications\n\n* Bachelor's degree in computer science, software engineering, aerospace engineering, or a related field, or equivalent experience.\n* 3+ years building and shipping production full-stack applications.\n* Strong experience with Python for backend services (Flask, FastAPI, or similar), including API design, testing, and packaging.\n* Strong experience with TypeScript and React for building data-dense interfaces that people rely on.\n* Experience with relational and time-series databases: schema design, migrations, and query performance.\n* Hands-on experience deploying and operating production systems on AWS: VPC networking, ECS or EKS, RDS, load balancers, IAM, and CloudWatch.\n* Experience with infrastructure as code and CI/CD pipelines.\n* Experience with Docker and containerized development and deployment.\n* Knowledge of networking fundamentals: TCP/UDP, sockets, routing, security groups, and debugging traffic between systems.\n* Comfort reasoning about real-time data, distributed state, and failure modes, and the habit of asking \"what happens if this breaks during a contact?\"\n* Clear writing: design docs, runbooks, and documentation that someone else can operate from.\n* Willingness to work on-site, and occasionally evenings or weekends, to support test campaigns, contacts, and mission milestones.\n\nPreferred Qualifications\n\n* Experience building ground, test, or control software for spacecraft, launch vehicles, aircraft, or other hardware systems.\n* Familiarity with NASA F Prime, OpenC3 COSMOS, Yamcs, or another ground data system framework.\n* Knowledge of CCSDS standards such as Space Packet Protocol, TC/TM framing, COP-1, or CFDP.\n* Experience with real-time telemetry, time-series data, WebSockets or Server-Sent Events, and pub/sub messaging (e.g., ZeroMQ).\n* Experience with 3D or geospatial visualization (CesiumJS, three.js), and familiarity with orbital mechanics basics such as TLEs, SGP4, ground tracks, and access windows.\n* Experience with end-to-end testing using Playwright or similar.\n* Experience at an early-stage startup with aggressive schedules.",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://www.ycombinator.com/companies/reditus-space/jobs/O0uWNCN-full-stack-software-engineer-mission-operations",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/2026-12-14/resumes/reditus-space--full-stack-software-engineer-mission-operations--5ce7c42e.docx",
+ "output_status": "builder/2026-12-14/status/reditus-space--full-stack-software-engineer-mission-operations--5ce7c42e.json",
+ "output_answers": "builder/2026-12-14/answers/reditus-space--full-stack-software-engineer-mission-operations--5ce7c42e.json",
+ "output_cover_letter": "builder/2026-12-14/cover_letters/reditus-space--full-stack-software-engineer-mission-operations--5ce7c42e.docx",
+ "job_link": "https://www.ycombinator.com/companies/reditus-space/jobs/O0uWNCN-full-stack-software-engineer-mission-operations",
+ "apply_link": "https://www.ycombinator.com/companies/reditus-space/jobs/O0uWNCN-full-stack-software-engineer-mission-operations",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}
