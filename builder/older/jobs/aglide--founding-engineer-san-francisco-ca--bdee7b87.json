@@ -1,0 +1,57 @@
+{
+ "job_id": "aglide--founding-engineer-san-francisco-ca--bdee7b87",
+ "date_folder": "older",
+ "key": "yc:116702",
+ "company": "Aglide",
+ "title": "Founding Engineer (San Francisco, CA)",
+ "url": "https://www.ycombinator.com/companies/aglide/jobs/aMLxbLZ-founding-engineer-san-francisco-ca",
+ "job_status": "open",
+ "section": "no_yoe",
+ "match_score": 80,
+ "score_unknown": false,
+ "priority_company": false,
+ "locations": [
+  "San Francisco, CA, US"
+ ],
+ "location_tier": "bay",
+ "yoe_required_min": 1.0,
+ "yoe_evidence": "* 1+ years shipping production software: Built things real users depend on, not",
+ "masters_mentioned": true,
+ "resume_skills_matched": [
+  "agents",
+  "backend",
+  "databases",
+  "debugging",
+  "rest apis",
+  "security",
+  "typescript"
+ ],
+ "jd_skills_missing_from_resume": [],
+ "warnings": [],
+ "salary": "$130K - $200K",
+ "posted_at": "2026-10-02T06:49:01Z",
+ "first_seen": "2026-12-31T06:57:06Z",
+ "job_description": "Every company has applications it fundamentally cannot secure. They buy Okta or Entra and can only secure a portion of their team's accounts - often leaving out the most critical ones: banking portals, privileged service accounts, social media. Aglide means they can finally secure all of them.\n\nWe've raised over $3.5M to go after this problem, with several years of runway in the bank. Household-name fintechs and global enterprises run mission-critical workflows on our platform every day, for thousands of users.\n\nAs a founding engineer, you'll own problems end to end - meeting the customer, diagnosing the issue, designing the fix and shipping it to production, sometimes inside a week.\n\n---\n\nWhat we do\n\nAglide combines an on-device browser agent and a browser extension to autonomously run tasks inside our customers' work applications. Our platform lets non-technical users configure these workflows for any application, making setup self-service. Today, it's used for two key workflows:\n\n1. User login: Automating user sign-in to work accounts, to give security teams visibility and access policy enforcement.\n2. Lifecycle: Completing admin tasks inside applications, such as creating or removing users - saving time, reducing human error and tightening access control.\n\nOur customers range from decacorn financial services scale-ups to public insurance companies. Their employees use Aglide to reach the applications they can't work without, from everyday SaaS to corporate bank accounts. Their security teams use it to stay compliant and keep attackers out - including, at times, state-sponsored ones.\n\n---\n\nWho you'd work with\n\nWe're a team of six across London and San Francisco, led by two founders who both still build and sell the product themselves:\n\n* Patrick McGuckian (CEO): Focused on growth, talking to security and GRC teams every week.\n* Oliver Colebourne (CTO): Focused on product, making sure customer rollout is a success.\n\nWe met at Imperial College London and worked on nearly every university project together. In our final year we decided to take our master's projects further and start a company - after a few pivots, that became Aglide, and we got into YC in summer 2023.\n\n---\n\nThe role\n\nThere are few established best practices for browser-using agents, because almost nobody is deploying them at scale. So a fair amount of the job is inventing the playbook - and you'll shape what we build next through the problems you choose to pick up.\n\nWhat you'll build\n\nSix things, all of them core:\n\n* Browser automation engine: The core of it. Make it hold up on messier sites and handle more complex tasks.\n* On-device browser environment: The local environment the agent runs in, on someone’s laptop - reliable and secure.\n* Workflow builder: Make a new automation quicker to build, by people who don’t write code.\n* Distributed tasks system: Tasks like adding a user, or regularly rotating a password, must run asynchronously on end-user devices.\n* Platform controls and analytics: Give customers more control and visibility over when and how their automations run.\n* End-to-end encrypted infrastructure: Strengthen and scale the systems keeping customer data encrypted end to end.\n\nHow we build\n\nWorth knowing before you apply - this isn't for everyone.\n\n* Full ownership: Significant autonomy. No approval chains to sit behind, and the roadmap moves with what you take on.\n* In front of customers: You’ll meet them regularly - understanding what they want, checking your fix landed, and walking them through what you shipped.\n* Across the stack: Dashboard, desktop app, backend services, IaC config. Whatever the problem needs.\n* Problem to production in days: That pace is the point of a founding role. It occasionally means long nights and weekends.\n\nUnlimited PTO sits alongside that, and we will push you to take it - the intensity only holds up if you're rested.\n\n---\n\nWhat we're looking for\n\nFour things we need. The rest you can pick up here.\n\n* 1+ years shipping production software: Built things real users depend on, not just coursework or prototypes.\n* Debugging and systems thinking: Browser automation is messy, and our workflows run on end-user devices with end-to-end encrypted data.\n* Wanting customer contact: Understanding their problems, validating your fix, spotting the product opportunity in a question.\n* Wanting the ownership: Comfortable being the one person responsible from first call to production.\n\nNice to haves: TypeScript and Postgres; Electron; Browser extensions; Puppeteer or Selenium; Zero-trust and end-to-end encryption; Okta, 1Password, Entra ID, JAMF\n\n---\n\nWhat we offer\n\n* Salary and equity: $130,000-$200,000 depending on experience, plus meaningful equity in what we’re building.\n* San Francisco office: We’re based in North Waterfront. We prefer to go in most days.\n* Medical, dental and vision: We cover 75% of your premiums on our base plan.\n* 401(k): with a 3% company match.\n* Learning budget: An annual budget for whatever you need to get better at this.\n* Unlimited PTO: We’ll make sure you take enough of it to sustain the pace.\n* Relocation or travel: The opportunity to travel between SF and London, or relocate in the future if you’d rather.\n* Socials and offsites: Frequent dinners and socials, plus an annual international offsite.\n\nWe believe the best building happens shoulder-to-shoulder, in office. That said, we trust people to manage their own lives - flexibility isn't a problem when it's needed.\n\n---\n\nYou’ll need existing authorisation to work in the US - we aren’t able to sponsor visas.\n\nAglide is an equal opportunity employer and doesn't discriminate on the basis of race, colour, religion, gender, national origin, sexual orientation or gender identity.",
+ "application": {
+  "status": "unavailable",
+  "source": "company site",
+  "apply_url": "https://www.ycombinator.com/companies/aglide/jobs/aMLxbLZ-founding-engineer-san-francisco-ca",
+  "cover_letter": "unknown",
+  "questions": [],
+  "custom_question_count": 0,
+  "note": "This site's application form isn't fetched yet; apply on the company site"
+ },
+ "output_resume": "builder/older/resumes/aglide--founding-engineer-san-francisco-ca--bdee7b87.docx",
+ "output_status": "builder/older/status/aglide--founding-engineer-san-francisco-ca--bdee7b87.json",
+ "output_answers": "builder/older/answers/aglide--founding-engineer-san-francisco-ca--bdee7b87.json",
+ "output_cover_letter": "builder/older/cover_letters/aglide--founding-engineer-san-francisco-ca--bdee7b87.docx",
+ "job_link": "https://www.ycombinator.com/companies/aglide/jobs/aMLxbLZ-founding-engineer-san-francisco-ca",
+ "apply_link": "https://www.ycombinator.com/companies/aglide/jobs/aMLxbLZ-founding-engineer-san-francisco-ca",
+ "company_size": "unknown",
+ "company_size_basis": "not one of the crawled companies (found via a job feed)",
+ "cover_letter_needed": "no",
+ "cover_letter_reason": "unknown company (not one of the crawled companies (found via a job feed)); form says cover letter is unknown",
+ "application_questions": [
+  "Application form not available here (This site's application form isn't fetched yet; apply on the company site). Open apply_link to see the questions."
+ ]
+}
